@@ -2,41 +2,81 @@
    {
       "name": "Abū Ghaush",
       "countryCode": "IL",
-      "stateCode": "JM"
+      "stateCode": "JM",
+      "locales": [
+         {
+            "AR": "ابو غوش"
+         }
+      ]
    },
    {
       "name": "Bet Shemesh",
       "countryCode": "IL",
-      "stateCode": "JM"
+      "stateCode": "JM",
+      "locales": [
+         {
+            "AR": "بيت شيمش"
+         }
+      ]
    },
    {
       "name": "Har Adar",
       "countryCode": "IL",
-      "stateCode": "JM"
+      "stateCode": "JM",
+      "locales": [
+         {
+            "AR": "هار أدار"
+         }
+      ]
    },
    {
       "name": "Jerusalem",
       "countryCode": "IL",
-      "stateCode": "JM"
+      "stateCode": "JM",
+      "locales": [
+         {
+            "AR": "القدس"
+         }
+      ]
    },
    {
       "name": "Mevasseret Ẕiyyon",
       "countryCode": "IL",
-      "stateCode": "JM"
+      "stateCode": "JM",
+      "locales": [
+         {
+            "AR": "ميفاسيريت ضيون"
+         }
+      ]
    },
    {
       "name": "Modiin Ilit",
       "countryCode": "IL",
-      "stateCode": "JM"
+      "stateCode": "JM",
+      "locales": [
+         {
+            "AR": "موديعين عيليت"
+         }
+      ]
    },
    {
       "name": "West Jerusalem",
       "countryCode": "IL",
-      "stateCode": "JM"
+      "stateCode": "JM",
+      "locales": [
+         {
+            "AR": "القدس الغربية"
+         }
+      ]
    },
    {
       "name": "Ẕur Hadassa",
       "countryCode": "IL",
-      "stateCode": "JM"
+      "stateCode": "JM",
+      "locales": [
+         {
+            "AR": "اور هداسا"
+         }
+      ]
    }
 ]

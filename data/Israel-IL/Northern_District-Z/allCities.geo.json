@@ -4,391 +4,671 @@
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.92814000",
-      "longitude": "35.07647000"
+      "longitude": "35.07647000",
+      "locales": [
+         {
+            "AR": "فدان"
+         }
+      ]
    },
    {
       "name": "Afula",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.60907000",
-      "longitude": "35.28920000"
+      "longitude": "35.28920000",
+      "locales": [
+         {
+            "AR": "العفولة"
+         }
+      ]
    },
    {
       "name": "Basmat Ṭab‘ūn",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.73898000",
-      "longitude": "35.15716000"
+      "longitude": "35.15716000",
+      "locales": [
+         {
+            "AR": "بسمة طبعون"
+         }
+      ]
    },
    {
       "name": "Beit Jann",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.96464000",
-      "longitude": "35.38152000"
+      "longitude": "35.38152000",
+      "locales": [
+         {
+            "AR": "بيت جن"
+         }
+      ]
    },
    {
       "name": "Bet She’an",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.49728000",
-      "longitude": "35.49632000"
+      "longitude": "35.49632000",
+      "locales": [
+         {
+            "AR": "بيت شيعان"
+         }
+      ]
    },
    {
       "name": "Buqei‘a",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.97747000",
-      "longitude": "35.33345000"
+      "longitude": "35.33345000",
+      "locales": [
+         {
+            "AR": "البقيعة"
+         }
+      ]
    },
    {
       "name": "Bu‘eina",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.80636000",
-      "longitude": "35.36486000"
+      "longitude": "35.36486000",
+      "locales": [
+         {
+            "AR": "بوينا"
+         }
+      ]
    },
    {
       "name": "Bīr el Maksūr",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.77732000",
-      "longitude": "35.22069000"
+      "longitude": "35.22069000",
+      "locales": [
+         {
+            "AR": "بير المكسور"
+         }
+      ]
    },
    {
       "name": "Dabbūrīya",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.69256000",
-      "longitude": "35.37123000"
+      "longitude": "35.37123000",
+      "locales": [
+         {
+            "AR": "دبورية"
+         }
+      ]
    },
    {
       "name": "Deir Ḥannā",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.86196000",
-      "longitude": "35.36365000"
+      "longitude": "35.36365000",
+      "locales": [
+         {
+            "AR": "دير حنا"
+         }
+      ]
    },
    {
       "name": "El Mazra‘a",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.98338000",
-      "longitude": "35.09837000"
+      "longitude": "35.09837000",
+      "locales": [
+         {
+            "AR": "المزرعة"
+         }
+      ]
    },
    {
       "name": "Er Reina",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.72339000",
-      "longitude": "35.31622000"
+      "longitude": "35.31622000",
+      "locales": [
+         {
+            "AR": "إر رينا"
+         }
+      ]
    },
    {
       "name": "Esh Sheikh Dannūn",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.99410000",
-      "longitude": "35.14805000"
+      "longitude": "35.14805000",
+      "locales": [
+         {
+            "AR": "العش الشيخ دنون"
+         }
+      ]
    },
    {
       "name": "Iksāl",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.68164000",
-      "longitude": "35.32365000"
+      "longitude": "35.32365000",
+      "locales": [
+         {
+            "AR": "اكسال"
+         }
+      ]
    },
    {
       "name": "Judeida Makr",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.92820000",
-      "longitude": "35.15705000"
+      "longitude": "35.15705000",
+      "locales": [
+         {
+            "AR": "جديدة مكر"
+         }
+      ]
    },
    {
       "name": "Jīsh",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "33.02216000",
-      "longitude": "35.44694000"
+      "longitude": "35.44694000",
+      "locales": [
+         {
+            "AR": "جيش"
+         }
+      ]
    },
    {
       "name": "Kafr Kammā",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.72129000",
-      "longitude": "35.44122000"
+      "longitude": "35.44122000",
+      "locales": [
+         {
+            "AR": "كفر كما"
+         }
+      ]
    },
    {
       "name": "Kafr Kannā",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.74660000",
-      "longitude": "35.34242000"
+      "longitude": "35.34242000",
+      "locales": [
+         {
+            "AR": "كفر كنا"
+         }
+      ]
    },
    {
       "name": "Kafr Mandā",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.81034000",
-      "longitude": "35.26009000"
+      "longitude": "35.26009000",
+      "locales": [
+         {
+            "AR": "كفر مندا"
+         }
+      ]
    },
    {
       "name": "Kafr Miṣr",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.64521000",
-      "longitude": "35.42147000"
+      "longitude": "35.42147000",
+      "locales": [
+         {
+            "AR": "كفر مصر"
+         }
+      ]
    },
    {
       "name": "Karmi’el",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.91708000",
-      "longitude": "35.30501000"
+      "longitude": "35.30501000",
+      "locales": [
+         {
+            "AR": "كرميئيل"
+         }
+      ]
    },
    {
       "name": "Kaukab Abū el Hījā",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.83155000",
-      "longitude": "35.24848000"
+      "longitude": "35.24848000",
+      "locales": [
+         {
+            "AR": "كوكب أبو الهيجاء"
+         }
+      ]
    },
    {
       "name": "Kefar Rosh HaNiqra",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "33.08607000",
-      "longitude": "35.11348000"
+      "longitude": "35.11348000",
+      "locales": [
+         {
+            "AR": "كفار روش هنكرا"
+         }
+      ]
    },
    {
       "name": "Kefar Tavor",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.68655000",
-      "longitude": "35.42118000"
+      "longitude": "35.42118000",
+      "locales": [
+         {
+            "AR": "كفار تافور"
+         }
+      ]
    },
    {
       "name": "Kefar Weradim",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.99385000",
-      "longitude": "35.27793000"
+      "longitude": "35.27793000",
+      "locales": [
+         {
+            "AR": "كفار وراديم"
+         }
+      ]
    },
    {
       "name": "Kfar Yasif",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.95451000",
-      "longitude": "35.16230000"
+      "longitude": "35.16230000",
+      "locales": [
+         {
+            "AR": "كفر ياسيف"
+         }
+      ]
    },
    {
       "name": "Kābūl",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.86856000",
-      "longitude": "35.21171000"
+      "longitude": "35.21171000",
+      "locales": [
+         {
+            "AR": "كابول"
+         }
+      ]
    },
    {
       "name": "Maghār",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.88984000",
-      "longitude": "35.40703000"
+      "longitude": "35.40703000",
+      "locales": [
+         {
+            "AR": "مغار"
+         }
+      ]
    },
    {
       "name": "Metulla",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "33.27918000",
-      "longitude": "35.57950000"
+      "longitude": "35.57950000",
+      "locales": [
+         {
+            "AR": "ميتولا"
+         }
+      ]
    },
    {
       "name": "Migdal Ha‘Emeq",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.67597000",
-      "longitude": "35.23986000"
+      "longitude": "35.23986000",
+      "locales": [
+         {
+            "AR": "مجدال هعيمق"
+         }
+      ]
    },
    {
       "name": "Mi‘ilyā",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "33.02781000",
-      "longitude": "35.25658000"
+      "longitude": "35.25658000",
+      "locales": [
+         {
+            "AR": "معليا"
+         }
+      ]
    },
    {
       "name": "Nahariyya",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "33.00892000",
-      "longitude": "35.09814000"
+      "longitude": "35.09814000",
+      "locales": [
+         {
+            "AR": "نهاريا"
+         }
+      ]
    },
    {
       "name": "Nazareth",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.70056000",
-      "longitude": "35.29722000"
+      "longitude": "35.29722000",
+      "locales": [
+         {
+            "AR": "الناصرة"
+         }
+      ]
    },
    {
       "name": "Naḥf",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.93444000",
-      "longitude": "35.31679000"
+      "longitude": "35.31679000",
+      "locales": [
+         {
+            "AR": "نحف"
+         }
+      ]
    },
    {
       "name": "Nefat ‘Akko",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.95000000",
-      "longitude": "35.23333000"
+      "longitude": "35.23333000",
+      "locales": [
+         {
+            "AR": "نفت عكا"
+         }
+      ]
    },
    {
       "name": "Nein",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.63063000",
-      "longitude": "35.34885000"
+      "longitude": "35.34885000",
+      "locales": [
+         {
+            "AR": "نين"
+         }
+      ]
    },
    {
       "name": "Pasuta",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "33.04895000",
-      "longitude": "35.30893000"
+      "longitude": "35.30893000",
+      "locales": [
+         {
+            "AR": "باسوتا"
+         }
+      ]
    },
    {
       "name": "Qiryat Shemona",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "33.20733000",
-      "longitude": "35.57212000"
+      "longitude": "35.57212000",
+      "locales": [
+         {
+            "AR": "كريات شمونة"
+         }
+      ]
    },
    {
       "name": "Ramat Yishay",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.70444000",
-      "longitude": "35.17070000"
+      "longitude": "35.17070000",
+      "locales": [
+         {
+            "AR": "رمات يشاي"
+         }
+      ]
    },
    {
       "name": "Rosh Pinna",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.96894000",
-      "longitude": "35.54258000"
+      "longitude": "35.54258000",
+      "locales": [
+         {
+            "AR": "روش بينا"
+         }
+      ]
    },
    {
       "name": "Rumat Heib",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.77802000",
-      "longitude": "35.30571000"
+      "longitude": "35.30571000",
+      "locales": [
+         {
+            "AR": "رومات هيب"
+         }
+      ]
    },
    {
       "name": "Safed",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.96465000",
-      "longitude": "35.49600000"
+      "longitude": "35.49600000",
+      "locales": [
+         {
+            "AR": "صفد"
+         }
+      ]
    },
    {
       "name": "Sakhnīn",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.86422000",
-      "longitude": "35.29707000"
+      "longitude": "35.29707000",
+      "locales": [
+         {
+            "AR": "سخنين"
+         }
+      ]
    },
    {
       "name": "Sallama",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.89443000",
-      "longitude": "35.36931000"
+      "longitude": "35.36931000",
+      "locales": [
+         {
+            "AR": "سلامة"
+         }
+      ]
    },
    {
       "name": "Shelomi",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "33.07216000",
-      "longitude": "35.14452000"
+      "longitude": "35.14452000",
+      "locales": [
+         {
+            "AR": "شلومي"
+         }
+      ]
    },
    {
       "name": "Shibli",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.69464000",
-      "longitude": "35.39252000"
+      "longitude": "35.39252000",
+      "locales": [
+         {
+            "AR": "شبلي"
+         }
+      ]
    },
    {
       "name": "Sājūr",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.94266000",
-      "longitude": "35.34136000"
+      "longitude": "35.34136000",
+      "locales": [
+         {
+            "AR": "ساجور"
+         }
+      ]
    },
    {
       "name": "Sūlam",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.60606000",
-      "longitude": "35.33408000"
+      "longitude": "35.33408000",
+      "locales": [
+         {
+            "AR": "سولام"
+         }
+      ]
    },
    {
       "name": "Tamra",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.85301000",
-      "longitude": "35.19870000"
+      "longitude": "35.19870000",
+      "locales": [
+         {
+            "AR": "طمرة"
+         }
+      ]
    },
    {
       "name": "Tiberias",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.79221000",
-      "longitude": "35.53124000"
+      "longitude": "35.53124000",
+      "locales": [
+         {
+            "AR": "طبريا"
+         }
+      ]
    },
    {
       "name": "Timrat",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.70302000",
-      "longitude": "35.22359000"
+      "longitude": "35.22359000",
+      "locales": [
+         {
+            "AR": "تيمرات"
+         }
+      ]
    },
    {
       "name": "Yavne’el",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.70619000",
-      "longitude": "35.50435000"
+      "longitude": "35.50435000",
+      "locales": [
+         {
+            "AR": "يفنيئيل"
+         }
+      ]
    },
    {
       "name": "maalot Tarshīhā",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "33.01667000",
-      "longitude": "35.26667000"
+      "longitude": "35.26667000",
+      "locales": [
+         {
+            "AR": "معالوت ترشيحا"
+         }
+      ]
    },
    {
       "name": "Ḥurfeish",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "33.01711000",
-      "longitude": "35.34835000"
+      "longitude": "35.34835000",
+      "locales": [
+         {
+            "AR": "حرفيش"
+         }
+      ]
    },
    {
       "name": "‘Eilabun",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.83693000",
-      "longitude": "35.40029000"
+      "longitude": "35.40029000",
+      "locales": [
+         {
+            "AR": "عيلبون"
+         }
+      ]
    },
    {
       "name": "‘Uzeir",
       "countryCode": "IL",
       "stateCode": "Z",
       "latitude": "32.79212000",
-      "longitude": "35.32984000"
+      "longitude": "35.32984000",
+      "locales": [
+         {
+            "AR": "عزير"
+         }
+      ]
    }
 ]

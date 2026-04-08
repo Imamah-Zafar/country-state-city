@@ -2,36 +2,71 @@
    {
       "name": "Ban Houakhoua",
       "countryCode": "LA",
-      "stateCode": "BK"
+      "stateCode": "BK",
+      "locales": [
+         {
+            "AR": "بان هواخوا"
+         }
+      ]
    },
    {
       "name": "Ban Houayxay",
       "countryCode": "LA",
-      "stateCode": "BK"
+      "stateCode": "BK",
+      "locales": [
+         {
+            "AR": "بان هواياكساي"
+         }
+      ]
    },
    {
       "name": "Muang Houayxay",
       "countryCode": "LA",
-      "stateCode": "BK"
+      "stateCode": "BK",
+      "locales": [
+         {
+            "AR": "موانج هواياكساي"
+         }
+      ]
    },
    {
       "name": "Muang Meung",
       "countryCode": "LA",
-      "stateCode": "BK"
+      "stateCode": "BK",
+      "locales": [
+         {
+            "AR": "موانج ميونج"
+         }
+      ]
    },
    {
       "name": "Muang Paktha",
       "countryCode": "LA",
-      "stateCode": "BK"
+      "stateCode": "BK",
+      "locales": [
+         {
+            "AR": "موانج باكثا"
+         }
+      ]
    },
    {
       "name": "Muang Pha Oudôm",
       "countryCode": "LA",
-      "stateCode": "BK"
+      "stateCode": "BK",
+      "locales": [
+         {
+            "AR": "موانج فا أودوم"
+         }
+      ]
    },
    {
       "name": "Muang Tônpheung",
       "countryCode": "LA",
-      "stateCode": "BK"
+      "stateCode": "BK",
+      "locales": [
+         {
+            "AR": "موانج تونفيونج"
+         }
+      ]
    }
 ]

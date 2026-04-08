@@ -4,118 +4,203 @@
       "countryCode": "TH",
       "stateCode": "44",
       "latitude": "15.98881000",
-      "longitude": "103.12521000"
+      "longitude": "103.12521000",
+      "locales": [
+         {
+            "AR": "أمفو بورابو"
+         }
+      ]
    },
    {
       "name": "Amphoe Chiang Yuen",
       "countryCode": "TH",
       "stateCode": "44",
       "latitude": "16.40942000",
-      "longitude": "103.07005000"
+      "longitude": "103.07005000",
+      "locales": [
+         {
+            "AR": "أمفوي شيانغ يوين"
+         }
+      ]
    },
    {
       "name": "Amphoe Chuen Chom",
       "countryCode": "TH",
       "stateCode": "44",
       "latitude": "16.54801000",
-      "longitude": "103.14796000"
+      "longitude": "103.14796000",
+      "locales": [
+         {
+            "AR": "أمفوي تشوين تشوم"
+         }
+      ]
    },
    {
       "name": "Amphoe Kae Dam",
       "countryCode": "TH",
       "stateCode": "44",
       "latitude": "16.04961000",
-      "longitude": "103.38953000"
+      "longitude": "103.38953000",
+      "locales": [
+         {
+            "AR": "سد أمفو كاي"
+         }
+      ]
    },
    {
       "name": "Amphoe Kantharawichai",
       "countryCode": "TH",
       "stateCode": "44",
       "latitude": "16.27992000",
-      "longitude": "103.25892000"
+      "longitude": "103.25892000",
+      "locales": [
+         {
+            "AR": "أمفو كانثاراويشاي"
+         }
+      ]
    },
    {
       "name": "Amphoe Kosum Phisai",
       "countryCode": "TH",
       "stateCode": "44",
       "latitude": "16.23882000",
-      "longitude": "102.99081000"
+      "longitude": "102.99081000",
+      "locales": [
+         {
+            "AR": "أمفو كوسوم فيساي"
+         }
+      ]
    },
    {
       "name": "Amphoe Kut Rang",
       "countryCode": "TH",
       "stateCode": "44",
       "latitude": "16.02970000",
-      "longitude": "102.95059000"
+      "longitude": "102.95059000",
+      "locales": [
+         {
+            "AR": "أمفو كوت رانج"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Maha Sarakham",
       "countryCode": "TH",
       "stateCode": "44",
       "latitude": "16.11882000",
-      "longitude": "103.31160000"
+      "longitude": "103.31160000",
+      "locales": [
+         {
+            "AR": "أمفوي موينج مها ساراخام"
+         }
+      ]
    },
    {
       "name": "Amphoe Na Chueak",
       "countryCode": "TH",
       "stateCode": "44",
       "latitude": "15.80180000",
-      "longitude": "103.05725000"
+      "longitude": "103.05725000",
+      "locales": [
+         {
+            "AR": "أمفو نا تشويك"
+         }
+      ]
    },
    {
       "name": "Amphoe Na Dun",
       "countryCode": "TH",
       "stateCode": "44",
       "latitude": "15.71952000",
-      "longitude": "103.23004000"
+      "longitude": "103.23004000",
+      "locales": [
+         {
+            "AR": "أمفو نا دون"
+         }
+      ]
    },
    {
       "name": "Amphoe Phayakkhaphum Phisai",
       "countryCode": "TH",
       "stateCode": "44",
       "latitude": "15.51963000",
-      "longitude": "103.23268000"
+      "longitude": "103.23268000",
+      "locales": [
+         {
+            "AR": "أمفو فاياكهافوم فيساي"
+         }
+      ]
    },
    {
       "name": "Amphoe Wapi Pathum",
       "countryCode": "TH",
       "stateCode": "44",
       "latitude": "15.85953000",
-      "longitude": "103.34091000"
+      "longitude": "103.34091000",
+      "locales": [
+         {
+            "AR": "أمفو وابي باثوم"
+         }
+      ]
    },
    {
       "name": "Amphoe Yang Si Surat",
       "countryCode": "TH",
       "stateCode": "44",
       "latitude": "15.64953000",
-      "longitude": "103.08916000"
+      "longitude": "103.08916000",
+      "locales": [
+         {
+            "AR": "أمفوي يانج سي سورات"
+         }
+      ]
    },
    {
       "name": "Kosum Phisai",
       "countryCode": "TH",
       "stateCode": "44",
       "latitude": "16.24858000",
-      "longitude": "103.06739000"
+      "longitude": "103.06739000",
+      "locales": [
+         {
+            "AR": "كوسوم فيساي"
+         }
+      ]
    },
    {
       "name": "Maha Sarakham",
       "countryCode": "TH",
       "stateCode": "44",
       "latitude": "16.18483000",
-      "longitude": "103.30067000"
+      "longitude": "103.30067000",
+      "locales": [
+         {
+            "AR": "مها سارخام"
+         }
+      ]
    },
    {
       "name": "Phayakkhaphum Phisai",
       "countryCode": "TH",
       "stateCode": "44",
       "latitude": "15.51631000",
-      "longitude": "103.19367000"
+      "longitude": "103.19367000",
+      "locales": [
+         {
+            "AR": "فاياكافوم فيساي"
+         }
+      ]
    },
    {
       "name": "Wapi Pathum",
       "countryCode": "TH",
       "stateCode": "44",
       "latitude": "15.84523000",
-      "longitude": "103.37678000"
+      "longitude": "103.37678000",
+      "locales": [
+         {
+            "AR": "وابي باثوم"
+         }
+      ]
    }
 ]

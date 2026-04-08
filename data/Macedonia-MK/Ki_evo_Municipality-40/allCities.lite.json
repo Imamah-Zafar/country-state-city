@@ -2,36 +2,71 @@
    {
       "name": "Drugovo",
       "countryCode": "MK",
-      "stateCode": "40"
+      "stateCode": "40",
+      "locales": [
+         {
+            "AR": "دروجوفو"
+         }
+      ]
    },
    {
       "name": "Kičevo",
       "countryCode": "MK",
-      "stateCode": "40"
+      "stateCode": "40",
+      "locales": [
+         {
+            "AR": "كيتشيفو"
+         }
+      ]
    },
    {
       "name": "Srbica",
       "countryCode": "MK",
-      "stateCode": "40"
+      "stateCode": "40",
+      "locales": [
+         {
+            "AR": "سربيكا"
+         }
+      ]
    },
    {
       "name": "Strelci",
       "countryCode": "MK",
-      "stateCode": "40"
+      "stateCode": "40",
+      "locales": [
+         {
+            "AR": "ستريلسي"
+         }
+      ]
    },
    {
       "name": "Tuin",
       "countryCode": "MK",
-      "stateCode": "40"
+      "stateCode": "40",
+      "locales": [
+         {
+            "AR": "توين"
+         }
+      ]
    },
    {
       "name": "Vraneštica",
       "countryCode": "MK",
-      "stateCode": "40"
+      "stateCode": "40",
+      "locales": [
+         {
+            "AR": "فرانشتيكا"
+         }
+      ]
    },
    {
       "name": "Zajas",
       "countryCode": "MK",
-      "stateCode": "40"
+      "stateCode": "40",
+      "locales": [
+         {
+            "AR": "زاجاس"
+         }
+      ]
    }
 ]

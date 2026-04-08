@@ -2,241 +2,481 @@
    {
       "name": "Ask",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "بسأل"
+         }
+      ]
    },
    {
       "name": "Asker",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "السائل"
+         }
+      ]
    },
    {
       "name": "Auli",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "أولي"
+         }
+      ]
    },
    {
       "name": "Aurskog-Høland",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "أورسكوج هولاند"
+         }
+      ]
    },
    {
       "name": "Aursmoen",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "أورسمون"
+         }
+      ]
    },
    {
       "name": "Billingstad",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "بيلينجستاد"
+         }
+      ]
    },
    {
       "name": "Bjørkelangen",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "بيوركيلانجن"
+         }
+      ]
    },
    {
       "name": "Blakstad",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "بلاكستاد"
+         }
+      ]
    },
    {
       "name": "Bærum",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "باروم"
+         }
+      ]
    },
    {
       "name": "Drøbak",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "دروباك"
+         }
+      ]
    },
    {
       "name": "Eidsvoll",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "إيدسفول"
+         }
+      ]
    },
    {
       "name": "Enebakk",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "إنباك"
+         }
+      ]
    },
    {
       "name": "Fagerstrand",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "فاجرستراند"
+         }
+      ]
    },
    {
       "name": "Fet",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "قدم"
+         }
+      ]
    },
    {
       "name": "Fetsund",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "فيتسوند"
+         }
+      ]
    },
    {
       "name": "Fjellfoten",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "فجيلفوتين"
+         }
+      ]
    },
    {
       "name": "Flateby",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "فلاتيبي"
+         }
+      ]
    },
    {
       "name": "Frogn",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "فروجن"
+         }
+      ]
    },
    {
       "name": "Frogner",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "فروجنر"
+         }
+      ]
    },
    {
       "name": "Gjerdrum",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "جيردروم"
+         }
+      ]
    },
    {
       "name": "Hurdal",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "هيردال"
+         }
+      ]
    },
    {
       "name": "Jessheim",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "جيسهايم"
+         }
+      ]
    },
    {
       "name": "Kløfta",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "كلوفتا"
+         }
+      ]
    },
    {
       "name": "Leirsund",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "ليرسوند"
+         }
+      ]
    },
    {
       "name": "Lillestrøm",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "ليلستروم"
+         }
+      ]
    },
    {
       "name": "Lysaker",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "ليساكر"
+         }
+      ]
    },
    {
       "name": "Lørenskog",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "لورينسكوج"
+         }
+      ]
    },
    {
       "name": "Maura",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "مورا"
+         }
+      ]
    },
    {
       "name": "Nannestad",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "نانستاد"
+         }
+      ]
    },
    {
       "name": "Nes",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "متنوع"
+         }
+      ]
    },
    {
       "name": "Neskollen",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "نيسكولين"
+         }
+      ]
    },
    {
       "name": "Nesodden",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "نيسودن"
+         }
+      ]
    },
    {
       "name": "Nesoddtangen",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "نيسودتانجين"
+         }
+      ]
    },
    {
       "name": "Nittedal",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "نيتيدال"
+         }
+      ]
    },
    {
       "name": "Oppegård",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "أوبيغارد"
+         }
+      ]
    },
    {
       "name": "Rotnes",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "روتنس"
+         }
+      ]
    },
    {
       "name": "Råholt",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "راهولت"
+         }
+      ]
    },
    {
       "name": "Rælingen",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "رالينجن"
+         }
+      ]
    },
    {
       "name": "Skedsmo",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "سكيدسمو"
+         }
+      ]
    },
    {
       "name": "Ski",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "تزلج"
+         }
+      ]
    },
    {
       "name": "Skui",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "سكوي"
+         }
+      ]
    },
    {
       "name": "Sørum",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "سوروم"
+         }
+      ]
    },
    {
       "name": "Sørumsand",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "سورومساند"
+         }
+      ]
    },
    {
       "name": "Ullensaker",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "أولنساكر"
+         }
+      ]
    },
    {
       "name": "Vestby",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "فيستبي"
+         }
+      ]
    },
    {
       "name": "Åneby",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "أنيبي"
+         }
+      ]
    },
    {
       "name": "Årnes",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "أرنيس"
+         }
+      ]
    },
    {
       "name": "Ås",
       "countryCode": "NO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "مثل"
+         }
+      ]
    }
 ]

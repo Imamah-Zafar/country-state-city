@@ -2,6 +2,11 @@
    {
       "name": "Ulaangom",
       "countryCode": "MN",
-      "stateCode": "046"
+      "stateCode": "046",
+      "locales": [
+         {
+            "AR": "أولانجوم"
+         }
+      ]
    }
 ]

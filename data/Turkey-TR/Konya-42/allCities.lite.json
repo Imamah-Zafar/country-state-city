@@ -2,191 +2,381 @@
    {
       "name": "Ahırlı İlçesi",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "أهللي إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Akören İlçesi",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "أكورين إلسيسي"
+         }
+      ]
    },
    {
       "name": "Akşehir",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "أكشهير"
+         }
+      ]
    },
    {
       "name": "Altınekin",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "ألتينكين"
+         }
+      ]
    },
    {
       "name": "Beyşehir",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "بيشهير"
+         }
+      ]
    },
    {
       "name": "Bozkır",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "بوزكير"
+         }
+      ]
    },
    {
       "name": "Cihanbeyli",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "جيهانبيلي"
+         }
+      ]
    },
    {
       "name": "Cihanbeyli District",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "منطقة جيهانبيلي"
+         }
+      ]
    },
    {
       "name": "Derbent",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "ديربنت"
+         }
+      ]
    },
    {
       "name": "Derebucak",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "ديريبوكاك"
+         }
+      ]
    },
    {
       "name": "Doğanhisar",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "دوغانحصار"
+         }
+      ]
    },
    {
       "name": "Emirgazi",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "أميرغازي"
+         }
+      ]
    },
    {
       "name": "Ereğli",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "إيريلي"
+         }
+      ]
    },
    {
       "name": "Güneysınır İlçesi",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "Güneysınır ılçesi"
+         }
+      ]
    },
    {
       "name": "Hadim",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "هديم"
+         }
+      ]
    },
    {
       "name": "Halkapınar",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "هالكابينار"
+         }
+      ]
    },
    {
       "name": "Hüyük",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "هويوك"
+         }
+      ]
    },
    {
       "name": "Ilgın",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "إيلجين"
+         }
+      ]
    },
    {
       "name": "Kadınhanı",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "كادينهاني"
+         }
+      ]
    },
    {
       "name": "Karapınar",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "كارابينار"
+         }
+      ]
    },
    {
       "name": "Karatay",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "كاراتاي"
+         }
+      ]
    },
    {
       "name": "Konya",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "قونية"
+         }
+      ]
    },
    {
       "name": "Kulu",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "كولو"
+         }
+      ]
    },
    {
       "name": "Kuyulusebil",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "كويولوسيبيل"
+         }
+      ]
    },
    {
       "name": "Meram İlçesi",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "ميرام إلسيسي"
+         }
+      ]
    },
    {
       "name": "Ovakavağı",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "Ovakavağı"
+         }
+      ]
    },
    {
       "name": "Sarayönü",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "سارايونو"
+         }
+      ]
    },
    {
       "name": "Selcuklu",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "سيلجوكلو"
+         }
+      ]
    },
    {
       "name": "Seydişehir",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "سيدي شهير"
+         }
+      ]
    },
    {
       "name": "Taşkent",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "طشقند"
+         }
+      ]
    },
    {
       "name": "Tuzlukçu",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "توزلكجو"
+         }
+      ]
    },
    {
       "name": "Yalıhüyük",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "ياليهويوك"
+         }
+      ]
    },
    {
       "name": "Yarma",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "يارما"
+         }
+      ]
    },
    {
       "name": "Yeniceoba",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "ينيسيوبا"
+         }
+      ]
    },
    {
       "name": "Yunak",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "يوناك"
+         }
+      ]
    },
    {
       "name": "Çatalhöyük",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "كاتالهويوك"
+         }
+      ]
    },
    {
       "name": "Çeltik İlçesi",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "سيلتيك إلسيسي"
+         }
+      ]
    },
    {
       "name": "Çumra",
       "countryCode": "TR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "تشومرا"
+         }
+      ]
    }
 ]

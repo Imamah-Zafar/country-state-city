@@ -2,51 +2,101 @@
    {
       "name": "Northern Bahr el Ghazal",
       "isoCode": "BN",
-      "countryCode": "SS"
+      "countryCode": "SS",
+      "locales": [
+         {
+            "AR": "شمال بحر الغزال"
+         }
+      ]
    },
    {
       "name": "Western Bahr el Ghazal",
       "isoCode": "BW",
-      "countryCode": "SS"
+      "countryCode": "SS",
+      "locales": [
+         {
+            "AR": "غرب بحر الغزال"
+         }
+      ]
    },
    {
       "name": "Central Equatoria",
       "isoCode": "EC",
-      "countryCode": "SS"
+      "countryCode": "SS",
+      "locales": [
+         {
+            "AR": "الاستوائية الوسطى"
+         }
+      ]
    },
    {
       "name": "Eastern Equatoria",
       "isoCode": "EE",
-      "countryCode": "SS"
+      "countryCode": "SS",
+      "locales": [
+         {
+            "AR": "شرق الاستوائية"
+         }
+      ]
    },
    {
       "name": "Western Equatoria",
       "isoCode": "EW",
-      "countryCode": "SS"
+      "countryCode": "SS",
+      "locales": [
+         {
+            "AR": "ولاية غرب الاستوائية"
+         }
+      ]
    },
    {
       "name": "Jonglei State",
       "isoCode": "JG",
-      "countryCode": "SS"
+      "countryCode": "SS",
+      "locales": [
+         {
+            "AR": "ولاية جونقلي"
+         }
+      ]
    },
    {
       "name": "Lakes",
       "isoCode": "LK",
-      "countryCode": "SS"
+      "countryCode": "SS",
+      "locales": [
+         {
+            "AR": "البحيرات"
+         }
+      ]
    },
    {
       "name": "Upper Nile",
       "isoCode": "NU",
-      "countryCode": "SS"
+      "countryCode": "SS",
+      "locales": [
+         {
+            "AR": "أعالي النيل"
+         }
+      ]
    },
    {
       "name": "Unity",
       "isoCode": "UY",
-      "countryCode": "SS"
+      "countryCode": "SS",
+      "locales": [
+         {
+            "AR": "الوحدة"
+         }
+      ]
    },
    {
       "name": "Warrap",
       "isoCode": "WR",
-      "countryCode": "SS"
+      "countryCode": "SS",
+      "locales": [
+         {
+            "AR": "واراب"
+         }
+      ]
    }
 ]

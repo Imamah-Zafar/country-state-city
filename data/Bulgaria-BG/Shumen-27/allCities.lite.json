@@ -2,6 +2,11 @@
    {
       "name": "Shumen",
       "countryCode": "BG",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "شومن"
+         }
+      ]
    }
 ]

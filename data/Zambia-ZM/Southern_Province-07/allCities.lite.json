@@ -2,61 +2,121 @@
    {
       "name": "Choma",
       "countryCode": "ZM",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "تشوما"
+         }
+      ]
    },
    {
       "name": "Gwembe",
       "countryCode": "ZM",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "جويمبي"
+         }
+      ]
    },
    {
       "name": "Itezhi-Tezhi District",
       "countryCode": "ZM",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "منطقة إيتزهي-تزهي"
+         }
+      ]
    },
    {
       "name": "Livingstone",
       "countryCode": "ZM",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "ليفينغستون"
+         }
+      ]
    },
    {
       "name": "Maamba",
       "countryCode": "ZM",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "مامبا"
+         }
+      ]
    },
    {
       "name": "Mazabuka",
       "countryCode": "ZM",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "مازابوكا"
+         }
+      ]
    },
    {
       "name": "Monze",
       "countryCode": "ZM",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "مونزي"
+         }
+      ]
    },
    {
       "name": "Nakambala",
       "countryCode": "ZM",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "ناكامبالا"
+         }
+      ]
    },
    {
       "name": "Namwala",
       "countryCode": "ZM",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "ناموالا"
+         }
+      ]
    },
    {
       "name": "Siavonga",
       "countryCode": "ZM",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "سيافونجا"
+         }
+      ]
    },
    {
       "name": "Siavonga District",
       "countryCode": "ZM",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "منطقة سيافونجا"
+         }
+      ]
    },
    {
       "name": "Sinazongwe",
       "countryCode": "ZM",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "سينازونغوي"
+         }
+      ]
    }
 ]

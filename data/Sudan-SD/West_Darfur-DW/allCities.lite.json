@@ -2,6 +2,11 @@
    {
       "name": "Geneina",
       "countryCode": "SD",
-      "stateCode": "DW"
+      "stateCode": "DW",
+      "locales": [
+         {
+            "AR": "جنينة"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Maliana",
       "countryCode": "TL",
-      "stateCode": "BO"
+      "stateCode": "BO",
+      "locales": [
+         {
+            "AR": "مليانا"
+         }
+      ]
    }
 ]

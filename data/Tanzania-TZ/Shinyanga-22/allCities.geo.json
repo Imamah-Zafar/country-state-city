@@ -4,62 +4,107 @@
       "countryCode": "TZ",
       "stateCode": "22",
       "latitude": "-3.90000000",
-      "longitude": "32.93333000"
+      "longitude": "32.93333000",
+      "locales": [
+         {
+            "AR": "إيساكا"
+         }
+      ]
    },
    {
       "name": "Kahama",
       "countryCode": "TZ",
       "stateCode": "22",
       "latitude": "-3.83333000",
-      "longitude": "32.60000000"
+      "longitude": "32.60000000",
+      "locales": [
+         {
+            "AR": "كاهاما"
+         }
+      ]
    },
    {
       "name": "Kishapu",
       "countryCode": "TZ",
       "stateCode": "22",
       "latitude": "-3.61667000",
-      "longitude": "33.86667000"
+      "longitude": "33.86667000",
+      "locales": [
+         {
+            "AR": "كيشابو"
+         }
+      ]
    },
    {
       "name": "Mhango",
       "countryCode": "TZ",
       "stateCode": "22",
       "latitude": "-3.28333000",
-      "longitude": "32.85000000"
+      "longitude": "32.85000000",
+      "locales": [
+         {
+            "AR": "مانجو"
+         }
+      ]
    },
    {
       "name": "Mwadui",
       "countryCode": "TZ",
       "stateCode": "22",
       "latitude": "-3.55000000",
-      "longitude": "33.60000000"
+      "longitude": "33.60000000",
+      "locales": [
+         {
+            "AR": "موادوي"
+         }
+      ]
    },
    {
       "name": "Old Shinyanga",
       "countryCode": "TZ",
       "stateCode": "22",
       "latitude": "-3.55000000",
-      "longitude": "33.40000000"
+      "longitude": "33.40000000",
+      "locales": [
+         {
+            "AR": "شينيانجا القديمة"
+         }
+      ]
    },
    {
       "name": "Shinyanga",
       "countryCode": "TZ",
       "stateCode": "22",
       "latitude": "-3.66393000",
-      "longitude": "33.42118000"
+      "longitude": "33.42118000",
+      "locales": [
+         {
+            "AR": "شينيانغا"
+         }
+      ]
    },
    {
       "name": "Songwa",
       "countryCode": "TZ",
       "stateCode": "22",
       "latitude": "-3.51667000",
-      "longitude": "33.51667000"
+      "longitude": "33.51667000",
+      "locales": [
+         {
+            "AR": "سونجوا"
+         }
+      ]
    },
    {
       "name": "Tinde",
       "countryCode": "TZ",
       "stateCode": "22",
       "latitude": "-3.88333000",
-      "longitude": "33.20000000"
+      "longitude": "33.20000000",
+      "locales": [
+         {
+            "AR": "تيندي"
+         }
+      ]
    }
 ]

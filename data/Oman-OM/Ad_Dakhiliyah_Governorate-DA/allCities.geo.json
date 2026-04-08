@@ -4,41 +4,71 @@
       "countryCode": "OM",
       "stateCode": "DA",
       "latitude": "22.37934000",
-      "longitude": "57.52718000"
+      "longitude": "57.52718000",
+      "locales": [
+         {
+            "AR": "آدم"
+         }
+      ]
    },
    {
       "name": "Bahlā’",
       "countryCode": "OM",
       "stateCode": "DA",
       "latitude": "22.97886000",
-      "longitude": "57.30470000"
+      "longitude": "57.30470000",
+      "locales": [
+         {
+            "AR": "بهلاء"
+         }
+      ]
    },
    {
       "name": "Bidbid",
       "countryCode": "OM",
       "stateCode": "DA",
       "latitude": "23.40787000",
-      "longitude": "58.12830000"
+      "longitude": "58.12830000",
+      "locales": [
+         {
+            "AR": "بدبد"
+         }
+      ]
    },
    {
       "name": "Izkī",
       "countryCode": "OM",
       "stateCode": "DA",
       "latitude": "22.93333000",
-      "longitude": "57.76667000"
+      "longitude": "57.76667000",
+      "locales": [
+         {
+            "AR": "إزكي"
+         }
+      ]
    },
    {
       "name": "Nizwá",
       "countryCode": "OM",
       "stateCode": "DA",
       "latitude": "22.93333000",
-      "longitude": "57.53333000"
+      "longitude": "57.53333000",
+      "locales": [
+         {
+            "AR": "نزوى"
+         }
+      ]
    },
    {
       "name": "Sufālat Samā’il",
       "countryCode": "OM",
       "stateCode": "DA",
       "latitude": "23.31667000",
-      "longitude": "58.01667000"
+      "longitude": "58.01667000",
+      "locales": [
+         {
+            "AR": "سفالات سمائل"
+         }
+      ]
    }
 ]

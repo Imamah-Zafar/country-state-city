@@ -2,21 +2,41 @@
    {
       "name": "Boysun",
       "countryCode": "UZ",
-      "stateCode": "SU"
+      "stateCode": "SU",
+      "locales": [
+         {
+            "AR": "بويسون"
+         }
+      ]
    },
    {
       "name": "Denov",
       "countryCode": "UZ",
-      "stateCode": "SU"
+      "stateCode": "SU",
+      "locales": [
+         {
+            "AR": "دينوف"
+         }
+      ]
    },
    {
       "name": "Sho‘rchi",
       "countryCode": "UZ",
-      "stateCode": "SU"
+      "stateCode": "SU",
+      "locales": [
+         {
+            "AR": "شورشي"
+         }
+      ]
    },
    {
       "name": "Tirmiz",
       "countryCode": "UZ",
-      "stateCode": "SU"
+      "stateCode": "SU",
+      "locales": [
+         {
+            "AR": "ترمذ"
+         }
+      ]
    }
 ]

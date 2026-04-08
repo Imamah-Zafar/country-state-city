@@ -2,351 +2,701 @@
    {
       "name": "Armstrong",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "ارمسترونج"
+         }
+      ]
    },
    {
       "name": "Arroyo Seco",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "أرويو سيكو"
+         }
+      ]
    },
    {
       "name": "Arrufó",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "أروفو"
+         }
+      ]
    },
    {
       "name": "Avellaneda",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "أفيلانيدا"
+         }
+      ]
    },
    {
       "name": "Bella Italia",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "بيلا إيطاليا"
+         }
+      ]
    },
    {
       "name": "Calchaquí",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "كالتشاكي"
+         }
+      ]
    },
    {
       "name": "Capitán Bermúdez",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "كابيتان بيرموديز"
+         }
+      ]
    },
    {
       "name": "Carcarañá",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "كاركارانيا"
+         }
+      ]
    },
    {
       "name": "Casilda",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "كاسيلدا"
+         }
+      ]
    },
    {
       "name": "Cañada de Gómez",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "كندا دي غوميز"
+         }
+      ]
    },
    {
       "name": "Ceres",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "سيريس"
+         }
+      ]
    },
    {
       "name": "Chañar Ladeado",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "شانيار لادادو"
+         }
+      ]
    },
    {
       "name": "Coronda",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "كورونادا"
+         }
+      ]
    },
    {
       "name": "Departamento de Belgrano",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "قسم بيلجرانو"
+         }
+      ]
    },
    {
       "name": "Departamento de Caseros",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "قسم دي كاسيروس"
+         }
+      ]
    },
    {
       "name": "Departamento de Castellanos",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "قسم كاستيلانوس"
+         }
+      ]
    },
    {
       "name": "Departamento de Constitución",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "إدارة الدستور"
+         }
+      ]
    },
    {
       "name": "Departamento de La Capital",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "قسم العاصمة"
+         }
+      ]
    },
    {
       "name": "Departamento de Nueve de Julio",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "Departamento de Nueve de Julio"
+         }
+      ]
    },
    {
       "name": "Departamento de San Cristóbal",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "قسم سان كريستوبال"
+         }
+      ]
    },
    {
       "name": "Departamento de San Javier",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "قسم دي سان خافيير"
+         }
+      ]
    },
    {
       "name": "Departamento de San Justo",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "قسم دي سان جوستو"
+         }
+      ]
    },
    {
       "name": "Departamento de San Lorenzo",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "قسم سان لورينزو"
+         }
+      ]
    },
    {
       "name": "Departamento de San Martín",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "ديبارتامنتو دي سان مارتن"
+         }
+      ]
    },
    {
       "name": "Departamento de Vera",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "قسم دي فيرا"
+         }
+      ]
    },
    {
       "name": "El Trébol",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "تريبول"
+         }
+      ]
    },
    {
       "name": "Esperanza",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "اسبيرانزا"
+         }
+      ]
    },
    {
       "name": "Firmat",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "فيرمات"
+         }
+      ]
    },
    {
       "name": "Fray Luis A. Beltrán",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "فراي لويس أ. بلتران"
+         }
+      ]
    },
    {
       "name": "Funes",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "فونيس"
+         }
+      ]
    },
    {
       "name": "Gato Colorado",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "جاتو كولورادو"
+         }
+      ]
    },
    {
       "name": "Gobernador Gálvez",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "جوبيرنادور جالفيز"
+         }
+      ]
    },
    {
       "name": "Granadero Baigorria",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "جراناديرو بايجوريا"
+         }
+      ]
    },
    {
       "name": "Gálvez",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "جالفيز"
+         }
+      ]
    },
    {
       "name": "Helvecia",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "هيلفيسيا"
+         }
+      ]
    },
    {
       "name": "Hersilia",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "هرسيليا"
+         }
+      ]
    },
    {
       "name": "Iriondo Department",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "قسم إيريوندو"
+         }
+      ]
    },
    {
       "name": "Laguna Paiva",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "لاجونا بايفا"
+         }
+      ]
    },
    {
       "name": "Las Parejas",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "لاس باريخاس"
+         }
+      ]
    },
    {
       "name": "Las Rosas",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "لاس روساس"
+         }
+      ]
    },
    {
       "name": "Las Toscas",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "لاس توسكاس"
+         }
+      ]
    },
    {
       "name": "Los Laureles",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "لوس لوريليس"
+         }
+      ]
    },
    {
       "name": "Malabrigo",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "مالابريجو"
+         }
+      ]
    },
    {
       "name": "Melincué",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "ميلينكو"
+         }
+      ]
    },
    {
       "name": "Pérez",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "بيريز"
+         }
+      ]
    },
    {
       "name": "Rafaela",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "رافائيلا"
+         }
+      ]
    },
    {
       "name": "Reconquista",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "الاسترداد"
+         }
+      ]
    },
    {
       "name": "Recreo",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "ريكريو"
+         }
+      ]
    },
    {
       "name": "Roldán",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "رولدان"
+         }
+      ]
    },
    {
       "name": "Rosario",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "روزاريو"
+         }
+      ]
    },
    {
       "name": "Rufino",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "روفينو"
+         }
+      ]
    },
    {
       "name": "San Carlos Centro",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "سان كارلوس سنترو"
+         }
+      ]
    },
    {
       "name": "San Cristóbal",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "سان كريستوبال"
+         }
+      ]
    },
    {
       "name": "San Javier",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "سان خافيير"
+         }
+      ]
    },
    {
       "name": "San Jorge",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "سان خورخي"
+         }
+      ]
    },
    {
       "name": "San Justo",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "سان جوستو"
+         }
+      ]
    },
    {
       "name": "Santa Fe",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "سانتا في"
+         }
+      ]
    },
    {
       "name": "Santo Tomé",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "سانتو تومي"
+         }
+      ]
    },
    {
       "name": "Sastre",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "ساستر"
+         }
+      ]
    },
    {
       "name": "Sunchales",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "سنشالز"
+         }
+      ]
    },
    {
       "name": "Tacuarendí",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "تاكوارندي"
+         }
+      ]
    },
    {
       "name": "Tostado",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "توستادو"
+         }
+      ]
    },
    {
       "name": "Totoras",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "توتوراس"
+         }
+      ]
    },
    {
       "name": "Venado Tuerto",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "فينادو تورتو"
+         }
+      ]
    },
    {
       "name": "Vera",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "فيرا"
+         }
+      ]
    },
    {
       "name": "Villa Cañás",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "فيلا كانياس"
+         }
+      ]
    },
    {
       "name": "Villa Constitución",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "فيلا كونستيتسيون"
+         }
+      ]
    },
    {
       "name": "Villa Mugueta",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "فيلا موغيتا"
+         }
+      ]
    },
    {
       "name": "Villa Ocampo",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "فيلا أوكامبو"
+         }
+      ]
    },
    {
       "name": "Villa Trinidad",
       "countryCode": "AR",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "فيلا ترينيداد"
+         }
+      ]
    }
 ]

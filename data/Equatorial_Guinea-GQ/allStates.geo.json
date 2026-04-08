@@ -4,62 +4,107 @@
       "isoCode": "AN",
       "countryCode": "GQ",
       "latitude": "-1.42687820",
-      "longitude": "5.63528010"
+      "longitude": "5.63528010",
+      "locales": [
+         {
+            "AR": "مقاطعة أنوبون"
+         }
+      ]
    },
    {
       "name": "Bioko Norte Province",
       "isoCode": "BN",
       "countryCode": "GQ",
       "latitude": "3.65950720",
-      "longitude": "8.79218360"
+      "longitude": "8.79218360",
+      "locales": [
+         {
+            "AR": "مقاطعة بيوكو نورتي"
+         }
+      ]
    },
    {
       "name": "Bioko Sur Province",
       "isoCode": "BS",
       "countryCode": "GQ",
       "latitude": "3.42097850",
-      "longitude": "8.61606740"
+      "longitude": "8.61606740",
+      "locales": [
+         {
+            "AR": "مقاطعة بيوكو سور"
+         }
+      ]
    },
    {
       "name": "Río Muni",
       "isoCode": "C",
       "countryCode": "GQ",
       "latitude": "1.46106060",
-      "longitude": "9.67868940"
+      "longitude": "9.67868940",
+      "locales": [
+         {
+            "AR": "ريو موني"
+         }
+      ]
    },
    {
       "name": "Centro Sur Province",
       "isoCode": "CS",
       "countryCode": "GQ",
       "latitude": "1.34360840",
-      "longitude": "10.43965600"
+      "longitude": "10.43965600",
+      "locales": [
+         {
+            "AR": "مقاطعة سنترو سور"
+         }
+      ]
    },
    {
       "name": "Insular Region",
       "isoCode": "I",
       "countryCode": "GQ",
       "latitude": "37.09024000",
-      "longitude": "-95.71289100"
+      "longitude": "-95.71289100",
+      "locales": [
+         {
+            "AR": "المنطقة الجزرية"
+         }
+      ]
    },
    {
       "name": "Kié-Ntem Province",
       "isoCode": "KN",
       "countryCode": "GQ",
       "latitude": "2.02809300",
-      "longitude": "11.07117580"
+      "longitude": "11.07117580",
+      "locales": [
+         {
+            "AR": "مقاطعة كيي-نتيم"
+         }
+      ]
    },
    {
       "name": "Litoral Province",
       "isoCode": "LI",
       "countryCode": "GQ",
       "latitude": "1.57502440",
-      "longitude": "9.81249350"
+      "longitude": "9.81249350",
+      "locales": [
+         {
+            "AR": "المحافظة الساحلية"
+         }
+      ]
    },
    {
       "name": "Wele-Nzas Province",
       "isoCode": "WN",
       "countryCode": "GQ",
       "latitude": "1.41661620",
-      "longitude": "11.07117580"
+      "longitude": "11.07117580",
+      "locales": [
+         {
+            "AR": "مقاطعة فيلي نزاس"
+         }
+      ]
    }
 ]

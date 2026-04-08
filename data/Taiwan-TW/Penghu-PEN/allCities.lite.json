@@ -2,11 +2,21 @@
    {
       "name": "Magong",
       "countryCode": "TW",
-      "stateCode": "PEN"
+      "stateCode": "PEN",
+      "locales": [
+         {
+            "AR": "ماجونج"
+         }
+      ]
    },
    {
       "name": "Penghu County",
       "countryCode": "TW",
-      "stateCode": "PEN"
+      "stateCode": "PEN",
+      "locales": [
+         {
+            "AR": "مقاطعة بينغو"
+         }
+      ]
    }
 ]

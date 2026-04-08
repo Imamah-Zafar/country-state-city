@@ -2,31 +2,61 @@
    {
       "name": "Al Khānkah",
       "countryCode": "EG",
-      "stateCode": "KB"
+      "stateCode": "KB",
+      "locales": [
+         {
+            "AR": "الخانكة"
+         }
+      ]
    },
    {
       "name": "Al Qanāţir al Khayrīyah",
       "countryCode": "EG",
-      "stateCode": "KB"
+      "stateCode": "KB",
+      "locales": [
+         {
+            "AR": "القناطر الخيرية"
+         }
+      ]
    },
    {
       "name": "Banhā",
       "countryCode": "EG",
-      "stateCode": "KB"
+      "stateCode": "KB",
+      "locales": [
+         {
+            "AR": "بنها"
+         }
+      ]
    },
    {
       "name": "Qalyūb",
       "countryCode": "EG",
-      "stateCode": "KB"
+      "stateCode": "KB",
+      "locales": [
+         {
+            "AR": "قليوب"
+         }
+      ]
    },
    {
       "name": "Shibīn al Qanāṭir",
       "countryCode": "EG",
-      "stateCode": "KB"
+      "stateCode": "KB",
+      "locales": [
+         {
+            "AR": "شبين القناطر"
+         }
+      ]
    },
    {
       "name": "Toukh",
       "countryCode": "EG",
-      "stateCode": "KB"
+      "stateCode": "KB",
+      "locales": [
+         {
+            "AR": "طوخ"
+         }
+      ]
    }
 ]

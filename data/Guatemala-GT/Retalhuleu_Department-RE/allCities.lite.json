@@ -2,51 +2,101 @@
    {
       "name": "Champerico",
       "countryCode": "GT",
-      "stateCode": "RE"
+      "stateCode": "RE",
+      "locales": [
+         {
+            "AR": "تشامبريكو"
+         }
+      ]
    },
    {
       "name": "El Asintal",
       "countryCode": "GT",
-      "stateCode": "RE"
+      "stateCode": "RE",
+      "locales": [
+         {
+            "AR": "الاسنتال"
+         }
+      ]
    },
    {
       "name": "Municipio de San Felipe",
       "countryCode": "GT",
-      "stateCode": "RE"
+      "stateCode": "RE",
+      "locales": [
+         {
+            "AR": "بلدية سان فيليبي"
+         }
+      ]
    },
    {
       "name": "Nuevo San Carlos",
       "countryCode": "GT",
-      "stateCode": "RE"
+      "stateCode": "RE",
+      "locales": [
+         {
+            "AR": "نويفو سان كارلوس"
+         }
+      ]
    },
    {
       "name": "Retalhuleu",
       "countryCode": "GT",
-      "stateCode": "RE"
+      "stateCode": "RE",
+      "locales": [
+         {
+            "AR": "ريتالهوليو"
+         }
+      ]
    },
    {
       "name": "San Andrés Villa Seca",
       "countryCode": "GT",
-      "stateCode": "RE"
+      "stateCode": "RE",
+      "locales": [
+         {
+            "AR": "سان أندريس فيلا سيكا"
+         }
+      ]
    },
    {
       "name": "San Felipe",
       "countryCode": "GT",
-      "stateCode": "RE"
+      "stateCode": "RE",
+      "locales": [
+         {
+            "AR": "سان فيليبي"
+         }
+      ]
    },
    {
       "name": "San Martín Zapotitlán",
       "countryCode": "GT",
-      "stateCode": "RE"
+      "stateCode": "RE",
+      "locales": [
+         {
+            "AR": "سان مارتن زابوتيتلان"
+         }
+      ]
    },
    {
       "name": "San Sebastián",
       "countryCode": "GT",
-      "stateCode": "RE"
+      "stateCode": "RE",
+      "locales": [
+         {
+            "AR": "سان سيباستيان"
+         }
+      ]
    },
    {
       "name": "Santa Cruz Muluá",
       "countryCode": "GT",
-      "stateCode": "RE"
+      "stateCode": "RE",
+      "locales": [
+         {
+            "AR": "سانتا كروز مولوا"
+         }
+      ]
    }
 ]

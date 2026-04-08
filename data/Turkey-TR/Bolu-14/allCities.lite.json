@@ -2,46 +2,91 @@
    {
       "name": "Bolu",
       "countryCode": "TR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "بولو"
+         }
+      ]
    },
    {
       "name": "Dörtdivan",
       "countryCode": "TR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "دورتديفان"
+         }
+      ]
    },
    {
       "name": "Gerede",
       "countryCode": "TR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "جيريدي"
+         }
+      ]
    },
    {
       "name": "Göynük",
       "countryCode": "TR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "جوينوك"
+         }
+      ]
    },
    {
       "name": "Kıbrıscık",
       "countryCode": "TR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "كيبريسيك"
+         }
+      ]
    },
    {
       "name": "Mengen",
       "countryCode": "TR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "مينجن"
+         }
+      ]
    },
    {
       "name": "Mudurnu",
       "countryCode": "TR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "مودورنو"
+         }
+      ]
    },
    {
       "name": "Seben",
       "countryCode": "TR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "سيبين"
+         }
+      ]
    },
    {
       "name": "Yeniçağa",
       "countryCode": "TR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "ينيشاغا"
+         }
+      ]
    }
 ]

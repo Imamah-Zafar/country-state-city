@@ -2,6 +2,11 @@
    {
       "name": "Riebiņi",
       "countryCode": "LV",
-      "stateCode": "078"
+      "stateCode": "078",
+      "locales": [
+         {
+            "AR": "ريبيني"
+         }
+      ]
    }
 ]

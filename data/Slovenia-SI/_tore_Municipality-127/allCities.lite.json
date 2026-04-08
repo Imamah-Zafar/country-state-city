@@ -2,6 +2,11 @@
    {
       "name": "Štore",
       "countryCode": "SI",
-      "stateCode": "127"
+      "stateCode": "127",
+      "locales": [
+         {
+            "AR": "محل"
+         }
+      ]
    }
 ]

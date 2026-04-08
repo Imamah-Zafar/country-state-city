@@ -2,6 +2,11 @@
    {
       "name": "Muramvya",
       "countryCode": "BI",
-      "stateCode": "MU"
+      "stateCode": "MU",
+      "locales": [
+         {
+            "AR": "مورامفيا"
+         }
+      ]
    }
 ]

@@ -2,36 +2,71 @@
    {
       "name": "Gua Musang",
       "countryCode": "MY",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "غوا موسانغ"
+         }
+      ]
    },
    {
       "name": "Kampong Kadok",
       "countryCode": "MY",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "كامبونج كادوك"
+         }
+      ]
    },
    {
       "name": "Kampong Pangkal Kalong",
       "countryCode": "MY",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "كامبونج بانجكال كالونج"
+         }
+      ]
    },
    {
       "name": "Kota Bharu",
       "countryCode": "MY",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "كوتا بهارو"
+         }
+      ]
    },
    {
       "name": "Pasir Mas",
       "countryCode": "MY",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "باسير ماس"
+         }
+      ]
    },
    {
       "name": "Peringat",
       "countryCode": "MY",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "بيرينغات"
+         }
+      ]
    },
    {
       "name": "Tumpat",
       "countryCode": "MY",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "تومبات"
+         }
+      ]
    }
 ]

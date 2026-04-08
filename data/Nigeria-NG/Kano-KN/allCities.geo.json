@@ -4,20 +4,35 @@
       "countryCode": "NG",
       "stateCode": "KN",
       "latitude": "11.53485000",
-      "longitude": "8.15224000"
+      "longitude": "8.15224000",
+      "locales": [
+         {
+            "AR": "دان جورا"
+         }
+      ]
    },
    {
       "name": "Gaya",
       "countryCode": "NG",
       "stateCode": "KN",
       "latitude": "11.86064000",
-      "longitude": "9.00270000"
+      "longitude": "9.00270000",
+      "locales": [
+         {
+            "AR": "جايا"
+         }
+      ]
    },
    {
       "name": "Kano",
       "countryCode": "NG",
       "stateCode": "KN",
       "latitude": "12.00012000",
-      "longitude": "8.51672000"
+      "longitude": "8.51672000",
+      "locales": [
+         {
+            "AR": "كانو"
+         }
+      ]
    }
 ]

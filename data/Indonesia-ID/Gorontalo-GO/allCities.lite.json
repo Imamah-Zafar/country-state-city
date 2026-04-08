@@ -2,36 +2,71 @@
    {
       "name": "Gorontalo",
       "countryCode": "ID",
-      "stateCode": "GO"
+      "stateCode": "GO",
+      "locales": [
+         {
+            "AR": "جورونتالو"
+         }
+      ]
    },
    {
       "name": "Kabupaten Boalemo",
       "countryCode": "ID",
-      "stateCode": "GO"
+      "stateCode": "GO",
+      "locales": [
+         {
+            "AR": "كابوباتين بوالمو"
+         }
+      ]
    },
    {
       "name": "Kabupaten Bone Bolango",
       "countryCode": "ID",
-      "stateCode": "GO"
+      "stateCode": "GO",
+      "locales": [
+         {
+            "AR": "كابوباتين بون بولانجو"
+         }
+      ]
    },
    {
       "name": "Kabupaten Gorontalo",
       "countryCode": "ID",
-      "stateCode": "GO"
+      "stateCode": "GO",
+      "locales": [
+         {
+            "AR": "كابوباتين جورونتالو"
+         }
+      ]
    },
    {
       "name": "Kabupaten Gorontalo Utara",
       "countryCode": "ID",
-      "stateCode": "GO"
+      "stateCode": "GO",
+      "locales": [
+         {
+            "AR": "كابوباتن جورونتالو أوتارا"
+         }
+      ]
    },
    {
       "name": "Kabupaten Pohuwato",
       "countryCode": "ID",
-      "stateCode": "GO"
+      "stateCode": "GO",
+      "locales": [
+         {
+            "AR": "كابوباتين بوهوواتو"
+         }
+      ]
    },
    {
       "name": "Kota Gorontalo",
       "countryCode": "ID",
-      "stateCode": "GO"
+      "stateCode": "GO",
+      "locales": [
+         {
+            "AR": "كوتا جورونتالو"
+         }
+      ]
    }
 ]

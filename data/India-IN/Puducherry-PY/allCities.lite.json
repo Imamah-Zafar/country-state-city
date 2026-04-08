@@ -2,21 +2,41 @@
    {
       "name": "Karaikal",
       "countryCode": "IN",
-      "stateCode": "PY"
+      "stateCode": "PY",
+      "locales": [
+         {
+            "AR": "كاريكال"
+         }
+      ]
    },
    {
       "name": "Mahe",
       "countryCode": "IN",
-      "stateCode": "PY"
+      "stateCode": "PY",
+      "locales": [
+         {
+            "AR": "ماهي"
+         }
+      ]
    },
    {
       "name": "Puducherry",
       "countryCode": "IN",
-      "stateCode": "PY"
+      "stateCode": "PY",
+      "locales": [
+         {
+            "AR": "بودوتشيري"
+         }
+      ]
    },
    {
       "name": "Yanam",
       "countryCode": "IN",
-      "stateCode": "PY"
+      "stateCode": "PY",
+      "locales": [
+         {
+            "AR": "يانام"
+         }
+      ]
    }
 ]

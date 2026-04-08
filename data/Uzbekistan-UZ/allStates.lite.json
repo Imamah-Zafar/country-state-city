@@ -2,71 +2,141 @@
    {
       "name": "Andijan Region",
       "isoCode": "AN",
-      "countryCode": "UZ"
+      "countryCode": "UZ",
+      "locales": [
+         {
+            "AR": "منطقة أنديجان"
+         }
+      ]
    },
    {
       "name": "Bukhara Region",
       "isoCode": "BU",
-      "countryCode": "UZ"
+      "countryCode": "UZ",
+      "locales": [
+         {
+            "AR": "منطقة بخارى"
+         }
+      ]
    },
    {
       "name": "Fergana Region",
       "isoCode": "FA",
-      "countryCode": "UZ"
+      "countryCode": "UZ",
+      "locales": [
+         {
+            "AR": "منطقة فرغانة"
+         }
+      ]
    },
    {
       "name": "Jizzakh Region",
       "isoCode": "JI",
-      "countryCode": "UZ"
+      "countryCode": "UZ",
+      "locales": [
+         {
+            "AR": "منطقة جيزاخ"
+         }
+      ]
    },
    {
       "name": "Namangan Region",
       "isoCode": "NG",
-      "countryCode": "UZ"
+      "countryCode": "UZ",
+      "locales": [
+         {
+            "AR": "منطقة نامانجان"
+         }
+      ]
    },
    {
       "name": "Navoiy Region",
       "isoCode": "NW",
-      "countryCode": "UZ"
+      "countryCode": "UZ",
+      "locales": [
+         {
+            "AR": "منطقة نافوي"
+         }
+      ]
    },
    {
       "name": "Qashqadaryo Region",
       "isoCode": "QA",
-      "countryCode": "UZ"
+      "countryCode": "UZ",
+      "locales": [
+         {
+            "AR": "منطقة قشقداريو"
+         }
+      ]
    },
    {
       "name": "Karakalpakstan",
       "isoCode": "QR",
-      "countryCode": "UZ"
+      "countryCode": "UZ",
+      "locales": [
+         {
+            "AR": "كاراكالباكستان"
+         }
+      ]
    },
    {
       "name": "Samarqand Region",
       "isoCode": "SA",
-      "countryCode": "UZ"
+      "countryCode": "UZ",
+      "locales": [
+         {
+            "AR": "منطقة سمرقند"
+         }
+      ]
    },
    {
       "name": "Sirdaryo Region",
       "isoCode": "SI",
-      "countryCode": "UZ"
+      "countryCode": "UZ",
+      "locales": [
+         {
+            "AR": "منطقة سيرداريو"
+         }
+      ]
    },
    {
       "name": "Surxondaryo Region",
       "isoCode": "SU",
-      "countryCode": "UZ"
+      "countryCode": "UZ",
+      "locales": [
+         {
+            "AR": "منطقة سوركسونداريو"
+         }
+      ]
    },
    {
       "name": "Tashkent",
       "isoCode": "TK",
-      "countryCode": "UZ"
+      "countryCode": "UZ",
+      "locales": [
+         {
+            "AR": "طشقند"
+         }
+      ]
    },
    {
       "name": "Tashkent Region",
       "isoCode": "TO",
-      "countryCode": "UZ"
+      "countryCode": "UZ",
+      "locales": [
+         {
+            "AR": "منطقة طشقند"
+         }
+      ]
    },
    {
       "name": "Xorazm Region",
       "isoCode": "XO",
-      "countryCode": "UZ"
+      "countryCode": "UZ",
+      "locales": [
+         {
+            "AR": "منطقة خورازم"
+         }
+      ]
    }
 ]

@@ -4,692 +4,1187 @@
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.12167000",
-      "longitude": "17.48075000"
+      "longitude": "17.48075000",
+      "locales": [
+         {
+            "AR": "بابيس"
+         }
+      ]
    },
    {
       "name": "Bojkovice",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.03864000",
-      "longitude": "17.81487000"
+      "longitude": "17.81487000",
+      "locales": [
+         {
+            "AR": "بويكوفيتش"
+         }
+      ]
    },
    {
       "name": "Boršice",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.06254000",
-      "longitude": "17.35084000"
+      "longitude": "17.35084000",
+      "locales": [
+         {
+            "AR": "بورسيس"
+         }
+      ]
    },
    {
       "name": "Buchlovice",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.08627000",
-      "longitude": "17.33852000"
+      "longitude": "17.33852000",
+      "locales": [
+         {
+            "AR": "بوشلوفيتسي"
+         }
+      ]
    },
    {
       "name": "Bystřice pod Hostýnem",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.39924000",
-      "longitude": "17.67401000"
+      "longitude": "17.67401000",
+      "locales": [
+         {
+            "AR": "Bystřice pod Hostýnem"
+         }
+      ]
    },
    {
       "name": "Bánov",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "48.98801000",
-      "longitude": "17.71752000"
+      "longitude": "17.71752000",
+      "locales": [
+         {
+            "AR": "بانوف"
+         }
+      ]
    },
    {
       "name": "Bílovice",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.09965000",
-      "longitude": "17.54961000"
+      "longitude": "17.54961000",
+      "locales": [
+         {
+            "AR": "بيلوفيتش"
+         }
+      ]
    },
    {
       "name": "Březnice",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.18643000",
-      "longitude": "17.66277000"
+      "longitude": "17.66277000",
+      "locales": [
+         {
+            "AR": "بريزنيس"
+         }
+      ]
    },
    {
       "name": "Březolupy",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.12138000",
-      "longitude": "17.58034000"
+      "longitude": "17.58034000",
+      "locales": [
+         {
+            "AR": "بريزولوبي"
+         }
+      ]
    },
    {
       "name": "Březová",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "48.92543000",
-      "longitude": "17.73986000"
+      "longitude": "17.73986000",
+      "locales": [
+         {
+            "AR": "بريزوفا"
+         }
+      ]
    },
    {
       "name": "Chropyně",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.35644000",
-      "longitude": "17.36451000"
+      "longitude": "17.36451000",
+      "locales": [
+         {
+            "AR": "كروبيني"
+         }
+      ]
    },
    {
       "name": "Chvalčov",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.38918000",
-      "longitude": "17.71149000"
+      "longitude": "17.71149000",
+      "locales": [
+         {
+            "AR": "تشفالكوف"
+         }
+      ]
    },
    {
       "name": "Dolní Bečva",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.45498000",
-      "longitude": "18.19419000"
+      "longitude": "18.19419000",
+      "locales": [
+         {
+            "AR": "دولني بيتشفا"
+         }
+      ]
    },
    {
       "name": "Dolní Němčí",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "48.96837000",
-      "longitude": "17.58585000"
+      "longitude": "17.58585000",
+      "locales": [
+         {
+            "AR": "دولني نيمتشي"
+         }
+      ]
    },
    {
       "name": "Francova Lhota",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.20174000",
-      "longitude": "18.11175000"
+      "longitude": "18.11175000",
+      "locales": [
+         {
+            "AR": "فرانكوفا لوتا"
+         }
+      ]
    },
    {
       "name": "Fryšták",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.28520000",
-      "longitude": "17.68346000"
+      "longitude": "17.68346000",
+      "locales": [
+         {
+            "AR": "فريستاك"
+         }
+      ]
    },
    {
       "name": "Halenkov",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.31740000",
-      "longitude": "18.14749000"
+      "longitude": "18.14749000",
+      "locales": [
+         {
+            "AR": "هالينكوف"
+         }
+      ]
    },
    {
       "name": "Halenkovice",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.17102000",
-      "longitude": "17.47156000"
+      "longitude": "17.47156000",
+      "locales": [
+         {
+            "AR": "هالينكوفيتش"
+         }
+      ]
    },
    {
       "name": "Hluk",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "48.98805000",
-      "longitude": "17.52744000"
+      "longitude": "17.52744000",
+      "locales": [
+         {
+            "AR": "هلوك"
+         }
+      ]
    },
    {
       "name": "Holešov",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.33331000",
-      "longitude": "17.57832000"
+      "longitude": "17.57832000",
+      "locales": [
+         {
+            "AR": "هولشوف"
+         }
+      ]
    },
    {
       "name": "Horní Bečva",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.43216000",
-      "longitude": "18.28859000"
+      "longitude": "18.28859000",
+      "locales": [
+         {
+            "AR": "هورني بيتشفا"
+         }
+      ]
    },
    {
       "name": "Horní Lideč",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.18121000",
-      "longitude": "18.06099000"
+      "longitude": "18.06099000",
+      "locales": [
+         {
+            "AR": "هورني ليديتش"
+         }
+      ]
    },
    {
       "name": "Hovězí",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.30365000",
-      "longitude": "18.06062000"
+      "longitude": "18.06062000",
+      "locales": [
+         {
+            "AR": "هوفيزي"
+         }
+      ]
    },
    {
       "name": "Hošťálková",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.35467000",
-      "longitude": "17.86944000"
+      "longitude": "17.86944000",
+      "locales": [
+         {
+            "AR": "هوستالكوفا"
+         }
+      ]
    },
    {
       "name": "Hulín",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.31689000",
-      "longitude": "17.46374000"
+      "longitude": "17.46374000",
+      "locales": [
+         {
+            "AR": "هولين"
+         }
+      ]
    },
    {
       "name": "Hvozdná",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.24848000",
-      "longitude": "17.75163000"
+      "longitude": "17.75163000",
+      "locales": [
+         {
+            "AR": "هفوزدنا"
+         }
+      ]
    },
    {
       "name": "Jablůnka",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.38355000",
-      "longitude": "17.95021000"
+      "longitude": "17.95021000",
+      "locales": [
+         {
+            "AR": "يابلونكا"
+         }
+      ]
    },
    {
       "name": "Jalubí",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.11626000",
-      "longitude": "17.42788000"
+      "longitude": "17.42788000",
+      "locales": [
+         {
+            "AR": "جالوبي"
+         }
+      ]
    },
    {
       "name": "Karolinka",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.35128000",
-      "longitude": "18.24006000"
+      "longitude": "18.24006000",
+      "locales": [
+         {
+            "AR": "كارولينكا"
+         }
+      ]
    },
    {
       "name": "Kelč",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.47844000",
-      "longitude": "17.81533000"
+      "longitude": "17.81533000",
+      "locales": [
+         {
+            "AR": "كيلتش"
+         }
+      ]
    },
    {
       "name": "Kněžpole",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.09855000",
-      "longitude": "17.51671000"
+      "longitude": "17.51671000",
+      "locales": [
+         {
+            "AR": "كنبول"
+         }
+      ]
    },
    {
       "name": "Koryčany",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.10639000",
-      "longitude": "17.16433000"
+      "longitude": "17.16433000",
+      "locales": [
+         {
+            "AR": "كوريتشاني"
+         }
+      ]
    },
    {
       "name": "Kroměříž",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.29785000",
-      "longitude": "17.39312000"
+      "longitude": "17.39312000",
+      "locales": [
+         {
+            "AR": "كروميريز"
+         }
+      ]
    },
    {
       "name": "Kunovice",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.04499000",
-      "longitude": "17.47011000"
+      "longitude": "17.47011000",
+      "locales": [
+         {
+            "AR": "كونوفيس"
+         }
+      ]
    },
    {
       "name": "Kvasice",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.24223000",
-      "longitude": "17.46974000"
+      "longitude": "17.46974000",
+      "locales": [
+         {
+            "AR": "كفاسيتش"
+         }
+      ]
    },
    {
       "name": "Lešná",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.52055000",
-      "longitude": "17.93004000"
+      "longitude": "17.93004000",
+      "locales": [
+         {
+            "AR": "ليسنا"
+         }
+      ]
    },
    {
       "name": "Lidečko",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.20303000",
-      "longitude": "18.05130000"
+      "longitude": "18.05130000",
+      "locales": [
+         {
+            "AR": "ليديكو"
+         }
+      ]
    },
    {
       "name": "Liptál",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.29051000",
-      "longitude": "17.92177000"
+      "longitude": "17.92177000",
+      "locales": [
+         {
+            "AR": "ليبتال"
+         }
+      ]
    },
    {
       "name": "Luhačovice",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.09982000",
-      "longitude": "17.75747000"
+      "longitude": "17.75747000",
+      "locales": [
+         {
+            "AR": "لوهاتشوفيتسا"
+         }
+      ]
    },
    {
       "name": "Lukov",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.29027000",
-      "longitude": "17.72959000"
+      "longitude": "17.72959000",
+      "locales": [
+         {
+            "AR": "لوكوف"
+         }
+      ]
    },
    {
       "name": "Mistřice",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.08668000",
-      "longitude": "17.53597000"
+      "longitude": "17.53597000",
+      "locales": [
+         {
+            "AR": "غموض"
+         }
+      ]
    },
    {
       "name": "Napajedla",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.17156000",
-      "longitude": "17.51194000"
+      "longitude": "17.51194000",
+      "locales": [
+         {
+            "AR": "ناباجيدلا"
+         }
+      ]
    },
    {
       "name": "Nedakonice",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.03159000",
-      "longitude": "17.38141000"
+      "longitude": "17.38141000",
+      "locales": [
+         {
+            "AR": "نيداكونيس"
+         }
+      ]
    },
    {
       "name": "Nedašov",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.10778000",
-      "longitude": "18.07036000"
+      "longitude": "18.07036000",
+      "locales": [
+         {
+            "AR": "نيداشوف"
+         }
+      ]
    },
    {
       "name": "Nivnice",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "48.97465000",
-      "longitude": "17.64757000"
+      "longitude": "17.64757000",
+      "locales": [
+         {
+            "AR": "نيفنيس"
+         }
+      ]
    },
    {
       "name": "Nový Hrozenkov",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.33697000",
-      "longitude": "18.19793000"
+      "longitude": "18.19793000",
+      "locales": [
+         {
+            "AR": "نوفي هروزينكوف"
+         }
+      ]
    },
    {
       "name": "Okres Kroměříž",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.33333000",
-      "longitude": "17.50000000"
+      "longitude": "17.50000000",
+      "locales": [
+         {
+            "AR": "أوكريس كروميريز"
+         }
+      ]
    },
    {
       "name": "Okres Uherské Hradiště",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.01667000",
-      "longitude": "17.55000000"
+      "longitude": "17.55000000",
+      "locales": [
+         {
+            "AR": "أوكريس أوهيرسكي هراديستي"
+         }
+      ]
    },
    {
       "name": "Okres Vsetín",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.36667000",
-      "longitude": "18.08333000"
+      "longitude": "18.08333000",
+      "locales": [
+         {
+            "AR": "أوكريس فسيتين"
+         }
+      ]
    },
    {
       "name": "Okres Zlín",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.21667000",
-      "longitude": "17.78333000"
+      "longitude": "17.78333000",
+      "locales": [
+         {
+            "AR": "أوكريس زلين"
+         }
+      ]
    },
    {
       "name": "Ostrožská Lhota",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "48.97559000",
-      "longitude": "17.46751000"
+      "longitude": "17.46751000",
+      "locales": [
+         {
+            "AR": "أوستروزسكا لوتا"
+         }
+      ]
    },
    {
       "name": "Ostrožská Nová Ves",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.00434000",
-      "longitude": "17.43632000"
+      "longitude": "17.43632000",
+      "locales": [
+         {
+            "AR": "أوستروزسكا نوفا فيس"
+         }
+      ]
    },
    {
       "name": "Otrokovice",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.20934000",
-      "longitude": "17.53944000"
+      "longitude": "17.53944000",
+      "locales": [
+         {
+            "AR": "أوتروكوفيتسي"
+         }
+      ]
    },
    {
       "name": "Polešovice",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.03390000",
-      "longitude": "17.34064000"
+      "longitude": "17.34064000",
+      "locales": [
+         {
+            "AR": "بوليسوفيتش"
+         }
+      ]
    },
    {
       "name": "Popovice",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.05255000",
-      "longitude": "17.52712000"
+      "longitude": "17.52712000",
+      "locales": [
+         {
+            "AR": "بوبوفيس"
+         }
+      ]
    },
    {
       "name": "Pozlovice",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.12921000",
-      "longitude": "17.76925000"
+      "longitude": "17.76925000",
+      "locales": [
+         {
+            "AR": "بوزلوفيتسي"
+         }
+      ]
    },
    {
       "name": "Prostřední Bečva",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.43609000",
-      "longitude": "18.25200000"
+      "longitude": "18.25200000",
+      "locales": [
+         {
+            "AR": "بروستريديني بيتشفا"
+         }
+      ]
    },
    {
       "name": "Prusinovice",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.37898000",
-      "longitude": "17.58710000"
+      "longitude": "17.58710000",
+      "locales": [
+         {
+            "AR": "بروسينوفيتش"
+         }
+      ]
    },
    {
       "name": "Rataje",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.27130000",
-      "longitude": "17.33555000"
+      "longitude": "17.33555000",
+      "locales": [
+         {
+            "AR": "راتاجي"
+         }
+      ]
    },
    {
       "name": "Ratiboř",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.36769000",
-      "longitude": "17.91499000"
+      "longitude": "17.91499000",
+      "locales": [
+         {
+            "AR": "راتيبور"
+         }
+      ]
    },
    {
       "name": "Rožnov pod Radhoštěm",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.45853000",
-      "longitude": "18.14302000"
+      "longitude": "18.14302000",
+      "locales": [
+         {
+            "AR": "Rožnov بود Radhoštěm"
+         }
+      ]
    },
    {
       "name": "Slavičín",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.08799000",
-      "longitude": "17.87349000"
+      "longitude": "17.87349000",
+      "locales": [
+         {
+            "AR": "سلافيتشين"
+         }
+      ]
    },
    {
       "name": "Slušovice",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.24782000",
-      "longitude": "17.80150000"
+      "longitude": "17.80150000",
+      "locales": [
+         {
+            "AR": "سلوسوفيتش"
+         }
+      ]
    },
    {
       "name": "Spytihněv",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.14115000",
-      "longitude": "17.49808000"
+      "longitude": "17.49808000",
+      "locales": [
+         {
+            "AR": "سبيتيهنيف"
+         }
+      ]
    },
    {
       "name": "Staré Město",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.07515000",
-      "longitude": "17.43338000"
+      "longitude": "17.43338000",
+      "locales": [
+         {
+            "AR": "ستاري ميستو"
+         }
+      ]
    },
    {
       "name": "Strání",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "48.90216000",
-      "longitude": "17.70671000"
+      "longitude": "17.70671000",
+      "locales": [
+         {
+            "AR": "شارع"
+         }
+      ]
    },
    {
       "name": "Suchá Loz",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "48.97001000",
-      "longitude": "17.71379000"
+      "longitude": "17.71379000",
+      "locales": [
+         {
+            "AR": "سوتشا لوز"
+         }
+      ]
    },
    {
       "name": "Tečovice",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.22107000",
-      "longitude": "17.58733000"
+      "longitude": "17.58733000",
+      "locales": [
+         {
+            "AR": "تيتشوفيتش"
+         }
+      ]
    },
    {
       "name": "Tlumačov",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.25351000",
-      "longitude": "17.49559000"
+      "longitude": "17.49559000",
+      "locales": [
+         {
+            "AR": "تولاتشوف"
+         }
+      ]
    },
    {
       "name": "Topolná",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.12187000",
-      "longitude": "17.54434000"
+      "longitude": "17.54434000",
+      "locales": [
+         {
+            "AR": "توبولنا"
+         }
+      ]
    },
    {
       "name": "Traplice",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.13088000",
-      "longitude": "17.43622000"
+      "longitude": "17.43622000",
+      "locales": [
+         {
+            "AR": "شبه Traplice"
+         }
+      ]
    },
    {
       "name": "Trnava",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.29603000",
-      "longitude": "17.84191000"
+      "longitude": "17.84191000",
+      "locales": [
+         {
+            "AR": "ترنافا"
+         }
+      ]
    },
    {
       "name": "Tupesy",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.08427000",
-      "longitude": "17.36983000"
+      "longitude": "17.36983000",
+      "locales": [
+         {
+            "AR": "توبيسي"
+         }
+      ]
    },
    {
       "name": "Uherské Hradiště",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.06975000",
-      "longitude": "17.45969000"
+      "longitude": "17.45969000",
+      "locales": [
+         {
+            "AR": "أوهيرسكي هراديستي"
+         }
+      ]
    },
    {
       "name": "Uherský Brod",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.02513000",
-      "longitude": "17.64715000"
+      "longitude": "17.64715000",
+      "locales": [
+         {
+            "AR": "أوهيرسكي برود"
+         }
+      ]
    },
    {
       "name": "Uherský Ostroh",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "48.98556000",
-      "longitude": "17.38984000"
+      "longitude": "17.38984000",
+      "locales": [
+         {
+            "AR": "أوهيرسكي أوستروه"
+         }
+      ]
    },
    {
       "name": "Valašská Bystřice",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.41507000",
-      "longitude": "18.10977000"
+      "longitude": "18.10977000",
+      "locales": [
+         {
+            "AR": "فالاسكا بيستريتسي"
+         }
+      ]
    },
    {
       "name": "Valašská Polanka",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.26215000",
-      "longitude": "17.99667000"
+      "longitude": "17.99667000",
+      "locales": [
+         {
+            "AR": "فالاسكا بولانكا"
+         }
+      ]
    },
    {
       "name": "Valašské Klobouky",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.14064000",
-      "longitude": "18.00760000"
+      "longitude": "18.00760000",
+      "locales": [
+         {
+            "AR": "فالاسكي كلوبوكي"
+         }
+      ]
    },
    {
       "name": "Valašské Meziříčí",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.47181000",
-      "longitude": "17.97113000"
+      "longitude": "17.97113000",
+      "locales": [
+         {
+            "AR": "فالاسكي ميزيريتشي"
+         }
+      ]
    },
    {
       "name": "Velehrad",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.10543000",
-      "longitude": "17.39426000"
+      "longitude": "17.39426000",
+      "locales": [
+         {
+            "AR": "فيليهراد"
+         }
+      ]
    },
    {
       "name": "Velké Karlovice",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.36064000",
-      "longitude": "18.28355000"
+      "longitude": "18.28355000",
+      "locales": [
+         {
+            "AR": "فيلكي كارلوفيس"
+         }
+      ]
    },
    {
       "name": "Vidče",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.44151000",
-      "longitude": "18.09473000"
+      "longitude": "18.09473000",
+      "locales": [
+         {
+            "AR": "فيديو"
+         }
+      ]
    },
    {
       "name": "Vizovice",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.22287000",
-      "longitude": "17.85455000"
+      "longitude": "17.85455000",
+      "locales": [
+         {
+            "AR": "فيزوفيس"
+         }
+      ]
    },
    {
       "name": "Vlachovice",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.12377000",
-      "longitude": "17.94001000"
+      "longitude": "17.94001000",
+      "locales": [
+         {
+            "AR": "فلاتشوفيس"
+         }
+      ]
    },
    {
       "name": "Vlčnov",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.00990000",
-      "longitude": "17.58183000"
+      "longitude": "17.58183000",
+      "locales": [
+         {
+            "AR": "فلشنوف"
+         }
+      ]
    },
    {
       "name": "Vsetín",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.33871000",
-      "longitude": "17.99619000"
+      "longitude": "17.99619000",
+      "locales": [
+         {
+            "AR": "فسيتين"
+         }
+      ]
    },
    {
       "name": "Všemina",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.28100000",
-      "longitude": "17.87682000"
+      "longitude": "17.87682000",
+      "locales": [
+         {
+            "AR": "فسيمينا"
+         }
+      ]
    },
    {
       "name": "Zašová",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.47410000",
-      "longitude": "18.04436000"
+      "longitude": "18.04436000",
+      "locales": [
+         {
+            "AR": "زاشوفا"
+         }
+      ]
    },
    {
       "name": "Zborovice",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.24889000",
-      "longitude": "17.28464000"
+      "longitude": "17.28464000",
+      "locales": [
+         {
+            "AR": "زبوروفيتش"
+         }
+      ]
    },
    {
       "name": "Zdounky",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.22771000",
-      "longitude": "17.31899000"
+      "longitude": "17.31899000",
+      "locales": [
+         {
+            "AR": "زدونكي"
+         }
+      ]
    },
    {
       "name": "Zlechov",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.07396000",
-      "longitude": "17.37938000"
+      "longitude": "17.37938000",
+      "locales": [
+         {
+            "AR": "زليتشوف"
+         }
+      ]
    },
    {
       "name": "Zlín",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.22645000",
-      "longitude": "17.67065000"
+      "longitude": "17.67065000",
+      "locales": [
+         {
+            "AR": "زلين"
+         }
+      ]
    },
    {
       "name": "Zubří",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.46603000",
-      "longitude": "18.09249000"
+      "longitude": "18.09249000",
+      "locales": [
+         {
+            "AR": "زوبري"
+         }
+      ]
    },
    {
       "name": "Záhorovice",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.02266000",
-      "longitude": "17.77922000"
+      "longitude": "17.77922000",
+      "locales": [
+         {
+            "AR": "زاهوروفيس"
+         }
+      ]
    },
    {
       "name": "Újezd",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.16809000",
-      "longitude": "17.90610000"
+      "longitude": "17.90610000",
+      "locales": [
+         {
+            "AR": "Újezd"
+         }
+      ]
    },
    {
       "name": "Štítná nad Vláří",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.06881000",
-      "longitude": "17.98274000"
+      "longitude": "17.98274000",
+      "locales": [
+         {
+            "AR": "Štítná nad Vláří"
+         }
+      ]
    },
    {
       "name": "Šumice",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.02858000",
-      "longitude": "17.72205000"
+      "longitude": "17.72205000",
+      "locales": [
+         {
+            "AR": "جبن"
+         }
+      ]
    },
    {
       "name": "Žlutava",
       "countryCode": "CZ",
       "stateCode": "724",
       "latitude": "49.19976000",
-      "longitude": "17.49037000"
+      "longitude": "17.49037000",
+      "locales": [
+         {
+            "AR": "زلوتافا"
+         }
+      ]
    }
 ]

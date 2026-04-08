@@ -4,34 +4,59 @@
       "countryCode": "KE",
       "stateCode": "13",
       "latitude": "-1.17139000",
-      "longitude": "36.83556000"
+      "longitude": "36.83556000",
+      "locales": [
+         {
+            "AR": "كيامبو"
+         }
+      ]
    },
    {
       "name": "Kikuyu",
       "countryCode": "KE",
       "stateCode": "13",
       "latitude": "-1.24627000",
-      "longitude": "36.66291000"
+      "longitude": "36.66291000",
+      "locales": [
+         {
+            "AR": "كيكويو"
+         }
+      ]
    },
    {
       "name": "Limuru",
       "countryCode": "KE",
       "stateCode": "13",
       "latitude": "-1.11360000",
-      "longitude": "36.64205000"
+      "longitude": "36.64205000",
+      "locales": [
+         {
+            "AR": "ليمورو"
+         }
+      ]
    },
    {
       "name": "Pumwani",
       "countryCode": "KE",
       "stateCode": "13",
       "latitude": "-1.28333000",
-      "longitude": "36.85000000"
+      "longitude": "36.85000000",
+      "locales": [
+         {
+            "AR": "بومواني"
+         }
+      ]
    },
    {
       "name": "Thika",
       "countryCode": "KE",
       "stateCode": "13",
       "latitude": "-1.03326000",
-      "longitude": "37.06933000"
+      "longitude": "37.06933000",
+      "locales": [
+         {
+            "AR": "ثيكا"
+         }
+      ]
    }
 ]

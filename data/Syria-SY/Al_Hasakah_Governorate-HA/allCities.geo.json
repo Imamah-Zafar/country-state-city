@@ -4,41 +4,71 @@
       "countryCode": "SY",
       "stateCode": "HA",
       "latitude": "37.07279000",
-      "longitude": "40.65199000"
+      "longitude": "40.65199000",
+      "locales": [
+         {
+            "AR": "الدرباسية"
+         }
+      ]
    },
    {
       "name": "Al Mālikīyah",
       "countryCode": "SY",
       "stateCode": "HA",
       "latitude": "37.17701000",
-      "longitude": "42.14006000"
+      "longitude": "42.14006000",
+      "locales": [
+         {
+            "AR": "المالكية"
+         }
+      ]
    },
    {
       "name": "Al Qāmishlī",
       "countryCode": "SY",
       "stateCode": "HA",
       "latitude": "37.05215000",
-      "longitude": "41.23142000"
+      "longitude": "41.23142000",
+      "locales": [
+         {
+            "AR": "القامشلي"
+         }
+      ]
    },
    {
       "name": "Al Ḩasakah",
       "countryCode": "SY",
       "stateCode": "HA",
       "latitude": "36.50237000",
-      "longitude": "40.74772000"
+      "longitude": "40.74772000",
+      "locales": [
+         {
+            "AR": "الحسكة"
+         }
+      ]
    },
    {
       "name": "Al-Malikiyah District",
       "countryCode": "SY",
       "stateCode": "HA",
       "latitude": "36.94113000",
-      "longitude": "41.90157000"
+      "longitude": "41.90157000",
+      "locales": [
+         {
+            "AR": "حي المالكية"
+         }
+      ]
    },
    {
       "name": "Amude",
       "countryCode": "SY",
       "stateCode": "HA",
       "latitude": "37.10417000",
-      "longitude": "40.93000000"
+      "longitude": "40.93000000",
+      "locales": [
+         {
+            "AR": "عامود"
+         }
+      ]
    }
 ]

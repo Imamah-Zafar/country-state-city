@@ -2,46 +2,91 @@
    {
       "name": "Las Sabanas",
       "countryCode": "NI",
-      "stateCode": "MD"
+      "stateCode": "MD",
+      "locales": [
+         {
+            "AR": "لاس ساباناس"
+         }
+      ]
    },
    {
       "name": "Palacagüina",
       "countryCode": "NI",
-      "stateCode": "MD"
+      "stateCode": "MD",
+      "locales": [
+         {
+            "AR": "بالاكاجوينا"
+         }
+      ]
    },
    {
       "name": "San José de Cusmapa",
       "countryCode": "NI",
-      "stateCode": "MD"
+      "stateCode": "MD",
+      "locales": [
+         {
+            "AR": "سان خوسيه دي كوزمابا"
+         }
+      ]
    },
    {
       "name": "San Juan de Río Coco",
       "countryCode": "NI",
-      "stateCode": "MD"
+      "stateCode": "MD",
+      "locales": [
+         {
+            "AR": "سان خوان دي ريو كوكو"
+         }
+      ]
    },
    {
       "name": "San Lucas",
       "countryCode": "NI",
-      "stateCode": "MD"
+      "stateCode": "MD",
+      "locales": [
+         {
+            "AR": "سان لوكاس"
+         }
+      ]
    },
    {
       "name": "Somoto",
       "countryCode": "NI",
-      "stateCode": "MD"
+      "stateCode": "MD",
+      "locales": [
+         {
+            "AR": "سوموتو"
+         }
+      ]
    },
    {
       "name": "Telpaneca",
       "countryCode": "NI",
-      "stateCode": "MD"
+      "stateCode": "MD",
+      "locales": [
+         {
+            "AR": "تيلبانيكا"
+         }
+      ]
    },
    {
       "name": "Totogalpa",
       "countryCode": "NI",
-      "stateCode": "MD"
+      "stateCode": "MD",
+      "locales": [
+         {
+            "AR": "توتوجالبا"
+         }
+      ]
    },
    {
       "name": "Yalagüina",
       "countryCode": "NI",
-      "stateCode": "MD"
+      "stateCode": "MD",
+      "locales": [
+         {
+            "AR": "يالاجوينا"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Līgatne",
       "countryCode": "LV",
-      "stateCode": "055"
+      "stateCode": "055",
+      "locales": [
+         {
+            "AR": "ليجاتني"
+         }
+      ]
    }
 ]

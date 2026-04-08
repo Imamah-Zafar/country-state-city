@@ -4,41 +4,71 @@
       "countryCode": "IQ",
       "stateCode": "BA",
       "latitude": "30.50316000",
-      "longitude": "47.81507000"
+      "longitude": "47.81507000",
+      "locales": [
+         {
+            "AR": "البصرة القديمة"
+         }
+      ]
    },
    {
       "name": "Al Fāw",
       "countryCode": "IQ",
       "stateCode": "BA",
       "latitude": "29.97421000",
-      "longitude": "48.47309000"
+      "longitude": "48.47309000",
+      "locales": [
+         {
+            "AR": "الفاو"
+         }
+      ]
    },
    {
       "name": "Al Hārithah",
       "countryCode": "IQ",
       "stateCode": "BA",
       "latitude": "30.58481000",
-      "longitude": "47.76114000"
+      "longitude": "47.76114000",
+      "locales": [
+         {
+            "AR": "الحارثه"
+         }
+      ]
    },
    {
       "name": "Az Zubayr",
       "countryCode": "IQ",
       "stateCode": "BA",
       "latitude": "30.39213000",
-      "longitude": "47.70175000"
+      "longitude": "47.70175000",
+      "locales": [
+         {
+            "AR": "الزبير"
+         }
+      ]
    },
    {
       "name": "Basrah",
       "countryCode": "IQ",
       "stateCode": "BA",
       "latitude": "30.50852000",
-      "longitude": "47.78040000"
+      "longitude": "47.78040000",
+      "locales": [
+         {
+            "AR": "البصرة"
+         }
+      ]
    },
    {
       "name": "Umm Qaşr",
       "countryCode": "IQ",
       "stateCode": "BA",
       "latitude": "30.03620000",
-      "longitude": "47.91951000"
+      "longitude": "47.91951000",
+      "locales": [
+         {
+            "AR": "ام قصر"
+         }
+      ]
    }
 ]

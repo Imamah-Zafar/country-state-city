@@ -2,11 +2,21 @@
    {
       "name": "Cocieri",
       "countryCode": "MD",
-      "stateCode": "DU"
+      "stateCode": "DU",
+      "locales": [
+         {
+            "AR": "كوسيري"
+         }
+      ]
    },
    {
       "name": "Ustia",
       "countryCode": "MD",
-      "stateCode": "DU"
+      "stateCode": "DU",
+      "locales": [
+         {
+            "AR": "أوستيا"
+         }
+      ]
    }
 ]

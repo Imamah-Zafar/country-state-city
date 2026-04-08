@@ -2,11 +2,21 @@
    {
       "name": "Bistrica ob Dravi",
       "countryCode": "SI",
-      "stateCode": "108"
+      "stateCode": "108",
+      "locales": [
+         {
+            "AR": "بيستريكا أوب درافي"
+         }
+      ]
    },
    {
       "name": "Ruše",
       "countryCode": "SI",
-      "stateCode": "108"
+      "stateCode": "108",
+      "locales": [
+         {
+            "AR": "حيلة"
+         }
+      ]
    }
 ]

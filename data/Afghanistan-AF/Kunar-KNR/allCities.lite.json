@@ -2,11 +2,21 @@
    {
       "name": "Asadabad",
       "countryCode": "AF",
-      "stateCode": "KNR"
+      "stateCode": "KNR",
+      "locales": [
+         {
+            "AR": "أسد أباد"
+         }
+      ]
    },
    {
       "name": "Āsmār",
       "countryCode": "AF",
-      "stateCode": "KNR"
+      "stateCode": "KNR",
+      "locales": [
+         {
+            "AR": "أسمر"
+         }
+      ]
    }
 ]

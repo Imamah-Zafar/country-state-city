@@ -2,6 +2,11 @@
    {
       "name": "Luba",
       "countryCode": "GQ",
-      "stateCode": "BS"
+      "stateCode": "BS",
+      "locales": [
+         {
+            "AR": "لوبا"
+         }
+      ]
    }
 ]

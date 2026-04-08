@@ -2,21 +2,41 @@
    {
       "name": "Boca Suno",
       "countryCode": "EC",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "بوكا سونو"
+         }
+      ]
    },
    {
       "name": "Francisco de Orellana Canton",
       "countryCode": "EC",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "فرانسيسكو دي أوريانا كانتون"
+         }
+      ]
    },
    {
       "name": "Loreto Canton",
       "countryCode": "EC",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "كانتون لوريتو"
+         }
+      ]
    },
    {
       "name": "Puerto Francisco de Orellana",
       "countryCode": "EC",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "بويرتو فرانسيسكو دي أوريانا"
+         }
+      ]
    }
 ]

@@ -4,55 +4,95 @@
       "countryCode": "TR",
       "stateCode": "36",
       "latitude": "40.74093000",
-      "longitude": "43.61432000"
+      "longitude": "43.61432000",
+      "locales": [
+         {
+            "AR": "أكياكا"
+         }
+      ]
    },
    {
       "name": "Arpaçay",
       "countryCode": "TR",
       "stateCode": "36",
       "latitude": "40.84522000",
-      "longitude": "43.32747000"
+      "longitude": "43.32747000",
+      "locales": [
+         {
+            "AR": "أرباكاي"
+         }
+      ]
    },
    {
       "name": "Digor İlçesi",
       "countryCode": "TR",
       "stateCode": "36",
       "latitude": "40.37515000",
-      "longitude": "43.41361000"
+      "longitude": "43.41361000",
+      "locales": [
+         {
+            "AR": "ديجور إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Kars",
       "countryCode": "TR",
       "stateCode": "36",
       "latitude": "40.59825000",
-      "longitude": "43.08548000"
+      "longitude": "43.08548000",
+      "locales": [
+         {
+            "AR": "كارس"
+         }
+      ]
    },
    {
       "name": "Kağızman",
       "countryCode": "TR",
       "stateCode": "36",
       "latitude": "40.15669000",
-      "longitude": "43.13424000"
+      "longitude": "43.13424000",
+      "locales": [
+         {
+            "AR": "كاجيزمان"
+         }
+      ]
    },
    {
       "name": "Sarıkamış",
       "countryCode": "TR",
       "stateCode": "36",
       "latitude": "40.32769000",
-      "longitude": "42.58705000"
+      "longitude": "42.58705000",
+      "locales": [
+         {
+            "AR": "ساريكاميش"
+         }
+      ]
    },
    {
       "name": "Selim",
       "countryCode": "TR",
       "stateCode": "36",
       "latitude": "40.45772000",
-      "longitude": "42.78287000"
+      "longitude": "42.78287000",
+      "locales": [
+         {
+            "AR": "سليم"
+         }
+      ]
    },
    {
       "name": "Susuz",
       "countryCode": "TR",
       "stateCode": "36",
       "latitude": "40.77910000",
-      "longitude": "43.12769000"
+      "longitude": "43.12769000",
+      "locales": [
+         {
+            "AR": "سوسوز"
+         }
+      ]
    }
 ]

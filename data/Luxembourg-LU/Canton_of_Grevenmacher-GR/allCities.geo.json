@@ -4,69 +4,119 @@
       "countryCode": "LU",
       "stateCode": "GR",
       "latitude": "49.68333000",
-      "longitude": "6.35000000"
+      "longitude": "6.35000000",
+      "locales": [
+         {
+            "AR": "بيتزدورف"
+         }
+      ]
    },
    {
       "name": "Biwer",
       "countryCode": "LU",
       "stateCode": "GR",
       "latitude": "49.70605000",
-      "longitude": "6.37201000"
+      "longitude": "6.37201000",
+      "locales": [
+         {
+            "AR": "بيوير"
+         }
+      ]
    },
    {
       "name": "Flaxweiler",
       "countryCode": "LU",
       "stateCode": "GR",
       "latitude": "49.66602000",
-      "longitude": "6.34321000"
+      "longitude": "6.34321000",
+      "locales": [
+         {
+            "AR": "فلاكسويلر"
+         }
+      ]
    },
    {
       "name": "Gonderange",
       "countryCode": "LU",
       "stateCode": "GR",
       "latitude": "49.69537000",
-      "longitude": "6.24577000"
+      "longitude": "6.24577000",
+      "locales": [
+         {
+            "AR": "جونديرانج"
+         }
+      ]
    },
    {
       "name": "Grevenmacher",
       "countryCode": "LU",
       "stateCode": "GR",
       "latitude": "49.67751000",
-      "longitude": "6.44022000"
+      "longitude": "6.44022000",
+      "locales": [
+         {
+            "AR": "جريفنماخر"
+         }
+      ]
    },
    {
       "name": "Junglinster",
       "countryCode": "LU",
       "stateCode": "GR",
       "latitude": "49.70722000",
-      "longitude": "6.25306000"
+      "longitude": "6.25306000",
+      "locales": [
+         {
+            "AR": "جونغلينستر"
+         }
+      ]
    },
    {
       "name": "Manternach",
       "countryCode": "LU",
       "stateCode": "GR",
       "latitude": "49.70278000",
-      "longitude": "6.42639000"
+      "longitude": "6.42639000",
+      "locales": [
+         {
+            "AR": "مانتيرناخ"
+         }
+      ]
    },
    {
       "name": "Mertert",
       "countryCode": "LU",
       "stateCode": "GR",
       "latitude": "49.70261000",
-      "longitude": "6.47966000"
+      "longitude": "6.47966000",
+      "locales": [
+         {
+            "AR": "ميرترت"
+         }
+      ]
    },
    {
       "name": "Wasserbillig",
       "countryCode": "LU",
       "stateCode": "GR",
       "latitude": "49.71534000",
-      "longitude": "6.49861000"
+      "longitude": "6.49861000",
+      "locales": [
+         {
+            "AR": "واسربيليج"
+         }
+      ]
    },
    {
       "name": "Wormeldange",
       "countryCode": "LU",
       "stateCode": "GR",
       "latitude": "49.61114000",
-      "longitude": "6.40546000"
+      "longitude": "6.40546000",
+      "locales": [
+         {
+            "AR": "Wormeldange"
+         }
+      ]
    }
 ]

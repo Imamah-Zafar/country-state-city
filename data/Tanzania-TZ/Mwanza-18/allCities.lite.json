@@ -2,46 +2,91 @@
    {
       "name": "Ilemela District",
       "countryCode": "TZ",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "منطقة إيليميلا"
+         }
+      ]
    },
    {
       "name": "Kihangara",
       "countryCode": "TZ",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "كيهانجارا"
+         }
+      ]
    },
    {
       "name": "Malya",
       "countryCode": "TZ",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "ماليا"
+         }
+      ]
    },
    {
       "name": "Misasi",
       "countryCode": "TZ",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "ميساسي"
+         }
+      ]
    },
    {
       "name": "Misungwi",
       "countryCode": "TZ",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "ميسونجوي"
+         }
+      ]
    },
    {
       "name": "Mwanza",
       "countryCode": "TZ",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "موانزا"
+         }
+      ]
    },
    {
       "name": "Ngudu",
       "countryCode": "TZ",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "نجودو"
+         }
+      ]
    },
    {
       "name": "Nyanguge",
       "countryCode": "TZ",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "نيانوجي"
+         }
+      ]
    },
    {
       "name": "Usagara",
       "countryCode": "TZ",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "أوساجارا"
+         }
+      ]
    }
 ]

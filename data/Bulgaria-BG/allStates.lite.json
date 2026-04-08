@@ -2,141 +2,281 @@
    {
       "name": "Blagoevgrad Province",
       "isoCode": "01",
-      "countryCode": "BG"
+      "countryCode": "BG",
+      "locales": [
+         {
+            "AR": "مقاطعة بلاغويفغراد"
+         }
+      ]
    },
    {
       "name": "Burgas Province",
       "isoCode": "02",
-      "countryCode": "BG"
+      "countryCode": "BG",
+      "locales": [
+         {
+            "AR": "مقاطعة بورغاس"
+         }
+      ]
    },
    {
       "name": "Varna Province",
       "isoCode": "03",
-      "countryCode": "BG"
+      "countryCode": "BG",
+      "locales": [
+         {
+            "AR": "مقاطعة فارنا"
+         }
+      ]
    },
    {
       "name": "Veliko Tarnovo Province",
       "isoCode": "04",
-      "countryCode": "BG"
+      "countryCode": "BG",
+      "locales": [
+         {
+            "AR": "مقاطعة فيليكو تارنوفو"
+         }
+      ]
    },
    {
       "name": "Vidin Province",
       "isoCode": "05",
-      "countryCode": "BG"
+      "countryCode": "BG",
+      "locales": [
+         {
+            "AR": "مقاطعة فيدين"
+         }
+      ]
    },
    {
       "name": "Vratsa Province",
       "isoCode": "06",
-      "countryCode": "BG"
+      "countryCode": "BG",
+      "locales": [
+         {
+            "AR": "مقاطعة فراتسا"
+         }
+      ]
    },
    {
       "name": "Gabrovo Province",
       "isoCode": "07",
-      "countryCode": "BG"
+      "countryCode": "BG",
+      "locales": [
+         {
+            "AR": "مقاطعة غابروفو"
+         }
+      ]
    },
    {
       "name": "Dobrich Province",
       "isoCode": "08",
-      "countryCode": "BG"
+      "countryCode": "BG",
+      "locales": [
+         {
+            "AR": "مقاطعة دوبريتش"
+         }
+      ]
    },
    {
       "name": "Kardzhali Province",
       "isoCode": "09",
-      "countryCode": "BG"
+      "countryCode": "BG",
+      "locales": [
+         {
+            "AR": "مقاطعة كارجالي"
+         }
+      ]
    },
    {
       "name": "Kyustendil Province",
       "isoCode": "10",
-      "countryCode": "BG"
+      "countryCode": "BG",
+      "locales": [
+         {
+            "AR": "مقاطعة كيوستنديل"
+         }
+      ]
    },
    {
       "name": "Lovech Province",
       "isoCode": "11",
-      "countryCode": "BG"
+      "countryCode": "BG",
+      "locales": [
+         {
+            "AR": "مقاطعة لوفيتش"
+         }
+      ]
    },
    {
       "name": "Montana Province",
       "isoCode": "12",
-      "countryCode": "BG"
+      "countryCode": "BG",
+      "locales": [
+         {
+            "AR": "مقاطعة مونتانا"
+         }
+      ]
    },
    {
       "name": "Pazardzhik Province",
       "isoCode": "13",
-      "countryCode": "BG"
+      "countryCode": "BG",
+      "locales": [
+         {
+            "AR": "مقاطعة بازارجيك"
+         }
+      ]
    },
    {
       "name": "Pernik Province",
       "isoCode": "14",
-      "countryCode": "BG"
+      "countryCode": "BG",
+      "locales": [
+         {
+            "AR": "مقاطعة بيرنيك"
+         }
+      ]
    },
    {
       "name": "Pleven Province",
       "isoCode": "15",
-      "countryCode": "BG"
+      "countryCode": "BG",
+      "locales": [
+         {
+            "AR": "مقاطعة بلفن"
+         }
+      ]
    },
    {
       "name": "Plovdiv Province",
       "isoCode": "16",
-      "countryCode": "BG"
+      "countryCode": "BG",
+      "locales": [
+         {
+            "AR": "مقاطعة بلوفديف"
+         }
+      ]
    },
    {
       "name": "Razgrad Province",
       "isoCode": "17",
-      "countryCode": "BG"
+      "countryCode": "BG",
+      "locales": [
+         {
+            "AR": "مقاطعة رازجراد"
+         }
+      ]
    },
    {
       "name": "Ruse Province",
       "isoCode": "18",
-      "countryCode": "BG"
+      "countryCode": "BG",
+      "locales": [
+         {
+            "AR": "مقاطعة روس"
+         }
+      ]
    },
    {
       "name": "Silistra Province",
       "isoCode": "19",
-      "countryCode": "BG"
+      "countryCode": "BG",
+      "locales": [
+         {
+            "AR": "مقاطعة سيليسترا"
+         }
+      ]
    },
    {
       "name": "Sliven Province",
       "isoCode": "20",
-      "countryCode": "BG"
+      "countryCode": "BG",
+      "locales": [
+         {
+            "AR": "مقاطعة سليفن"
+         }
+      ]
    },
    {
       "name": "Smolyan Province",
       "isoCode": "21",
-      "countryCode": "BG"
+      "countryCode": "BG",
+      "locales": [
+         {
+            "AR": "مقاطعة سموليان"
+         }
+      ]
    },
    {
       "name": "Sofia City Province",
       "isoCode": "22",
-      "countryCode": "BG"
+      "countryCode": "BG",
+      "locales": [
+         {
+            "AR": "مقاطعة مدينة صوفيا"
+         }
+      ]
    },
    {
       "name": "Sofia Province",
       "isoCode": "23",
-      "countryCode": "BG"
+      "countryCode": "BG",
+      "locales": [
+         {
+            "AR": "مقاطعة صوفيا"
+         }
+      ]
    },
    {
       "name": "Stara Zagora Province",
       "isoCode": "24",
-      "countryCode": "BG"
+      "countryCode": "BG",
+      "locales": [
+         {
+            "AR": "مقاطعة ستارا زاكورة"
+         }
+      ]
    },
    {
       "name": "Targovishte Province",
       "isoCode": "25",
-      "countryCode": "BG"
+      "countryCode": "BG",
+      "locales": [
+         {
+            "AR": "مقاطعة تارغوفيشت"
+         }
+      ]
    },
    {
       "name": "Haskovo Province",
       "isoCode": "26",
-      "countryCode": "BG"
+      "countryCode": "BG",
+      "locales": [
+         {
+            "AR": "مقاطعة هاسكوفو"
+         }
+      ]
    },
    {
       "name": "Shumen",
       "isoCode": "27",
-      "countryCode": "BG"
+      "countryCode": "BG",
+      "locales": [
+         {
+            "AR": "شومن"
+         }
+      ]
    },
    {
       "name": "Yambol Province",
       "isoCode": "28",
-      "countryCode": "BG"
+      "countryCode": "BG",
+      "locales": [
+         {
+            "AR": "مقاطعة يامبول"
+         }
+      ]
    }
 ]

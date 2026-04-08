@@ -2,41 +2,81 @@
    {
       "name": "Huyện Bình Giang",
       "countryCode": "VN",
-      "stateCode": "61"
+      "stateCode": "61",
+      "locales": [
+         {
+            "AR": "هوين بينه جيانج"
+         }
+      ]
    },
    {
       "name": "Huyện Cẩm Giàng",
       "countryCode": "VN",
-      "stateCode": "61"
+      "stateCode": "61",
+      "locales": [
+         {
+            "AR": "هوين كام جيانج"
+         }
+      ]
    },
    {
       "name": "Huyện Gia Lộc",
       "countryCode": "VN",
-      "stateCode": "61"
+      "stateCode": "61",
+      "locales": [
+         {
+            "AR": "هوين جيا لوك"
+         }
+      ]
    },
    {
       "name": "Huyện Kinh Môn",
       "countryCode": "VN",
-      "stateCode": "61"
+      "stateCode": "61",
+      "locales": [
+         {
+            "AR": "هوين كينه مون"
+         }
+      ]
    },
    {
       "name": "Huyện Nam Sách",
       "countryCode": "VN",
-      "stateCode": "61"
+      "stateCode": "61",
+      "locales": [
+         {
+            "AR": "هوين نام ساتش"
+         }
+      ]
    },
    {
       "name": "Huyện Thanh Miện",
       "countryCode": "VN",
-      "stateCode": "61"
+      "stateCode": "61",
+      "locales": [
+         {
+            "AR": "هوين ثانه مين"
+         }
+      ]
    },
    {
       "name": "Hải Dương",
       "countryCode": "VN",
-      "stateCode": "61"
+      "stateCode": "61",
+      "locales": [
+         {
+            "AR": "هاي دونغ"
+         }
+      ]
    },
    {
       "name": "Thị Xã Chí Linh",
       "countryCode": "VN",
-      "stateCode": "61"
+      "stateCode": "61",
+      "locales": [
+         {
+            "AR": "ثو إكسا تشي لينه"
+         }
+      ]
    }
 ]

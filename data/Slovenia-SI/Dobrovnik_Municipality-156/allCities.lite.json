@@ -2,6 +2,11 @@
    {
       "name": "Dobrovnik",
       "countryCode": "SI",
-      "stateCode": "156"
+      "stateCode": "156",
+      "locales": [
+         {
+            "AR": "دوبروفنيك"
+         }
+      ]
    }
 ]

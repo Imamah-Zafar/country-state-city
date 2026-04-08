@@ -2,6 +2,11 @@
    {
       "name": "Chandigarh",
       "countryCode": "IN",
-      "stateCode": "CH"
+      "stateCode": "CH",
+      "locales": [
+         {
+            "AR": "شانديغار"
+         }
+      ]
    }
 ]

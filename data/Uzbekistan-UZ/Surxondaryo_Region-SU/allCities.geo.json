@@ -4,27 +4,47 @@
       "countryCode": "UZ",
       "stateCode": "SU",
       "latitude": "38.20835000",
-      "longitude": "67.20664000"
+      "longitude": "67.20664000",
+      "locales": [
+         {
+            "AR": "بويسون"
+         }
+      ]
    },
    {
       "name": "Denov",
       "countryCode": "UZ",
       "stateCode": "SU",
       "latitude": "38.26746000",
-      "longitude": "67.89886000"
+      "longitude": "67.89886000",
+      "locales": [
+         {
+            "AR": "دينوف"
+         }
+      ]
    },
    {
       "name": "Sho‘rchi",
       "countryCode": "UZ",
       "stateCode": "SU",
       "latitude": "37.99944000",
-      "longitude": "67.78750000"
+      "longitude": "67.78750000",
+      "locales": [
+         {
+            "AR": "شورشي"
+         }
+      ]
    },
    {
       "name": "Tirmiz",
       "countryCode": "UZ",
       "stateCode": "SU",
       "latitude": "37.22417000",
-      "longitude": "67.27833000"
+      "longitude": "67.27833000",
+      "locales": [
+         {
+            "AR": "ترمذ"
+         }
+      ]
    }
 ]

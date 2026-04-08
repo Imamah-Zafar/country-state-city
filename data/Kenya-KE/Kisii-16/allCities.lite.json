@@ -2,11 +2,21 @@
    {
       "name": "Kisii",
       "countryCode": "KE",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "كيسي"
+         }
+      ]
    },
    {
       "name": "Ogembo",
       "countryCode": "KE",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "اوجيمبو"
+         }
+      ]
    }
 ]

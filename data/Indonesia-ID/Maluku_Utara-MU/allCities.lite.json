@@ -2,66 +2,131 @@
    {
       "name": "East Halmahera Regency",
       "countryCode": "ID",
-      "stateCode": "MU"
+      "stateCode": "MU",
+      "locales": [
+         {
+            "AR": "ريجنسي شرق هالماهيرا"
+         }
+      ]
    },
    {
       "name": "Kabupaten Halmahera Barat",
       "countryCode": "ID",
-      "stateCode": "MU"
+      "stateCode": "MU",
+      "locales": [
+         {
+            "AR": "كابوباتن هالماهيرا بارات"
+         }
+      ]
    },
    {
       "name": "Kabupaten Halmahera Selatan",
       "countryCode": "ID",
-      "stateCode": "MU"
+      "stateCode": "MU",
+      "locales": [
+         {
+            "AR": "كابوباتن هالماهيرا سيلاتان"
+         }
+      ]
    },
    {
       "name": "Kabupaten Halmahera Tengah",
       "countryCode": "ID",
-      "stateCode": "MU"
+      "stateCode": "MU",
+      "locales": [
+         {
+            "AR": "كابوباتن هالماهيرا تينجاه"
+         }
+      ]
    },
    {
       "name": "Kabupaten Halmahera Utara",
       "countryCode": "ID",
-      "stateCode": "MU"
+      "stateCode": "MU",
+      "locales": [
+         {
+            "AR": "كابوباتن هالماهيرا أوتارا"
+         }
+      ]
    },
    {
       "name": "Kabupaten Kepulauan Sula",
       "countryCode": "ID",
-      "stateCode": "MU"
+      "stateCode": "MU",
+      "locales": [
+         {
+            "AR": "كابوباتين كيبولوان سولا"
+         }
+      ]
    },
    {
       "name": "Kabupaten Pulau Morotai",
       "countryCode": "ID",
-      "stateCode": "MU"
+      "stateCode": "MU",
+      "locales": [
+         {
+            "AR": "كابوباتين بولاو موروتاي"
+         }
+      ]
    },
    {
       "name": "Kabupaten Pulau Taliabu",
       "countryCode": "ID",
-      "stateCode": "MU"
+      "stateCode": "MU",
+      "locales": [
+         {
+            "AR": "كابوباتين بولاو تاليابو"
+         }
+      ]
    },
    {
       "name": "Kota Ternate",
       "countryCode": "ID",
-      "stateCode": "MU"
+      "stateCode": "MU",
+      "locales": [
+         {
+            "AR": "كوتا تيرنات"
+         }
+      ]
    },
    {
       "name": "Kota Tidore Kepulauan",
       "countryCode": "ID",
-      "stateCode": "MU"
+      "stateCode": "MU",
+      "locales": [
+         {
+            "AR": "كوتا تيدور كيبولوان"
+         }
+      ]
    },
    {
       "name": "Sofifi",
       "countryCode": "ID",
-      "stateCode": "MU"
+      "stateCode": "MU",
+      "locales": [
+         {
+            "AR": "صوفي"
+         }
+      ]
    },
    {
       "name": "Ternate",
       "countryCode": "ID",
-      "stateCode": "MU"
+      "stateCode": "MU",
+      "locales": [
+         {
+            "AR": "تيرنات"
+         }
+      ]
    },
    {
       "name": "Tobelo",
       "countryCode": "ID",
-      "stateCode": "MU"
+      "stateCode": "MU",
+      "locales": [
+         {
+            "AR": "توبيلو"
+         }
+      ]
    }
 ]

@@ -2,16 +2,31 @@
    {
       "name": "Ar Ruways",
       "countryCode": "QA",
-      "stateCode": "MS"
+      "stateCode": "MS",
+      "locales": [
+         {
+            "AR": "الرويس"
+         }
+      ]
    },
    {
       "name": "Fuwayriţ",
       "countryCode": "QA",
-      "stateCode": "MS"
+      "stateCode": "MS",
+      "locales": [
+         {
+            "AR": "فويرط"
+         }
+      ]
    },
    {
       "name": "Madīnat ash Shamāl",
       "countryCode": "QA",
-      "stateCode": "MS"
+      "stateCode": "MS",
+      "locales": [
+         {
+            "AR": "مدينة الشمال"
+         }
+      ]
    }
 ]

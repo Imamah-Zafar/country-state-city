@@ -2,11 +2,21 @@
    {
       "name": "Khartoum",
       "countryCode": "SD",
-      "stateCode": "KH"
+      "stateCode": "KH",
+      "locales": [
+         {
+            "AR": "الخرطوم"
+         }
+      ]
    },
    {
       "name": "Omdurman",
       "countryCode": "SD",
-      "stateCode": "KH"
+      "stateCode": "KH",
+      "locales": [
+         {
+            "AR": "امدرمان"
+         }
+      ]
    }
 ]

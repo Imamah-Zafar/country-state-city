@@ -2,31 +2,61 @@
    {
       "name": "Huyện Càng Long",
       "countryCode": "VN",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "هوين كانج لونج"
+         }
+      ]
    },
    {
       "name": "Huyện Cầu Kè",
       "countryCode": "VN",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "هوين كاو كي"
+         }
+      ]
    },
    {
       "name": "Huyện Cầu Ngang",
       "countryCode": "VN",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "هوين كاو نجانج"
+         }
+      ]
    },
    {
       "name": "Huyện Tiểu Cần",
       "countryCode": "VN",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "هوين تيو كان"
+         }
+      ]
    },
    {
       "name": "Huyện Trà Cú",
       "countryCode": "VN",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "هوين ترا كو"
+         }
+      ]
    },
    {
       "name": "Trà Vinh",
       "countryCode": "VN",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "ترا فينه"
+         }
+      ]
    }
 ]

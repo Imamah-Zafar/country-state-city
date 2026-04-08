@@ -4,69 +4,119 @@
       "isoCode": "02",
       "countryCode": "DM",
       "latitude": null,
-      "longitude": null
+      "longitude": null,
+      "locales": [
+         {
+            "AR": "أبرشية القديس أندرو"
+         }
+      ]
    },
    {
       "name": "Saint David Parish",
       "isoCode": "03",
       "countryCode": "DM",
       "latitude": null,
-      "longitude": null
+      "longitude": null,
+      "locales": [
+         {
+            "AR": "أبرشية القديس ديفيد"
+         }
+      ]
    },
    {
       "name": "Saint George Parish",
       "isoCode": "04",
       "countryCode": "DM",
       "latitude": null,
-      "longitude": null
+      "longitude": null,
+      "locales": [
+         {
+            "AR": "أبرشية القديس جورج"
+         }
+      ]
    },
    {
       "name": "Saint John Parish",
       "isoCode": "05",
       "countryCode": "DM",
       "latitude": null,
-      "longitude": null
+      "longitude": null,
+      "locales": [
+         {
+            "AR": "أبرشية القديس يوحنا"
+         }
+      ]
    },
    {
       "name": "Saint Joseph Parish",
       "isoCode": "06",
       "countryCode": "DM",
       "latitude": "39.02227120",
-      "longitude": "-94.71765040"
+      "longitude": "-94.71765040",
+      "locales": [
+         {
+            "AR": "رعية القديس يوسف"
+         }
+      ]
    },
    {
       "name": "Saint Luke Parish",
       "isoCode": "07",
       "countryCode": "DM",
       "latitude": "42.10513630",
-      "longitude": "-80.05707220"
+      "longitude": "-80.05707220",
+      "locales": [
+         {
+            "AR": "رعية القديس لوقا"
+         }
+      ]
    },
    {
       "name": "Saint Mark Parish",
       "isoCode": "08",
       "countryCode": "DM",
       "latitude": null,
-      "longitude": null
+      "longitude": null,
+      "locales": [
+         {
+            "AR": "أبرشية القديس مرقس"
+         }
+      ]
    },
    {
       "name": "Saint Patrick Parish",
       "isoCode": "09",
       "countryCode": "DM",
       "latitude": null,
-      "longitude": null
+      "longitude": null,
+      "locales": [
+         {
+            "AR": "أبرشية القديس باتريك"
+         }
+      ]
    },
    {
       "name": "Saint Paul Parish",
       "isoCode": "10",
       "countryCode": "DM",
       "latitude": "38.86146000",
-      "longitude": "-90.74356190"
+      "longitude": "-90.74356190",
+      "locales": [
+         {
+            "AR": "أبرشية القديس بولس"
+         }
+      ]
    },
    {
       "name": "Saint Peter Parish",
       "isoCode": "11",
       "countryCode": "DM",
       "latitude": "40.45241940",
-      "longitude": "-80.00850560"
+      "longitude": "-80.00850560",
+      "locales": [
+         {
+            "AR": "أبرشية القديس بطرس"
+         }
+      ]
    }
 ]

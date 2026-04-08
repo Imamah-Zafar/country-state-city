@@ -2,6 +2,11 @@
    {
       "name": "Šentjur",
       "countryCode": "SI",
-      "stateCode": "120"
+      "stateCode": "120",
+      "locales": [
+         {
+            "AR": "سنتجور"
+         }
+      ]
    }
 ]

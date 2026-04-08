@@ -2,31 +2,61 @@
    {
       "name": "Kanepi",
       "countryCode": "EE",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "كانيبي"
+         }
+      ]
    },
    {
       "name": "Kanepi vald",
       "countryCode": "EE",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "كانيبي فالد"
+         }
+      ]
    },
    {
       "name": "Põlva",
       "countryCode": "EE",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "بولفا"
+         }
+      ]
    },
    {
       "name": "Põlva vald",
       "countryCode": "EE",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "بولفا فالد"
+         }
+      ]
    },
    {
       "name": "Räpina",
       "countryCode": "EE",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "رابينا"
+         }
+      ]
    },
    {
       "name": "Räpina vald",
       "countryCode": "EE",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "رابينا فالد"
+         }
+      ]
    }
 ]

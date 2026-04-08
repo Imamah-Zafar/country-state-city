@@ -2,6 +2,11 @@
    {
       "name": "Preddvor",
       "countryCode": "SI",
-      "stateCode": "095"
+      "stateCode": "095",
+      "locales": [
+         {
+            "AR": "بريدفور"
+         }
+      ]
    }
 ]

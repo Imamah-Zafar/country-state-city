@@ -4,48 +4,83 @@
       "countryCode": "TZ",
       "stateCode": "20",
       "latitude": "-7.58333000",
-      "longitude": "31.26667000"
+      "longitude": "31.26667000",
+      "locales": [
+         {
+            "AR": "تشالا"
+         }
+      ]
    },
    {
       "name": "Kirando",
       "countryCode": "TZ",
       "stateCode": "20",
       "latitude": "-7.41667000",
-      "longitude": "30.60000000"
+      "longitude": "30.60000000",
+      "locales": [
+         {
+            "AR": "كيراندو"
+         }
+      ]
    },
    {
       "name": "Laela",
       "countryCode": "TZ",
       "stateCode": "20",
       "latitude": "-8.56667000",
-      "longitude": "32.05000000"
+      "longitude": "32.05000000",
+      "locales": [
+         {
+            "AR": "ليلى"
+         }
+      ]
    },
    {
       "name": "Matai",
       "countryCode": "TZ",
       "stateCode": "20",
       "latitude": "-8.30000000",
-      "longitude": "31.51667000"
+      "longitude": "31.51667000",
+      "locales": [
+         {
+            "AR": "ماتاي"
+         }
+      ]
    },
    {
       "name": "Namanyere",
       "countryCode": "TZ",
       "stateCode": "20",
       "latitude": "-7.51667000",
-      "longitude": "31.05000000"
+      "longitude": "31.05000000",
+      "locales": [
+         {
+            "AR": "نامانيير"
+         }
+      ]
    },
    {
       "name": "Nkove",
       "countryCode": "TZ",
       "stateCode": "20",
       "latitude": "-7.95000000",
-      "longitude": "30.85000000"
+      "longitude": "30.85000000",
+      "locales": [
+         {
+            "AR": "نكوف"
+         }
+      ]
    },
    {
       "name": "Sumbawanga",
       "countryCode": "TZ",
       "stateCode": "20",
       "latitude": "-7.96667000",
-      "longitude": "31.61667000"
+      "longitude": "31.61667000",
+      "locales": [
+         {
+            "AR": "سومباوانجا"
+         }
+      ]
    }
 ]

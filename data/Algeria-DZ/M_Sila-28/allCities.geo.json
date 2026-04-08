@@ -4,27 +4,47 @@
       "countryCode": "DZ",
       "stateCode": "28",
       "latitude": "35.70583000",
-      "longitude": "4.54194000"
+      "longitude": "4.54194000",
+      "locales": [
+         {
+            "AR": "المسيلة"
+         }
+      ]
    },
    {
       "name": "Sidi Aïssa",
       "countryCode": "DZ",
       "stateCode": "28",
       "latitude": "35.88548000",
-      "longitude": "3.77236000"
+      "longitude": "3.77236000",
+      "locales": [
+         {
+            "AR": "سيدي عيسى"
+         }
+      ]
    },
    {
       "name": "‘Aïn el Hadjel",
       "countryCode": "DZ",
       "stateCode": "28",
       "latitude": "35.67003000",
-      "longitude": "3.88153000"
+      "longitude": "3.88153000",
+      "locales": [
+         {
+            "AR": "عين الهجل"
+         }
+      ]
    },
    {
       "name": "’Aïn el Melh",
       "countryCode": "DZ",
       "stateCode": "28",
       "latitude": "34.84146000",
-      "longitude": "4.16383000"
+      "longitude": "4.16383000",
+      "locales": [
+         {
+            "AR": "عين الملح"
+         }
+      ]
    }
 ]

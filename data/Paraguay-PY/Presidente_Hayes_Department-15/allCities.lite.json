@@ -2,16 +2,31 @@
    {
       "name": "Benjamín Aceval",
       "countryCode": "PY",
-      "stateCode": "15"
+      "stateCode": "15",
+      "locales": [
+         {
+            "AR": "بنيامين أسيفال"
+         }
+      ]
    },
    {
       "name": "Nanawua",
       "countryCode": "PY",
-      "stateCode": "15"
+      "stateCode": "15",
+      "locales": [
+         {
+            "AR": "نانوا"
+         }
+      ]
    },
    {
       "name": "Villa Hayes",
       "countryCode": "PY",
-      "stateCode": "15"
+      "stateCode": "15",
+      "locales": [
+         {
+            "AR": "فيلا هايز"
+         }
+      ]
    }
 ]

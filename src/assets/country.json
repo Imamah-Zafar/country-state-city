@@ -5,6 +5,11 @@
       "flag": "🇦🇫",
       "phonecode": "93",
       "currency": "AFN",
+      "locales": [
+         {
+            "AR": "أفغانستان"
+         }
+      ],
       "latitude": "33.00000000",
       "longitude": "65.00000000",
       "timezones": [
@@ -23,6 +28,11 @@
       "flag": "🇦🇽",
       "phonecode": "+358-18",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "جزر ألاند"
+         }
+      ],
       "latitude": "60.11666700",
       "longitude": "19.90000000",
       "timezones": [
@@ -41,6 +51,11 @@
       "flag": "🇦🇱",
       "phonecode": "355",
       "currency": "ALL",
+      "locales": [
+         {
+            "AR": "ألبانيا"
+         }
+      ],
       "latitude": "41.00000000",
       "longitude": "20.00000000",
       "timezones": [
@@ -59,6 +74,11 @@
       "flag": "🇩🇿",
       "phonecode": "213",
       "currency": "DZD",
+      "locales": [
+         {
+            "AR": "الجزائر"
+         }
+      ],
       "latitude": "28.00000000",
       "longitude": "3.00000000",
       "timezones": [
@@ -77,6 +97,11 @@
       "flag": "🇦🇸",
       "phonecode": "+1-684",
       "currency": "USD",
+      "locales": [
+         {
+            "AR": "ساموا الأمريكية"
+         }
+      ],
       "latitude": "-14.33333333",
       "longitude": "-170.00000000",
       "timezones": [
@@ -95,6 +120,11 @@
       "flag": "🇦🇩",
       "phonecode": "376",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "أندورا"
+         }
+      ],
       "latitude": "42.50000000",
       "longitude": "1.50000000",
       "timezones": [
@@ -113,6 +143,11 @@
       "flag": "🇦🇴",
       "phonecode": "244",
       "currency": "AOA",
+      "locales": [
+         {
+            "AR": "أنغولا"
+         }
+      ],
       "latitude": "-12.50000000",
       "longitude": "18.50000000",
       "timezones": [
@@ -131,6 +166,11 @@
       "flag": "🇦🇮",
       "phonecode": "+1-264",
       "currency": "XCD",
+      "locales": [
+         {
+            "AR": "أنغيلا"
+         }
+      ],
       "latitude": "18.25000000",
       "longitude": "-63.16666666",
       "timezones": [
@@ -149,6 +189,11 @@
       "flag": "🇦🇶",
       "phonecode": "672",
       "currency": "AAD",
+      "locales": [
+         {
+            "AR": "القارة القطبية الجنوبية"
+         }
+      ],
       "latitude": "-74.65000000",
       "longitude": "4.48000000",
       "timezones": [
@@ -230,6 +275,11 @@
       "flag": "🇦🇬",
       "phonecode": "+1-268",
       "currency": "XCD",
+      "locales": [
+         {
+            "AR": "أنتيغوا وبربودا"
+         }
+      ],
       "latitude": "17.05000000",
       "longitude": "-61.80000000",
       "timezones": [
@@ -248,6 +298,11 @@
       "flag": "🇦🇷",
       "phonecode": "54",
       "currency": "ARS",
+      "locales": [
+         {
+            "AR": "الأرجنتين"
+         }
+      ],
       "latitude": "-34.00000000",
       "longitude": "-64.00000000",
       "timezones": [
@@ -343,6 +398,11 @@
       "flag": "🇦🇲",
       "phonecode": "374",
       "currency": "AMD",
+      "locales": [
+         {
+            "AR": "أرمينيا"
+         }
+      ],
       "latitude": "40.00000000",
       "longitude": "45.00000000",
       "timezones": [
@@ -361,6 +421,11 @@
       "flag": "🇦🇼",
       "phonecode": "297",
       "currency": "AWG",
+      "locales": [
+         {
+            "AR": "أروبا"
+         }
+      ],
       "latitude": "12.50000000",
       "longitude": "-69.96666666",
       "timezones": [
@@ -379,6 +444,11 @@
       "flag": "🇦🇺",
       "phonecode": "61",
       "currency": "AUD",
+      "locales": [
+         {
+            "AR": "أستراليا"
+         }
+      ],
       "latitude": "-27.00000000",
       "longitude": "133.00000000",
       "timezones": [
@@ -481,6 +551,11 @@
       "flag": "🇦🇹",
       "phonecode": "43",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "النمسا"
+         }
+      ],
       "latitude": "47.33333333",
       "longitude": "13.33333333",
       "timezones": [
@@ -499,6 +574,11 @@
       "flag": "🇦🇿",
       "phonecode": "994",
       "currency": "AZN",
+      "locales": [
+         {
+            "AR": "أذربيجان"
+         }
+      ],
       "latitude": "40.50000000",
       "longitude": "47.50000000",
       "timezones": [
@@ -517,6 +597,11 @@
       "flag": "🇧🇸",
       "phonecode": "+1-242",
       "currency": "BSD",
+      "locales": [
+         {
+            "AR": "جزر البهاما"
+         }
+      ],
       "latitude": "24.25000000",
       "longitude": "-76.00000000",
       "timezones": [
@@ -535,6 +620,11 @@
       "flag": "🇧🇭",
       "phonecode": "973",
       "currency": "BHD",
+      "locales": [
+         {
+            "AR": "البحرين"
+         }
+      ],
       "latitude": "26.00000000",
       "longitude": "50.55000000",
       "timezones": [
@@ -553,6 +643,11 @@
       "flag": "🇧🇩",
       "phonecode": "880",
       "currency": "BDT",
+      "locales": [
+         {
+            "AR": "بنغلاديش"
+         }
+      ],
       "latitude": "24.00000000",
       "longitude": "90.00000000",
       "timezones": [
@@ -571,6 +666,11 @@
       "flag": "🇧🇧",
       "phonecode": "+1-246",
       "currency": "BBD",
+      "locales": [
+         {
+            "AR": "بربادوس"
+         }
+      ],
       "latitude": "13.16666666",
       "longitude": "-59.53333333",
       "timezones": [
@@ -589,6 +689,11 @@
       "flag": "🇧🇾",
       "phonecode": "375",
       "currency": "BYN",
+      "locales": [
+         {
+            "AR": "بيلاروسيا"
+         }
+      ],
       "latitude": "53.00000000",
       "longitude": "28.00000000",
       "timezones": [
@@ -607,6 +712,11 @@
       "flag": "🇧🇪",
       "phonecode": "32",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "بلجيكا"
+         }
+      ],
       "latitude": "50.83333333",
       "longitude": "4.00000000",
       "timezones": [
@@ -625,6 +735,11 @@
       "flag": "🇧🇿",
       "phonecode": "501",
       "currency": "BZD",
+      "locales": [
+         {
+            "AR": "بليز"
+         }
+      ],
       "latitude": "17.25000000",
       "longitude": "-88.75000000",
       "timezones": [
@@ -643,6 +758,11 @@
       "flag": "🇧🇯",
       "phonecode": "229",
       "currency": "XOF",
+      "locales": [
+         {
+            "AR": "بنين"
+         }
+      ],
       "latitude": "9.50000000",
       "longitude": "2.25000000",
       "timezones": [
@@ -661,6 +781,11 @@
       "flag": "🇧🇲",
       "phonecode": "+1-441",
       "currency": "BMD",
+      "locales": [
+         {
+            "AR": "برمودا"
+         }
+      ],
       "latitude": "32.33333333",
       "longitude": "-64.75000000",
       "timezones": [
@@ -679,6 +804,11 @@
       "flag": "🇧🇹",
       "phonecode": "975",
       "currency": "BTN",
+      "locales": [
+         {
+            "AR": "بوتان"
+         }
+      ],
       "latitude": "27.50000000",
       "longitude": "90.50000000",
       "timezones": [
@@ -697,6 +827,11 @@
       "flag": "🇧🇴",
       "phonecode": "591",
       "currency": "BOB",
+      "locales": [
+         {
+            "AR": "بوليفيا"
+         }
+      ],
       "latitude": "-17.00000000",
       "longitude": "-65.00000000",
       "timezones": [
@@ -715,6 +850,11 @@
       "flag": "🇧🇦",
       "phonecode": "387",
       "currency": "BAM",
+      "locales": [
+         {
+            "AR": "البوسنة والهرسك"
+         }
+      ],
       "latitude": "44.00000000",
       "longitude": "18.00000000",
       "timezones": [
@@ -733,6 +873,11 @@
       "flag": "🇧🇼",
       "phonecode": "267",
       "currency": "BWP",
+      "locales": [
+         {
+            "AR": "بوتسوانا"
+         }
+      ],
       "latitude": "-22.00000000",
       "longitude": "24.00000000",
       "timezones": [
@@ -751,6 +896,11 @@
       "flag": "🇧🇻",
       "phonecode": "0055",
       "currency": "NOK",
+      "locales": [
+         {
+            "AR": "جزيرة بوفيه"
+         }
+      ],
       "latitude": "-54.43333333",
       "longitude": "3.40000000",
       "timezones": [
@@ -769,6 +919,11 @@
       "flag": "🇧🇷",
       "phonecode": "55",
       "currency": "BRL",
+      "locales": [
+         {
+            "AR": "البرازيل"
+         }
+      ],
       "latitude": "-10.00000000",
       "longitude": "-55.00000000",
       "timezones": [
@@ -892,6 +1047,11 @@
       "flag": "🇮🇴",
       "phonecode": "246",
       "currency": "USD",
+      "locales": [
+         {
+            "AR": "إقليم المحيط الهندي البريطاني"
+         }
+      ],
       "latitude": "-6.00000000",
       "longitude": "71.50000000",
       "timezones": [
@@ -910,6 +1070,11 @@
       "flag": "🇧🇳",
       "phonecode": "673",
       "currency": "BND",
+      "locales": [
+         {
+            "AR": "بروناي"
+         }
+      ],
       "latitude": "4.50000000",
       "longitude": "114.66666666",
       "timezones": [
@@ -928,6 +1093,11 @@
       "flag": "🇧🇬",
       "phonecode": "359",
       "currency": "BGN",
+      "locales": [
+         {
+            "AR": "بلغاريا"
+         }
+      ],
       "latitude": "43.00000000",
       "longitude": "25.00000000",
       "timezones": [
@@ -946,6 +1116,11 @@
       "flag": "🇧🇫",
       "phonecode": "226",
       "currency": "XOF",
+      "locales": [
+         {
+            "AR": "بوركينا فاسو"
+         }
+      ],
       "latitude": "13.00000000",
       "longitude": "-2.00000000",
       "timezones": [
@@ -964,6 +1139,11 @@
       "flag": "🇧🇮",
       "phonecode": "257",
       "currency": "BIF",
+      "locales": [
+         {
+            "AR": "بوروندي"
+         }
+      ],
       "latitude": "-3.50000000",
       "longitude": "30.00000000",
       "timezones": [
@@ -982,6 +1162,11 @@
       "flag": "🇰🇭",
       "phonecode": "855",
       "currency": "KHR",
+      "locales": [
+         {
+            "AR": "كمبوديا"
+         }
+      ],
       "latitude": "13.00000000",
       "longitude": "105.00000000",
       "timezones": [
@@ -1000,6 +1185,11 @@
       "flag": "🇨🇲",
       "phonecode": "237",
       "currency": "XAF",
+      "locales": [
+         {
+            "AR": "الكاميرون"
+         }
+      ],
       "latitude": "6.00000000",
       "longitude": "12.00000000",
       "timezones": [
@@ -1018,6 +1208,11 @@
       "flag": "🇨🇦",
       "phonecode": "1",
       "currency": "CAD",
+      "locales": [
+         {
+            "AR": "كندا"
+         }
+      ],
       "latitude": "60.00000000",
       "longitude": "-95.00000000",
       "timezones": [
@@ -1225,6 +1420,11 @@
       "flag": "🇨🇻",
       "phonecode": "238",
       "currency": "CVE",
+      "locales": [
+         {
+            "AR": "الرأس الأخضر"
+         }
+      ],
       "latitude": "16.00000000",
       "longitude": "-24.00000000",
       "timezones": [
@@ -1243,6 +1443,11 @@
       "flag": "🇰🇾",
       "phonecode": "+1-345",
       "currency": "KYD",
+      "locales": [
+         {
+            "AR": "جزر كايمان"
+         }
+      ],
       "latitude": "19.50000000",
       "longitude": "-80.50000000",
       "timezones": [
@@ -1261,6 +1466,11 @@
       "flag": "🇨🇫",
       "phonecode": "236",
       "currency": "XAF",
+      "locales": [
+         {
+            "AR": "جمهورية أفريقيا الوسطى"
+         }
+      ],
       "latitude": "7.00000000",
       "longitude": "21.00000000",
       "timezones": [
@@ -1279,6 +1489,11 @@
       "flag": "🇹🇩",
       "phonecode": "235",
       "currency": "XAF",
+      "locales": [
+         {
+            "AR": "تشاد"
+         }
+      ],
       "latitude": "15.00000000",
       "longitude": "19.00000000",
       "timezones": [
@@ -1297,6 +1512,11 @@
       "flag": "🇨🇱",
       "phonecode": "56",
       "currency": "CLP",
+      "locales": [
+         {
+            "AR": "شيلي"
+         }
+      ],
       "latitude": "-30.00000000",
       "longitude": "-71.00000000",
       "timezones": [
@@ -1329,6 +1549,11 @@
       "flag": "🇨🇳",
       "phonecode": "86",
       "currency": "CNY",
+      "locales": [
+         {
+            "AR": "الصين"
+         }
+      ],
       "latitude": "35.00000000",
       "longitude": "105.00000000",
       "timezones": [
@@ -1354,6 +1579,11 @@
       "flag": "🇨🇽",
       "phonecode": "61",
       "currency": "AUD",
+      "locales": [
+         {
+            "AR": "جزيرة عيد الميلاد"
+         }
+      ],
       "latitude": "-10.50000000",
       "longitude": "105.66666666",
       "timezones": [
@@ -1372,6 +1602,11 @@
       "flag": "🇨🇨",
       "phonecode": "61",
       "currency": "AUD",
+      "locales": [
+         {
+            "AR": "جزر كوكوس (كيلينغ)."
+         }
+      ],
       "latitude": "-12.50000000",
       "longitude": "96.83333333",
       "timezones": [
@@ -1390,6 +1625,11 @@
       "flag": "🇨🇴",
       "phonecode": "57",
       "currency": "COP",
+      "locales": [
+         {
+            "AR": "كولومبيا"
+         }
+      ],
       "latitude": "4.00000000",
       "longitude": "-72.00000000",
       "timezones": [
@@ -1408,6 +1648,11 @@
       "flag": "🇰🇲",
       "phonecode": "269",
       "currency": "KMF",
+      "locales": [
+         {
+            "AR": "جزر القمر"
+         }
+      ],
       "latitude": "-12.16666666",
       "longitude": "44.25000000",
       "timezones": [
@@ -1426,6 +1671,11 @@
       "flag": "🇨🇬",
       "phonecode": "242",
       "currency": "XAF",
+      "locales": [
+         {
+            "AR": "الكونغو"
+         }
+      ],
       "latitude": "-1.00000000",
       "longitude": "15.00000000",
       "timezones": [
@@ -1444,6 +1694,11 @@
       "flag": "🇨🇩",
       "phonecode": "243",
       "currency": "CDF",
+      "locales": [
+         {
+            "AR": "جمهورية الكونغو الديمقراطية"
+         }
+      ],
       "latitude": "0.00000000",
       "longitude": "25.00000000",
       "timezones": [
@@ -1469,6 +1724,11 @@
       "flag": "🇨🇰",
       "phonecode": "682",
       "currency": "NZD",
+      "locales": [
+         {
+            "AR": "جزر كوك"
+         }
+      ],
       "latitude": "-21.23333333",
       "longitude": "-159.76666666",
       "timezones": [
@@ -1487,6 +1747,11 @@
       "flag": "🇨🇷",
       "phonecode": "506",
       "currency": "CRC",
+      "locales": [
+         {
+            "AR": "كوستاريكا"
+         }
+      ],
       "latitude": "10.00000000",
       "longitude": "-84.00000000",
       "timezones": [
@@ -1505,6 +1770,11 @@
       "flag": "🇨🇮",
       "phonecode": "225",
       "currency": "XOF",
+      "locales": [
+         {
+            "AR": "كوت ديفوار (ساحل العاج)"
+         }
+      ],
       "latitude": "8.00000000",
       "longitude": "-5.00000000",
       "timezones": [
@@ -1523,6 +1793,11 @@
       "flag": "🇭🇷",
       "phonecode": "385",
       "currency": "HRK",
+      "locales": [
+         {
+            "AR": "كرواتيا"
+         }
+      ],
       "latitude": "45.16666666",
       "longitude": "15.50000000",
       "timezones": [
@@ -1541,6 +1816,11 @@
       "flag": "🇨🇺",
       "phonecode": "53",
       "currency": "CUP",
+      "locales": [
+         {
+            "AR": "كوبا"
+         }
+      ],
       "latitude": "21.50000000",
       "longitude": "-80.00000000",
       "timezones": [
@@ -1559,6 +1839,11 @@
       "flag": "🇨🇾",
       "phonecode": "357",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "قبرص"
+         }
+      ],
       "latitude": "35.00000000",
       "longitude": "33.00000000",
       "timezones": [
@@ -1584,6 +1869,11 @@
       "flag": "🇨🇿",
       "phonecode": "420",
       "currency": "CZK",
+      "locales": [
+         {
+            "AR": "الجمهورية التشيكية"
+         }
+      ],
       "latitude": "49.75000000",
       "longitude": "15.50000000",
       "timezones": [
@@ -1602,6 +1892,11 @@
       "flag": "🇩🇰",
       "phonecode": "45",
       "currency": "DKK",
+      "locales": [
+         {
+            "AR": "الدنمارك"
+         }
+      ],
       "latitude": "56.00000000",
       "longitude": "10.00000000",
       "timezones": [
@@ -1620,6 +1915,11 @@
       "flag": "🇩🇯",
       "phonecode": "253",
       "currency": "DJF",
+      "locales": [
+         {
+            "AR": "جيبوتي"
+         }
+      ],
       "latitude": "11.50000000",
       "longitude": "43.00000000",
       "timezones": [
@@ -1638,6 +1938,11 @@
       "flag": "🇩🇲",
       "phonecode": "+1-767",
       "currency": "XCD",
+      "locales": [
+         {
+            "AR": "دومينيكا"
+         }
+      ],
       "latitude": "15.41666666",
       "longitude": "-61.33333333",
       "timezones": [
@@ -1656,6 +1961,11 @@
       "flag": "🇩🇴",
       "phonecode": "+1-809 and 1-829",
       "currency": "DOP",
+      "locales": [
+         {
+            "AR": "جمهورية الدومينيكان"
+         }
+      ],
       "latitude": "19.00000000",
       "longitude": "-70.66666666",
       "timezones": [
@@ -1674,6 +1984,11 @@
       "flag": "🇹🇱",
       "phonecode": "670",
       "currency": "USD",
+      "locales": [
+         {
+            "AR": "تيمور الشرقية"
+         }
+      ],
       "latitude": "-8.83333333",
       "longitude": "125.91666666",
       "timezones": [
@@ -1692,6 +2007,11 @@
       "flag": "🇪🇨",
       "phonecode": "593",
       "currency": "USD",
+      "locales": [
+         {
+            "AR": "الاكوادور"
+         }
+      ],
       "latitude": "-2.00000000",
       "longitude": "-77.50000000",
       "timezones": [
@@ -1717,6 +2037,11 @@
       "flag": "🇪🇬",
       "phonecode": "20",
       "currency": "EGP",
+      "locales": [
+         {
+            "AR": "مصر"
+         }
+      ],
       "latitude": "27.00000000",
       "longitude": "30.00000000",
       "timezones": [
@@ -1735,6 +2060,11 @@
       "flag": "🇸🇻",
       "phonecode": "503",
       "currency": "USD",
+      "locales": [
+         {
+            "AR": "السلفادور"
+         }
+      ],
       "latitude": "13.83333333",
       "longitude": "-88.91666666",
       "timezones": [
@@ -1753,6 +2083,11 @@
       "flag": "🇬🇶",
       "phonecode": "240",
       "currency": "XAF",
+      "locales": [
+         {
+            "AR": "غينيا الاستوائية"
+         }
+      ],
       "latitude": "2.00000000",
       "longitude": "10.00000000",
       "timezones": [
@@ -1771,6 +2106,11 @@
       "flag": "🇪🇷",
       "phonecode": "291",
       "currency": "ERN",
+      "locales": [
+         {
+            "AR": "إريتريا"
+         }
+      ],
       "latitude": "15.00000000",
       "longitude": "39.00000000",
       "timezones": [
@@ -1789,6 +2129,11 @@
       "flag": "🇪🇪",
       "phonecode": "372",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "إستونيا"
+         }
+      ],
       "latitude": "59.00000000",
       "longitude": "26.00000000",
       "timezones": [
@@ -1807,6 +2152,11 @@
       "flag": "🇪🇹",
       "phonecode": "251",
       "currency": "ETB",
+      "locales": [
+         {
+            "AR": "أثيوبيا"
+         }
+      ],
       "latitude": "8.00000000",
       "longitude": "38.00000000",
       "timezones": [
@@ -1825,6 +2175,11 @@
       "flag": "🇫🇰",
       "phonecode": "500",
       "currency": "FKP",
+      "locales": [
+         {
+            "AR": "جزر فوكلاند"
+         }
+      ],
       "latitude": "-51.75000000",
       "longitude": "-59.00000000",
       "timezones": [
@@ -1843,6 +2198,11 @@
       "flag": "🇫🇴",
       "phonecode": "298",
       "currency": "DKK",
+      "locales": [
+         {
+            "AR": "جزر فارو"
+         }
+      ],
       "latitude": "62.00000000",
       "longitude": "-7.00000000",
       "timezones": [
@@ -1861,6 +2221,11 @@
       "flag": "🇫🇯",
       "phonecode": "679",
       "currency": "FJD",
+      "locales": [
+         {
+            "AR": "جزر فيجي"
+         }
+      ],
       "latitude": "-18.00000000",
       "longitude": "175.00000000",
       "timezones": [
@@ -1879,6 +2244,11 @@
       "flag": "🇫🇮",
       "phonecode": "358",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "فنلندا"
+         }
+      ],
       "latitude": "64.00000000",
       "longitude": "26.00000000",
       "timezones": [
@@ -1897,6 +2267,11 @@
       "flag": "🇫🇷",
       "phonecode": "33",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "فرنسا"
+         }
+      ],
       "latitude": "46.00000000",
       "longitude": "2.00000000",
       "timezones": [
@@ -1915,6 +2290,11 @@
       "flag": "🇬🇫",
       "phonecode": "594",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "غيانا الفرنسية"
+         }
+      ],
       "latitude": "4.00000000",
       "longitude": "-53.00000000",
       "timezones": [
@@ -1933,6 +2313,11 @@
       "flag": "🇵🇫",
       "phonecode": "689",
       "currency": "XPF",
+      "locales": [
+         {
+            "AR": "بولينيزيا الفرنسية"
+         }
+      ],
       "latitude": "-15.00000000",
       "longitude": "-140.00000000",
       "timezones": [
@@ -1965,6 +2350,11 @@
       "flag": "🇹🇫",
       "phonecode": "262",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "الأراضي الجنوبية الفرنسية"
+         }
+      ],
       "latitude": "-49.25000000",
       "longitude": "69.16700000",
       "timezones": [
@@ -1983,6 +2373,11 @@
       "flag": "🇬🇦",
       "phonecode": "241",
       "currency": "XAF",
+      "locales": [
+         {
+            "AR": "الجابون"
+         }
+      ],
       "latitude": "-1.00000000",
       "longitude": "11.75000000",
       "timezones": [
@@ -2001,6 +2396,11 @@
       "flag": "🇬🇲",
       "phonecode": "220",
       "currency": "GMD",
+      "locales": [
+         {
+            "AR": "غامبيا"
+         }
+      ],
       "latitude": "13.46666666",
       "longitude": "-16.56666666",
       "timezones": [
@@ -2019,6 +2419,11 @@
       "flag": "🇬🇪",
       "phonecode": "995",
       "currency": "GEL",
+      "locales": [
+         {
+            "AR": "جورجيا"
+         }
+      ],
       "latitude": "42.00000000",
       "longitude": "43.50000000",
       "timezones": [
@@ -2037,6 +2442,11 @@
       "flag": "🇩🇪",
       "phonecode": "49",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "ألمانيا"
+         }
+      ],
       "latitude": "51.00000000",
       "longitude": "9.00000000",
       "timezones": [
@@ -2062,6 +2472,11 @@
       "flag": "🇬🇭",
       "phonecode": "233",
       "currency": "GHS",
+      "locales": [
+         {
+            "AR": "غانا"
+         }
+      ],
       "latitude": "8.00000000",
       "longitude": "-2.00000000",
       "timezones": [
@@ -2080,6 +2495,11 @@
       "flag": "🇬🇮",
       "phonecode": "350",
       "currency": "GIP",
+      "locales": [
+         {
+            "AR": "جبل طارق"
+         }
+      ],
       "latitude": "36.13333333",
       "longitude": "-5.35000000",
       "timezones": [
@@ -2098,6 +2518,11 @@
       "flag": "🇬🇷",
       "phonecode": "30",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "اليونان"
+         }
+      ],
       "latitude": "39.00000000",
       "longitude": "22.00000000",
       "timezones": [
@@ -2116,6 +2541,11 @@
       "flag": "🇬🇱",
       "phonecode": "299",
       "currency": "DKK",
+      "locales": [
+         {
+            "AR": "جرينلاند"
+         }
+      ],
       "latitude": "72.00000000",
       "longitude": "-40.00000000",
       "timezones": [
@@ -2155,6 +2585,11 @@
       "flag": "🇬🇩",
       "phonecode": "+1-473",
       "currency": "XCD",
+      "locales": [
+         {
+            "AR": "غرينادا"
+         }
+      ],
       "latitude": "12.11666666",
       "longitude": "-61.66666666",
       "timezones": [
@@ -2173,6 +2608,11 @@
       "flag": "🇬🇵",
       "phonecode": "590",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "جوادلوب"
+         }
+      ],
       "latitude": "16.25000000",
       "longitude": "-61.58333300",
       "timezones": [
@@ -2191,6 +2631,11 @@
       "flag": "🇬🇺",
       "phonecode": "+1-671",
       "currency": "USD",
+      "locales": [
+         {
+            "AR": "غوام"
+         }
+      ],
       "latitude": "13.46666666",
       "longitude": "144.78333333",
       "timezones": [
@@ -2209,6 +2654,11 @@
       "flag": "🇬🇹",
       "phonecode": "502",
       "currency": "GTQ",
+      "locales": [
+         {
+            "AR": "غواتيمالا"
+         }
+      ],
       "latitude": "15.50000000",
       "longitude": "-90.25000000",
       "timezones": [
@@ -2227,6 +2677,11 @@
       "flag": "🇬🇬",
       "phonecode": "+44-1481",
       "currency": "GBP",
+      "locales": [
+         {
+            "AR": "غيرنسي وألدرني"
+         }
+      ],
       "latitude": "49.46666666",
       "longitude": "-2.58333333",
       "timezones": [
@@ -2245,6 +2700,11 @@
       "flag": "🇬🇳",
       "phonecode": "224",
       "currency": "GNF",
+      "locales": [
+         {
+            "AR": "غينيا"
+         }
+      ],
       "latitude": "11.00000000",
       "longitude": "-10.00000000",
       "timezones": [
@@ -2263,6 +2723,11 @@
       "flag": "🇬🇼",
       "phonecode": "245",
       "currency": "XOF",
+      "locales": [
+         {
+            "AR": "غينيا بيساو"
+         }
+      ],
       "latitude": "12.00000000",
       "longitude": "-15.00000000",
       "timezones": [
@@ -2281,6 +2746,11 @@
       "flag": "🇬🇾",
       "phonecode": "592",
       "currency": "GYD",
+      "locales": [
+         {
+            "AR": "غيانا"
+         }
+      ],
       "latitude": "5.00000000",
       "longitude": "-59.00000000",
       "timezones": [
@@ -2299,6 +2769,11 @@
       "flag": "🇭🇹",
       "phonecode": "509",
       "currency": "HTG",
+      "locales": [
+         {
+            "AR": "هايتي"
+         }
+      ],
       "latitude": "19.00000000",
       "longitude": "-72.41666666",
       "timezones": [
@@ -2317,6 +2792,11 @@
       "flag": "🇭🇲",
       "phonecode": "672",
       "currency": "AUD",
+      "locales": [
+         {
+            "AR": "جزيرة هيرد وجزر ماكدونالد"
+         }
+      ],
       "latitude": "-53.10000000",
       "longitude": "72.51666666",
       "timezones": [
@@ -2335,6 +2815,11 @@
       "flag": "🇭🇳",
       "phonecode": "504",
       "currency": "HNL",
+      "locales": [
+         {
+            "AR": "هندوراس"
+         }
+      ],
       "latitude": "15.00000000",
       "longitude": "-86.50000000",
       "timezones": [
@@ -2353,6 +2838,11 @@
       "flag": "🇭🇰",
       "phonecode": "852",
       "currency": "HKD",
+      "locales": [
+         {
+            "AR": "منطقة هونغ كونغ الإدارية الخاصة"
+         }
+      ],
       "latitude": "22.25000000",
       "longitude": "114.16666666",
       "timezones": [
@@ -2371,6 +2861,11 @@
       "flag": "🇭🇺",
       "phonecode": "36",
       "currency": "HUF",
+      "locales": [
+         {
+            "AR": "هنغاريا"
+         }
+      ],
       "latitude": "47.00000000",
       "longitude": "20.00000000",
       "timezones": [
@@ -2389,6 +2884,11 @@
       "flag": "🇮🇸",
       "phonecode": "354",
       "currency": "ISK",
+      "locales": [
+         {
+            "AR": "أيسلندا"
+         }
+      ],
       "latitude": "65.00000000",
       "longitude": "-18.00000000",
       "timezones": [
@@ -2407,6 +2907,11 @@
       "flag": "🇮🇳",
       "phonecode": "91",
       "currency": "INR",
+      "locales": [
+         {
+            "AR": "الهند"
+         }
+      ],
       "latitude": "20.00000000",
       "longitude": "77.00000000",
       "timezones": [
@@ -2425,6 +2930,11 @@
       "flag": "🇮🇩",
       "phonecode": "62",
       "currency": "IDR",
+      "locales": [
+         {
+            "AR": "أندونيسيا"
+         }
+      ],
       "latitude": "-5.00000000",
       "longitude": "120.00000000",
       "timezones": [
@@ -2464,6 +2974,11 @@
       "flag": "🇮🇷",
       "phonecode": "98",
       "currency": "IRR",
+      "locales": [
+         {
+            "AR": "إيران"
+         }
+      ],
       "latitude": "32.00000000",
       "longitude": "53.00000000",
       "timezones": [
@@ -2482,6 +2997,11 @@
       "flag": "🇮🇶",
       "phonecode": "964",
       "currency": "IQD",
+      "locales": [
+         {
+            "AR": "العراق"
+         }
+      ],
       "latitude": "33.00000000",
       "longitude": "44.00000000",
       "timezones": [
@@ -2500,6 +3020,11 @@
       "flag": "🇮🇪",
       "phonecode": "353",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "أيرلندا"
+         }
+      ],
       "latitude": "53.00000000",
       "longitude": "-8.00000000",
       "timezones": [
@@ -2518,6 +3043,11 @@
       "flag": "🇮🇱",
       "phonecode": "972",
       "currency": "ILS",
+      "locales": [
+         {
+            "AR": "إسرائيل"
+         }
+      ],
       "latitude": "31.50000000",
       "longitude": "34.75000000",
       "timezones": [
@@ -2536,6 +3066,11 @@
       "flag": "🇮🇹",
       "phonecode": "39",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "إيطاليا"
+         }
+      ],
       "latitude": "42.83333333",
       "longitude": "12.83333333",
       "timezones": [
@@ -2554,6 +3089,11 @@
       "flag": "🇯🇲",
       "phonecode": "+1-876",
       "currency": "JMD",
+      "locales": [
+         {
+            "AR": "جامايكا"
+         }
+      ],
       "latitude": "18.25000000",
       "longitude": "-77.50000000",
       "timezones": [
@@ -2572,6 +3112,11 @@
       "flag": "🇯🇵",
       "phonecode": "81",
       "currency": "JPY",
+      "locales": [
+         {
+            "AR": "اليابان"
+         }
+      ],
       "latitude": "36.00000000",
       "longitude": "138.00000000",
       "timezones": [
@@ -2590,6 +3135,11 @@
       "flag": "🇯🇪",
       "phonecode": "+44-1534",
       "currency": "GBP",
+      "locales": [
+         {
+            "AR": "جيرسي"
+         }
+      ],
       "latitude": "49.25000000",
       "longitude": "-2.16666666",
       "timezones": [
@@ -2608,6 +3158,11 @@
       "flag": "🇯🇴",
       "phonecode": "962",
       "currency": "JOD",
+      "locales": [
+         {
+            "AR": "الأردن"
+         }
+      ],
       "latitude": "31.00000000",
       "longitude": "36.00000000",
       "timezones": [
@@ -2626,6 +3181,11 @@
       "flag": "🇰🇿",
       "phonecode": "7",
       "currency": "KZT",
+      "locales": [
+         {
+            "AR": "كازاخستان"
+         }
+      ],
       "latitude": "48.00000000",
       "longitude": "68.00000000",
       "timezones": [
@@ -2686,6 +3246,11 @@
       "flag": "🇰🇪",
       "phonecode": "254",
       "currency": "KES",
+      "locales": [
+         {
+            "AR": "كينيا"
+         }
+      ],
       "latitude": "1.00000000",
       "longitude": "38.00000000",
       "timezones": [
@@ -2704,6 +3269,11 @@
       "flag": "🇰🇮",
       "phonecode": "686",
       "currency": "AUD",
+      "locales": [
+         {
+            "AR": "كيريباتي"
+         }
+      ],
       "latitude": "1.41666666",
       "longitude": "173.00000000",
       "timezones": [
@@ -2736,6 +3306,11 @@
       "flag": "🇰🇵",
       "phonecode": "850",
       "currency": "KPW",
+      "locales": [
+         {
+            "AR": "كوريا الشمالية"
+         }
+      ],
       "latitude": "40.00000000",
       "longitude": "127.00000000",
       "timezones": [
@@ -2754,6 +3329,11 @@
       "flag": "🇰🇷",
       "phonecode": "82",
       "currency": "KRW",
+      "locales": [
+         {
+            "AR": "كوريا الجنوبية"
+         }
+      ],
       "latitude": "37.00000000",
       "longitude": "127.50000000",
       "timezones": [
@@ -2772,6 +3352,11 @@
       "flag": "🇰🇼",
       "phonecode": "965",
       "currency": "KWD",
+      "locales": [
+         {
+            "AR": "الكويت"
+         }
+      ],
       "latitude": "29.50000000",
       "longitude": "45.75000000",
       "timezones": [
@@ -2790,6 +3375,11 @@
       "flag": "🇰🇬",
       "phonecode": "996",
       "currency": "KGS",
+      "locales": [
+         {
+            "AR": "قيرغيزستان"
+         }
+      ],
       "latitude": "41.00000000",
       "longitude": "75.00000000",
       "timezones": [
@@ -2808,6 +3398,11 @@
       "flag": "🇱🇦",
       "phonecode": "856",
       "currency": "LAK",
+      "locales": [
+         {
+            "AR": "لاوس"
+         }
+      ],
       "latitude": "18.00000000",
       "longitude": "105.00000000",
       "timezones": [
@@ -2826,6 +3421,11 @@
       "flag": "🇱🇻",
       "phonecode": "371",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "لاتفيا"
+         }
+      ],
       "latitude": "57.00000000",
       "longitude": "25.00000000",
       "timezones": [
@@ -2844,6 +3444,11 @@
       "flag": "🇱🇧",
       "phonecode": "961",
       "currency": "LBP",
+      "locales": [
+         {
+            "AR": "لبنان"
+         }
+      ],
       "latitude": "33.83333333",
       "longitude": "35.83333333",
       "timezones": [
@@ -2862,6 +3467,11 @@
       "flag": "🇱🇸",
       "phonecode": "266",
       "currency": "LSL",
+      "locales": [
+         {
+            "AR": "ليسوتو"
+         }
+      ],
       "latitude": "-29.50000000",
       "longitude": "28.50000000",
       "timezones": [
@@ -2880,6 +3490,11 @@
       "flag": "🇱🇷",
       "phonecode": "231",
       "currency": "LRD",
+      "locales": [
+         {
+            "AR": "ليبيريا"
+         }
+      ],
       "latitude": "6.50000000",
       "longitude": "-9.50000000",
       "timezones": [
@@ -2898,6 +3513,11 @@
       "flag": "🇱🇾",
       "phonecode": "218",
       "currency": "LYD",
+      "locales": [
+         {
+            "AR": "ليبيا"
+         }
+      ],
       "latitude": "25.00000000",
       "longitude": "17.00000000",
       "timezones": [
@@ -2916,6 +3536,11 @@
       "flag": "🇱🇮",
       "phonecode": "423",
       "currency": "CHF",
+      "locales": [
+         {
+            "AR": "ليختنشتاين"
+         }
+      ],
       "latitude": "47.26666666",
       "longitude": "9.53333333",
       "timezones": [
@@ -2934,6 +3559,11 @@
       "flag": "🇱🇹",
       "phonecode": "370",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "ليتوانيا"
+         }
+      ],
       "latitude": "56.00000000",
       "longitude": "24.00000000",
       "timezones": [
@@ -2952,6 +3582,11 @@
       "flag": "🇱🇺",
       "phonecode": "352",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "لوكسمبورغ"
+         }
+      ],
       "latitude": "49.75000000",
       "longitude": "6.16666666",
       "timezones": [
@@ -2970,6 +3605,11 @@
       "flag": "🇲🇴",
       "phonecode": "853",
       "currency": "MOP",
+      "locales": [
+         {
+            "AR": "منطقة ماكاو الإدارية الخاصة"
+         }
+      ],
       "latitude": "22.16666666",
       "longitude": "113.55000000",
       "timezones": [
@@ -2988,6 +3628,11 @@
       "flag": "🇲🇰",
       "phonecode": "389",
       "currency": "MKD",
+      "locales": [
+         {
+            "AR": "مقدونيا"
+         }
+      ],
       "latitude": "41.83333333",
       "longitude": "22.00000000",
       "timezones": [
@@ -3006,6 +3651,11 @@
       "flag": "🇲🇬",
       "phonecode": "261",
       "currency": "MGA",
+      "locales": [
+         {
+            "AR": "مدغشقر"
+         }
+      ],
       "latitude": "-20.00000000",
       "longitude": "47.00000000",
       "timezones": [
@@ -3024,6 +3674,11 @@
       "flag": "🇲🇼",
       "phonecode": "265",
       "currency": "MWK",
+      "locales": [
+         {
+            "AR": "ملاوي"
+         }
+      ],
       "latitude": "-13.50000000",
       "longitude": "34.00000000",
       "timezones": [
@@ -3042,6 +3697,11 @@
       "flag": "🇲🇾",
       "phonecode": "60",
       "currency": "MYR",
+      "locales": [
+         {
+            "AR": "ماليزيا"
+         }
+      ],
       "latitude": "2.50000000",
       "longitude": "112.50000000",
       "timezones": [
@@ -3067,6 +3727,11 @@
       "flag": "🇲🇻",
       "phonecode": "960",
       "currency": "MVR",
+      "locales": [
+         {
+            "AR": "جزر المالديف"
+         }
+      ],
       "latitude": "3.25000000",
       "longitude": "73.00000000",
       "timezones": [
@@ -3085,6 +3750,11 @@
       "flag": "🇲🇱",
       "phonecode": "223",
       "currency": "XOF",
+      "locales": [
+         {
+            "AR": "مالي"
+         }
+      ],
       "latitude": "17.00000000",
       "longitude": "-4.00000000",
       "timezones": [
@@ -3103,6 +3773,11 @@
       "flag": "🇲🇹",
       "phonecode": "356",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "مالطا"
+         }
+      ],
       "latitude": "35.83333333",
       "longitude": "14.58333333",
       "timezones": [
@@ -3121,6 +3796,11 @@
       "flag": "🇮🇲",
       "phonecode": "+44-1624",
       "currency": "GBP",
+      "locales": [
+         {
+            "AR": "مان (جزيرة)"
+         }
+      ],
       "latitude": "54.25000000",
       "longitude": "-4.50000000",
       "timezones": [
@@ -3139,6 +3819,11 @@
       "flag": "🇲🇭",
       "phonecode": "692",
       "currency": "USD",
+      "locales": [
+         {
+            "AR": "جزر مارشال"
+         }
+      ],
       "latitude": "9.00000000",
       "longitude": "168.00000000",
       "timezones": [
@@ -3164,6 +3849,11 @@
       "flag": "🇲🇶",
       "phonecode": "596",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "مارتينيك"
+         }
+      ],
       "latitude": "14.66666700",
       "longitude": "-61.00000000",
       "timezones": [
@@ -3182,6 +3872,11 @@
       "flag": "🇲🇷",
       "phonecode": "222",
       "currency": "MRO",
+      "locales": [
+         {
+            "AR": "موريتانيا"
+         }
+      ],
       "latitude": "20.00000000",
       "longitude": "-12.00000000",
       "timezones": [
@@ -3200,6 +3895,11 @@
       "flag": "🇲🇺",
       "phonecode": "230",
       "currency": "MUR",
+      "locales": [
+         {
+            "AR": "موريشيوس"
+         }
+      ],
       "latitude": "-20.28333333",
       "longitude": "57.55000000",
       "timezones": [
@@ -3218,6 +3918,11 @@
       "flag": "🇾🇹",
       "phonecode": "262",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "مايوت"
+         }
+      ],
       "latitude": "-12.83333333",
       "longitude": "45.16666666",
       "timezones": [
@@ -3236,6 +3941,11 @@
       "flag": "🇲🇽",
       "phonecode": "52",
       "currency": "MXN",
+      "locales": [
+         {
+            "AR": "المكسيك"
+         }
+      ],
       "latitude": "23.00000000",
       "longitude": "-102.00000000",
       "timezones": [
@@ -3324,6 +4034,11 @@
       "flag": "🇫🇲",
       "phonecode": "691",
       "currency": "USD",
+      "locales": [
+         {
+            "AR": "ميكرونيزيا"
+         }
+      ],
       "latitude": "6.91666666",
       "longitude": "158.25000000",
       "timezones": [
@@ -3356,6 +4071,11 @@
       "flag": "🇲🇩",
       "phonecode": "373",
       "currency": "MDL",
+      "locales": [
+         {
+            "AR": "مولدوفا"
+         }
+      ],
       "latitude": "47.00000000",
       "longitude": "29.00000000",
       "timezones": [
@@ -3374,6 +4094,11 @@
       "flag": "🇲🇨",
       "phonecode": "377",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "موناكو"
+         }
+      ],
       "latitude": "43.73333333",
       "longitude": "7.40000000",
       "timezones": [
@@ -3392,6 +4117,11 @@
       "flag": "🇲🇳",
       "phonecode": "976",
       "currency": "MNT",
+      "locales": [
+         {
+            "AR": "منغوليا"
+         }
+      ],
       "latitude": "46.00000000",
       "longitude": "105.00000000",
       "timezones": [
@@ -3424,6 +4154,11 @@
       "flag": "🇲🇪",
       "phonecode": "382",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "الجبل الأسود"
+         }
+      ],
       "latitude": "42.50000000",
       "longitude": "19.30000000",
       "timezones": [
@@ -3442,6 +4177,11 @@
       "flag": "🇲🇸",
       "phonecode": "+1-664",
       "currency": "XCD",
+      "locales": [
+         {
+            "AR": "مونتسيرات"
+         }
+      ],
       "latitude": "16.75000000",
       "longitude": "-62.20000000",
       "timezones": [
@@ -3460,6 +4200,11 @@
       "flag": "🇲🇦",
       "phonecode": "212",
       "currency": "MAD",
+      "locales": [
+         {
+            "AR": "المغرب"
+         }
+      ],
       "latitude": "32.00000000",
       "longitude": "-5.00000000",
       "timezones": [
@@ -3478,6 +4223,11 @@
       "flag": "🇲🇿",
       "phonecode": "258",
       "currency": "MZN",
+      "locales": [
+         {
+            "AR": "موزمبيق"
+         }
+      ],
       "latitude": "-18.25000000",
       "longitude": "35.00000000",
       "timezones": [
@@ -3496,6 +4246,11 @@
       "flag": "🇲🇲",
       "phonecode": "95",
       "currency": "MMK",
+      "locales": [
+         {
+            "AR": "ميانمار"
+         }
+      ],
       "latitude": "22.00000000",
       "longitude": "98.00000000",
       "timezones": [
@@ -3514,6 +4269,11 @@
       "flag": "🇳🇦",
       "phonecode": "264",
       "currency": "NAD",
+      "locales": [
+         {
+            "AR": "ناميبيا"
+         }
+      ],
       "latitude": "-22.00000000",
       "longitude": "17.00000000",
       "timezones": [
@@ -3532,6 +4292,11 @@
       "flag": "🇳🇷",
       "phonecode": "674",
       "currency": "AUD",
+      "locales": [
+         {
+            "AR": "ناورو"
+         }
+      ],
       "latitude": "-0.53333333",
       "longitude": "166.91666666",
       "timezones": [
@@ -3550,6 +4315,11 @@
       "flag": "🇳🇵",
       "phonecode": "977",
       "currency": "NPR",
+      "locales": [
+         {
+            "AR": "نيبال"
+         }
+      ],
       "latitude": "28.00000000",
       "longitude": "84.00000000",
       "timezones": [
@@ -3568,6 +4338,11 @@
       "flag": "🇧🇶",
       "phonecode": "599",
       "currency": "USD",
+      "locales": [
+         {
+            "AR": "بونير، سينت أوستاتيوس وسابا"
+         }
+      ],
       "latitude": "12.15000000",
       "longitude": "-68.26666700",
       "timezones": [
@@ -3586,6 +4361,11 @@
       "flag": "🇳🇱",
       "phonecode": "31",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "هولندا"
+         }
+      ],
       "latitude": "52.50000000",
       "longitude": "5.75000000",
       "timezones": [
@@ -3604,6 +4384,11 @@
       "flag": "🇳🇨",
       "phonecode": "687",
       "currency": "XPF",
+      "locales": [
+         {
+            "AR": "كاليدونيا الجديدة"
+         }
+      ],
       "latitude": "-21.50000000",
       "longitude": "165.50000000",
       "timezones": [
@@ -3622,6 +4407,11 @@
       "flag": "🇳🇿",
       "phonecode": "64",
       "currency": "NZD",
+      "locales": [
+         {
+            "AR": "نيوزيلندا"
+         }
+      ],
       "latitude": "-41.00000000",
       "longitude": "174.00000000",
       "timezones": [
@@ -3647,6 +4437,11 @@
       "flag": "🇳🇮",
       "phonecode": "505",
       "currency": "NIO",
+      "locales": [
+         {
+            "AR": "نيكاراغوا"
+         }
+      ],
       "latitude": "13.00000000",
       "longitude": "-85.00000000",
       "timezones": [
@@ -3665,6 +4460,11 @@
       "flag": "🇳🇪",
       "phonecode": "227",
       "currency": "XOF",
+      "locales": [
+         {
+            "AR": "النيجر"
+         }
+      ],
       "latitude": "16.00000000",
       "longitude": "8.00000000",
       "timezones": [
@@ -3683,6 +4483,11 @@
       "flag": "🇳🇬",
       "phonecode": "234",
       "currency": "NGN",
+      "locales": [
+         {
+            "AR": "نيجيريا"
+         }
+      ],
       "latitude": "10.00000000",
       "longitude": "8.00000000",
       "timezones": [
@@ -3701,6 +4506,11 @@
       "flag": "🇳🇺",
       "phonecode": "683",
       "currency": "NZD",
+      "locales": [
+         {
+            "AR": "نيوي"
+         }
+      ],
       "latitude": "-19.03333333",
       "longitude": "-169.86666666",
       "timezones": [
@@ -3719,6 +4529,11 @@
       "flag": "🇳🇫",
       "phonecode": "672",
       "currency": "AUD",
+      "locales": [
+         {
+            "AR": "جزيرة نورفولك"
+         }
+      ],
       "latitude": "-29.03333333",
       "longitude": "167.95000000",
       "timezones": [
@@ -3737,6 +4552,11 @@
       "flag": "🇲🇵",
       "phonecode": "+1-670",
       "currency": "USD",
+      "locales": [
+         {
+            "AR": "جزر ماريانا الشمالية"
+         }
+      ],
       "latitude": "15.20000000",
       "longitude": "145.75000000",
       "timezones": [
@@ -3755,6 +4575,11 @@
       "flag": "🇳🇴",
       "phonecode": "47",
       "currency": "NOK",
+      "locales": [
+         {
+            "AR": "النرويج"
+         }
+      ],
       "latitude": "62.00000000",
       "longitude": "10.00000000",
       "timezones": [
@@ -3773,6 +4598,11 @@
       "flag": "🇴🇲",
       "phonecode": "968",
       "currency": "OMR",
+      "locales": [
+         {
+            "AR": "عمان"
+         }
+      ],
       "latitude": "21.00000000",
       "longitude": "57.00000000",
       "timezones": [
@@ -3791,6 +4621,11 @@
       "flag": "🇵🇰",
       "phonecode": "92",
       "currency": "PKR",
+      "locales": [
+         {
+            "AR": "باكستان"
+         }
+      ],
       "latitude": "30.00000000",
       "longitude": "70.00000000",
       "timezones": [
@@ -3809,6 +4644,11 @@
       "flag": "🇵🇼",
       "phonecode": "680",
       "currency": "USD",
+      "locales": [
+         {
+            "AR": "بالاو"
+         }
+      ],
       "latitude": "7.50000000",
       "longitude": "134.50000000",
       "timezones": [
@@ -3827,6 +4667,11 @@
       "flag": "🇵🇸",
       "phonecode": "970",
       "currency": "ILS",
+      "locales": [
+         {
+            "AR": "الأراضي الفلسطينية المحتلة"
+         }
+      ],
       "latitude": "31.90000000",
       "longitude": "35.20000000",
       "timezones": [
@@ -3852,6 +4697,11 @@
       "flag": "🇵🇦",
       "phonecode": "507",
       "currency": "PAB",
+      "locales": [
+         {
+            "AR": "بنما"
+         }
+      ],
       "latitude": "9.00000000",
       "longitude": "-80.00000000",
       "timezones": [
@@ -3870,6 +4720,11 @@
       "flag": "🇵🇬",
       "phonecode": "675",
       "currency": "PGK",
+      "locales": [
+         {
+            "AR": "بابوا غينيا الجديدة"
+         }
+      ],
       "latitude": "-6.00000000",
       "longitude": "147.00000000",
       "timezones": [
@@ -3895,6 +4750,11 @@
       "flag": "🇵🇾",
       "phonecode": "595",
       "currency": "PYG",
+      "locales": [
+         {
+            "AR": "باراجواي"
+         }
+      ],
       "latitude": "-23.00000000",
       "longitude": "-58.00000000",
       "timezones": [
@@ -3913,6 +4773,11 @@
       "flag": "🇵🇪",
       "phonecode": "51",
       "currency": "PEN",
+      "locales": [
+         {
+            "AR": "بيرو"
+         }
+      ],
       "latitude": "-10.00000000",
       "longitude": "-76.00000000",
       "timezones": [
@@ -3931,6 +4796,11 @@
       "flag": "🇵🇭",
       "phonecode": "63",
       "currency": "PHP",
+      "locales": [
+         {
+            "AR": "فيلبيني"
+         }
+      ],
       "latitude": "13.00000000",
       "longitude": "122.00000000",
       "timezones": [
@@ -3949,6 +4819,11 @@
       "flag": "🇵🇳",
       "phonecode": "870",
       "currency": "NZD",
+      "locales": [
+         {
+            "AR": "جزيرة بيتكيرن"
+         }
+      ],
       "latitude": "-25.06666666",
       "longitude": "-130.10000000",
       "timezones": [
@@ -3967,6 +4842,11 @@
       "flag": "🇵🇱",
       "phonecode": "48",
       "currency": "PLN",
+      "locales": [
+         {
+            "AR": "بولندا"
+         }
+      ],
       "latitude": "52.00000000",
       "longitude": "20.00000000",
       "timezones": [
@@ -3985,6 +4865,11 @@
       "flag": "🇵🇹",
       "phonecode": "351",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "البرتغال"
+         }
+      ],
       "latitude": "39.50000000",
       "longitude": "-8.00000000",
       "timezones": [
@@ -4017,6 +4902,11 @@
       "flag": "🇵🇷",
       "phonecode": "+1-787 and 1-939",
       "currency": "USD",
+      "locales": [
+         {
+            "AR": "بورتوريكو"
+         }
+      ],
       "latitude": "18.25000000",
       "longitude": "-66.50000000",
       "timezones": [
@@ -4035,6 +4925,11 @@
       "flag": "🇶🇦",
       "phonecode": "974",
       "currency": "QAR",
+      "locales": [
+         {
+            "AR": "قطر"
+         }
+      ],
       "latitude": "25.50000000",
       "longitude": "51.25000000",
       "timezones": [
@@ -4053,6 +4948,11 @@
       "flag": "🇷🇪",
       "phonecode": "262",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "جمع شمل"
+         }
+      ],
       "latitude": "-21.15000000",
       "longitude": "55.50000000",
       "timezones": [
@@ -4071,6 +4971,11 @@
       "flag": "🇷🇴",
       "phonecode": "40",
       "currency": "RON",
+      "locales": [
+         {
+            "AR": "رومانيا"
+         }
+      ],
       "latitude": "46.00000000",
       "longitude": "25.00000000",
       "timezones": [
@@ -4089,6 +4994,11 @@
       "flag": "🇷🇺",
       "phonecode": "7",
       "currency": "RUB",
+      "locales": [
+         {
+            "AR": "روسيا"
+         }
+      ],
       "latitude": "60.00000000",
       "longitude": "100.00000000",
       "timezones": [
@@ -4282,6 +5192,11 @@
       "flag": "🇷🇼",
       "phonecode": "250",
       "currency": "RWF",
+      "locales": [
+         {
+            "AR": "رواندا"
+         }
+      ],
       "latitude": "-2.00000000",
       "longitude": "30.00000000",
       "timezones": [
@@ -4300,6 +5215,11 @@
       "flag": "🇸🇭",
       "phonecode": "290",
       "currency": "SHP",
+      "locales": [
+         {
+            "AR": "سانت هيلانة"
+         }
+      ],
       "latitude": "-15.95000000",
       "longitude": "-5.70000000",
       "timezones": [
@@ -4318,6 +5238,11 @@
       "flag": "🇰🇳",
       "phonecode": "+1-869",
       "currency": "XCD",
+      "locales": [
+         {
+            "AR": "سانت كيتس ونيفيس"
+         }
+      ],
       "latitude": "17.33333333",
       "longitude": "-62.75000000",
       "timezones": [
@@ -4336,6 +5261,11 @@
       "flag": "🇱🇨",
       "phonecode": "+1-758",
       "currency": "XCD",
+      "locales": [
+         {
+            "AR": "سانت لوسيا"
+         }
+      ],
       "latitude": "13.88333333",
       "longitude": "-60.96666666",
       "timezones": [
@@ -4354,6 +5284,11 @@
       "flag": "🇵🇲",
       "phonecode": "508",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "سان بيير وميكلون"
+         }
+      ],
       "latitude": "46.83333333",
       "longitude": "-56.33333333",
       "timezones": [
@@ -4372,6 +5307,11 @@
       "flag": "🇻🇨",
       "phonecode": "+1-784",
       "currency": "XCD",
+      "locales": [
+         {
+            "AR": "سانت فنسنت وجزر غرينادين"
+         }
+      ],
       "latitude": "13.25000000",
       "longitude": "-61.20000000",
       "timezones": [
@@ -4390,6 +5330,11 @@
       "flag": "🇧🇱",
       "phonecode": "590",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "سانت بارتيليمي"
+         }
+      ],
       "latitude": "18.50000000",
       "longitude": "-63.41666666",
       "timezones": [
@@ -4408,6 +5353,11 @@
       "flag": "🇲🇫",
       "phonecode": "590",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "سانت مارتن (الجزء الفرنسي)"
+         }
+      ],
       "latitude": "18.08333333",
       "longitude": "-63.95000000",
       "timezones": [
@@ -4426,6 +5376,11 @@
       "flag": "🇼🇸",
       "phonecode": "685",
       "currency": "WST",
+      "locales": [
+         {
+            "AR": "ساموا"
+         }
+      ],
       "latitude": "-13.58333333",
       "longitude": "-172.33333333",
       "timezones": [
@@ -4444,6 +5399,11 @@
       "flag": "🇸🇲",
       "phonecode": "378",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "سان مارينو"
+         }
+      ],
       "latitude": "43.76666666",
       "longitude": "12.41666666",
       "timezones": [
@@ -4462,6 +5422,11 @@
       "flag": "🇸🇹",
       "phonecode": "239",
       "currency": "STD",
+      "locales": [
+         {
+            "AR": "سان تومي وبرينسيبي"
+         }
+      ],
       "latitude": "1.00000000",
       "longitude": "7.00000000",
       "timezones": [
@@ -4480,6 +5445,11 @@
       "flag": "🇸🇦",
       "phonecode": "966",
       "currency": "SAR",
+      "locales": [
+         {
+            "AR": "المملكة العربية السعودية"
+         }
+      ],
       "latitude": "25.00000000",
       "longitude": "45.00000000",
       "timezones": [
@@ -4498,6 +5468,11 @@
       "flag": "🇸🇳",
       "phonecode": "221",
       "currency": "XOF",
+      "locales": [
+         {
+            "AR": "السنغال"
+         }
+      ],
       "latitude": "14.00000000",
       "longitude": "-14.00000000",
       "timezones": [
@@ -4516,6 +5491,11 @@
       "flag": "🇷🇸",
       "phonecode": "381",
       "currency": "RSD",
+      "locales": [
+         {
+            "AR": "صربيا"
+         }
+      ],
       "latitude": "44.00000000",
       "longitude": "21.00000000",
       "timezones": [
@@ -4534,6 +5514,11 @@
       "flag": "🇸🇨",
       "phonecode": "248",
       "currency": "SCR",
+      "locales": [
+         {
+            "AR": "سيشيل"
+         }
+      ],
       "latitude": "-4.58333333",
       "longitude": "55.66666666",
       "timezones": [
@@ -4552,6 +5537,11 @@
       "flag": "🇸🇱",
       "phonecode": "232",
       "currency": "SLL",
+      "locales": [
+         {
+            "AR": "سيراليون"
+         }
+      ],
       "latitude": "8.50000000",
       "longitude": "-11.50000000",
       "timezones": [
@@ -4570,6 +5560,11 @@
       "flag": "🇸🇬",
       "phonecode": "65",
       "currency": "SGD",
+      "locales": [
+         {
+            "AR": "سنغافورة"
+         }
+      ],
       "latitude": "1.36666666",
       "longitude": "103.80000000",
       "timezones": [
@@ -4588,6 +5583,11 @@
       "flag": "🇸🇰",
       "phonecode": "421",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "سلوفاكيا"
+         }
+      ],
       "latitude": "48.66666666",
       "longitude": "19.50000000",
       "timezones": [
@@ -4606,6 +5606,11 @@
       "flag": "🇸🇮",
       "phonecode": "386",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "سلوفينيا"
+         }
+      ],
       "latitude": "46.11666666",
       "longitude": "14.81666666",
       "timezones": [
@@ -4624,6 +5629,11 @@
       "flag": "🇸🇧",
       "phonecode": "677",
       "currency": "SBD",
+      "locales": [
+         {
+            "AR": "جزر سليمان"
+         }
+      ],
       "latitude": "-8.00000000",
       "longitude": "159.00000000",
       "timezones": [
@@ -4642,6 +5652,11 @@
       "flag": "🇸🇴",
       "phonecode": "252",
       "currency": "SOS",
+      "locales": [
+         {
+            "AR": "الصومال"
+         }
+      ],
       "latitude": "10.00000000",
       "longitude": "49.00000000",
       "timezones": [
@@ -4660,6 +5675,11 @@
       "flag": "🇿🇦",
       "phonecode": "27",
       "currency": "ZAR",
+      "locales": [
+         {
+            "AR": "جنوب أفريقيا"
+         }
+      ],
       "latitude": "-29.00000000",
       "longitude": "24.00000000",
       "timezones": [
@@ -4678,6 +5698,11 @@
       "flag": "🇬🇸",
       "phonecode": "500",
       "currency": "GBP",
+      "locales": [
+         {
+            "AR": "جورجيا الجنوبية"
+         }
+      ],
       "latitude": "-54.50000000",
       "longitude": "-37.00000000",
       "timezones": [
@@ -4696,6 +5721,11 @@
       "flag": "🇸🇸",
       "phonecode": "211",
       "currency": "SSP",
+      "locales": [
+         {
+            "AR": "جنوب السودان"
+         }
+      ],
       "latitude": "7.00000000",
       "longitude": "30.00000000",
       "timezones": [
@@ -4714,6 +5744,11 @@
       "flag": "🇪🇸",
       "phonecode": "34",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "إسبانيا"
+         }
+      ],
       "latitude": "40.00000000",
       "longitude": "-4.00000000",
       "timezones": [
@@ -4746,6 +5781,11 @@
       "flag": "🇱🇰",
       "phonecode": "94",
       "currency": "LKR",
+      "locales": [
+         {
+            "AR": "سريلانكا"
+         }
+      ],
       "latitude": "7.00000000",
       "longitude": "81.00000000",
       "timezones": [
@@ -4764,6 +5804,11 @@
       "flag": "🇸🇩",
       "phonecode": "249",
       "currency": "SDG",
+      "locales": [
+         {
+            "AR": "السودان"
+         }
+      ],
       "latitude": "15.00000000",
       "longitude": "30.00000000",
       "timezones": [
@@ -4782,6 +5827,11 @@
       "flag": "🇸🇷",
       "phonecode": "597",
       "currency": "SRD",
+      "locales": [
+         {
+            "AR": "سورينام"
+         }
+      ],
       "latitude": "4.00000000",
       "longitude": "-56.00000000",
       "timezones": [
@@ -4800,6 +5850,11 @@
       "flag": "🇸🇯",
       "phonecode": "47",
       "currency": "NOK",
+      "locales": [
+         {
+            "AR": "جزر سفالبارد وجان ماين"
+         }
+      ],
       "latitude": "78.00000000",
       "longitude": "20.00000000",
       "timezones": [
@@ -4818,6 +5873,11 @@
       "flag": "🇸🇿",
       "phonecode": "268",
       "currency": "SZL",
+      "locales": [
+         {
+            "AR": "سوازيلاند"
+         }
+      ],
       "latitude": "-26.50000000",
       "longitude": "31.50000000",
       "timezones": [
@@ -4836,6 +5896,11 @@
       "flag": "🇸🇪",
       "phonecode": "46",
       "currency": "SEK",
+      "locales": [
+         {
+            "AR": "السويد"
+         }
+      ],
       "latitude": "62.00000000",
       "longitude": "15.00000000",
       "timezones": [
@@ -4854,6 +5919,11 @@
       "flag": "🇨🇭",
       "phonecode": "41",
       "currency": "CHF",
+      "locales": [
+         {
+            "AR": "سويسرا"
+         }
+      ],
       "latitude": "47.00000000",
       "longitude": "8.00000000",
       "timezones": [
@@ -4872,6 +5942,11 @@
       "flag": "🇸🇾",
       "phonecode": "963",
       "currency": "SYP",
+      "locales": [
+         {
+            "AR": "سوريا"
+         }
+      ],
       "latitude": "35.00000000",
       "longitude": "38.00000000",
       "timezones": [
@@ -4890,6 +5965,11 @@
       "flag": "🇹🇼",
       "phonecode": "886",
       "currency": "TWD",
+      "locales": [
+         {
+            "AR": "تايوان"
+         }
+      ],
       "latitude": "23.50000000",
       "longitude": "121.00000000",
       "timezones": [
@@ -4908,6 +5988,11 @@
       "flag": "🇹🇯",
       "phonecode": "992",
       "currency": "TJS",
+      "locales": [
+         {
+            "AR": "طاجيكستان"
+         }
+      ],
       "latitude": "39.00000000",
       "longitude": "71.00000000",
       "timezones": [
@@ -4926,6 +6011,11 @@
       "flag": "🇹🇿",
       "phonecode": "255",
       "currency": "TZS",
+      "locales": [
+         {
+            "AR": "تنزانيا"
+         }
+      ],
       "latitude": "-6.00000000",
       "longitude": "35.00000000",
       "timezones": [
@@ -4944,6 +6034,11 @@
       "flag": "🇹🇭",
       "phonecode": "66",
       "currency": "THB",
+      "locales": [
+         {
+            "AR": "تايلاند"
+         }
+      ],
       "latitude": "15.00000000",
       "longitude": "100.00000000",
       "timezones": [
@@ -4962,6 +6057,11 @@
       "flag": "🇹🇬",
       "phonecode": "228",
       "currency": "XOF",
+      "locales": [
+         {
+            "AR": "توغو"
+         }
+      ],
       "latitude": "8.00000000",
       "longitude": "1.16666666",
       "timezones": [
@@ -4980,6 +6080,11 @@
       "flag": "🇹🇰",
       "phonecode": "690",
       "currency": "NZD",
+      "locales": [
+         {
+            "AR": "توكيلاو"
+         }
+      ],
       "latitude": "-9.00000000",
       "longitude": "-172.00000000",
       "timezones": [
@@ -4998,6 +6103,11 @@
       "flag": "🇹🇴",
       "phonecode": "676",
       "currency": "TOP",
+      "locales": [
+         {
+            "AR": "تونغا"
+         }
+      ],
       "latitude": "-20.00000000",
       "longitude": "-175.00000000",
       "timezones": [
@@ -5016,6 +6126,11 @@
       "flag": "🇹🇹",
       "phonecode": "+1-868",
       "currency": "TTD",
+      "locales": [
+         {
+            "AR": "ترينيداد وتوباغو"
+         }
+      ],
       "latitude": "11.00000000",
       "longitude": "-61.00000000",
       "timezones": [
@@ -5034,6 +6149,11 @@
       "flag": "🇹🇳",
       "phonecode": "216",
       "currency": "TND",
+      "locales": [
+         {
+            "AR": "تونس"
+         }
+      ],
       "latitude": "34.00000000",
       "longitude": "9.00000000",
       "timezones": [
@@ -5052,6 +6172,11 @@
       "flag": "🇹🇷",
       "phonecode": "90",
       "currency": "TRY",
+      "locales": [
+         {
+            "AR": "ديك رومى"
+         }
+      ],
       "latitude": "39.00000000",
       "longitude": "35.00000000",
       "timezones": [
@@ -5070,6 +6195,11 @@
       "flag": "🇹🇲",
       "phonecode": "993",
       "currency": "TMT",
+      "locales": [
+         {
+            "AR": "تركمانستان"
+         }
+      ],
       "latitude": "40.00000000",
       "longitude": "60.00000000",
       "timezones": [
@@ -5088,6 +6218,11 @@
       "flag": "🇹🇨",
       "phonecode": "+1-649",
       "currency": "USD",
+      "locales": [
+         {
+            "AR": "جزر تركس وكايكوس"
+         }
+      ],
       "latitude": "21.75000000",
       "longitude": "-71.58333333",
       "timezones": [
@@ -5106,6 +6241,11 @@
       "flag": "🇹🇻",
       "phonecode": "688",
       "currency": "AUD",
+      "locales": [
+         {
+            "AR": "توفالو"
+         }
+      ],
       "latitude": "-8.00000000",
       "longitude": "178.00000000",
       "timezones": [
@@ -5124,6 +6264,11 @@
       "flag": "🇺🇬",
       "phonecode": "256",
       "currency": "UGX",
+      "locales": [
+         {
+            "AR": "أوغندا"
+         }
+      ],
       "latitude": "1.00000000",
       "longitude": "32.00000000",
       "timezones": [
@@ -5142,6 +6287,11 @@
       "flag": "🇺🇦",
       "phonecode": "380",
       "currency": "UAH",
+      "locales": [
+         {
+            "AR": "أوكرانيا"
+         }
+      ],
       "latitude": "49.00000000",
       "longitude": "32.00000000",
       "timezones": [
@@ -5181,6 +6331,11 @@
       "flag": "🇦🇪",
       "phonecode": "971",
       "currency": "AED",
+      "locales": [
+         {
+            "AR": "الإمارات العربية المتحدة"
+         }
+      ],
       "latitude": "24.00000000",
       "longitude": "54.00000000",
       "timezones": [
@@ -5199,6 +6354,11 @@
       "flag": "🇬🇧",
       "phonecode": "44",
       "currency": "GBP",
+      "locales": [
+         {
+            "AR": "المملكة المتحدة"
+         }
+      ],
       "latitude": "54.00000000",
       "longitude": "-2.00000000",
       "timezones": [
@@ -5217,6 +6377,11 @@
       "flag": "🇺🇸",
       "phonecode": "1",
       "currency": "USD",
+      "locales": [
+         {
+            "AR": "الولايات المتحدة"
+         }
+      ],
       "latitude": "38.00000000",
       "longitude": "-97.00000000",
       "timezones": [
@@ -5431,6 +6596,11 @@
       "flag": "🇺🇲",
       "phonecode": "1",
       "currency": "USD",
+      "locales": [
+         {
+            "AR": "جزر الولايات المتحدة النائية الصغيرة"
+         }
+      ],
       "latitude": "0.00000000",
       "longitude": "0.00000000",
       "timezones": [
@@ -5456,6 +6626,11 @@
       "flag": "🇺🇾",
       "phonecode": "598",
       "currency": "UYU",
+      "locales": [
+         {
+            "AR": "أوروغواي"
+         }
+      ],
       "latitude": "-33.00000000",
       "longitude": "-56.00000000",
       "timezones": [
@@ -5474,6 +6649,11 @@
       "flag": "🇺🇿",
       "phonecode": "998",
       "currency": "UZS",
+      "locales": [
+         {
+            "AR": "أوزبكستان"
+         }
+      ],
       "latitude": "41.00000000",
       "longitude": "64.00000000",
       "timezones": [
@@ -5499,6 +6679,11 @@
       "flag": "🇻🇺",
       "phonecode": "678",
       "currency": "VUV",
+      "locales": [
+         {
+            "AR": "فانواتو"
+         }
+      ],
       "latitude": "-16.00000000",
       "longitude": "167.00000000",
       "timezones": [
@@ -5517,6 +6702,11 @@
       "flag": "🇻🇦",
       "phonecode": "379",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "دولة مدينة الفاتيكان (الكرسي الرسولي)"
+         }
+      ],
       "latitude": "41.90000000",
       "longitude": "12.45000000",
       "timezones": [
@@ -5535,6 +6725,11 @@
       "flag": "🇻🇪",
       "phonecode": "58",
       "currency": "VEF",
+      "locales": [
+         {
+            "AR": "فنزويلا"
+         }
+      ],
       "latitude": "8.00000000",
       "longitude": "-66.00000000",
       "timezones": [
@@ -5553,6 +6748,11 @@
       "flag": "🇻🇳",
       "phonecode": "84",
       "currency": "VND",
+      "locales": [
+         {
+            "AR": "فيتنام"
+         }
+      ],
       "latitude": "16.16666666",
       "longitude": "107.83333333",
       "timezones": [
@@ -5571,6 +6771,11 @@
       "flag": "🇻🇬",
       "phonecode": "+1-284",
       "currency": "USD",
+      "locales": [
+         {
+            "AR": "جزر فيرجن (البريطانية)"
+         }
+      ],
       "latitude": "18.43138300",
       "longitude": "-64.62305000",
       "timezones": [
@@ -5589,6 +6794,11 @@
       "flag": "🇻🇮",
       "phonecode": "+1-340",
       "currency": "USD",
+      "locales": [
+         {
+            "AR": "جزر فيرجن (الولايات المتحدة)"
+         }
+      ],
       "latitude": "18.34000000",
       "longitude": "-64.93000000",
       "timezones": [
@@ -5607,6 +6817,11 @@
       "flag": "🇼🇫",
       "phonecode": "681",
       "currency": "XPF",
+      "locales": [
+         {
+            "AR": "جزر واليس وفوتونا"
+         }
+      ],
       "latitude": "-13.30000000",
       "longitude": "-176.20000000",
       "timezones": [
@@ -5625,6 +6840,11 @@
       "flag": "🇪🇭",
       "phonecode": "212",
       "currency": "MAD",
+      "locales": [
+         {
+            "AR": "الصحراء الغربية"
+         }
+      ],
       "latitude": "24.50000000",
       "longitude": "-13.00000000",
       "timezones": [
@@ -5643,6 +6863,11 @@
       "flag": "🇾🇪",
       "phonecode": "967",
       "currency": "YER",
+      "locales": [
+         {
+            "AR": "اليمن"
+         }
+      ],
       "latitude": "15.00000000",
       "longitude": "48.00000000",
       "timezones": [
@@ -5661,6 +6886,11 @@
       "flag": "🇿🇲",
       "phonecode": "260",
       "currency": "ZMW",
+      "locales": [
+         {
+            "AR": "زامبيا"
+         }
+      ],
       "latitude": "-15.00000000",
       "longitude": "30.00000000",
       "timezones": [
@@ -5679,6 +6909,11 @@
       "flag": "🇿🇼",
       "phonecode": "263",
       "currency": "ZWL",
+      "locales": [
+         {
+            "AR": "زيمبابوي"
+         }
+      ],
       "latitude": "-20.00000000",
       "longitude": "30.00000000",
       "timezones": [
@@ -5697,6 +6932,11 @@
       "flag": "🇽🇰",
       "phonecode": "383",
       "currency": "EUR",
+      "locales": [
+         {
+            "AR": "كوسوفو"
+         }
+      ],
       "latitude": "42.56129090",
       "longitude": "20.34030350",
       "timezones": [
@@ -5715,6 +6955,11 @@
       "flag": "🇨🇼",
       "phonecode": "599",
       "currency": "ANG",
+      "locales": [
+         {
+            "AR": "كوراساو"
+         }
+      ],
       "latitude": "12.11666700",
       "longitude": "-68.93333300",
       "timezones": [
@@ -5733,6 +6978,11 @@
       "flag": "🇸🇽",
       "phonecode": "1721",
       "currency": "ANG",
+      "locales": [
+         {
+            "AR": "سينت مارتن (الجزء الهولندي)"
+         }
+      ],
       "latitude": "18.03333300",
       "longitude": "-63.05000000",
       "timezones": [

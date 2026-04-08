@@ -2,16 +2,31 @@
    {
       "name": "Gamba",
       "countryCode": "GA",
-      "stateCode": "8"
+      "stateCode": "8",
+      "locales": [
+         {
+            "AR": "جامبا"
+         }
+      ]
    },
    {
       "name": "Omboué",
       "countryCode": "GA",
-      "stateCode": "8"
+      "stateCode": "8",
+      "locales": [
+         {
+            "AR": "أمبوي"
+         }
+      ]
    },
    {
       "name": "Port-Gentil",
       "countryCode": "GA",
-      "stateCode": "8"
+      "stateCode": "8",
+      "locales": [
+         {
+            "AR": "بورت جنتيل"
+         }
+      ]
    }
 ]

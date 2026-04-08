@@ -2,6 +2,11 @@
    {
       "name": "Spanish Wells",
       "countryCode": "BS",
-      "stateCode": "SW"
+      "stateCode": "SW",
+      "locales": [
+         {
+            "AR": "إسبانية ويلز"
+         }
+      ]
    }
 ]

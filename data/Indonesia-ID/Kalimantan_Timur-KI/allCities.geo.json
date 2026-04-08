@@ -4,104 +4,179 @@
       "countryCode": "ID",
       "stateCode": "KI",
       "latitude": "-1.26753000",
-      "longitude": "116.82887000"
+      "longitude": "116.82887000",
+      "locales": [
+         {
+            "AR": "باليكبابان"
+         }
+      ]
    },
    {
       "name": "Bontang",
       "countryCode": "ID",
       "stateCode": "KI",
       "latitude": "0.13240000",
-      "longitude": "117.48540000"
+      "longitude": "117.48540000",
+      "locales": [
+         {
+            "AR": "بونتانج"
+         }
+      ]
    },
    {
       "name": "City of Balikpapan",
       "countryCode": "ID",
       "stateCode": "KI",
       "latitude": "-1.24204000",
-      "longitude": "116.89419000"
+      "longitude": "116.89419000",
+      "locales": [
+         {
+            "AR": "مدينة باليكبابان"
+         }
+      ]
    },
    {
       "name": "Kabupaten Berau",
       "countryCode": "ID",
       "stateCode": "KI",
       "latitude": "2.00000000",
-      "longitude": "117.30000000"
+      "longitude": "117.30000000",
+      "locales": [
+         {
+            "AR": "كابوباتين بيراو"
+         }
+      ]
    },
    {
       "name": "Kabupaten Kutai Barat",
       "countryCode": "ID",
       "stateCode": "KI",
       "latitude": "-0.59417000",
-      "longitude": "115.51575000"
+      "longitude": "115.51575000",
+      "locales": [
+         {
+            "AR": "كابوباتن كوتاي بارات"
+         }
+      ]
    },
    {
       "name": "Kabupaten Kutai Kartanegara",
       "countryCode": "ID",
       "stateCode": "KI",
       "latitude": "-0.44019000",
-      "longitude": "116.98139000"
+      "longitude": "116.98139000",
+      "locales": [
+         {
+            "AR": "كابوباتن كوتاي كارتانيجارا"
+         }
+      ]
    },
    {
       "name": "Kabupaten Kutai Timur",
       "countryCode": "ID",
       "stateCode": "KI",
       "latitude": "1.03769000",
-      "longitude": "117.83112000"
+      "longitude": "117.83112000",
+      "locales": [
+         {
+            "AR": "كابوباتن كوتاي تيمور"
+         }
+      ]
    },
    {
       "name": "Kabupaten Mahakam Hulu",
       "countryCode": "ID",
       "stateCode": "KI",
       "latitude": "0.37822000",
-      "longitude": "115.38048000"
+      "longitude": "115.38048000",
+      "locales": [
+         {
+            "AR": "كابوباتن ماهاكام هولو"
+         }
+      ]
    },
    {
       "name": "Kabupaten Paser",
       "countryCode": "ID",
       "stateCode": "KI",
       "latitude": "-1.43517000",
-      "longitude": "116.23535000"
+      "longitude": "116.23535000",
+      "locales": [
+         {
+            "AR": "كابوباتن باسر"
+         }
+      ]
    },
    {
       "name": "Kabupaten Penajam Paser Utara",
       "countryCode": "ID",
       "stateCode": "KI",
       "latitude": "-1.25000000",
-      "longitude": "116.83333000"
+      "longitude": "116.83333000",
+      "locales": [
+         {
+            "AR": "كابوباتين بيناجام باسر أوتارا"
+         }
+      ]
    },
    {
       "name": "Kota Balikpapan",
       "countryCode": "ID",
       "stateCode": "KI",
       "latitude": "-1.16667000",
-      "longitude": "116.88333000"
+      "longitude": "116.88333000",
+      "locales": [
+         {
+            "AR": "كوتا باليكبابان"
+         }
+      ]
    },
    {
       "name": "Kota Bontang",
       "countryCode": "ID",
       "stateCode": "KI",
       "latitude": "0.12526000",
-      "longitude": "117.49603000"
+      "longitude": "117.49603000",
+      "locales": [
+         {
+            "AR": "كوتا بونتانج"
+         }
+      ]
    },
    {
       "name": "Kota Samarinda",
       "countryCode": "ID",
       "stateCode": "KI",
       "latitude": "-0.43333000",
-      "longitude": "117.18333000"
+      "longitude": "117.18333000",
+      "locales": [
+         {
+            "AR": "كوتا ساماريندا"
+         }
+      ]
    },
    {
       "name": "Loa Janan",
       "countryCode": "ID",
       "stateCode": "KI",
       "latitude": "-0.58295000",
-      "longitude": "117.09503000"
+      "longitude": "117.09503000",
+      "locales": [
+         {
+            "AR": "لوا جنان"
+         }
+      ]
    },
    {
       "name": "Samarinda",
       "countryCode": "ID",
       "stateCode": "KI",
       "latitude": "-0.49167000",
-      "longitude": "117.14583000"
+      "longitude": "117.14583000",
+      "locales": [
+         {
+            "AR": "ساماريندا"
+         }
+      ]
    }
 ]

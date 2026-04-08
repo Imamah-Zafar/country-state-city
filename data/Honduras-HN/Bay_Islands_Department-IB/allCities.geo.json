@@ -4,55 +4,95 @@
       "countryCode": "HN",
       "stateCode": "IB",
       "latitude": "16.31759000",
-      "longitude": "-86.53793000"
+      "longitude": "-86.53793000",
+      "locales": [
+         {
+            "AR": "كوكين هول"
+         }
+      ]
    },
    {
       "name": "French Harbor",
       "countryCode": "HN",
       "stateCode": "IB",
       "latitude": "16.35000000",
-      "longitude": "-86.43333000"
+      "longitude": "-86.43333000",
+      "locales": [
+         {
+            "AR": "الميناء الفرنسي"
+         }
+      ]
    },
    {
       "name": "Guanaja",
       "countryCode": "HN",
       "stateCode": "IB",
       "latitude": "16.44795000",
-      "longitude": "-85.89431000"
+      "longitude": "-85.89431000",
+      "locales": [
+         {
+            "AR": "غواناجا"
+         }
+      ]
    },
    {
       "name": "José Santos Guardiola",
       "countryCode": "HN",
       "stateCode": "IB",
       "latitude": "16.41765000",
-      "longitude": "-86.30631000"
+      "longitude": "-86.30631000",
+      "locales": [
+         {
+            "AR": "خوسيه سانتوس جوارديولا"
+         }
+      ]
    },
    {
       "name": "Roatán",
       "countryCode": "HN",
       "stateCode": "IB",
       "latitude": "16.34098000",
-      "longitude": "-86.53763000"
+      "longitude": "-86.53763000",
+      "locales": [
+         {
+            "AR": "رواتان"
+         }
+      ]
    },
    {
       "name": "Sandy Bay",
       "countryCode": "HN",
       "stateCode": "IB",
       "latitude": "16.32923000",
-      "longitude": "-86.56446000"
+      "longitude": "-86.56446000",
+      "locales": [
+         {
+            "AR": "ساندي باي"
+         }
+      ]
    },
    {
       "name": "Savannah Bight",
       "countryCode": "HN",
       "stateCode": "IB",
       "latitude": "16.45000000",
-      "longitude": "-85.85000000"
+      "longitude": "-85.85000000",
+      "locales": [
+         {
+            "AR": "سافانا بايت"
+         }
+      ]
    },
    {
       "name": "Utila",
       "countryCode": "HN",
       "stateCode": "IB",
       "latitude": "16.10026000",
-      "longitude": "-86.93070000"
+      "longitude": "-86.93070000",
+      "locales": [
+         {
+            "AR": "يوتيلا"
+         }
+      ]
    }
 ]

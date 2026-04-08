@@ -2,36 +2,71 @@
    {
       "name": "Divo",
       "countryCode": "CI",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "ديفو"
+         }
+      ]
    },
    {
       "name": "Gagnoa",
       "countryCode": "CI",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "جاجنوا"
+         }
+      ]
    },
    {
       "name": "Guibéroua",
       "countryCode": "CI",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "جيبيروا"
+         }
+      ]
    },
    {
       "name": "Gôh",
       "countryCode": "CI",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "جوه"
+         }
+      ]
    },
    {
       "name": "Lakota",
       "countryCode": "CI",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "لاكوتا"
+         }
+      ]
    },
    {
       "name": "Lôh-Djiboua",
       "countryCode": "CI",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "لوه-جيبوا"
+         }
+      ]
    },
    {
       "name": "Oumé",
       "countryCode": "CI",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "أومي"
+         }
+      ]
    }
 ]

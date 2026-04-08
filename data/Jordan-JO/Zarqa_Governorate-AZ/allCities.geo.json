@@ -4,20 +4,35 @@
       "countryCode": "JO",
       "stateCode": "AZ",
       "latitude": "31.88209000",
-      "longitude": "36.83017000"
+      "longitude": "36.83017000",
+      "locales": [
+         {
+            "AR": "الأزرق الشمالي"
+         }
+      ]
    },
    {
       "name": "Russeifa",
       "countryCode": "JO",
       "stateCode": "AZ",
       "latitude": "32.01778000",
-      "longitude": "36.04639000"
+      "longitude": "36.04639000",
+      "locales": [
+         {
+            "AR": "الرصيفة"
+         }
+      ]
    },
    {
       "name": "Zarqa",
       "countryCode": "JO",
       "stateCode": "AZ",
       "latitude": "32.07275000",
-      "longitude": "36.08796000"
+      "longitude": "36.08796000",
+      "locales": [
+         {
+            "AR": "الزرقاء"
+         }
+      ]
    }
 ]

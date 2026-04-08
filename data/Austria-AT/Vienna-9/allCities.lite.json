@@ -2,51 +2,101 @@
    {
       "name": "Donaustadt",
       "countryCode": "AT",
-      "stateCode": "9"
+      "stateCode": "9",
+      "locales": [
+         {
+            "AR": "دوناوستادت"
+         }
+      ]
    },
    {
       "name": "Favoriten",
       "countryCode": "AT",
-      "stateCode": "9"
+      "stateCode": "9",
+      "locales": [
+         {
+            "AR": "مفضل"
+         }
+      ]
    },
    {
       "name": "Floridsdorf",
       "countryCode": "AT",
-      "stateCode": "9"
+      "stateCode": "9",
+      "locales": [
+         {
+            "AR": "فلوريدسدورف"
+         }
+      ]
    },
    {
       "name": "Hernals",
       "countryCode": "AT",
-      "stateCode": "9"
+      "stateCode": "9",
+      "locales": [
+         {
+            "AR": "هيرنالز"
+         }
+      ]
    },
    {
       "name": "Hietzing",
       "countryCode": "AT",
-      "stateCode": "9"
+      "stateCode": "9",
+      "locales": [
+         {
+            "AR": "هيتزينج"
+         }
+      ]
    },
    {
       "name": "Innere Stadt",
       "countryCode": "AT",
-      "stateCode": "9"
+      "stateCode": "9",
+      "locales": [
+         {
+            "AR": "إينير شتات"
+         }
+      ]
    },
    {
       "name": "Meidling",
       "countryCode": "AT",
-      "stateCode": "9"
+      "stateCode": "9",
+      "locales": [
+         {
+            "AR": "ميدلينج"
+         }
+      ]
    },
    {
       "name": "Ottakring",
       "countryCode": "AT",
-      "stateCode": "9"
+      "stateCode": "9",
+      "locales": [
+         {
+            "AR": "أوتاكرينج"
+         }
+      ]
    },
    {
       "name": "Simmering",
       "countryCode": "AT",
-      "stateCode": "9"
+      "stateCode": "9",
+      "locales": [
+         {
+            "AR": "يغلي"
+         }
+      ]
    },
    {
       "name": "Vienna",
       "countryCode": "AT",
-      "stateCode": "9"
+      "stateCode": "9",
+      "locales": [
+         {
+            "AR": "فيينا"
+         }
+      ]
    }
 ]

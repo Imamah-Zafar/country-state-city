@@ -4,41 +4,71 @@
       "countryCode": "EC",
       "stateCode": "A",
       "latitude": "-3.13349000",
-      "longitude": "-79.26893000"
+      "longitude": "-79.26893000",
+      "locales": [
+         {
+            "AR": "كانتون سان فرناندو"
+         }
+      ]
    },
    {
       "name": "Cuenca",
       "countryCode": "EC",
       "stateCode": "A",
       "latitude": "-2.90055000",
-      "longitude": "-79.00453000"
+      "longitude": "-79.00453000",
+      "locales": [
+         {
+            "AR": "كوينكا"
+         }
+      ]
    },
    {
       "name": "Gualaceo",
       "countryCode": "EC",
       "stateCode": "A",
       "latitude": "-2.89264000",
-      "longitude": "-78.77814000"
+      "longitude": "-78.77814000",
+      "locales": [
+         {
+            "AR": "جوالاسيو"
+         }
+      ]
    },
    {
       "name": "La Unión",
       "countryCode": "EC",
       "stateCode": "A",
       "latitude": "-2.85000000",
-      "longitude": "-78.78333000"
+      "longitude": "-78.78333000",
+      "locales": [
+         {
+            "AR": "لا يونيون"
+         }
+      ]
    },
    {
       "name": "Llacao",
       "countryCode": "EC",
       "stateCode": "A",
       "latitude": "-2.86667000",
-      "longitude": "-78.88333000"
+      "longitude": "-78.88333000",
+      "locales": [
+         {
+            "AR": "لاكاو"
+         }
+      ]
    },
    {
       "name": "Nulti",
       "countryCode": "EC",
       "stateCode": "A",
       "latitude": "-2.91667000",
-      "longitude": "-78.85000000"
+      "longitude": "-78.85000000",
+      "locales": [
+         {
+            "AR": "نولتي"
+         }
+      ]
    }
 ]

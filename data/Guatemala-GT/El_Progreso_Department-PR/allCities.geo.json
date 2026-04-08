@@ -4,55 +4,95 @@
       "countryCode": "GT",
       "stateCode": "PR",
       "latitude": "14.91667000",
-      "longitude": "-89.90000000"
+      "longitude": "-89.90000000",
+      "locales": [
+         {
+            "AR": "إل جيكارو"
+         }
+      ]
    },
    {
       "name": "Guastatoya",
       "countryCode": "GT",
       "stateCode": "PR",
       "latitude": "14.85417000",
-      "longitude": "-90.06944000"
+      "longitude": "-90.06944000",
+      "locales": [
+         {
+            "AR": "جواستاتويا"
+         }
+      ]
    },
    {
       "name": "Morazán",
       "countryCode": "GT",
       "stateCode": "PR",
       "latitude": "14.93278000",
-      "longitude": "-90.14306000"
+      "longitude": "-90.14306000",
+      "locales": [
+         {
+            "AR": "مورازان"
+         }
+      ]
    },
    {
       "name": "San Agustín Acasaguastlán",
       "countryCode": "GT",
       "stateCode": "PR",
       "latitude": "14.95000000",
-      "longitude": "-89.96667000"
+      "longitude": "-89.96667000",
+      "locales": [
+         {
+            "AR": "سان أجوستين أكاساجواستلان"
+         }
+      ]
    },
    {
       "name": "San Antonio La Paz",
       "countryCode": "GT",
       "stateCode": "PR",
       "latitude": "14.75888000",
-      "longitude": "-90.28485000"
+      "longitude": "-90.28485000",
+      "locales": [
+         {
+            "AR": "سان أنطونيو لاباز"
+         }
+      ]
    },
    {
       "name": "San Cristóbal Acasaguastlán",
       "countryCode": "GT",
       "stateCode": "PR",
       "latitude": "14.91667000",
-      "longitude": "-89.88333000"
+      "longitude": "-89.88333000",
+      "locales": [
+         {
+            "AR": "سان كريستوبال أكاساجواستلان"
+         }
+      ]
    },
    {
       "name": "Sanarate",
       "countryCode": "GT",
       "stateCode": "PR",
       "latitude": "14.78828000",
-      "longitude": "-90.19876000"
+      "longitude": "-90.19876000",
+      "locales": [
+         {
+            "AR": "ساناراتي"
+         }
+      ]
    },
    {
       "name": "Sansare",
       "countryCode": "GT",
       "stateCode": "PR",
       "latitude": "14.74572000",
-      "longitude": "-90.11615000"
+      "longitude": "-90.11615000",
+      "locales": [
+         {
+            "AR": "سانساري"
+         }
+      ]
    }
 ]

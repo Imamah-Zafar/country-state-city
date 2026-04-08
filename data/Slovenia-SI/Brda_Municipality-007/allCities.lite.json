@@ -2,11 +2,21 @@
    {
       "name": "Dobrovo",
       "countryCode": "SI",
-      "stateCode": "007"
+      "stateCode": "007",
+      "locales": [
+         {
+            "AR": "دوبروفو"
+         }
+      ]
    },
    {
       "name": "Mokronog",
       "countryCode": "SI",
-      "stateCode": "007"
+      "stateCode": "007",
+      "locales": [
+         {
+            "AR": "موكرونوج"
+         }
+      ]
    }
 ]

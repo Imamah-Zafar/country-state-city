@@ -2,6 +2,11 @@
    {
       "name": "Monkey Hill",
       "countryCode": "KN",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "مونكي هيل"
+         }
+      ]
    }
 ]

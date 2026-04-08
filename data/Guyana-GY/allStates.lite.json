@@ -2,51 +2,101 @@
    {
       "name": "Barima-Waini",
       "isoCode": "BA",
-      "countryCode": "GY"
+      "countryCode": "GY",
+      "locales": [
+         {
+            "AR": "باريما وايني"
+         }
+      ]
    },
    {
       "name": "Cuyuni-Mazaruni",
       "isoCode": "CU",
-      "countryCode": "GY"
+      "countryCode": "GY",
+      "locales": [
+         {
+            "AR": "كويوني مازاروني"
+         }
+      ]
    },
    {
       "name": "Demerara-Mahaica",
       "isoCode": "DE",
-      "countryCode": "GY"
+      "countryCode": "GY",
+      "locales": [
+         {
+            "AR": "ديميرارا ماهايكا"
+         }
+      ]
    },
    {
       "name": "East Berbice-Corentyne",
       "isoCode": "EB",
-      "countryCode": "GY"
+      "countryCode": "GY",
+      "locales": [
+         {
+            "AR": "شرق بيربيس-كورنتين"
+         }
+      ]
    },
    {
       "name": "Essequibo Islands-West Demerara",
       "isoCode": "ES",
-      "countryCode": "GY"
+      "countryCode": "GY",
+      "locales": [
+         {
+            "AR": "جزر إيسيكويبو-غرب ديميرارا"
+         }
+      ]
    },
    {
       "name": "Mahaica-Berbice",
       "isoCode": "MA",
-      "countryCode": "GY"
+      "countryCode": "GY",
+      "locales": [
+         {
+            "AR": "ماهايكا-بيربيس"
+         }
+      ]
    },
    {
       "name": "Pomeroon-Supenaam",
       "isoCode": "PM",
-      "countryCode": "GY"
+      "countryCode": "GY",
+      "locales": [
+         {
+            "AR": "بوميرون-سوبينام"
+         }
+      ]
    },
    {
       "name": "Potaro-Siparuni",
       "isoCode": "PT",
-      "countryCode": "GY"
+      "countryCode": "GY",
+      "locales": [
+         {
+            "AR": "بوتارو سيباروني"
+         }
+      ]
    },
    {
       "name": "Upper Demerara-Berbice",
       "isoCode": "UD",
-      "countryCode": "GY"
+      "countryCode": "GY",
+      "locales": [
+         {
+            "AR": "ديميرارا-بيربيس العليا"
+         }
+      ]
    },
    {
       "name": "Upper Takutu-Upper Essequibo",
       "isoCode": "UT",
-      "countryCode": "GY"
+      "countryCode": "GY",
+      "locales": [
+         {
+            "AR": "تاكوتو العليا-إيسيكويبو العليا"
+         }
+      ]
    }
 ]

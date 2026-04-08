@@ -2,6 +2,11 @@
    {
       "name": "Choyr",
       "countryCode": "MN",
-      "stateCode": "064"
+      "stateCode": "064",
+      "locales": [
+         {
+            "AR": "جوقة"
+         }
+      ]
    }
 ]

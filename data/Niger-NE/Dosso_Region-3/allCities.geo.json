@@ -4,55 +4,95 @@
       "countryCode": "NE",
       "stateCode": "3",
       "latitude": "13.08167000",
-      "longitude": "2.91083000"
+      "longitude": "2.91083000",
+      "locales": [
+         {
+            "AR": "قسم بوبوي"
+         }
+      ]
    },
    {
       "name": "Dogondoutchi",
       "countryCode": "NE",
       "stateCode": "3",
       "latitude": "13.64030000",
-      "longitude": "4.02649000"
+      "longitude": "4.02649000",
+      "locales": [
+         {
+            "AR": "دوجوندوتشي"
+         }
+      ]
    },
    {
       "name": "Dosso",
       "countryCode": "NE",
       "stateCode": "3",
       "latitude": "13.04900000",
-      "longitude": "3.19370000"
+      "longitude": "3.19370000",
+      "locales": [
+         {
+            "AR": "دوسو"
+         }
+      ]
    },
    {
       "name": "Département de Dogondoutchi",
       "countryCode": "NE",
       "stateCode": "3",
       "latitude": "13.50000000",
-      "longitude": "4.00000000"
+      "longitude": "4.00000000",
+      "locales": [
+         {
+            "AR": "مقاطعة دوجوندوتشي"
+         }
+      ]
    },
    {
       "name": "Département de Dosso",
       "countryCode": "NE",
       "stateCode": "3",
       "latitude": "12.83333000",
-      "longitude": "3.33333000"
+      "longitude": "3.33333000",
+      "locales": [
+         {
+            "AR": "قسم دوسو"
+         }
+      ]
    },
    {
       "name": "Département de Gaya",
       "countryCode": "NE",
       "stateCode": "3",
       "latitude": "11.95970000",
-      "longitude": "3.46045000"
+      "longitude": "3.46045000",
+      "locales": [
+         {
+            "AR": "قسم دي جايا"
+         }
+      ]
    },
    {
       "name": "Département de Loga",
       "countryCode": "NE",
       "stateCode": "3",
       "latitude": "13.63333000",
-      "longitude": "3.50000000"
+      "longitude": "3.50000000",
+      "locales": [
+         {
+            "AR": "قسم لوغا"
+         }
+      ]
    },
    {
       "name": "Gaya",
       "countryCode": "NE",
       "stateCode": "3",
       "latitude": "11.88435000",
-      "longitude": "3.44919000"
+      "longitude": "3.44919000",
+      "locales": [
+         {
+            "AR": "جايا"
+         }
+      ]
    }
 ]

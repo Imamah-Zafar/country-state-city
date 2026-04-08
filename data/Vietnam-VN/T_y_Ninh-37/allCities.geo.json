@@ -4,55 +4,95 @@
       "countryCode": "VN",
       "stateCode": "37",
       "latitude": "11.12889000",
-      "longitude": "106.14296000"
+      "longitude": "106.14296000",
+      "locales": [
+         {
+            "AR": "هوين بن كاو"
+         }
+      ]
    },
    {
       "name": "Huyện Dương Minh Châu",
       "countryCode": "VN",
       "stateCode": "37",
       "latitude": "11.31833000",
-      "longitude": "106.25697000"
+      "longitude": "106.25697000",
+      "locales": [
+         {
+            "AR": "هوين دونغ مينه تشاو"
+         }
+      ]
    },
    {
       "name": "Huyện Gò Dầu",
       "countryCode": "VN",
       "stateCode": "37",
       "latitude": "11.15737000",
-      "longitude": "106.27307000"
+      "longitude": "106.27307000",
+      "locales": [
+         {
+            "AR": "هوين جو داو"
+         }
+      ]
    },
    {
       "name": "Huyện Hòa Thành",
       "countryCode": "VN",
       "stateCode": "37",
       "latitude": "11.26706000",
-      "longitude": "106.14486000"
+      "longitude": "106.14486000",
+      "locales": [
+         {
+            "AR": "هوين هوا ثانه"
+         }
+      ]
    },
    {
       "name": "Huyện Trảng Bàng",
       "countryCode": "VN",
       "stateCode": "37",
       "latitude": "11.05720000",
-      "longitude": "106.37539000"
+      "longitude": "106.37539000",
+      "locales": [
+         {
+            "AR": "هوين ترانج بانج"
+         }
+      ]
    },
    {
       "name": "Huyện Tân Châu",
       "countryCode": "VN",
       "stateCode": "37",
       "latitude": "11.58739000",
-      "longitude": "106.28270000"
+      "longitude": "106.28270000",
+      "locales": [
+         {
+            "AR": "هوين تان تشاو"
+         }
+      ]
    },
    {
       "name": "Phú Khương",
       "countryCode": "VN",
       "stateCode": "37",
       "latitude": "11.28333000",
-      "longitude": "106.13333000"
+      "longitude": "106.13333000",
+      "locales": [
+         {
+            "AR": "فو خونج"
+         }
+      ]
    },
    {
       "name": "Tây Ninh",
       "countryCode": "VN",
       "stateCode": "37",
       "latitude": "11.31004000",
-      "longitude": "106.09828000"
+      "longitude": "106.09828000",
+      "locales": [
+         {
+            "AR": "تاي نينه"
+         }
+      ]
    }
 ]

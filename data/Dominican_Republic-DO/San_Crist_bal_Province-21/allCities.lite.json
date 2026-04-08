@@ -2,46 +2,91 @@
    {
       "name": "Bajos de Haina",
       "countryCode": "DO",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "باجوس دي هينا"
+         }
+      ]
    },
    {
       "name": "Cambita Garabitos",
       "countryCode": "DO",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "كامبيتا جارابيتوس"
+         }
+      ]
    },
    {
       "name": "El Cacao",
       "countryCode": "DO",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "الكاكاو"
+         }
+      ]
    },
    {
       "name": "El Carril",
       "countryCode": "DO",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "الكاريل"
+         }
+      ]
    },
    {
       "name": "Sabana Grande de Palenque",
       "countryCode": "DO",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "سابانا غراندي دي بالينكي"
+         }
+      ]
    },
    {
       "name": "San Cristóbal",
       "countryCode": "DO",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "سان كريستوبال"
+         }
+      ]
    },
    {
       "name": "San Gregorio de Nigua",
       "countryCode": "DO",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "سان جريجوريو دي نيغوا"
+         }
+      ]
    },
    {
       "name": "Villa Altagracia",
       "countryCode": "DO",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "فيلا التاجراسيا"
+         }
+      ]
    },
    {
       "name": "Yaguate",
       "countryCode": "DO",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "ياغوات"
+         }
+      ]
    }
 ]

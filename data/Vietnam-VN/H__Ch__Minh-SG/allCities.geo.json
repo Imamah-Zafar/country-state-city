@@ -4,20 +4,35 @@
       "countryCode": "VN",
       "stateCode": "SG",
       "latitude": "10.41115000",
-      "longitude": "106.95474000"
+      "longitude": "106.95474000",
+      "locales": [
+         {
+            "AR": "كان جي"
+         }
+      ]
    },
    {
       "name": "Củ Chi",
       "countryCode": "VN",
       "stateCode": "SG",
       "latitude": "10.97333000",
-      "longitude": "106.49325000"
+      "longitude": "106.49325000",
+      "locales": [
+         {
+            "AR": "كو تشي"
+         }
+      ]
    },
    {
       "name": "Ho Chi Minh City",
       "countryCode": "VN",
       "stateCode": "SG",
       "latitude": "10.82302000",
-      "longitude": "106.62965000"
+      "longitude": "106.62965000",
+      "locales": [
+         {
+            "AR": "مدينة هوشي منه"
+         }
+      ]
    }
 ]

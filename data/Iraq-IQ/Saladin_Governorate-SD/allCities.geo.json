@@ -4,41 +4,71 @@
       "countryCode": "IQ",
       "stateCode": "SD",
       "latitude": "33.84667000",
-      "longitude": "44.23444000"
+      "longitude": "44.23444000",
+      "locales": [
+         {
+            "AR": "الدجيل"
+         }
+      ]
    },
    {
       "name": "Balad",
       "countryCode": "IQ",
       "stateCode": "SD",
       "latitude": "34.01485000",
-      "longitude": "44.14574000"
+      "longitude": "44.14574000",
+      "locales": [
+         {
+            "AR": "بلد"
+         }
+      ]
    },
    {
       "name": "Bayjī",
       "countryCode": "IQ",
       "stateCode": "SD",
       "latitude": "34.92915000",
-      "longitude": "43.48878000"
+      "longitude": "43.48878000",
+      "locales": [
+         {
+            "AR": "بيجي"
+         }
+      ]
    },
    {
       "name": "Sāmarrā’",
       "countryCode": "IQ",
       "stateCode": "SD",
       "latitude": "34.19590000",
-      "longitude": "43.88568000"
+      "longitude": "43.88568000",
+      "locales": [
+         {
+            "AR": "سامراء"
+         }
+      ]
    },
    {
       "name": "Tikrīt",
       "countryCode": "IQ",
       "stateCode": "SD",
       "latitude": "34.61581000",
-      "longitude": "43.67861000"
+      "longitude": "43.67861000",
+      "locales": [
+         {
+            "AR": "تكريت"
+         }
+      ]
    },
    {
       "name": "Tozkhurmato",
       "countryCode": "IQ",
       "stateCode": "SD",
       "latitude": "34.88808000",
-      "longitude": "44.63256000"
+      "longitude": "44.63256000",
+      "locales": [
+         {
+            "AR": "توزخورماتو"
+         }
+      ]
    }
 ]

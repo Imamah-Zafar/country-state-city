@@ -2,41 +2,81 @@
    {
       "name": "Antsla",
       "countryCode": "EE",
-      "stateCode": "86"
+      "stateCode": "86",
+      "locales": [
+         {
+            "AR": "انسلا"
+         }
+      ]
    },
    {
       "name": "Antsla vald",
       "countryCode": "EE",
-      "stateCode": "86"
+      "stateCode": "86",
+      "locales": [
+         {
+            "AR": "أنسلا فالد"
+         }
+      ]
    },
    {
       "name": "Rõuge",
       "countryCode": "EE",
-      "stateCode": "86"
+      "stateCode": "86",
+      "locales": [
+         {
+            "AR": "أحمر"
+         }
+      ]
    },
    {
       "name": "Rõuge vald",
       "countryCode": "EE",
-      "stateCode": "86"
+      "stateCode": "86",
+      "locales": [
+         {
+            "AR": "روج فالد"
+         }
+      ]
    },
    {
       "name": "Vana-Antsla",
       "countryCode": "EE",
-      "stateCode": "86"
+      "stateCode": "86",
+      "locales": [
+         {
+            "AR": "فانا أنتسلا"
+         }
+      ]
    },
    {
       "name": "Värska",
       "countryCode": "EE",
-      "stateCode": "86"
+      "stateCode": "86",
+      "locales": [
+         {
+            "AR": "فارسكا"
+         }
+      ]
    },
    {
       "name": "Võru",
       "countryCode": "EE",
-      "stateCode": "86"
+      "stateCode": "86",
+      "locales": [
+         {
+            "AR": "جديد"
+         }
+      ]
    },
    {
       "name": "Võru vald",
       "countryCode": "EE",
-      "stateCode": "86"
+      "stateCode": "86",
+      "locales": [
+         {
+            "AR": "فيرو فالد"
+         }
+      ]
    }
 ]

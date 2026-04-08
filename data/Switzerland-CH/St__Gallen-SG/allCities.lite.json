@@ -2,391 +2,781 @@
    {
       "name": "Altstätten",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "التشتات"
+         }
+      ]
    },
    {
       "name": "Amden",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "امدن"
+         }
+      ]
    },
    {
       "name": "Andwil",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "أندويل"
+         }
+      ]
    },
    {
       "name": "Au",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "الاتحاد الأفريقي"
+         }
+      ]
    },
    {
       "name": "Bad Ragaz",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "باد راجاز"
+         }
+      ]
    },
    {
       "name": "Balgach",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "بالغاش"
+         }
+      ]
    },
    {
       "name": "Benken",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "بنكين"
+         }
+      ]
    },
    {
       "name": "Bronschhofen",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "برونشهوفن"
+         }
+      ]
    },
    {
       "name": "Buchs",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "بوكس"
+         }
+      ]
    },
    {
       "name": "Bütschwil",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "بوتشفيل"
+         }
+      ]
    },
    {
       "name": "Degersheim",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "ديجيرشيم"
+         }
+      ]
    },
    {
       "name": "Diepoldsau",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "ديبولدساو"
+         }
+      ]
    },
    {
       "name": "Ebnat-Kappel",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "ابنات كابيل"
+         }
+      ]
    },
    {
       "name": "Eggersriet",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "إيجرسريت"
+         }
+      ]
    },
    {
       "name": "Eichberg",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "إيتشبيرج"
+         }
+      ]
    },
    {
       "name": "Eschenbach",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "إشنباخ"
+         }
+      ]
    },
    {
       "name": "Flawil",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "فلاويل"
+         }
+      ]
    },
    {
       "name": "Flums",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "فلومز"
+         }
+      ]
    },
    {
       "name": "Gams",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "ألعاب"
+         }
+      ]
    },
    {
       "name": "Ganterschwil",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "جانترشويل"
+         }
+      ]
    },
    {
       "name": "Goldach",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "جولداخ"
+         }
+      ]
    },
    {
       "name": "Goldingen",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "جولدينجن"
+         }
+      ]
    },
    {
       "name": "Gommiswald",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "جوميسوالد"
+         }
+      ]
    },
    {
       "name": "Gossau",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "جوساو"
+         }
+      ]
    },
    {
       "name": "Grabs",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "الاستيلاء على"
+         }
+      ]
    },
    {
       "name": "Haag (Rheintal)",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "هاج (رينتال)"
+         }
+      ]
    },
    {
       "name": "Horn",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "القرن"
+         }
+      ]
    },
    {
       "name": "Häggenschwil",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "هاجنشفيل"
+         }
+      ]
    },
    {
       "name": "Jona",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "جونا"
+         }
+      ]
    },
    {
       "name": "Jonschwil",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "جونشويل"
+         }
+      ]
    },
    {
       "name": "Kaltbrunn",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "كالتبرون"
+         }
+      ]
    },
    {
       "name": "Kirchberg",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "كيرشبيرج"
+         }
+      ]
    },
    {
       "name": "Krummenau",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "كروميناو"
+         }
+      ]
    },
    {
       "name": "Lichtensteig",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "ليشتنشتايج"
+         }
+      ]
    },
    {
       "name": "Lütisburg",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "لوتيسبورج"
+         }
+      ]
    },
    {
       "name": "Mogelsberg",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "موجلسبيرج"
+         }
+      ]
    },
    {
       "name": "Mosnang",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "موسنانج"
+         }
+      ]
    },
    {
       "name": "Muolen",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "مولين"
+         }
+      ]
    },
    {
       "name": "Mörschwil",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "مورشويل"
+         }
+      ]
    },
    {
       "name": "Niederbüren",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "نيدربورن"
+         }
+      ]
    },
    {
       "name": "Niederhelfenschwil",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "نيدرهيلفينشويل"
+         }
+      ]
    },
    {
       "name": "Oberhelfenschwil",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "أوبرهيلفينشويل"
+         }
+      ]
    },
    {
       "name": "Oberriet",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "أوبريت"
+         }
+      ]
    },
    {
       "name": "Oberuzwil",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "أوبيروزويل"
+         }
+      ]
    },
    {
       "name": "Quarten",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "ربع"
+         }
+      ]
    },
    {
       "name": "Rapperswil",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "رابرزويل"
+         }
+      ]
    },
    {
       "name": "Rebstein",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "ريبشتاين"
+         }
+      ]
    },
    {
       "name": "Rheineck",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "راينك"
+         }
+      ]
    },
    {
       "name": "Rorschach",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "رورشاخ"
+         }
+      ]
    },
    {
       "name": "Rüthi",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "روثي"
+         }
+      ]
    },
    {
       "name": "Sankt Gallen",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "سانكت جالن"
+         }
+      ]
    },
    {
       "name": "Sankt Gallenkappel",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "سانكت جالنكابيل"
+         }
+      ]
    },
    {
       "name": "Sankt Margrethen",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "سانكت مارجريتن"
+         }
+      ]
    },
    {
       "name": "Sankt Peterzell",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "سانكت بيترزيل"
+         }
+      ]
    },
    {
       "name": "Sargans",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "سارجانز"
+         }
+      ]
    },
    {
       "name": "Schmerikon",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "شميريكون"
+         }
+      ]
    },
    {
       "name": "Schänis",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "شنيس"
+         }
+      ]
    },
    {
       "name": "Sennwald",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "سينوالد"
+         }
+      ]
    },
    {
       "name": "Sevelen",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "سبعة عشر"
+         }
+      ]
    },
    {
       "name": "Thal",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "ثال"
+         }
+      ]
    },
    {
       "name": "Uznach",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "أوزناخ"
+         }
+      ]
    },
    {
       "name": "Uzwil",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "أوزويل"
+         }
+      ]
    },
    {
       "name": "Wahlkreis Rheintal",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "والكريس راينتال"
+         }
+      ]
    },
    {
       "name": "Wahlkreis Rorschach",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "والكريس رورشاخ"
+         }
+      ]
    },
    {
       "name": "Wahlkreis Sarganserland",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "والكريس سارجانسرلاند"
+         }
+      ]
    },
    {
       "name": "Wahlkreis See-Gaster",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "والكريس سي جاستر"
+         }
+      ]
    },
    {
       "name": "Wahlkreis St. Gallen",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "والكريس سانت غالن"
+         }
+      ]
    },
    {
       "name": "Wahlkreis Toggenburg",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "والكريس توجنبورج"
+         }
+      ]
    },
    {
       "name": "Wahlkreis Werdenberg",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "والكريس فيردنبيرج"
+         }
+      ]
    },
    {
       "name": "Wahlkreis Wil",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "والكريس ويل"
+         }
+      ]
    },
    {
       "name": "Waldkirch",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "فالدكيرش"
+         }
+      ]
    },
    {
       "name": "Walenstadt",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "والنستادت"
+         }
+      ]
    },
    {
       "name": "Wattwil",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "واتويل"
+         }
+      ]
    },
    {
       "name": "Weesen",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "ويسن"
+         }
+      ]
    },
    {
       "name": "Wil",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "ويل"
+         }
+      ]
    },
    {
       "name": "Wildhaus",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "وايلدهاوس"
+         }
+      ]
    },
    {
       "name": "Wittenbach",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "فيتنباخ"
+         }
+      ]
    },
    {
       "name": "Zuzwil",
       "countryCode": "CH",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "زوزويل"
+         }
+      ]
    }
 ]

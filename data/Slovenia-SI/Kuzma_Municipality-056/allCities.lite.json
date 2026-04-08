@@ -2,6 +2,11 @@
    {
       "name": "Kuzma",
       "countryCode": "SI",
-      "stateCode": "056"
+      "stateCode": "056",
+      "locales": [
+         {
+            "AR": "كوزما"
+         }
+      ]
    }
 ]

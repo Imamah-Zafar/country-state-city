@@ -4,69 +4,119 @@
       "isoCode": "AR",
       "countryCode": "HT",
       "latitude": "19.36290200",
-      "longitude": "-72.42581450"
+      "longitude": "-72.42581450",
+      "locales": [
+         {
+            "AR": "أرتيبونيت"
+         }
+      ]
    },
    {
       "name": "Centre",
       "isoCode": "CE",
       "countryCode": "HT",
       "latitude": "32.83702510",
-      "longitude": "-96.77738820"
+      "longitude": "-96.77738820",
+      "locales": [
+         {
+            "AR": "مركز"
+         }
+      ]
    },
    {
       "name": "Grand'Anse",
       "isoCode": "GA",
       "countryCode": "HT",
       "latitude": "12.01666670",
-      "longitude": "-61.76666670"
+      "longitude": "-61.76666670",
+      "locales": [
+         {
+            "AR": "غراند آنس"
+         }
+      ]
    },
    {
       "name": "Nord",
       "isoCode": "ND",
       "countryCode": "HT",
       "latitude": "43.19052600",
-      "longitude": "-89.43792100"
+      "longitude": "-89.43792100",
+      "locales": [
+         {
+            "AR": "نورد"
+         }
+      ]
    },
    {
       "name": "Nord-Est",
       "isoCode": "NE",
       "countryCode": "HT",
       "latitude": "19.48897230",
-      "longitude": "-71.85713310"
+      "longitude": "-71.85713310",
+      "locales": [
+         {
+            "AR": "شمال شرق"
+         }
+      ]
    },
    {
       "name": "Nippes",
       "isoCode": "NI",
       "countryCode": "HT",
       "latitude": "18.39907350",
-      "longitude": "-73.41802110"
+      "longitude": "-73.41802110",
+      "locales": [
+         {
+            "AR": "حلمات"
+         }
+      ]
    },
    {
       "name": "Nord-Ouest",
       "isoCode": "NO",
       "countryCode": "HT",
       "latitude": "19.83740090",
-      "longitude": "-73.04052770"
+      "longitude": "-73.04052770",
+      "locales": [
+         {
+            "AR": "الشمال الغربي"
+         }
+      ]
    },
    {
       "name": "Ouest",
       "isoCode": "OU",
       "countryCode": "HT",
       "latitude": "45.45472490",
-      "longitude": "-73.65023650"
+      "longitude": "-73.65023650",
+      "locales": [
+         {
+            "AR": "الغرب"
+         }
+      ]
    },
    {
       "name": "Sud",
       "isoCode": "SD",
       "countryCode": "HT",
       "latitude": "29.92132480",
-      "longitude": "-90.09737720"
+      "longitude": "-90.09737720",
+      "locales": [
+         {
+            "AR": "سود"
+         }
+      ]
    },
    {
       "name": "Sud-Est",
       "isoCode": "SE",
       "countryCode": "HT",
       "latitude": "18.27835980",
-      "longitude": "-72.35479150"
+      "longitude": "-72.35479150",
+      "locales": [
+         {
+            "AR": "الجنوب الشرقي"
+         }
+      ]
    }
 ]

@@ -2,86 +2,171 @@
    {
       "name": "Bengo Province",
       "isoCode": "BGO",
-      "countryCode": "AO"
+      "countryCode": "AO",
+      "locales": [
+         {
+            "AR": "مقاطعة بينجو"
+         }
+      ]
    },
    {
       "name": "Benguela Province",
       "isoCode": "BGU",
-      "countryCode": "AO"
+      "countryCode": "AO",
+      "locales": [
+         {
+            "AR": "مقاطعة بنجويلا"
+         }
+      ]
    },
    {
       "name": "Bié Province",
       "isoCode": "BIE",
-      "countryCode": "AO"
+      "countryCode": "AO",
+      "locales": [
+         {
+            "AR": "مقاطعة بيي"
+         }
+      ]
    },
    {
       "name": "Cabinda Province",
       "isoCode": "CAB",
-      "countryCode": "AO"
+      "countryCode": "AO",
+      "locales": [
+         {
+            "AR": "مقاطعة كابيندا"
+         }
+      ]
    },
    {
       "name": "Cuando Cubango Province",
       "isoCode": "CCU",
-      "countryCode": "AO"
+      "countryCode": "AO",
+      "locales": [
+         {
+            "AR": "(مقاطعة كواندو كوبانغو)."
+         }
+      ]
    },
    {
       "name": "Cunene Province",
       "isoCode": "CNN",
-      "countryCode": "AO"
+      "countryCode": "AO",
+      "locales": [
+         {
+            "AR": "مقاطعة كونيني"
+         }
+      ]
    },
    {
       "name": "Cuanza Norte Province",
       "isoCode": "CNO",
-      "countryCode": "AO"
+      "countryCode": "AO",
+      "locales": [
+         {
+            "AR": "مقاطعة كوانزا نورتي"
+         }
+      ]
    },
    {
       "name": "Cuanza Sul",
       "isoCode": "CUS",
-      "countryCode": "AO"
+      "countryCode": "AO",
+      "locales": [
+         {
+            "AR": "كوانزا سول"
+         }
+      ]
    },
    {
       "name": "Huambo Province",
       "isoCode": "HUA",
-      "countryCode": "AO"
+      "countryCode": "AO",
+      "locales": [
+         {
+            "AR": "مقاطعة هوامبو"
+         }
+      ]
    },
    {
       "name": "Huíla Province",
       "isoCode": "HUI",
-      "countryCode": "AO"
+      "countryCode": "AO",
+      "locales": [
+         {
+            "AR": "مقاطعة هويلا"
+         }
+      ]
    },
    {
       "name": "Lunda Norte Province",
       "isoCode": "LNO",
-      "countryCode": "AO"
+      "countryCode": "AO",
+      "locales": [
+         {
+            "AR": "مقاطعة لوندا نورتي"
+         }
+      ]
    },
    {
       "name": "Lunda Sul Province",
       "isoCode": "LSU",
-      "countryCode": "AO"
+      "countryCode": "AO",
+      "locales": [
+         {
+            "AR": "مقاطعة لوندا سول"
+         }
+      ]
    },
    {
       "name": "Luanda Province",
       "isoCode": "LUA",
-      "countryCode": "AO"
+      "countryCode": "AO",
+      "locales": [
+         {
+            "AR": "مقاطعة لواندا"
+         }
+      ]
    },
    {
       "name": "Malanje Province",
       "isoCode": "MAL",
-      "countryCode": "AO"
+      "countryCode": "AO",
+      "locales": [
+         {
+            "AR": "مقاطعة مالانجي"
+         }
+      ]
    },
    {
       "name": "Moxico Province",
       "isoCode": "MOX",
-      "countryCode": "AO"
+      "countryCode": "AO",
+      "locales": [
+         {
+            "AR": "مقاطعة موكسيكو"
+         }
+      ]
    },
    {
       "name": "Uíge Province",
       "isoCode": "UIG",
-      "countryCode": "AO"
+      "countryCode": "AO",
+      "locales": [
+         {
+            "AR": "مقاطعة أويجي"
+         }
+      ]
    },
    {
       "name": "Zaire Province",
       "isoCode": "ZAI",
-      "countryCode": "AO"
+      "countryCode": "AO",
+      "locales": [
+         {
+            "AR": "مقاطعة زائير"
+         }
+      ]
    }
 ]

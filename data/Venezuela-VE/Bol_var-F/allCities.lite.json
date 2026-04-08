@@ -2,26 +2,51 @@
    {
       "name": "Ciudad Bolívar",
       "countryCode": "VE",
-      "stateCode": "F"
+      "stateCode": "F",
+      "locales": [
+         {
+            "AR": "سيوداد بوليفار"
+         }
+      ]
    },
    {
       "name": "Ciudad Guayana",
       "countryCode": "VE",
-      "stateCode": "F"
+      "stateCode": "F",
+      "locales": [
+         {
+            "AR": "سيوداد غوايانا"
+         }
+      ]
    },
    {
       "name": "Municipio Padre Pedro Chien",
       "countryCode": "VE",
-      "stateCode": "F"
+      "stateCode": "F",
+      "locales": [
+         {
+            "AR": "البلدية بادري بيدرو شين"
+         }
+      ]
    },
    {
       "name": "Santa Elena de Uairén",
       "countryCode": "VE",
-      "stateCode": "F"
+      "stateCode": "F",
+      "locales": [
+         {
+            "AR": "سانتا إيلينا دي أويرين"
+         }
+      ]
    },
    {
       "name": "Upata",
       "countryCode": "VE",
-      "stateCode": "F"
+      "stateCode": "F",
+      "locales": [
+         {
+            "AR": "أوباتا"
+         }
+      ]
    }
 ]

@@ -4,76 +4,131 @@
       "countryCode": "SI",
       "stateCode": "061",
       "latitude": "46.07290000",
-      "longitude": "14.44741000"
+      "longitude": "14.44741000",
+      "locales": [
+         {
+            "AR": "منطقة درافلجي"
+         }
+      ]
    },
    {
       "name": "Jarše District",
       "countryCode": "SI",
       "stateCode": "061",
       "latitude": "46.07345000",
-      "longitude": "14.55431000"
+      "longitude": "14.55431000",
+      "locales": [
+         {
+            "AR": "منطقة جارسي"
+         }
+      ]
    },
    {
       "name": "Ljubljana",
       "countryCode": "SI",
       "stateCode": "061",
       "latitude": "46.05108000",
-      "longitude": "14.50513000"
+      "longitude": "14.50513000",
+      "locales": [
+         {
+            "AR": "ليوبليانا"
+         }
+      ]
    },
    {
       "name": "Opčina Ljubljana-Bežigrad",
       "countryCode": "SI",
       "stateCode": "061",
       "latitude": "46.08333000",
-      "longitude": "14.53333000"
+      "longitude": "14.53333000",
+      "locales": [
+         {
+            "AR": "Opčina Ljubljana-Bežigrad"
+         }
+      ]
    },
    {
       "name": "Opština Ljubljana-Center",
       "countryCode": "SI",
       "stateCode": "061",
       "latitude": "46.05000000",
-      "longitude": "14.53333000"
+      "longitude": "14.53333000",
+      "locales": [
+         {
+            "AR": "مركز أوبشتينا ليوبليانا"
+         }
+      ]
    },
    {
       "name": "Opština Ljubljana-Moste-Polje",
       "countryCode": "SI",
       "stateCode": "061",
       "latitude": "46.06667000",
-      "longitude": "14.61667000"
+      "longitude": "14.61667000",
+      "locales": [
+         {
+            "AR": "أوبشتينا ليوبليانا-موستي-بوليي"
+         }
+      ]
    },
    {
       "name": "Rožnik District",
       "countryCode": "SI",
       "stateCode": "061",
       "latitude": "46.05999000",
-      "longitude": "14.46779000"
+      "longitude": "14.46779000",
+      "locales": [
+         {
+            "AR": "منطقة روزنيك"
+         }
+      ]
    },
    {
       "name": "Sostro District",
       "countryCode": "SI",
       "stateCode": "061",
       "latitude": "46.04341000",
-      "longitude": "14.67293000"
+      "longitude": "14.67293000",
+      "locales": [
+         {
+            "AR": "منطقة سوسترو"
+         }
+      ]
    },
    {
       "name": "Trnovo District",
       "countryCode": "SI",
       "stateCode": "061",
       "latitude": "46.02412000",
-      "longitude": "14.48891000"
+      "longitude": "14.48891000",
+      "locales": [
+         {
+            "AR": "منطقة ترنوفو"
+         }
+      ]
    },
    {
       "name": "Vič District",
       "countryCode": "SI",
       "stateCode": "061",
       "latitude": "46.00779000",
-      "longitude": "14.46968000"
+      "longitude": "14.46968000",
+      "locales": [
+         {
+            "AR": "منطقة فيتش"
+         }
+      ]
    },
    {
       "name": "Šentvid District",
       "countryCode": "SI",
       "stateCode": "061",
       "latitude": "46.10559000",
-      "longitude": "14.43329000"
+      "longitude": "14.43329000",
+      "locales": [
+         {
+            "AR": "منطقة سينتفيد"
+         }
+      ]
    }
 ]

@@ -2,21 +2,41 @@
    {
       "name": "Hrušica",
       "countryCode": "SI",
-      "stateCode": "041"
+      "stateCode": "041",
+      "locales": [
+         {
+            "AR": "هروشيكا"
+         }
+      ]
    },
    {
       "name": "Jesenice",
       "countryCode": "SI",
-      "stateCode": "041"
+      "stateCode": "041",
+      "locales": [
+         {
+            "AR": "جيسينيس"
+         }
+      ]
    },
    {
       "name": "Koroška Bela",
       "countryCode": "SI",
-      "stateCode": "041"
+      "stateCode": "041",
+      "locales": [
+         {
+            "AR": "كوروشكا بيلا"
+         }
+      ]
    },
    {
       "name": "Slovenski Javornik",
       "countryCode": "SI",
-      "stateCode": "041"
+      "stateCode": "041",
+      "locales": [
+         {
+            "AR": "سلوفينسكي جافورنيك"
+         }
+      ]
    }
 ]

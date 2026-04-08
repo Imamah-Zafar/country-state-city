@@ -2,51 +2,101 @@
    {
       "name": "Borgarfjarðarhreppur",
       "countryCode": "IS",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "بورجارفجارارهربور"
+         }
+      ]
    },
    {
       "name": "Breiðdalshreppur",
       "countryCode": "IS",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "بريدالشريببور"
+         }
+      ]
    },
    {
       "name": "Egilsstaðir",
       "countryCode": "IS",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "ايجيلستاير"
+         }
+      ]
    },
    {
       "name": "Eskifjörður",
       "countryCode": "IS",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "إسكيفيجورور"
+         }
+      ]
    },
    {
       "name": "Fjarðabyggð",
       "countryCode": "IS",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "Fjarðabyggð"
+         }
+      ]
    },
    {
       "name": "Fljótsdalshreppur",
       "countryCode": "IS",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "فليوتسدالشريببور"
+         }
+      ]
    },
    {
       "name": "Fljótsdalshérað",
       "countryCode": "IS",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "Fljótsdalshérað"
+         }
+      ]
    },
    {
       "name": "Höfn",
       "countryCode": "IS",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "هوفن"
+         }
+      ]
    },
    {
       "name": "Neskaupstaður",
       "countryCode": "IS",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "نيسكاوبستاور"
+         }
+      ]
    },
    {
       "name": "Reyðarfjörður",
       "countryCode": "IS",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "ريفارجورور"
+         }
+      ]
    }
 ]

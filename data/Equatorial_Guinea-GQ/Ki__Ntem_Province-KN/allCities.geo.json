@@ -4,27 +4,47 @@
       "countryCode": "GQ",
       "stateCode": "KN",
       "latitude": "2.15106000",
-      "longitude": "11.33528000"
+      "longitude": "11.33528000",
+      "locales": [
+         {
+            "AR": "ايبيبين"
+         }
+      ]
    },
    {
       "name": "Mikomeseng",
       "countryCode": "GQ",
       "stateCode": "KN",
       "latitude": "2.13609000",
-      "longitude": "10.61322000"
+      "longitude": "10.61322000",
+      "locales": [
+         {
+            "AR": "ميكوميسينج"
+         }
+      ]
    },
    {
       "name": "Ncue",
       "countryCode": "GQ",
       "stateCode": "KN",
       "latitude": "2.01643000",
-      "longitude": "10.47066000"
+      "longitude": "10.47066000",
+      "locales": [
+         {
+            "AR": "نكو"
+         }
+      ]
    },
    {
       "name": "Nsang",
       "countryCode": "GQ",
       "stateCode": "KN",
       "latitude": "2.02475000",
-      "longitude": "10.94599000"
+      "longitude": "10.94599000",
+      "locales": [
+         {
+            "AR": "نسانغ"
+         }
+      ]
    }
 ]

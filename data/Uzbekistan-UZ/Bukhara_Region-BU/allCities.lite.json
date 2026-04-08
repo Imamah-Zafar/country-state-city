@@ -2,71 +2,141 @@
    {
       "name": "Bukhara",
       "countryCode": "UZ",
-      "stateCode": "BU"
+      "stateCode": "BU",
+      "locales": [
+         {
+            "AR": "بخارى"
+         }
+      ]
    },
    {
       "name": "Galaosiyo",
       "countryCode": "UZ",
-      "stateCode": "BU"
+      "stateCode": "BU",
+      "locales": [
+         {
+            "AR": "جالوسيو"
+         }
+      ]
    },
    {
       "name": "Gazli",
       "countryCode": "UZ",
-      "stateCode": "BU"
+      "stateCode": "BU",
+      "locales": [
+         {
+            "AR": "غازلي"
+         }
+      ]
    },
    {
       "name": "Ghijduwon",
       "countryCode": "UZ",
-      "stateCode": "BU"
+      "stateCode": "BU",
+      "locales": [
+         {
+            "AR": "غيجدون"
+         }
+      ]
    },
    {
       "name": "Karakul’",
       "countryCode": "UZ",
-      "stateCode": "BU"
+      "stateCode": "BU",
+      "locales": [
+         {
+            "AR": "كاراكول"
+         }
+      ]
    },
    {
       "name": "Kogon",
       "countryCode": "UZ",
-      "stateCode": "BU"
+      "stateCode": "BU",
+      "locales": [
+         {
+            "AR": "كوجون"
+         }
+      ]
    },
    {
       "name": "Olot",
       "countryCode": "UZ",
-      "stateCode": "BU"
+      "stateCode": "BU",
+      "locales": [
+         {
+            "AR": "أولوت"
+         }
+      ]
    },
    {
       "name": "Peshku Tumani",
       "countryCode": "UZ",
-      "stateCode": "BU"
+      "stateCode": "BU",
+      "locales": [
+         {
+            "AR": "بيشكو توماني"
+         }
+      ]
    },
    {
       "name": "Qorako’l",
       "countryCode": "UZ",
-      "stateCode": "BU"
+      "stateCode": "BU",
+      "locales": [
+         {
+            "AR": "قوراكول"
+         }
+      ]
    },
    {
       "name": "Qorovulbozor",
       "countryCode": "UZ",
-      "stateCode": "BU"
+      "stateCode": "BU",
+      "locales": [
+         {
+            "AR": "قوروفولبوزور"
+         }
+      ]
    },
    {
       "name": "Romiton",
       "countryCode": "UZ",
-      "stateCode": "BU"
+      "stateCode": "BU",
+      "locales": [
+         {
+            "AR": "روميتون"
+         }
+      ]
    },
    {
       "name": "Shofirkon",
       "countryCode": "UZ",
-      "stateCode": "BU"
+      "stateCode": "BU",
+      "locales": [
+         {
+            "AR": "شوفيركون"
+         }
+      ]
    },
    {
       "name": "Wobkent",
       "countryCode": "UZ",
-      "stateCode": "BU"
+      "stateCode": "BU",
+      "locales": [
+         {
+            "AR": "ووبكنت"
+         }
+      ]
    },
    {
       "name": "Wobkent Tumani",
       "countryCode": "UZ",
-      "stateCode": "BU"
+      "stateCode": "BU",
+      "locales": [
+         {
+            "AR": "ووبكنت توماني"
+         }
+      ]
    }
 ]

@@ -2,11 +2,21 @@
    {
       "name": "Katutura",
       "countryCode": "NA",
-      "stateCode": "KH"
+      "stateCode": "KH",
+      "locales": [
+         {
+            "AR": "كاتوتورا"
+         }
+      ]
    },
    {
       "name": "Windhoek",
       "countryCode": "NA",
-      "stateCode": "KH"
+      "stateCode": "KH",
+      "locales": [
+         {
+            "AR": "ويندهوك"
+         }
+      ]
    }
 ]

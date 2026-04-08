@@ -2,16 +2,31 @@
    {
       "name": "Kracheh",
       "countryCode": "KH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "كراشيه"
+         }
+      ]
    },
    {
       "name": "Kratié",
       "countryCode": "KH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "كراتي"
+         }
+      ]
    },
    {
       "name": "Snuol",
       "countryCode": "KH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "سنول"
+         }
+      ]
    }
 ]

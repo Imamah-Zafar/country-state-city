@@ -2,136 +2,271 @@
    {
       "name": "Ar Ramthā",
       "countryCode": "JO",
-      "stateCode": "IR"
+      "stateCode": "IR",
+      "locales": [
+         {
+            "AR": "الرمثا"
+         }
+      ]
    },
    {
       "name": "Ash Shajarah",
       "countryCode": "JO",
-      "stateCode": "IR"
+      "stateCode": "IR",
+      "locales": [
+         {
+            "AR": "الشجرة"
+         }
+      ]
    },
    {
       "name": "Aydūn",
       "countryCode": "JO",
-      "stateCode": "IR"
+      "stateCode": "IR",
+      "locales": [
+         {
+            "AR": "ايدون"
+         }
+      ]
    },
    {
       "name": "Aţ Ţayyibah",
       "countryCode": "JO",
-      "stateCode": "IR"
+      "stateCode": "IR",
+      "locales": [
+         {
+            "AR": "طيبه"
+         }
+      ]
    },
    {
       "name": "Aţ Ţurrah",
       "countryCode": "JO",
-      "stateCode": "IR"
+      "stateCode": "IR",
+      "locales": [
+         {
+            "AR": "في الطوره"
+         }
+      ]
    },
    {
       "name": "Bayt Yāfā",
       "countryCode": "JO",
-      "stateCode": "IR"
+      "stateCode": "IR",
+      "locales": [
+         {
+            "AR": "بيت يافا"
+         }
+      ]
    },
    {
       "name": "Bayt Īdis",
       "countryCode": "JO",
-      "stateCode": "IR"
+      "stateCode": "IR",
+      "locales": [
+         {
+            "AR": "بيت إديس"
+         }
+      ]
    },
    {
       "name": "Dayr Yūsuf",
       "countryCode": "JO",
-      "stateCode": "IR"
+      "stateCode": "IR",
+      "locales": [
+         {
+            "AR": "دير يوسف"
+         }
+      ]
    },
    {
       "name": "Irbid",
       "countryCode": "JO",
-      "stateCode": "IR"
+      "stateCode": "IR",
+      "locales": [
+         {
+            "AR": "إربد"
+         }
+      ]
    },
    {
       "name": "Judita",
       "countryCode": "JO",
-      "stateCode": "IR"
+      "stateCode": "IR",
+      "locales": [
+         {
+            "AR": "جوديتا"
+         }
+      ]
    },
    {
       "name": "Kafr Abīl",
       "countryCode": "JO",
-      "stateCode": "IR"
+      "stateCode": "IR",
+      "locales": [
+         {
+            "AR": "كفربيل"
+         }
+      ]
    },
    {
       "name": "Kafr Asad",
       "countryCode": "JO",
-      "stateCode": "IR"
+      "stateCode": "IR",
+      "locales": [
+         {
+            "AR": "كفر اسد"
+         }
+      ]
    },
    {
       "name": "Kafr Sawm",
       "countryCode": "JO",
-      "stateCode": "IR"
+      "stateCode": "IR",
+      "locales": [
+         {
+            "AR": "كفر صوم"
+         }
+      ]
    },
    {
       "name": "Kharjā",
       "countryCode": "JO",
-      "stateCode": "IR"
+      "stateCode": "IR",
+      "locales": [
+         {
+            "AR": "خرجة"
+         }
+      ]
    },
    {
       "name": "Kitim",
       "countryCode": "JO",
-      "stateCode": "IR"
+      "stateCode": "IR",
+      "locales": [
+         {
+            "AR": "كيتيم"
+         }
+      ]
    },
    {
       "name": "Kurayyimah",
       "countryCode": "JO",
-      "stateCode": "IR"
+      "stateCode": "IR",
+      "locales": [
+         {
+            "AR": "كريمة"
+         }
+      ]
    },
    {
       "name": "Malkā",
       "countryCode": "JO",
-      "stateCode": "IR"
+      "stateCode": "IR",
+      "locales": [
+         {
+            "AR": "ملكا"
+         }
+      ]
    },
    {
       "name": "Qumaym",
       "countryCode": "JO",
-      "stateCode": "IR"
+      "stateCode": "IR",
+      "locales": [
+         {
+            "AR": "قميم"
+         }
+      ]
    },
    {
       "name": "Saḩam al Kaffārāt",
       "countryCode": "JO",
-      "stateCode": "IR"
+      "stateCode": "IR",
+      "locales": [
+         {
+            "AR": "صحم الكفارات"
+         }
+      ]
    },
    {
       "name": "Sāl",
       "countryCode": "JO",
-      "stateCode": "IR"
+      "stateCode": "IR",
+      "locales": [
+         {
+            "AR": "سال"
+         }
+      ]
    },
    {
       "name": "Tibnah",
       "countryCode": "JO",
-      "stateCode": "IR"
+      "stateCode": "IR",
+      "locales": [
+         {
+            "AR": "تبنة"
+         }
+      ]
    },
    {
       "name": "Umm Qays",
       "countryCode": "JO",
-      "stateCode": "IR"
+      "stateCode": "IR",
+      "locales": [
+         {
+            "AR": "ام قيس"
+         }
+      ]
    },
    {
       "name": "Waqqāş",
       "countryCode": "JO",
-      "stateCode": "IR"
+      "stateCode": "IR",
+      "locales": [
+         {
+            "AR": "وقاص"
+         }
+      ]
    },
    {
       "name": "Zaḩar",
       "countryCode": "JO",
-      "stateCode": "IR"
+      "stateCode": "IR",
+      "locales": [
+         {
+            "AR": "زهار"
+         }
+      ]
    },
    {
       "name": "Şammā",
       "countryCode": "JO",
-      "stateCode": "IR"
+      "stateCode": "IR",
+      "locales": [
+         {
+            "AR": "شمّا"
+         }
+      ]
    },
    {
       "name": "Ḩakamā",
       "countryCode": "JO",
-      "stateCode": "IR"
+      "stateCode": "IR",
+      "locales": [
+         {
+            "AR": "حكما"
+         }
+      ]
    },
    {
       "name": "Ḩātim",
       "countryCode": "JO",
-      "stateCode": "IR"
+      "stateCode": "IR",
+      "locales": [
+         {
+            "AR": "حاتم"
+         }
+      ]
    }
 ]

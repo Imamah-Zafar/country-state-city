@@ -4,13 +4,23 @@
       "countryCode": "AZ",
       "stateCode": "KAL",
       "latitude": "40.10984000",
-      "longitude": "46.04446000"
+      "longitude": "46.04446000",
+      "locales": [
+         {
+            "AR": "كربخير"
+         }
+      ]
    },
    {
       "name": "Vank",
       "countryCode": "AZ",
       "stateCode": "KAL",
       "latitude": "40.05275000",
-      "longitude": "46.54419000"
+      "longitude": "46.54419000",
+      "locales": [
+         {
+            "AR": "فانك"
+         }
+      ]
    }
 ]

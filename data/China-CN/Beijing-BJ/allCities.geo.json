@@ -4,55 +4,95 @@
       "countryCode": "CN",
       "stateCode": "BJ",
       "latitude": "39.90750000",
-      "longitude": "116.39723000"
+      "longitude": "116.39723000",
+      "locales": [
+         {
+            "AR": "بكين"
+         }
+      ]
    },
    {
       "name": "Changping",
       "countryCode": "CN",
       "stateCode": "BJ",
       "latitude": "40.21612000",
-      "longitude": "116.23471000"
+      "longitude": "116.23471000",
+      "locales": [
+         {
+            "AR": "تشانغبينغ"
+         }
+      ]
    },
    {
       "name": "Daxing",
       "countryCode": "CN",
       "stateCode": "BJ",
       "latitude": "39.74025000",
-      "longitude": "116.32693000"
+      "longitude": "116.32693000",
+      "locales": [
+         {
+            "AR": "داشينغ"
+         }
+      ]
    },
    {
       "name": "Fangshan",
       "countryCode": "CN",
       "stateCode": "BJ",
       "latitude": "39.68699000",
-      "longitude": "115.99658000"
+      "longitude": "115.99658000",
+      "locales": [
+         {
+            "AR": "فانغشان"
+         }
+      ]
    },
    {
       "name": "Liangxiang",
       "countryCode": "CN",
       "stateCode": "BJ",
       "latitude": "39.73598000",
-      "longitude": "116.13295000"
+      "longitude": "116.13295000",
+      "locales": [
+         {
+            "AR": "ليانجكسيانج"
+         }
+      ]
    },
    {
       "name": "Mentougou",
       "countryCode": "CN",
       "stateCode": "BJ",
       "latitude": "39.93819000",
-      "longitude": "116.09307000"
+      "longitude": "116.09307000",
+      "locales": [
+         {
+            "AR": "مينتوغو"
+         }
+      ]
    },
    {
       "name": "Shunyi",
       "countryCode": "CN",
       "stateCode": "BJ",
       "latitude": "40.12175000",
-      "longitude": "116.64783000"
+      "longitude": "116.64783000",
+      "locales": [
+         {
+            "AR": "شونيي"
+         }
+      ]
    },
    {
       "name": "Tongzhou",
       "countryCode": "CN",
       "stateCode": "BJ",
       "latitude": "39.90395000",
-      "longitude": "116.66183000"
+      "longitude": "116.66183000",
+      "locales": [
+         {
+            "AR": "تونغتشو"
+         }
+      ]
    }
 ]

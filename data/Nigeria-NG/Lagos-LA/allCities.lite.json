@@ -2,41 +2,81 @@
    {
       "name": "Apapa",
       "countryCode": "NG",
-      "stateCode": "LA"
+      "stateCode": "LA",
+      "locales": [
+         {
+            "AR": "أبابا"
+         }
+      ]
    },
    {
       "name": "Badagry",
       "countryCode": "NG",
-      "stateCode": "LA"
+      "stateCode": "LA",
+      "locales": [
+         {
+            "AR": "باداغري"
+         }
+      ]
    },
    {
       "name": "Ebute Ikorodu",
       "countryCode": "NG",
-      "stateCode": "LA"
+      "stateCode": "LA",
+      "locales": [
+         {
+            "AR": "إيبوت إيكورودو"
+         }
+      ]
    },
    {
       "name": "Ejirin",
       "countryCode": "NG",
-      "stateCode": "LA"
+      "stateCode": "LA",
+      "locales": [
+         {
+            "AR": "إيجيرين"
+         }
+      ]
    },
    {
       "name": "Epe",
       "countryCode": "NG",
-      "stateCode": "LA"
+      "stateCode": "LA",
+      "locales": [
+         {
+            "AR": "إيبي"
+         }
+      ]
    },
    {
       "name": "Ikeja",
       "countryCode": "NG",
-      "stateCode": "LA"
+      "stateCode": "LA",
+      "locales": [
+         {
+            "AR": "إيكيجا"
+         }
+      ]
    },
    {
       "name": "Lagos",
       "countryCode": "NG",
-      "stateCode": "LA"
+      "stateCode": "LA",
+      "locales": [
+         {
+            "AR": "لاغوس"
+         }
+      ]
    },
    {
       "name": "Makoko",
       "countryCode": "NG",
-      "stateCode": "LA"
+      "stateCode": "LA",
+      "locales": [
+         {
+            "AR": "ماكوكو"
+         }
+      ]
    }
 ]

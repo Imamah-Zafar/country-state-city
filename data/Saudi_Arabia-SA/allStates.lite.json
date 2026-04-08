@@ -2,66 +2,131 @@
    {
       "name": "Riyadh",
       "isoCode": "01",
-      "countryCode": "SA"
+      "countryCode": "SA",
+      "locales": [
+         {
+            "AR": "الرياض"
+         }
+      ]
    },
    {
       "name": "Makkah",
       "isoCode": "02",
-      "countryCode": "SA"
+      "countryCode": "SA",
+      "locales": [
+         {
+            "AR": "مكة"
+         }
+      ]
    },
    {
       "name": "Al Madinah",
       "isoCode": "03",
-      "countryCode": "SA"
+      "countryCode": "SA",
+      "locales": [
+         {
+            "AR": "المدينة المنورة"
+         }
+      ]
    },
    {
       "name": "Eastern Province",
       "isoCode": "04",
-      "countryCode": "SA"
+      "countryCode": "SA",
+      "locales": [
+         {
+            "AR": "المنطقة الشرقية"
+         }
+      ]
    },
    {
       "name": "Al-Qassim",
       "isoCode": "05",
-      "countryCode": "SA"
+      "countryCode": "SA",
+      "locales": [
+         {
+            "AR": "القصيم"
+         }
+      ]
    },
    {
       "name": "Ha'il",
       "isoCode": "06",
-      "countryCode": "SA"
+      "countryCode": "SA",
+      "locales": [
+         {
+            "AR": "يشيد"
+         }
+      ]
    },
    {
       "name": "Tabuk",
       "isoCode": "07",
-      "countryCode": "SA"
+      "countryCode": "SA",
+      "locales": [
+         {
+            "AR": "تبوك"
+         }
+      ]
    },
    {
       "name": "Northern Borders",
       "isoCode": "08",
-      "countryCode": "SA"
+      "countryCode": "SA",
+      "locales": [
+         {
+            "AR": "الحدود الشمالية"
+         }
+      ]
    },
    {
       "name": "Jizan",
       "isoCode": "09",
-      "countryCode": "SA"
+      "countryCode": "SA",
+      "locales": [
+         {
+            "AR": "جازان"
+         }
+      ]
    },
    {
       "name": "Najran",
       "isoCode": "10",
-      "countryCode": "SA"
+      "countryCode": "SA",
+      "locales": [
+         {
+            "AR": "نجران"
+         }
+      ]
    },
    {
       "name": "Al Bahah",
       "isoCode": "11",
-      "countryCode": "SA"
+      "countryCode": "SA",
+      "locales": [
+         {
+            "AR": "الباحة"
+         }
+      ]
    },
    {
       "name": "Al Jawf",
       "isoCode": "12",
-      "countryCode": "SA"
+      "countryCode": "SA",
+      "locales": [
+         {
+            "AR": "الجوف"
+         }
+      ]
    },
    {
       "name": "'Asir",
       "isoCode": "14",
-      "countryCode": "SA"
+      "countryCode": "SA",
+      "locales": [
+         {
+            "AR": "عسير"
+         }
+      ]
    }
 ]

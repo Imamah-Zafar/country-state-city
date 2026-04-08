@@ -2,11 +2,21 @@
    {
       "name": "Mariënburg",
       "countryCode": "SR",
-      "stateCode": "CM"
+      "stateCode": "CM",
+      "locales": [
+         {
+            "AR": "مارينبورغ"
+         }
+      ]
    },
    {
       "name": "Nieuw Amsterdam",
       "countryCode": "SR",
-      "stateCode": "CM"
+      "stateCode": "CM",
+      "locales": [
+         {
+            "AR": "نيو أمستردام"
+         }
+      ]
    }
 ]

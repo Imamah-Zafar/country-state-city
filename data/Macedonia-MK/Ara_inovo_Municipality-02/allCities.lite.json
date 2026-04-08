@@ -2,6 +2,11 @@
    {
       "name": "Арачиново",
       "countryCode": "MK",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "أراتشينوفو"
+         }
+      ]
    }
 ]

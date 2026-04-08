@@ -2,16 +2,31 @@
    {
       "name": "Malabo",
       "countryCode": "GQ",
-      "stateCode": "BN"
+      "stateCode": "BN",
+      "locales": [
+         {
+            "AR": "مالابو"
+         }
+      ]
    },
    {
       "name": "Rebola",
       "countryCode": "GQ",
-      "stateCode": "BN"
+      "stateCode": "BN",
+      "locales": [
+         {
+            "AR": "ريبولا"
+         }
+      ]
    },
    {
       "name": "Santiago de Baney",
       "countryCode": "GQ",
-      "stateCode": "BN"
+      "stateCode": "BN",
+      "locales": [
+         {
+            "AR": "سانتياغو دي باني"
+         }
+      ]
    }
 ]

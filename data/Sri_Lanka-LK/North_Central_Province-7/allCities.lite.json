@@ -2,26 +2,51 @@
    {
       "name": "Anuradhapura",
       "countryCode": "LK",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "أنورادهابورا"
+         }
+      ]
    },
    {
       "name": "Anuradhapura District",
       "countryCode": "LK",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "منطقة أنورادهابورا"
+         }
+      ]
    },
    {
       "name": "Mihintale",
       "countryCode": "LK",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "ميهينتال"
+         }
+      ]
    },
    {
       "name": "Polonnaruwa",
       "countryCode": "LK",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "بولوناروا"
+         }
+      ]
    },
    {
       "name": "Polonnaruwa District",
       "countryCode": "LK",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "منطقة بولوناروا"
+         }
+      ]
    }
 ]

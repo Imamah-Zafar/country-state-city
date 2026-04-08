@@ -4,13 +4,23 @@
       "countryCode": "AF",
       "stateCode": "URU",
       "latitude": "32.62998000",
-      "longitude": "65.87806000"
+      "longitude": "65.87806000",
+      "locales": [
+         {
+            "AR": "تارينكوت"
+         }
+      ]
    },
    {
       "name": "Uruzgān",
       "countryCode": "AF",
       "stateCode": "URU",
       "latitude": "32.92775000",
-      "longitude": "66.63253000"
+      "longitude": "66.63253000",
+      "locales": [
+         {
+            "AR": "أوروزجان"
+         }
+      ]
    }
 ]

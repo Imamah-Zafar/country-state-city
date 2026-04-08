@@ -2,51 +2,101 @@
    {
       "name": "Aysén",
       "countryCode": "CL",
-      "stateCode": "AI"
+      "stateCode": "AI",
+      "locales": [
+         {
+            "AR": "ايسين"
+         }
+      ]
    },
    {
       "name": "Chile Chico",
       "countryCode": "CL",
-      "stateCode": "AI"
+      "stateCode": "AI",
+      "locales": [
+         {
+            "AR": "شيلي شيكو"
+         }
+      ]
    },
    {
       "name": "Cisnes",
       "countryCode": "CL",
-      "stateCode": "AI"
+      "stateCode": "AI",
+      "locales": [
+         {
+            "AR": "سيسنيس"
+         }
+      ]
    },
    {
       "name": "Cochrane",
       "countryCode": "CL",
-      "stateCode": "AI"
+      "stateCode": "AI",
+      "locales": [
+         {
+            "AR": "كوكرين"
+         }
+      ]
    },
    {
       "name": "Coyhaique",
       "countryCode": "CL",
-      "stateCode": "AI"
+      "stateCode": "AI",
+      "locales": [
+         {
+            "AR": "كويهايكي"
+         }
+      ]
    },
    {
       "name": "Guaitecas",
       "countryCode": "CL",
-      "stateCode": "AI"
+      "stateCode": "AI",
+      "locales": [
+         {
+            "AR": "غواتيكاس"
+         }
+      ]
    },
    {
       "name": "Lago Verde",
       "countryCode": "CL",
-      "stateCode": "AI"
+      "stateCode": "AI",
+      "locales": [
+         {
+            "AR": "لاجو فيردي"
+         }
+      ]
    },
    {
       "name": "O'Higgins",
       "countryCode": "CL",
-      "stateCode": "AI"
+      "stateCode": "AI",
+      "locales": [
+         {
+            "AR": "أوهيغينز"
+         }
+      ]
    },
    {
       "name": "Río Ibáñez",
       "countryCode": "CL",
-      "stateCode": "AI"
+      "stateCode": "AI",
+      "locales": [
+         {
+            "AR": "ريو إيبانيز"
+         }
+      ]
    },
    {
       "name": "Tortel",
       "countryCode": "CL",
-      "stateCode": "AI"
+      "stateCode": "AI",
+      "locales": [
+         {
+            "AR": "تورتيل"
+         }
+      ]
    }
 ]

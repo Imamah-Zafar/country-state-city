@@ -2,6 +2,11 @@
    {
       "name": "Marsh Harbour",
       "countryCode": "BS",
-      "stateCode": "CO"
+      "stateCode": "CO",
+      "locales": [
+         {
+            "AR": "ميناء مارش"
+         }
+      ]
    }
 ]

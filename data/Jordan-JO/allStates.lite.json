@@ -2,61 +2,121 @@
    {
       "name": "Ajloun Governorate",
       "isoCode": "AJ",
-      "countryCode": "JO"
+      "countryCode": "JO",
+      "locales": [
+         {
+            "AR": "محافظة عجلون"
+         }
+      ]
    },
    {
       "name": "Amman Governorate",
       "isoCode": "AM",
-      "countryCode": "JO"
+      "countryCode": "JO",
+      "locales": [
+         {
+            "AR": "محافظة عمان"
+         }
+      ]
    },
    {
       "name": "Aqaba Governorate",
       "isoCode": "AQ",
-      "countryCode": "JO"
+      "countryCode": "JO",
+      "locales": [
+         {
+            "AR": "محافظة العقبة"
+         }
+      ]
    },
    {
       "name": "Tafilah Governorate",
       "isoCode": "AT",
-      "countryCode": "JO"
+      "countryCode": "JO",
+      "locales": [
+         {
+            "AR": "محافظة الطفيلة"
+         }
+      ]
    },
    {
       "name": "Zarqa Governorate",
       "isoCode": "AZ",
-      "countryCode": "JO"
+      "countryCode": "JO",
+      "locales": [
+         {
+            "AR": "محافظة الزرقاء"
+         }
+      ]
    },
    {
       "name": "Balqa Governorate",
       "isoCode": "BA",
-      "countryCode": "JO"
+      "countryCode": "JO",
+      "locales": [
+         {
+            "AR": "محافظة البلقاء"
+         }
+      ]
    },
    {
       "name": "Irbid Governorate",
       "isoCode": "IR",
-      "countryCode": "JO"
+      "countryCode": "JO",
+      "locales": [
+         {
+            "AR": "محافظة اربد"
+         }
+      ]
    },
    {
       "name": "Jerash Governorate",
       "isoCode": "JA",
-      "countryCode": "JO"
+      "countryCode": "JO",
+      "locales": [
+         {
+            "AR": "محافظة جرش"
+         }
+      ]
    },
    {
       "name": "Karak Governorate",
       "isoCode": "KA",
-      "countryCode": "JO"
+      "countryCode": "JO",
+      "locales": [
+         {
+            "AR": "محافظة الكرك"
+         }
+      ]
    },
    {
       "name": "Mafraq Governorate",
       "isoCode": "MA",
-      "countryCode": "JO"
+      "countryCode": "JO",
+      "locales": [
+         {
+            "AR": "محافظة المفرق"
+         }
+      ]
    },
    {
       "name": "Madaba Governorate",
       "isoCode": "MD",
-      "countryCode": "JO"
+      "countryCode": "JO",
+      "locales": [
+         {
+            "AR": "محافظة مادبا"
+         }
+      ]
    },
    {
       "name": "Ma'an Governorate",
       "isoCode": "MN",
-      "countryCode": "JO"
+      "countryCode": "JO",
+      "locales": [
+         {
+            "AR": "محافظة معان"
+         }
+      ]
    }
 ]

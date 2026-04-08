@@ -2,31 +2,61 @@
    {
       "name": "Chuave",
       "countryCode": "PG",
-      "stateCode": "CPK"
+      "stateCode": "CPK",
+      "locales": [
+         {
+            "AR": "تشوافي"
+         }
+      ]
    },
    {
       "name": "Gumine",
       "countryCode": "PG",
-      "stateCode": "CPK"
+      "stateCode": "CPK",
+      "locales": [
+         {
+            "AR": "جومين"
+         }
+      ]
    },
    {
       "name": "Karimui Nomane",
       "countryCode": "PG",
-      "stateCode": "CPK"
+      "stateCode": "CPK",
+      "locales": [
+         {
+            "AR": "كريموي نعماني"
+         }
+      ]
    },
    {
       "name": "Kerowagi",
       "countryCode": "PG",
-      "stateCode": "CPK"
+      "stateCode": "CPK",
+      "locales": [
+         {
+            "AR": "كيرواجي"
+         }
+      ]
    },
    {
       "name": "Kundiawa",
       "countryCode": "PG",
-      "stateCode": "CPK"
+      "stateCode": "CPK",
+      "locales": [
+         {
+            "AR": "كوندياوا"
+         }
+      ]
    },
    {
       "name": "Sinasina Yonggamugl",
       "countryCode": "PG",
-      "stateCode": "CPK"
+      "stateCode": "CPK",
+      "locales": [
+         {
+            "AR": "سيناسينا يونجغاموجل"
+         }
+      ]
    }
 ]

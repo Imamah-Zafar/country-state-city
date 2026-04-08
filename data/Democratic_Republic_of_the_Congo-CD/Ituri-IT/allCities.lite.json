@@ -2,6 +2,11 @@
    {
       "name": "Bunia",
       "countryCode": "CD",
-      "stateCode": "IT"
+      "stateCode": "IT",
+      "locales": [
+         {
+            "AR": "بونيا"
+         }
+      ]
    }
 ]

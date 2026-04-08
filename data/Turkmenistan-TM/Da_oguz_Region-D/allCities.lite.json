@@ -2,31 +2,61 @@
    {
       "name": "Akdepe",
       "countryCode": "TM",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "أكديبي"
+         }
+      ]
    },
    {
       "name": "Boldumsaz",
       "countryCode": "TM",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "بولدومساز"
+         }
+      ]
    },
    {
       "name": "Daşoguz",
       "countryCode": "TM",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "داشوغوز"
+         }
+      ]
    },
    {
       "name": "Köneürgench",
       "countryCode": "TM",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "كونيورجينش"
+         }
+      ]
    },
    {
       "name": "Tagta",
       "countryCode": "TM",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "تاجتا"
+         }
+      ]
    },
    {
       "name": "Yylanly",
       "countryCode": "TM",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "يلانلي"
+         }
+      ]
    }
 ]

@@ -2,16 +2,31 @@
    {
       "name": "Buur Gaabo",
       "countryCode": "SO",
-      "stateCode": "JH"
+      "stateCode": "JH",
+      "locales": [
+         {
+            "AR": "بور جابو"
+         }
+      ]
    },
    {
       "name": "Jamaame",
       "countryCode": "SO",
-      "stateCode": "JH"
+      "stateCode": "JH",
+      "locales": [
+         {
+            "AR": "جامع"
+         }
+      ]
    },
    {
       "name": "Kismayo",
       "countryCode": "SO",
-      "stateCode": "JH"
+      "stateCode": "JH",
+      "locales": [
+         {
+            "AR": "كيسمايو"
+         }
+      ]
    }
 ]

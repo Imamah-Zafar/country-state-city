@@ -2,11 +2,21 @@
    {
       "name": "Fayrōz Kōh",
       "countryCode": "AF",
-      "stateCode": "GHO"
+      "stateCode": "GHO",
+      "locales": [
+         {
+            "AR": "فيروز كوه"
+         }
+      ]
    },
    {
       "name": "Shahrak",
       "countryCode": "AF",
-      "stateCode": "GHO"
+      "stateCode": "GHO",
+      "locales": [
+         {
+            "AR": "شهرك"
+         }
+      ]
    }
 ]

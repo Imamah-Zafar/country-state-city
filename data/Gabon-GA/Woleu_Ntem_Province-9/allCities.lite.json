@@ -2,16 +2,31 @@
    {
       "name": "Bitam",
       "countryCode": "GA",
-      "stateCode": "9"
+      "stateCode": "9",
+      "locales": [
+         {
+            "AR": "بيتام"
+         }
+      ]
    },
    {
       "name": "Mitzic",
       "countryCode": "GA",
-      "stateCode": "9"
+      "stateCode": "9",
+      "locales": [
+         {
+            "AR": "ميتزيتش"
+         }
+      ]
    },
    {
       "name": "Oyem",
       "countryCode": "GA",
-      "stateCode": "9"
+      "stateCode": "9",
+      "locales": [
+         {
+            "AR": "أوييم"
+         }
+      ]
    }
 ]

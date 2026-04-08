@@ -2,6 +2,11 @@
    {
       "name": "Khenchela",
       "countryCode": "DZ",
-      "stateCode": "40"
+      "stateCode": "40",
+      "locales": [
+         {
+            "AR": "خنشلة"
+         }
+      ]
    }
 ]

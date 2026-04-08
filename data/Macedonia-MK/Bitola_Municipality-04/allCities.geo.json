@@ -4,48 +4,83 @@
       "countryCode": "MK",
       "stateCode": "04",
       "latitude": "40.97892000",
-      "longitude": "21.36580000"
+      "longitude": "21.36580000",
+      "locales": [
+         {
+            "AR": "بيستريكا"
+         }
+      ]
    },
    {
       "name": "Bitola",
       "countryCode": "MK",
       "stateCode": "04",
       "latitude": "41.03143000",
-      "longitude": "21.33474000"
+      "longitude": "21.33474000",
+      "locales": [
+         {
+            "AR": "بيتولا"
+         }
+      ]
    },
    {
       "name": "Capari",
       "countryCode": "MK",
       "stateCode": "04",
       "latitude": "41.05656000",
-      "longitude": "21.17884000"
+      "longitude": "21.17884000",
+      "locales": [
+         {
+            "AR": "كاباري"
+         }
+      ]
    },
    {
       "name": "Dolno Orizari",
       "countryCode": "MK",
       "stateCode": "04",
       "latitude": "41.05028000",
-      "longitude": "21.37944000"
+      "longitude": "21.37944000",
+      "locales": [
+         {
+            "AR": "دولنو أوريزاري"
+         }
+      ]
    },
    {
       "name": "Gorno Orizari",
       "countryCode": "MK",
       "stateCode": "04",
       "latitude": "41.05188000",
-      "longitude": "21.34548000"
+      "longitude": "21.34548000",
+      "locales": [
+         {
+            "AR": "جورنو أوريزاري"
+         }
+      ]
    },
    {
       "name": "Kukurečani",
       "countryCode": "MK",
       "stateCode": "04",
       "latitude": "41.09562000",
-      "longitude": "21.32454000"
+      "longitude": "21.32454000",
+      "locales": [
+         {
+            "AR": "كوكوريكاني"
+         }
+      ]
    },
    {
       "name": "Logovardi",
       "countryCode": "MK",
       "stateCode": "04",
       "latitude": "41.03096000",
-      "longitude": "21.40967000"
+      "longitude": "21.40967000",
+      "locales": [
+         {
+            "AR": "لوجوفاردي"
+         }
+      ]
    }
 ]

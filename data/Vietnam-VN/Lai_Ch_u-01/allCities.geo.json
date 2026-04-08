@@ -4,20 +4,35 @@
       "countryCode": "VN",
       "stateCode": "01",
       "latitude": "22.37443000",
-      "longitude": "102.73835000"
+      "longitude": "102.73835000",
+      "locales": [
+         {
+            "AR": "هوين مونج تي"
+         }
+      ]
    },
    {
       "name": "Huyện Tam Đường",
       "countryCode": "VN",
       "stateCode": "01",
       "latitude": "22.35391000",
-      "longitude": "103.59342000"
+      "longitude": "103.59342000",
+      "locales": [
+         {
+            "AR": "هوين تام دونغ"
+         }
+      ]
    },
    {
       "name": "Huyện Than Uyên",
       "countryCode": "VN",
       "stateCode": "01",
       "latitude": "21.91424000",
-      "longitude": "103.82857000"
+      "longitude": "103.82857000",
+      "locales": [
+         {
+            "AR": "هوين ثان أوين"
+         }
+      ]
    }
 ]

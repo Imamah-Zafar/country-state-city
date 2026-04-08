@@ -2,31 +2,61 @@
    {
       "name": "Golubovci",
       "countryCode": "ME",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "جولوبوفسي"
+         }
+      ]
    },
    {
       "name": "Goričani",
       "countryCode": "ME",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "جوريتشاني"
+         }
+      ]
    },
    {
       "name": "Mataguži",
       "countryCode": "ME",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "ماتاجوجي"
+         }
+      ]
    },
    {
       "name": "Mojanovići",
       "countryCode": "ME",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "مويانوفيتشي"
+         }
+      ]
    },
    {
       "name": "Podgorica",
       "countryCode": "ME",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "بودغوريتشا"
+         }
+      ]
    },
    {
       "name": "Tuzi",
       "countryCode": "ME",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "توزي"
+         }
+      ]
    }
 ]

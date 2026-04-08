@@ -4,13 +4,23 @@
       "countryCode": "GA",
       "stateCode": "3",
       "latitude": "-0.70010000",
-      "longitude": "10.24055000"
+      "longitude": "10.24055000",
+      "locales": [
+         {
+            "AR": "لامبارينيه"
+         }
+      ]
    },
    {
       "name": "Ndjolé",
       "countryCode": "GA",
       "stateCode": "3",
       "latitude": "-0.17827000",
-      "longitude": "10.76488000"
+      "longitude": "10.76488000",
+      "locales": [
+         {
+            "AR": "ندجوليه"
+         }
+      ]
    }
 ]

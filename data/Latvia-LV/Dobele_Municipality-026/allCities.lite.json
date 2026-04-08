@@ -2,6 +2,11 @@
    {
       "name": "Dobele",
       "countryCode": "LV",
-      "stateCode": "026"
+      "stateCode": "026",
+      "locales": [
+         {
+            "AR": "دوبيل"
+         }
+      ]
    }
 ]

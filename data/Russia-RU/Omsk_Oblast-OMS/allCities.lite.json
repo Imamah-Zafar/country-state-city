@@ -2,191 +2,381 @@
    {
       "name": "Azovo",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "أزوفو"
+         }
+      ]
    },
    {
       "name": "Beregovoy",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "بيرجوفوي"
+         }
+      ]
    },
    {
       "name": "Bol’sherech’ye",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "بولشيريتشي"
+         }
+      ]
    },
    {
       "name": "Cherlak",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "شيرلاك"
+         }
+      ]
    },
    {
       "name": "Irtyshskiy",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "إرتيشسكي"
+         }
+      ]
    },
    {
       "name": "Kalachinsk",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "كالاتشينسك"
+         }
+      ]
    },
    {
       "name": "Kolosovka",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "كولوسوفكا"
+         }
+      ]
    },
    {
       "name": "Kormilovka",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "كورميلوفكا"
+         }
+      ]
    },
    {
       "name": "Krasnoyarka",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "كراسنوياركا"
+         }
+      ]
    },
    {
       "name": "Krasnyy Yar",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "كراسني يار"
+         }
+      ]
    },
    {
       "name": "Krutaya Gorka",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "كروتايا جوركا"
+         }
+      ]
    },
    {
       "name": "Krutinka",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "كروتينكا"
+         }
+      ]
    },
    {
       "name": "Luzino",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "لوزينو"
+         }
+      ]
    },
    {
       "name": "Lyubinskiy",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "ليوبينسكي"
+         }
+      ]
    },
    {
       "name": "Muromtsevo",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "مورومتسيفو"
+         }
+      ]
    },
    {
       "name": "Muromtsevskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "مورومتسيفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Nazyvayevsk",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "نازيفايفسك"
+         }
+      ]
    },
    {
       "name": "Nizhnyaya Omka",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "نيجنيايا أومكا"
+         }
+      ]
    },
    {
       "name": "Novoomskiy",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "نوفوومسكي"
+         }
+      ]
    },
    {
       "name": "Novovarshavka",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "نوفوفارشافكا"
+         }
+      ]
    },
    {
       "name": "Odesskoye",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "أوديسكوي"
+         }
+      ]
    },
    {
       "name": "Okoneshnikovo",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "أوكونيشنيكوفو"
+         }
+      ]
    },
    {
       "name": "Omsk",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "أومسك"
+         }
+      ]
    },
    {
       "name": "Pavlogradka",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "بافلوغرادكا"
+         }
+      ]
    },
    {
       "name": "Poltavka",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "بولتافكا"
+         }
+      ]
    },
    {
       "name": "Rostovka",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "روستوفكا"
+         }
+      ]
    },
    {
       "name": "Russkaya Polyana",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "روسكايا بوليانا"
+         }
+      ]
    },
    {
       "name": "Sargatskoye",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "سارجاتسكوي"
+         }
+      ]
    },
    {
       "name": "Sedel’nikovskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "سيديلنيكوفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Sherbakul’",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "شربول"
+         }
+      ]
    },
    {
       "name": "Tara",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "تارا"
+         }
+      ]
    },
    {
       "name": "Tavricheskoye",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "تافريتشيسكوي"
+         }
+      ]
    },
    {
       "name": "Tevriz",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "تيفريز"
+         }
+      ]
    },
    {
       "name": "Troitsk",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "ترويتسك"
+         }
+      ]
    },
    {
       "name": "Tyukalinsk",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "تيوكالينسك"
+         }
+      ]
    },
    {
       "name": "Ust’-Ishim",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "أوست إيشيم"
+         }
+      ]
    },
    {
       "name": "Vkhodnoy",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "فخودنوي"
+         }
+      ]
    },
    {
       "name": "Znamenskoye",
       "countryCode": "RU",
-      "stateCode": "OMS"
+      "stateCode": "OMS",
+      "locales": [
+         {
+            "AR": "زنامينسكوي"
+         }
+      ]
    }
 ]

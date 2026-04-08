@@ -2,46 +2,91 @@
    {
       "name": "Frunzyenski Rayon",
       "countryCode": "BY",
-      "stateCode": "HM"
+      "stateCode": "HM",
+      "locales": [
+         {
+            "AR": "فرونزينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Kastrychnitski Rayon",
       "countryCode": "BY",
-      "stateCode": "HM"
+      "stateCode": "HM",
+      "locales": [
+         {
+            "AR": "كاستريشنيتسكي رايون"
+         }
+      ]
    },
    {
       "name": "Lyeninski Rayon",
       "countryCode": "BY",
-      "stateCode": "HM"
+      "stateCode": "HM",
+      "locales": [
+         {
+            "AR": "لينينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Maskowski Rayon",
       "countryCode": "BY",
-      "stateCode": "HM"
+      "stateCode": "HM",
+      "locales": [
+         {
+            "AR": "ماسكوفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Minsk",
       "countryCode": "BY",
-      "stateCode": "HM"
+      "stateCode": "HM",
+      "locales": [
+         {
+            "AR": "مينسك"
+         }
+      ]
    },
    {
       "name": "Partyzanski Rayon",
       "countryCode": "BY",
-      "stateCode": "HM"
+      "stateCode": "HM",
+      "locales": [
+         {
+            "AR": "بارتيزانسكي رايون"
+         }
+      ]
    },
    {
       "name": "Savyetski Rayon",
       "countryCode": "BY",
-      "stateCode": "HM"
+      "stateCode": "HM",
+      "locales": [
+         {
+            "AR": "سافيتسكي رايون"
+         }
+      ]
    },
    {
       "name": "Tsentral’ny Rayon",
       "countryCode": "BY",
-      "stateCode": "HM"
+      "stateCode": "HM",
+      "locales": [
+         {
+            "AR": "تسينترالني رايون"
+         }
+      ]
    },
    {
       "name": "Zavodski Rayon",
       "countryCode": "BY",
-      "stateCode": "HM"
+      "stateCode": "HM",
+      "locales": [
+         {
+            "AR": "زافودسكي رايون"
+         }
+      ]
    }
 ]

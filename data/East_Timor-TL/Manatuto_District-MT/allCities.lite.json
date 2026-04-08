@@ -2,31 +2,61 @@
    {
       "name": "Barique",
       "countryCode": "TL",
-      "stateCode": "MT"
+      "stateCode": "MT",
+      "locales": [
+         {
+            "AR": "باريك"
+         }
+      ]
    },
    {
       "name": "Laclo",
       "countryCode": "TL",
-      "stateCode": "MT"
+      "stateCode": "MT",
+      "locales": [
+         {
+            "AR": "لاكلو"
+         }
+      ]
    },
    {
       "name": "Laclubar",
       "countryCode": "TL",
-      "stateCode": "MT"
+      "stateCode": "MT",
+      "locales": [
+         {
+            "AR": "لاكلوبار"
+         }
+      ]
    },
    {
       "name": "Manatuto",
       "countryCode": "TL",
-      "stateCode": "MT"
+      "stateCode": "MT",
+      "locales": [
+         {
+            "AR": "ماناتوتو"
+         }
+      ]
    },
    {
       "name": "Manatutu",
       "countryCode": "TL",
-      "stateCode": "MT"
+      "stateCode": "MT",
+      "locales": [
+         {
+            "AR": "ماناتوتو"
+         }
+      ]
    },
    {
       "name": "Soibada",
       "countryCode": "TL",
-      "stateCode": "MT"
+      "stateCode": "MT",
+      "locales": [
+         {
+            "AR": "سويبادا"
+         }
+      ]
    }
 ]

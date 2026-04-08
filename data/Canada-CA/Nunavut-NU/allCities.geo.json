@@ -4,41 +4,71 @@
       "countryCode": "CA",
       "stateCode": "NU",
       "latitude": "70.47233000",
-      "longitude": "-68.58987000"
+      "longitude": "-68.58987000",
+      "locales": [
+         {
+            "AR": "نهر كلايد"
+         }
+      ]
    },
    {
       "name": "Gjoa Haven",
       "countryCode": "CA",
       "stateCode": "NU",
       "latitude": "68.62602000",
-      "longitude": "-95.87836000"
+      "longitude": "-95.87836000",
+      "locales": [
+         {
+            "AR": "جوا هافن"
+         }
+      ]
    },
    {
       "name": "Iqaluit",
       "countryCode": "CA",
       "stateCode": "NU",
       "latitude": "63.74697000",
-      "longitude": "-68.51727000"
+      "longitude": "-68.51727000",
+      "locales": [
+         {
+            "AR": "إيكالويت"
+         }
+      ]
    },
    {
       "name": "Kugluktuk",
       "countryCode": "CA",
       "stateCode": "NU",
       "latitude": "67.82743000",
-      "longitude": "-115.09649000"
+      "longitude": "-115.09649000",
+      "locales": [
+         {
+            "AR": "كوجلوكتوك"
+         }
+      ]
    },
    {
       "name": "Pangnirtung",
       "countryCode": "CA",
       "stateCode": "NU",
       "latitude": "66.14642000",
-      "longitude": "-65.69996000"
+      "longitude": "-65.69996000",
+      "locales": [
+         {
+            "AR": "بانجنيرتونج"
+         }
+      ]
    },
    {
       "name": "Rankin Inlet",
       "countryCode": "CA",
       "stateCode": "NU",
       "latitude": "62.80906000",
-      "longitude": "-92.08534000"
+      "longitude": "-92.08534000",
+      "locales": [
+         {
+            "AR": "مدخل رانكين"
+         }
+      ]
    }
 ]

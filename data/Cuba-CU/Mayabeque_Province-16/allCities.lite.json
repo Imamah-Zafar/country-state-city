@@ -2,66 +2,131 @@
    {
       "name": "Batabanó",
       "countryCode": "CU",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "باتابانو"
+         }
+      ]
    },
    {
       "name": "Bejucal",
       "countryCode": "CU",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "بيجوكال"
+         }
+      ]
    },
    {
       "name": "Güines",
       "countryCode": "CU",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "غوينس"
+         }
+      ]
    },
    {
       "name": "Jamaica",
       "countryCode": "CU",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "جامايكا"
+         }
+      ]
    },
    {
       "name": "Jaruco",
       "countryCode": "CU",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "جاروكو"
+         }
+      ]
    },
    {
       "name": "La Salud",
       "countryCode": "CU",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "لا سالود"
+         }
+      ]
    },
    {
       "name": "Madruga",
       "countryCode": "CU",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "مادروجا"
+         }
+      ]
    },
    {
       "name": "Municipio de Güines",
       "countryCode": "CU",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "بلدية غوينس"
+         }
+      ]
    },
    {
       "name": "Municipio de Melena del Sur",
       "countryCode": "CU",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "بلدية ميلينا ديل سور"
+         }
+      ]
    },
    {
       "name": "Quivicán",
       "countryCode": "CU",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "كويفيكان"
+         }
+      ]
    },
    {
       "name": "San José de las Lajas",
       "countryCode": "CU",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "سان خوسيه دي لاخاس"
+         }
+      ]
    },
    {
       "name": "San Nicolás de Bari",
       "countryCode": "CU",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "سان نيكولاس دي باري"
+         }
+      ]
    },
    {
       "name": "Santa Cruz del Norte",
       "countryCode": "CU",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "سانتا كروز ديل نورتي"
+         }
+      ]
    }
 ]

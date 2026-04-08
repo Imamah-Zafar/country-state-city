@@ -4,307 +4,527 @@
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.05444000",
-      "longitude": "35.71611000"
+      "longitude": "35.71611000",
+      "locales": [
+         {
+            "AR": "بيلايا"
+         }
+      ]
    },
    {
       "name": "Cheremisinovo",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.88550000",
-      "longitude": "37.26460000"
+      "longitude": "37.26460000",
+      "locales": [
+         {
+            "AR": "شيريميسينوفو"
+         }
+      ]
    },
    {
       "name": "Cheremisinovskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.91667000",
-      "longitude": "37.16667000"
+      "longitude": "37.16667000",
+      "locales": [
+         {
+            "AR": "تشيريميسينوفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Chernitsyno",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.50739000",
-      "longitude": "36.05101000"
+      "longitude": "36.05101000",
+      "locales": [
+         {
+            "AR": "تشيرنيتسينو"
+         }
+      ]
    },
    {
       "name": "Fatezh",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "52.08910000",
-      "longitude": "35.86320000"
+      "longitude": "35.86320000",
+      "locales": [
+         {
+            "AR": "فاتح"
+         }
+      ]
    },
    {
       "name": "Fatezhskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "52.00000000",
-      "longitude": "35.75000000"
+      "longitude": "35.75000000",
+      "locales": [
+         {
+            "AR": "فاتيزسكي رايون"
+         }
+      ]
    },
    {
       "name": "Glushkovo",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.33917000",
-      "longitude": "34.63278000"
+      "longitude": "34.63278000",
+      "locales": [
+         {
+            "AR": "جلوشكوفو"
+         }
+      ]
    },
    {
       "name": "Gorshechenskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.50000000",
-      "longitude": "38.00000000"
+      "longitude": "38.00000000",
+      "locales": [
+         {
+            "AR": "جورشيشينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Gorshechnoye",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.52440000",
-      "longitude": "38.03650000"
+      "longitude": "38.03650000",
+      "locales": [
+         {
+            "AR": "جورشيشنوي"
+         }
+      ]
    },
    {
       "name": "Ivanino",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.64340000",
-      "longitude": "35.57690000"
+      "longitude": "35.57690000",
+      "locales": [
+         {
+            "AR": "إيفانينو"
+         }
+      ]
    },
    {
       "name": "Kastorenskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.75000000",
-      "longitude": "38.16667000"
+      "longitude": "38.16667000",
+      "locales": [
+         {
+            "AR": "كاستورينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Kastornoye",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.83340000",
-      "longitude": "38.13020000"
+      "longitude": "38.13020000",
+      "locales": [
+         {
+            "AR": "كاستورنوي"
+         }
+      ]
    },
    {
       "name": "Khomutovka",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.92070000",
-      "longitude": "34.56190000"
+      "longitude": "34.56190000",
+      "locales": [
+         {
+            "AR": "خوموتوفكا"
+         }
+      ]
    },
    {
       "name": "Kirovskiy",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.41667000",
-      "longitude": "36.66667000"
+      "longitude": "36.66667000",
+      "locales": [
+         {
+            "AR": "كيروفسكي"
+         }
+      ]
    },
    {
       "name": "Konyshevka",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.84180000",
-      "longitude": "35.29410000"
+      "longitude": "35.29410000",
+      "locales": [
+         {
+            "AR": "كونيشيفكا"
+         }
+      ]
    },
    {
       "name": "Korenëvo",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.41190000",
-      "longitude": "34.90800000"
+      "longitude": "34.90800000",
+      "locales": [
+         {
+            "AR": "كورينيفو"
+         }
+      ]
    },
    {
       "name": "Kshenskiy",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.84083000",
-      "longitude": "37.71361000"
+      "longitude": "37.71361000",
+      "locales": [
+         {
+            "AR": "كشينسكي"
+         }
+      ]
    },
    {
       "name": "Kurchatov",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.66010000",
-      "longitude": "35.65210000"
+      "longitude": "35.65210000",
+      "locales": [
+         {
+            "AR": "كورشاتوف"
+         }
+      ]
    },
    {
       "name": "Kursk",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.73733000",
-      "longitude": "36.18735000"
+      "longitude": "36.18735000",
+      "locales": [
+         {
+            "AR": "كورسك"
+         }
+      ]
    },
    {
       "name": "Kurskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.75000000",
-      "longitude": "36.16667000"
+      "longitude": "36.16667000",
+      "locales": [
+         {
+            "AR": "كورسكي رايون"
+         }
+      ]
    },
    {
       "name": "L’govskiy",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.63069000",
-      "longitude": "35.27750000"
+      "longitude": "35.27750000",
+      "locales": [
+         {
+            "AR": "لاغوفسكي"
+         }
+      ]
    },
    {
       "name": "L’govskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.58333000",
-      "longitude": "35.25000000"
+      "longitude": "35.25000000",
+      "locales": [
+         {
+            "AR": "لاجوفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Manturovo",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.45470000",
-      "longitude": "37.12820000"
+      "longitude": "37.12820000",
+      "locales": [
+         {
+            "AR": "مانتوروفو"
+         }
+      ]
    },
    {
       "name": "Medvenskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.41667000",
-      "longitude": "36.11667000"
+      "longitude": "36.11667000",
+      "locales": [
+         {
+            "AR": "ميدفينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Mikhaylovka",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "52.23170000",
-      "longitude": "35.37670000"
+      "longitude": "35.37670000",
+      "locales": [
+         {
+            "AR": "ميخائيلوفكا"
+         }
+      ]
    },
    {
       "name": "Oboyanskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.25000000",
-      "longitude": "36.16667000"
+      "longitude": "36.16667000",
+      "locales": [
+         {
+            "AR": "أوبويانسكي رايون"
+         }
+      ]
    },
    {
       "name": "Oboyan’",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.20981000",
-      "longitude": "36.27919000"
+      "longitude": "36.27919000",
+      "locales": [
+         {
+            "AR": "أوبويان"
+         }
+      ]
    },
    {
       "name": "Olym",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.67980000",
-      "longitude": "38.17580000"
+      "longitude": "38.17580000",
+      "locales": [
+         {
+            "AR": "أوليم"
+         }
+      ]
    },
    {
       "name": "Pervoavgustovskiy",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "52.22640000",
-      "longitude": "35.05520000"
+      "longitude": "35.05520000",
+      "locales": [
+         {
+            "AR": "بيرفوافجوستوفسكي"
+         }
+      ]
    },
    {
       "name": "Ponyri Vtoryye",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "52.27994000",
-      "longitude": "36.22461000"
+      "longitude": "36.22461000",
+      "locales": [
+         {
+            "AR": "بونيري فتوري"
+         }
+      ]
    },
    {
       "name": "Pristenskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.25000000",
-      "longitude": "36.75000000"
+      "longitude": "36.75000000",
+      "locales": [
+         {
+            "AR": "بريستنسكي رايون"
+         }
+      ]
    },
    {
       "name": "Pristen’",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.23551000",
-      "longitude": "36.69594000"
+      "longitude": "36.69594000",
+      "locales": [
+         {
+            "AR": "بريستن"
+         }
+      ]
    },
    {
       "name": "Pryamitsyno",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.65610000",
-      "longitude": "35.93140000"
+      "longitude": "35.93140000",
+      "locales": [
+         {
+            "AR": "برياميتسينو"
+         }
+      ]
    },
    {
       "name": "Ryl’sk",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.56550000",
-      "longitude": "34.68220000"
+      "longitude": "34.68220000",
+      "locales": [
+         {
+            "AR": "ريلسك"
+         }
+      ]
    },
    {
       "name": "Shchigry",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.87555000",
-      "longitude": "36.90432000"
+      "longitude": "36.90432000",
+      "locales": [
+         {
+            "AR": "شيغري"
+         }
+      ]
    },
    {
       "name": "Solntsevo",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.41853000",
-      "longitude": "36.74990000"
+      "longitude": "36.74990000",
+      "locales": [
+         {
+            "AR": "سولنتسيفو"
+         }
+      ]
    },
    {
       "name": "Solntsevskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.50000000",
-      "longitude": "36.75000000"
+      "longitude": "36.75000000",
+      "locales": [
+         {
+            "AR": "سولنتسيفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Sovetskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.83333000",
-      "longitude": "37.58333000"
+      "longitude": "37.58333000",
+      "locales": [
+         {
+            "AR": "سوفيتسكي رايون"
+         }
+      ]
    },
    {
       "name": "Sudzha",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.19760000",
-      "longitude": "35.27260000"
+      "longitude": "35.27260000",
+      "locales": [
+         {
+            "AR": "سودزا"
+         }
+      ]
    },
    {
       "name": "Tim",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.62222000",
-      "longitude": "37.12444000"
+      "longitude": "37.12444000",
+      "locales": [
+         {
+            "AR": "تيم"
+         }
+      ]
    },
    {
       "name": "Voroshnëvo",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "51.65278000",
-      "longitude": "36.01722000"
+      "longitude": "36.01722000",
+      "locales": [
+         {
+            "AR": "فوروشنيفو"
+         }
+      ]
    },
    {
       "name": "Zheleznogorsk",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "52.33100000",
-      "longitude": "35.37110000"
+      "longitude": "35.37110000",
+      "locales": [
+         {
+            "AR": "زيليزنوجورسك"
+         }
+      ]
    },
    {
       "name": "Zolotukhino",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "52.08420000",
-      "longitude": "36.37777000"
+      "longitude": "36.37777000",
+      "locales": [
+         {
+            "AR": "زولوتوخينو"
+         }
+      ]
    },
    {
       "name": "Zolotukhinskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KRS",
       "latitude": "52.08333000",
-      "longitude": "36.50000000"
+      "longitude": "36.50000000",
+      "locales": [
+         {
+            "AR": "زولوتوخينسكي رايون"
+         }
+      ]
    }
 ]

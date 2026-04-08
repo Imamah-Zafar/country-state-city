@@ -2,41 +2,81 @@
    {
       "name": "Camp Diable",
       "countryCode": "MU",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "معسكر ديابل"
+         }
+      ]
    },
    {
       "name": "Chamouny",
       "countryCode": "MU",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "شموني"
+         }
+      ]
    },
    {
       "name": "Chemin Grenier",
       "countryCode": "MU",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "كيمين جرينير"
+         }
+      ]
    },
    {
       "name": "Grand Bois",
       "countryCode": "MU",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "جراند بوا"
+         }
+      ]
    },
    {
       "name": "Rivière des Anguilles",
       "countryCode": "MU",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "نهر أنغيل"
+         }
+      ]
    },
    {
       "name": "Saint Aubin",
       "countryCode": "MU",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "القديس أوبين"
+         }
+      ]
    },
    {
       "name": "Souillac",
       "countryCode": "MU",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "سويلاك"
+         }
+      ]
    },
    {
       "name": "Surinam",
       "countryCode": "MU",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "سورينام"
+         }
+      ]
    }
 ]

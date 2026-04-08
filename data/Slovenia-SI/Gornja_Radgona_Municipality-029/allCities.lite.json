@@ -2,6 +2,11 @@
    {
       "name": "Gornja Radgona",
       "countryCode": "SI",
-      "stateCode": "029"
+      "stateCode": "029",
+      "locales": [
+         {
+            "AR": "جورنجا رادجونا"
+         }
+      ]
    }
 ]

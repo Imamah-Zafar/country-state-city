@@ -2,51 +2,101 @@
    {
       "name": "Balvanera",
       "countryCode": "AR",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "بالفانيرا"
+         }
+      ]
    },
    {
       "name": "Barracas",
       "countryCode": "AR",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "باراكاس"
+         }
+      ]
    },
    {
       "name": "Belgrano",
       "countryCode": "AR",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "بلغرانو"
+         }
+      ]
    },
    {
       "name": "Boedo",
       "countryCode": "AR",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "بويدو"
+         }
+      ]
    },
    {
       "name": "Buenos Aires",
       "countryCode": "AR",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "بوينس آيرس"
+         }
+      ]
    },
    {
       "name": "Colegiales",
       "countryCode": "AR",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "جامعيون"
+         }
+      ]
    },
    {
       "name": "Retiro",
       "countryCode": "AR",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "ريتيرو"
+         }
+      ]
    },
    {
       "name": "Villa Lugano",
       "countryCode": "AR",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "فيلا لوغانو"
+         }
+      ]
    },
    {
       "name": "Villa Ortúzar",
       "countryCode": "AR",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "فيلا أورتوزار"
+         }
+      ]
    },
    {
       "name": "Villa Santa Rita",
       "countryCode": "AR",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "فيلا سانتا ريتا"
+         }
+      ]
    }
 ]

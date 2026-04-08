@@ -4,90 +4,155 @@
       "countryCode": "PE",
       "stateCode": "TAC",
       "latitude": "-17.94167000",
-      "longitude": "-70.18694000"
+      "longitude": "-70.18694000",
+      "locales": [
+         {
+            "AR": "كالانا"
+         }
+      ]
    },
    {
       "name": "Candarave",
       "countryCode": "PE",
       "stateCode": "TAC",
       "latitude": "-17.26778000",
-      "longitude": "-70.24944000"
+      "longitude": "-70.24944000",
+      "locales": [
+         {
+            "AR": "كانداريف"
+         }
+      ]
    },
    {
       "name": "Chipispaya",
       "countryCode": "PE",
       "stateCode": "TAC",
       "latitude": "-17.49790000",
-      "longitude": "-70.21714000"
+      "longitude": "-70.21714000",
+      "locales": [
+         {
+            "AR": "تشيبيسبايا"
+         }
+      ]
    },
    {
       "name": "Chuquitira",
       "countryCode": "PE",
       "stateCode": "TAC",
       "latitude": "-17.28891000",
-      "longitude": "-70.04363000"
+      "longitude": "-70.04363000",
+      "locales": [
+         {
+            "AR": "تشوكيتيرا"
+         }
+      ]
    },
    {
       "name": "Ilabaya",
       "countryCode": "PE",
       "stateCode": "TAC",
       "latitude": "-17.42083000",
-      "longitude": "-70.51333000"
+      "longitude": "-70.51333000",
+      "locales": [
+         {
+            "AR": "إليابايا"
+         }
+      ]
    },
    {
       "name": "Jorge Basadre",
       "countryCode": "PE",
       "stateCode": "TAC",
       "latitude": "-17.57919000",
-      "longitude": "-70.73083000"
+      "longitude": "-70.73083000",
+      "locales": [
+         {
+            "AR": "خورخي باسادري"
+         }
+      ]
    },
    {
       "name": "Provincia de Tacna",
       "countryCode": "PE",
       "stateCode": "TAC",
       "latitude": "-17.83333000",
-      "longitude": "-70.50000000"
+      "longitude": "-70.50000000",
+      "locales": [
+         {
+            "AR": "مقاطعة تاكنا"
+         }
+      ]
    },
    {
       "name": "Provincia de Tarata",
       "countryCode": "PE",
       "stateCode": "TAC",
       "latitude": "-17.41667000",
-      "longitude": "-70.08333000"
+      "longitude": "-70.08333000",
+      "locales": [
+         {
+            "AR": "مقاطعة تاراتا"
+         }
+      ]
    },
    {
       "name": "Pujocucho",
       "countryCode": "PE",
       "stateCode": "TAC",
       "latitude": "-17.15778000",
-      "longitude": "-70.35222000"
+      "longitude": "-70.35222000",
+      "locales": [
+         {
+            "AR": "بوجوكوتشو"
+         }
+      ]
    },
    {
       "name": "Quilahuani",
       "countryCode": "PE",
       "stateCode": "TAC",
       "latitude": "-17.31778000",
-      "longitude": "-70.25806000"
+      "longitude": "-70.25806000",
+      "locales": [
+         {
+            "AR": "كويلاهواني"
+         }
+      ]
    },
    {
       "name": "Tacna",
       "countryCode": "PE",
       "stateCode": "TAC",
       "latitude": "-18.01465000",
-      "longitude": "-70.25362000"
+      "longitude": "-70.25362000",
+      "locales": [
+         {
+            "AR": "تاكنا"
+         }
+      ]
    },
    {
       "name": "Tarata",
       "countryCode": "PE",
       "stateCode": "TAC",
       "latitude": "-17.47444000",
-      "longitude": "-70.03278000"
+      "longitude": "-70.03278000",
+      "locales": [
+         {
+            "AR": "تاراتا"
+         }
+      ]
    },
    {
       "name": "Totoral",
       "countryCode": "PE",
       "stateCode": "TAC",
       "latitude": "-17.40620000",
-      "longitude": "-70.36464000"
+      "longitude": "-70.36464000",
+      "locales": [
+         {
+            "AR": "إجمالي"
+         }
+      ]
    }
 ]

@@ -2,16 +2,31 @@
    {
       "name": "Acurenam",
       "countryCode": "GQ",
-      "stateCode": "CS"
+      "stateCode": "CS",
+      "locales": [
+         {
+            "AR": "أكورينام"
+         }
+      ]
    },
    {
       "name": "Bicurga",
       "countryCode": "GQ",
-      "stateCode": "CS"
+      "stateCode": "CS",
+      "locales": [
+         {
+            "AR": "بيكورجا"
+         }
+      ]
    },
    {
       "name": "Evinayong",
       "countryCode": "GQ",
-      "stateCode": "CS"
+      "stateCode": "CS",
+      "locales": [
+         {
+            "AR": "إيفينايونج"
+         }
+      ]
    }
 ]

@@ -2,36 +2,71 @@
    {
       "name": "Araouane",
       "countryCode": "ML",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "عروان"
+         }
+      ]
    },
    {
       "name": "Cercle de Goundam",
       "countryCode": "ML",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "سيركل دي جوندام"
+         }
+      ]
    },
    {
       "name": "Dire",
       "countryCode": "ML",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "رهيب"
+         }
+      ]
    },
    {
       "name": "Goundam",
       "countryCode": "ML",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "جوندام"
+         }
+      ]
    },
    {
       "name": "Gourma-Rharous Cercle",
       "countryCode": "ML",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "دائرة جورما-راروس"
+         }
+      ]
    },
    {
       "name": "Niafunké",
       "countryCode": "ML",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "نيافونكي"
+         }
+      ]
    },
    {
       "name": "Timbuktu",
       "countryCode": "ML",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "تمبكتو"
+         }
+      ]
    }
 ]

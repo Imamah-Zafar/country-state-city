@@ -2,6 +2,11 @@
    {
       "name": "Kakata",
       "countryCode": "LR",
-      "stateCode": "MG"
+      "stateCode": "MG",
+      "locales": [
+         {
+            "AR": "كاكاتا"
+         }
+      ]
    }
 ]

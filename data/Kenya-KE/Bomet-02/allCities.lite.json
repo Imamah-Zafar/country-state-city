@@ -2,11 +2,21 @@
    {
       "name": "Sotik",
       "countryCode": "KE",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "سوتيك"
+         }
+      ]
    },
    {
       "name": "Sotik Post",
       "countryCode": "KE",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "سوتيك بوست"
+         }
+      ]
    }
 ]

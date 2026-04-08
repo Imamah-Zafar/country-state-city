@@ -5,8 +5,14 @@ export interface Timezones {
 	abbreviation: string;
 	tzName: string;
 }
+
+export interface LocaleTranslation {
+	[localeCode: string]: string;
+}
+
 export interface ICountry {
 	name: string;
+	locales?: LocaleTranslation[];
 	phonecode: string;
 	isoCode: string;
 	flag: string;
@@ -20,6 +26,7 @@ export interface ICountry {
 
 export interface IState {
 	name: string;
+	locales?: LocaleTranslation[];
 	isoCode: string;
 	countryCode: string;
 	latitude?: string | null;
@@ -30,6 +37,7 @@ export interface IState {
 }
 export interface ICity {
 	name: string;
+	locales?: LocaleTranslation[];
 	countryCode: string;
 	stateCode: string;
 	latitude?: string | null;

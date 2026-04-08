@@ -2,16 +2,31 @@
    {
       "name": "Cairo",
       "countryCode": "EG",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "القاهرة"
+         }
+      ]
    },
    {
       "name": "New Cairo",
       "countryCode": "EG",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "القاهرة الجديدة"
+         }
+      ]
    },
    {
       "name": "Ḩalwān",
       "countryCode": "EG",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "حلوان"
+         }
+      ]
    }
 ]

@@ -2,31 +2,61 @@
    {
       "name": "Bắc Ninh",
       "countryCode": "VN",
-      "stateCode": "56"
+      "stateCode": "56",
+      "locales": [
+         {
+            "AR": "باك نينه"
+         }
+      ]
    },
    {
       "name": "Cung Kiệm",
       "countryCode": "VN",
-      "stateCode": "56"
+      "stateCode": "56",
+      "locales": [
+         {
+            "AR": "كونغ كيم"
+         }
+      ]
    },
    {
       "name": "Huyện Gia Bình",
       "countryCode": "VN",
-      "stateCode": "56"
+      "stateCode": "56",
+      "locales": [
+         {
+            "AR": "هوين جيا بينه"
+         }
+      ]
    },
    {
       "name": "Huyện Thuận Thành",
       "countryCode": "VN",
-      "stateCode": "56"
+      "stateCode": "56",
+      "locales": [
+         {
+            "AR": "هوين ثين ثانه"
+         }
+      ]
    },
    {
       "name": "Huyện Tiên Du",
       "countryCode": "VN",
-      "stateCode": "56"
+      "stateCode": "56",
+      "locales": [
+         {
+            "AR": "هوين تيان دو"
+         }
+      ]
    },
    {
       "name": "Huyện Yên Phong",
       "countryCode": "VN",
-      "stateCode": "56"
+      "stateCode": "56",
+      "locales": [
+         {
+            "AR": "هوين ين فونج"
+         }
+      ]
    }
 ]

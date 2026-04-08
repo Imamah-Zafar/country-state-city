@@ -2,16 +2,31 @@
    {
       "name": "Daxi",
       "countryCode": "TW",
-      "stateCode": "TAO"
+      "stateCode": "TAO",
+      "locales": [
+         {
+            "AR": "داكسي"
+         }
+      ]
    },
    {
       "name": "Taoyuan",
       "countryCode": "TW",
-      "stateCode": "TAO"
+      "stateCode": "TAO",
+      "locales": [
+         {
+            "AR": "تاويوان"
+         }
+      ]
    },
    {
       "name": "Taoyuan City",
       "countryCode": "TW",
-      "stateCode": "TAO"
+      "stateCode": "TAO",
+      "locales": [
+         {
+            "AR": "مدينة تاويوان"
+         }
+      ]
    }
 ]

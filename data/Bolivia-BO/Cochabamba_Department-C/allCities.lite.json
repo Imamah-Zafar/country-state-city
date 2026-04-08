@@ -2,171 +2,341 @@
    {
       "name": "Aiquile",
       "countryCode": "BO",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "ايكويل"
+         }
+      ]
    },
    {
       "name": "Arani",
       "countryCode": "BO",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "أراني"
+         }
+      ]
    },
    {
       "name": "Bolivar",
       "countryCode": "BO",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "بوليفار"
+         }
+      ]
    },
    {
       "name": "Capinota",
       "countryCode": "BO",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "كابينوتا"
+         }
+      ]
    },
    {
       "name": "Chimoré",
       "countryCode": "BO",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "شيموري"
+         }
+      ]
    },
    {
       "name": "Cliza",
       "countryCode": "BO",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "كليزا"
+         }
+      ]
    },
    {
       "name": "Cochabamba",
       "countryCode": "BO",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "كوتشابامبا"
+         }
+      ]
    },
    {
       "name": "Colchani",
       "countryCode": "BO",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "كولشاني"
+         }
+      ]
    },
    {
       "name": "Colomi",
       "countryCode": "BO",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "كولومي"
+         }
+      ]
    },
    {
       "name": "Independencia",
       "countryCode": "BO",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "الاستقلال"
+         }
+      ]
    },
    {
       "name": "Irpa Irpa",
       "countryCode": "BO",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "إيربا إيربا"
+         }
+      ]
    },
    {
       "name": "Mizque",
       "countryCode": "BO",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "ميزكي"
+         }
+      ]
    },
    {
       "name": "Provincia Arani",
       "countryCode": "BO",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "مقاطعة أراني"
+         }
+      ]
    },
    {
       "name": "Provincia Arque",
       "countryCode": "BO",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "مقاطعة آركي"
+         }
+      ]
    },
    {
       "name": "Provincia Ayopaya",
       "countryCode": "BO",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "مقاطعة أيوبايا"
+         }
+      ]
    },
    {
       "name": "Provincia Campero",
       "countryCode": "BO",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "بروفينسيا كامبيرو"
+         }
+      ]
    },
    {
       "name": "Provincia Capinota",
       "countryCode": "BO",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "مقاطعة كابينوتا"
+         }
+      ]
    },
    {
       "name": "Provincia Carrasco",
       "countryCode": "BO",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "مقاطعة كاراسكو"
+         }
+      ]
    },
    {
       "name": "Provincia Cercado",
       "countryCode": "BO",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "مقاطعة سيركادو"
+         }
+      ]
    },
    {
       "name": "Provincia Chaparé",
       "countryCode": "BO",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "مقاطعة شاباري"
+         }
+      ]
    },
    {
       "name": "Provincia Esteban Arce",
       "countryCode": "BO",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "مقاطعة إستيبان آرسي"
+         }
+      ]
    },
    {
       "name": "Provincia Germán Jordán",
       "countryCode": "BO",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "مقاطعة جيرمان جوردان"
+         }
+      ]
    },
    {
       "name": "Provincia Mizque",
       "countryCode": "BO",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "مقاطعة ميزكي"
+         }
+      ]
    },
    {
       "name": "Provincia Punata",
       "countryCode": "BO",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "مقاطعة بوناتا"
+         }
+      ]
    },
    {
       "name": "Provincia Quillacollo",
       "countryCode": "BO",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "مقاطعة كويلاكولو"
+         }
+      ]
    },
    {
       "name": "Provincia Tapacarí",
       "countryCode": "BO",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "مقاطعة تاباكاري"
+         }
+      ]
    },
    {
       "name": "Punata",
       "countryCode": "BO",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "بوناتا"
+         }
+      ]
    },
    {
       "name": "Quillacollo",
       "countryCode": "BO",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "كويلاكولو"
+         }
+      ]
    },
    {
       "name": "Sacaba",
       "countryCode": "BO",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "ساكابا"
+         }
+      ]
    },
    {
       "name": "Sipe Sipe",
       "countryCode": "BO",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "سايب سايب"
+         }
+      ]
    },
    {
       "name": "Tarata",
       "countryCode": "BO",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "تاراتا"
+         }
+      ]
    },
    {
       "name": "Tiquipaya",
       "countryCode": "BO",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "تيكويبايا"
+         }
+      ]
    },
    {
       "name": "Tiraque Province",
       "countryCode": "BO",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "مقاطعة تيراكي"
+         }
+      ]
    },
    {
       "name": "Totora",
       "countryCode": "BO",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "توتورا"
+         }
+      ]
    }
 ]

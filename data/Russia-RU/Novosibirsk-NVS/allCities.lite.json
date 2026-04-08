@@ -2,296 +2,591 @@
    {
       "name": "Akademgorodok",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "أكاديمجورودوك"
+         }
+      ]
    },
    {
       "name": "Bagan",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "باغان"
+         }
+      ]
    },
    {
       "name": "Barabinsk",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "بارابينسك"
+         }
+      ]
    },
    {
       "name": "Baryshevo",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "بارشيفو"
+         }
+      ]
    },
    {
       "name": "Berdsk",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "بيردسك"
+         }
+      ]
    },
    {
       "name": "Bolotnoye",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "بولوتنوي"
+         }
+      ]
    },
    {
       "name": "Chany",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "تشاني"
+         }
+      ]
    },
    {
       "name": "Cherepanovo",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "تشيريبانوفو"
+         }
+      ]
    },
    {
       "name": "Chulym",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "تشوليم"
+         }
+      ]
    },
    {
       "name": "Dorogino",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "دوروجينو"
+         }
+      ]
    },
    {
       "name": "Dubrovino",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "دوبروفينو"
+         }
+      ]
    },
    {
       "name": "Gornyy",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "جورني"
+         }
+      ]
    },
    {
       "name": "Iskitim",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "الإسكيتيم"
+         }
+      ]
    },
    {
       "name": "Iskitimskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "إيسكيتيمسكي رايون"
+         }
+      ]
    },
    {
       "name": "Karasuk",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "كاراسوك"
+         }
+      ]
    },
    {
       "name": "Kargat",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "كارجات"
+         }
+      ]
    },
    {
       "name": "Kochenëvo",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "كوتشينيفو"
+         }
+      ]
    },
    {
       "name": "Kochki",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "كوتشكي"
+         }
+      ]
    },
    {
       "name": "Kolyvan’",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "كوليفان"
+         }
+      ]
    },
    {
       "name": "Kol’tsovo",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "كولتسوفو"
+         }
+      ]
    },
    {
       "name": "Krasnoobsk",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "كراسنوبسك"
+         }
+      ]
    },
    {
       "name": "Krasnozërskoye",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "كراسنوزرسكوي"
+         }
+      ]
    },
    {
       "name": "Krivodanovka",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "كريفودانوفكا"
+         }
+      ]
    },
    {
       "name": "Kudryashovskiy",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "كودرياشوفسكي"
+         }
+      ]
    },
    {
       "name": "Kupino",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "كوبينو"
+         }
+      ]
    },
    {
       "name": "Kuybyshev",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "كويبيشيف"
+         }
+      ]
    },
    {
       "name": "Kyshtovka",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "كيشتوفكا"
+         }
+      ]
    },
    {
       "name": "Linëvo",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "لينيفو"
+         }
+      ]
    },
    {
       "name": "Listvyanskiy",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "ليستفيانسكي"
+         }
+      ]
    },
    {
       "name": "Maslyanino",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "ماسليانينو"
+         }
+      ]
    },
    {
       "name": "Maslyaninskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "ماسليانينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Mochishche",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "موتشيشي"
+         }
+      ]
    },
    {
       "name": "Moshkovo",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "موشكوفو"
+         }
+      ]
    },
    {
       "name": "Moshkovskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "موشكوفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Novolugovoye",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "جديد"
+         }
+      ]
    },
    {
       "name": "Novosibirsk",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "نوفوسيبيرسك"
+         }
+      ]
    },
    {
       "name": "Novosibirskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "نوفوسيبيرسكي رايون"
+         }
+      ]
    },
    {
       "name": "Ob’",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "أوب"
+         }
+      ]
    },
    {
       "name": "Ordynskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "أوردينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Ordynskoye",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "أوردينسكوي"
+         }
+      ]
    },
    {
       "name": "Polovinnoye",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "بولوفينوي"
+         }
+      ]
    },
    {
       "name": "Prokudskoye",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "بروكودسكوي"
+         }
+      ]
    },
    {
       "name": "Sadovyy",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "سادوفيي"
+         }
+      ]
    },
    {
       "name": "Severnoye",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "سيفيرنوي"
+         }
+      ]
    },
    {
       "name": "Severnyy Rayon",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "سيفيرني رايون"
+         }
+      ]
    },
    {
       "name": "Sokur",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "سوكور"
+         }
+      ]
    },
    {
       "name": "Stantsionno-Oyashinskiy",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "ستانتسيونو-أوياشينسكي"
+         }
+      ]
    },
    {
       "name": "Suzun",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "سوزون"
+         }
+      ]
    },
    {
       "name": "Tashara",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "طشارا"
+         }
+      ]
    },
    {
       "name": "Tatarsk",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "تاتارسك"
+         }
+      ]
    },
    {
       "name": "Tatarskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "تاتارسكي رايون"
+         }
+      ]
    },
    {
       "name": "Toguchin",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "توغوتشين"
+         }
+      ]
    },
    {
       "name": "Tolmachëvo",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "تولماتشيفو"
+         }
+      ]
    },
    {
       "name": "Ubinskoye",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "أوبينسكوي"
+         }
+      ]
    },
    {
       "name": "Ust’-Tarka",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "أوست تاركا"
+         }
+      ]
    },
    {
       "name": "Vengerovo",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "فينجيروفو"
+         }
+      ]
    },
    {
       "name": "Verkh-Tula",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "فيرخ تولا"
+         }
+      ]
    },
    {
       "name": "Yarkovo",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "ياركوفو"
+         }
+      ]
    },
    {
       "name": "Zdvinsk",
       "countryCode": "RU",
-      "stateCode": "NVS"
+      "stateCode": "NVS",
+      "locales": [
+         {
+            "AR": "زدفينسك"
+         }
+      ]
    }
 ]

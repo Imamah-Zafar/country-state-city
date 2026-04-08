@@ -4,69 +4,119 @@
       "countryCode": "PY",
       "stateCode": "10",
       "latitude": "-25.65668000",
-      "longitude": "-54.72272000"
+      "longitude": "-54.72272000",
+      "locales": [
+         {
+            "AR": "سيدراليس"
+         }
+      ]
    },
    {
       "name": "Ciudad del Este",
       "countryCode": "PY",
       "stateCode": "10",
       "latitude": "-25.50972000",
-      "longitude": "-54.61111000"
+      "longitude": "-54.61111000",
+      "locales": [
+         {
+            "AR": "سيوداد ديل إستي"
+         }
+      ]
    },
    {
       "name": "Colonia Minga Porá",
       "countryCode": "PY",
       "stateCode": "10",
       "latitude": "-24.86667000",
-      "longitude": "-54.90000000"
+      "longitude": "-54.90000000",
+      "locales": [
+         {
+            "AR": "كولونيا مينجا بورا"
+         }
+      ]
    },
    {
       "name": "Doctor Juan León Mallorquín",
       "countryCode": "PY",
       "stateCode": "10",
       "latitude": "-25.43053000",
-      "longitude": "-55.25412000"
+      "longitude": "-55.25412000",
+      "locales": [
+         {
+            "AR": "دكتور خوان ليون مايوركين"
+         }
+      ]
    },
    {
       "name": "Itakyry",
       "countryCode": "PY",
       "stateCode": "10",
       "latitude": "-24.98611000",
-      "longitude": "-55.14963000"
+      "longitude": "-55.14963000",
+      "locales": [
+         {
+            "AR": "إيتاكيري"
+         }
+      ]
    },
    {
       "name": "Naranjal",
       "countryCode": "PY",
       "stateCode": "10",
       "latitude": "-25.96667000",
-      "longitude": "-55.18333000"
+      "longitude": "-55.18333000",
+      "locales": [
+         {
+            "AR": "نارانجال"
+         }
+      ]
    },
    {
       "name": "Presidente Franco",
       "countryCode": "PY",
       "stateCode": "10",
       "latitude": "-25.56384000",
-      "longitude": "-54.61097000"
+      "longitude": "-54.61097000",
+      "locales": [
+         {
+            "AR": "الرئيس فرانكو"
+         }
+      ]
    },
    {
       "name": "San Alberto",
       "countryCode": "PY",
       "stateCode": "10",
       "latitude": "-24.96667000",
-      "longitude": "-54.90000000"
+      "longitude": "-54.90000000",
+      "locales": [
+         {
+            "AR": "سان ألبرتو"
+         }
+      ]
    },
    {
       "name": "Santa Rita",
       "countryCode": "PY",
       "stateCode": "10",
       "latitude": "-25.78333000",
-      "longitude": "-55.06667000"
+      "longitude": "-55.06667000",
+      "locales": [
+         {
+            "AR": "سانتا ريتا"
+         }
+      ]
    },
    {
       "name": "Yguazú",
       "countryCode": "PY",
       "stateCode": "10",
       "latitude": "-25.46187000",
-      "longitude": "-55.00007000"
+      "longitude": "-55.00007000",
+      "locales": [
+         {
+            "AR": "يجوازو"
+         }
+      ]
    }
 ]

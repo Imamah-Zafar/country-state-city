@@ -2,11 +2,21 @@
    {
       "name": "Kotlje",
       "countryCode": "SI",
-      "stateCode": "103"
+      "stateCode": "103",
+      "locales": [
+         {
+            "AR": "كوتلجي"
+         }
+      ]
    },
    {
       "name": "Ravne na Koroškem",
       "countryCode": "SI",
-      "stateCode": "103"
+      "stateCode": "103",
+      "locales": [
+         {
+            "AR": "رافني نا كوروشكم"
+         }
+      ]
    }
 ]

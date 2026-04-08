@@ -4,48 +4,83 @@
       "countryCode": "TR",
       "stateCode": "70",
       "latitude": "37.37111000",
-      "longitude": "33.69291000"
+      "longitude": "33.69291000",
+      "locales": [
+         {
+            "AR": "إيرانجي إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Başyayla",
       "countryCode": "TR",
       "stateCode": "70",
       "latitude": "36.75337000",
-      "longitude": "32.68018000"
+      "longitude": "32.68018000",
+      "locales": [
+         {
+            "AR": "بشيايلا"
+         }
+      ]
    },
    {
       "name": "Ermenek",
       "countryCode": "TR",
       "stateCode": "70",
       "latitude": "36.64043000",
-      "longitude": "32.89179000"
+      "longitude": "32.89179000",
+      "locales": [
+         {
+            "AR": "إرمينيك"
+         }
+      ]
    },
    {
       "name": "Karaman",
       "countryCode": "TR",
       "stateCode": "70",
       "latitude": "37.18111000",
-      "longitude": "33.21500000"
+      "longitude": "33.21500000",
+      "locales": [
+         {
+            "AR": "كارامان"
+         }
+      ]
    },
    {
       "name": "Kazımkarabekir",
       "countryCode": "TR",
       "stateCode": "70",
       "latitude": "37.23028000",
-      "longitude": "32.95889000"
+      "longitude": "32.95889000",
+      "locales": [
+         {
+            "AR": "كاظم كارابكر"
+         }
+      ]
    },
    {
       "name": "Sarıveliler",
       "countryCode": "TR",
       "stateCode": "70",
       "latitude": "36.69705000",
-      "longitude": "32.61203000"
+      "longitude": "32.61203000",
+      "locales": [
+         {
+            "AR": "ساريفيللر"
+         }
+      ]
    },
    {
       "name": "İnönü",
       "countryCode": "TR",
       "stateCode": "70",
       "latitude": "37.31667000",
-      "longitude": "33.76667000"
+      "longitude": "33.76667000",
+      "locales": [
+         {
+            "AR": "إينونو"
+         }
+      ]
    }
 ]

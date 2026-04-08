@@ -4,27 +4,47 @@
       "countryCode": "LA",
       "stateCode": "XS",
       "latitude": "18.89731000",
-      "longitude": "103.09274000"
+      "longitude": "103.09274000",
+      "locales": [
+         {
+            "AR": "منطقة أنوفونج"
+         }
+      ]
    },
    {
       "name": "Longchaeng",
       "countryCode": "LA",
       "stateCode": "XS",
       "latitude": "18.89394000",
-      "longitude": "103.14274000"
+      "longitude": "103.14274000",
+      "locales": [
+         {
+            "AR": "لونجتشينج"
+         }
+      ]
    },
    {
       "name": "Muang Longxan",
       "countryCode": "LA",
       "stateCode": "XS",
       "latitude": "18.61782000",
-      "longitude": "102.88079000"
+      "longitude": "102.88079000",
+      "locales": [
+         {
+            "AR": "موانج لونجكسان"
+         }
+      ]
    },
    {
       "name": "Muang Thathôm",
       "countryCode": "LA",
       "stateCode": "XS",
       "latitude": "19.00130000",
-      "longitude": "103.61572000"
+      "longitude": "103.61572000",
+      "locales": [
+         {
+            "AR": "موانج ثاتوم"
+         }
+      ]
    }
 ]

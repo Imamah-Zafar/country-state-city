@@ -2,11 +2,21 @@
    {
       "name": "Guaranda",
       "countryCode": "EC",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "جاراندا"
+         }
+      ]
    },
    {
       "name": "San Miguel",
       "countryCode": "EC",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "سان ميغيل"
+         }
+      ]
    }
 ]

@@ -2,591 +2,1181 @@
    {
       "name": "Agighiol",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "أجيغيول"
+         }
+      ]
    },
    {
       "name": "Babadag",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "باباداج"
+         }
+      ]
    },
    {
       "name": "Baia",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "بايا"
+         }
+      ]
    },
    {
       "name": "Beidaud",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "بيداود"
+         }
+      ]
    },
    {
       "name": "Beștepe",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "بيتيب"
+         }
+      ]
    },
    {
       "name": "C.A. Rosetti",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "سي.أ. روزيتي"
+         }
+      ]
    },
    {
       "name": "Carcaliu",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كاركاليو"
+         }
+      ]
    },
    {
       "name": "Casimcea",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كازيمسيا"
+         }
+      ]
    },
    {
       "name": "Cataloi",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كاتالوي"
+         }
+      ]
    },
    {
       "name": "Ceamurlia de Jos",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "شيمورليا دي جوس"
+         }
+      ]
    },
    {
       "name": "Ceamurlia de Sus",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "شيمورليا دي سوس"
+         }
+      ]
    },
    {
       "name": "Ceatalchioi",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "سياتالشيوي"
+         }
+      ]
    },
    {
       "name": "Cerna",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "سيرنا"
+         }
+      ]
    },
    {
       "name": "Chilia Veche",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "تشيليا فيتشي"
+         }
+      ]
    },
    {
       "name": "Ciucurova",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "تشوكوروفا"
+         }
+      ]
    },
    {
       "name": "Comuna Baia",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا بايا"
+         }
+      ]
    },
    {
       "name": "Comuna Beidaud",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا بيداود"
+         }
+      ]
    },
    {
       "name": "Comuna Beştepe",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا بيشتيبي"
+         }
+      ]
    },
    {
       "name": "Comuna C.A. Rosetti",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا سي.أ. روزيتي"
+         }
+      ]
    },
    {
       "name": "Comuna Carcaliu",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا كاركاليو"
+         }
+      ]
    },
    {
       "name": "Comuna Casimcea",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "مدينة كاسيمسيا"
+         }
+      ]
    },
    {
       "name": "Comuna Ceamurlia de Jos",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا سيمورليا دي جوس"
+         }
+      ]
    },
    {
       "name": "Comuna Ceatalchioi",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا سياتالشيوي"
+         }
+      ]
    },
    {
       "name": "Comuna Cerna",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا سيرنا"
+         }
+      ]
    },
    {
       "name": "Comuna Chilia Veche",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا تشيليا فيتشي"
+         }
+      ]
    },
    {
       "name": "Comuna Ciucurova",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا تشوكوروفا"
+         }
+      ]
    },
    {
       "name": "Comuna Crişan",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا كريشان"
+         }
+      ]
    },
    {
       "name": "Comuna Dorobanţu",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا دوروبانتو"
+         }
+      ]
    },
    {
       "name": "Comuna Dăeni",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا داني"
+         }
+      ]
    },
    {
       "name": "Comuna Frecăţei",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا فريكاتي"
+         }
+      ]
    },
    {
       "name": "Comuna Greci",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا جريسي"
+         }
+      ]
    },
    {
       "name": "Comuna Grindu",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا جريندو"
+         }
+      ]
    },
    {
       "name": "Comuna Hamcearca",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا هامسيركا"
+         }
+      ]
    },
    {
       "name": "Comuna Horia",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا هوريا"
+         }
+      ]
    },
    {
       "name": "Comuna I.C.Brãtianu",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا آي سي براتيانو"
+         }
+      ]
    },
    {
       "name": "Comuna Izvoarele",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا إزفوريلي"
+         }
+      ]
    },
    {
       "name": "Comuna Jijila",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا جيجيلا"
+         }
+      ]
    },
    {
       "name": "Comuna Jurilovca",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا يوريلوفكا"
+         }
+      ]
    },
    {
       "name": "Comuna Luncaviţa",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا لونكافيتا"
+         }
+      ]
    },
    {
       "name": "Comuna Mahmudia",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا المحمودية"
+         }
+      ]
    },
    {
       "name": "Comuna Maliuc",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا ماليوك"
+         }
+      ]
    },
    {
       "name": "Comuna Mihai Bravu",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا ميهاي برافو"
+         }
+      ]
    },
    {
       "name": "Comuna Mihail Kogălniceanu",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا ميهايل كوجالنيشينو"
+         }
+      ]
    },
    {
       "name": "Comuna Murighiol",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا موريغيول"
+         }
+      ]
    },
    {
       "name": "Comuna Nalbant",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا نالبانت"
+         }
+      ]
    },
    {
       "name": "Comuna Niculiţel",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا نيكوليتال"
+         }
+      ]
    },
    {
       "name": "Comuna Nufăru",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا نوفارو"
+         }
+      ]
    },
    {
       "name": "Comuna Ostrov",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا اوستروف"
+         }
+      ]
    },
    {
       "name": "Comuna Pardina",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا باردينا"
+         }
+      ]
    },
    {
       "name": "Comuna Peceneaga",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا بيسينياغا"
+         }
+      ]
    },
    {
       "name": "Comuna Sarichioi",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا ساريتشوي"
+         }
+      ]
    },
    {
       "name": "Comuna Sfântu Gheorghe",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا سفانتو جورجي"
+         }
+      ]
    },
    {
       "name": "Comuna Slava Cercheză",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا سلافا سيرشيزا"
+         }
+      ]
    },
    {
       "name": "Comuna Smârdan",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا سماردان"
+         }
+      ]
    },
    {
       "name": "Comuna Somova",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا سوموفا"
+         }
+      ]
    },
    {
       "name": "Comuna Stejaru",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا ستيجارو"
+         }
+      ]
    },
    {
       "name": "Comuna Topolog",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "طوبولوجيا كومونا"
+         }
+      ]
    },
    {
       "name": "Comuna Turcoaia",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا تركيا"
+         }
+      ]
    },
    {
       "name": "Comuna Valea Nucarilor",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا فاليا نوكاريلور"
+         }
+      ]
    },
    {
       "name": "Comuna Valea Teilor",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا فاليا تيلور"
+         }
+      ]
    },
    {
       "name": "Comuna Văcăreni",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كومونا فاكاريني"
+         }
+      ]
    },
    {
       "name": "Crişan",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "كريشان"
+         }
+      ]
    },
    {
       "name": "Dorobanţu",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "دوروبانتو"
+         }
+      ]
    },
    {
       "name": "Dăeni",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "داني"
+         }
+      ]
    },
    {
       "name": "Enisala",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "اينيسالا"
+         }
+      ]
    },
    {
       "name": "Frecăţei",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "فريكاتي"
+         }
+      ]
    },
    {
       "name": "Garvăn",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "جارفان"
+         }
+      ]
    },
    {
       "name": "Greci",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "جريسي"
+         }
+      ]
    },
    {
       "name": "Grindu",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "غريندو"
+         }
+      ]
    },
    {
       "name": "Hamcearca",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "هامسيركا"
+         }
+      ]
    },
    {
       "name": "Horia",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "حورية"
+         }
+      ]
    },
    {
       "name": "I. C. Brătianu",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "آي سي بريتيانو"
+         }
+      ]
    },
    {
       "name": "Iazurile",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "يازوريل"
+         }
+      ]
    },
    {
       "name": "Isaccea",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "إسحاق"
+         }
+      ]
    },
    {
       "name": "Izvoarele",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "إزفوريلي"
+         }
+      ]
    },
    {
       "name": "Jijila",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "جيجيلة"
+         }
+      ]
    },
    {
       "name": "Jurilovca",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "يوريلوفكا"
+         }
+      ]
    },
    {
       "name": "Lunca",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "لونكا"
+         }
+      ]
    },
    {
       "name": "Luncaviţa",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "لونكافيتا"
+         }
+      ]
    },
    {
       "name": "Mahmudia",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "المحمودية"
+         }
+      ]
    },
    {
       "name": "Malcoci",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "مالكوسي"
+         }
+      ]
    },
    {
       "name": "Maliuc",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "ماليوك"
+         }
+      ]
    },
    {
       "name": "Mihai Bravu",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "ميهاي برافو"
+         }
+      ]
    },
    {
       "name": "Mihail Kogălniceanu",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "ميهايل كوجالنيشينو"
+         }
+      ]
    },
    {
       "name": "Mineri",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "مينيري"
+         }
+      ]
    },
    {
       "name": "Municipiul Tulcea",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "بلدية تولسيا"
+         }
+      ]
    },
    {
       "name": "Murighiol",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "موريغيول"
+         }
+      ]
    },
    {
       "name": "Măcin",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "ماسين"
+         }
+      ]
    },
    {
       "name": "Nalbant",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "نالبانت"
+         }
+      ]
    },
    {
       "name": "Nicolae Bălcescu",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "نيكولاي بالسيسكو"
+         }
+      ]
    },
    {
       "name": "Niculiţel",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "نيكوليتال"
+         }
+      ]
    },
    {
       "name": "Nufăru",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "نوفارو"
+         }
+      ]
    },
    {
       "name": "Oraş Babadag",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "أوراس باباداغ"
+         }
+      ]
    },
    {
       "name": "Oraş Isaccea",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "أوراس إيزاكيا"
+         }
+      ]
    },
    {
       "name": "Oraş Mãcin",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "أوراس ماسين"
+         }
+      ]
    },
    {
       "name": "Oraş Sulina",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "أوراس سولينا"
+         }
+      ]
    },
    {
       "name": "Ostrov",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "أوستروف"
+         }
+      ]
    },
    {
       "name": "Pardina",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "باردينا"
+         }
+      ]
    },
    {
       "name": "Peceneaga",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "بيسينياغا"
+         }
+      ]
    },
    {
       "name": "Rachelu",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "راشيلو"
+         }
+      ]
    },
    {
       "name": "Sarichioi",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "ساريتشوي"
+         }
+      ]
    },
    {
       "name": "Sfântu Gheorghe",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "سفانت جورجي"
+         }
+      ]
    },
    {
       "name": "Slava Cercheză",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "سلافا سيرشيزا"
+         }
+      ]
    },
    {
       "name": "Slava Rusă",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "سلافا روسا"
+         }
+      ]
    },
    {
       "name": "Smârdan",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "سماردان"
+         }
+      ]
    },
    {
       "name": "Somova",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "سوموفا"
+         }
+      ]
    },
    {
       "name": "Stejaru",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "ستيجارو"
+         }
+      ]
    },
    {
       "name": "Sulina",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "سولينا"
+         }
+      ]
    },
    {
       "name": "Sălcioara",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "سالسيارا"
+         }
+      ]
    },
    {
       "name": "Topolog",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "طوبولوجيا"
+         }
+      ]
    },
    {
       "name": "Traian",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "ترايان"
+         }
+      ]
    },
    {
       "name": "Tulcea",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "تولسيا"
+         }
+      ]
    },
    {
       "name": "Turcoaia",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "تركوايا"
+         }
+      ]
    },
    {
       "name": "Turda",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "توردا"
+         }
+      ]
    },
    {
       "name": "Valea Nucarilor",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "فاليا نوكاريلور"
+         }
+      ]
    },
    {
       "name": "Valea Teilor",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "فاليا تايلور"
+         }
+      ]
    },
    {
       "name": "Văcăreni",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "فاكاريني"
+         }
+      ]
    },
    {
       "name": "Zebil",
       "countryCode": "RO",
-      "stateCode": "TL"
+      "stateCode": "TL",
+      "locales": [
+         {
+            "AR": "زبيل"
+         }
+      ]
    }
 ]

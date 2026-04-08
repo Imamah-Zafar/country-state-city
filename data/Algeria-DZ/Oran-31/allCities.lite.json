@@ -2,41 +2,81 @@
    {
       "name": "Aïn el Bya",
       "countryCode": "DZ",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "عين البيا"
+         }
+      ]
    },
    {
       "name": "Bir el Djir",
       "countryCode": "DZ",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "بئر الجير"
+         }
+      ]
    },
    {
       "name": "Bou Tlelis",
       "countryCode": "DZ",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "بو طليس"
+         }
+      ]
    },
    {
       "name": "Es Senia",
       "countryCode": "DZ",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "السانيا"
+         }
+      ]
    },
    {
       "name": "Mers el Kebir",
       "countryCode": "DZ",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "مرسى الكبير"
+         }
+      ]
    },
    {
       "name": "Oran",
       "countryCode": "DZ",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "وهران"
+         }
+      ]
    },
    {
       "name": "Sidi ech Chahmi",
       "countryCode": "DZ",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "سيدي الشحمي"
+         }
+      ]
    },
    {
       "name": "’Aïn el Turk",
       "countryCode": "DZ",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "عين الترك"
+         }
+      ]
    }
 ]

@@ -2,11 +2,21 @@
    {
       "name": "Bogdanci",
       "countryCode": "MK",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "بوجدانشي"
+         }
+      ]
    },
    {
       "name": "Stojakovo",
       "countryCode": "MK",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "ستوياكوفو"
+         }
+      ]
    }
 ]

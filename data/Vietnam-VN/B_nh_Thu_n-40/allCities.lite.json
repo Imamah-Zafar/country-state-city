@@ -2,46 +2,91 @@
    {
       "name": "Huyện Bắc Bình",
       "countryCode": "VN",
-      "stateCode": "40"
+      "stateCode": "40",
+      "locales": [
+         {
+            "AR": "هوين بيك بينه"
+         }
+      ]
    },
    {
       "name": "Huyện Hàm Thuận Bắc",
       "countryCode": "VN",
-      "stateCode": "40"
+      "stateCode": "40",
+      "locales": [
+         {
+            "AR": "Huyện Hàm Thuận Bắc"
+         }
+      ]
    },
    {
       "name": "Huyện Hàm Thuận Nam",
       "countryCode": "VN",
-      "stateCode": "40"
+      "stateCode": "40",
+      "locales": [
+         {
+            "AR": "هوين هام ثوين نام"
+         }
+      ]
    },
    {
       "name": "Huyện Hàm Tân",
       "countryCode": "VN",
-      "stateCode": "40"
+      "stateCode": "40",
+      "locales": [
+         {
+            "AR": "هوين هام تان"
+         }
+      ]
    },
    {
       "name": "Huyện Tuy Phong",
       "countryCode": "VN",
-      "stateCode": "40"
+      "stateCode": "40",
+      "locales": [
+         {
+            "AR": "هوين توي فونج"
+         }
+      ]
    },
    {
       "name": "Huyện Tánh Linh",
       "countryCode": "VN",
-      "stateCode": "40"
+      "stateCode": "40",
+      "locales": [
+         {
+            "AR": "هوين تانه لينه"
+         }
+      ]
    },
    {
       "name": "La Gi",
       "countryCode": "VN",
-      "stateCode": "40"
+      "stateCode": "40",
+      "locales": [
+         {
+            "AR": "لا جي"
+         }
+      ]
    },
    {
       "name": "Phan Thiết",
       "countryCode": "VN",
-      "stateCode": "40"
+      "stateCode": "40",
+      "locales": [
+         {
+            "AR": "فان ثيت"
+         }
+      ]
    },
    {
       "name": "Thành Phố Phan Thiết",
       "countryCode": "VN",
-      "stateCode": "40"
+      "stateCode": "40",
+      "locales": [
+         {
+            "AR": "ثانه فو فان ثيت"
+         }
+      ]
    }
 ]

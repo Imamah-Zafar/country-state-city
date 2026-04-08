@@ -2,226 +2,451 @@
    {
       "name": "A dos Francos",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "دوس فرانكوس"
+         }
+      ]
    },
    {
       "name": "Alcobaça",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "الكوباكا"
+         }
+      ]
    },
    {
       "name": "Alfeizerão",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "الفيزراو"
+         }
+      ]
    },
    {
       "name": "Aljubarrota",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "الجباروطة"
+         }
+      ]
    },
    {
       "name": "Alvaiázere",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "الفايازير"
+         }
+      ]
    },
    {
       "name": "Alvorninha",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "ألفورنينها"
+         }
+      ]
    },
    {
       "name": "Amor",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "عمر"
+         }
+      ]
    },
    {
       "name": "Ansião",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "Ansião"
+         }
+      ]
    },
    {
       "name": "Atouguia da Baleia",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "أتوجويا دا باليا"
+         }
+      ]
    },
    {
       "name": "Batalha",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "باتالها"
+         }
+      ]
    },
    {
       "name": "Benedita",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "بينيديتا"
+         }
+      ]
    },
    {
       "name": "Bombarral",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "بومبارال"
+         }
+      ]
    },
    {
       "name": "Caldas da Rainha",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "كالداس دا راينها"
+         }
+      ]
    },
    {
       "name": "Caranguejeira",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "كارانججيرا"
+         }
+      ]
    },
    {
       "name": "Castanheira de Pêra",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "كاستانهيرا دي بيرا"
+         }
+      ]
    },
    {
       "name": "Cela",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "سيلا"
+         }
+      ]
    },
    {
       "name": "Famalicão",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "عائلي"
+         }
+      ]
    },
    {
       "name": "Ferrel",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "فيريل"
+         }
+      ]
    },
    {
       "name": "Figueiró Dos Vinhos",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "فيغيرو دوس فينهوس"
+         }
+      ]
    },
    {
       "name": "Foz do Arelho",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "فوز دو أريلهو"
+         }
+      ]
    },
    {
       "name": "Leiria",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "ليريا"
+         }
+      ]
    },
    {
       "name": "Louriçal",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "لوريكال"
+         }
+      ]
    },
    {
       "name": "Maceira",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "ماسيرا"
+         }
+      ]
    },
    {
       "name": "Marinha Grande",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "مارينا غراندي"
+         }
+      ]
    },
    {
       "name": "Mira",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "ميرا"
+         }
+      ]
    },
    {
       "name": "Monte Real",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "مونتي ريال"
+         }
+      ]
    },
    {
       "name": "Monte Redondo",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "مونتي ريدوندو"
+         }
+      ]
    },
    {
       "name": "Nadadouro",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "نادادورو"
+         }
+      ]
    },
    {
       "name": "Nazaré",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "الناصرة"
+         }
+      ]
    },
    {
       "name": "Pataias",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "باتياس"
+         }
+      ]
    },
    {
       "name": "Pedrógão Grande",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "بيدروجاو غراندي"
+         }
+      ]
    },
    {
       "name": "Peniche",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "بينيش"
+         }
+      ]
    },
    {
       "name": "Pombal",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "بومبال"
+         }
+      ]
    },
    {
       "name": "Porto de Mós",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "بورتو دي موس"
+         }
+      ]
    },
    {
       "name": "Salir de Matos",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "سالير دي ماتوس"
+         }
+      ]
    },
    {
       "name": "Santa Catarina da Serra",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "سانتا كاتارينا دا سيرا"
+         }
+      ]
    },
    {
       "name": "Serra de El-Rei",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "سيرا دي الري"
+         }
+      ]
    },
    {
       "name": "Souto da Carpalhosa",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "سوتو دا كاربالهوسا"
+         }
+      ]
    },
    {
       "name": "São Martinho do Porto",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "ساو مارتينيو دو بورتو"
+         }
+      ]
    },
    {
       "name": "Turquel",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "توركيل"
+         }
+      ]
    },
    {
       "name": "Valado de Frades",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "فالادو دي فراديس"
+         }
+      ]
    },
    {
       "name": "Vestiaria",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "فيستيريا"
+         }
+      ]
    },
    {
       "name": "Vidais",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "فيدي"
+         }
+      ]
    },
    {
       "name": "Vieira de Leiria",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "فييرا دي ليريا"
+         }
+      ]
    },
    {
       "name": "Óbidos",
       "countryCode": "PT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "أوبيدوس"
+         }
+      ]
    }
 ]

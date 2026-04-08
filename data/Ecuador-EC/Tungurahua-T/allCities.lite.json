@@ -2,21 +2,41 @@
    {
       "name": "Ambato",
       "countryCode": "EC",
-      "stateCode": "T"
+      "stateCode": "T",
+      "locales": [
+         {
+            "AR": "أمباتو"
+         }
+      ]
    },
    {
       "name": "Baños",
       "countryCode": "EC",
-      "stateCode": "T"
+      "stateCode": "T",
+      "locales": [
+         {
+            "AR": "بانيوس"
+         }
+      ]
    },
    {
       "name": "Pelileo",
       "countryCode": "EC",
-      "stateCode": "T"
+      "stateCode": "T",
+      "locales": [
+         {
+            "AR": "بيليليو"
+         }
+      ]
    },
    {
       "name": "Píllaro",
       "countryCode": "EC",
-      "stateCode": "T"
+      "stateCode": "T",
+      "locales": [
+         {
+            "AR": "بيلارو"
+         }
+      ]
    }
 ]

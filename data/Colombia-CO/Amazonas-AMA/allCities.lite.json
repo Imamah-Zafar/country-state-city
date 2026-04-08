@@ -2,56 +2,111 @@
    {
       "name": "El Encanto",
       "countryCode": "CO",
-      "stateCode": "AMA"
+      "stateCode": "AMA",
+      "locales": [
+         {
+            "AR": "إل إنكانتو"
+         }
+      ]
    },
    {
       "name": "La Chorrera",
       "countryCode": "CO",
-      "stateCode": "AMA"
+      "stateCode": "AMA",
+      "locales": [
+         {
+            "AR": "لا كوريرا"
+         }
+      ]
    },
    {
       "name": "La Pedrera",
       "countryCode": "CO",
-      "stateCode": "AMA"
+      "stateCode": "AMA",
+      "locales": [
+         {
+            "AR": "لا بيدريرا"
+         }
+      ]
    },
    {
       "name": "La Victoria",
       "countryCode": "CO",
-      "stateCode": "AMA"
+      "stateCode": "AMA",
+      "locales": [
+         {
+            "AR": "لا فيكتوريا"
+         }
+      ]
    },
    {
       "name": "Leticia",
       "countryCode": "CO",
-      "stateCode": "AMA"
+      "stateCode": "AMA",
+      "locales": [
+         {
+            "AR": "ليتيسيا"
+         }
+      ]
    },
    {
       "name": "Miriti - Paraná",
       "countryCode": "CO",
-      "stateCode": "AMA"
+      "stateCode": "AMA",
+      "locales": [
+         {
+            "AR": "ميريتي - بارانا"
+         }
+      ]
    },
    {
       "name": "Puerto Alegría",
       "countryCode": "CO",
-      "stateCode": "AMA"
+      "stateCode": "AMA",
+      "locales": [
+         {
+            "AR": "بويرتو أليجريا"
+         }
+      ]
    },
    {
       "name": "Puerto Arica",
       "countryCode": "CO",
-      "stateCode": "AMA"
+      "stateCode": "AMA",
+      "locales": [
+         {
+            "AR": "بورتو أريكا"
+         }
+      ]
    },
    {
       "name": "Puerto Nariño",
       "countryCode": "CO",
-      "stateCode": "AMA"
+      "stateCode": "AMA",
+      "locales": [
+         {
+            "AR": "بويرتو نارينيو"
+         }
+      ]
    },
    {
       "name": "Puerto Santander",
       "countryCode": "CO",
-      "stateCode": "AMA"
+      "stateCode": "AMA",
+      "locales": [
+         {
+            "AR": "بويرتو سانتاندير"
+         }
+      ]
    },
    {
       "name": "Tarapacá",
       "countryCode": "CO",
-      "stateCode": "AMA"
+      "stateCode": "AMA",
+      "locales": [
+         {
+            "AR": "تاراباكا"
+         }
+      ]
    }
 ]

@@ -2,51 +2,101 @@
    {
       "name": "Bogale",
       "countryCode": "MM",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "بوجالي"
+         }
+      ]
    },
    {
       "name": "Hinthada",
       "countryCode": "MM",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "هنثادا"
+         }
+      ]
    },
    {
       "name": "Kyaiklat",
       "countryCode": "MM",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "كياكلات"
+         }
+      ]
    },
    {
       "name": "Maubin",
       "countryCode": "MM",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "موبين"
+         }
+      ]
    },
    {
       "name": "Mawlamyinegyunn",
       "countryCode": "MM",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "ماولامينيجيون"
+         }
+      ]
    },
    {
       "name": "Myanaung",
       "countryCode": "MM",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "ميانونج"
+         }
+      ]
    },
    {
       "name": "Nyaungdon",
       "countryCode": "MM",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "نيونجدون"
+         }
+      ]
    },
    {
       "name": "Pathein",
       "countryCode": "MM",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "باثين"
+         }
+      ]
    },
    {
       "name": "Pyapon",
       "countryCode": "MM",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "بيابون"
+         }
+      ]
    },
    {
       "name": "Wakema",
       "countryCode": "MM",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "واكيما"
+         }
+      ]
    }
 ]

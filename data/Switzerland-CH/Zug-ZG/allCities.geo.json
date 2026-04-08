@@ -4,62 +4,107 @@
       "countryCode": "CH",
       "stateCode": "ZG",
       "latitude": "47.19625000",
-      "longitude": "8.52954000"
+      "longitude": "8.52954000",
+      "locales": [
+         {
+            "AR": "بار"
+         }
+      ]
    },
    {
       "name": "Cham",
       "countryCode": "CH",
       "stateCode": "ZG",
       "latitude": "47.18213000",
-      "longitude": "8.46358000"
+      "longitude": "8.46358000",
+      "locales": [
+         {
+            "AR": "شام"
+         }
+      ]
    },
    {
       "name": "Hünenberg",
       "countryCode": "CH",
       "stateCode": "ZG",
       "latitude": "47.17536000",
-      "longitude": "8.42497000"
+      "longitude": "8.42497000",
+      "locales": [
+         {
+            "AR": "هونينبرج"
+         }
+      ]
    },
    {
       "name": "Menzingen",
       "countryCode": "CH",
       "stateCode": "ZG",
       "latitude": "47.17764000",
-      "longitude": "8.59215000"
+      "longitude": "8.59215000",
+      "locales": [
+         {
+            "AR": "منزينجن"
+         }
+      ]
    },
    {
       "name": "Rotkreuz",
       "countryCode": "CH",
       "stateCode": "ZG",
       "latitude": "47.14283000",
-      "longitude": "8.43140000"
+      "longitude": "8.43140000",
+      "locales": [
+         {
+            "AR": "روتكروز"
+         }
+      ]
    },
    {
       "name": "Steinhausen",
       "countryCode": "CH",
       "stateCode": "ZG",
       "latitude": "47.19510000",
-      "longitude": "8.48581000"
+      "longitude": "8.48581000",
+      "locales": [
+         {
+            "AR": "شتاينهاوزن"
+         }
+      ]
    },
    {
       "name": "Unterägeri",
       "countryCode": "CH",
       "stateCode": "ZG",
       "latitude": "47.13645000",
-      "longitude": "8.58530000"
+      "longitude": "8.58530000",
+      "locales": [
+         {
+            "AR": "Unterägeri"
+         }
+      ]
    },
    {
       "name": "Walchwil",
       "countryCode": "CH",
       "stateCode": "ZG",
       "latitude": "47.10169000",
-      "longitude": "8.51693000"
+      "longitude": "8.51693000",
+      "locales": [
+         {
+            "AR": "والشويل"
+         }
+      ]
    },
    {
       "name": "Zug",
       "countryCode": "CH",
       "stateCode": "ZG",
       "latitude": "47.17242000",
-      "longitude": "8.51745000"
+      "longitude": "8.51745000",
+      "locales": [
+         {
+            "AR": "زوغ"
+         }
+      ]
    }
 ]

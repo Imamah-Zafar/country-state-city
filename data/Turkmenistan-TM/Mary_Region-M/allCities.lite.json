@@ -2,26 +2,51 @@
    {
       "name": "Bayramaly",
       "countryCode": "TM",
-      "stateCode": "M"
+      "stateCode": "M",
+      "locales": [
+         {
+            "AR": "بيرمالي"
+         }
+      ]
    },
    {
       "name": "Mary",
       "countryCode": "TM",
-      "stateCode": "M"
+      "stateCode": "M",
+      "locales": [
+         {
+            "AR": "ماري"
+         }
+      ]
    },
    {
       "name": "Serhetabat",
       "countryCode": "TM",
-      "stateCode": "M"
+      "stateCode": "M",
+      "locales": [
+         {
+            "AR": "سرحتابات"
+         }
+      ]
    },
    {
       "name": "Seydi",
       "countryCode": "TM",
-      "stateCode": "M"
+      "stateCode": "M",
+      "locales": [
+         {
+            "AR": "سيدي"
+         }
+      ]
    },
    {
       "name": "Yolöten",
       "countryCode": "TM",
-      "stateCode": "M"
+      "stateCode": "M",
+      "locales": [
+         {
+            "AR": "يولوتن"
+         }
+      ]
    }
 ]

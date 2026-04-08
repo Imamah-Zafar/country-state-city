@@ -2,6 +2,11 @@
    {
       "name": "Dubai",
       "countryCode": "AE",
-      "stateCode": "DU"
+      "stateCode": "DU",
+      "locales": [
+         {
+            "AR": "دبي"
+         }
+      ]
    }
 ]

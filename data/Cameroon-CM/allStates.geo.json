@@ -4,69 +4,119 @@
       "isoCode": "AD",
       "countryCode": "CM",
       "latitude": "9.32647510",
-      "longitude": "12.39838530"
+      "longitude": "12.39838530",
+      "locales": [
+         {
+            "AR": "أداماوا"
+         }
+      ]
    },
    {
       "name": "Centre",
       "isoCode": "CE",
       "countryCode": "CM",
       "latitude": null,
-      "longitude": null
+      "longitude": null,
+      "locales": [
+         {
+            "AR": "مركز"
+         }
+      ]
    },
    {
       "name": "Far North",
       "isoCode": "EN",
       "countryCode": "CM",
       "latitude": "66.76134510",
-      "longitude": "124.12375300"
+      "longitude": "124.12375300",
+      "locales": [
+         {
+            "AR": "أقصى الشمال"
+         }
+      ]
    },
    {
       "name": "East",
       "isoCode": "ES",
       "countryCode": "CM",
       "latitude": "39.01853360",
-      "longitude": "-94.27924110"
+      "longitude": "-94.27924110",
+      "locales": [
+         {
+            "AR": "شرق"
+         }
+      ]
    },
    {
       "name": "Littoral",
       "isoCode": "LT",
       "countryCode": "CM",
       "latitude": "48.46227570",
-      "longitude": "-68.51780710"
+      "longitude": "-68.51780710",
+      "locales": [
+         {
+            "AR": "ساحلية"
+         }
+      ]
    },
    {
       "name": "North",
       "isoCode": "NO",
       "countryCode": "CM",
       "latitude": "37.09024000",
-      "longitude": "-95.71289100"
+      "longitude": "-95.71289100",
+      "locales": [
+         {
+            "AR": "شمال"
+         }
+      ]
    },
    {
       "name": "Northwest",
       "isoCode": "NW",
       "countryCode": "CM",
       "latitude": "36.37118570",
-      "longitude": "-94.19346060"
+      "longitude": "-94.19346060",
+      "locales": [
+         {
+            "AR": "شمال غرب"
+         }
+      ]
    },
    {
       "name": "West",
       "isoCode": "OU",
       "countryCode": "CM",
       "latitude": "37.03649890",
-      "longitude": "-95.67059870"
+      "longitude": "-95.67059870",
+      "locales": [
+         {
+            "AR": "الغرب"
+         }
+      ]
    },
    {
       "name": "South",
       "isoCode": "SU",
       "countryCode": "CM",
       "latitude": "37.63159500",
-      "longitude": "-97.34584090"
+      "longitude": "-97.34584090",
+      "locales": [
+         {
+            "AR": "جنوب"
+         }
+      ]
    },
    {
       "name": "Southwest",
       "isoCode": "SW",
       "countryCode": "CM",
       "latitude": "36.19088130",
-      "longitude": "-95.88974480"
+      "longitude": "-95.88974480",
+      "locales": [
+         {
+            "AR": "الجنوب الغربي"
+         }
+      ]
    }
 ]

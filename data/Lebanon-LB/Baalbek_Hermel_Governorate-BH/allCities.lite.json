@@ -2,11 +2,21 @@
    {
       "name": "Baalbek",
       "countryCode": "LB",
-      "stateCode": "BH"
+      "stateCode": "BH",
+      "locales": [
+         {
+            "AR": "بعلبك"
+         }
+      ]
    },
    {
       "name": "Caza de Baalbek",
       "countryCode": "LB",
-      "stateCode": "BH"
+      "stateCode": "BH",
+      "locales": [
+         {
+            "AR": "قضاء بعلبك"
+         }
+      ]
    }
 ]

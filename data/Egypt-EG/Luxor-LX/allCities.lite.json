@@ -2,11 +2,21 @@
    {
       "name": "Luxor",
       "countryCode": "EG",
-      "stateCode": "LX"
+      "stateCode": "LX",
+      "locales": [
+         {
+            "AR": "الأقصر"
+         }
+      ]
    },
    {
       "name": "Markaz al Uqşur",
       "countryCode": "EG",
-      "stateCode": "LX"
+      "stateCode": "LX",
+      "locales": [
+         {
+            "AR": "مركز الأقصر"
+         }
+      ]
    }
 ]

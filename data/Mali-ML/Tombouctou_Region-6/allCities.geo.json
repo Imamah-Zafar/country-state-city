@@ -4,48 +4,83 @@
       "countryCode": "ML",
       "stateCode": "6",
       "latitude": "18.90476000",
-      "longitude": "-3.52649000"
+      "longitude": "-3.52649000",
+      "locales": [
+         {
+            "AR": "عروان"
+         }
+      ]
    },
    {
       "name": "Cercle de Goundam",
       "countryCode": "ML",
       "stateCode": "6",
       "latitude": "18.60035000",
-      "longitude": "-4.99306000"
+      "longitude": "-4.99306000",
+      "locales": [
+         {
+            "AR": "سيركل دي جوندام"
+         }
+      ]
    },
    {
       "name": "Dire",
       "countryCode": "ML",
       "stateCode": "6",
       "latitude": "16.28017000",
-      "longitude": "-3.31302000"
+      "longitude": "-3.31302000",
+      "locales": [
+         {
+            "AR": "رهيب"
+         }
+      ]
    },
    {
       "name": "Goundam",
       "countryCode": "ML",
       "stateCode": "6",
       "latitude": "16.41453000",
-      "longitude": "-3.67075000"
+      "longitude": "-3.67075000",
+      "locales": [
+         {
+            "AR": "جوندام"
+         }
+      ]
    },
    {
       "name": "Gourma-Rharous Cercle",
       "countryCode": "ML",
       "stateCode": "6",
       "latitude": "16.07979000",
-      "longitude": "-1.76981000"
+      "longitude": "-1.76981000",
+      "locales": [
+         {
+            "AR": "دائرة جورما-راروس"
+         }
+      ]
    },
    {
       "name": "Niafunké",
       "countryCode": "ML",
       "stateCode": "6",
       "latitude": "15.93220000",
-      "longitude": "-3.99060000"
+      "longitude": "-3.99060000",
+      "locales": [
+         {
+            "AR": "نيافونكي"
+         }
+      ]
    },
    {
       "name": "Timbuktu",
       "countryCode": "ML",
       "stateCode": "6",
       "latitude": "16.77348000",
-      "longitude": "-3.00742000"
+      "longitude": "-3.00742000",
+      "locales": [
+         {
+            "AR": "تمبكتو"
+         }
+      ]
    }
 ]

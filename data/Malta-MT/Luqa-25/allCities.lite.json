@@ -2,11 +2,21 @@
    {
       "name": "Luqa",
       "countryCode": "MT",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "لوقا"
+         }
+      ]
    },
    {
       "name": "Senglea",
       "countryCode": "MT",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "سينجليا"
+         }
+      ]
    }
 ]

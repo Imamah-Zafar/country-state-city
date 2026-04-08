@@ -4,13 +4,23 @@
       "countryCode": "DZ",
       "stateCode": "20",
       "latitude": "34.83033000",
-      "longitude": "0.15171000"
+      "longitude": "0.15171000",
+      "locales": [
+         {
+            "AR": "صيدا"
+         }
+      ]
    },
    {
       "name": "’Aïn el Hadjar",
       "countryCode": "DZ",
       "stateCode": "20",
       "latitude": "34.75846000",
-      "longitude": "0.14528000"
+      "longitude": "0.14528000",
+      "locales": [
+         {
+            "AR": "عين الحجر"
+         }
+      ]
    }
 ]

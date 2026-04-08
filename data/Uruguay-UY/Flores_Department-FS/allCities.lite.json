@@ -2,6 +2,11 @@
    {
       "name": "Trinidad",
       "countryCode": "UY",
-      "stateCode": "FS"
+      "stateCode": "FS",
+      "locales": [
+         {
+            "AR": "ترينيداد"
+         }
+      ]
    }
 ]

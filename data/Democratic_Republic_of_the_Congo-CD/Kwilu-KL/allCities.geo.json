@@ -4,27 +4,47 @@
       "countryCode": "CD",
       "stateCode": "KL",
       "latitude": "-3.31687000",
-      "longitude": "17.38063000"
+      "longitude": "17.38063000",
+      "locales": [
+         {
+            "AR": "باندوندو"
+         }
+      ]
    },
    {
       "name": "Bulungu",
       "countryCode": "CD",
       "stateCode": "KL",
       "latitude": "-4.54437000",
-      "longitude": "18.60364000"
+      "longitude": "18.60364000",
+      "locales": [
+         {
+            "AR": "بولونجو"
+         }
+      ]
    },
    {
       "name": "Kikwit",
       "countryCode": "CD",
       "stateCode": "KL",
       "latitude": "-5.04098000",
-      "longitude": "18.81619000"
+      "longitude": "18.81619000",
+      "locales": [
+         {
+            "AR": "كيكويت"
+         }
+      ]
    },
    {
       "name": "Mangai",
       "countryCode": "CD",
       "stateCode": "KL",
       "latitude": "-4.02328000",
-      "longitude": "19.53385000"
+      "longitude": "19.53385000",
+      "locales": [
+         {
+            "AR": "مانجاي"
+         }
+      ]
    }
 ]

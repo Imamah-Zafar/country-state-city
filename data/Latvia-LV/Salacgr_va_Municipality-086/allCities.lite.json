@@ -2,11 +2,21 @@
    {
       "name": "Ainaži",
       "countryCode": "LV",
-      "stateCode": "086"
+      "stateCode": "086",
+      "locales": [
+         {
+            "AR": "أينازي"
+         }
+      ]
    },
    {
       "name": "Salacgrīva",
       "countryCode": "LV",
-      "stateCode": "086"
+      "stateCode": "086",
+      "locales": [
+         {
+            "AR": "سالاكجريفا"
+         }
+      ]
    }
 ]

@@ -4,55 +4,95 @@
       "countryCode": "DZ",
       "stateCode": "17",
       "latitude": "35.45139000",
-      "longitude": "2.90583000"
+      "longitude": "2.90583000",
+      "locales": [
+         {
+            "AR": "عين وعسرة"
+         }
+      ]
    },
    {
       "name": "Birine",
       "countryCode": "DZ",
       "stateCode": "17",
       "latitude": "35.63500000",
-      "longitude": "3.22500000"
+      "longitude": "3.22500000",
+      "locales": [
+         {
+            "AR": "بيرين"
+         }
+      ]
    },
    {
       "name": "Charef",
       "countryCode": "DZ",
       "stateCode": "17",
       "latitude": "34.62098000",
-      "longitude": "2.79503000"
+      "longitude": "2.79503000",
+      "locales": [
+         {
+            "AR": "شارف"
+         }
+      ]
    },
    {
       "name": "Dar Chioukh",
       "countryCode": "DZ",
       "stateCode": "17",
       "latitude": "34.89638000",
-      "longitude": "3.48543000"
+      "longitude": "3.48543000",
+      "locales": [
+         {
+            "AR": "دار الشيوخ"
+         }
+      ]
    },
    {
       "name": "Djelfa",
       "countryCode": "DZ",
       "stateCode": "17",
       "latitude": "34.67279000",
-      "longitude": "3.26300000"
+      "longitude": "3.26300000",
+      "locales": [
+         {
+            "AR": "الجلفة"
+         }
+      ]
    },
    {
       "name": "El Idrissia",
       "countryCode": "DZ",
       "stateCode": "17",
       "latitude": "34.44542000",
-      "longitude": "2.52749000"
+      "longitude": "2.52749000",
+      "locales": [
+         {
+            "AR": "الإدريسية"
+         }
+      ]
    },
    {
       "name": "Messaad",
       "countryCode": "DZ",
       "stateCode": "17",
       "latitude": "34.15429000",
-      "longitude": "3.50309000"
+      "longitude": "3.50309000",
+      "locales": [
+         {
+            "AR": "مسعد"
+         }
+      ]
    },
    {
       "name": "’Aïn el Bell",
       "countryCode": "DZ",
       "stateCode": "17",
       "latitude": "34.34381000",
-      "longitude": "3.22475000"
+      "longitude": "3.22475000",
+      "locales": [
+         {
+            "AR": "عين الجرس"
+         }
+      ]
    }
 ]

@@ -4,20 +4,35 @@
       "countryCode": "KE",
       "stateCode": "01",
       "latitude": "0.46667000",
-      "longitude": "35.96667000"
+      "longitude": "35.96667000",
+      "locales": [
+         {
+            "AR": "بارينجو"
+         }
+      ]
    },
    {
       "name": "Eldama Ravine",
       "countryCode": "KE",
       "stateCode": "01",
       "latitude": "0.05196000",
-      "longitude": "35.72734000"
+      "longitude": "35.72734000",
+      "locales": [
+         {
+            "AR": "إلداما رافين"
+         }
+      ]
    },
    {
       "name": "Kabarnet",
       "countryCode": "KE",
       "stateCode": "01",
       "latitude": "0.49194000",
-      "longitude": "35.74303000"
+      "longitude": "35.74303000",
+      "locales": [
+         {
+            "AR": "كبارنيت"
+         }
+      ]
    }
 ]

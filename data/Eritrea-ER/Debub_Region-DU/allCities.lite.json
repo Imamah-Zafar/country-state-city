@@ -2,16 +2,31 @@
    {
       "name": "Adi Keyh",
       "countryCode": "ER",
-      "stateCode": "DU"
+      "stateCode": "DU",
+      "locales": [
+         {
+            "AR": "عدي كيه"
+         }
+      ]
    },
    {
       "name": "Dek’emhāre",
       "countryCode": "ER",
-      "stateCode": "DU"
+      "stateCode": "DU",
+      "locales": [
+         {
+            "AR": "دكمهاري"
+         }
+      ]
    },
    {
       "name": "Mendefera",
       "countryCode": "ER",
-      "stateCode": "DU"
+      "stateCode": "DU",
+      "locales": [
+         {
+            "AR": "منديفيرا"
+         }
+      ]
    }
 ]

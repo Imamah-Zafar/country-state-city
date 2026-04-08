@@ -2,21 +2,41 @@
    {
       "name": "Appenzell",
       "countryCode": "CH",
-      "stateCode": "AI"
+      "stateCode": "AI",
+      "locales": [
+         {
+            "AR": "أبنزل"
+         }
+      ]
    },
    {
       "name": "Gonten",
       "countryCode": "CH",
-      "stateCode": "AI"
+      "stateCode": "AI",
+      "locales": [
+         {
+            "AR": "جونتن"
+         }
+      ]
    },
    {
       "name": "Haslen",
       "countryCode": "CH",
-      "stateCode": "AI"
+      "stateCode": "AI",
+      "locales": [
+         {
+            "AR": "هاسلين"
+         }
+      ]
    },
    {
       "name": "Oberegg",
       "countryCode": "CH",
-      "stateCode": "AI"
+      "stateCode": "AI",
+      "locales": [
+         {
+            "AR": "أوبيريج"
+         }
+      ]
    }
 ]

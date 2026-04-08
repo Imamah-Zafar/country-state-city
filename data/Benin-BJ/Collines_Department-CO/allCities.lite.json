@@ -2,21 +2,41 @@
    {
       "name": "Comé",
       "countryCode": "BJ",
-      "stateCode": "CO"
+      "stateCode": "CO",
+      "locales": [
+         {
+            "AR": "يأتي"
+         }
+      ]
    },
    {
       "name": "Dassa-Zoumé",
       "countryCode": "BJ",
-      "stateCode": "CO"
+      "stateCode": "CO",
+      "locales": [
+         {
+            "AR": "داسا-زومي"
+         }
+      ]
    },
    {
       "name": "Savalou",
       "countryCode": "BJ",
-      "stateCode": "CO"
+      "stateCode": "CO",
+      "locales": [
+         {
+            "AR": "سافالو"
+         }
+      ]
    },
    {
       "name": "Savé",
       "countryCode": "BJ",
-      "stateCode": "CO"
+      "stateCode": "CO",
+      "locales": [
+         {
+            "AR": "يحفظ"
+         }
+      ]
    }
 ]

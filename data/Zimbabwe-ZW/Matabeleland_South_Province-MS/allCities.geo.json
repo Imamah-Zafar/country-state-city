@@ -4,83 +4,143 @@
       "countryCode": "ZW",
       "stateCode": "MS",
       "latitude": "-22.21667000",
-      "longitude": "30.00000000"
+      "longitude": "30.00000000",
+      "locales": [
+         {
+            "AR": "بيتبريدج"
+         }
+      ]
    },
    {
       "name": "Beitbridge District",
       "countryCode": "ZW",
       "stateCode": "MS",
       "latitude": "-21.89829000",
-      "longitude": "30.07409000"
+      "longitude": "30.07409000",
+      "locales": [
+         {
+            "AR": "منطقة بيتبريدج"
+         }
+      ]
    },
    {
       "name": "Esigodini",
       "countryCode": "ZW",
       "stateCode": "MS",
       "latitude": "-20.28979000",
-      "longitude": "28.92261000"
+      "longitude": "28.92261000",
+      "locales": [
+         {
+            "AR": "إسيجوديني"
+         }
+      ]
    },
    {
       "name": "Filabusi",
       "countryCode": "ZW",
       "stateCode": "MS",
       "latitude": "-20.53333000",
-      "longitude": "29.28502000"
+      "longitude": "29.28502000",
+      "locales": [
+         {
+            "AR": "فيلابوسي"
+         }
+      ]
    },
    {
       "name": "Gwanda",
       "countryCode": "ZW",
       "stateCode": "MS",
       "latitude": "-20.93622000",
-      "longitude": "29.00698000"
+      "longitude": "29.00698000",
+      "locales": [
+         {
+            "AR": "غواندا"
+         }
+      ]
    },
    {
       "name": "Gwanda District",
       "countryCode": "ZW",
       "stateCode": "MS",
       "latitude": "-21.20929000",
-      "longitude": "29.17557000"
+      "longitude": "29.17557000",
+      "locales": [
+         {
+            "AR": "منطقة جواندا"
+         }
+      ]
    },
    {
       "name": "Insiza",
       "countryCode": "ZW",
       "stateCode": "MS",
       "latitude": "-19.78333000",
-      "longitude": "29.20000000"
+      "longitude": "29.20000000",
+      "locales": [
+         {
+            "AR": "انسيزا"
+         }
+      ]
    },
    {
       "name": "Insiza District",
       "countryCode": "ZW",
       "stateCode": "MS",
       "latitude": "-20.26431000",
-      "longitude": "29.47392000"
+      "longitude": "29.47392000",
+      "locales": [
+         {
+            "AR": "منطقة إنسيزا"
+         }
+      ]
    },
    {
       "name": "Mangwe District",
       "countryCode": "ZW",
       "stateCode": "MS",
       "latitude": "-20.95545000",
-      "longitude": "27.98292000"
+      "longitude": "27.98292000",
+      "locales": [
+         {
+            "AR": "منطقة مانجوي"
+         }
+      ]
    },
    {
       "name": "Matobo",
       "countryCode": "ZW",
       "stateCode": "MS",
       "latitude": "-20.95545000",
-      "longitude": "28.49463000"
+      "longitude": "28.49463000",
+      "locales": [
+         {
+            "AR": "ماتوبو"
+         }
+      ]
    },
    {
       "name": "Plumtree",
       "countryCode": "ZW",
       "stateCode": "MS",
       "latitude": "-20.48333000",
-      "longitude": "27.81667000"
+      "longitude": "27.81667000",
+      "locales": [
+         {
+            "AR": "بلومتري"
+         }
+      ]
    },
    {
       "name": "Umzingwane District",
       "countryCode": "ZW",
       "stateCode": "MS",
       "latitude": "-20.34704000",
-      "longitude": "28.94994000"
+      "longitude": "28.94994000",
+      "locales": [
+         {
+            "AR": "منطقة أمزينجوان"
+         }
+      ]
    }
 ]

@@ -2,46 +2,91 @@
    {
       "name": "Järvakandi",
       "countryCode": "EE",
-      "stateCode": "70"
+      "stateCode": "70",
+      "locales": [
+         {
+            "AR": "جارفاكاندي"
+         }
+      ]
    },
    {
       "name": "Kehtna",
       "countryCode": "EE",
-      "stateCode": "70"
+      "stateCode": "70",
+      "locales": [
+         {
+            "AR": "كهتنا"
+         }
+      ]
    },
    {
       "name": "Kehtna vald",
       "countryCode": "EE",
-      "stateCode": "70"
+      "stateCode": "70",
+      "locales": [
+         {
+            "AR": "كهتنا فالد"
+         }
+      ]
    },
    {
       "name": "Kohila",
       "countryCode": "EE",
-      "stateCode": "70"
+      "stateCode": "70",
+      "locales": [
+         {
+            "AR": "كوهيلا"
+         }
+      ]
    },
    {
       "name": "Kohila vald",
       "countryCode": "EE",
-      "stateCode": "70"
+      "stateCode": "70",
+      "locales": [
+         {
+            "AR": "كوهيلا فالد"
+         }
+      ]
    },
    {
       "name": "Märjamaa",
       "countryCode": "EE",
-      "stateCode": "70"
+      "stateCode": "70",
+      "locales": [
+         {
+            "AR": "مارياما"
+         }
+      ]
    },
    {
       "name": "Märjamaa vald",
       "countryCode": "EE",
-      "stateCode": "70"
+      "stateCode": "70",
+      "locales": [
+         {
+            "AR": "مارياما فالد"
+         }
+      ]
    },
    {
       "name": "Rapla",
       "countryCode": "EE",
-      "stateCode": "70"
+      "stateCode": "70",
+      "locales": [
+         {
+            "AR": "رابلا"
+         }
+      ]
    },
    {
       "name": "Rapla vald",
       "countryCode": "EE",
-      "stateCode": "70"
+      "stateCode": "70",
+      "locales": [
+         {
+            "AR": "رابلا فالد"
+         }
+      ]
    }
 ]

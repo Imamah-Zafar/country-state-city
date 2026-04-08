@@ -4,13 +4,23 @@
       "countryCode": "AZ",
       "stateCode": "LA",
       "latitude": "38.76325000",
-      "longitude": "48.76223000"
+      "longitude": "48.76223000",
+      "locales": [
+         {
+            "AR": "هافتوني"
+         }
+      ]
    },
    {
       "name": "Lankaran",
       "countryCode": "AZ",
       "stateCode": "LA",
       "latitude": "38.75428000",
-      "longitude": "48.85062000"
+      "longitude": "48.85062000",
+      "locales": [
+         {
+            "AR": "لانكاران"
+         }
+      ]
    }
 ]

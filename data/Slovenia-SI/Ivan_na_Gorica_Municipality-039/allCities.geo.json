@@ -4,13 +4,23 @@
       "countryCode": "SI",
       "stateCode": "039",
       "latitude": "45.93833000",
-      "longitude": "14.80444000"
+      "longitude": "14.80444000",
+      "locales": [
+         {
+            "AR": "إيفانشنا جوريكا"
+         }
+      ]
    },
    {
       "name": "Šentvid pri Stični",
       "countryCode": "SI",
       "stateCode": "039",
       "latitude": "45.95004000",
-      "longitude": "14.84344000"
+      "longitude": "14.84344000",
+      "locales": [
+         {
+            "AR": "Šentvid pri Stični"
+         }
+      ]
    }
 ]

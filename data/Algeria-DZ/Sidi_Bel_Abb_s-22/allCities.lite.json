@@ -2,201 +2,401 @@
    {
       "name": "Aïn El Berd District",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "منطقة عين البرد"
+         }
+      ]
    },
    {
       "name": "Balidat Ameur",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "بلدات عامر"
+         }
+      ]
    },
    {
       "name": "Belarbi",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "بلعربي"
+         }
+      ]
    },
    {
       "name": "Ben Badis, Sid Bel Abbés",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "بن باديس، سيد بلعباس"
+         }
+      ]
    },
    {
       "name": "Djamaa",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "جامع"
+         }
+      ]
    },
    {
       "name": "El Bour",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "البور"
+         }
+      ]
    },
    {
       "name": "El Hadjira",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "الحجيرة"
+         }
+      ]
    },
    {
       "name": "Haoud El Hamra",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "حوض الحمرا"
+         }
+      ]
    },
    {
       "name": "Hassi Messaoud",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "حاسي مسعود"
+         }
+      ]
    },
    {
       "name": "Lamtar",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "لامتار"
+         }
+      ]
    },
    {
       "name": "Marhoum",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "مرحوم"
+         }
+      ]
    },
    {
       "name": "Megarine",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "ميغارين"
+         }
+      ]
    },
    {
       "name": "Merine",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "ميرين"
+         }
+      ]
    },
    {
       "name": "Mezaourou",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "ميزورو"
+         }
+      ]
    },
    {
       "name": "Moggar",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "موغار"
+         }
+      ]
    },
    {
       "name": "Moulay Slissen",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "مولاي سليسن"
+         }
+      ]
    },
    {
       "name": "N'Goussa",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "نجوسا"
+         }
+      ]
    },
    {
       "name": "Ouargla",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "ورقلة"
+         }
+      ]
    },
    {
       "name": "Rouissat",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "رويسات"
+         }
+      ]
    },
    {
       "name": "Sfissef",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "سفيسيف"
+         }
+      ]
    },
    {
       "name": "Sidi Ali Boussidi",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "سيدي علي بوسيدي"
+         }
+      ]
    },
    {
       "name": "Sidi Amrane",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "سيدي عمران"
+         }
+      ]
    },
    {
       "name": "Sidi Bel Abbès",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "سيدي بلعباس"
+         }
+      ]
    },
    {
       "name": "Sidi Brahim",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "سيدي ابراهيم"
+         }
+      ]
    },
    {
       "name": "Sidi Hamadouche",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "سيدي حمادوش"
+         }
+      ]
    },
    {
       "name": "Sidi Slimane",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "سيدي سليمان"
+         }
+      ]
    },
    {
       "name": "Sidi Yacoub",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "سيدي يعقوب"
+         }
+      ]
    },
    {
       "name": "Sidi Yahia",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "سيدي يحيى"
+         }
+      ]
    },
    {
       "name": "Tabia, Sid Bel Abbés",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "الطابية، سيد بلعباس"
+         }
+      ]
    },
    {
       "name": "Taibet",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "طيبة"
+         }
+      ]
    },
    {
       "name": "Tamellaht",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "تاملهت"
+         }
+      ]
    },
    {
       "name": "Tamerna Djedida",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "تمرنا الجديدة"
+         }
+      ]
    },
    {
       "name": "Tebesbest",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "تيبيسبيست"
+         }
+      ]
    },
    {
       "name": "Teghalimet",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "تيغاليميت"
+         }
+      ]
    },
    {
       "name": "Telagh",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "تيلاغ"
+         }
+      ]
    },
    {
       "name": "Tenezara",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "تينيزارا"
+         }
+      ]
    },
    {
       "name": "Tenira",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "تينيرا"
+         }
+      ]
    },
    {
       "name": "Tessala",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "تسالا"
+         }
+      ]
    },
    {
       "name": "Touggourt",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "تقرت"
+         }
+      ]
    },
    {
       "name": "Zerouala",
       "countryCode": "DZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "زروالة"
+         }
+      ]
    }
 ]

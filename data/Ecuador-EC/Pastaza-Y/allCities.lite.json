@@ -2,6 +2,11 @@
    {
       "name": "Puyo",
       "countryCode": "EC",
-      "stateCode": "Y"
+      "stateCode": "Y",
+      "locales": [
+         {
+            "AR": "بويو"
+         }
+      ]
    }
 ]

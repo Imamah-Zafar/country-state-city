@@ -2,86 +2,171 @@
    {
       "name": "North Caribbean Coast",
       "isoCode": "AN",
-      "countryCode": "NI"
+      "countryCode": "NI",
+      "locales": [
+         {
+            "AR": "ساحل شمال البحر الكاريبي"
+         }
+      ]
    },
    {
       "name": "South Caribbean Coast",
       "isoCode": "AS",
-      "countryCode": "NI"
+      "countryCode": "NI",
+      "locales": [
+         {
+            "AR": "ساحل جنوب البحر الكاريبي"
+         }
+      ]
    },
    {
       "name": "Boaco",
       "isoCode": "BO",
-      "countryCode": "NI"
+      "countryCode": "NI",
+      "locales": [
+         {
+            "AR": "بواكو"
+         }
+      ]
    },
    {
       "name": "Carazo",
       "isoCode": "CA",
-      "countryCode": "NI"
+      "countryCode": "NI",
+      "locales": [
+         {
+            "AR": "كارازو"
+         }
+      ]
    },
    {
       "name": "Chinandega",
       "isoCode": "CI",
-      "countryCode": "NI"
+      "countryCode": "NI",
+      "locales": [
+         {
+            "AR": "شينانديجا"
+         }
+      ]
    },
    {
       "name": "Chontales",
       "isoCode": "CO",
-      "countryCode": "NI"
+      "countryCode": "NI",
+      "locales": [
+         {
+            "AR": "شونتاليز"
+         }
+      ]
    },
    {
       "name": "Estelí",
       "isoCode": "ES",
-      "countryCode": "NI"
+      "countryCode": "NI",
+      "locales": [
+         {
+            "AR": "إستيلي"
+         }
+      ]
    },
    {
       "name": "Granada",
       "isoCode": "GR",
-      "countryCode": "NI"
+      "countryCode": "NI",
+      "locales": [
+         {
+            "AR": "غرناطة"
+         }
+      ]
    },
    {
       "name": "Jinotega",
       "isoCode": "JI",
-      "countryCode": "NI"
+      "countryCode": "NI",
+      "locales": [
+         {
+            "AR": "جينوتيغا"
+         }
+      ]
    },
    {
       "name": "León",
       "isoCode": "LE",
-      "countryCode": "NI"
+      "countryCode": "NI",
+      "locales": [
+         {
+            "AR": "ليون"
+         }
+      ]
    },
    {
       "name": "Madriz",
       "isoCode": "MD",
-      "countryCode": "NI"
+      "countryCode": "NI",
+      "locales": [
+         {
+            "AR": "مدريد"
+         }
+      ]
    },
    {
       "name": "Managua",
       "isoCode": "MN",
-      "countryCode": "NI"
+      "countryCode": "NI",
+      "locales": [
+         {
+            "AR": "ماناغوا"
+         }
+      ]
    },
    {
       "name": "Masaya",
       "isoCode": "MS",
-      "countryCode": "NI"
+      "countryCode": "NI",
+      "locales": [
+         {
+            "AR": "ماسايا"
+         }
+      ]
    },
    {
       "name": "Matagalpa",
       "isoCode": "MT",
-      "countryCode": "NI"
+      "countryCode": "NI",
+      "locales": [
+         {
+            "AR": "ماتاغالبا"
+         }
+      ]
    },
    {
       "name": "Nueva Segovia",
       "isoCode": "NS",
-      "countryCode": "NI"
+      "countryCode": "NI",
+      "locales": [
+         {
+            "AR": "نويفا سيغوفيا"
+         }
+      ]
    },
    {
       "name": "Rivas",
       "isoCode": "RI",
-      "countryCode": "NI"
+      "countryCode": "NI",
+      "locales": [
+         {
+            "AR": "ريفاس"
+         }
+      ]
    },
    {
       "name": "Río San Juan",
       "isoCode": "SJ",
-      "countryCode": "NI"
+      "countryCode": "NI",
+      "locales": [
+         {
+            "AR": "ريو سان خوان"
+         }
+      ]
    }
 ]

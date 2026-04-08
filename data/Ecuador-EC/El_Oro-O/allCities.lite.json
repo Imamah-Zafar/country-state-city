@@ -2,41 +2,81 @@
    {
       "name": "Huaquillas",
       "countryCode": "EC",
-      "stateCode": "O"
+      "stateCode": "O",
+      "locales": [
+         {
+            "AR": "هواكيلاس"
+         }
+      ]
    },
    {
       "name": "Machala",
       "countryCode": "EC",
-      "stateCode": "O"
+      "stateCode": "O",
+      "locales": [
+         {
+            "AR": "ماتشالا"
+         }
+      ]
    },
    {
       "name": "Pasaje",
       "countryCode": "EC",
-      "stateCode": "O"
+      "stateCode": "O",
+      "locales": [
+         {
+            "AR": "باساجي"
+         }
+      ]
    },
    {
       "name": "Piñas",
       "countryCode": "EC",
-      "stateCode": "O"
+      "stateCode": "O",
+      "locales": [
+         {
+            "AR": "بينياس"
+         }
+      ]
    },
    {
       "name": "Portovelo",
       "countryCode": "EC",
-      "stateCode": "O"
+      "stateCode": "O",
+      "locales": [
+         {
+            "AR": "بورتوفيلو"
+         }
+      ]
    },
    {
       "name": "Puerto Bolívar",
       "countryCode": "EC",
-      "stateCode": "O"
+      "stateCode": "O",
+      "locales": [
+         {
+            "AR": "بويرتو بوليفار"
+         }
+      ]
    },
    {
       "name": "Santa Rosa",
       "countryCode": "EC",
-      "stateCode": "O"
+      "stateCode": "O",
+      "locales": [
+         {
+            "AR": "سانتا روزا"
+         }
+      ]
    },
    {
       "name": "Zaruma",
       "countryCode": "EC",
-      "stateCode": "O"
+      "stateCode": "O",
+      "locales": [
+         {
+            "AR": "زاروما"
+         }
+      ]
    }
 ]

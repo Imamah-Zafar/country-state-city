@@ -2,36 +2,71 @@
    {
       "name": "Epupa Constituency",
       "countryCode": "NA",
-      "stateCode": "KU"
+      "stateCode": "KU",
+      "locales": [
+         {
+            "AR": "دائرة إيبوبا"
+         }
+      ]
    },
    {
       "name": "Khorixas",
       "countryCode": "NA",
-      "stateCode": "KU"
+      "stateCode": "KU",
+      "locales": [
+         {
+            "AR": "خوريكساس"
+         }
+      ]
    },
    {
       "name": "Khorixas Constituency",
       "countryCode": "NA",
-      "stateCode": "KU"
+      "stateCode": "KU",
+      "locales": [
+         {
+            "AR": "دائرة خوريكساس"
+         }
+      ]
    },
    {
       "name": "Opuwo",
       "countryCode": "NA",
-      "stateCode": "KU"
+      "stateCode": "KU",
+      "locales": [
+         {
+            "AR": "أوبوو"
+         }
+      ]
    },
    {
       "name": "Opuwo Constituency",
       "countryCode": "NA",
-      "stateCode": "KU"
+      "stateCode": "KU",
+      "locales": [
+         {
+            "AR": "دائرة أوبوو"
+         }
+      ]
    },
    {
       "name": "Outjo",
       "countryCode": "NA",
-      "stateCode": "KU"
+      "stateCode": "KU",
+      "locales": [
+         {
+            "AR": "أوتجو"
+         }
+      ]
    },
    {
       "name": "Sesfontein Constituency",
       "countryCode": "NA",
-      "stateCode": "KU"
+      "stateCode": "KU",
+      "locales": [
+         {
+            "AR": "دائرة سيسفونتين"
+         }
+      ]
    }
 ]

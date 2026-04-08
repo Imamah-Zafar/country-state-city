@@ -2,101 +2,201 @@
    {
       "name": "Zagreb County",
       "isoCode": "01",
-      "countryCode": "HR"
+      "countryCode": "HR",
+      "locales": [
+         {
+            "AR": "مقاطعة زغرب"
+         }
+      ]
    },
    {
       "name": "Krapina-Zagorje County",
       "isoCode": "02",
-      "countryCode": "HR"
+      "countryCode": "HR",
+      "locales": [
+         {
+            "AR": "مقاطعة كرابينا-زاجوري"
+         }
+      ]
    },
    {
       "name": "Sisak-Moslavina County",
       "isoCode": "03",
-      "countryCode": "HR"
+      "countryCode": "HR",
+      "locales": [
+         {
+            "AR": "مقاطعة سيساك موسلافينا"
+         }
+      ]
    },
    {
       "name": "Karlovac County",
       "isoCode": "05",
-      "countryCode": "HR"
+      "countryCode": "HR",
+      "locales": [
+         {
+            "AR": "مقاطعة كارلوفاتش"
+         }
+      ]
    },
    {
       "name": "Koprivnica-Križevci County",
       "isoCode": "06",
-      "countryCode": "HR"
+      "countryCode": "HR",
+      "locales": [
+         {
+            "AR": "مقاطعة كوبريفنيتسا-كريزيفسي"
+         }
+      ]
    },
    {
       "name": "Bjelovar-Bilogora County",
       "isoCode": "07",
-      "countryCode": "HR"
+      "countryCode": "HR",
+      "locales": [
+         {
+            "AR": "مقاطعة بيلوفار بيلوغورا"
+         }
+      ]
    },
    {
       "name": "Primorje-Gorski Kotar County",
       "isoCode": "08",
-      "countryCode": "HR"
+      "countryCode": "HR",
+      "locales": [
+         {
+            "AR": "(مقاطعة بريموري-جورسكي كوتار)."
+         }
+      ]
    },
    {
       "name": "Lika-Senj County",
       "isoCode": "09",
-      "countryCode": "HR"
+      "countryCode": "HR",
+      "locales": [
+         {
+            "AR": "مقاطعة ليكا سينج"
+         }
+      ]
    },
    {
       "name": "Virovitica-Podravina County",
       "isoCode": "10",
-      "countryCode": "HR"
+      "countryCode": "HR",
+      "locales": [
+         {
+            "AR": "مقاطعة فيروفيتيكا-بودرافينا"
+         }
+      ]
    },
    {
       "name": "Požega-Slavonia County",
       "isoCode": "11",
-      "countryCode": "HR"
+      "countryCode": "HR",
+      "locales": [
+         {
+            "AR": "مقاطعة بوزيغا-سلافونيا"
+         }
+      ]
    },
    {
       "name": "Brod-Posavina County",
       "isoCode": "12",
-      "countryCode": "HR"
+      "countryCode": "HR",
+      "locales": [
+         {
+            "AR": "مقاطعة برود بوسافينا"
+         }
+      ]
    },
    {
       "name": "Zadar County",
       "isoCode": "13",
-      "countryCode": "HR"
+      "countryCode": "HR",
+      "locales": [
+         {
+            "AR": "مقاطعة زادار"
+         }
+      ]
    },
    {
       "name": "Osijek-Baranja County",
       "isoCode": "14",
-      "countryCode": "HR"
+      "countryCode": "HR",
+      "locales": [
+         {
+            "AR": "مقاطعة أوسيجيك بارانيا"
+         }
+      ]
    },
    {
       "name": "Šibenik-Knin County",
       "isoCode": "15",
-      "countryCode": "HR"
+      "countryCode": "HR",
+      "locales": [
+         {
+            "AR": "مقاطعة شيبينيك-كنين"
+         }
+      ]
    },
    {
       "name": "Vukovar-Syrmia County",
       "isoCode": "16",
-      "countryCode": "HR"
+      "countryCode": "HR",
+      "locales": [
+         {
+            "AR": "مقاطعة فوكوفار-سيرميا"
+         }
+      ]
    },
    {
       "name": "Split-Dalmatia County",
       "isoCode": "17",
-      "countryCode": "HR"
+      "countryCode": "HR",
+      "locales": [
+         {
+            "AR": "مقاطعة سبليت دالماسيا"
+         }
+      ]
    },
    {
       "name": "Istria County",
       "isoCode": "18",
-      "countryCode": "HR"
+      "countryCode": "HR",
+      "locales": [
+         {
+            "AR": "مقاطعة استريا"
+         }
+      ]
    },
    {
       "name": "Dubrovnik-Neretva County",
       "isoCode": "19",
-      "countryCode": "HR"
+      "countryCode": "HR",
+      "locales": [
+         {
+            "AR": "مقاطعة دوبروفنيك-نيريتفا"
+         }
+      ]
    },
    {
       "name": "Međimurje County",
       "isoCode": "20",
-      "countryCode": "HR"
+      "countryCode": "HR",
+      "locales": [
+         {
+            "AR": "مقاطعة ميديمورجي"
+         }
+      ]
    },
    {
       "name": "Zagreb",
       "isoCode": "21",
-      "countryCode": "HR"
+      "countryCode": "HR",
+      "locales": [
+         {
+            "AR": "زغرب"
+         }
+      ]
    }
 ]

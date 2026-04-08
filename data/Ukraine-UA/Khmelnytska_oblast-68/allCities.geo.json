@@ -4,202 +4,347 @@
       "countryCode": "UA",
       "stateCode": "68",
       "latitude": "49.80974000",
-      "longitude": "26.87714000"
+      "longitude": "26.87714000",
+      "locales": [
+         {
+            "AR": "أنطوني"
+         }
+      ]
    },
    {
       "name": "Bazaliya",
       "countryCode": "UA",
       "stateCode": "68",
       "latitude": "49.71267000",
-      "longitude": "26.47331000"
+      "longitude": "26.47331000",
+      "locales": [
+         {
+            "AR": "بزاليا"
+         }
+      ]
    },
    {
       "name": "Derazhnya",
       "countryCode": "UA",
       "stateCode": "68",
       "latitude": "49.26920000",
-      "longitude": "27.43382000"
+      "longitude": "27.43382000",
+      "locales": [
+         {
+            "AR": "ديرازنيا"
+         }
+      ]
    },
    {
       "name": "Derazhnyans’kyy Rayon",
       "countryCode": "UA",
       "stateCode": "68",
       "latitude": "49.22676000",
-      "longitude": "27.46603000"
+      "longitude": "27.46603000",
+      "locales": [
+         {
+            "AR": "ديرازنيانسكي رايون"
+         }
+      ]
    },
    {
       "name": "Dunaivtsi",
       "countryCode": "UA",
       "stateCode": "68",
       "latitude": "48.88909000",
-      "longitude": "26.85636000"
+      "longitude": "26.85636000",
+      "locales": [
+         {
+            "AR": "دونايفتسي"
+         }
+      ]
    },
    {
       "name": "Horodok",
       "countryCode": "UA",
       "stateCode": "68",
       "latitude": "49.16374000",
-      "longitude": "26.58394000"
+      "longitude": "26.58394000",
+      "locales": [
+         {
+            "AR": "هورودوك"
+         }
+      ]
    },
    {
       "name": "Izyaslav",
       "countryCode": "UA",
       "stateCode": "68",
       "latitude": "50.11947000",
-      "longitude": "26.82125000"
+      "longitude": "26.82125000",
+      "locales": [
+         {
+            "AR": "إيزياسلاف"
+         }
+      ]
    },
    {
       "name": "Kamianets-Podilskyi",
       "countryCode": "UA",
       "stateCode": "68",
       "latitude": "48.68450000",
-      "longitude": "26.58559000"
+      "longitude": "26.58559000",
+      "locales": [
+         {
+            "AR": "كاميانيتس بوديلسكي"
+         }
+      ]
    },
    {
       "name": "Khmelnytskyi",
       "countryCode": "UA",
       "stateCode": "68",
       "latitude": "49.42161000",
-      "longitude": "26.99653000"
+      "longitude": "26.99653000",
+      "locales": [
+         {
+            "AR": "خميلنيتسكي"
+         }
+      ]
    },
    {
       "name": "Khmel’nyts’kyy Rayon",
       "countryCode": "UA",
       "stateCode": "68",
       "latitude": "49.44511000",
-      "longitude": "26.93268000"
+      "longitude": "26.93268000",
+      "locales": [
+         {
+            "AR": "خميلنيتسكي رايون"
+         }
+      ]
    },
    {
       "name": "Krasyliv",
       "countryCode": "UA",
       "stateCode": "68",
       "latitude": "49.65186000",
-      "longitude": "26.97253000"
+      "longitude": "26.97253000",
+      "locales": [
+         {
+            "AR": "كراسيليف"
+         }
+      ]
    },
    {
       "name": "Letychiv",
       "countryCode": "UA",
       "stateCode": "68",
       "latitude": "49.38263000",
-      "longitude": "27.63051000"
+      "longitude": "27.63051000",
+      "locales": [
+         {
+            "AR": "ليتشيف"
+         }
+      ]
    },
    {
       "name": "Makiv",
       "countryCode": "UA",
       "stateCode": "68",
       "latitude": "48.79487000",
-      "longitude": "26.69188000"
+      "longitude": "26.69188000",
+      "locales": [
+         {
+            "AR": "ماكيف"
+         }
+      ]
    },
    {
       "name": "Medzhybizh",
       "countryCode": "UA",
       "stateCode": "68",
       "latitude": "49.43748000",
-      "longitude": "27.40487000"
+      "longitude": "27.40487000",
+      "locales": [
+         {
+            "AR": "Medzhybizh"
+         }
+      ]
    },
    {
       "name": "Narkevychi",
       "countryCode": "UA",
       "stateCode": "68",
       "latitude": "49.51717000",
-      "longitude": "26.64178000"
+      "longitude": "26.64178000",
+      "locales": [
+         {
+            "AR": "ناركيفيتشي"
+         }
+      ]
    },
    {
       "name": "Netishyn",
       "countryCode": "UA",
       "stateCode": "68",
       "latitude": "50.34004000",
-      "longitude": "26.64171000"
+      "longitude": "26.64171000",
+      "locales": [
+         {
+            "AR": "نيتيشين"
+         }
+      ]
    },
    {
       "name": "Nova Ushytsya",
       "countryCode": "UA",
       "stateCode": "68",
       "latitude": "48.83716000",
-      "longitude": "27.27434000"
+      "longitude": "27.27434000",
+      "locales": [
+         {
+            "AR": "نوفا أوشيتسيا"
+         }
+      ]
    },
    {
       "name": "Novoselytsya",
       "countryCode": "UA",
       "stateCode": "68",
       "latitude": "50.07030000",
-      "longitude": "27.51955000"
+      "longitude": "27.51955000",
+      "locales": [
+         {
+            "AR": "نوفوسيليتسيا"
+         }
+      ]
    },
    {
       "name": "Polonne",
       "countryCode": "UA",
       "stateCode": "68",
       "latitude": "50.12424000",
-      "longitude": "27.51087000"
+      "longitude": "27.51087000",
+      "locales": [
+         {
+            "AR": "بولون"
+         }
+      ]
    },
    {
       "name": "Poninka",
       "countryCode": "UA",
       "stateCode": "68",
       "latitude": "50.18492000",
-      "longitude": "27.53629000"
+      "longitude": "27.53629000",
+      "locales": [
+         {
+            "AR": "بونينكا"
+         }
+      ]
    },
    {
       "name": "Shepetivka",
       "countryCode": "UA",
       "stateCode": "68",
       "latitude": "50.18545000",
-      "longitude": "27.06365000"
+      "longitude": "27.06365000",
+      "locales": [
+         {
+            "AR": "شيبيتيفكا"
+         }
+      ]
    },
    {
       "name": "Slavuta",
       "countryCode": "UA",
       "stateCode": "68",
       "latitude": "50.30155000",
-      "longitude": "26.86506000"
+      "longitude": "26.86506000",
+      "locales": [
+         {
+            "AR": "سلافوتا"
+         }
+      ]
    },
    {
       "name": "Smotrych",
       "countryCode": "UA",
       "stateCode": "68",
       "latitude": "48.66149000",
-      "longitude": "26.56031000"
+      "longitude": "26.56031000",
+      "locales": [
+         {
+            "AR": "سموتريش"
+         }
+      ]
    },
    {
       "name": "Smyga",
       "countryCode": "UA",
       "stateCode": "68",
       "latitude": "50.23910000",
-      "longitude": "25.76575000"
+      "longitude": "25.76575000",
+      "locales": [
+         {
+            "AR": "سميجا"
+         }
+      ]
    },
    {
       "name": "Stara Syniava",
       "countryCode": "UA",
       "stateCode": "68",
       "latitude": "49.60318000",
-      "longitude": "27.61909000"
+      "longitude": "27.61909000",
+      "locales": [
+         {
+            "AR": "ستارا سينيافا"
+         }
+      ]
    },
    {
       "name": "Starokostiantyniv",
       "countryCode": "UA",
       "stateCode": "68",
       "latitude": "49.75764000",
-      "longitude": "27.20342000"
+      "longitude": "27.20342000",
+      "locales": [
+         {
+            "AR": "ستاروكوستيانتينيف"
+         }
+      ]
    },
    {
       "name": "Yarmolyntsi",
       "countryCode": "UA",
       "stateCode": "68",
       "latitude": "49.19236000",
-      "longitude": "26.83725000"
+      "longitude": "26.83725000",
+      "locales": [
+         {
+            "AR": "يارمولينتسي"
+         }
+      ]
    },
    {
       "name": "Zakupne",
       "countryCode": "UA",
       "stateCode": "68",
       "latitude": "49.11944000",
-      "longitude": "26.33756000"
+      "longitude": "26.33756000",
+      "locales": [
+         {
+            "AR": "زاكوبني"
+         }
+      ]
    },
    {
       "name": "Zhvanets",
       "countryCode": "UA",
       "stateCode": "68",
       "latitude": "48.54968000",
-      "longitude": "26.48744000"
+      "longitude": "26.48744000",
+      "locales": [
+         {
+            "AR": "زفانيتس"
+         }
+      ]
    }
 ]

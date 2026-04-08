@@ -4,48 +4,83 @@
       "countryCode": "DZ",
       "stateCode": "16",
       "latitude": "36.73225000",
-      "longitude": "3.08746000"
+      "longitude": "3.08746000",
+      "locales": [
+         {
+            "AR": "الجزائر العاصمة"
+         }
+      ]
    },
    {
       "name": "Aïn Taya",
       "countryCode": "DZ",
       "stateCode": "16",
       "latitude": "36.79333000",
-      "longitude": "3.28694000"
+      "longitude": "3.28694000",
+      "locales": [
+         {
+            "AR": "عين طاية"
+         }
+      ]
    },
    {
       "name": "Bab Ezzouar",
       "countryCode": "DZ",
       "stateCode": "16",
       "latitude": "36.72615000",
-      "longitude": "3.18291000"
+      "longitude": "3.18291000",
+      "locales": [
+         {
+            "AR": "باب الزوار"
+         }
+      ]
    },
    {
       "name": "Birkhadem",
       "countryCode": "DZ",
       "stateCode": "16",
       "latitude": "36.71499000",
-      "longitude": "3.05002000"
+      "longitude": "3.05002000",
+      "locales": [
+         {
+            "AR": "بيرخادم"
+         }
+      ]
    },
    {
       "name": "Bordj el Kiffan",
       "countryCode": "DZ",
       "stateCode": "16",
       "latitude": "36.74871000",
-      "longitude": "3.19249000"
+      "longitude": "3.19249000",
+      "locales": [
+         {
+            "AR": "برج الكيفان"
+         }
+      ]
    },
    {
       "name": "Dar el Beïda",
       "countryCode": "DZ",
       "stateCode": "16",
       "latitude": "36.71333000",
-      "longitude": "3.21250000"
+      "longitude": "3.21250000",
+      "locales": [
+         {
+            "AR": "الدار البيضاء"
+         }
+      ]
    },
    {
       "name": "Rouiba",
       "countryCode": "DZ",
       "stateCode": "16",
       "latitude": "36.73829000",
-      "longitude": "3.28079000"
+      "longitude": "3.28079000",
+      "locales": [
+         {
+            "AR": "الرويبة"
+         }
+      ]
    }
 ]

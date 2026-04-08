@@ -2,11 +2,21 @@
    {
       "name": "Nay Pyi Taw",
       "countryCode": "MM",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "ناي بي تاو"
+         }
+      ]
    },
    {
       "name": "Pyinmana",
       "countryCode": "MM",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "بينمانا"
+         }
+      ]
    }
 ]

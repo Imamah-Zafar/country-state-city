@@ -2,36 +2,71 @@
    {
       "name": "Ilembula",
       "countryCode": "TZ",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "إلمبولا"
+         }
+      ]
    },
    {
       "name": "Makumbako",
       "countryCode": "TZ",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "ماكومباكو"
+         }
+      ]
    },
    {
       "name": "Manda",
       "countryCode": "TZ",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "ماندا"
+         }
+      ]
    },
    {
       "name": "Matamba",
       "countryCode": "TZ",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "ماتامبا"
+         }
+      ]
    },
    {
       "name": "Mlangali",
       "countryCode": "TZ",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "ملانجالي"
+         }
+      ]
    },
    {
       "name": "Mtwango",
       "countryCode": "TZ",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "متوانجو"
+         }
+      ]
    },
    {
       "name": "Njombe",
       "countryCode": "TZ",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "نومبي"
+         }
+      ]
    }
 ]

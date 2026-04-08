@@ -2,11 +2,21 @@
    {
       "name": "Verd",
       "countryCode": "SI",
-      "stateCode": "140"
+      "stateCode": "140",
+      "locales": [
+         {
+            "AR": "أخضر"
+         }
+      ]
    },
    {
       "name": "Vrhnika",
       "countryCode": "SI",
-      "stateCode": "140"
+      "stateCode": "140",
+      "locales": [
+         {
+            "AR": "فرنيكا"
+         }
+      ]
    }
 ]

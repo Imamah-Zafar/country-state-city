@@ -2,261 +2,521 @@
    {
       "name": "Agalteca",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "أجالتيكا"
+         }
+      ]
    },
    {
       "name": "Alubarén",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "الوبارين"
+         }
+      ]
    },
    {
       "name": "Cedros",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "سيدروس"
+         }
+      ]
    },
    {
       "name": "Cerro Grande",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "سيرو غراندي"
+         }
+      ]
    },
    {
       "name": "Cofradía",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "كوفراديا"
+         }
+      ]
    },
    {
       "name": "Curarén",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "كورارين"
+         }
+      ]
    },
    {
       "name": "Distrito Central",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "المنطقة الوسطى"
+         }
+      ]
    },
    {
       "name": "El Chimbo",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "الشيمبو"
+         }
+      ]
    },
    {
       "name": "El Escanito",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "إل إسكانيتو"
+         }
+      ]
    },
    {
       "name": "El Escaño de Tepale",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "El Escano de Tepale"
+         }
+      ]
    },
    {
       "name": "El Guante",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "الجوانتي"
+         }
+      ]
    },
    {
       "name": "El Guantillo",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "إل جوانتيلو"
+         }
+      ]
    },
    {
       "name": "El Guapinol",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "الجوابينول"
+         }
+      ]
    },
    {
       "name": "El Lolo",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "اللولو"
+         }
+      ]
    },
    {
       "name": "El Pedernal",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "إل بيدرنال"
+         }
+      ]
    },
    {
       "name": "El Porvenir",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "بورفينير"
+         }
+      ]
    },
    {
       "name": "El Suyatal",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "السياتال"
+         }
+      ]
    },
    {
       "name": "El Tablón",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "التابلون"
+         }
+      ]
    },
    {
       "name": "El Terrero",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "إل تيريرو"
+         }
+      ]
    },
    {
       "name": "Guaimaca",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "غويماكا"
+         }
+      ]
    },
    {
       "name": "La Ermita",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "لا إرميتا"
+         }
+      ]
    },
    {
       "name": "La Libertad",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "لا ليبرتاد"
+         }
+      ]
    },
    {
       "name": "La Venta",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "لا فينتا"
+         }
+      ]
    },
    {
       "name": "Lepaterique",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "لاباتريك"
+         }
+      ]
    },
    {
       "name": "Maraita",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "ماريتا"
+         }
+      ]
    },
    {
       "name": "Marale",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "مارال"
+         }
+      ]
    },
    {
       "name": "Mata de Plátano",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "ماتا دي بلاتانو"
+         }
+      ]
    },
    {
       "name": "Mateo",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "ماتيو"
+         }
+      ]
    },
    {
       "name": "Nueva Armenia",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "أرمينيا الجديدة"
+         }
+      ]
    },
    {
       "name": "Ojojona",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "اوجوجونا"
+         }
+      ]
    },
    {
       "name": "Orica",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "أوريكا"
+         }
+      ]
    },
    {
       "name": "Quebradas",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "كيبراداس"
+         }
+      ]
    },
    {
       "name": "Reitoca",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "ريتوكا"
+         }
+      ]
    },
    {
       "name": "Río Abajo",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "ريو أباجو"
+         }
+      ]
    },
    {
       "name": "Sabanagrande",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "ساباناغراندي"
+         }
+      ]
    },
    {
       "name": "San Antonio de Oriente",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "سان أنطونيو دي أورينتي"
+         }
+      ]
    },
    {
       "name": "San Buenaventura",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "سان بوينافينتورا"
+         }
+      ]
    },
    {
       "name": "San Ignacio",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "سان إجناسيو"
+         }
+      ]
    },
    {
       "name": "San Juan de Flores",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "سان خوان دي فلوريس"
+         }
+      ]
    },
    {
       "name": "San Miguelito",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "سان ميغيليتو"
+         }
+      ]
    },
    {
       "name": "Santa Ana",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "سانتا آنا"
+         }
+      ]
    },
    {
       "name": "Santa Lucía",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "سانتا لوسيا"
+         }
+      ]
    },
    {
       "name": "Talanga",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "تالانجا"
+         }
+      ]
    },
    {
       "name": "Tatumbla",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "تاتومبلا"
+         }
+      ]
    },
    {
       "name": "Tegucigalpa",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "تيغوسيغالبا"
+         }
+      ]
    },
    {
       "name": "Támara",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "تمارا"
+         }
+      ]
    },
    {
       "name": "Valle de Ángeles",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "فالي دي أنجيليس"
+         }
+      ]
    },
    {
       "name": "Vallecillo",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "فالسيلو"
+         }
+      ]
    },
    {
       "name": "Villa Nueva",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "فيلا نويفا"
+         }
+      ]
    },
    {
       "name": "Villa de San Francisco",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "فيلا دي سان فرانسيسكو"
+         }
+      ]
    },
    {
       "name": "Yaguacire",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "ياغواسير"
+         }
+      ]
    },
    {
       "name": "Zambrano",
       "countryCode": "HN",
-      "stateCode": "FM"
+      "stateCode": "FM",
+      "locales": [
+         {
+            "AR": "زامبرانو"
+         }
+      ]
    }
 ]

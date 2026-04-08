@@ -4,13 +4,23 @@
       "countryCode": "VN",
       "stateCode": "73",
       "latitude": "9.93056000",
-      "longitude": "105.64194000"
+      "longitude": "105.64194000",
+      "locales": [
+         {
+            "AR": "هوين تشاو ثانه أ"
+         }
+      ]
    },
    {
       "name": "Vị Thanh",
       "countryCode": "VN",
       "stateCode": "73",
       "latitude": "9.78449000",
-      "longitude": "105.47012000"
+      "longitude": "105.47012000",
+      "locales": [
+         {
+            "AR": "في ثانه"
+         }
+      ]
    }
 ]

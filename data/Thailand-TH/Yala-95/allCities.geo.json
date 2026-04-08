@@ -4,69 +4,119 @@
       "countryCode": "TH",
       "stateCode": "95",
       "latitude": "6.25643000",
-      "longitude": "101.27852000"
+      "longitude": "101.27852000",
+      "locales": [
+         {
+            "AR": "أمفو بانانج ساتا"
+         }
+      ]
    },
    {
       "name": "Amphoe Betong",
       "countryCode": "TH",
       "stateCode": "95",
       "latitude": "5.86362000",
-      "longitude": "101.22737000"
+      "longitude": "101.22737000",
+      "locales": [
+         {
+            "AR": "أمفو بيتونج"
+         }
+      ]
    },
    {
       "name": "Amphoe Kabang",
       "countryCode": "TH",
       "stateCode": "95",
       "latitude": "6.37923000",
-      "longitude": "100.98348000"
+      "longitude": "100.98348000",
+      "locales": [
+         {
+            "AR": "أمفو كابانج"
+         }
+      ]
    },
    {
       "name": "Amphoe Krong Pinang",
       "countryCode": "TH",
       "stateCode": "95",
       "latitude": "6.39932000",
-      "longitude": "101.25710000"
+      "longitude": "101.25710000",
+      "locales": [
+         {
+            "AR": "أمفو كرونج بينانج"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Yala",
       "countryCode": "TH",
       "stateCode": "95",
       "latitude": "6.54378000",
-      "longitude": "101.25105000"
+      "longitude": "101.25105000",
+      "locales": [
+         {
+            "AR": "أمفو موينج يالا"
+         }
+      ]
    },
    {
       "name": "Amphoe Raman",
       "countryCode": "TH",
       "stateCode": "95",
       "latitude": "6.48985000",
-      "longitude": "101.43442000"
+      "longitude": "101.43442000",
+      "locales": [
+         {
+            "AR": "أمفو رامان"
+         }
+      ]
    },
    {
       "name": "Amphoe Than To",
       "countryCode": "TH",
       "stateCode": "95",
       "latitude": "6.08042000",
-      "longitude": "101.25941000"
+      "longitude": "101.25941000",
+      "locales": [
+         {
+            "AR": "أمفو من ل"
+         }
+      ]
    },
    {
       "name": "Amphoe Yaha",
       "countryCode": "TH",
       "stateCode": "95",
       "latitude": "6.40529000",
-      "longitude": "101.12679000"
+      "longitude": "101.12679000",
+      "locales": [
+         {
+            "AR": "امفو ياها"
+         }
+      ]
    },
    {
       "name": "Betong",
       "countryCode": "TH",
       "stateCode": "95",
       "latitude": "5.77434000",
-      "longitude": "101.07231000"
+      "longitude": "101.07231000",
+      "locales": [
+         {
+            "AR": "بيتونج"
+         }
+      ]
    },
    {
       "name": "Yala",
       "countryCode": "TH",
       "stateCode": "95",
       "latitude": "6.53995000",
-      "longitude": "101.28128000"
+      "longitude": "101.28128000",
+      "locales": [
+         {
+            "AR": "يالا"
+         }
+      ]
    }
 ]

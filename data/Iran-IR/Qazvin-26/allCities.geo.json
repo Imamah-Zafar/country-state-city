@@ -4,55 +4,95 @@
       "countryCode": "IR",
       "stateCode": "26",
       "latitude": "36.18861000",
-      "longitude": "50.07829000"
+      "longitude": "50.07829000",
+      "locales": [
+         {
+            "AR": "البرز"
+         }
+      ]
    },
    {
       "name": "Alvand",
       "countryCode": "IR",
       "stateCode": "26",
       "latitude": "36.18930000",
-      "longitude": "50.06430000"
+      "longitude": "50.06430000",
+      "locales": [
+         {
+            "AR": "ألفاند"
+         }
+      ]
    },
    {
       "name": "Avaj",
       "countryCode": "IR",
       "stateCode": "26",
       "latitude": "35.57685000",
-      "longitude": "49.22241000"
+      "longitude": "49.22241000",
+      "locales": [
+         {
+            "AR": "أفاج"
+         }
+      ]
    },
    {
       "name": "Qazvin",
       "countryCode": "IR",
       "stateCode": "26",
       "latitude": "36.26877000",
-      "longitude": "50.00410000"
+      "longitude": "50.00410000",
+      "locales": [
+         {
+            "AR": "قزوين"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Bū’īn Zahrā",
       "countryCode": "IR",
       "stateCode": "26",
       "latitude": "35.61667000",
-      "longitude": "49.70000000"
+      "longitude": "49.70000000",
+      "locales": [
+         {
+            "AR": "شهرستان بوعين الزهراء"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Qazvīn",
       "countryCode": "IR",
       "stateCode": "26",
       "latitude": "36.43333000",
-      "longitude": "49.81667000"
+      "longitude": "49.81667000",
+      "locales": [
+         {
+            "AR": "شهرستان قزوين"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Tākestān",
       "countryCode": "IR",
       "stateCode": "26",
       "latitude": "36.00000000",
-      "longitude": "49.55000000"
+      "longitude": "49.55000000",
+      "locales": [
+         {
+            "AR": "شهرستان تاكستان"
+         }
+      ]
    },
    {
       "name": "Tākestān",
       "countryCode": "IR",
       "stateCode": "26",
       "latitude": "36.07057000",
-      "longitude": "49.69571000"
+      "longitude": "49.69571000",
+      "locales": [
+         {
+            "AR": "تاكستان"
+         }
+      ]
    }
 ]

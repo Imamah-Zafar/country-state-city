@@ -2,421 +2,841 @@
    {
       "name": "Republic of Adygea",
       "isoCode": "AD",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "جمهورية أديغيا"
+         }
+      ]
    },
    {
       "name": "Altai Republic",
       "isoCode": "AL",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "جمهورية التاي"
+         }
+      ]
    },
    {
       "name": "Altai Krai",
       "isoCode": "ALT",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "ألتاي كراي"
+         }
+      ]
    },
    {
       "name": "Amur Oblast",
       "isoCode": "AMU",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "أمور أوبلاست"
+         }
+      ]
    },
    {
       "name": "Arkhangelsk",
       "isoCode": "ARK",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "أرخانجيلسك"
+         }
+      ]
    },
    {
       "name": "Astrakhan Oblast",
       "isoCode": "AST",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "أستراخان أوبلاست"
+         }
+      ]
    },
    {
       "name": "Republic of Bashkortostan",
       "isoCode": "BA",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "جمهورية باشكورتوستان"
+         }
+      ]
    },
    {
       "name": "Belgorod Oblast",
       "isoCode": "BEL",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "منطقة بيلغورود"
+         }
+      ]
    },
    {
       "name": "Bryansk Oblast",
       "isoCode": "BRY",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "بريانسك أوبلاست"
+         }
+      ]
    },
    {
       "name": "Republic of Buryatia",
       "isoCode": "BU",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "جمهورية بورياتيا"
+         }
+      ]
    },
    {
       "name": "Chechen Republic",
       "isoCode": "CE",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "جمهورية الشيشان"
+         }
+      ]
    },
    {
       "name": "Chelyabinsk Oblast",
       "isoCode": "CHE",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "منطقة تشيليابينسك"
+         }
+      ]
    },
    {
       "name": "Chukotka Autonomous Okrug",
       "isoCode": "CHU",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "تشوكوتكا أوكروج ذاتية الحكم"
+         }
+      ]
    },
    {
       "name": "Chuvash Republic",
       "isoCode": "CU",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "جمهورية تشوفاش"
+         }
+      ]
    },
    {
       "name": "Republic of Dagestan",
       "isoCode": "DA",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "جمهورية داغستان"
+         }
+      ]
    },
    {
       "name": "Republic of Ingushetia",
       "isoCode": "IN",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "جمهورية إنغوشيا"
+         }
+      ]
    },
    {
       "name": "Irkutsk",
       "isoCode": "IRK",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "إيركوتسك"
+         }
+      ]
    },
    {
       "name": "Ivanovo Oblast",
       "isoCode": "IVA",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "منطقة إيفانوفو"
+         }
+      ]
    },
    {
       "name": "Kamchatka Krai",
       "isoCode": "KAM",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "كامتشاتكا كراي"
+         }
+      ]
    },
    {
       "name": "Kabardino-Balkar Republic",
       "isoCode": "KB",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "جمهورية قبردينو بلقاريا"
+         }
+      ]
    },
    {
       "name": "Karachay-Cherkess Republic",
       "isoCode": "KC",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "جمهورية قراتشاي- شركيسيا"
+         }
+      ]
    },
    {
       "name": "Krasnodar Krai",
       "isoCode": "KDA",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "كراسنودار كراي"
+         }
+      ]
    },
    {
       "name": "Kemerovo Oblast",
       "isoCode": "KEM",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "منطقة كيميروفو"
+         }
+      ]
    },
    {
       "name": "Kaliningrad",
       "isoCode": "KGD",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "كالينينغراد"
+         }
+      ]
    },
    {
       "name": "Kurgan Oblast",
       "isoCode": "KGN",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "منطقة كورغان"
+         }
+      ]
    },
    {
       "name": "Khabarovsk Krai",
       "isoCode": "KHA",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "خاباروفسك كراي"
+         }
+      ]
    },
    {
       "name": "Khanty-Mansi Autonomous Okrug",
       "isoCode": "KHM",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "خانتي مانسي أوكروج ذاتية الحكم"
+         }
+      ]
    },
    {
       "name": "Kirov Oblast",
       "isoCode": "KIR",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "منطقة كيروف"
+         }
+      ]
    },
    {
       "name": "Republic of Khakassia",
       "isoCode": "KK",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "جمهورية خاكاسيا"
+         }
+      ]
    },
    {
       "name": "Republic of Kalmykia",
       "isoCode": "KL",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "جمهورية كالميكيا"
+         }
+      ]
    },
    {
       "name": "Kaluga Oblast",
       "isoCode": "KLU",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "كالوغا أوبلاست"
+         }
+      ]
    },
    {
       "name": "Komi Republic",
       "isoCode": "KO",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "جمهورية كومي"
+         }
+      ]
    },
    {
       "name": "Kostroma Oblast",
       "isoCode": "KOS",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "منطقة كوستروما"
+         }
+      ]
    },
    {
       "name": "Republic of Karelia",
       "isoCode": "KR",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "جمهورية كاريليا"
+         }
+      ]
    },
    {
       "name": "Kursk Oblast",
       "isoCode": "KRS",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "منطقة كورسك"
+         }
+      ]
    },
    {
       "name": "Krasnoyarsk Krai",
       "isoCode": "KYA",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "كراسنويارسك كراي"
+         }
+      ]
    },
    {
       "name": "Leningrad Oblast",
       "isoCode": "LEN",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "لينينغراد أوبلاست"
+         }
+      ]
    },
    {
       "name": "Lipetsk Oblast",
       "isoCode": "LIP",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "ليبيتسك أوبلاست"
+         }
+      ]
    },
    {
       "name": "Magadan Oblast",
       "isoCode": "MAG",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "ماجادان أوبلاست"
+         }
+      ]
    },
    {
       "name": "Mari El Republic",
       "isoCode": "ME",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "جمهورية ماري ال"
+         }
+      ]
    },
    {
       "name": "Republic of Mordovia",
       "isoCode": "MO",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "جمهورية موردوفيا"
+         }
+      ]
    },
    {
       "name": "Moscow Oblast",
       "isoCode": "MOS",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "موسكو أوبلاست"
+         }
+      ]
    },
    {
       "name": "Moscow",
       "isoCode": "MOW",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "موسكو"
+         }
+      ]
    },
    {
       "name": "Murmansk Oblast",
       "isoCode": "MUR",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "منطقة مورمانسك"
+         }
+      ]
    },
    {
       "name": "Nenets Autonomous Okrug",
       "isoCode": "NEN",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "نينيتس أوكروج ذاتية الحكم"
+         }
+      ]
    },
    {
       "name": "Novgorod Oblast",
       "isoCode": "NGR",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "منطقة نوفغورود"
+         }
+      ]
    },
    {
       "name": "Nizhny Novgorod Oblast",
       "isoCode": "NIZ",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "منطقة نيجني نوفغورود"
+         }
+      ]
    },
    {
       "name": "Novosibirsk",
       "isoCode": "NVS",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "نوفوسيبيرسك"
+         }
+      ]
    },
    {
       "name": "Omsk Oblast",
       "isoCode": "OMS",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "أومسك أوبلاست"
+         }
+      ]
    },
    {
       "name": "Orenburg Oblast",
       "isoCode": "ORE",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "أورينبورغ أوبلاست"
+         }
+      ]
    },
    {
       "name": "Oryol Oblast",
       "isoCode": "ORL",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "أوريول أوبلاست"
+         }
+      ]
    },
    {
       "name": "Perm Krai",
       "isoCode": "PER",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "بيرم كراي"
+         }
+      ]
    },
    {
       "name": "Penza Oblast",
       "isoCode": "PNZ",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "منطقة بينزا"
+         }
+      ]
    },
    {
       "name": "Primorsky Krai",
       "isoCode": "PRI",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "بريمورسكي كراي"
+         }
+      ]
    },
    {
       "name": "Pskov Oblast",
       "isoCode": "PSK",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "منطقة بسكوف"
+         }
+      ]
    },
    {
       "name": "Rostov Oblast",
       "isoCode": "ROS",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "منطقة روستوف"
+         }
+      ]
    },
    {
       "name": "Ryazan Oblast",
       "isoCode": "RYA",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "منطقة ريازان"
+         }
+      ]
    },
    {
       "name": "Sakha Republic",
       "isoCode": "SA",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "جمهورية ساخا"
+         }
+      ]
    },
    {
       "name": "Sakhalin",
       "isoCode": "SAK",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "سخالين"
+         }
+      ]
    },
    {
       "name": "Samara Oblast",
       "isoCode": "SAM",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "سمارة أوبلاست"
+         }
+      ]
    },
    {
       "name": "Saratov Oblast",
       "isoCode": "SAR",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "منطقة ساراتوف"
+         }
+      ]
    },
    {
       "name": "Republic of North Ossetia-Alania",
       "isoCode": "SE",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "جمهورية أوسيتيا الشمالية-ألانيا"
+         }
+      ]
    },
    {
       "name": "Smolensk Oblast",
       "isoCode": "SMO",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "سمولينسك أوبلاست"
+         }
+      ]
    },
    {
       "name": "Saint Petersburg",
       "isoCode": "SPE",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "سانت بطرسبرغ"
+         }
+      ]
    },
    {
       "name": "Stavropol Krai",
       "isoCode": "STA",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "ستافروبول كراي"
+         }
+      ]
    },
    {
       "name": "Sverdlovsk",
       "isoCode": "SVE",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "سفيردلوفسك"
+         }
+      ]
    },
    {
       "name": "Republic of Tatarstan",
       "isoCode": "TA",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "جمهورية تتارستان"
+         }
+      ]
    },
    {
       "name": "Tambov Oblast",
       "isoCode": "TAM",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "تامبوف أوبلاست"
+         }
+      ]
    },
    {
       "name": "Tomsk Oblast",
       "isoCode": "TOM",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "تومسك أوبلاست"
+         }
+      ]
    },
    {
       "name": "Tula Oblast",
       "isoCode": "TUL",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "تولا أوبلاست"
+         }
+      ]
    },
    {
       "name": "Tver Oblast",
       "isoCode": "TVE",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "تفير أوبلاست"
+         }
+      ]
    },
    {
       "name": "Tuva Republic",
       "isoCode": "TY",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "جمهورية توفا"
+         }
+      ]
    },
    {
       "name": "Tyumen Oblast",
       "isoCode": "TYU",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "منطقة تيومين"
+         }
+      ]
    },
    {
       "name": "Sevastopol",
       "isoCode": "UA-40",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "سيفاستوبول"
+         }
+      ]
    },
    {
       "name": "Udmurt Republic",
       "isoCode": "UD",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "جمهورية الأدمرت"
+         }
+      ]
    },
    {
       "name": "Ulyanovsk Oblast",
       "isoCode": "ULY",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "منطقة أوليانوفسك"
+         }
+      ]
    },
    {
       "name": "Volgograd Oblast",
       "isoCode": "VGG",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "منطقة فولجوجراد"
+         }
+      ]
    },
    {
       "name": "Vladimir Oblast",
       "isoCode": "VLA",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "فلاديمير أوبلاست"
+         }
+      ]
    },
    {
       "name": "Vologda Oblast",
       "isoCode": "VLG",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "منطقة فولوغدا"
+         }
+      ]
    },
    {
       "name": "Voronezh Oblast",
       "isoCode": "VOR",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "منطقة فورونيج"
+         }
+      ]
    },
    {
       "name": "Yamalo-Nenets Autonomous Okrug",
       "isoCode": "YAN",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "يامالو-نينيتس أوكروغ المتمتعة بالحكم الذاتي"
+         }
+      ]
    },
    {
       "name": "Yaroslavl Oblast",
       "isoCode": "YAR",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "ياروسلافل أوبلاست"
+         }
+      ]
    },
    {
       "name": "Jewish Autonomous Oblast",
       "isoCode": "YEV",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "منطقة الحكم الذاتي اليهودية"
+         }
+      ]
    },
    {
       "name": "Zabaykalsky Krai",
       "isoCode": "ZAB",
-      "countryCode": "RU"
+      "countryCode": "RU",
+      "locales": [
+         {
+            "AR": "زبايكالسكي كراي"
+         }
+      ]
    }
 ]

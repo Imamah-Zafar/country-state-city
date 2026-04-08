@@ -2,6 +2,11 @@
    {
       "name": "Gulbene",
       "countryCode": "LV",
-      "stateCode": "033"
+      "stateCode": "033",
+      "locales": [
+         {
+            "AR": "جولبين"
+         }
+      ]
    }
 ]

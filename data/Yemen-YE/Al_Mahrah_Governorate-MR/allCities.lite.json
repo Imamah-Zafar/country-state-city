@@ -2,51 +2,101 @@
    {
       "name": "Al Ghaydah",
       "countryCode": "YE",
-      "stateCode": "MR"
+      "stateCode": "MR",
+      "locales": [
+         {
+            "AR": "الغيضة"
+         }
+      ]
    },
    {
       "name": "Al Ghayz̧ah",
       "countryCode": "YE",
-      "stateCode": "MR"
+      "stateCode": "MR",
+      "locales": [
+         {
+            "AR": "الغيزة"
+         }
+      ]
    },
    {
       "name": "Al Masilah",
       "countryCode": "YE",
-      "stateCode": "MR"
+      "stateCode": "MR",
+      "locales": [
+         {
+            "AR": "المسيلة"
+         }
+      ]
    },
    {
       "name": "Hat",
       "countryCode": "YE",
-      "stateCode": "MR"
+      "stateCode": "MR",
+      "locales": [
+         {
+            "AR": "قبعة"
+         }
+      ]
    },
    {
       "name": "Hawf",
       "countryCode": "YE",
-      "stateCode": "MR"
+      "stateCode": "MR",
+      "locales": [
+         {
+            "AR": "هوف"
+         }
+      ]
    },
    {
       "name": "Huswain",
       "countryCode": "YE",
-      "stateCode": "MR"
+      "stateCode": "MR",
+      "locales": [
+         {
+            "AR": "حسين"
+         }
+      ]
    },
    {
       "name": "Man'ar",
       "countryCode": "YE",
-      "stateCode": "MR"
+      "stateCode": "MR",
+      "locales": [
+         {
+            "AR": "منار"
+         }
+      ]
    },
    {
       "name": "Qishn",
       "countryCode": "YE",
-      "stateCode": "MR"
+      "stateCode": "MR",
+      "locales": [
+         {
+            "AR": "قشن"
+         }
+      ]
    },
    {
       "name": "Sayhut",
       "countryCode": "YE",
-      "stateCode": "MR"
+      "stateCode": "MR",
+      "locales": [
+         {
+            "AR": "سيحوت"
+         }
+      ]
    },
    {
       "name": "Shahan",
       "countryCode": "YE",
-      "stateCode": "MR"
+      "stateCode": "MR",
+      "locales": [
+         {
+            "AR": "شاهان"
+         }
+      ]
    }
 ]

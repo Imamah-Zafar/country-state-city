@@ -4,34 +4,59 @@
       "countryCode": "JO",
       "stateCode": "AJ",
       "latitude": "32.37087000",
-      "longitude": "35.84267000"
+      "longitude": "35.84267000",
+      "locales": [
+         {
+            "AR": "شاخرة"
+         }
+      ]
    },
    {
       "name": "Ḩalāwah",
       "countryCode": "JO",
       "stateCode": "AJ",
       "latitude": "32.38433000",
-      "longitude": "35.66167000"
+      "longitude": "35.66167000",
+      "locales": [
+         {
+            "AR": "حلاوة"
+         }
+      ]
    },
    {
       "name": "‘Ajlūn",
       "countryCode": "JO",
       "stateCode": "AJ",
       "latitude": "32.33326000",
-      "longitude": "35.75279000"
+      "longitude": "35.75279000",
+      "locales": [
+         {
+            "AR": "عجلون"
+         }
+      ]
    },
    {
       "name": "‘Anjarah",
       "countryCode": "JO",
       "stateCode": "AJ",
       "latitude": "32.30630000",
-      "longitude": "35.75653000"
+      "longitude": "35.75653000",
+      "locales": [
+         {
+            "AR": "عنجارة"
+         }
+      ]
    },
    {
       "name": "‘Ayn Jannah",
       "countryCode": "JO",
       "stateCode": "AJ",
       "latitude": "32.33466000",
-      "longitude": "35.76370000"
+      "longitude": "35.76370000",
+      "locales": [
+         {
+            "AR": "\"عين الجنة.\""
+         }
+      ]
    }
 ]

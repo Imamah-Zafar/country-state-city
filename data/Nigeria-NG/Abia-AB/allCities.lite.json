@@ -2,31 +2,61 @@
    {
       "name": "Aba",
       "countryCode": "NG",
-      "stateCode": "AB"
+      "stateCode": "AB",
+      "locales": [
+         {
+            "AR": "أبا"
+         }
+      ]
    },
    {
       "name": "Amaigbo",
       "countryCode": "NG",
-      "stateCode": "AB"
+      "stateCode": "AB",
+      "locales": [
+         {
+            "AR": "أمايجبو"
+         }
+      ]
    },
    {
       "name": "Arochukwu",
       "countryCode": "NG",
-      "stateCode": "AB"
+      "stateCode": "AB",
+      "locales": [
+         {
+            "AR": "أروشوكو"
+         }
+      ]
    },
    {
       "name": "Bende",
       "countryCode": "NG",
-      "stateCode": "AB"
+      "stateCode": "AB",
+      "locales": [
+         {
+            "AR": "بيندي"
+         }
+      ]
    },
    {
       "name": "Ohafia-Ifigh",
       "countryCode": "NG",
-      "stateCode": "AB"
+      "stateCode": "AB",
+      "locales": [
+         {
+            "AR": "أوهافيا-إيفيغ"
+         }
+      ]
    },
    {
       "name": "Umuahia",
       "countryCode": "NG",
-      "stateCode": "AB"
+      "stateCode": "AB",
+      "locales": [
+         {
+            "AR": "اومواهيا"
+         }
+      ]
    }
 ]

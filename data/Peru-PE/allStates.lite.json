@@ -2,126 +2,251 @@
    {
       "name": "Amazonas",
       "isoCode": "AMA",
-      "countryCode": "PE"
+      "countryCode": "PE",
+      "locales": [
+         {
+            "AR": "أمازوناس"
+         }
+      ]
    },
    {
       "name": "Áncash",
       "isoCode": "ANC",
-      "countryCode": "PE"
+      "countryCode": "PE",
+      "locales": [
+         {
+            "AR": "نقدا"
+         }
+      ]
    },
    {
       "name": "Apurímac",
       "isoCode": "APU",
-      "countryCode": "PE"
+      "countryCode": "PE",
+      "locales": [
+         {
+            "AR": "أبوريماك"
+         }
+      ]
    },
    {
       "name": "Arequipa",
       "isoCode": "ARE",
-      "countryCode": "PE"
+      "countryCode": "PE",
+      "locales": [
+         {
+            "AR": "أريكويبا"
+         }
+      ]
    },
    {
       "name": "Ayacucho",
       "isoCode": "AYA",
-      "countryCode": "PE"
+      "countryCode": "PE",
+      "locales": [
+         {
+            "AR": "أياكوتشو"
+         }
+      ]
    },
    {
       "name": "Cajamarca",
       "isoCode": "CAJ",
-      "countryCode": "PE"
+      "countryCode": "PE",
+      "locales": [
+         {
+            "AR": "كاخاماركا"
+         }
+      ]
    },
    {
       "name": "Callao",
       "isoCode": "CAL",
-      "countryCode": "PE"
+      "countryCode": "PE",
+      "locales": [
+         {
+            "AR": "كالاو"
+         }
+      ]
    },
    {
       "name": "Cusco",
       "isoCode": "CUS",
-      "countryCode": "PE"
+      "countryCode": "PE",
+      "locales": [
+         {
+            "AR": "كوسكو"
+         }
+      ]
    },
    {
       "name": "Huanuco",
       "isoCode": "HUC",
-      "countryCode": "PE"
+      "countryCode": "PE",
+      "locales": [
+         {
+            "AR": "هوانوكو"
+         }
+      ]
    },
    {
       "name": "Huancavelica",
       "isoCode": "HUV",
-      "countryCode": "PE"
+      "countryCode": "PE",
+      "locales": [
+         {
+            "AR": "هوانكافيليكا"
+         }
+      ]
    },
    {
       "name": "Ica",
       "isoCode": "ICA",
-      "countryCode": "PE"
+      "countryCode": "PE",
+      "locales": [
+         {
+            "AR": "إيكا"
+         }
+      ]
    },
    {
       "name": "Junín",
       "isoCode": "JUN",
-      "countryCode": "PE"
+      "countryCode": "PE",
+      "locales": [
+         {
+            "AR": "جونين"
+         }
+      ]
    },
    {
       "name": "La Libertad",
       "isoCode": "LAL",
-      "countryCode": "PE"
+      "countryCode": "PE",
+      "locales": [
+         {
+            "AR": "لا ليبرتاد"
+         }
+      ]
    },
    {
       "name": "Lambayeque",
       "isoCode": "LAM",
-      "countryCode": "PE"
+      "countryCode": "PE",
+      "locales": [
+         {
+            "AR": "لامبايك"
+         }
+      ]
    },
    {
       "name": "Lima",
       "isoCode": "LIM",
-      "countryCode": "PE"
+      "countryCode": "PE",
+      "locales": [
+         {
+            "AR": "ليما"
+         }
+      ]
    },
    {
       "name": "Loreto",
       "isoCode": "LOR",
-      "countryCode": "PE"
+      "countryCode": "PE",
+      "locales": [
+         {
+            "AR": "لوريتو"
+         }
+      ]
    },
    {
       "name": "Madre de Dios",
       "isoCode": "MDD",
-      "countryCode": "PE"
+      "countryCode": "PE",
+      "locales": [
+         {
+            "AR": "مادري دي ديوس"
+         }
+      ]
    },
    {
       "name": "Moquegua",
       "isoCode": "MOQ",
-      "countryCode": "PE"
+      "countryCode": "PE",
+      "locales": [
+         {
+            "AR": "موكيجوا"
+         }
+      ]
    },
    {
       "name": "Pasco",
       "isoCode": "PAS",
-      "countryCode": "PE"
+      "countryCode": "PE",
+      "locales": [
+         {
+            "AR": "باسكو"
+         }
+      ]
    },
    {
       "name": "Piura",
       "isoCode": "PIU",
-      "countryCode": "PE"
+      "countryCode": "PE",
+      "locales": [
+         {
+            "AR": "بيورا"
+         }
+      ]
    },
    {
       "name": "Puno",
       "isoCode": "PUN",
-      "countryCode": "PE"
+      "countryCode": "PE",
+      "locales": [
+         {
+            "AR": "بونو"
+         }
+      ]
    },
    {
       "name": "San Martín",
       "isoCode": "SAM",
-      "countryCode": "PE"
+      "countryCode": "PE",
+      "locales": [
+         {
+            "AR": "سان مارتن"
+         }
+      ]
    },
    {
       "name": "Tacna",
       "isoCode": "TAC",
-      "countryCode": "PE"
+      "countryCode": "PE",
+      "locales": [
+         {
+            "AR": "تاكنا"
+         }
+      ]
    },
    {
       "name": "Tumbes",
       "isoCode": "TUM",
-      "countryCode": "PE"
+      "countryCode": "PE",
+      "locales": [
+         {
+            "AR": "تومبيس"
+         }
+      ]
    },
    {
       "name": "Ucayali",
       "isoCode": "UCA",
-      "countryCode": "PE"
+      "countryCode": "PE",
+      "locales": [
+         {
+            "AR": "أوكايالي"
+         }
+      ]
    }
 ]

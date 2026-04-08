@@ -2,171 +2,341 @@
    {
       "name": "Adyge-Khabl’",
       "countryCode": "RU",
-      "stateCode": "KC"
+      "stateCode": "KC",
+      "locales": [
+         {
+            "AR": "أديغي-خابل"
+         }
+      ]
    },
    {
       "name": "Ali-Berdukovskiy",
       "countryCode": "RU",
-      "stateCode": "KC"
+      "stateCode": "KC",
+      "locales": [
+         {
+            "AR": "علي بيردوكوفسكي"
+         }
+      ]
    },
    {
       "name": "Besleney",
       "countryCode": "RU",
-      "stateCode": "KC"
+      "stateCode": "KC",
+      "locales": [
+         {
+            "AR": "بيسليني"
+         }
+      ]
    },
    {
       "name": "Cherkessk",
       "countryCode": "RU",
-      "stateCode": "KC"
+      "stateCode": "KC",
+      "locales": [
+         {
+            "AR": "تشيركيسك"
+         }
+      ]
    },
    {
       "name": "Druzhba",
       "countryCode": "RU",
-      "stateCode": "KC"
+      "stateCode": "KC",
+      "locales": [
+         {
+            "AR": "دروزبا"
+         }
+      ]
    },
    {
       "name": "Ikon-Khalk",
       "countryCode": "RU",
-      "stateCode": "KC"
+      "stateCode": "KC",
+      "locales": [
+         {
+            "AR": "أيقونة خالك"
+         }
+      ]
    },
    {
       "name": "Ispravnaya",
       "countryCode": "RU",
-      "stateCode": "KC"
+      "stateCode": "KC",
+      "locales": [
+         {
+            "AR": "إسبرافنايا"
+         }
+      ]
    },
    {
       "name": "Karachayevsk",
       "countryCode": "RU",
-      "stateCode": "KC"
+      "stateCode": "KC",
+      "locales": [
+         {
+            "AR": "كاراتشايفسك"
+         }
+      ]
    },
    {
       "name": "Karachayevskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "KC"
+      "stateCode": "KC",
+      "locales": [
+         {
+            "AR": "كاراتشايفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Kardonikskaya",
       "countryCode": "RU",
-      "stateCode": "KC"
+      "stateCode": "KC",
+      "locales": [
+         {
+            "AR": "كاردونيكسكايا"
+         }
+      ]
    },
    {
       "name": "Kavkazskiy",
       "countryCode": "RU",
-      "stateCode": "KC"
+      "stateCode": "KC",
+      "locales": [
+         {
+            "AR": "كافكازسكي"
+         }
+      ]
    },
    {
       "name": "Khabez",
       "countryCode": "RU",
-      "stateCode": "KC"
+      "stateCode": "KC",
+      "locales": [
+         {
+            "AR": "خباز"
+         }
+      ]
    },
    {
       "name": "Krasnyy Kurgan",
       "countryCode": "RU",
-      "stateCode": "KC"
+      "stateCode": "KC",
+      "locales": [
+         {
+            "AR": "كراسني كورغان"
+         }
+      ]
    },
    {
       "name": "Kumysh",
       "countryCode": "RU",
-      "stateCode": "KC"
+      "stateCode": "KC",
+      "locales": [
+         {
+            "AR": "كوميش"
+         }
+      ]
    },
    {
       "name": "Kurdzhinovo",
       "countryCode": "RU",
-      "stateCode": "KC"
+      "stateCode": "KC",
+      "locales": [
+         {
+            "AR": "كورجينوفو"
+         }
+      ]
    },
    {
       "name": "Kyzyl-Oktyabr’skiy",
       "countryCode": "RU",
-      "stateCode": "KC"
+      "stateCode": "KC",
+      "locales": [
+         {
+            "AR": "كيزيل أوكتيابرسكي"
+         }
+      ]
    },
    {
       "name": "Malokarachayevskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "KC"
+      "stateCode": "KC",
+      "locales": [
+         {
+            "AR": "مالوكاراتشايفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Mednogorskiy",
       "countryCode": "RU",
-      "stateCode": "KC"
+      "stateCode": "KC",
+      "locales": [
+         {
+            "AR": "مدنوجورسكي"
+         }
+      ]
    },
    {
       "name": "Nizhniy Arkhyz",
       "countryCode": "RU",
-      "stateCode": "KC"
+      "stateCode": "KC",
+      "locales": [
+         {
+            "AR": "نيجني أرخيز"
+         }
+      ]
    },
    {
       "name": "Novyy Karachay",
       "countryCode": "RU",
-      "stateCode": "KC"
+      "stateCode": "KC",
+      "locales": [
+         {
+            "AR": "نوفي كاراتشاي"
+         }
+      ]
    },
    {
       "name": "Ordzhonikidzevskiy",
       "countryCode": "RU",
-      "stateCode": "KC"
+      "stateCode": "KC",
+      "locales": [
+         {
+            "AR": "أوردجونيكيدزيفسكي"
+         }
+      ]
    },
    {
       "name": "Pervomayskoye",
       "countryCode": "RU",
-      "stateCode": "KC"
+      "stateCode": "KC",
+      "locales": [
+         {
+            "AR": "بيرفومايسكوي"
+         }
+      ]
    },
    {
       "name": "Pravokubanskiy",
       "countryCode": "RU",
-      "stateCode": "KC"
+      "stateCode": "KC",
+      "locales": [
+         {
+            "AR": "برافوكوبانسكي"
+         }
+      ]
    },
    {
       "name": "Pregradnaya",
       "countryCode": "RU",
-      "stateCode": "KC"
+      "stateCode": "KC",
+      "locales": [
+         {
+            "AR": "بريجردنايا"
+         }
+      ]
    },
    {
       "name": "Prikubanskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "KC"
+      "stateCode": "KC",
+      "locales": [
+         {
+            "AR": "بريكوبانسكي رايون"
+         }
+      ]
    },
    {
       "name": "Psyzh",
       "countryCode": "RU",
-      "stateCode": "KC"
+      "stateCode": "KC",
+      "locales": [
+         {
+            "AR": "نفسية"
+         }
+      ]
    },
    {
       "name": "Sary-Tyuz",
       "countryCode": "RU",
-      "stateCode": "KC"
+      "stateCode": "KC",
+      "locales": [
+         {
+            "AR": "ساري تيوز"
+         }
+      ]
    },
    {
       "name": "Storozhevaya",
       "countryCode": "RU",
-      "stateCode": "KC"
+      "stateCode": "KC",
+      "locales": [
+         {
+            "AR": "ستوروزيفايا"
+         }
+      ]
    },
    {
       "name": "Tereze",
       "countryCode": "RU",
-      "stateCode": "KC"
+      "stateCode": "KC",
+      "locales": [
+         {
+            "AR": "تيريز"
+         }
+      ]
    },
    {
       "name": "Uchkeken",
       "countryCode": "RU",
-      "stateCode": "KC"
+      "stateCode": "KC",
+      "locales": [
+         {
+            "AR": "أوشكيكين"
+         }
+      ]
    },
    {
       "name": "Uchkulan",
       "countryCode": "RU",
-      "stateCode": "KC"
+      "stateCode": "KC",
+      "locales": [
+         {
+            "AR": "أوتشولان"
+         }
+      ]
    },
    {
       "name": "Udarnyy",
       "countryCode": "RU",
-      "stateCode": "KC"
+      "stateCode": "KC",
+      "locales": [
+         {
+            "AR": "أودارني"
+         }
+      ]
    },
    {
       "name": "Ust’-Dzheguta",
       "countryCode": "RU",
-      "stateCode": "KC"
+      "stateCode": "KC",
+      "locales": [
+         {
+            "AR": "أوست-دجيغوتا"
+         }
+      ]
    },
    {
       "name": "Zelenchukskaya",
       "countryCode": "RU",
-      "stateCode": "KC"
+      "stateCode": "KC",
+      "locales": [
+         {
+            "AR": "زيلينشوكسكايا"
+         }
+      ]
    }
 ]

@@ -4,41 +4,71 @@
       "countryCode": "MU",
       "stateCode": "PW",
       "latitude": "-20.23325000",
-      "longitude": "57.46609000"
+      "longitude": "57.46609000",
+      "locales": [
+         {
+            "AR": "بو باسين-روز هيل"
+         }
+      ]
    },
    {
       "name": "Curepipe",
       "countryCode": "MU",
       "stateCode": "PW",
       "latitude": "-20.31628000",
-      "longitude": "57.52594000"
+      "longitude": "57.52594000",
+      "locales": [
+         {
+            "AR": "كوريبيب"
+         }
+      ]
    },
    {
       "name": "Ebene",
       "countryCode": "MU",
       "stateCode": "PW",
       "latitude": "-20.24494000",
-      "longitude": "57.49163000"
+      "longitude": "57.49163000",
+      "locales": [
+         {
+            "AR": "ايبين"
+         }
+      ]
    },
    {
       "name": "Midlands",
       "countryCode": "MU",
       "stateCode": "PW",
       "latitude": "-20.31907000",
-      "longitude": "57.57016000"
+      "longitude": "57.57016000",
+      "locales": [
+         {
+            "AR": "ميدلاندز"
+         }
+      ]
    },
    {
       "name": "Quatre Bornes",
       "countryCode": "MU",
       "stateCode": "PW",
       "latitude": "-20.26381000",
-      "longitude": "57.47910000"
+      "longitude": "57.47910000",
+      "locales": [
+         {
+            "AR": "كواتر بورنيه"
+         }
+      ]
    },
    {
       "name": "Vacoas",
       "countryCode": "MU",
       "stateCode": "PW",
       "latitude": "-20.29806000",
-      "longitude": "57.47833000"
+      "longitude": "57.47833000",
+      "locales": [
+         {
+            "AR": "فاكواس"
+         }
+      ]
    }
 ]

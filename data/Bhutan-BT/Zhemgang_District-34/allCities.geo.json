@@ -4,13 +4,23 @@
       "countryCode": "BT",
       "stateCode": "34",
       "latitude": "26.86667000",
-      "longitude": "90.98333000"
+      "longitude": "90.98333000",
+      "locales": [
+         {
+            "AR": "بانبانج"
+         }
+      ]
    },
    {
       "name": "Shemgang",
       "countryCode": "BT",
       "stateCode": "34",
       "latitude": "27.21689000",
-      "longitude": "90.65793000"
+      "longitude": "90.65793000",
+      "locales": [
+         {
+            "AR": "شيمجانج"
+         }
+      ]
    }
 ]

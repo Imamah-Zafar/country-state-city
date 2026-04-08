@@ -4,118 +4,203 @@
       "isoCode": "11",
       "countryCode": "KR",
       "latitude": "37.56653500",
-      "longitude": "126.97796920"
+      "longitude": "126.97796920",
+      "locales": [
+         {
+            "AR": "سيول"
+         }
+      ]
    },
    {
       "name": "Busan",
       "isoCode": "26",
       "countryCode": "KR",
       "latitude": "35.17955430",
-      "longitude": "129.07564160"
+      "longitude": "129.07564160",
+      "locales": [
+         {
+            "AR": "بوسان"
+         }
+      ]
    },
    {
       "name": "Daegu",
       "isoCode": "27",
       "countryCode": "KR",
       "latitude": "35.87143540",
-      "longitude": "128.60144500"
+      "longitude": "128.60144500",
+      "locales": [
+         {
+            "AR": "دايجو"
+         }
+      ]
    },
    {
       "name": "Incheon",
       "isoCode": "28",
       "countryCode": "KR",
       "latitude": "37.45625570",
-      "longitude": "126.70520620"
+      "longitude": "126.70520620",
+      "locales": [
+         {
+            "AR": "انشيون"
+         }
+      ]
    },
    {
       "name": "Gwangju",
       "isoCode": "29",
       "countryCode": "KR",
       "latitude": "35.15954540",
-      "longitude": "126.85260120"
+      "longitude": "126.85260120",
+      "locales": [
+         {
+            "AR": "غوانغجو"
+         }
+      ]
    },
    {
       "name": "Daejeon",
       "isoCode": "30",
       "countryCode": "KR",
       "latitude": "36.35041190",
-      "longitude": "127.38454750"
+      "longitude": "127.38454750",
+      "locales": [
+         {
+            "AR": "دايجون"
+         }
+      ]
    },
    {
       "name": "Ulsan",
       "isoCode": "31",
       "countryCode": "KR",
       "latitude": "35.53837730",
-      "longitude": "129.31135960"
+      "longitude": "129.31135960",
+      "locales": [
+         {
+            "AR": "أولسان"
+         }
+      ]
    },
    {
       "name": "Gyeonggi Province",
       "isoCode": "41",
       "countryCode": "KR",
       "latitude": "37.41380000",
-      "longitude": "127.51830000"
+      "longitude": "127.51830000",
+      "locales": [
+         {
+            "AR": "مقاطعة جيونج جي"
+         }
+      ]
    },
    {
       "name": "Gangwon Province",
       "isoCode": "42",
       "countryCode": "KR",
       "latitude": "37.82280000",
-      "longitude": "128.15550000"
+      "longitude": "128.15550000",
+      "locales": [
+         {
+            "AR": "مقاطعة جانجوون"
+         }
+      ]
    },
    {
       "name": "North Chungcheong Province",
       "isoCode": "43",
       "countryCode": "KR",
       "latitude": "36.80000000",
-      "longitude": "127.70000000"
+      "longitude": "127.70000000",
+      "locales": [
+         {
+            "AR": "مقاطعة تشونغتشونغ الشمالية"
+         }
+      ]
    },
    {
       "name": "South Chungcheong Province",
       "isoCode": "44",
       "countryCode": "KR",
       "latitude": "36.51840000",
-      "longitude": "126.80000000"
+      "longitude": "126.80000000",
+      "locales": [
+         {
+            "AR": "مقاطعة تشونغتشونغ الجنوبية"
+         }
+      ]
    },
    {
       "name": "North Jeolla Province",
       "isoCode": "45",
       "countryCode": "KR",
       "latitude": "35.71750000",
-      "longitude": "127.15300000"
+      "longitude": "127.15300000",
+      "locales": [
+         {
+            "AR": "مقاطعة شمال جولا"
+         }
+      ]
    },
    {
       "name": "South Jeolla Province",
       "isoCode": "46",
       "countryCode": "KR",
       "latitude": "34.86790000",
-      "longitude": "126.99100000"
+      "longitude": "126.99100000",
+      "locales": [
+         {
+            "AR": "مقاطعة جولا الجنوبية"
+         }
+      ]
    },
    {
       "name": "North Gyeongsang Province",
       "isoCode": "47",
       "countryCode": "KR",
       "latitude": "36.49190000",
-      "longitude": "128.88890000"
+      "longitude": "128.88890000",
+      "locales": [
+         {
+            "AR": "مقاطعة جيونج سانج الشمالية"
+         }
+      ]
    },
    {
       "name": "South Gyeongsang Province",
       "isoCode": "48",
       "countryCode": "KR",
       "latitude": "35.46060000",
-      "longitude": "128.21320000"
+      "longitude": "128.21320000",
+      "locales": [
+         {
+            "AR": "مقاطعة جيونج سانج الجنوبية"
+         }
+      ]
    },
    {
       "name": "Jeju",
       "isoCode": "49",
       "countryCode": "KR",
       "latitude": "33.95682780",
-      "longitude": "-84.13135000"
+      "longitude": "-84.13135000",
+      "locales": [
+         {
+            "AR": "جيجو"
+         }
+      ]
    },
    {
       "name": "Sejong City",
       "isoCode": "50",
       "countryCode": "KR",
       "latitude": "34.05233230",
-      "longitude": "-118.30848970"
+      "longitude": "-118.30848970",
+      "locales": [
+         {
+            "AR": "مدينة سيجونج"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Tarrafal",
       "countryCode": "CV",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "ترافال"
+         }
+      ]
    }
 ]

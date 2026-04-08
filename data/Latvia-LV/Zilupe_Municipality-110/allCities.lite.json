@@ -2,6 +2,11 @@
    {
       "name": "Zilupe",
       "countryCode": "LV",
-      "stateCode": "110"
+      "stateCode": "110",
+      "locales": [
+         {
+            "AR": "زيلوب"
+         }
+      ]
    }
 ]

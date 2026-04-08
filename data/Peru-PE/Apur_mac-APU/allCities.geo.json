@@ -4,69 +4,119 @@
       "countryCode": "PE",
       "stateCode": "APU",
       "latitude": "-13.63389000",
-      "longitude": "-72.88139000"
+      "longitude": "-72.88139000",
+      "locales": [
+         {
+            "AR": "أبانكاي"
+         }
+      ]
    },
    {
       "name": "Andahuaylas",
       "countryCode": "PE",
       "stateCode": "APU",
       "latitude": "-13.65556000",
-      "longitude": "-73.38722000"
+      "longitude": "-73.38722000",
+      "locales": [
+         {
+            "AR": "أنداهوايلاس"
+         }
+      ]
    },
    {
       "name": "Provincia de Abancay",
       "countryCode": "PE",
       "stateCode": "APU",
       "latitude": "-13.66667000",
-      "longitude": "-72.91667000"
+      "longitude": "-72.91667000",
+      "locales": [
+         {
+            "AR": "مقاطعة أبانكاي"
+         }
+      ]
    },
    {
       "name": "Provincia de Andahuaylas",
       "countryCode": "PE",
       "stateCode": "APU",
       "latitude": "-13.66667000",
-      "longitude": "-73.41667000"
+      "longitude": "-73.41667000",
+      "locales": [
+         {
+            "AR": "مقاطعة أنداهوايلاس"
+         }
+      ]
    },
    {
       "name": "Provincia de Antabamba",
       "countryCode": "PE",
       "stateCode": "APU",
       "latitude": "-14.41667000",
-      "longitude": "-72.75000000"
+      "longitude": "-72.75000000",
+      "locales": [
+         {
+            "AR": "مقاطعة أنتابامبا"
+         }
+      ]
    },
    {
       "name": "Provincia de Aymaraes",
       "countryCode": "PE",
       "stateCode": "APU",
       "latitude": "-14.41667000",
-      "longitude": "-73.25000000"
+      "longitude": "-73.25000000",
+      "locales": [
+         {
+            "AR": "مقاطعة أيمارايش"
+         }
+      ]
    },
    {
       "name": "Provincia de Cotabambas",
       "countryCode": "PE",
       "stateCode": "APU",
       "latitude": "-14.00000000",
-      "longitude": "-72.20000000"
+      "longitude": "-72.20000000",
+      "locales": [
+         {
+            "AR": "مقاطعة كوتابامباس"
+         }
+      ]
    },
    {
       "name": "Provincia de Grau",
       "countryCode": "PE",
       "stateCode": "APU",
       "latitude": "-14.00000000",
-      "longitude": "-72.58333000"
+      "longitude": "-72.58333000",
+      "locales": [
+         {
+            "AR": "مقاطعة دي غراو"
+         }
+      ]
    },
    {
       "name": "San Jerónimo",
       "countryCode": "PE",
       "stateCode": "APU",
       "latitude": "-13.65138000",
-      "longitude": "-73.36388000"
+      "longitude": "-73.36388000",
+      "locales": [
+         {
+            "AR": "سان جيرونيمو"
+         }
+      ]
    },
    {
       "name": "Talavera",
       "countryCode": "PE",
       "stateCode": "APU",
       "latitude": "-13.65306000",
-      "longitude": "-73.42917000"
+      "longitude": "-73.42917000",
+      "locales": [
+         {
+            "AR": "تالافيرا"
+         }
+      ]
    }
 ]

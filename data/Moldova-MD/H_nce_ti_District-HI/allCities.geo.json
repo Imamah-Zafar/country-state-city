@@ -4,13 +4,23 @@
       "countryCode": "MD",
       "stateCode": "HI",
       "latitude": "46.75818000",
-      "longitude": "28.20716000"
+      "longitude": "28.20716000",
+      "locales": [
+         {
+            "AR": "دانكو"
+         }
+      ]
    },
    {
       "name": "Hînceşti",
       "countryCode": "MD",
       "stateCode": "HI",
       "latitude": "46.83047000",
-      "longitude": "28.59064000"
+      "longitude": "28.59064000",
+      "locales": [
+         {
+            "AR": "هنا"
+         }
+      ]
    }
 ]

@@ -2,161 +2,321 @@
    {
       "name": "Hachimantai",
       "countryCode": "JP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "هاتشيمانتاي"
+         }
+      ]
    },
    {
       "name": "Hachimantai Shi",
       "countryCode": "JP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "هاتشيمانتاي شي"
+         }
+      ]
    },
    {
       "name": "Hanamaki",
       "countryCode": "JP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "هاناماكي"
+         }
+      ]
    },
    {
       "name": "Hanamaki Shi",
       "countryCode": "JP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "هاناماكي شي"
+         }
+      ]
    },
    {
       "name": "Ichinohe",
       "countryCode": "JP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "إيشينوهي"
+         }
+      ]
    },
    {
       "name": "Ichinoseki",
       "countryCode": "JP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "إيشينوسيكي"
+         }
+      ]
    },
    {
       "name": "Ichinoseki-shi",
       "countryCode": "JP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "إيشينوسيكي-شي"
+         }
+      ]
    },
    {
       "name": "Iwate-gun",
       "countryCode": "JP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "ايواتي غون"
+         }
+      ]
    },
    {
       "name": "Kamaishi",
       "countryCode": "JP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "كامايشي"
+         }
+      ]
    },
    {
       "name": "Kamaishi-shi",
       "countryCode": "JP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "كامايشي شي"
+         }
+      ]
    },
    {
       "name": "Kitakami",
       "countryCode": "JP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "كيتاكامي"
+         }
+      ]
    },
    {
       "name": "Kitakami-shi",
       "countryCode": "JP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "كيتاكامي شي"
+         }
+      ]
    },
    {
       "name": "Kuji",
       "countryCode": "JP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "كوجي"
+         }
+      ]
    },
    {
       "name": "Kuji-shi",
       "countryCode": "JP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "كوجي شي"
+         }
+      ]
    },
    {
       "name": "Miyako",
       "countryCode": "JP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "مياكو"
+         }
+      ]
    },
    {
       "name": "Miyako-shi",
       "countryCode": "JP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "مياكو شي"
+         }
+      ]
    },
    {
       "name": "Mizusawa",
       "countryCode": "JP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "ميزوساوا"
+         }
+      ]
    },
    {
       "name": "Morioka",
       "countryCode": "JP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "موريوكا"
+         }
+      ]
    },
    {
       "name": "Morioka-shi",
       "countryCode": "JP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "موريوكا شي"
+         }
+      ]
    },
    {
       "name": "Ninohe",
       "countryCode": "JP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "نينوهي"
+         }
+      ]
    },
    {
       "name": "Ninohe Shi",
       "countryCode": "JP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "نينوهي شي"
+         }
+      ]
    },
    {
       "name": "Rikuzentakata-shi",
       "countryCode": "JP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "ريكوزينتاكاتا-شي"
+         }
+      ]
    },
    {
       "name": "Shizukuishi",
       "countryCode": "JP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "شيزوكويشي"
+         }
+      ]
    },
    {
       "name": "Takizawa-shi",
       "countryCode": "JP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "تاكيزاوا شي"
+         }
+      ]
    },
    {
       "name": "Tōno",
       "countryCode": "JP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "تونو"
+         }
+      ]
    },
    {
       "name": "Tōno-shi",
       "countryCode": "JP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "تونو شي"
+         }
+      ]
    },
    {
       "name": "Yamada",
       "countryCode": "JP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "يامادا"
+         }
+      ]
    },
    {
       "name": "Ōfunato",
       "countryCode": "JP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "أوفوناتو"
+         }
+      ]
    },
    {
       "name": "Ōfunato-shi",
       "countryCode": "JP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "أوفوناتو-شي"
+         }
+      ]
    },
    {
       "name": "Ōshū",
       "countryCode": "JP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "أوشو"
+         }
+      ]
    },
    {
       "name": "Ōshū-shi",
       "countryCode": "JP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "أوشو-شي"
+         }
+      ]
    },
    {
       "name": "Ōtsuchi",
       "countryCode": "JP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "أوتسوتشي"
+         }
+      ]
    }
 ]

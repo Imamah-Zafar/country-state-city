@@ -4,62 +4,107 @@
       "countryCode": "DZ",
       "stateCode": "30",
       "latitude": "33.53388000",
-      "longitude": "5.99306000"
+      "longitude": "5.99306000",
+      "locales": [
+         {
+            "AR": "جامع"
+         }
+      ]
    },
    {
       "name": "El Hadjira",
       "countryCode": "DZ",
       "stateCode": "30",
       "latitude": "32.61336000",
-      "longitude": "5.51259000"
+      "longitude": "5.51259000",
+      "locales": [
+         {
+            "AR": "الحجيرة"
+         }
+      ]
    },
    {
       "name": "Hassi Messaoud",
       "countryCode": "DZ",
       "stateCode": "30",
       "latitude": "31.68041000",
-      "longitude": "6.07286000"
+      "longitude": "6.07286000",
+      "locales": [
+         {
+            "AR": "حاسي مسعود"
+         }
+      ]
    },
    {
       "name": "Megarine",
       "countryCode": "DZ",
       "stateCode": "30",
       "latitude": "33.19195000",
-      "longitude": "6.08695000"
+      "longitude": "6.08695000",
+      "locales": [
+         {
+            "AR": "ميغارين"
+         }
+      ]
    },
    {
       "name": "Ouargla",
       "countryCode": "DZ",
       "stateCode": "30",
       "latitude": "31.94932000",
-      "longitude": "5.32502000"
+      "longitude": "5.32502000",
+      "locales": [
+         {
+            "AR": "ورقلة"
+         }
+      ]
    },
    {
       "name": "Rouissat",
       "countryCode": "DZ",
       "stateCode": "30",
       "latitude": "31.92427000",
-      "longitude": "5.35018000"
+      "longitude": "5.35018000",
+      "locales": [
+         {
+            "AR": "رويسات"
+         }
+      ]
    },
    {
       "name": "Sidi Amrane",
       "countryCode": "DZ",
       "stateCode": "30",
       "latitude": "33.49885000",
-      "longitude": "6.00803000"
+      "longitude": "6.00803000",
+      "locales": [
+         {
+            "AR": "سيدي عمران"
+         }
+      ]
    },
    {
       "name": "Tebesbest",
       "countryCode": "DZ",
       "stateCode": "30",
       "latitude": "33.11667000",
-      "longitude": "6.08333000"
+      "longitude": "6.08333000",
+      "locales": [
+         {
+            "AR": "تيبيسبيست"
+         }
+      ]
    },
    {
       "name": "Touggourt",
       "countryCode": "DZ",
       "stateCode": "30",
       "latitude": "33.10527000",
-      "longitude": "6.05796000"
+      "longitude": "6.05796000",
+      "locales": [
+         {
+            "AR": "تقرت"
+         }
+      ]
    }
 ]

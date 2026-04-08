@@ -4,27 +4,47 @@
       "countryCode": "TJ",
       "stateCode": "GB",
       "latitude": "36.72484000",
-      "longitude": "71.61331000"
+      "longitude": "71.61331000",
+      "locales": [
+         {
+            "AR": "اشكوشيم"
+         }
+      ]
    },
    {
       "name": "Khorugh",
       "countryCode": "TJ",
       "stateCode": "GB",
       "latitude": "37.48974000",
-      "longitude": "71.55304000"
+      "longitude": "71.55304000",
+      "locales": [
+         {
+            "AR": "خروج"
+         }
+      ]
    },
    {
       "name": "Murghob",
       "countryCode": "TJ",
       "stateCode": "GB",
       "latitude": "38.17023000",
-      "longitude": "73.96674000"
+      "longitude": "73.96674000",
+      "locales": [
+         {
+            "AR": "مرغوب"
+         }
+      ]
    },
    {
       "name": "Nohiyai Shughnon",
       "countryCode": "TJ",
       "stateCode": "GB",
       "latitude": "37.70004000",
-      "longitude": "72.16748000"
+      "longitude": "72.16748000",
+      "locales": [
+         {
+            "AR": "نوهيي شوغنون"
+         }
+      ]
    }
 ]

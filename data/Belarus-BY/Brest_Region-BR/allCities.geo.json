@@ -4,314 +4,539 @@
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.20380000",
-      "longitude": "24.78630000"
+      "longitude": "24.78630000",
+      "locales": [
+         {
+            "AR": "أنتوبال"
+         }
+      ]
    },
    {
       "name": "Asnyezhytsy",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.18910000",
-      "longitude": "26.12990000"
+      "longitude": "26.12990000",
+      "locales": [
+         {
+            "AR": "Asnyezhytsy"
+         }
+      ]
    },
    {
       "name": "Baranovichi",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "53.13270000",
-      "longitude": "26.01390000"
+      "longitude": "26.01390000",
+      "locales": [
+         {
+            "AR": "بارانوفيتشي"
+         }
+      ]
    },
    {
       "name": "Baranovichskiy Rayon",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "53.16667000",
-      "longitude": "25.83333000"
+      "longitude": "25.83333000",
+      "locales": [
+         {
+            "AR": "بارانوفيتشسكي رايون"
+         }
+      ]
    },
    {
       "name": "Brest",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.09755000",
-      "longitude": "23.68775000"
+      "longitude": "23.68775000",
+      "locales": [
+         {
+            "AR": "بريست"
+         }
+      ]
    },
    {
       "name": "Brestski Rayon",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.00000000",
-      "longitude": "23.75000000"
+      "longitude": "23.75000000",
+      "locales": [
+         {
+            "AR": "بريستسكي رايون"
+         }
+      ]
    },
    {
       "name": "Byaroza",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.53140000",
-      "longitude": "24.97860000"
+      "longitude": "24.97860000",
+      "locales": [
+         {
+            "AR": "بياروزا"
+         }
+      ]
    },
    {
       "name": "Byarozawski Rayon",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.50000000",
-      "longitude": "25.00000000"
+      "longitude": "25.00000000",
+      "locales": [
+         {
+            "AR": "بياروزوفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Byelaazyorsk",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.47310000",
-      "longitude": "25.17840000"
+      "longitude": "25.17840000",
+      "locales": [
+         {
+            "AR": "بيلازيورسك"
+         }
+      ]
    },
    {
       "name": "Charnawchytsy",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.21948000",
-      "longitude": "23.74043000"
+      "longitude": "23.74043000",
+      "locales": [
+         {
+            "AR": "تشارنوتشيتسي"
+         }
+      ]
    },
    {
       "name": "Damachava",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "51.75000000",
-      "longitude": "23.60000000"
+      "longitude": "23.60000000",
+      "locales": [
+         {
+            "AR": "داماتشافا"
+         }
+      ]
    },
    {
       "name": "Davyd-Haradok",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.05660000",
-      "longitude": "27.21610000"
+      "longitude": "27.21610000",
+      "locales": [
+         {
+            "AR": "ديفيد هارادوك"
+         }
+      ]
    },
    {
       "name": "Drahichyn",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.18740000",
-      "longitude": "25.15970000"
+      "longitude": "25.15970000",
+      "locales": [
+         {
+            "AR": "درايتشين"
+         }
+      ]
    },
    {
       "name": "Drahichynski Rayon",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.16667000",
-      "longitude": "25.00000000"
+      "longitude": "25.00000000",
+      "locales": [
+         {
+            "AR": "درايتشينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Hantsavichy",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.75800000",
-      "longitude": "26.43000000"
+      "longitude": "26.43000000",
+      "locales": [
+         {
+            "AR": "هانتسافيتشي"
+         }
+      ]
    },
    {
       "name": "Hantsavitski Rayon",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.66667000",
-      "longitude": "26.50000000"
+      "longitude": "26.50000000",
+      "locales": [
+         {
+            "AR": "هانتسافيتسكي رايون"
+         }
+      ]
    },
    {
       "name": "Haradzishcha",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "53.32470000",
-      "longitude": "26.01070000"
+      "longitude": "26.01070000",
+      "locales": [
+         {
+            "AR": "هارادزيشتشا"
+         }
+      ]
    },
    {
       "name": "Horad Baranavichy",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "53.13333000",
-      "longitude": "26.03333000"
+      "longitude": "26.03333000",
+      "locales": [
+         {
+            "AR": "هوراد بارانافيتشي"
+         }
+      ]
    },
    {
       "name": "Horad Brest",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.10000000",
-      "longitude": "23.70000000"
+      "longitude": "23.70000000",
+      "locales": [
+         {
+            "AR": "هوراد بريست"
+         }
+      ]
    },
    {
       "name": "Ivanava",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.14510000",
-      "longitude": "25.53650000"
+      "longitude": "25.53650000",
+      "locales": [
+         {
+            "AR": "إيفانافا"
+         }
+      ]
    },
    {
       "name": "Ivanawski Rayon",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.16667000",
-      "longitude": "25.58333000"
+      "longitude": "25.58333000",
+      "locales": [
+         {
+            "AR": "إيفاناوسكي رايون"
+         }
+      ]
    },
    {
       "name": "Ivatsevichy",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.70900000",
-      "longitude": "25.34010000"
+      "longitude": "25.34010000",
+      "locales": [
+         {
+            "AR": "إيفاتسيفيتشي"
+         }
+      ]
    },
    {
       "name": "Kamyanyets",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.40013000",
-      "longitude": "23.81000000"
+      "longitude": "23.81000000",
+      "locales": [
+         {
+            "AR": "كاميانيتس"
+         }
+      ]
    },
    {
       "name": "Kamyanyetski Rayon",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.41667000",
-      "longitude": "23.66667000"
+      "longitude": "23.66667000",
+      "locales": [
+         {
+            "AR": "كاميانيتسكي رايون"
+         }
+      ]
    },
    {
       "name": "Kamyanyuki",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.55757000",
-      "longitude": "23.80525000"
+      "longitude": "23.80525000",
+      "locales": [
+         {
+            "AR": "كاميانيوكي"
+         }
+      ]
    },
    {
       "name": "Kobryn",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.21380000",
-      "longitude": "24.35640000"
+      "longitude": "24.35640000",
+      "locales": [
+         {
+            "AR": "كوبرين"
+         }
+      ]
    },
    {
       "name": "Kosava",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.75830000",
-      "longitude": "25.15540000"
+      "longitude": "25.15540000",
+      "locales": [
+         {
+            "AR": "كوسافا"
+         }
+      ]
    },
    {
       "name": "Lahishyn",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.33900000",
-      "longitude": "25.98670000"
+      "longitude": "25.98670000",
+      "locales": [
+         {
+            "AR": "لاهيشين"
+         }
+      ]
    },
    {
       "name": "Luninyets",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.24720000",
-      "longitude": "26.80470000"
+      "longitude": "26.80470000",
+      "locales": [
+         {
+            "AR": "لونينيتس"
+         }
+      ]
    },
    {
       "name": "Lyakhavichy",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "53.03880000",
-      "longitude": "26.26560000"
+      "longitude": "26.26560000",
+      "locales": [
+         {
+            "AR": "لياخافيتشي"
+         }
+      ]
    },
    {
       "name": "Malaryta",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "51.79050000",
-      "longitude": "24.07400000"
+      "longitude": "24.07400000",
+      "locales": [
+         {
+            "AR": "ملاريتا"
+         }
+      ]
    },
    {
       "name": "Mikashevichy",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.21730000",
-      "longitude": "27.47600000"
+      "longitude": "27.47600000",
+      "locales": [
+         {
+            "AR": "ميكاشيفيتشي"
+         }
+      ]
    },
    {
       "name": "Motal’",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.31380000",
-      "longitude": "25.60720000"
+      "longitude": "25.60720000",
+      "locales": [
+         {
+            "AR": "موتال"
+         }
+      ]
    },
    {
       "name": "Nyakhachava",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.64400000",
-      "longitude": "25.20270000"
+      "longitude": "25.20270000",
+      "locales": [
+         {
+            "AR": "نياخاتشافا"
+         }
+      ]
    },
    {
       "name": "Pinsk",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.12290000",
-      "longitude": "26.09510000"
+      "longitude": "26.09510000",
+      "locales": [
+         {
+            "AR": "بينسك"
+         }
+      ]
    },
    {
       "name": "Pruzhanski Rayon",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.66667000",
-      "longitude": "24.58333000"
+      "longitude": "24.58333000",
+      "locales": [
+         {
+            "AR": "بروزانسكي رايون"
+         }
+      ]
    },
    {
       "name": "Pruzhany",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.55600000",
-      "longitude": "24.45730000"
+      "longitude": "24.45730000",
+      "locales": [
+         {
+            "AR": "بروزاني"
+         }
+      ]
    },
    {
       "name": "Ruzhany",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.86322000",
-      "longitude": "24.89357000"
+      "longitude": "24.89357000",
+      "locales": [
+         {
+            "AR": "روزاني"
+         }
+      ]
    },
    {
       "name": "Stolin",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "51.89115000",
-      "longitude": "26.84597000"
+      "longitude": "26.84597000",
+      "locales": [
+         {
+            "AR": "ستولين"
+         }
+      ]
    },
    {
       "name": "Stolinski Rayon",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.00000000",
-      "longitude": "27.00000000"
+      "longitude": "27.00000000",
+      "locales": [
+         {
+            "AR": "ستولينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Tsyelyakhany",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.51750000",
-      "longitude": "25.84290000"
+      "longitude": "25.84290000",
+      "locales": [
+         {
+            "AR": "تسيلياخاني"
+         }
+      ]
    },
    {
       "name": "Vysokaye",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.37091000",
-      "longitude": "23.37083000"
+      "longitude": "23.37083000",
+      "locales": [
+         {
+            "AR": "فيسوكاي"
+         }
+      ]
    },
    {
       "name": "Zhabinka",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.19840000",
-      "longitude": "24.01150000"
+      "longitude": "24.01150000",
+      "locales": [
+         {
+            "AR": "زابينكا"
+         }
+      ]
    },
    {
       "name": "Zhabinkawski Rayon",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "52.16667000",
-      "longitude": "24.08333000"
+      "longitude": "24.08333000",
+      "locales": [
+         {
+            "AR": "زابينكاوسكي رايون"
+         }
+      ]
    },
    {
       "name": "Znamenka",
       "countryCode": "BY",
       "stateCode": "BR",
       "latitude": "51.88168000",
-      "longitude": "23.65545000"
+      "longitude": "23.65545000",
+      "locales": [
+         {
+            "AR": "زنامينكا"
+         }
+      ]
    }
 ]

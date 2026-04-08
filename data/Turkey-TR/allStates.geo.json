@@ -4,566 +4,971 @@
       "isoCode": "01",
       "countryCode": "TR",
       "latitude": "37.26123150",
-      "longitude": "35.39050460"
+      "longitude": "35.39050460",
+      "locales": [
+         {
+            "AR": "أضنة"
+         }
+      ]
    },
    {
       "name": "Adıyaman",
       "isoCode": "02",
       "countryCode": "TR",
       "latitude": "37.90782910",
-      "longitude": "38.48499230"
+      "longitude": "38.48499230",
+      "locales": [
+         {
+            "AR": "أديامان"
+         }
+      ]
    },
    {
       "name": "Afyonkarahisar",
       "isoCode": "03",
       "countryCode": "TR",
       "latitude": "38.73910990",
-      "longitude": "30.71200230"
+      "longitude": "30.71200230",
+      "locales": [
+         {
+            "AR": "أفيون قره حصار"
+         }
+      ]
    },
    {
       "name": "Ağrı",
       "isoCode": "04",
       "countryCode": "TR",
       "latitude": "39.62692180",
-      "longitude": "43.02159650"
+      "longitude": "43.02159650",
+      "locales": [
+         {
+            "AR": "أغري"
+         }
+      ]
    },
    {
       "name": "Amasya",
       "isoCode": "05",
       "countryCode": "TR",
       "latitude": "40.65166080",
-      "longitude": "35.90379660"
+      "longitude": "35.90379660",
+      "locales": [
+         {
+            "AR": "أماسيا"
+         }
+      ]
    },
    {
       "name": "Ankara",
       "isoCode": "06",
       "countryCode": "TR",
       "latitude": "39.78052450",
-      "longitude": "32.71813750"
+      "longitude": "32.71813750",
+      "locales": [
+         {
+            "AR": "أنقرة"
+         }
+      ]
    },
    {
       "name": "Antalya",
       "isoCode": "07",
       "countryCode": "TR",
       "latitude": "37.09516720",
-      "longitude": "31.07937050"
+      "longitude": "31.07937050",
+      "locales": [
+         {
+            "AR": "أنطاليا"
+         }
+      ]
    },
    {
       "name": "Artvin",
       "isoCode": "08",
       "countryCode": "TR",
       "latitude": "41.07866400",
-      "longitude": "41.76282230"
+      "longitude": "41.76282230",
+      "locales": [
+         {
+            "AR": "آرتفين"
+         }
+      ]
    },
    {
       "name": "Aydın",
       "isoCode": "09",
       "countryCode": "TR",
       "latitude": "37.81170330",
-      "longitude": "28.48639630"
+      "longitude": "28.48639630",
+      "locales": [
+         {
+            "AR": "أيدين"
+         }
+      ]
    },
    {
       "name": "Balıkesir",
       "isoCode": "10",
       "countryCode": "TR",
       "latitude": "39.76167820",
-      "longitude": "28.11226790"
+      "longitude": "28.11226790",
+      "locales": [
+         {
+            "AR": "باليكسير"
+         }
+      ]
    },
    {
       "name": "Bilecik",
       "isoCode": "11",
       "countryCode": "TR",
       "latitude": "40.05665550",
-      "longitude": "30.06652360"
+      "longitude": "30.06652360",
+      "locales": [
+         {
+            "AR": "بيلجيك"
+         }
+      ]
    },
    {
       "name": "Bingöl",
       "isoCode": "12",
       "countryCode": "TR",
       "latitude": "39.06263540",
-      "longitude": "40.76960950"
+      "longitude": "40.76960950",
+      "locales": [
+         {
+            "AR": "بينجول"
+         }
+      ]
    },
    {
       "name": "Bitlis",
       "isoCode": "13",
       "countryCode": "TR",
       "latitude": "38.65231330",
-      "longitude": "42.42020280"
+      "longitude": "42.42020280",
+      "locales": [
+         {
+            "AR": "بيتليس"
+         }
+      ]
    },
    {
       "name": "Bolu",
       "isoCode": "14",
       "countryCode": "TR",
       "latitude": "40.57597660",
-      "longitude": "31.57880860"
+      "longitude": "31.57880860",
+      "locales": [
+         {
+            "AR": "بولو"
+         }
+      ]
    },
    {
       "name": "Burdur",
       "isoCode": "15",
       "countryCode": "TR",
       "latitude": "37.46126690",
-      "longitude": "30.06652360"
+      "longitude": "30.06652360",
+      "locales": [
+         {
+            "AR": "بوردور"
+         }
+      ]
    },
    {
       "name": "Bursa",
       "isoCode": "16",
       "countryCode": "TR",
       "latitude": "40.06554590",
-      "longitude": "29.23207840"
+      "longitude": "29.23207840",
+      "locales": [
+         {
+            "AR": "بورصة"
+         }
+      ]
    },
    {
       "name": "Çanakkale",
       "isoCode": "17",
       "countryCode": "TR",
       "latitude": "40.05101040",
-      "longitude": "26.98524220"
+      "longitude": "26.98524220",
+      "locales": [
+         {
+            "AR": "تشاناكالي"
+         }
+      ]
    },
    {
       "name": "Çankırı",
       "isoCode": "18",
       "countryCode": "TR",
       "latitude": "40.53690730",
-      "longitude": "33.58838930"
+      "longitude": "33.58838930",
+      "locales": [
+         {
+            "AR": "تشانكيري"
+         }
+      ]
    },
    {
       "name": "Çorum",
       "isoCode": "19",
       "countryCode": "TR",
       "latitude": "40.49982110",
-      "longitude": "34.59862630"
+      "longitude": "34.59862630",
+      "locales": [
+         {
+            "AR": "كوروم"
+         }
+      ]
    },
    {
       "name": "Denizli",
       "isoCode": "20",
       "countryCode": "TR",
       "latitude": "37.61283950",
-      "longitude": "29.23207840"
+      "longitude": "29.23207840",
+      "locales": [
+         {
+            "AR": "دنيزلي"
+         }
+      ]
    },
    {
       "name": "Diyarbakır",
       "isoCode": "21",
       "countryCode": "TR",
       "latitude": "38.10663720",
-      "longitude": "40.54268960"
+      "longitude": "40.54268960",
+      "locales": [
+         {
+            "AR": "ديار بكر"
+         }
+      ]
    },
    {
       "name": "Edirne",
       "isoCode": "22",
       "countryCode": "TR",
       "latitude": "41.15172220",
-      "longitude": "26.51379640"
+      "longitude": "26.51379640",
+      "locales": [
+         {
+            "AR": "أدرنة"
+         }
+      ]
    },
    {
       "name": "Elazığ",
       "isoCode": "23",
       "countryCode": "TR",
       "latitude": "38.49648040",
-      "longitude": "39.21990290"
+      "longitude": "39.21990290",
+      "locales": [
+         {
+            "AR": "إيلازيغ"
+         }
+      ]
    },
    {
       "name": "Erzincan",
       "isoCode": "24",
       "countryCode": "TR",
       "latitude": "39.76819140",
-      "longitude": "39.05013060"
+      "longitude": "39.05013060",
+      "locales": [
+         {
+            "AR": "ارزينجان"
+         }
+      ]
    },
    {
       "name": "Erzurum",
       "isoCode": "25",
       "countryCode": "TR",
       "latitude": "40.07467990",
-      "longitude": "41.66945620"
+      "longitude": "41.66945620",
+      "locales": [
+         {
+            "AR": "أرضروم"
+         }
+      ]
    },
    {
       "name": "Eskişehir",
       "isoCode": "26",
       "countryCode": "TR",
       "latitude": "39.63296570",
-      "longitude": "31.26263660"
+      "longitude": "31.26263660",
+      "locales": [
+         {
+            "AR": "اسكيشهير"
+         }
+      ]
    },
    {
       "name": "Gaziantep",
       "isoCode": "27",
       "countryCode": "TR",
       "latitude": "37.07638820",
-      "longitude": "37.38272340"
+      "longitude": "37.38272340",
+      "locales": [
+         {
+            "AR": "غازي عنتاب"
+         }
+      ]
    },
    {
       "name": "Giresun",
       "isoCode": "28",
       "countryCode": "TR",
       "latitude": "40.64616720",
-      "longitude": "38.59355110"
+      "longitude": "38.59355110",
+      "locales": [
+         {
+            "AR": "غيرسون"
+         }
+      ]
    },
    {
       "name": "Gümüşhane",
       "isoCode": "29",
       "countryCode": "TR",
       "latitude": "40.28036730",
-      "longitude": "39.31432530"
+      "longitude": "39.31432530",
+      "locales": [
+         {
+            "AR": "جوموشان"
+         }
+      ]
    },
    {
       "name": "Hakkâri",
       "isoCode": "30",
       "countryCode": "TR",
       "latitude": "37.44593190",
-      "longitude": "43.74498410"
+      "longitude": "43.74498410",
+      "locales": [
+         {
+            "AR": "هكاري"
+         }
+      ]
    },
    {
       "name": "Hatay",
       "isoCode": "31",
       "countryCode": "TR",
       "latitude": "36.40184880",
-      "longitude": "36.34980970"
+      "longitude": "36.34980970",
+      "locales": [
+         {
+            "AR": "هاتاي"
+         }
+      ]
    },
    {
       "name": "Isparta",
       "isoCode": "32",
       "countryCode": "TR",
       "latitude": "38.02114640",
-      "longitude": "31.07937050"
+      "longitude": "31.07937050",
+      "locales": [
+         {
+            "AR": "إسبرطة"
+         }
+      ]
    },
    {
       "name": "Mersin",
       "isoCode": "33",
       "countryCode": "TR",
       "latitude": "36.81208580",
-      "longitude": "34.64147500"
+      "longitude": "34.64147500",
+      "locales": [
+         {
+            "AR": "مرسين"
+         }
+      ]
    },
    {
       "name": "Istanbul",
       "isoCode": "34",
       "countryCode": "TR",
       "latitude": "41.16343020",
-      "longitude": "28.76644080"
+      "longitude": "28.76644080",
+      "locales": [
+         {
+            "AR": "اسطنبول"
+         }
+      ]
    },
    {
       "name": "İzmir",
       "isoCode": "35",
       "countryCode": "TR",
       "latitude": "38.35916930",
-      "longitude": "27.26761160"
+      "longitude": "27.26761160",
+      "locales": [
+         {
+            "AR": "إزمير"
+         }
+      ]
    },
    {
       "name": "Kars",
       "isoCode": "36",
       "countryCode": "TR",
       "latitude": "40.28076360",
-      "longitude": "42.99195270"
+      "longitude": "42.99195270",
+      "locales": [
+         {
+            "AR": "كارس"
+         }
+      ]
    },
    {
       "name": "Kastamonu",
       "isoCode": "37",
       "countryCode": "TR",
       "latitude": "41.41038630",
-      "longitude": "33.69983340"
+      "longitude": "33.69983340",
+      "locales": [
+         {
+            "AR": "كاستامونو"
+         }
+      ]
    },
    {
       "name": "Kayseri",
       "isoCode": "38",
       "countryCode": "TR",
       "latitude": "38.62568540",
-      "longitude": "35.74068820"
+      "longitude": "35.74068820",
+      "locales": [
+         {
+            "AR": "قيصري"
+         }
+      ]
    },
    {
       "name": "Kırklareli",
       "isoCode": "39",
       "countryCode": "TR",
       "latitude": "41.72597950",
-      "longitude": "27.48383900"
+      "longitude": "27.48383900",
+      "locales": [
+         {
+            "AR": "كيركلاريلي"
+         }
+      ]
    },
    {
       "name": "Kırşehir",
       "isoCode": "40",
       "countryCode": "TR",
       "latitude": "39.22689050",
-      "longitude": "33.97500180"
+      "longitude": "33.97500180",
+      "locales": [
+         {
+            "AR": "كيرشهير"
+         }
+      ]
    },
    {
       "name": "Kocaeli",
       "isoCode": "41",
       "countryCode": "TR",
       "latitude": "40.85327040",
-      "longitude": "29.88152030"
+      "longitude": "29.88152030",
+      "locales": [
+         {
+            "AR": "كوجالي"
+         }
+      ]
    },
    {
       "name": "Konya",
       "isoCode": "42",
       "countryCode": "TR",
       "latitude": "37.98381340",
-      "longitude": "32.71813750"
+      "longitude": "32.71813750",
+      "locales": [
+         {
+            "AR": "قونية"
+         }
+      ]
    },
    {
       "name": "Kütahya",
       "isoCode": "43",
       "countryCode": "TR",
       "latitude": "39.35813700",
-      "longitude": "29.60354950"
+      "longitude": "29.60354950",
+      "locales": [
+         {
+            "AR": "كوتاهيا"
+         }
+      ]
    },
    {
       "name": "Malatya",
       "isoCode": "44",
       "countryCode": "TR",
       "latitude": "38.40150570",
-      "longitude": "37.95362980"
+      "longitude": "37.95362980",
+      "locales": [
+         {
+            "AR": "ملاطية"
+         }
+      ]
    },
    {
       "name": "Manisa",
       "isoCode": "45",
       "countryCode": "TR",
       "latitude": "38.84193730",
-      "longitude": "28.11226790"
+      "longitude": "28.11226790",
+      "locales": [
+         {
+            "AR": "مانيسا"
+         }
+      ]
    },
    {
       "name": "Kahramanmaraş",
       "isoCode": "46",
       "countryCode": "TR",
       "latitude": "37.75030360",
-      "longitude": "36.95410700"
+      "longitude": "36.95410700",
+      "locales": [
+         {
+            "AR": "كهرمان مرعش"
+         }
+      ]
    },
    {
       "name": "Mardin",
       "isoCode": "47",
       "countryCode": "TR",
       "latitude": "37.34429290",
-      "longitude": "40.61964870"
+      "longitude": "40.61964870",
+      "locales": [
+         {
+            "AR": "ماردين"
+         }
+      ]
    },
    {
       "name": "Muğla",
       "isoCode": "48",
       "countryCode": "TR",
       "latitude": "37.18358190",
-      "longitude": "28.48639630"
+      "longitude": "28.48639630",
+      "locales": [
+         {
+            "AR": "موغلا"
+         }
+      ]
    },
    {
       "name": "Muş",
       "isoCode": "49",
       "countryCode": "TR",
       "latitude": "38.94618880",
-      "longitude": "41.75389310"
+      "longitude": "41.75389310",
+      "locales": [
+         {
+            "AR": "كثير"
+         }
+      ]
    },
    {
       "name": "Nevşehir",
       "isoCode": "50",
       "countryCode": "TR",
       "latitude": "38.69393990",
-      "longitude": "34.68565090"
+      "longitude": "34.68565090",
+      "locales": [
+         {
+            "AR": "نفسهير"
+         }
+      ]
    },
    {
       "name": "Niğde",
       "isoCode": "51",
       "countryCode": "TR",
       "latitude": "38.09930860",
-      "longitude": "34.68565090"
+      "longitude": "34.68565090",
+      "locales": [
+         {
+            "AR": "نيغدة"
+         }
+      ]
    },
    {
       "name": "Ordu",
       "isoCode": "52",
       "countryCode": "TR",
       "latitude": "40.79905800",
-      "longitude": "37.38990050"
+      "longitude": "37.38990050",
+      "locales": [
+         {
+            "AR": "أوردو"
+         }
+      ]
    },
    {
       "name": "Rize",
       "isoCode": "53",
       "countryCode": "TR",
       "latitude": "40.95814970",
-      "longitude": "40.92269850"
+      "longitude": "40.92269850",
+      "locales": [
+         {
+            "AR": "ريزي"
+         }
+      ]
    },
    {
       "name": "Sakarya",
       "isoCode": "54",
       "countryCode": "TR",
       "latitude": "40.78885500",
-      "longitude": "30.40595400"
+      "longitude": "30.40595400",
+      "locales": [
+         {
+            "AR": "سكاريا"
+         }
+      ]
    },
    {
       "name": "Samsun",
       "isoCode": "55",
       "countryCode": "TR",
       "latitude": "41.18648590",
-      "longitude": "36.13226780"
+      "longitude": "36.13226780",
+      "locales": [
+         {
+            "AR": "سامسون"
+         }
+      ]
    },
    {
       "name": "Siirt",
       "isoCode": "56",
       "countryCode": "TR",
       "latitude": "37.86588620",
-      "longitude": "42.14945230"
+      "longitude": "42.14945230",
+      "locales": [
+         {
+            "AR": "سيرت"
+         }
+      ]
    },
    {
       "name": "Sinop",
       "isoCode": "57",
       "countryCode": "TR",
       "latitude": "41.55947490",
-      "longitude": "34.85805320"
+      "longitude": "34.85805320",
+      "locales": [
+         {
+            "AR": "سينوب"
+         }
+      ]
    },
    {
       "name": "Sivas",
       "isoCode": "58",
       "countryCode": "TR",
       "latitude": "39.44880390",
-      "longitude": "37.12944970"
+      "longitude": "37.12944970",
+      "locales": [
+         {
+            "AR": "سيفاس"
+         }
+      ]
    },
    {
       "name": "Tekirdağ",
       "isoCode": "59",
       "countryCode": "TR",
       "latitude": "41.11212270",
-      "longitude": "27.26761160"
+      "longitude": "27.26761160",
+      "locales": [
+         {
+            "AR": "تيكيرداغ"
+         }
+      ]
    },
    {
       "name": "Tokat",
       "isoCode": "60",
       "countryCode": "TR",
       "latitude": "40.39027130",
-      "longitude": "36.62518630"
+      "longitude": "36.62518630",
+      "locales": [
+         {
+            "AR": "توكات"
+         }
+      ]
    },
    {
       "name": "Trabzon",
       "isoCode": "61",
       "countryCode": "TR",
       "latitude": "40.79924100",
-      "longitude": "39.58479440"
+      "longitude": "39.58479440",
+      "locales": [
+         {
+            "AR": "طرابزون"
+         }
+      ]
    },
    {
       "name": "Tunceli",
       "isoCode": "62",
       "countryCode": "TR",
       "latitude": "39.30735540",
-      "longitude": "39.43877780"
+      "longitude": "39.43877780",
+      "locales": [
+         {
+            "AR": "تونجلي"
+         }
+      ]
    },
    {
       "name": "Şanlıurfa",
       "isoCode": "63",
       "countryCode": "TR",
       "latitude": "37.35691020",
-      "longitude": "39.15436770"
+      "longitude": "39.15436770",
+      "locales": [
+         {
+            "AR": "شانلي أورفا"
+         }
+      ]
    },
    {
       "name": "Uşak",
       "isoCode": "64",
       "countryCode": "TR",
       "latitude": "38.54313190",
-      "longitude": "29.23207840"
+      "longitude": "29.23207840",
+      "locales": [
+         {
+            "AR": "أوشاك"
+         }
+      ]
    },
    {
       "name": "Van",
       "isoCode": "65",
       "countryCode": "TR",
       "latitude": "38.36794170",
-      "longitude": "43.71827870"
+      "longitude": "43.71827870",
+      "locales": [
+         {
+            "AR": "فان"
+         }
+      ]
    },
    {
       "name": "Yozgat",
       "isoCode": "66",
       "countryCode": "TR",
       "latitude": "39.72719790",
-      "longitude": "35.10778580"
+      "longitude": "35.10778580",
+      "locales": [
+         {
+            "AR": "يوزغات"
+         }
+      ]
    },
    {
       "name": "Zonguldak",
       "isoCode": "67",
       "countryCode": "TR",
       "latitude": "41.31249170",
-      "longitude": "31.85982510"
+      "longitude": "31.85982510",
+      "locales": [
+         {
+            "AR": "زونجولداك"
+         }
+      ]
    },
    {
       "name": "Aksaray",
       "isoCode": "68",
       "countryCode": "TR",
       "latitude": "38.33520430",
-      "longitude": "33.97500180"
+      "longitude": "33.97500180",
+      "locales": [
+         {
+            "AR": "أكساراي"
+         }
+      ]
    },
    {
       "name": "Bayburt",
       "isoCode": "69",
       "countryCode": "TR",
       "latitude": "40.26032000",
-      "longitude": "40.22804800"
+      "longitude": "40.22804800",
+      "locales": [
+         {
+            "AR": "بايبورت"
+         }
+      ]
    },
    {
       "name": "Karaman",
       "isoCode": "70",
       "countryCode": "TR",
       "latitude": "37.24363360",
-      "longitude": "33.61757700"
+      "longitude": "33.61757700",
+      "locales": [
+         {
+            "AR": "كارامان"
+         }
+      ]
    },
    {
       "name": "Kırıkkale",
       "isoCode": "71",
       "countryCode": "TR",
       "latitude": "39.88768780",
-      "longitude": "33.75552480"
+      "longitude": "33.75552480",
+      "locales": [
+         {
+            "AR": "كيريكالي"
+         }
+      ]
    },
    {
       "name": "Batman",
       "isoCode": "72",
       "countryCode": "TR",
       "latitude": "37.83624960",
-      "longitude": "41.36057390"
+      "longitude": "41.36057390",
+      "locales": [
+         {
+            "AR": "باتمان"
+         }
+      ]
    },
    {
       "name": "Şırnak",
       "isoCode": "73",
       "countryCode": "TR",
       "latitude": "37.41874810",
-      "longitude": "42.49183380"
+      "longitude": "42.49183380",
+      "locales": [
+         {
+            "AR": "شرناق"
+         }
+      ]
    },
    {
       "name": "Bartın",
       "isoCode": "74",
       "countryCode": "TR",
       "latitude": "41.58105090",
-      "longitude": "32.46097940"
+      "longitude": "32.46097940",
+      "locales": [
+         {
+            "AR": "بارتين"
+         }
+      ]
    },
    {
       "name": "Ardahan",
       "isoCode": "75",
       "countryCode": "TR",
       "latitude": "41.11129640",
-      "longitude": "42.78316740"
+      "longitude": "42.78316740",
+      "locales": [
+         {
+            "AR": "أردهان"
+         }
+      ]
    },
    {
       "name": "Iğdır",
       "isoCode": "76",
       "countryCode": "TR",
       "latitude": "39.88798410",
-      "longitude": "44.00483650"
+      "longitude": "44.00483650",
+      "locales": [
+         {
+            "AR": "إغدير"
+         }
+      ]
    },
    {
       "name": "Yalova",
       "isoCode": "77",
       "countryCode": "TR",
       "latitude": "40.57759860",
-      "longitude": "29.20883030"
+      "longitude": "29.20883030",
+      "locales": [
+         {
+            "AR": "يالوفا"
+         }
+      ]
    },
    {
       "name": "Karabük",
       "isoCode": "78",
       "countryCode": "TR",
       "latitude": "41.18748900",
-      "longitude": "32.74174190"
+      "longitude": "32.74174190",
+      "locales": [
+         {
+            "AR": "كارابوك"
+         }
+      ]
    },
    {
       "name": "Kilis",
       "isoCode": "79",
       "countryCode": "TR",
       "latitude": "36.82047750",
-      "longitude": "37.16873390"
+      "longitude": "37.16873390",
+      "locales": [
+         {
+            "AR": "كيليس"
+         }
+      ]
    },
    {
       "name": "Osmaniye",
       "isoCode": "80",
       "countryCode": "TR",
       "latitude": "37.21302580",
-      "longitude": "36.17626150"
+      "longitude": "36.17626150",
+      "locales": [
+         {
+            "AR": "عثمانية"
+         }
+      ]
    },
    {
       "name": "Düzce",
       "isoCode": "81",
       "countryCode": "TR",
       "latitude": "40.87705310",
-      "longitude": "31.31927130"
+      "longitude": "31.31927130",
+      "locales": [
+         {
+            "AR": "دوزجي"
+         }
+      ]
    }
 ]

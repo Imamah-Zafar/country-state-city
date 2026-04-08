@@ -2,16 +2,31 @@
    {
       "name": "Naro Moru",
       "countryCode": "KE",
-      "stateCode": "36"
+      "stateCode": "36",
+      "locales": [
+         {
+            "AR": "نارو مورو"
+         }
+      ]
    },
    {
       "name": "Nyeri",
       "countryCode": "KE",
-      "stateCode": "36"
+      "stateCode": "36",
+      "locales": [
+         {
+            "AR": "نيري"
+         }
+      ]
    },
    {
       "name": "Othaya",
       "countryCode": "KE",
-      "stateCode": "36"
+      "stateCode": "36",
+      "locales": [
+         {
+            "AR": "عثيا"
+         }
+      ]
    }
 ]

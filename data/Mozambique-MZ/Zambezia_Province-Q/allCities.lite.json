@@ -2,16 +2,31 @@
    {
       "name": "Alto Molócuè",
       "countryCode": "MZ",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "ألتو مولوكوي"
+         }
+      ]
    },
    {
       "name": "Chinde",
       "countryCode": "MZ",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "تشيندي"
+         }
+      ]
    },
    {
       "name": "Quelimane",
       "countryCode": "MZ",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "كيليماني"
+         }
+      ]
    }
 ]

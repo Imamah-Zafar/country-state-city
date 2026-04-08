@@ -4,223 +4,383 @@
       "isoCode": "AGU",
       "countryCode": "MX",
       "latitude": "21.88525620",
-      "longitude": "-102.29156770"
+      "longitude": "-102.29156770",
+      "locales": [
+         {
+            "AR": "أغواسكاليينتس"
+         }
+      ]
    },
    {
       "name": "Baja California",
       "isoCode": "BCN",
       "countryCode": "MX",
       "latitude": "30.84063380",
-      "longitude": "-115.28375850"
+      "longitude": "-115.28375850",
+      "locales": [
+         {
+            "AR": "باجا كاليفورنيا"
+         }
+      ]
    },
    {
       "name": "Baja California Sur",
       "isoCode": "BCS",
       "countryCode": "MX",
       "latitude": "26.04444460",
-      "longitude": "-111.66607250"
+      "longitude": "-111.66607250",
+      "locales": [
+         {
+            "AR": "باجا كاليفورنيا سور"
+         }
+      ]
    },
    {
       "name": "Campeche",
       "isoCode": "CAM",
       "countryCode": "MX",
       "latitude": "19.83012510",
-      "longitude": "-90.53490870"
+      "longitude": "-90.53490870",
+      "locales": [
+         {
+            "AR": "كامبيتشي"
+         }
+      ]
    },
    {
       "name": "Ciudad de México",
       "isoCode": "CDMX",
       "countryCode": "MX",
       "latitude": "19.43260770",
-      "longitude": "-99.13320800"
+      "longitude": "-99.13320800",
+      "locales": [
+         {
+            "AR": "مدينة المكسيك"
+         }
+      ]
    },
    {
       "name": "Chihuahua",
       "isoCode": "CHH",
       "countryCode": "MX",
       "latitude": "28.63299570",
-      "longitude": "-106.06910040"
+      "longitude": "-106.06910040",
+      "locales": [
+         {
+            "AR": "تشيهواهوا"
+         }
+      ]
    },
    {
       "name": "Chiapas",
       "isoCode": "CHP",
       "countryCode": "MX",
       "latitude": "16.75693180",
-      "longitude": "-93.12923530"
+      "longitude": "-93.12923530",
+      "locales": [
+         {
+            "AR": "تشياباس"
+         }
+      ]
    },
    {
       "name": "Coahuila de Zaragoza",
       "isoCode": "COA",
       "countryCode": "MX",
       "latitude": "27.05867600",
-      "longitude": "-101.70682940"
+      "longitude": "-101.70682940",
+      "locales": [
+         {
+            "AR": "كواويلا دي سرقسطة"
+         }
+      ]
    },
    {
       "name": "Colima",
       "isoCode": "COL",
       "countryCode": "MX",
       "latitude": "19.24523420",
-      "longitude": "-103.72408680"
+      "longitude": "-103.72408680",
+      "locales": [
+         {
+            "AR": "كوليما"
+         }
+      ]
    },
    {
       "name": "Durango",
       "isoCode": "DUR",
       "countryCode": "MX",
       "latitude": "37.27528000",
-      "longitude": "-107.88006670"
+      "longitude": "-107.88006670",
+      "locales": [
+         {
+            "AR": "دورانجو"
+         }
+      ]
    },
    {
       "name": "Guerrero",
       "isoCode": "GRO",
       "countryCode": "MX",
       "latitude": "17.43919260",
-      "longitude": "-99.54509740"
+      "longitude": "-99.54509740",
+      "locales": [
+         {
+            "AR": "غيريرو"
+         }
+      ]
    },
    {
       "name": "Guanajuato",
       "isoCode": "GUA",
       "countryCode": "MX",
       "latitude": "21.01901450",
-      "longitude": "-101.25735860"
+      "longitude": "-101.25735860",
+      "locales": [
+         {
+            "AR": "غواناخواتو"
+         }
+      ]
    },
    {
       "name": "Hidalgo",
       "isoCode": "HID",
       "countryCode": "MX",
       "latitude": "26.10035470",
-      "longitude": "-98.26306840"
+      "longitude": "-98.26306840",
+      "locales": [
+         {
+            "AR": "هيدالجو"
+         }
+      ]
    },
    {
       "name": "Jalisco",
       "isoCode": "JAL",
       "countryCode": "MX",
       "latitude": "20.65953820",
-      "longitude": "-103.34943760"
+      "longitude": "-103.34943760",
+      "locales": [
+         {
+            "AR": "خاليسكو"
+         }
+      ]
    },
    {
       "name": "Estado de México",
       "isoCode": "MEX",
       "countryCode": "MX",
       "latitude": "23.63450100",
-      "longitude": "-102.55278400"
+      "longitude": "-102.55278400",
+      "locales": [
+         {
+            "AR": "دولة المكسيك"
+         }
+      ]
    },
    {
       "name": "Michoacán de Ocampo",
       "isoCode": "MIC",
       "countryCode": "MX",
       "latitude": "19.56651920",
-      "longitude": "-101.70682940"
+      "longitude": "-101.70682940",
+      "locales": [
+         {
+            "AR": "ميتشواكان دي أوكامبو"
+         }
+      ]
    },
    {
       "name": "Morelos",
       "isoCode": "MOR",
       "countryCode": "MX",
       "latitude": "18.68130490",
-      "longitude": "-99.10134980"
+      "longitude": "-99.10134980",
+      "locales": [
+         {
+            "AR": "موريلوس"
+         }
+      ]
    },
    {
       "name": "Nayarit",
       "isoCode": "NAY",
       "countryCode": "MX",
       "latitude": "21.75138440",
-      "longitude": "-104.84546190"
+      "longitude": "-104.84546190",
+      "locales": [
+         {
+            "AR": "ناياريت"
+         }
+      ]
    },
    {
       "name": "Nuevo León",
       "isoCode": "NLE",
       "countryCode": "MX",
       "latitude": "25.59217200",
-      "longitude": "-99.99619470"
+      "longitude": "-99.99619470",
+      "locales": [
+         {
+            "AR": "نويفو ليون"
+         }
+      ]
    },
    {
       "name": "Oaxaca",
       "isoCode": "OAX",
       "countryCode": "MX",
       "latitude": "17.07318420",
-      "longitude": "-96.72658890"
+      "longitude": "-96.72658890",
+      "locales": [
+         {
+            "AR": "أواكساكا"
+         }
+      ]
    },
    {
       "name": "Puebla",
       "isoCode": "PUE",
       "countryCode": "MX",
       "latitude": "19.04143980",
-      "longitude": "-98.20627270"
+      "longitude": "-98.20627270",
+      "locales": [
+         {
+            "AR": "بويبلا"
+         }
+      ]
    },
    {
       "name": "Querétaro",
       "isoCode": "QUE",
       "countryCode": "MX",
       "latitude": "20.58879320",
-      "longitude": "-100.38988810"
+      "longitude": "-100.38988810",
+      "locales": [
+         {
+            "AR": "كويريتارو"
+         }
+      ]
    },
    {
       "name": "Quintana Roo",
       "isoCode": "ROO",
       "countryCode": "MX",
       "latitude": "19.18173930",
-      "longitude": "-88.47913760"
+      "longitude": "-88.47913760",
+      "locales": [
+         {
+            "AR": "كوينتانا رو"
+         }
+      ]
    },
    {
       "name": "Sinaloa",
       "isoCode": "SIN",
       "countryCode": "MX",
       "latitude": "25.17210910",
-      "longitude": "-107.47951730"
+      "longitude": "-107.47951730",
+      "locales": [
+         {
+            "AR": "سينالوا"
+         }
+      ]
    },
    {
       "name": "San Luis Potosí",
       "isoCode": "SLP",
       "countryCode": "MX",
       "latitude": "22.15646990",
-      "longitude": "-100.98554090"
+      "longitude": "-100.98554090",
+      "locales": [
+         {
+            "AR": "سان لويس بوتوسي"
+         }
+      ]
    },
    {
       "name": "Sonora",
       "isoCode": "SON",
       "countryCode": "MX",
       "latitude": "37.98294960",
-      "longitude": "-120.38217240"
+      "longitude": "-120.38217240",
+      "locales": [
+         {
+            "AR": "سونورا"
+         }
+      ]
    },
    {
       "name": "Tabasco",
       "isoCode": "TAB",
       "countryCode": "MX",
       "latitude": "17.84091730",
-      "longitude": "-92.61892730"
+      "longitude": "-92.61892730",
+      "locales": [
+         {
+            "AR": "تاباسكو"
+         }
+      ]
    },
    {
       "name": "Tamaulipas",
       "isoCode": "TAM",
       "countryCode": "MX",
       "latitude": "24.26694000",
-      "longitude": "-98.83627550"
+      "longitude": "-98.83627550",
+      "locales": [
+         {
+            "AR": "تاماوليباس"
+         }
+      ]
    },
    {
       "name": "Tlaxcala",
       "isoCode": "TLA",
       "countryCode": "MX",
       "latitude": "19.31815400",
-      "longitude": "-98.23749540"
+      "longitude": "-98.23749540",
+      "locales": [
+         {
+            "AR": "تلاكسكالا"
+         }
+      ]
    },
    {
       "name": "Veracruz de Ignacio de la Llave",
       "isoCode": "VER",
       "countryCode": "MX",
       "latitude": "19.17377300",
-      "longitude": "-96.13422410"
+      "longitude": "-96.13422410",
+      "locales": [
+         {
+            "AR": "فيراكروز دي إجناسيو دي لا لاف"
+         }
+      ]
    },
    {
       "name": "Yucatán",
       "isoCode": "YUC",
       "countryCode": "MX",
       "latitude": "20.70987860",
-      "longitude": "-89.09433770"
+      "longitude": "-89.09433770",
+      "locales": [
+         {
+            "AR": "يوكاتان"
+         }
+      ]
    },
    {
       "name": "Zacatecas",
       "isoCode": "ZAC",
       "countryCode": "MX",
       "latitude": "22.77085550",
-      "longitude": "-102.58324260"
+      "longitude": "-102.58324260",
+      "locales": [
+         {
+            "AR": "زاكاتيكاس"
+         }
+      ]
    }
 ]

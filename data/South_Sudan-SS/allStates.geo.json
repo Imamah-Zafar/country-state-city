@@ -4,69 +4,119 @@
       "isoCode": "BN",
       "countryCode": "SS",
       "latitude": "8.53604490",
-      "longitude": "26.79678490"
+      "longitude": "26.79678490",
+      "locales": [
+         {
+            "AR": "شمال بحر الغزال"
+         }
+      ]
    },
    {
       "name": "Western Bahr el Ghazal",
       "isoCode": "BW",
       "countryCode": "SS",
       "latitude": "8.64523990",
-      "longitude": "25.28375850"
+      "longitude": "25.28375850",
+      "locales": [
+         {
+            "AR": "غرب بحر الغزال"
+         }
+      ]
    },
    {
       "name": "Central Equatoria",
       "isoCode": "EC",
       "countryCode": "SS",
       "latitude": "4.61440630",
-      "longitude": "31.26263660"
+      "longitude": "31.26263660",
+      "locales": [
+         {
+            "AR": "الاستوائية الوسطى"
+         }
+      ]
    },
    {
       "name": "Eastern Equatoria",
       "isoCode": "EE",
       "countryCode": "SS",
       "latitude": "5.06929950",
-      "longitude": "33.43835300"
+      "longitude": "33.43835300",
+      "locales": [
+         {
+            "AR": "شرق الاستوائية"
+         }
+      ]
    },
    {
       "name": "Western Equatoria",
       "isoCode": "EW",
       "countryCode": "SS",
       "latitude": "5.34717990",
-      "longitude": "28.29943500"
+      "longitude": "28.29943500",
+      "locales": [
+         {
+            "AR": "ولاية غرب الاستوائية"
+         }
+      ]
    },
    {
       "name": "Jonglei State",
       "isoCode": "JG",
       "countryCode": "SS",
       "latitude": "7.18196190",
-      "longitude": "32.35609520"
+      "longitude": "32.35609520",
+      "locales": [
+         {
+            "AR": "ولاية جونقلي"
+         }
+      ]
    },
    {
       "name": "Lakes",
       "isoCode": "LK",
       "countryCode": "SS",
       "latitude": "37.16282550",
-      "longitude": "-95.69116230"
+      "longitude": "-95.69116230",
+      "locales": [
+         {
+            "AR": "البحيرات"
+         }
+      ]
    },
    {
       "name": "Upper Nile",
       "isoCode": "NU",
       "countryCode": "SS",
       "latitude": "9.88942020",
-      "longitude": "32.71813750"
+      "longitude": "32.71813750",
+      "locales": [
+         {
+            "AR": "أعالي النيل"
+         }
+      ]
    },
    {
       "name": "Unity",
       "isoCode": "UY",
       "countryCode": "SS",
       "latitude": "37.78712760",
-      "longitude": "-122.40340790"
+      "longitude": "-122.40340790",
+      "locales": [
+         {
+            "AR": "الوحدة"
+         }
+      ]
    },
    {
       "name": "Warrap",
       "isoCode": "WR",
       "countryCode": "SS",
       "latitude": "8.08862380",
-      "longitude": "28.64106410"
+      "longitude": "28.64106410",
+      "locales": [
+         {
+            "AR": "واراب"
+         }
+      ]
    }
 ]

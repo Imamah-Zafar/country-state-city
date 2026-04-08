@@ -2,11 +2,21 @@
    {
       "name": "Potters Village",
       "countryCode": "AG",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "قرية الخزافين"
+         }
+      ]
    },
    {
       "name": "Saint John’s",
       "countryCode": "AG",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "سانت جون"
+         }
+      ]
    }
 ]

@@ -4,20 +4,35 @@
       "countryCode": "EG",
       "stateCode": "C",
       "latitude": "30.06263000",
-      "longitude": "31.24967000"
+      "longitude": "31.24967000",
+      "locales": [
+         {
+            "AR": "القاهرة"
+         }
+      ]
    },
    {
       "name": "New Cairo",
       "countryCode": "EG",
       "stateCode": "C",
       "latitude": "30.03000000",
-      "longitude": "31.47000000"
+      "longitude": "31.47000000",
+      "locales": [
+         {
+            "AR": "القاهرة الجديدة"
+         }
+      ]
    },
    {
       "name": "Ḩalwān",
       "countryCode": "EG",
       "stateCode": "C",
       "latitude": "29.84144000",
-      "longitude": "31.30084000"
+      "longitude": "31.30084000",
+      "locales": [
+         {
+            "AR": "حلوان"
+         }
+      ]
    }
 ]

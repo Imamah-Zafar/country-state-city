@@ -2,46 +2,91 @@
    {
       "name": "Eastern Cape",
       "isoCode": "EC",
-      "countryCode": "ZA"
+      "countryCode": "ZA",
+      "locales": [
+         {
+            "AR": "كيب الشرقية"
+         }
+      ]
    },
    {
       "name": "Free State",
       "isoCode": "FS",
-      "countryCode": "ZA"
+      "countryCode": "ZA",
+      "locales": [
+         {
+            "AR": "الدولة الحرة"
+         }
+      ]
    },
    {
       "name": "Gauteng",
       "isoCode": "GP",
-      "countryCode": "ZA"
+      "countryCode": "ZA",
+      "locales": [
+         {
+            "AR": "غوتنغ"
+         }
+      ]
    },
    {
       "name": "KwaZulu-Natal",
       "isoCode": "KZN",
-      "countryCode": "ZA"
+      "countryCode": "ZA",
+      "locales": [
+         {
+            "AR": "كوازولو ناتال"
+         }
+      ]
    },
    {
       "name": "Limpopo",
       "isoCode": "LP",
-      "countryCode": "ZA"
+      "countryCode": "ZA",
+      "locales": [
+         {
+            "AR": "ليمبوبو"
+         }
+      ]
    },
    {
       "name": "Mpumalanga",
       "isoCode": "MP",
-      "countryCode": "ZA"
+      "countryCode": "ZA",
+      "locales": [
+         {
+            "AR": "مبومالانجا"
+         }
+      ]
    },
    {
       "name": "Northern Cape",
       "isoCode": "NC",
-      "countryCode": "ZA"
+      "countryCode": "ZA",
+      "locales": [
+         {
+            "AR": "كيب الشمالية"
+         }
+      ]
    },
    {
       "name": "North West",
       "isoCode": "NW",
-      "countryCode": "ZA"
+      "countryCode": "ZA",
+      "locales": [
+         {
+            "AR": "الشمال الغربي"
+         }
+      ]
    },
    {
       "name": "Western Cape",
       "isoCode": "WC",
-      "countryCode": "ZA"
+      "countryCode": "ZA",
+      "locales": [
+         {
+            "AR": "كيب الغربية"
+         }
+      ]
    }
 ]

@@ -4,104 +4,179 @@
       "isoCode": "CA",
       "countryCode": "LU",
       "latitude": "49.64039310",
-      "longitude": "5.95538460"
+      "longitude": "5.95538460",
+      "locales": [
+         {
+            "AR": "كانتون كابيلين"
+         }
+      ]
    },
    {
       "name": "Canton of Clervaux",
       "isoCode": "CL",
       "countryCode": "LU",
       "latitude": "50.05463130",
-      "longitude": "6.02858750"
+      "longitude": "6.02858750",
+      "locales": [
+         {
+            "AR": "كانتون كليرفو"
+         }
+      ]
    },
    {
       "name": "Diekirch District",
       "isoCode": "D",
       "countryCode": "LU",
       "latitude": "49.86717200",
-      "longitude": "6.15963620"
+      "longitude": "6.15963620",
+      "locales": [
+         {
+            "AR": "منطقة ديكيرش"
+         }
+      ]
    },
    {
       "name": "Canton of Diekirch",
       "isoCode": "DI",
       "countryCode": "LU",
       "latitude": "49.86717840",
-      "longitude": "6.15956330"
+      "longitude": "6.15956330",
+      "locales": [
+         {
+            "AR": "كانتون ديكيرش"
+         }
+      ]
    },
    {
       "name": "Canton of Echternach",
       "isoCode": "EC",
       "countryCode": "LU",
       "latitude": "49.81141330",
-      "longitude": "6.41756350"
+      "longitude": "6.41756350",
+      "locales": [
+         {
+            "AR": "كانتون إيتشتيرناخ"
+         }
+      ]
    },
    {
       "name": "Canton of Esch-sur-Alzette",
       "isoCode": "ES",
       "countryCode": "LU",
       "latitude": "49.50088050",
-      "longitude": "5.98609250"
+      "longitude": "5.98609250",
+      "locales": [
+         {
+            "AR": "كانتون إيش سور الزيت"
+         }
+      ]
    },
    {
       "name": "Grevenmacher District",
       "isoCode": "G",
       "countryCode": "LU",
       "latitude": "49.68085100",
-      "longitude": "6.44075240"
+      "longitude": "6.44075240",
+      "locales": [
+         {
+            "AR": "منطقة جريفنماخر"
+         }
+      ]
    },
    {
       "name": "Canton of Grevenmacher",
       "isoCode": "GR",
       "countryCode": "LU",
       "latitude": "49.68084100",
-      "longitude": "6.44075930"
+      "longitude": "6.44075930",
+      "locales": [
+         {
+            "AR": "كانتون جريفنماخر"
+         }
+      ]
    },
    {
       "name": "Luxembourg District",
       "isoCode": "L",
       "countryCode": "LU",
       "latitude": "49.59537060",
-      "longitude": "6.13331780"
+      "longitude": "6.13331780",
+      "locales": [
+         {
+            "AR": "منطقة لوكسمبورغ"
+         }
+      ]
    },
    {
       "name": "Canton of Luxembourg",
       "isoCode": "LU",
       "countryCode": "LU",
       "latitude": "49.63010250",
-      "longitude": "6.15201850"
+      "longitude": "6.15201850",
+      "locales": [
+         {
+            "AR": "كانتون لوكسمبورغ"
+         }
+      ]
    },
    {
       "name": "Canton of Mersch",
       "isoCode": "ME",
       "countryCode": "LU",
       "latitude": "49.75429060",
-      "longitude": "6.12921850"
+      "longitude": "6.12921850",
+      "locales": [
+         {
+            "AR": "كانتون ميرش"
+         }
+      ]
    },
    {
       "name": "Canton of Redange",
       "isoCode": "RD",
       "countryCode": "LU",
       "latitude": "49.76455000",
-      "longitude": "5.88948000"
+      "longitude": "5.88948000",
+      "locales": [
+         {
+            "AR": "كانتون ريدانج"
+         }
+      ]
    },
    {
       "name": "Canton of Remich",
       "isoCode": "RM",
       "countryCode": "LU",
       "latitude": "49.54501700",
-      "longitude": "6.36742220"
+      "longitude": "6.36742220",
+      "locales": [
+         {
+            "AR": "كانتون ريميش"
+         }
+      ]
    },
    {
       "name": "Canton of Vianden",
       "isoCode": "VD",
       "countryCode": "LU",
       "latitude": "49.93419240",
-      "longitude": "6.20199170"
+      "longitude": "6.20199170",
+      "locales": [
+         {
+            "AR": "كانتون فياندين"
+         }
+      ]
    },
    {
       "name": "Canton of Wiltz",
       "isoCode": "WI",
       "countryCode": "LU",
       "latitude": "49.96622000",
-      "longitude": "5.93243060"
+      "longitude": "5.93243060",
+      "locales": [
+         {
+            "AR": "كانتون ويلتز"
+         }
+      ]
    }
 ]

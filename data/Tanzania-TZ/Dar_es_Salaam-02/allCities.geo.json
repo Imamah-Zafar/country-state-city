@@ -4,13 +4,23 @@
       "countryCode": "TZ",
       "stateCode": "02",
       "latitude": "-6.82349000",
-      "longitude": "39.26951000"
+      "longitude": "39.26951000",
+      "locales": [
+         {
+            "AR": "دار السلام"
+         }
+      ]
    },
    {
       "name": "Magomeni",
       "countryCode": "TZ",
       "stateCode": "02",
       "latitude": "-6.80000000",
-      "longitude": "39.25000000"
+      "longitude": "39.25000000",
+      "locales": [
+         {
+            "AR": "ماجوميني"
+         }
+      ]
    }
 ]

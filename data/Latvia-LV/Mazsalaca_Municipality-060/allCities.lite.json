@@ -2,6 +2,11 @@
    {
       "name": "Mazsalaca",
       "countryCode": "LV",
-      "stateCode": "060"
+      "stateCode": "060",
+      "locales": [
+         {
+            "AR": "ماسالاكا"
+         }
+      ]
    }
 ]

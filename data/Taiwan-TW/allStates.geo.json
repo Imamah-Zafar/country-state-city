@@ -4,153 +4,263 @@
       "isoCode": "CHA",
       "countryCode": "TW",
       "latitude": "24.05179630",
-      "longitude": "120.51613520"
+      "longitude": "120.51613520",
+      "locales": [
+         {
+            "AR": "تشانغهوا"
+         }
+      ]
    },
    {
       "name": "Chiayi",
       "isoCode": "CYI",
       "countryCode": "TW",
       "latitude": "23.45184280",
-      "longitude": "120.25546150"
+      "longitude": "120.25546150",
+      "locales": [
+         {
+            "AR": "تشيايي"
+         }
+      ]
    },
    {
       "name": "Chiayi",
       "isoCode": "CYQ",
       "countryCode": "TW",
       "latitude": "23.48007510",
-      "longitude": "120.44911130"
+      "longitude": "120.44911130",
+      "locales": [
+         {
+            "AR": "تشيايي"
+         }
+      ]
    },
    {
       "name": "Hsinchu",
       "isoCode": "HSQ",
       "countryCode": "TW",
       "latitude": "24.83872260",
-      "longitude": "121.01772460"
+      "longitude": "121.01772460",
+      "locales": [
+         {
+            "AR": "هسينشو"
+         }
+      ]
    },
    {
       "name": "Hsinchu",
       "isoCode": "HSZ",
       "countryCode": "TW",
       "latitude": "24.81382870",
-      "longitude": "120.96747980"
+      "longitude": "120.96747980",
+      "locales": [
+         {
+            "AR": "هسينشو"
+         }
+      ]
    },
    {
       "name": "Hualien",
       "isoCode": "HUA",
       "countryCode": "TW",
       "latitude": "23.98715890",
-      "longitude": "121.60157140"
+      "longitude": "121.60157140",
+      "locales": [
+         {
+            "AR": "هوالين"
+         }
+      ]
    },
    {
       "name": "Yilan",
       "isoCode": "ILA",
       "countryCode": "TW",
       "latitude": "24.70210730",
-      "longitude": "121.73775020"
+      "longitude": "121.73775020",
+      "locales": [
+         {
+            "AR": "ييلان"
+         }
+      ]
    },
    {
       "name": "Keelung",
       "isoCode": "KEE",
       "countryCode": "TW",
       "latitude": "25.12418620",
-      "longitude": "121.64758340"
+      "longitude": "121.64758340",
+      "locales": [
+         {
+            "AR": "كيلونج"
+         }
+      ]
    },
    {
       "name": "Kaohsiung",
       "isoCode": "KHH",
       "countryCode": "TW",
       "latitude": "22.62727840",
-      "longitude": "120.30143530"
+      "longitude": "120.30143530",
+      "locales": [
+         {
+            "AR": "كاوشيونغ"
+         }
+      ]
    },
    {
       "name": "Kinmen",
       "isoCode": "KIN",
       "countryCode": "TW",
       "latitude": "24.34877920",
-      "longitude": "118.32856440"
+      "longitude": "118.32856440",
+      "locales": [
+         {
+            "AR": "كينمن"
+         }
+      ]
    },
    {
       "name": "Lienchiang",
       "isoCode": "LIE",
       "countryCode": "TW",
       "latitude": "26.15055560",
-      "longitude": "119.92888890"
+      "longitude": "119.92888890",
+      "locales": [
+         {
+            "AR": "لينشيانغ"
+         }
+      ]
    },
    {
       "name": "Miaoli",
       "isoCode": "MIA",
       "countryCode": "TW",
       "latitude": "24.56015900",
-      "longitude": "120.82142650"
+      "longitude": "120.82142650",
+      "locales": [
+         {
+            "AR": "مياولي"
+         }
+      ]
    },
    {
       "name": "Nantou",
       "isoCode": "NAN",
       "countryCode": "TW",
       "latitude": "23.96099810",
-      "longitude": "120.97186380"
+      "longitude": "120.97186380",
+      "locales": [
+         {
+            "AR": "نانتو"
+         }
+      ]
    },
    {
       "name": "New Taipei",
       "isoCode": "NWT",
       "countryCode": "TW",
       "latitude": "24.98752780",
-      "longitude": "121.36459470"
+      "longitude": "121.36459470",
+      "locales": [
+         {
+            "AR": "نيو تايبيه"
+         }
+      ]
    },
    {
       "name": "Penghu",
       "isoCode": "PEN",
       "countryCode": "TW",
       "latitude": "23.57118990",
-      "longitude": "119.57931570"
+      "longitude": "119.57931570",
+      "locales": [
+         {
+            "AR": "بينغو"
+         }
+      ]
    },
    {
       "name": "Pingtung",
       "isoCode": "PIF",
       "countryCode": "TW",
       "latitude": "22.55197590",
-      "longitude": "120.54875970"
+      "longitude": "120.54875970",
+      "locales": [
+         {
+            "AR": "بينجتونج"
+         }
+      ]
    },
    {
       "name": "Taoyuan",
       "isoCode": "TAO",
       "countryCode": "TW",
       "latitude": "24.99362810",
-      "longitude": "121.30097980"
+      "longitude": "121.30097980",
+      "locales": [
+         {
+            "AR": "تاويوان"
+         }
+      ]
    },
    {
       "name": "Tainan",
       "isoCode": "TNN",
       "countryCode": "TW",
       "latitude": "22.99972810",
-      "longitude": "120.22702770"
+      "longitude": "120.22702770",
+      "locales": [
+         {
+            "AR": "تاينان"
+         }
+      ]
    },
    {
       "name": "Taipei",
       "isoCode": "TPE",
       "countryCode": "TW",
       "latitude": "25.03296940",
-      "longitude": "121.56541770"
+      "longitude": "121.56541770",
+      "locales": [
+         {
+            "AR": "تايبيه"
+         }
+      ]
    },
    {
       "name": "Taitung",
       "isoCode": "TTT",
       "countryCode": "TW",
       "latitude": "22.79724470",
-      "longitude": "121.07137020"
+      "longitude": "121.07137020",
+      "locales": [
+         {
+            "AR": "تايتونج"
+         }
+      ]
    },
    {
       "name": "Taichung",
       "isoCode": "TXG",
       "countryCode": "TW",
       "latitude": "24.14773580",
-      "longitude": "120.67364820"
+      "longitude": "120.67364820",
+      "locales": [
+         {
+            "AR": "تايتشونغ"
+         }
+      ]
    },
    {
       "name": "Yunlin",
       "isoCode": "YUN",
       "countryCode": "TW",
       "latitude": "23.70920330",
-      "longitude": "120.43133730"
+      "longitude": "120.43133730",
+      "locales": [
+         {
+            "AR": "يونلين"
+         }
+      ]
    }
 ]

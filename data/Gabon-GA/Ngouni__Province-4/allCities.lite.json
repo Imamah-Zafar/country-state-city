@@ -2,26 +2,51 @@
    {
       "name": "Fougamou",
       "countryCode": "GA",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "فوجامو"
+         }
+      ]
    },
    {
       "name": "Mbigou",
       "countryCode": "GA",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "مبيجو"
+         }
+      ]
    },
    {
       "name": "Mimongo",
       "countryCode": "GA",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "ميمونجو"
+         }
+      ]
    },
    {
       "name": "Mouila",
       "countryCode": "GA",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "مويلا"
+         }
+      ]
    },
    {
       "name": "Ndendé",
       "countryCode": "GA",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "نديندي"
+         }
+      ]
    }
 ]

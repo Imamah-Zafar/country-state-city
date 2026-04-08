@@ -2,6 +2,11 @@
    {
       "name": "Piltene",
       "countryCode": "LV",
-      "stateCode": "106"
+      "stateCode": "106",
+      "locales": [
+         {
+            "AR": "بيلتيني"
+         }
+      ]
    }
 ]

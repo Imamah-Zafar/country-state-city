@@ -4,55 +4,95 @@
       "countryCode": "GT",
       "stateCode": "JA",
       "latitude": "14.63472000",
-      "longitude": "-89.98889000"
+      "longitude": "-89.98889000",
+      "locales": [
+         {
+            "AR": "جالابا"
+         }
+      ]
    },
    {
       "name": "Mataquescuintla",
       "countryCode": "GT",
       "stateCode": "JA",
       "latitude": "14.52917000",
-      "longitude": "-90.18417000"
+      "longitude": "-90.18417000",
+      "locales": [
+         {
+            "AR": "ماتاكيسكوينتلا"
+         }
+      ]
    },
    {
       "name": "Monjas",
       "countryCode": "GT",
       "stateCode": "JA",
       "latitude": "14.50000000",
-      "longitude": "-89.86667000"
+      "longitude": "-89.86667000",
+      "locales": [
+         {
+            "AR": "مونخاس"
+         }
+      ]
    },
    {
       "name": "Municipio de Jalapa",
       "countryCode": "GT",
       "stateCode": "JA",
       "latitude": "14.63275000",
-      "longitude": "-90.03301000"
+      "longitude": "-90.03301000",
+      "locales": [
+         {
+            "AR": "بلدية جالابا"
+         }
+      ]
    },
    {
       "name": "Municipio de Mataquescuintla",
       "countryCode": "GT",
       "stateCode": "JA",
       "latitude": "14.54777000",
-      "longitude": "-90.20008000"
+      "longitude": "-90.20008000",
+      "locales": [
+         {
+            "AR": "بلدية ماتاكيسكوينتلا"
+         }
+      ]
    },
    {
       "name": "San Luis Jilotepeque",
       "countryCode": "GT",
       "stateCode": "JA",
       "latitude": "14.65000000",
-      "longitude": "-89.73333000"
+      "longitude": "-89.73333000",
+      "locales": [
+         {
+            "AR": "سان لويس جيلوتيبيك"
+         }
+      ]
    },
    {
       "name": "San Manuel Chaparrón",
       "countryCode": "GT",
       "stateCode": "JA",
       "latitude": "14.51667000",
-      "longitude": "-89.76667000"
+      "longitude": "-89.76667000",
+      "locales": [
+         {
+            "AR": "سان مانويل تشابارون"
+         }
+      ]
    },
    {
       "name": "San Pedro Pinula",
       "countryCode": "GT",
       "stateCode": "JA",
       "latitude": "14.66667000",
-      "longitude": "-89.85000000"
+      "longitude": "-89.85000000",
+      "locales": [
+         {
+            "AR": "سان بيدرو بينولا"
+         }
+      ]
    }
 ]

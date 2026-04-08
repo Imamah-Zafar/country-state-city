@@ -4,55 +4,95 @@
       "isoCode": "DA",
       "countryCode": "QA",
       "latitude": "25.28544730",
-      "longitude": "51.53103980"
+      "longitude": "51.53103980",
+      "locales": [
+         {
+            "AR": "الدوحة"
+         }
+      ]
    },
    {
       "name": "Al Khor",
       "isoCode": "KH",
       "countryCode": "QA",
       "latitude": "25.68040780",
-      "longitude": "51.49685020"
+      "longitude": "51.49685020",
+      "locales": [
+         {
+            "AR": "الخور"
+         }
+      ]
    },
    {
       "name": "Madinat ash Shamal",
       "isoCode": "MS",
       "countryCode": "QA",
       "latitude": "26.11827430",
-      "longitude": "51.21572650"
+      "longitude": "51.21572650",
+      "locales": [
+         {
+            "AR": "مدينة الشمال"
+         }
+      ]
    },
    {
       "name": "Al Rayyan Municipality",
       "isoCode": "RA",
       "countryCode": "QA",
       "latitude": "25.25225510",
-      "longitude": "51.43887130"
+      "longitude": "51.43887130",
+      "locales": [
+         {
+            "AR": "بلدية الريان"
+         }
+      ]
    },
    {
       "name": "Al-Shahaniya",
       "isoCode": "SH",
       "countryCode": "QA",
       "latitude": "25.41063860",
-      "longitude": "51.18460250"
+      "longitude": "51.18460250",
+      "locales": [
+         {
+            "AR": "الشحانية"
+         }
+      ]
    },
    {
       "name": "Umm Salal Municipality",
       "isoCode": "US",
       "countryCode": "QA",
       "latitude": "25.48752420",
-      "longitude": "51.39656800"
+      "longitude": "51.39656800",
+      "locales": [
+         {
+            "AR": "بلدية أم صلال"
+         }
+      ]
    },
    {
       "name": "Al Wakrah",
       "isoCode": "WA",
       "countryCode": "QA",
       "latitude": "25.16593140",
-      "longitude": "51.59755240"
+      "longitude": "51.59755240",
+      "locales": [
+         {
+            "AR": "الوكرة"
+         }
+      ]
    },
    {
       "name": "Al Daayen",
       "isoCode": "ZA",
       "countryCode": "QA",
       "latitude": "25.57845590",
-      "longitude": "51.48213870"
+      "longitude": "51.48213870",
+      "locales": [
+         {
+            "AR": "الظعاين"
+         }
+      ]
    }
 ]

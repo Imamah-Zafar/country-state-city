@@ -2,246 +2,491 @@
    {
       "name": "Acosta",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "أكوستا"
+         }
+      ]
    },
    {
       "name": "Alajuelita",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "الاخويليتا"
+         }
+      ]
    },
    {
       "name": "Aserrí",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "عسيري"
+         }
+      ]
    },
    {
       "name": "Calle Blancos",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "كالي بلانكوس"
+         }
+      ]
    },
    {
       "name": "Colima",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "كوليما"
+         }
+      ]
    },
    {
       "name": "Colón",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "كولون"
+         }
+      ]
    },
    {
       "name": "Curridabat",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "كوريدابات"
+         }
+      ]
    },
    {
       "name": "Daniel Flores",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "دانيال فلوريس"
+         }
+      ]
    },
    {
       "name": "Desamparados",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "ديسامبارادوس"
+         }
+      ]
    },
    {
       "name": "Dota",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "دوتا"
+         }
+      ]
    },
    {
       "name": "Escazú",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "إسكازو"
+         }
+      ]
    },
    {
       "name": "Goicoechea",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "جويكوتشيا"
+         }
+      ]
    },
    {
       "name": "Granadilla",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "جراناديلا"
+         }
+      ]
    },
    {
       "name": "Guadalupe",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "غوادالوبي"
+         }
+      ]
    },
    {
       "name": "Ipís",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "IPIS"
+         }
+      ]
    },
    {
       "name": "León Cortés",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "ليون كورتيس"
+         }
+      ]
    },
    {
       "name": "Mercedes",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "مرسيدس"
+         }
+      ]
    },
    {
       "name": "Montes de Oca",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "مونتيس دي أوكا"
+         }
+      ]
    },
    {
       "name": "Mora",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "مورا"
+         }
+      ]
    },
    {
       "name": "Moravia",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "مورافيا"
+         }
+      ]
    },
    {
       "name": "Palmichal",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "بالميكال"
+         }
+      ]
    },
    {
       "name": "Patarrá",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "باتارا"
+         }
+      ]
    },
    {
       "name": "Puriscal",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "نقي"
+         }
+      ]
    },
    {
       "name": "Purral",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "بورال"
+         }
+      ]
    },
    {
       "name": "Pérez Zeledón",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "بيريز زيليدون"
+         }
+      ]
    },
    {
       "name": "Sabanilla",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "سابانيلا"
+         }
+      ]
    },
    {
       "name": "Salitral",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "ساليترال"
+         }
+      ]
    },
    {
       "name": "Salitrillos",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "ساليتريلوس"
+         }
+      ]
    },
    {
       "name": "San Felipe",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "سان فيليبي"
+         }
+      ]
    },
    {
       "name": "San Ignacio",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "سان إجناسيو"
+         }
+      ]
    },
    {
       "name": "San Isidro",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "سان إيسيدرو"
+         }
+      ]
    },
    {
       "name": "San José",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "سان خوسيه"
+         }
+      ]
    },
    {
       "name": "San Juan",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "سان خوان"
+         }
+      ]
    },
    {
       "name": "San Juan de Dios",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "سان خوان دي ديوس"
+         }
+      ]
    },
    {
       "name": "San Marcos",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "سان ماركوس"
+         }
+      ]
    },
    {
       "name": "San Miguel",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "سان ميغيل"
+         }
+      ]
    },
    {
       "name": "San Pedro",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "سان بيدرو"
+         }
+      ]
    },
    {
       "name": "San Rafael",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "سان رافائيل"
+         }
+      ]
    },
    {
       "name": "San Rafael Abajo",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "سان رافائيل أباجو"
+         }
+      ]
    },
    {
       "name": "San Rafael Arriba",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "سان رافائيل أريبا"
+         }
+      ]
    },
    {
       "name": "San Vicente",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "سان فيسنتي"
+         }
+      ]
    },
    {
       "name": "San Vicente de Moravia",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "سان فيسنتي دي مورافيا"
+         }
+      ]
    },
    {
       "name": "Santa Ana",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "سانتا آنا"
+         }
+      ]
    },
    {
       "name": "Santiago",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "سانتياغو"
+         }
+      ]
    },
    {
       "name": "Tarrazú",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "تارازو"
+         }
+      ]
    },
    {
       "name": "Tejar",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "تيجار"
+         }
+      ]
    },
    {
       "name": "Tibás",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "تيباس"
+         }
+      ]
    },
    {
       "name": "Turrubares",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "توروباريس"
+         }
+      ]
    },
    {
       "name": "Vázquez de Coronado",
       "countryCode": "CR",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "فاسكيز دي كورونادو"
+         }
+      ]
    }
 ]

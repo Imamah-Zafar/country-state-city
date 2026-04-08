@@ -2,16 +2,31 @@
    {
       "name": "Puerto Ayora",
       "countryCode": "EC",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "بويرتو ايورا"
+         }
+      ]
    },
    {
       "name": "Puerto Baquerizo Moreno",
       "countryCode": "EC",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "بويرتو باكويريزو مورينو"
+         }
+      ]
    },
    {
       "name": "Puerto Villamil",
       "countryCode": "EC",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "بويرتو فيلاميل"
+         }
+      ]
    }
 ]

@@ -2,26 +2,51 @@
    {
       "name": "Iliomar",
       "countryCode": "TL",
-      "stateCode": "LA"
+      "stateCode": "LA",
+      "locales": [
+         {
+            "AR": "إليومار"
+         }
+      ]
    },
    {
       "name": "Lautem",
       "countryCode": "TL",
-      "stateCode": "LA"
+      "stateCode": "LA",
+      "locales": [
+         {
+            "AR": "لاوتيم"
+         }
+      ]
    },
    {
       "name": "Lospalos",
       "countryCode": "TL",
-      "stateCode": "LA"
+      "stateCode": "LA",
+      "locales": [
+         {
+            "AR": "لوسبالوس"
+         }
+      ]
    },
    {
       "name": "Luro",
       "countryCode": "TL",
-      "stateCode": "LA"
+      "stateCode": "LA",
+      "locales": [
+         {
+            "AR": "لورو"
+         }
+      ]
    },
    {
       "name": "Tutuala",
       "countryCode": "TL",
-      "stateCode": "LA"
+      "stateCode": "LA",
+      "locales": [
+         {
+            "AR": "توتوالا"
+         }
+      ]
    }
 ]

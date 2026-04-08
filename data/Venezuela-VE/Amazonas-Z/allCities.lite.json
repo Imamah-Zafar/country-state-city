@@ -2,31 +2,61 @@
    {
       "name": "Maroa",
       "countryCode": "VE",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "ماروا"
+         }
+      ]
    },
    {
       "name": "Municipio Autónomo Alto Orinoco",
       "countryCode": "VE",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "Municipio Autónomo Alto Orinoco"
+         }
+      ]
    },
    {
       "name": "Puerto Ayacucho",
       "countryCode": "VE",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "بويرتو أياكوتشو"
+         }
+      ]
    },
    {
       "name": "San Carlos de Río Negro",
       "countryCode": "VE",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "سان كارلوس دي ريو نيغرو"
+         }
+      ]
    },
    {
       "name": "San Fernando de Atabapo",
       "countryCode": "VE",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "سان فرناندو دي أتابابو"
+         }
+      ]
    },
    {
       "name": "San Juan de Manapiare",
       "countryCode": "VE",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "سان خوان دي مانابياري"
+         }
+      ]
    }
 ]

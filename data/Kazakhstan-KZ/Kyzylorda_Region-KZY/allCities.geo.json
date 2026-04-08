@@ -4,90 +4,155 @@
       "countryCode": "KZ",
       "stateCode": "KZY",
       "latitude": "46.80000000",
-      "longitude": "61.66667000"
+      "longitude": "61.66667000",
+      "locales": [
+         {
+            "AR": "آرال"
+         }
+      ]
    },
    {
       "name": "Ayteke Bi",
       "countryCode": "KZ",
       "stateCode": "KZY",
       "latitude": "45.84607000",
-      "longitude": "62.15264000"
+      "longitude": "62.15264000",
+      "locales": [
+         {
+            "AR": "أيتيكي بي"
+         }
+      ]
    },
    {
       "name": "Belköl",
       "countryCode": "KZ",
       "stateCode": "KZY",
       "latitude": "44.81162000",
-      "longitude": "65.58796000"
+      "longitude": "65.58796000",
+      "locales": [
+         {
+            "AR": "بيلكول"
+         }
+      ]
    },
    {
       "name": "Dzhalagash",
       "countryCode": "KZ",
       "stateCode": "KZY",
       "latitude": "45.08333000",
-      "longitude": "64.66667000"
+      "longitude": "64.66667000",
+      "locales": [
+         {
+            "AR": "دزالاجاش"
+         }
+      ]
    },
    {
       "name": "Kyzylorda",
       "countryCode": "KZ",
       "stateCode": "KZY",
       "latitude": "44.85278000",
-      "longitude": "65.50917000"
+      "longitude": "65.50917000",
+      "locales": [
+         {
+            "AR": "كيزيلوردا"
+         }
+      ]
    },
    {
       "name": "Qazaly",
       "countryCode": "KZ",
       "stateCode": "KZY",
       "latitude": "45.76278000",
-      "longitude": "62.10750000"
+      "longitude": "62.10750000",
+      "locales": [
+         {
+            "AR": "القزالي"
+         }
+      ]
    },
    {
       "name": "Sekseūil",
       "countryCode": "KZ",
       "stateCode": "KZY",
       "latitude": "47.09000000",
-      "longitude": "61.15194000"
+      "longitude": "61.15194000",
+      "locales": [
+         {
+            "AR": "سكسويل"
+         }
+      ]
    },
    {
       "name": "Shalqīya",
       "countryCode": "KZ",
       "stateCode": "KZY",
       "latitude": "44.00947000",
-      "longitude": "67.41062000"
+      "longitude": "67.41062000",
+      "locales": [
+         {
+            "AR": "الشلقيه"
+         }
+      ]
    },
    {
       "name": "Shīeli",
       "countryCode": "KZ",
       "stateCode": "KZY",
       "latitude": "44.16882000",
-      "longitude": "66.73887000"
+      "longitude": "66.73887000",
+      "locales": [
+         {
+            "AR": "شيلي"
+         }
+      ]
    },
    {
       "name": "Tasböget",
       "countryCode": "KZ",
       "stateCode": "KZY",
       "latitude": "44.77384000",
-      "longitude": "65.55227000"
+      "longitude": "65.55227000",
+      "locales": [
+         {
+            "AR": "تاسبوغيت"
+         }
+      ]
    },
    {
       "name": "Terenozek",
       "countryCode": "KZ",
       "stateCode": "KZY",
       "latitude": "45.05053000",
-      "longitude": "64.98395000"
+      "longitude": "64.98395000",
+      "locales": [
+         {
+            "AR": "تيرينوزيك"
+         }
+      ]
    },
    {
       "name": "Yanykurgan",
       "countryCode": "KZ",
       "stateCode": "KZY",
       "latitude": "43.90652000",
-      "longitude": "67.24637000"
+      "longitude": "67.24637000",
+      "locales": [
+         {
+            "AR": "يانيكورغان"
+         }
+      ]
    },
    {
       "name": "Zhosaly",
       "countryCode": "KZ",
       "stateCode": "KZY",
       "latitude": "45.48778000",
-      "longitude": "64.07806000"
+      "longitude": "64.07806000",
+      "locales": [
+         {
+            "AR": "جوسالي"
+         }
+      ]
    }
 ]

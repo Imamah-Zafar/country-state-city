@@ -2,26 +2,51 @@
    {
       "name": "Adéane",
       "countryCode": "SN",
-      "stateCode": "ZG"
+      "stateCode": "ZG",
+      "locales": [
+         {
+            "AR": "أديان"
+         }
+      ]
    },
    {
       "name": "Bignona",
       "countryCode": "SN",
-      "stateCode": "ZG"
+      "stateCode": "ZG",
+      "locales": [
+         {
+            "AR": "بينونا"
+         }
+      ]
    },
    {
       "name": "Oussouye",
       "countryCode": "SN",
-      "stateCode": "ZG"
+      "stateCode": "ZG",
+      "locales": [
+         {
+            "AR": "أوسوي"
+         }
+      ]
    },
    {
       "name": "Tionk Essil",
       "countryCode": "SN",
-      "stateCode": "ZG"
+      "stateCode": "ZG",
+      "locales": [
+         {
+            "AR": "تيونك ايسيل"
+         }
+      ]
    },
    {
       "name": "Ziguinchor",
       "countryCode": "SN",
-      "stateCode": "ZG"
+      "stateCode": "ZG",
+      "locales": [
+         {
+            "AR": "زيغينشور"
+         }
+      ]
    }
 ]

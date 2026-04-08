@@ -2,96 +2,191 @@
    {
       "name": "Dolores",
       "countryCode": "GT",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "دولوريس"
+         }
+      ]
    },
    {
       "name": "Flores",
       "countryCode": "GT",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "فلوريس"
+         }
+      ]
    },
    {
       "name": "La Libertad",
       "countryCode": "GT",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "لا ليبرتاد"
+         }
+      ]
    },
    {
       "name": "Melchor de Mencos",
       "countryCode": "GT",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "ميلكور دي مينكوس"
+         }
+      ]
    },
    {
       "name": "Municipio de Flores",
       "countryCode": "GT",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "مونيسيبيو دي فلوريس"
+         }
+      ]
    },
    {
       "name": "Municipio de Poptún",
       "countryCode": "GT",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "بلدية بوبتون"
+         }
+      ]
    },
    {
       "name": "Municipio de San Andrés",
       "countryCode": "GT",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "بلدية سان أندريس"
+         }
+      ]
    },
    {
       "name": "Municipio de San Benito",
       "countryCode": "GT",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "بلدية سان بينيتو"
+         }
+      ]
    },
    {
       "name": "Municipio de San Francisco",
       "countryCode": "GT",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "بلدية سان فرانسيسكو"
+         }
+      ]
    },
    {
       "name": "Municipio de Santa Ana",
       "countryCode": "GT",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "بلدية سانتا آنا"
+         }
+      ]
    },
    {
       "name": "Municipio de Sayaxché",
       "countryCode": "GT",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "بلدية ساياكسشي"
+         }
+      ]
    },
    {
       "name": "Poptún",
       "countryCode": "GT",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "بوبتون"
+         }
+      ]
    },
    {
       "name": "San Andrés",
       "countryCode": "GT",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "سان أندريس"
+         }
+      ]
    },
    {
       "name": "San Benito",
       "countryCode": "GT",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "سان بينيتو"
+         }
+      ]
    },
    {
       "name": "San Francisco",
       "countryCode": "GT",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "سان فرانسيسكو"
+         }
+      ]
    },
    {
       "name": "San José",
       "countryCode": "GT",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "سان خوسيه"
+         }
+      ]
    },
    {
       "name": "San Luis",
       "countryCode": "GT",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "سان لويس"
+         }
+      ]
    },
    {
       "name": "Santa Ana",
       "countryCode": "GT",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "سانتا آنا"
+         }
+      ]
    },
    {
       "name": "Sayaxché",
       "countryCode": "GT",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "ساياكسشي"
+         }
+      ]
    }
 ]

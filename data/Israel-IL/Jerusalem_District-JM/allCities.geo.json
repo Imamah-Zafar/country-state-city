@@ -4,55 +4,95 @@
       "countryCode": "IL",
       "stateCode": "JM",
       "latitude": "31.80592000",
-      "longitude": "35.10930000"
+      "longitude": "35.10930000",
+      "locales": [
+         {
+            "AR": "ابو غوش"
+         }
+      ]
    },
    {
       "name": "Bet Shemesh",
       "countryCode": "IL",
       "stateCode": "JM",
       "latitude": "31.73072000",
-      "longitude": "34.99293000"
+      "longitude": "34.99293000",
+      "locales": [
+         {
+            "AR": "بيت شيمش"
+         }
+      ]
    },
    {
       "name": "Har Adar",
       "countryCode": "IL",
       "stateCode": "JM",
       "latitude": "31.82754000",
-      "longitude": "35.13093000"
+      "longitude": "35.13093000",
+      "locales": [
+         {
+            "AR": "هار أدار"
+         }
+      ]
    },
    {
       "name": "Jerusalem",
       "countryCode": "IL",
       "stateCode": "JM",
       "latitude": "31.76904000",
-      "longitude": "35.21633000"
+      "longitude": "35.21633000",
+      "locales": [
+         {
+            "AR": "القدس"
+         }
+      ]
    },
    {
       "name": "Mevasseret Ẕiyyon",
       "countryCode": "IL",
       "stateCode": "JM",
       "latitude": "31.80186000",
-      "longitude": "35.15072000"
+      "longitude": "35.15072000",
+      "locales": [
+         {
+            "AR": "ميفاسيريت ضيون"
+         }
+      ]
    },
    {
       "name": "Modiin Ilit",
       "countryCode": "IL",
       "stateCode": "JM",
       "latitude": "31.93221000",
-      "longitude": "35.04416000"
+      "longitude": "35.04416000",
+      "locales": [
+         {
+            "AR": "موديعين عيليت"
+         }
+      ]
    },
    {
       "name": "West Jerusalem",
       "countryCode": "IL",
       "stateCode": "JM",
       "latitude": "31.78199000",
-      "longitude": "35.21961000"
+      "longitude": "35.21961000",
+      "locales": [
+         {
+            "AR": "القدس الغربية"
+         }
+      ]
    },
    {
       "name": "Ẕur Hadassa",
       "countryCode": "IL",
       "stateCode": "JM",
       "latitude": "31.71912000",
-      "longitude": "35.09708000"
+      "longitude": "35.09708000",
+      "locales": [
+         {
+            "AR": "اور هداسا"
+         }
+      ]
    }
 ]

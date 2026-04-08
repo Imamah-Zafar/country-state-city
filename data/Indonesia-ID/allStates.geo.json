@@ -4,237 +4,407 @@
       "isoCode": "AC",
       "countryCode": "ID",
       "latitude": "4.69513500",
-      "longitude": "96.74939930"
+      "longitude": "96.74939930",
+      "locales": [
+         {
+            "AR": "آتشيه"
+         }
+      ]
    },
    {
       "name": "Bali",
       "isoCode": "BA",
       "countryCode": "ID",
       "latitude": "-8.34053890",
-      "longitude": "115.09195090"
+      "longitude": "115.09195090",
+      "locales": [
+         {
+            "AR": "بالي"
+         }
+      ]
    },
    {
       "name": "Kepulauan Bangka Belitung",
       "isoCode": "BB",
       "countryCode": "ID",
       "latitude": "-2.74105130",
-      "longitude": "106.44058720"
+      "longitude": "106.44058720",
+      "locales": [
+         {
+            "AR": "كيبولوان بانجكا بيليتونج"
+         }
+      ]
    },
    {
       "name": "Bengkulu",
       "isoCode": "BE",
       "countryCode": "ID",
       "latitude": "-3.79284510",
-      "longitude": "102.26076410"
+      "longitude": "102.26076410",
+      "locales": [
+         {
+            "AR": "بنجكولو"
+         }
+      ]
    },
    {
       "name": "Banten",
       "isoCode": "BT",
       "countryCode": "ID",
       "latitude": "-6.40581720",
-      "longitude": "106.06401790"
+      "longitude": "106.06401790",
+      "locales": [
+         {
+            "AR": "بانتن"
+         }
+      ]
    },
    {
       "name": "Gorontalo",
       "isoCode": "GO",
       "countryCode": "ID",
       "latitude": "0.54354420",
-      "longitude": "123.05676930"
+      "longitude": "123.05676930",
+      "locales": [
+         {
+            "AR": "جورونتالو"
+         }
+      ]
    },
    {
       "name": "Jambi",
       "isoCode": "JA",
       "countryCode": "ID",
       "latitude": "-1.61012290",
-      "longitude": "103.61312030"
+      "longitude": "103.61312030",
+      "locales": [
+         {
+            "AR": "جامبي"
+         }
+      ]
    },
    {
       "name": "Jawa Barat",
       "isoCode": "JB",
       "countryCode": "ID",
       "latitude": "-7.09091100",
-      "longitude": "107.66888700"
+      "longitude": "107.66888700",
+      "locales": [
+         {
+            "AR": "جاوا بارات"
+         }
+      ]
    },
    {
       "name": "Jawa Timur",
       "isoCode": "JI",
       "countryCode": "ID",
       "latitude": "-7.53606390",
-      "longitude": "112.23840170"
+      "longitude": "112.23840170",
+      "locales": [
+         {
+            "AR": "جاوا تيمور"
+         }
+      ]
    },
    {
       "name": "DKI Jakarta",
       "isoCode": "JK",
       "countryCode": "ID",
       "latitude": "-6.20876340",
-      "longitude": "106.84559900"
+      "longitude": "106.84559900",
+      "locales": [
+         {
+            "AR": "دكي جاكرتا"
+         }
+      ]
    },
    {
       "name": "Jawa Tengah",
       "isoCode": "JT",
       "countryCode": "ID",
       "latitude": "-7.15097500",
-      "longitude": "110.14025940"
+      "longitude": "110.14025940",
+      "locales": [
+         {
+            "AR": "جاوا تنجاه"
+         }
+      ]
    },
    {
       "name": "Kalimantan Barat",
       "isoCode": "KA",
       "countryCode": "ID",
       "latitude": "0.96188340",
-      "longitude": "114.55484950"
+      "longitude": "114.55484950",
+      "locales": [
+         {
+            "AR": "كاليمانتان بارات"
+         }
+      ]
    },
    {
       "name": "Kalimantan Timur",
       "isoCode": "KI",
       "countryCode": "ID",
       "latitude": "0.53865860",
-      "longitude": "116.41938900"
+      "longitude": "116.41938900",
+      "locales": [
+         {
+            "AR": "كاليمانتان تيمور"
+         }
+      ]
    },
    {
       "name": "Kepulauan Riau",
       "isoCode": "KR",
       "countryCode": "ID",
       "latitude": "3.94565140",
-      "longitude": "108.14286690"
+      "longitude": "108.14286690",
+      "locales": [
+         {
+            "AR": "كيبولوان رياو"
+         }
+      ]
    },
    {
       "name": "Kalimantan Selatan",
       "isoCode": "KS",
       "countryCode": "ID",
       "latitude": "-3.09264150",
-      "longitude": "115.28375850"
+      "longitude": "115.28375850",
+      "locales": [
+         {
+            "AR": "كاليمانتان سيلاتان"
+         }
+      ]
    },
    {
       "name": "Kalimantan Tengah",
       "isoCode": "KT",
       "countryCode": "ID",
       "latitude": "-1.68148780",
-      "longitude": "113.38235450"
+      "longitude": "113.38235450",
+      "locales": [
+         {
+            "AR": "كاليمانتان تينجاه"
+         }
+      ]
    },
    {
       "name": "Kalimantan Utara",
       "isoCode": "KU",
       "countryCode": "ID",
       "latitude": "3.07309290",
-      "longitude": "116.04138890"
+      "longitude": "116.04138890",
+      "locales": [
+         {
+            "AR": "كاليمانتان أوتارا"
+         }
+      ]
    },
    {
       "name": "Lampung",
       "isoCode": "LA",
       "countryCode": "ID",
       "latitude": "-4.55858490",
-      "longitude": "105.40680790"
+      "longitude": "105.40680790",
+      "locales": [
+         {
+            "AR": "لامبونج"
+         }
+      ]
    },
    {
       "name": "Maluku",
       "isoCode": "MA",
       "countryCode": "ID",
       "latitude": "-3.23846160",
-      "longitude": "130.14527340"
+      "longitude": "130.14527340",
+      "locales": [
+         {
+            "AR": "مالوكو"
+         }
+      ]
    },
    {
       "name": "Maluku Utara",
       "isoCode": "MU",
       "countryCode": "ID",
       "latitude": "1.57099930",
-      "longitude": "127.80876930"
+      "longitude": "127.80876930",
+      "locales": [
+         {
+            "AR": "مالوكو أوتارا"
+         }
+      ]
    },
    {
       "name": "Nusa Tenggara Barat",
       "isoCode": "NB",
       "countryCode": "ID",
       "latitude": "-8.65293340",
-      "longitude": "117.36164760"
+      "longitude": "117.36164760",
+      "locales": [
+         {
+            "AR": "نوسا تينجارا بارات"
+         }
+      ]
    },
    {
       "name": "Nusa Tenggara Timur",
       "isoCode": "NT",
       "countryCode": "ID",
       "latitude": "-8.65738190",
-      "longitude": "121.07937050"
+      "longitude": "121.07937050",
+      "locales": [
+         {
+            "AR": "نوسا تينجارا تيمور"
+         }
+      ]
    },
    {
       "name": "Papua",
       "isoCode": "PA",
       "countryCode": "ID",
       "latitude": "-5.01222020",
-      "longitude": "141.34701590"
+      "longitude": "141.34701590",
+      "locales": [
+         {
+            "AR": "بابوا"
+         }
+      ]
    },
    {
       "name": "Papua Barat",
       "isoCode": "PB",
       "countryCode": "ID",
       "latitude": "-1.33611540",
-      "longitude": "133.17471620"
+      "longitude": "133.17471620",
+      "locales": [
+         {
+            "AR": "بابوا بارات"
+         }
+      ]
    },
    {
       "name": "Riau",
       "isoCode": "RI",
       "countryCode": "ID",
       "latitude": "0.29334690",
-      "longitude": "101.70682940"
+      "longitude": "101.70682940",
+      "locales": [
+         {
+            "AR": "رياو"
+         }
+      ]
    },
    {
       "name": "Sulawesi Utara",
       "isoCode": "SA",
       "countryCode": "ID",
       "latitude": "0.62469320",
-      "longitude": "123.97500180"
+      "longitude": "123.97500180",
+      "locales": [
+         {
+            "AR": "سولاويسي أوتارا"
+         }
+      ]
    },
    {
       "name": "Sumatera Barat",
       "isoCode": "SB",
       "countryCode": "ID",
       "latitude": "-0.73993970",
-      "longitude": "100.80000510"
+      "longitude": "100.80000510",
+      "locales": [
+         {
+            "AR": "سومطرة بارات"
+         }
+      ]
    },
    {
       "name": "Sulawesi Tenggara",
       "isoCode": "SG",
       "countryCode": "ID",
       "latitude": "-4.14491000",
-      "longitude": "122.17460500"
+      "longitude": "122.17460500",
+      "locales": [
+         {
+            "AR": "سولاويسي تينجارا"
+         }
+      ]
    },
    {
       "name": "Sulawesi Selatan",
       "isoCode": "SN",
       "countryCode": "ID",
       "latitude": "-3.66879940",
-      "longitude": "119.97405340"
+      "longitude": "119.97405340",
+      "locales": [
+         {
+            "AR": "سولاويسي سيلاتان"
+         }
+      ]
    },
    {
       "name": "Sulawesi Barat",
       "isoCode": "SR",
       "countryCode": "ID",
       "latitude": "-2.84413710",
-      "longitude": "119.23207840"
+      "longitude": "119.23207840",
+      "locales": [
+         {
+            "AR": "سولاويسي بارات"
+         }
+      ]
    },
    {
       "name": "Sumatera Selatan",
       "isoCode": "SS",
       "countryCode": "ID",
       "latitude": "-3.31943740",
-      "longitude": "103.91439900"
+      "longitude": "103.91439900",
+      "locales": [
+         {
+            "AR": "سومطرة سيلاتان"
+         }
+      ]
    },
    {
       "name": "Sulawesi Tengah",
       "isoCode": "ST",
       "countryCode": "ID",
       "latitude": "-1.43002540",
-      "longitude": "121.44561790"
+      "longitude": "121.44561790",
+      "locales": [
+         {
+            "AR": "سولاويزي تينجاه"
+         }
+      ]
    },
    {
       "name": "Sumatera Utara",
       "isoCode": "SU",
       "countryCode": "ID",
       "latitude": "2.11535470",
-      "longitude": "99.54509740"
+      "longitude": "99.54509740",
+      "locales": [
+         {
+            "AR": "سومطرة أوتارا"
+         }
+      ]
    },
    {
       "name": "DI Yogyakarta",
       "isoCode": "YO",
       "countryCode": "ID",
       "latitude": "-7.87538490",
-      "longitude": "110.42620880"
+      "longitude": "110.42620880",
+      "locales": [
+         {
+            "AR": "دي يوجياكارتا"
+         }
+      ]
    }
 ]

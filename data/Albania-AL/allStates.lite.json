@@ -2,236 +2,471 @@
    {
       "name": "Berat County",
       "isoCode": "01",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "مقاطعة بيرات"
+         }
+      ]
    },
    {
       "name": "Durrës County",
       "isoCode": "02",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "مقاطعة دوريس"
+         }
+      ]
    },
    {
       "name": "Elbasan County",
       "isoCode": "03",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "مقاطعة إلباسان"
+         }
+      ]
    },
    {
       "name": "Fier County",
       "isoCode": "04",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "مقاطعة فيير"
+         }
+      ]
    },
    {
       "name": "Gjirokastër County",
       "isoCode": "05",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "مقاطعة غيروكاستر"
+         }
+      ]
    },
    {
       "name": "Korçë County",
       "isoCode": "06",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "مقاطعة كورتشي"
+         }
+      ]
    },
    {
       "name": "Kukës County",
       "isoCode": "07",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "مقاطعة كوكيس"
+         }
+      ]
    },
    {
       "name": "Lezhë County",
       "isoCode": "08",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "مقاطعة ليجي"
+         }
+      ]
    },
    {
       "name": "Dibër County",
       "isoCode": "09",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "مقاطعة ديبر"
+         }
+      ]
    },
    {
       "name": "Shkodër County",
       "isoCode": "10",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "مقاطعة شكودر"
+         }
+      ]
    },
    {
       "name": "Tirana County",
       "isoCode": "11",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "مقاطعة تيرانا"
+         }
+      ]
    },
    {
       "name": "Vlorë County",
       "isoCode": "12",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "مقاطعة فلوري"
+         }
+      ]
    },
    {
       "name": "Berat District",
       "isoCode": "BR",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "منطقة بيرات"
+         }
+      ]
    },
    {
       "name": "Bulqizë District",
       "isoCode": "BU",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "منطقة بولكيزي"
+         }
+      ]
    },
    {
       "name": "Dibër District",
       "isoCode": "DI",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "منطقة ديبر"
+         }
+      ]
    },
    {
       "name": "Delvinë District",
       "isoCode": "DL",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "منطقة دلفيني"
+         }
+      ]
    },
    {
       "name": "Durrës District",
       "isoCode": "DR",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "منطقة دوريس"
+         }
+      ]
    },
    {
       "name": "Devoll District",
       "isoCode": "DV",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "منطقة ديفول"
+         }
+      ]
    },
    {
       "name": "Kolonjë District",
       "isoCode": "ER",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "منطقة كولونجي"
+         }
+      ]
    },
    {
       "name": "Fier District",
       "isoCode": "FR",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "منطقة فيير"
+         }
+      ]
    },
    {
       "name": "Gjirokastër District",
       "isoCode": "GJ",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "منطقة غيروكاستر"
+         }
+      ]
    },
    {
       "name": "Gramsh District",
       "isoCode": "GR",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "منطقة جرامش"
+         }
+      ]
    },
    {
       "name": "Has District",
       "isoCode": "HA",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "لديه منطقة"
+         }
+      ]
    },
    {
       "name": "Kavajë District",
       "isoCode": "KA",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "منطقة كافاجي"
+         }
+      ]
    },
    {
       "name": "Kurbin District",
       "isoCode": "KB",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "منطقة كوربين"
+         }
+      ]
    },
    {
       "name": "Kuçovë District",
       "isoCode": "KC",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "منطقة كوشوفي"
+         }
+      ]
    },
    {
       "name": "Korçë District",
       "isoCode": "KO",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "منطقة كورتشي"
+         }
+      ]
    },
    {
       "name": "Krujë District",
       "isoCode": "KR",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "منطقة كروجي"
+         }
+      ]
    },
    {
       "name": "Kukës District",
       "isoCode": "KU",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "منطقة كوكيس"
+         }
+      ]
    },
    {
       "name": "Librazhd District",
       "isoCode": "LB",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "منطقة ليبرجد"
+         }
+      ]
    },
    {
       "name": "Lezhë District",
       "isoCode": "LE",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "منطقة ليجي"
+         }
+      ]
    },
    {
       "name": "Lushnjë District",
       "isoCode": "LU",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "منطقة لوشنجي"
+         }
+      ]
    },
    {
       "name": "Mallakastër District",
       "isoCode": "MK",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "منطقة مالاكستر"
+         }
+      ]
    },
    {
       "name": "Malësi e Madhe District",
       "isoCode": "MM",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "منطقة ماليسي إي مادهي"
+         }
+      ]
    },
    {
       "name": "Mirditë District",
       "isoCode": "MR",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "منطقة ميرديت"
+         }
+      ]
    },
    {
       "name": "Mat District",
       "isoCode": "MT",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "منطقة مات"
+         }
+      ]
    },
    {
       "name": "Pogradec District",
       "isoCode": "PG",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "منطقة بوغراديك"
+         }
+      ]
    },
    {
       "name": "Peqin District",
       "isoCode": "PQ",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "منطقة بيكين"
+         }
+      ]
    },
    {
       "name": "Përmet District",
       "isoCode": "PR",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "منطقة بيرميت"
+         }
+      ]
    },
    {
       "name": "Pukë District",
       "isoCode": "PU",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "منطقة بوكي"
+         }
+      ]
    },
    {
       "name": "Shkodër District",
       "isoCode": "SH",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "منطقة شكودر"
+         }
+      ]
    },
    {
       "name": "Skrapar District",
       "isoCode": "SK",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "منطقة سكرابار"
+         }
+      ]
    },
    {
       "name": "Sarandë District",
       "isoCode": "SR",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "منطقة ساراندي"
+         }
+      ]
    },
    {
       "name": "Tepelenë District",
       "isoCode": "TE",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "منطقة تيبيليني"
+         }
+      ]
    },
    {
       "name": "Tropojë District",
       "isoCode": "TP",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "منطقة تروبوجي"
+         }
+      ]
    },
    {
       "name": "Tirana District",
       "isoCode": "TR",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "منطقة تيرانا"
+         }
+      ]
    },
    {
       "name": "Vlorë District",
       "isoCode": "VL",
-      "countryCode": "AL"
+      "countryCode": "AL",
+      "locales": [
+         {
+            "AR": "منطقة فلوري"
+         }
+      ]
    }
 ]

@@ -4,62 +4,107 @@
       "countryCode": "GN",
       "stateCode": "D",
       "latitude": "9.75000000",
-      "longitude": "-13.41667000"
+      "longitude": "-13.41667000",
+      "locales": [
+         {
+            "AR": "كوياه"
+         }
+      ]
    },
    {
       "name": "Dubréka",
       "countryCode": "GN",
       "stateCode": "D",
       "latitude": "9.79111000",
-      "longitude": "-13.52333000"
+      "longitude": "-13.52333000",
+      "locales": [
+         {
+            "AR": "دوبريكا"
+         }
+      ]
    },
    {
       "name": "Forécariah",
       "countryCode": "GN",
       "stateCode": "D",
       "latitude": "9.43056000",
-      "longitude": "-13.08806000"
+      "longitude": "-13.08806000",
+      "locales": [
+         {
+            "AR": "فوريكاريا"
+         }
+      ]
    },
    {
       "name": "Kindia",
       "countryCode": "GN",
       "stateCode": "D",
       "latitude": "10.08333000",
-      "longitude": "-12.80000000"
+      "longitude": "-12.80000000",
+      "locales": [
+         {
+            "AR": "كينديا"
+         }
+      ]
    },
    {
       "name": "Préfecture de Dubréka",
       "countryCode": "GN",
       "stateCode": "D",
       "latitude": "10.25000000",
-      "longitude": "-13.41667000"
+      "longitude": "-13.41667000",
+      "locales": [
+         {
+            "AR": "محافظة دوبريكا"
+         }
+      ]
    },
    {
       "name": "Préfecture de Forécariah",
       "countryCode": "GN",
       "stateCode": "D",
       "latitude": "9.43333000",
-      "longitude": "-13.10000000"
+      "longitude": "-13.10000000",
+      "locales": [
+         {
+            "AR": "محافظة فوريكاريا"
+         }
+      ]
    },
    {
       "name": "Telimele Prefecture",
       "countryCode": "GN",
       "stateCode": "D",
       "latitude": "10.91667000",
-      "longitude": "-13.33333000"
+      "longitude": "-13.33333000",
+      "locales": [
+         {
+            "AR": "ولاية تيليميلي"
+         }
+      ]
    },
    {
       "name": "Tondon",
       "countryCode": "GN",
       "stateCode": "D",
       "latitude": "10.36667000",
-      "longitude": "-13.35000000"
+      "longitude": "-13.35000000",
+      "locales": [
+         {
+            "AR": "توندون"
+         }
+      ]
    },
    {
       "name": "Télimélé",
       "countryCode": "GN",
       "stateCode": "D",
       "latitude": "10.90000000",
-      "longitude": "-13.03333000"
+      "longitude": "-13.03333000",
+      "locales": [
+         {
+            "AR": "تيليميلي"
+         }
+      ]
    }
 ]

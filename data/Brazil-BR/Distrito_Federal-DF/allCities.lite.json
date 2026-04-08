@@ -2,11 +2,21 @@
    {
       "name": "Brasília",
       "countryCode": "BR",
-      "stateCode": "DF"
+      "stateCode": "DF",
+      "locales": [
+         {
+            "AR": "برازيليا"
+         }
+      ]
    },
    {
       "name": "Planaltina",
       "countryCode": "BR",
-      "stateCode": "DF"
+      "stateCode": "DF",
+      "locales": [
+         {
+            "AR": "بلانالتينا"
+         }
+      ]
    }
 ]

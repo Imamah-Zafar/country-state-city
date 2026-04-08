@@ -2,6 +2,11 @@
    {
       "name": "Yilan",
       "countryCode": "TW",
-      "stateCode": "ILA"
+      "stateCode": "ILA",
+      "locales": [
+         {
+            "AR": "ييلان"
+         }
+      ]
    }
 ]

@@ -2,66 +2,131 @@
    {
       "name": "ChangZhou",
       "countryCode": "CN",
-      "stateCode": "JS"
+      "stateCode": "JS",
+      "locales": [
+         {
+            "AR": "تشانغتشو"
+         }
+      ]
    },
    {
       "name": "HuaiAn",
       "countryCode": "CN",
-      "stateCode": "JS"
+      "stateCode": "JS",
+      "locales": [
+         {
+            "AR": "هوايان"
+         }
+      ]
    },
    {
       "name": "LianYunGang",
       "countryCode": "CN",
-      "stateCode": "JS"
+      "stateCode": "JS",
+      "locales": [
+         {
+            "AR": "ليانيونجانج"
+         }
+      ]
    },
    {
       "name": "NanJing",
       "countryCode": "CN",
-      "stateCode": "JS"
+      "stateCode": "JS",
+      "locales": [
+         {
+            "AR": "نانجينغ"
+         }
+      ]
    },
    {
       "name": "NanTong",
       "countryCode": "CN",
-      "stateCode": "JS"
+      "stateCode": "JS",
+      "locales": [
+         {
+            "AR": "نانتونغ"
+         }
+      ]
    },
    {
       "name": "SuQian",
       "countryCode": "CN",
-      "stateCode": "JS"
+      "stateCode": "JS",
+      "locales": [
+         {
+            "AR": "سوتشيان"
+         }
+      ]
    },
    {
       "name": "SuZhou",
       "countryCode": "CN",
-      "stateCode": "JS"
+      "stateCode": "JS",
+      "locales": [
+         {
+            "AR": "سوتشو"
+         }
+      ]
    },
    {
       "name": "TaiZhou",
       "countryCode": "CN",
-      "stateCode": "JS"
+      "stateCode": "JS",
+      "locales": [
+         {
+            "AR": "تايتشو"
+         }
+      ]
    },
    {
       "name": "WuXi",
       "countryCode": "CN",
-      "stateCode": "JS"
+      "stateCode": "JS",
+      "locales": [
+         {
+            "AR": "ووشي"
+         }
+      ]
    },
    {
       "name": "XuZhou",
       "countryCode": "CN",
-      "stateCode": "JS"
+      "stateCode": "JS",
+      "locales": [
+         {
+            "AR": "شوتشو"
+         }
+      ]
    },
    {
       "name": "YanCheng",
       "countryCode": "CN",
-      "stateCode": "JS"
+      "stateCode": "JS",
+      "locales": [
+         {
+            "AR": "يانتشنغ"
+         }
+      ]
    },
    {
       "name": "YangZhou",
       "countryCode": "CN",
-      "stateCode": "JS"
+      "stateCode": "JS",
+      "locales": [
+         {
+            "AR": "يانغتشو"
+         }
+      ]
    },
    {
       "name": "ZhenJiang",
       "countryCode": "CN",
-      "stateCode": "JS"
+      "stateCode": "JS",
+      "locales": [
+         {
+            "AR": "تشنجيانغ"
+         }
+      ]
    }
 ]

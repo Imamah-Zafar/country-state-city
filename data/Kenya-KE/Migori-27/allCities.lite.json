@@ -2,11 +2,21 @@
    {
       "name": "Kihancha",
       "countryCode": "KE",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "كيهانشا"
+         }
+      ]
    },
    {
       "name": "Migori",
       "countryCode": "KE",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "ميجوري"
+         }
+      ]
    }
 ]

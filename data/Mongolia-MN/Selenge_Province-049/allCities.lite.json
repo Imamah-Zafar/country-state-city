@@ -2,11 +2,21 @@
    {
       "name": "Dzüünharaa",
       "countryCode": "MN",
-      "stateCode": "049"
+      "stateCode": "049",
+      "locales": [
+         {
+            "AR": "دزونهارا"
+         }
+      ]
    },
    {
       "name": "Sühbaatar",
       "countryCode": "MN",
-      "stateCode": "049"
+      "stateCode": "049",
+      "locales": [
+         {
+            "AR": "صبحاتار"
+         }
+      ]
    }
 ]

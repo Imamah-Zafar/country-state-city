@@ -2,46 +2,91 @@
    {
       "name": "Département de Gouré",
       "countryCode": "NE",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "قسم دي جوري"
+         }
+      ]
    },
    {
       "name": "Département de Kantché",
       "countryCode": "NE",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "قسم دي كانتشي"
+         }
+      ]
    },
    {
       "name": "Département de Tânout",
       "countryCode": "NE",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "مديرية تانوت"
+         }
+      ]
    },
    {
       "name": "Gouré",
       "countryCode": "NE",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "جوري"
+         }
+      ]
    },
    {
       "name": "Magaria",
       "countryCode": "NE",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "ماجاريا"
+         }
+      ]
    },
    {
       "name": "Matamey",
       "countryCode": "NE",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "ماتامي"
+         }
+      ]
    },
    {
       "name": "Mirriah",
       "countryCode": "NE",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "ميريا"
+         }
+      ]
    },
    {
       "name": "Tanout",
       "countryCode": "NE",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "تانوت"
+         }
+      ]
    },
    {
       "name": "Zinder",
       "countryCode": "NE",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "زيندر"
+         }
+      ]
    }
 ]

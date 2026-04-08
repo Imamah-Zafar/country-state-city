@@ -4,13 +4,23 @@
       "countryCode": "DZ",
       "stateCode": "03",
       "latitude": "34.11279000",
-      "longitude": "2.10228000"
+      "longitude": "2.10228000",
+      "locales": [
+         {
+            "AR": "أفلو"
+         }
+      ]
    },
    {
       "name": "Laghouat",
       "countryCode": "DZ",
       "stateCode": "03",
       "latitude": "33.80000000",
-      "longitude": "2.86514000"
+      "longitude": "2.86514000",
+      "locales": [
+         {
+            "AR": "الأغواط"
+         }
+      ]
    }
 ]

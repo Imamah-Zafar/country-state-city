@@ -2,91 +2,181 @@
    {
       "name": "Argungu",
       "countryCode": "NG",
-      "stateCode": "KE"
+      "stateCode": "KE",
+      "locales": [
+         {
+            "AR": "أرجونجو"
+         }
+      ]
    },
    {
       "name": "Bagudo",
       "countryCode": "NG",
-      "stateCode": "KE"
+      "stateCode": "KE",
+      "locales": [
+         {
+            "AR": "باجودو"
+         }
+      ]
    },
    {
       "name": "Bena",
       "countryCode": "NG",
-      "stateCode": "KE"
+      "stateCode": "KE",
+      "locales": [
+         {
+            "AR": "بينا"
+         }
+      ]
    },
    {
       "name": "Bin Yauri",
       "countryCode": "NG",
-      "stateCode": "KE"
+      "stateCode": "KE",
+      "locales": [
+         {
+            "AR": "بن يوري"
+         }
+      ]
    },
    {
       "name": "Birnin Kebbi",
       "countryCode": "NG",
-      "stateCode": "KE"
+      "stateCode": "KE",
+      "locales": [
+         {
+            "AR": "بيرنين كيبي"
+         }
+      ]
    },
    {
       "name": "Dabai",
       "countryCode": "NG",
-      "stateCode": "KE"
+      "stateCode": "KE",
+      "locales": [
+         {
+            "AR": "داباي"
+         }
+      ]
    },
    {
       "name": "Dakingari",
       "countryCode": "NG",
-      "stateCode": "KE"
+      "stateCode": "KE",
+      "locales": [
+         {
+            "AR": "داكينجاري"
+         }
+      ]
    },
    {
       "name": "Gulma",
       "countryCode": "NG",
-      "stateCode": "KE"
+      "stateCode": "KE",
+      "locales": [
+         {
+            "AR": "جولما"
+         }
+      ]
    },
    {
       "name": "Gwandu",
       "countryCode": "NG",
-      "stateCode": "KE"
+      "stateCode": "KE",
+      "locales": [
+         {
+            "AR": "غواندو"
+         }
+      ]
    },
    {
       "name": "Jega",
       "countryCode": "NG",
-      "stateCode": "KE"
+      "stateCode": "KE",
+      "locales": [
+         {
+            "AR": "جيجا"
+         }
+      ]
    },
    {
       "name": "Kamba",
       "countryCode": "NG",
-      "stateCode": "KE"
+      "stateCode": "KE",
+      "locales": [
+         {
+            "AR": "كامبا"
+         }
+      ]
    },
    {
       "name": "Kangiwa",
       "countryCode": "NG",
-      "stateCode": "KE"
+      "stateCode": "KE",
+      "locales": [
+         {
+            "AR": "كانجيوا"
+         }
+      ]
    },
    {
       "name": "Kende",
       "countryCode": "NG",
-      "stateCode": "KE"
+      "stateCode": "KE",
+      "locales": [
+         {
+            "AR": "كيندي"
+         }
+      ]
    },
    {
       "name": "Mahuta",
       "countryCode": "NG",
-      "stateCode": "KE"
+      "stateCode": "KE",
+      "locales": [
+         {
+            "AR": "ماهوتا"
+         }
+      ]
    },
    {
       "name": "Maiyama",
       "countryCode": "NG",
-      "stateCode": "KE"
+      "stateCode": "KE",
+      "locales": [
+         {
+            "AR": "ماياما"
+         }
+      ]
    },
    {
       "name": "Shanga",
       "countryCode": "NG",
-      "stateCode": "KE"
+      "stateCode": "KE",
+      "locales": [
+         {
+            "AR": "شانجا"
+         }
+      ]
    },
    {
       "name": "Wasagu",
       "countryCode": "NG",
-      "stateCode": "KE"
+      "stateCode": "KE",
+      "locales": [
+         {
+            "AR": "واساجو"
+         }
+      ]
    },
    {
       "name": "Zuru",
       "countryCode": "NG",
-      "stateCode": "KE"
+      "stateCode": "KE",
+      "locales": [
+         {
+            "AR": "زورو"
+         }
+      ]
    }
 ]

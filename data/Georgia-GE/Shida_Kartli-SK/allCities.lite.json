@@ -2,36 +2,71 @@
    {
       "name": "Agara",
       "countryCode": "GE",
-      "stateCode": "SK"
+      "stateCode": "SK",
+      "locales": [
+         {
+            "AR": "أغارا"
+         }
+      ]
    },
    {
       "name": "Gori",
       "countryCode": "GE",
-      "stateCode": "SK"
+      "stateCode": "SK",
+      "locales": [
+         {
+            "AR": "جوري"
+         }
+      ]
    },
    {
       "name": "Goris Munitsip’alit’et’i",
       "countryCode": "GE",
-      "stateCode": "SK"
+      "stateCode": "SK",
+      "locales": [
+         {
+            "AR": "غوريس مونيتسيب’عليت’ي"
+         }
+      ]
    },
    {
       "name": "Kaspi",
       "countryCode": "GE",
-      "stateCode": "SK"
+      "stateCode": "SK",
+      "locales": [
+         {
+            "AR": "كاسبي"
+         }
+      ]
    },
    {
       "name": "Khashuri",
       "countryCode": "GE",
-      "stateCode": "SK"
+      "stateCode": "SK",
+      "locales": [
+         {
+            "AR": "خاشوري"
+         }
+      ]
    },
    {
       "name": "Surami",
       "countryCode": "GE",
-      "stateCode": "SK"
+      "stateCode": "SK",
+      "locales": [
+         {
+            "AR": "سورامي"
+         }
+      ]
    },
    {
       "name": "Ts’khinvali",
       "countryCode": "GE",
-      "stateCode": "SK"
+      "stateCode": "SK",
+      "locales": [
+         {
+            "AR": "تسخينفالي"
+         }
+      ]
    }
 ]

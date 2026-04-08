@@ -2,41 +2,81 @@
    {
       "name": "Akyaka",
       "countryCode": "TR",
-      "stateCode": "36"
+      "stateCode": "36",
+      "locales": [
+         {
+            "AR": "أكياكا"
+         }
+      ]
    },
    {
       "name": "Arpaçay",
       "countryCode": "TR",
-      "stateCode": "36"
+      "stateCode": "36",
+      "locales": [
+         {
+            "AR": "أرباكاي"
+         }
+      ]
    },
    {
       "name": "Digor İlçesi",
       "countryCode": "TR",
-      "stateCode": "36"
+      "stateCode": "36",
+      "locales": [
+         {
+            "AR": "ديجور إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Kars",
       "countryCode": "TR",
-      "stateCode": "36"
+      "stateCode": "36",
+      "locales": [
+         {
+            "AR": "كارس"
+         }
+      ]
    },
    {
       "name": "Kağızman",
       "countryCode": "TR",
-      "stateCode": "36"
+      "stateCode": "36",
+      "locales": [
+         {
+            "AR": "كاجيزمان"
+         }
+      ]
    },
    {
       "name": "Sarıkamış",
       "countryCode": "TR",
-      "stateCode": "36"
+      "stateCode": "36",
+      "locales": [
+         {
+            "AR": "ساريكاميش"
+         }
+      ]
    },
    {
       "name": "Selim",
       "countryCode": "TR",
-      "stateCode": "36"
+      "stateCode": "36",
+      "locales": [
+         {
+            "AR": "سليم"
+         }
+      ]
    },
    {
       "name": "Susuz",
       "countryCode": "TR",
-      "stateCode": "36"
+      "stateCode": "36",
+      "locales": [
+         {
+            "AR": "سوسوز"
+         }
+      ]
    }
 ]

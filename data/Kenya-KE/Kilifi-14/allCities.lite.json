@@ -2,31 +2,61 @@
    {
       "name": "Iten",
       "countryCode": "KE",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "ايتن"
+         }
+      ]
    },
    {
       "name": "Kapsowar",
       "countryCode": "KE",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "كابسوار"
+         }
+      ]
    },
    {
       "name": "Kilifi",
       "countryCode": "KE",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "كيليفي"
+         }
+      ]
    },
    {
       "name": "Malindi",
       "countryCode": "KE",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "ماليندي"
+         }
+      ]
    },
    {
       "name": "Mariakani",
       "countryCode": "KE",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "مارياكاني"
+         }
+      ]
    },
    {
       "name": "Takaungu",
       "countryCode": "KE",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "تاكونجو"
+         }
+      ]
    }
 ]

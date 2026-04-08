@@ -2,16 +2,31 @@
    {
       "name": "Ash Shaţrah",
       "countryCode": "IQ",
-      "stateCode": "DQ"
+      "stateCode": "DQ",
+      "locales": [
+         {
+            "AR": "الشطرة"
+         }
+      ]
    },
    {
       "name": "Nasiriyah",
       "countryCode": "IQ",
-      "stateCode": "DQ"
+      "stateCode": "DQ",
+      "locales": [
+         {
+            "AR": "الناصرية"
+         }
+      ]
    },
    {
       "name": "Nāḩiyat al Fuhūd",
       "countryCode": "IQ",
-      "stateCode": "DQ"
+      "stateCode": "DQ",
+      "locales": [
+         {
+            "AR": "ناحية الفهود"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Salaspils",
       "countryCode": "LV",
-      "stateCode": "087"
+      "stateCode": "087",
+      "locales": [
+         {
+            "AR": "سالاسبيلس"
+         }
+      ]
    }
 ]

@@ -4,13 +4,23 @@
       "countryCode": "EG",
       "stateCode": "LX",
       "latitude": "25.69893000",
-      "longitude": "32.64210000"
+      "longitude": "32.64210000",
+      "locales": [
+         {
+            "AR": "الأقصر"
+         }
+      ]
    },
    {
       "name": "Markaz al Uqşur",
       "countryCode": "EG",
       "stateCode": "LX",
       "latitude": "25.62986000",
-      "longitude": "32.59017000"
+      "longitude": "32.59017000",
+      "locales": [
+         {
+            "AR": "مركز الأقصر"
+         }
+      ]
    }
 ]

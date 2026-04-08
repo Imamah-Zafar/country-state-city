@@ -2,11 +2,21 @@
    {
       "name": "Loandjili",
       "countryCode": "CG",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "لوندجيلي"
+         }
+      ]
    },
    {
       "name": "Pointe-Noire",
       "countryCode": "CG",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "بوانت نوار"
+         }
+      ]
    }
 ]

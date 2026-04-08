@@ -2,36 +2,71 @@
    {
       "name": "Al Bājūr",
       "countryCode": "EG",
-      "stateCode": "MNF"
+      "stateCode": "MNF",
+      "locales": [
+         {
+            "AR": "الباجور"
+         }
+      ]
    },
    {
       "name": "Ash Shuhadā’",
       "countryCode": "EG",
-      "stateCode": "MNF"
+      "stateCode": "MNF",
+      "locales": [
+         {
+            "AR": "الشهداء"
+         }
+      ]
    },
    {
       "name": "Ashmūn",
       "countryCode": "EG",
-      "stateCode": "MNF"
+      "stateCode": "MNF",
+      "locales": [
+         {
+            "AR": "اشمون"
+         }
+      ]
    },
    {
       "name": "Munūf",
       "countryCode": "EG",
-      "stateCode": "MNF"
+      "stateCode": "MNF",
+      "locales": [
+         {
+            "AR": "منوف"
+         }
+      ]
    },
    {
       "name": "Quwaysinā",
       "countryCode": "EG",
-      "stateCode": "MNF"
+      "stateCode": "MNF",
+      "locales": [
+         {
+            "AR": "القوصية"
+         }
+      ]
    },
    {
       "name": "Shibīn al Kawm",
       "countryCode": "EG",
-      "stateCode": "MNF"
+      "stateCode": "MNF",
+      "locales": [
+         {
+            "AR": "شبين الكوم"
+         }
+      ]
    },
    {
       "name": "Talā",
       "countryCode": "EG",
-      "stateCode": "MNF"
+      "stateCode": "MNF",
+      "locales": [
+         {
+            "AR": "تالا"
+         }
+      ]
    }
 ]

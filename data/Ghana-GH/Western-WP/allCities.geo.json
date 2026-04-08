@@ -4,55 +4,95 @@
       "countryCode": "GH",
       "stateCode": "WP",
       "latitude": "5.36073000",
-      "longitude": "-1.94856000"
+      "longitude": "-1.94856000",
+      "locales": [
+         {
+            "AR": "أبوسو"
+         }
+      ]
    },
    {
       "name": "Axim",
       "countryCode": "GH",
       "stateCode": "WP",
       "latitude": "4.86641000",
-      "longitude": "-2.24181000"
+      "longitude": "-2.24181000",
+      "locales": [
+         {
+            "AR": "اكسيم"
+         }
+      ]
    },
    {
       "name": "Bibiani",
       "countryCode": "GH",
       "stateCode": "WP",
       "latitude": "6.46346000",
-      "longitude": "-2.31938000"
+      "longitude": "-2.31938000",
+      "locales": [
+         {
+            "AR": "بيبياني"
+         }
+      ]
    },
    {
       "name": "Prestea",
       "countryCode": "GH",
       "stateCode": "WP",
       "latitude": "5.43385000",
-      "longitude": "-2.14295000"
+      "longitude": "-2.14295000",
+      "locales": [
+         {
+            "AR": "بريستيا"
+         }
+      ]
    },
    {
       "name": "Sekondi-Takoradi",
       "countryCode": "GH",
       "stateCode": "WP",
       "latitude": "4.92678000",
-      "longitude": "-1.75773000"
+      "longitude": "-1.75773000",
+      "locales": [
+         {
+            "AR": "سيكوندي تاكورادي"
+         }
+      ]
    },
    {
       "name": "Shama Junction",
       "countryCode": "GH",
       "stateCode": "WP",
       "latitude": "5.01806000",
-      "longitude": "-1.66437000"
+      "longitude": "-1.66437000",
+      "locales": [
+         {
+            "AR": "مفرق الشام"
+         }
+      ]
    },
    {
       "name": "Takoradi",
       "countryCode": "GH",
       "stateCode": "WP",
       "latitude": "4.89816000",
-      "longitude": "-1.76029000"
+      "longitude": "-1.76029000",
+      "locales": [
+         {
+            "AR": "تاكورادي"
+         }
+      ]
    },
    {
       "name": "Tarkwa",
       "countryCode": "GH",
       "stateCode": "WP",
       "latitude": "5.30383000",
-      "longitude": "-1.98956000"
+      "longitude": "-1.98956000",
+      "locales": [
+         {
+            "AR": "تاركوا"
+         }
+      ]
    }
 ]

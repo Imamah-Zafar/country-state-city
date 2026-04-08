@@ -2,11 +2,21 @@
    {
       "name": "Trongsa",
       "countryCode": "BT",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "ترونجسا"
+         }
+      ]
    },
    {
       "name": "Tsirang",
       "countryCode": "BT",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "تسيرانج"
+         }
+      ]
    }
 ]

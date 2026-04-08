@@ -2,36 +2,71 @@
    {
       "name": "Huyện Chiêm Hóa",
       "countryCode": "VN",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "هوين تشيم هوا"
+         }
+      ]
    },
    {
       "name": "Huyện Hàm Yên",
       "countryCode": "VN",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "هوين هام ين"
+         }
+      ]
    },
    {
       "name": "Huyện Lâm Bình",
       "countryCode": "VN",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "هوين لام بينه"
+         }
+      ]
    },
    {
       "name": "Huyện Na Hang",
       "countryCode": "VN",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "هوين نا هانغ"
+         }
+      ]
    },
    {
       "name": "Huyện Sơn Dương",
       "countryCode": "VN",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "Huyện Sơn Dương"
+         }
+      ]
    },
    {
       "name": "Huyện Yên Sơn",
       "countryCode": "VN",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "هوين ين سين"
+         }
+      ]
    },
    {
       "name": "Tuyên Quang",
       "countryCode": "VN",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "توين كوانج"
+         }
+      ]
    }
 ]

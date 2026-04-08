@@ -4,34 +4,59 @@
       "countryCode": "TM",
       "stateCode": "M",
       "latitude": "37.61852000",
-      "longitude": "62.16715000"
+      "longitude": "62.16715000",
+      "locales": [
+         {
+            "AR": "بيرمالي"
+         }
+      ]
    },
    {
       "name": "Mary",
       "countryCode": "TM",
       "stateCode": "M",
       "latitude": "37.59378000",
-      "longitude": "61.83031000"
+      "longitude": "61.83031000",
+      "locales": [
+         {
+            "AR": "ماري"
+         }
+      ]
    },
    {
       "name": "Serhetabat",
       "countryCode": "TM",
       "stateCode": "M",
       "latitude": "35.27992000",
-      "longitude": "62.34383000"
+      "longitude": "62.34383000",
+      "locales": [
+         {
+            "AR": "سرحتابات"
+         }
+      ]
    },
    {
       "name": "Seydi",
       "countryCode": "TM",
       "stateCode": "M",
       "latitude": "39.48160000",
-      "longitude": "62.91374000"
+      "longitude": "62.91374000",
+      "locales": [
+         {
+            "AR": "سيدي"
+         }
+      ]
    },
    {
       "name": "Yolöten",
       "countryCode": "TM",
       "stateCode": "M",
       "latitude": "37.29886000",
-      "longitude": "62.35975000"
+      "longitude": "62.35975000",
+      "locales": [
+         {
+            "AR": "يولوتن"
+         }
+      ]
    }
 ]

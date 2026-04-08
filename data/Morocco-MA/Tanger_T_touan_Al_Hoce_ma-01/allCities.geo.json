@@ -4,195 +4,335 @@
       "countryCode": "MA",
       "stateCode": "01",
       "latitude": "35.25165000",
-      "longitude": "-3.93723000"
+      "longitude": "-3.93723000",
+      "locales": [
+         {
+            "AR": "الحسيمة"
+         }
+      ]
    },
    {
       "name": "Al-Hoceima",
       "countryCode": "MA",
       "stateCode": "01",
       "latitude": "35.00000000",
-      "longitude": "-4.25000000"
+      "longitude": "-4.25000000",
+      "locales": [
+         {
+            "AR": "الحسيمة"
+         }
+      ]
    },
    {
       "name": "Asilah",
       "countryCode": "MA",
       "stateCode": "01",
       "latitude": "35.46522000",
-      "longitude": "-6.03415000"
+      "longitude": "-6.03415000",
+      "locales": [
+         {
+            "AR": "أصيلة"
+         }
+      ]
    },
    {
       "name": "Bni Bouayach",
       "countryCode": "MA",
       "stateCode": "01",
       "latitude": "35.10506000",
-      "longitude": "-3.84028000"
+      "longitude": "-3.84028000",
+      "locales": [
+         {
+            "AR": "بني بوعياش"
+         }
+      ]
    },
    {
       "name": "Brikcha",
       "countryCode": "MA",
       "stateCode": "01",
       "latitude": "34.96732000",
-      "longitude": "-5.57295000"
+      "longitude": "-5.57295000",
+      "locales": [
+         {
+            "AR": "بريكشا"
+         }
+      ]
    },
    {
       "name": "Cap Negro II",
       "countryCode": "MA",
       "stateCode": "01",
       "latitude": "35.65970000",
-      "longitude": "-5.28525000"
+      "longitude": "-5.28525000",
+      "locales": [
+         {
+            "AR": "كاب نيغرو الثاني"
+         }
+      ]
    },
    {
       "name": "Chefchaouen Province",
       "countryCode": "MA",
       "stateCode": "01",
       "latitude": "35.00000000",
-      "longitude": "-5.08333000"
+      "longitude": "-5.08333000",
+      "locales": [
+         {
+            "AR": "إقليم شفشاون"
+         }
+      ]
    },
    {
       "name": "Chefchaouene",
       "countryCode": "MA",
       "stateCode": "01",
       "latitude": "35.16878000",
-      "longitude": "-5.26360000"
+      "longitude": "-5.26360000",
+      "locales": [
+         {
+            "AR": "شفشاون"
+         }
+      ]
    },
    {
       "name": "Derdara",
       "countryCode": "MA",
       "stateCode": "01",
       "latitude": "35.11041000",
-      "longitude": "-5.29015000"
+      "longitude": "-5.29015000",
+      "locales": [
+         {
+            "AR": "دردارة"
+         }
+      ]
    },
    {
       "name": "Fahs-Anjra",
       "countryCode": "MA",
       "stateCode": "01",
       "latitude": "35.74000000",
-      "longitude": "-5.68000000"
+      "longitude": "-5.68000000",
+      "locales": [
+         {
+            "AR": "الفحص أنجرا"
+         }
+      ]
    },
    {
       "name": "Fnidek",
       "countryCode": "MA",
       "stateCode": "01",
       "latitude": "35.84906000",
-      "longitude": "-5.35747000"
+      "longitude": "-5.35747000",
+      "locales": [
+         {
+            "AR": "فنيدك"
+         }
+      ]
    },
    {
       "name": "Imzouren",
       "countryCode": "MA",
       "stateCode": "01",
       "latitude": "35.14637000",
-      "longitude": "-3.85063000"
+      "longitude": "-3.85063000",
+      "locales": [
+         {
+            "AR": "إمزورين"
+         }
+      ]
    },
    {
       "name": "Ksar El Kebir",
       "countryCode": "MA",
       "stateCode": "01",
       "latitude": "35.00044000",
-      "longitude": "-5.90378000"
+      "longitude": "-5.90378000",
+      "locales": [
+         {
+            "AR": "القصر الكبير"
+         }
+      ]
    },
    {
       "name": "Larache",
       "countryCode": "MA",
       "stateCode": "01",
       "latitude": "35.16667000",
-      "longitude": "-5.83333000"
+      "longitude": "-5.83333000",
+      "locales": [
+         {
+            "AR": "العرائش"
+         }
+      ]
    },
    {
       "name": "M'Diq-Fnideq",
       "countryCode": "MA",
       "stateCode": "01",
       "latitude": "35.85743000",
-      "longitude": "-5.35858000"
+      "longitude": "-5.35858000",
+      "locales": [
+         {
+            "AR": "المضيق-الفنيدق"
+         }
+      ]
    },
    {
       "name": "Martil",
       "countryCode": "MA",
       "stateCode": "01",
       "latitude": "35.61662000",
-      "longitude": "-5.27522000"
+      "longitude": "-5.27522000",
+      "locales": [
+         {
+            "AR": "مرتيل"
+         }
+      ]
    },
    {
       "name": "Oued Laou",
       "countryCode": "MA",
       "stateCode": "01",
       "latitude": "35.44840000",
-      "longitude": "-5.09627000"
+      "longitude": "-5.09627000",
+      "locales": [
+         {
+            "AR": "واد لاو"
+         }
+      ]
    },
    {
       "name": "Ouezzane",
       "countryCode": "MA",
       "stateCode": "01",
       "latitude": "34.79584000",
-      "longitude": "-5.57849000"
+      "longitude": "-5.57849000",
+      "locales": [
+         {
+            "AR": "وزان"
+         }
+      ]
    },
    {
       "name": "Ouezzane Province",
       "countryCode": "MA",
       "stateCode": "01",
       "latitude": "34.79759000",
-      "longitude": "-5.58603000"
+      "longitude": "-5.58603000",
+      "locales": [
+         {
+            "AR": "ولاية وزان"
+         }
+      ]
    },
    {
       "name": "Senada",
       "countryCode": "MA",
       "stateCode": "01",
       "latitude": "35.07452000",
-      "longitude": "-4.21583000"
+      "longitude": "-4.21583000",
+      "locales": [
+         {
+            "AR": "سينادا"
+         }
+      ]
    },
    {
       "name": "Tamorot",
       "countryCode": "MA",
       "stateCode": "01",
       "latitude": "34.93632000",
-      "longitude": "-4.77940000"
+      "longitude": "-4.77940000",
+      "locales": [
+         {
+            "AR": "تاموروت"
+         }
+      ]
    },
    {
       "name": "Tanger-Assilah",
       "countryCode": "MA",
       "stateCode": "01",
       "latitude": "35.59000000",
-      "longitude": "-5.90000000"
+      "longitude": "-5.90000000",
+      "locales": [
+         {
+            "AR": "طنجة-أصيلة"
+         }
+      ]
    },
    {
       "name": "Tangier",
       "countryCode": "MA",
       "stateCode": "01",
       "latitude": "35.76727000",
-      "longitude": "-5.79975000"
+      "longitude": "-5.79975000",
+      "locales": [
+         {
+            "AR": "طنجة"
+         }
+      ]
    },
    {
       "name": "Targuist",
       "countryCode": "MA",
       "stateCode": "01",
       "latitude": "34.93769000",
-      "longitude": "-4.31856000"
+      "longitude": "-4.31856000",
+      "locales": [
+         {
+            "AR": "تارغويست"
+         }
+      ]
    },
    {
       "name": "Tetouan",
       "countryCode": "MA",
       "stateCode": "01",
       "latitude": "35.58333000",
-      "longitude": "-5.50000000"
+      "longitude": "-5.50000000",
+      "locales": [
+         {
+            "AR": "تطوان"
+         }
+      ]
    },
    {
       "name": "Tirhanimîne",
       "countryCode": "MA",
       "stateCode": "01",
       "latitude": "35.23619000",
-      "longitude": "-3.95453000"
+      "longitude": "-3.95453000",
+      "locales": [
+         {
+            "AR": "تيرانمين"
+         }
+      ]
    },
    {
       "name": "Zinat",
       "countryCode": "MA",
       "stateCode": "01",
       "latitude": "35.43000000",
-      "longitude": "-5.40000000"
+      "longitude": "-5.40000000",
+      "locales": [
+         {
+            "AR": "زينات"
+         }
+      ]
    },
    {
       "name": "Zoumi",
       "countryCode": "MA",
       "stateCode": "01",
       "latitude": "34.80321000",
-      "longitude": "-5.34458000"
+      "longitude": "-5.34458000",
+      "locales": [
+         {
+            "AR": "زومي"
+         }
+      ]
    }
 ]

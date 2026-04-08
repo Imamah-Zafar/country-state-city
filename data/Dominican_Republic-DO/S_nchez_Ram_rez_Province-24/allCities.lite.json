@@ -2,16 +2,31 @@
    {
       "name": "Cevicos",
       "countryCode": "DO",
-      "stateCode": "24"
+      "stateCode": "24",
+      "locales": [
+         {
+            "AR": "سيفيكو"
+         }
+      ]
    },
    {
       "name": "Cotuí",
       "countryCode": "DO",
-      "stateCode": "24"
+      "stateCode": "24",
+      "locales": [
+         {
+            "AR": "كوتوي"
+         }
+      ]
    },
    {
       "name": "Fantino",
       "countryCode": "DO",
-      "stateCode": "24"
+      "stateCode": "24",
+      "locales": [
+         {
+            "AR": "فانتينو"
+         }
+      ]
    }
 ]

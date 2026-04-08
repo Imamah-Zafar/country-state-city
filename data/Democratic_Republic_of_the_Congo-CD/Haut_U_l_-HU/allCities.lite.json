@@ -2,16 +2,31 @@
    {
       "name": "Isiro",
       "countryCode": "CD",
-      "stateCode": "HU"
+      "stateCode": "HU",
+      "locales": [
+         {
+            "AR": "إيسيرو"
+         }
+      ]
    },
    {
       "name": "Wamba",
       "countryCode": "CD",
-      "stateCode": "HU"
+      "stateCode": "HU",
+      "locales": [
+         {
+            "AR": "وامبا"
+         }
+      ]
    },
    {
       "name": "Watsa",
       "countryCode": "CD",
-      "stateCode": "HU"
+      "stateCode": "HU",
+      "locales": [
+         {
+            "AR": "واتسا"
+         }
+      ]
    }
 ]

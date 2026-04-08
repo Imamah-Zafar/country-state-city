@@ -2,16 +2,31 @@
    {
       "name": "Azogues",
       "countryCode": "EC",
-      "stateCode": "F"
+      "stateCode": "F",
+      "locales": [
+         {
+            "AR": "أزوجيس"
+         }
+      ]
    },
    {
       "name": "Cañar",
       "countryCode": "EC",
-      "stateCode": "F"
+      "stateCode": "F",
+      "locales": [
+         {
+            "AR": "كانيار"
+         }
+      ]
    },
    {
       "name": "La Troncal",
       "countryCode": "EC",
-      "stateCode": "F"
+      "stateCode": "F",
+      "locales": [
+         {
+            "AR": "لا ترونكال"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Laçın",
       "countryCode": "AZ",
-      "stateCode": "LAC"
+      "stateCode": "LAC",
+      "locales": [
+         {
+            "AR": "لاسين"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Santo António",
       "countryCode": "ST",
-      "stateCode": "P"
+      "stateCode": "P",
+      "locales": [
+         {
+            "AR": "سانتو أنطونيو"
+         }
+      ]
    }
 ]

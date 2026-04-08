@@ -2,6 +2,11 @@
    {
       "name": "Għarb",
       "countryCode": "MT",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "غرب"
+         }
+      ]
    }
 ]

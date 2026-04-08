@@ -2,201 +2,401 @@
    {
       "name": "Atsugi",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "أتسوجي"
+         }
+      ]
    },
    {
       "name": "Atsugi Shi",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "أتسوجي شي"
+         }
+      ]
    },
    {
       "name": "Ayase Shi",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "أياسي شي"
+         }
+      ]
    },
    {
       "name": "Chigasaki",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "شيغاساكي"
+         }
+      ]
    },
    {
       "name": "Chigasaki Shi",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "شيغاساكي شي"
+         }
+      ]
    },
    {
       "name": "Ebina Shi",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "إبينا شي"
+         }
+      ]
    },
    {
       "name": "Fujisawa",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "فوجيساوا"
+         }
+      ]
    },
    {
       "name": "Fujisawa Shi",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "فوجيساوا شي"
+         }
+      ]
    },
    {
       "name": "Hadano",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "هادانو"
+         }
+      ]
    },
    {
       "name": "Hadano-shi",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "هادانو شي"
+         }
+      ]
    },
    {
       "name": "Hakone",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "هاكوني"
+         }
+      ]
    },
    {
       "name": "Hayama",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "هياما"
+         }
+      ]
    },
    {
       "name": "Hiratsuka",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "هيراتسوكا"
+         }
+      ]
    },
    {
       "name": "Hiratsuka Shi",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "هيراتسوكا شي"
+         }
+      ]
    },
    {
       "name": "Isehara",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "ايشارا"
+         }
+      ]
    },
    {
       "name": "Isehara Shi",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "ايشارا شي"
+         }
+      ]
    },
    {
       "name": "Kamakura",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "كاماكورا"
+         }
+      ]
    },
    {
       "name": "Kamakura Shi",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "كاماكورا شي"
+         }
+      ]
    },
    {
       "name": "Kawasaki",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "كاواساكي"
+         }
+      ]
    },
    {
       "name": "Kawasaki-shi",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "كاواساكي شي"
+         }
+      ]
    },
    {
       "name": "Minamiashigara",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "مينامياشيجارا"
+         }
+      ]
    },
    {
       "name": "Minamiashigara Shi",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "مينامياشيجارا شي"
+         }
+      ]
    },
    {
       "name": "Minamirinkan",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "ميناميرينكان"
+         }
+      ]
    },
    {
       "name": "Miura",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "ميورا"
+         }
+      ]
    },
    {
       "name": "Miura Shi",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "ميورا شي"
+         }
+      ]
    },
    {
       "name": "Ninomiya",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "نينوميا"
+         }
+      ]
    },
    {
       "name": "Odawara",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "أوداوارا"
+         }
+      ]
    },
    {
       "name": "Odawara-shi",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "أوداوارا-شي"
+         }
+      ]
    },
    {
       "name": "Sagamihara-shi",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "ساغاميهارا-شي"
+         }
+      ]
    },
    {
       "name": "Yamakita",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "ياماكيتا"
+         }
+      ]
    },
    {
       "name": "Yamato-shi",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "ياماتو شي"
+         }
+      ]
    },
    {
       "name": "Yokohama",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "يوكوهاما"
+         }
+      ]
    },
    {
       "name": "Yokohama Shi",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "يوكوهاما شي"
+         }
+      ]
    },
    {
       "name": "Yokosuka",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "يوكوسوكا"
+         }
+      ]
    },
    {
       "name": "Yokosuka Shi",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "يوكوسوكا شي"
+         }
+      ]
    },
    {
       "name": "Yugawara",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "يوغاوارا"
+         }
+      ]
    },
    {
       "name": "Zama",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "زاما"
+         }
+      ]
    },
    {
       "name": "Zama Shi",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "زاما شي"
+         }
+      ]
    },
    {
       "name": "Zushi Shi",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "زوشي شي"
+         }
+      ]
    },
    {
       "name": "Ōiso",
       "countryCode": "JP",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "أويسو"
+         }
+      ]
    }
 ]

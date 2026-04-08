@@ -4,146 +4,251 @@
       "isoCode": "01",
       "countryCode": "FI",
       "latitude": "60.17852470",
-      "longitude": "19.91561050"
+      "longitude": "19.91561050",
+      "locales": [
+         {
+            "AR": "جزر آلاند"
+         }
+      ]
    },
    {
       "name": "South Karelia",
       "isoCode": "02",
       "countryCode": "FI",
       "latitude": "61.11819490",
-      "longitude": "28.10243720"
+      "longitude": "28.10243720",
+      "locales": [
+         {
+            "AR": "جنوب كاريليا"
+         }
+      ]
    },
    {
       "name": "Southern Ostrobothnia",
       "isoCode": "03",
       "countryCode": "FI",
       "latitude": "62.94330990",
-      "longitude": "23.52852670"
+      "longitude": "23.52852670",
+      "locales": [
+         {
+            "AR": "جنوب أوستروبوثنيا"
+         }
+      ]
    },
    {
       "name": "Southern Savonia",
       "isoCode": "04",
       "countryCode": "FI",
       "latitude": "61.69451480",
-      "longitude": "27.80050150"
+      "longitude": "27.80050150",
+      "locales": [
+         {
+            "AR": "جنوب سافونيا"
+         }
+      ]
    },
    {
       "name": "Kainuu",
       "isoCode": "05",
       "countryCode": "FI",
       "latitude": "64.37365640",
-      "longitude": "28.74374750"
+      "longitude": "28.74374750",
+      "locales": [
+         {
+            "AR": "كاينو"
+         }
+      ]
    },
    {
       "name": "Tavastia Proper",
       "isoCode": "06",
       "countryCode": "FI",
       "latitude": "60.90701500",
-      "longitude": "24.30054980"
+      "longitude": "24.30054980",
+      "locales": [
+         {
+            "AR": "تافاستيا السليم"
+         }
+      ]
    },
    {
       "name": "Central Ostrobothnia",
       "isoCode": "07",
       "countryCode": "FI",
       "latitude": "63.56217350",
-      "longitude": "24.00136310"
+      "longitude": "24.00136310",
+      "locales": [
+         {
+            "AR": "بوثنيا الوسطى"
+         }
+      ]
    },
    {
       "name": "Central Finland",
       "isoCode": "08",
       "countryCode": "FI",
       "latitude": "62.56667430",
-      "longitude": "25.55494450"
+      "longitude": "25.55494450",
+      "locales": [
+         {
+            "AR": "فنلندا الوسطى"
+         }
+      ]
    },
    {
       "name": "Kymenlaakso",
       "isoCode": "09",
       "countryCode": "FI",
       "latitude": "60.78051200",
-      "longitude": "26.88293360"
+      "longitude": "26.88293360",
+      "locales": [
+         {
+            "AR": "كيمينلاكسو"
+         }
+      ]
    },
    {
       "name": "Pirkanmaa",
       "isoCode": "11",
       "countryCode": "FI",
       "latitude": "61.69869180",
-      "longitude": "23.78955980"
+      "longitude": "23.78955980",
+      "locales": [
+         {
+            "AR": "بيركانما"
+         }
+      ]
    },
    {
       "name": "Ostrobothnia",
       "isoCode": "12",
       "countryCode": "FI",
       "latitude": "63.11817570",
-      "longitude": "21.90610620"
+      "longitude": "21.90610620",
+      "locales": [
+         {
+            "AR": "بوثنيا عظمية"
+         }
+      ]
    },
    {
       "name": "North Karelia",
       "isoCode": "13",
       "countryCode": "FI",
       "latitude": "62.80620780",
-      "longitude": "30.15538870"
+      "longitude": "30.15538870",
+      "locales": [
+         {
+            "AR": "شمال كاريليا"
+         }
+      ]
    },
    {
       "name": "Northern Ostrobothnia",
       "isoCode": "14",
       "countryCode": "FI",
       "latitude": "65.27949300",
-      "longitude": "26.28904170"
+      "longitude": "26.28904170",
+      "locales": [
+         {
+            "AR": "بوثنيا الشمالية"
+         }
+      ]
    },
    {
       "name": "Northern Savonia",
       "isoCode": "15",
       "countryCode": "FI",
       "latitude": "63.08448000",
-      "longitude": "27.02535040"
+      "longitude": "27.02535040",
+      "locales": [
+         {
+            "AR": "شمال سافونيا"
+         }
+      ]
    },
    {
       "name": "Päijänne Tavastia",
       "isoCode": "16",
       "countryCode": "FI",
       "latitude": "61.32300410",
-      "longitude": "25.73224960"
+      "longitude": "25.73224960",
+      "locales": [
+         {
+            "AR": "بيجان تافاستيا"
+         }
+      ]
    },
    {
       "name": "Satakunta",
       "isoCode": "17",
       "countryCode": "FI",
       "latitude": "61.59327580",
-      "longitude": "22.14830810"
+      "longitude": "22.14830810",
+      "locales": [
+         {
+            "AR": "ساتاكونتا"
+         }
+      ]
    },
    {
       "name": "Uusimaa",
       "isoCode": "18",
       "countryCode": "FI",
       "latitude": "60.21872000",
-      "longitude": "25.27162100"
+      "longitude": "25.27162100",
+      "locales": [
+         {
+            "AR": "أوسيما"
+         }
+      ]
    },
    {
       "name": "Finland Proper",
       "isoCode": "19",
       "countryCode": "FI",
       "latitude": "60.36279140",
-      "longitude": "22.44393690"
+      "longitude": "22.44393690",
+      "locales": [
+         {
+            "AR": "فنلندا السليم"
+         }
+      ]
    },
    {
       "name": "Eastern Finland Province",
       "isoCode": "IS",
       "countryCode": "FI",
       "latitude": "62.56338910",
-      "longitude": "28.50240420"
+      "longitude": "28.50240420",
+      "locales": [
+         {
+            "AR": "مقاطعة شرق فنلندا"
+         }
+      ]
    },
    {
       "name": "Lapland",
       "isoCode": "LL",
       "countryCode": "FI",
       "latitude": "67.92223040",
-      "longitude": "26.50464380"
+      "longitude": "26.50464380",
+      "locales": [
+         {
+            "AR": "لابلاند"
+         }
+      ]
    },
    {
       "name": "Oulu Province",
       "isoCode": "OL",
       "countryCode": "FI",
       "latitude": "65.01207480",
-      "longitude": "25.46504960"
+      "longitude": "25.46504960",
+      "locales": [
+         {
+            "AR": "مقاطعة أولو"
+         }
+      ]
    }
 ]

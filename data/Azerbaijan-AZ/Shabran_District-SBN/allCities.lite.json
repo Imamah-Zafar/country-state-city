@@ -2,6 +2,11 @@
    {
       "name": "Divichibazar",
       "countryCode": "AZ",
-      "stateCode": "SBN"
+      "stateCode": "SBN",
+      "locales": [
+         {
+            "AR": "ديفيتشيبازار"
+         }
+      ]
    }
 ]

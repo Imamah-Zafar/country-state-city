@@ -4,104 +4,179 @@
       "countryCode": "BG",
       "stateCode": "08",
       "latitude": "43.42166000",
-      "longitude": "28.15848000"
+      "longitude": "28.15848000",
+      "locales": [
+         {
+            "AR": "بالتشيك"
+         }
+      ]
    },
    {
       "name": "Dobrich",
       "countryCode": "BG",
       "stateCode": "08",
       "latitude": "43.56667000",
-      "longitude": "27.83333000"
+      "longitude": "27.83333000",
+      "locales": [
+         {
+            "AR": "دوبريتش"
+         }
+      ]
    },
    {
       "name": "General Toshevo",
       "countryCode": "BG",
       "stateCode": "08",
       "latitude": "43.70123000",
-      "longitude": "28.03787000"
+      "longitude": "28.03787000",
+      "locales": [
+         {
+            "AR": "الجنرال توشيفو"
+         }
+      ]
    },
    {
       "name": "Kavarna",
       "countryCode": "BG",
       "stateCode": "08",
       "latitude": "43.43601000",
-      "longitude": "28.33953000"
+      "longitude": "28.33953000",
+      "locales": [
+         {
+            "AR": "كافارنا"
+         }
+      ]
    },
    {
       "name": "Krushari",
       "countryCode": "BG",
       "stateCode": "08",
       "latitude": "43.81675000",
-      "longitude": "27.75552000"
+      "longitude": "27.75552000",
+      "locales": [
+         {
+            "AR": "كروشاري"
+         }
+      ]
    },
    {
       "name": "Obshtina Balchik",
       "countryCode": "BG",
       "stateCode": "08",
       "latitude": "43.50000000",
-      "longitude": "28.13333000"
+      "longitude": "28.13333000",
+      "locales": [
+         {
+            "AR": "أوبشتينا بالتشيك"
+         }
+      ]
    },
    {
       "name": "Obshtina Dobrich",
       "countryCode": "BG",
       "stateCode": "08",
       "latitude": "43.57763000",
-      "longitude": "27.80628000"
+      "longitude": "27.80628000",
+      "locales": [
+         {
+            "AR": "أوبشتينا دوبريتش"
+         }
+      ]
    },
    {
       "name": "Obshtina Dobrich-Selska",
       "countryCode": "BG",
       "stateCode": "08",
       "latitude": "43.63333000",
-      "longitude": "27.73333000"
+      "longitude": "27.73333000",
+      "locales": [
+         {
+            "AR": "أوبشتينا دوبريش سيلسكا"
+         }
+      ]
    },
    {
       "name": "Obshtina General Toshevo",
       "countryCode": "BG",
       "stateCode": "08",
       "latitude": "43.73333000",
-      "longitude": "28.08333000"
+      "longitude": "28.08333000",
+      "locales": [
+         {
+            "AR": "أوبشتينا الجنرال توشيفو"
+         }
+      ]
    },
    {
       "name": "Obshtina Kavarna",
       "countryCode": "BG",
       "stateCode": "08",
       "latitude": "43.50000000",
-      "longitude": "28.38333000"
+      "longitude": "28.38333000",
+      "locales": [
+         {
+            "AR": "أوبشتينا كافارنا"
+         }
+      ]
    },
    {
       "name": "Obshtina Krushari",
       "countryCode": "BG",
       "stateCode": "08",
       "latitude": "43.88333000",
-      "longitude": "27.75000000"
+      "longitude": "27.75000000",
+      "locales": [
+         {
+            "AR": "أوبشتينا كروشاري"
+         }
+      ]
    },
    {
       "name": "Obshtina Shabla",
       "countryCode": "BG",
       "stateCode": "08",
       "latitude": "43.61667000",
-      "longitude": "28.51667000"
+      "longitude": "28.51667000",
+      "locales": [
+         {
+            "AR": "أوبشتينا شابلا"
+         }
+      ]
    },
    {
       "name": "Obshtina Tervel",
       "countryCode": "BG",
       "stateCode": "08",
       "latitude": "43.75000000",
-      "longitude": "27.40000000"
+      "longitude": "27.40000000",
+      "locales": [
+         {
+            "AR": "أوبشتينا تيرفيل"
+         }
+      ]
    },
    {
       "name": "Shabla",
       "countryCode": "BG",
       "stateCode": "08",
       "latitude": "43.53983000",
-      "longitude": "28.53429000"
+      "longitude": "28.53429000",
+      "locales": [
+         {
+            "AR": "شابلا"
+         }
+      ]
    },
    {
       "name": "Tervel",
       "countryCode": "BG",
       "stateCode": "08",
       "latitude": "43.74789000",
-      "longitude": "27.40911000"
+      "longitude": "27.40911000",
+      "locales": [
+         {
+            "AR": "تيرفيل"
+         }
+      ]
    }
 ]

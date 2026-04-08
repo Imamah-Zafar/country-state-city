@@ -2,6 +2,11 @@
    {
       "name": "Rostusa",
       "countryCode": "MK",
-      "stateCode": "50"
+      "stateCode": "50",
+      "locales": [
+         {
+            "AR": "روستوسا"
+         }
+      ]
    }
 ]

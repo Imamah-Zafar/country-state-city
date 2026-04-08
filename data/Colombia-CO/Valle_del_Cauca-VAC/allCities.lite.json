@@ -2,211 +2,421 @@
    {
       "name": "Alcalá",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "الكالا"
+         }
+      ]
    },
    {
       "name": "Andalucía",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "الأندلس"
+         }
+      ]
    },
    {
       "name": "Ansermanuevo",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "أنسيرمانويفو"
+         }
+      ]
    },
    {
       "name": "Argelia",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "أرجيليا"
+         }
+      ]
    },
    {
       "name": "Bolívar",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "بوليفار"
+         }
+      ]
    },
    {
       "name": "Buenaventura",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "بوينافينتورا"
+         }
+      ]
    },
    {
       "name": "Bugalagrande",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "بوغالاجراند"
+         }
+      ]
    },
    {
       "name": "Caicedonia",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "كايسدونيا"
+         }
+      ]
    },
    {
       "name": "Cali",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "كالي"
+         }
+      ]
    },
    {
       "name": "Calima",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "كاليما"
+         }
+      ]
    },
    {
       "name": "Candelaria",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "كانديلاريا"
+         }
+      ]
    },
    {
       "name": "Cartago",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "كارتاجو"
+         }
+      ]
    },
    {
       "name": "Dagua",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "داغوا"
+         }
+      ]
    },
    {
       "name": "El Cairo",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "القاهرة"
+         }
+      ]
    },
    {
       "name": "El Cerrito",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "إل سيريتو"
+         }
+      ]
    },
    {
       "name": "El Dovio",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "إل دوفيو"
+         }
+      ]
    },
    {
       "name": "El Águila",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "العقيلة"
+         }
+      ]
    },
    {
       "name": "Florida",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "فلوريدا"
+         }
+      ]
    },
    {
       "name": "Ginebra",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "جينبرا"
+         }
+      ]
    },
    {
       "name": "Guacarí",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "جواكاري"
+         }
+      ]
    },
    {
       "name": "Guadalajara de Buga",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "غوادالاخارا دي بوجا"
+         }
+      ]
    },
    {
       "name": "Jamundí",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "جاموندي"
+         }
+      ]
    },
    {
       "name": "La Cumbre",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "لا كومبر"
+         }
+      ]
    },
    {
       "name": "La Unión",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "لا يونيون"
+         }
+      ]
    },
    {
       "name": "La Victoria",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "لا فيكتوريا"
+         }
+      ]
    },
    {
       "name": "Obando",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "أوباندو"
+         }
+      ]
    },
    {
       "name": "Palmira",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "تدمر"
+         }
+      ]
    },
    {
       "name": "Pradera",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "براديرا"
+         }
+      ]
    },
    {
       "name": "Restrepo",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "ريستريبو"
+         }
+      ]
    },
    {
       "name": "Riofrío",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "ريوفريو"
+         }
+      ]
    },
    {
       "name": "Roldanillo",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "رولدانيلو"
+         }
+      ]
    },
    {
       "name": "San Pedro",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "سان بيدرو"
+         }
+      ]
    },
    {
       "name": "Sevilla",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "إشبيلية"
+         }
+      ]
    },
    {
       "name": "Toro",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "تورو"
+         }
+      ]
    },
    {
       "name": "Trujillo",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "تروخيو"
+         }
+      ]
    },
    {
       "name": "Tuluá",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "تولوا"
+         }
+      ]
    },
    {
       "name": "Ulloa",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "أولوا"
+         }
+      ]
    },
    {
       "name": "Versalles",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "فيرساليس"
+         }
+      ]
    },
    {
       "name": "Vijes",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "فيجيس"
+         }
+      ]
    },
    {
       "name": "Yotoco",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "يوتوكو"
+         }
+      ]
    },
    {
       "name": "Yumbo",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "يومبو"
+         }
+      ]
    },
    {
       "name": "Zarzal",
       "countryCode": "CO",
-      "stateCode": "VAC"
+      "stateCode": "VAC",
+      "locales": [
+         {
+            "AR": "زرزال"
+         }
+      ]
    }
 ]

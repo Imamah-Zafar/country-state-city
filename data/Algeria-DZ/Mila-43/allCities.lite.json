@@ -2,26 +2,51 @@
    {
       "name": "Chelghoum el Aïd",
       "countryCode": "DZ",
-      "stateCode": "43"
+      "stateCode": "43",
+      "locales": [
+         {
+            "AR": "شلغوم العيد"
+         }
+      ]
    },
    {
       "name": "Mila",
       "countryCode": "DZ",
-      "stateCode": "43"
+      "stateCode": "43",
+      "locales": [
+         {
+            "AR": "ميلة"
+         }
+      ]
    },
    {
       "name": "Rouached",
       "countryCode": "DZ",
-      "stateCode": "43"
+      "stateCode": "43",
+      "locales": [
+         {
+            "AR": "روتش"
+         }
+      ]
    },
    {
       "name": "Sidi Mérouane",
       "countryCode": "DZ",
-      "stateCode": "43"
+      "stateCode": "43",
+      "locales": [
+         {
+            "AR": "سيدي مروان"
+         }
+      ]
    },
    {
       "name": "Telerghma",
       "countryCode": "DZ",
-      "stateCode": "43"
+      "stateCode": "43",
+      "locales": [
+         {
+            "AR": "التلاغمة"
+         }
+      ]
    }
 ]

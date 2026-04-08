@@ -2,336 +2,671 @@
    {
       "name": "Attard",
       "isoCode": "01",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "عطار"
+         }
+      ]
    },
    {
       "name": "Balzan",
       "isoCode": "02",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "بلزان"
+         }
+      ]
    },
    {
       "name": "Birgu",
       "isoCode": "03",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "بيرجو"
+         }
+      ]
    },
    {
       "name": "Birkirkara",
       "isoCode": "04",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "بيركيركارا"
+         }
+      ]
    },
    {
       "name": "Birżebbuġa",
       "isoCode": "05",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "بيرزبوجا"
+         }
+      ]
    },
    {
       "name": "Cospicua",
       "isoCode": "06",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "كوسبيكوا"
+         }
+      ]
    },
    {
       "name": "Dingli",
       "isoCode": "07",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "دينجلي"
+         }
+      ]
    },
    {
       "name": "Fgura",
       "isoCode": "08",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "فغورا"
+         }
+      ]
    },
    {
       "name": "Floriana",
       "isoCode": "09",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "فلوريانا"
+         }
+      ]
    },
    {
       "name": "Fontana",
       "isoCode": "10",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "فونتانا"
+         }
+      ]
    },
    {
       "name": "Gudja",
       "isoCode": "11",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "جودجا"
+         }
+      ]
    },
    {
       "name": "Gżira",
       "isoCode": "12",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "جزيرة"
+         }
+      ]
    },
    {
       "name": "Għajnsielem",
       "isoCode": "13",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "جاجنسيليم"
+         }
+      ]
    },
    {
       "name": "Għarb",
       "isoCode": "14",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "غرب"
+         }
+      ]
    },
    {
       "name": "Għargħur",
       "isoCode": "15",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "جارجور"
+         }
+      ]
    },
    {
       "name": "Għasri",
       "isoCode": "16",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "غاسري"
+         }
+      ]
    },
    {
       "name": "Għaxaq",
       "isoCode": "17",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "جاكاكس"
+         }
+      ]
    },
    {
       "name": "Ħamrun",
       "isoCode": "18",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "عمرون"
+         }
+      ]
    },
    {
       "name": "Iklin",
       "isoCode": "19",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "ايكلين"
+         }
+      ]
    },
    {
       "name": "Senglea",
       "isoCode": "20",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "سينجليا"
+         }
+      ]
    },
    {
       "name": "Kalkara",
       "isoCode": "21",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "كالكارا"
+         }
+      ]
    },
    {
       "name": "Kerċem",
       "isoCode": "22",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "كريم"
+         }
+      ]
    },
    {
       "name": "Kirkop",
       "isoCode": "23",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "كيركوب"
+         }
+      ]
    },
    {
       "name": "Lija",
       "isoCode": "24",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "ليجا"
+         }
+      ]
    },
    {
       "name": "Luqa",
       "isoCode": "25",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "لوقا"
+         }
+      ]
    },
    {
       "name": "Marsa",
       "isoCode": "26",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "مرسى"
+         }
+      ]
    },
    {
       "name": "Marsaskala",
       "isoCode": "27",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "مارساسكالا"
+         }
+      ]
    },
    {
       "name": "Marsaxlokk",
       "isoCode": "28",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "مارساكسلوك"
+         }
+      ]
    },
    {
       "name": "Mdina",
       "isoCode": "29",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "مدينا"
+         }
+      ]
    },
    {
       "name": "Mellieħa",
       "isoCode": "30",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "مليحة"
+         }
+      ]
    },
    {
       "name": "Mġarr",
       "isoCode": "31",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "معار"
+         }
+      ]
    },
    {
       "name": "Mosta",
       "isoCode": "32",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "موستا"
+         }
+      ]
    },
    {
       "name": "Mqabba",
       "isoCode": "33",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "مقابة"
+         }
+      ]
    },
    {
       "name": "Msida",
       "isoCode": "34",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "مسيدا"
+         }
+      ]
    },
    {
       "name": "Mtarfa",
       "isoCode": "35",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "مطرفا"
+         }
+      ]
    },
    {
       "name": "Munxar",
       "isoCode": "36",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "مونكسار"
+         }
+      ]
    },
    {
       "name": "Nadur",
       "isoCode": "37",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "نادور"
+         }
+      ]
    },
    {
       "name": "Naxxar",
       "isoCode": "38",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "ناكسسار"
+         }
+      ]
    },
    {
       "name": "Paola",
       "isoCode": "39",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "باولا"
+         }
+      ]
    },
    {
       "name": "Pembroke",
       "isoCode": "40",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "بيمبروك"
+         }
+      ]
    },
    {
       "name": "Pietà",
       "isoCode": "41",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "بيتا"
+         }
+      ]
    },
    {
       "name": "Qala",
       "isoCode": "42",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "قلعة"
+         }
+      ]
    },
    {
       "name": "Qormi",
       "isoCode": "43",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "قورمي"
+         }
+      ]
    },
    {
       "name": "Qrendi",
       "isoCode": "44",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "قرندي"
+         }
+      ]
    },
    {
       "name": "Victoria",
       "isoCode": "45",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "فيكتوريا"
+         }
+      ]
    },
    {
       "name": "Rabat",
       "isoCode": "46",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "الرباط"
+         }
+      ]
    },
    {
       "name": "St. Julian's",
       "isoCode": "48",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "سانت جوليانز"
+         }
+      ]
    },
    {
       "name": "San Ġwann",
       "isoCode": "49",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "سان جوان"
+         }
+      ]
    },
    {
       "name": "Saint Lawrence",
       "isoCode": "50",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "سانت لورانس"
+         }
+      ]
    },
    {
       "name": "St. Paul's Bay",
       "isoCode": "51",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "خليج سانت بول"
+         }
+      ]
    },
    {
       "name": "Sannat",
       "isoCode": "52",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "سنات"
+         }
+      ]
    },
    {
       "name": "Santa Luċija",
       "isoCode": "53",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "سانتا لويجا"
+         }
+      ]
    },
    {
       "name": "Santa Venera",
       "isoCode": "54",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "سانتا فينيرا"
+         }
+      ]
    },
    {
       "name": "Siġġiewi",
       "isoCode": "55",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "سيادييوي"
+         }
+      ]
    },
    {
       "name": "Sliema",
       "isoCode": "56",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "سليما"
+         }
+      ]
    },
    {
       "name": "Swieqi",
       "isoCode": "57",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "سويقي"
+         }
+      ]
    },
    {
       "name": "Ta' Xbiex",
       "isoCode": "58",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "تا إكسبيكس"
+         }
+      ]
    },
    {
       "name": "Tarxien",
       "isoCode": "59",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "تاركسين"
+         }
+      ]
    },
    {
       "name": "Valletta",
       "isoCode": "60",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "فاليتا"
+         }
+      ]
    },
    {
       "name": "Xagħra",
       "isoCode": "61",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "زاجرا"
+         }
+      ]
    },
    {
       "name": "Xewkija",
       "isoCode": "62",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "Xewkija"
+         }
+      ]
    },
    {
       "name": "Xgħajra",
       "isoCode": "63",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "اكسجاجرا"
+         }
+      ]
    },
    {
       "name": "Żabbar",
       "isoCode": "64",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "زبار"
+         }
+      ]
    },
    {
       "name": "Żebbuġ Gozo",
       "isoCode": "65",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "زبوج جوزو"
+         }
+      ]
    },
    {
       "name": "Żebbuġ Malta",
       "isoCode": "66",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "سيبو مالطا"
+         }
+      ]
    },
    {
       "name": "Żejtun",
       "isoCode": "67",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "زيتون"
+         }
+      ]
    },
    {
       "name": "Żurrieq",
       "isoCode": "68",
-      "countryCode": "MT"
+      "countryCode": "MT",
+      "locales": [
+         {
+            "AR": "Żurrieq"
+         }
+      ]
    }
 ]

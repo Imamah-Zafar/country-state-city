@@ -2,26 +2,51 @@
    {
       "name": "Lacluta",
       "countryCode": "TL",
-      "stateCode": "VI"
+      "stateCode": "VI",
+      "locales": [
+         {
+            "AR": "لاكلوتا"
+         }
+      ]
    },
    {
       "name": "Ossu",
       "countryCode": "TL",
-      "stateCode": "VI"
+      "stateCode": "VI",
+      "locales": [
+         {
+            "AR": "أوسو"
+         }
+      ]
    },
    {
       "name": "Uatocarabau",
       "countryCode": "TL",
-      "stateCode": "VI"
+      "stateCode": "VI",
+      "locales": [
+         {
+            "AR": "أواتوكاراباو"
+         }
+      ]
    },
    {
       "name": "Uatolari",
       "countryCode": "TL",
-      "stateCode": "VI"
+      "stateCode": "VI",
+      "locales": [
+         {
+            "AR": "أواتولاري"
+         }
+      ]
    },
    {
       "name": "Viqueque",
       "countryCode": "TL",
-      "stateCode": "VI"
+      "stateCode": "VI",
+      "locales": [
+         {
+            "AR": "فيكيكي"
+         }
+      ]
    }
 ]

@@ -2,61 +2,121 @@
    {
       "name": "Bouenza Department",
       "isoCode": "11",
-      "countryCode": "CG"
+      "countryCode": "CG",
+      "locales": [
+         {
+            "AR": "قسم بوينزا"
+         }
+      ]
    },
    {
       "name": "Pool Department",
       "isoCode": "12",
-      "countryCode": "CG"
+      "countryCode": "CG",
+      "locales": [
+         {
+            "AR": "قسم حمامات السباحة"
+         }
+      ]
    },
    {
       "name": "Sangha Department",
       "isoCode": "13",
-      "countryCode": "CG"
+      "countryCode": "CG",
+      "locales": [
+         {
+            "AR": "قسم سانغا"
+         }
+      ]
    },
    {
       "name": "Plateaux Department",
       "isoCode": "14",
-      "countryCode": "CG"
+      "countryCode": "CG",
+      "locales": [
+         {
+            "AR": "قسم الهضاب"
+         }
+      ]
    },
    {
       "name": "Cuvette-Ouest Department",
       "isoCode": "15",
-      "countryCode": "CG"
+      "countryCode": "CG",
+      "locales": [
+         {
+            "AR": "قسم كوفيت الغربي"
+         }
+      ]
    },
    {
       "name": "Pointe-Noire",
       "isoCode": "16",
-      "countryCode": "CG"
+      "countryCode": "CG",
+      "locales": [
+         {
+            "AR": "بوانت نوار"
+         }
+      ]
    },
    {
       "name": "Lékoumou Department",
       "isoCode": "2",
-      "countryCode": "CG"
+      "countryCode": "CG",
+      "locales": [
+         {
+            "AR": "قسم ليكومو"
+         }
+      ]
    },
    {
       "name": "Kouilou Department",
       "isoCode": "5",
-      "countryCode": "CG"
+      "countryCode": "CG",
+      "locales": [
+         {
+            "AR": "قسم كويلو"
+         }
+      ]
    },
    {
       "name": "Likouala Department",
       "isoCode": "7",
-      "countryCode": "CG"
+      "countryCode": "CG",
+      "locales": [
+         {
+            "AR": "قسم ليكوالا"
+         }
+      ]
    },
    {
       "name": "Cuvette Department",
       "isoCode": "8",
-      "countryCode": "CG"
+      "countryCode": "CG",
+      "locales": [
+         {
+            "AR": "قسم الكوفيت"
+         }
+      ]
    },
    {
       "name": "Niari Department",
       "isoCode": "9",
-      "countryCode": "CG"
+      "countryCode": "CG",
+      "locales": [
+         {
+            "AR": "قسم نياري"
+         }
+      ]
    },
    {
       "name": "Brazzaville",
       "isoCode": "BZV",
-      "countryCode": "CG"
+      "countryCode": "CG",
+      "locales": [
+         {
+            "AR": "برازافيل"
+         }
+      ]
    }
 ]

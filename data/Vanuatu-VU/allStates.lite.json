@@ -2,31 +2,61 @@
    {
       "name": "Malampa",
       "isoCode": "MAP",
-      "countryCode": "VU"
+      "countryCode": "VU",
+      "locales": [
+         {
+            "AR": "مالامبا"
+         }
+      ]
    },
    {
       "name": "Penama",
       "isoCode": "PAM",
-      "countryCode": "VU"
+      "countryCode": "VU",
+      "locales": [
+         {
+            "AR": "بيناما"
+         }
+      ]
    },
    {
       "name": "Sanma",
       "isoCode": "SAM",
-      "countryCode": "VU"
+      "countryCode": "VU",
+      "locales": [
+         {
+            "AR": "سانما"
+         }
+      ]
    },
    {
       "name": "Shefa",
       "isoCode": "SEE",
-      "countryCode": "VU"
+      "countryCode": "VU",
+      "locales": [
+         {
+            "AR": "الشفاء"
+         }
+      ]
    },
    {
       "name": "Tafea",
       "isoCode": "TAE",
-      "countryCode": "VU"
+      "countryCode": "VU",
+      "locales": [
+         {
+            "AR": "تافيا"
+         }
+      ]
    },
    {
       "name": "Torba",
       "isoCode": "TOB",
-      "countryCode": "VU"
+      "countryCode": "VU",
+      "locales": [
+         {
+            "AR": "توربا"
+         }
+      ]
    }
 ]

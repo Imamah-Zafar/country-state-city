@@ -4,664 +4,1139 @@
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "54.13350000",
-      "longitude": "-165.77686000"
+      "longitude": "-165.77686000",
+      "locales": [
+         {
+            "AR": "أكوتان"
+         }
+      ]
    },
    {
       "name": "Aleutians East Borough",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "54.85000000",
-      "longitude": "-163.41667000"
+      "longitude": "-163.41667000",
+      "locales": [
+         {
+            "AR": "ألوشيانز إيست بورو"
+         }
+      ]
    },
    {
       "name": "Aleutians West Census Area",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "52.16298000",
-      "longitude": "-174.28505000"
+      "longitude": "-174.28505000",
+      "locales": [
+         {
+            "AR": "منطقة تعداد ألوشيان الغربية"
+         }
+      ]
    },
    {
       "name": "Anchor Point",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "59.77667000",
-      "longitude": "-151.83139000"
+      "longitude": "-151.83139000",
+      "locales": [
+         {
+            "AR": "نقطة الربط"
+         }
+      ]
    },
    {
       "name": "Anchorage",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "61.21806000",
-      "longitude": "-149.90028000"
+      "longitude": "-149.90028000",
+      "locales": [
+         {
+            "AR": "مرسى"
+         }
+      ]
    },
    {
       "name": "Anchorage Municipality",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "61.16667000",
-      "longitude": "-149.25056000"
+      "longitude": "-149.25056000",
+      "locales": [
+         {
+            "AR": "بلدية أنكوراج"
+         }
+      ]
    },
    {
       "name": "Badger",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "64.80000000",
-      "longitude": "-147.53333000"
+      "longitude": "-147.53333000",
+      "locales": [
+         {
+            "AR": "الغرير"
+         }
+      ]
    },
    {
       "name": "Barrow",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "71.29058000",
-      "longitude": "-156.78872000"
+      "longitude": "-156.78872000",
+      "locales": [
+         {
+            "AR": "رابية"
+         }
+      ]
    },
    {
       "name": "Bear Creek",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "60.16417000",
-      "longitude": "-149.39500000"
+      "longitude": "-149.39500000",
+      "locales": [
+         {
+            "AR": "بير كريك"
+         }
+      ]
    },
    {
       "name": "Bethel",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "60.79222000",
-      "longitude": "-161.75583000"
+      "longitude": "-161.75583000",
+      "locales": [
+         {
+            "AR": "بيثيل"
+         }
+      ]
    },
    {
       "name": "Bethel Census Area",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "60.75056000",
-      "longitude": "-160.50056000"
+      "longitude": "-160.50056000",
+      "locales": [
+         {
+            "AR": "منطقة تعداد بيت إيل"
+         }
+      ]
    },
    {
       "name": "Big Lake",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "61.52139000",
-      "longitude": "-149.95444000"
+      "longitude": "-149.95444000",
+      "locales": [
+         {
+            "AR": "بحيرة كبيرة"
+         }
+      ]
    },
    {
       "name": "Bristol Bay Borough",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "58.75056000",
-      "longitude": "-156.83333000"
+      "longitude": "-156.83333000",
+      "locales": [
+         {
+            "AR": "بريستول باي بورو"
+         }
+      ]
    },
    {
       "name": "Butte",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "61.54222000",
-      "longitude": "-149.03333000"
+      "longitude": "-149.03333000",
+      "locales": [
+         {
+            "AR": "بوت"
+         }
+      ]
    },
    {
       "name": "Chevak",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "61.52778000",
-      "longitude": "-165.58639000"
+      "longitude": "-165.58639000",
+      "locales": [
+         {
+            "AR": "تشيفاك"
+         }
+      ]
    },
    {
       "name": "City and Borough of Wrangell",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "56.41331000",
-      "longitude": "-132.32009000"
+      "longitude": "-132.32009000",
+      "locales": [
+         {
+            "AR": "مدينة ومقاطعة رانجيل"
+         }
+      ]
    },
    {
       "name": "Cohoe",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "60.36861000",
-      "longitude": "-151.30639000"
+      "longitude": "-151.30639000",
+      "locales": [
+         {
+            "AR": "كوهو"
+         }
+      ]
    },
    {
       "name": "College",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "64.85694000",
-      "longitude": "-147.80278000"
+      "longitude": "-147.80278000",
+      "locales": [
+         {
+            "AR": "كلية"
+         }
+      ]
    },
    {
       "name": "Cordova",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "60.54320000",
-      "longitude": "-145.75867000"
+      "longitude": "-145.75867000",
+      "locales": [
+         {
+            "AR": "قرطبة"
+         }
+      ]
    },
    {
       "name": "Craig",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "55.47639000",
-      "longitude": "-133.14833000"
+      "longitude": "-133.14833000",
+      "locales": [
+         {
+            "AR": "كريج"
+         }
+      ]
    },
    {
       "name": "Deltana",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "63.87217000",
-      "longitude": "-145.21773000"
+      "longitude": "-145.21773000",
+      "locales": [
+         {
+            "AR": "دلتانا"
+         }
+      ]
    },
    {
       "name": "Denali Borough",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "63.78889000",
-      "longitude": "-150.19167000"
+      "longitude": "-150.19167000",
+      "locales": [
+         {
+            "AR": "دينالي بورو"
+         }
+      ]
    },
    {
       "name": "Diamond Ridge",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "59.67611000",
-      "longitude": "-151.55750000"
+      "longitude": "-151.55750000",
+      "locales": [
+         {
+            "AR": "دايموند ريدج"
+         }
+      ]
    },
    {
       "name": "Dillingham",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "59.03972000",
-      "longitude": "-158.45750000"
+      "longitude": "-158.45750000",
+      "locales": [
+         {
+            "AR": "ديلينجهام"
+         }
+      ]
    },
    {
       "name": "Dillingham Census Area",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "59.76193000",
-      "longitude": "-158.31848000"
+      "longitude": "-158.31848000",
+      "locales": [
+         {
+            "AR": "منطقة تعداد ديلينجهام"
+         }
+      ]
    },
    {
       "name": "Dutch Harbor",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "53.88980000",
-      "longitude": "-166.54220000"
+      "longitude": "-166.54220000",
+      "locales": [
+         {
+            "AR": "الميناء الهولندي"
+         }
+      ]
    },
    {
       "name": "Eagle River",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "61.32139000",
-      "longitude": "-149.56778000"
+      "longitude": "-149.56778000",
+      "locales": [
+         {
+            "AR": "نهر النسر"
+         }
+      ]
    },
    {
       "name": "Eielson Air Force Base",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "64.66327000",
-      "longitude": "-147.05442000"
+      "longitude": "-147.05442000",
+      "locales": [
+         {
+            "AR": "قاعدة إيلسون الجوية"
+         }
+      ]
    },
    {
       "name": "Elmendorf Air Force Base",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "61.25703000",
-      "longitude": "-149.63139000"
+      "longitude": "-149.63139000",
+      "locales": [
+         {
+            "AR": "قاعدة إلمندورف الجوية"
+         }
+      ]
    },
    {
       "name": "Ester",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "64.84722000",
-      "longitude": "-148.01444000"
+      "longitude": "-148.01444000",
+      "locales": [
+         {
+            "AR": "استر"
+         }
+      ]
    },
    {
       "name": "Fairbanks",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "64.83778000",
-      "longitude": "-147.71639000"
+      "longitude": "-147.71639000",
+      "locales": [
+         {
+            "AR": "فيربانكس"
+         }
+      ]
    },
    {
       "name": "Fairbanks North Star Borough",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "64.83333000",
-      "longitude": "-146.41667000"
+      "longitude": "-146.41667000",
+      "locales": [
+         {
+            "AR": "فيربانكس نورث ستار بورو"
+         }
+      ]
    },
    {
       "name": "Farm Loop",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "61.63891000",
-      "longitude": "-149.14215000"
+      "longitude": "-149.14215000",
+      "locales": [
+         {
+            "AR": "حلقة المزرعة"
+         }
+      ]
    },
    {
       "name": "Farmers Loop",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "64.90822000",
-      "longitude": "-147.69866000"
+      "longitude": "-147.69866000",
+      "locales": [
+         {
+            "AR": "حلقة المزارعين"
+         }
+      ]
    },
    {
       "name": "Fishhook",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "61.74402000",
-      "longitude": "-149.23613000"
+      "longitude": "-149.23613000",
+      "locales": [
+         {
+            "AR": "شص"
+         }
+      ]
    },
    {
       "name": "Fritz Creek",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "59.73611000",
-      "longitude": "-151.29528000"
+      "longitude": "-151.29528000",
+      "locales": [
+         {
+            "AR": "فريتز كريك"
+         }
+      ]
    },
    {
       "name": "Gateway",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "61.57278000",
-      "longitude": "-149.24083000"
+      "longitude": "-149.24083000",
+      "locales": [
+         {
+            "AR": "بوابة"
+         }
+      ]
    },
    {
       "name": "Girdwood",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "60.94250000",
-      "longitude": "-149.16639000"
+      "longitude": "-149.16639000",
+      "locales": [
+         {
+            "AR": "جيردوود"
+         }
+      ]
    },
    {
       "name": "Haines",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "59.23595000",
-      "longitude": "-135.44533000"
+      "longitude": "-135.44533000",
+      "locales": [
+         {
+            "AR": "هينز"
+         }
+      ]
    },
    {
       "name": "Haines Borough",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "59.25056000",
-      "longitude": "-135.50056000"
+      "longitude": "-135.50056000",
+      "locales": [
+         {
+            "AR": "هينز بورو"
+         }
+      ]
    },
    {
       "name": "Healy",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "63.85694000",
-      "longitude": "-148.96611000"
+      "longitude": "-148.96611000",
+      "locales": [
+         {
+            "AR": "هيلي"
+         }
+      ]
    },
    {
       "name": "Homer",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "59.64250000",
-      "longitude": "-151.54940000"
+      "longitude": "-151.54940000",
+      "locales": [
+         {
+            "AR": "هوميروس"
+         }
+      ]
    },
    {
       "name": "Hoonah-Angoon Census Area",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "57.94807000",
-      "longitude": "-134.94153000"
+      "longitude": "-134.94153000",
+      "locales": [
+         {
+            "AR": "منطقة تعداد هوناه-أنجون"
+         }
+      ]
    },
    {
       "name": "Hooper Bay",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "61.53111000",
-      "longitude": "-166.09667000"
+      "longitude": "-166.09667000",
+      "locales": [
+         {
+            "AR": "خليج هوبر"
+         }
+      ]
    },
    {
       "name": "Houston",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "61.63028000",
-      "longitude": "-149.81806000"
+      "longitude": "-149.81806000",
+      "locales": [
+         {
+            "AR": "هيوستن"
+         }
+      ]
    },
    {
       "name": "Juneau",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "58.30194000",
-      "longitude": "-134.41972000"
+      "longitude": "-134.41972000",
+      "locales": [
+         {
+            "AR": "جونو"
+         }
+      ]
    },
    {
       "name": "Kalifornsky",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "60.41833000",
-      "longitude": "-151.29000000"
+      "longitude": "-151.29000000",
+      "locales": [
+         {
+            "AR": "كاليفورنسكي"
+         }
+      ]
    },
    {
       "name": "Kenai",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "60.55444000",
-      "longitude": "-151.25833000"
+      "longitude": "-151.25833000",
+      "locales": [
+         {
+            "AR": "كيناي"
+         }
+      ]
    },
    {
       "name": "Kenai Peninsula Borough",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "60.41667000",
-      "longitude": "-151.25056000"
+      "longitude": "-151.25056000",
+      "locales": [
+         {
+            "AR": "منطقة شبه جزيرة كيناي"
+         }
+      ]
    },
    {
       "name": "Ketchikan",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "55.34180000",
-      "longitude": "-131.64757000"
+      "longitude": "-131.64757000",
+      "locales": [
+         {
+            "AR": "كيتشيكان"
+         }
+      ]
    },
    {
       "name": "Ketchikan Gateway Borough",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "55.50056000",
-      "longitude": "-131.41667000"
+      "longitude": "-131.41667000",
+      "locales": [
+         {
+            "AR": "منطقة بوابة كيتشيكان"
+         }
+      ]
    },
    {
       "name": "King Cove",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "55.06087000",
-      "longitude": "-162.31853000"
+      "longitude": "-162.31853000",
+      "locales": [
+         {
+            "AR": "كينغ كوف"
+         }
+      ]
    },
    {
       "name": "Knik-Fairview",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "61.51262000",
-      "longitude": "-149.60012000"
+      "longitude": "-149.60012000",
+      "locales": [
+         {
+            "AR": "نيك-فيرفيو"
+         }
+      ]
    },
    {
       "name": "Kodiak",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "57.78852000",
-      "longitude": "-152.40533000"
+      "longitude": "-152.40533000",
+      "locales": [
+         {
+            "AR": "كودياك"
+         }
+      ]
    },
    {
       "name": "Kodiak Island Borough",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "57.33333000",
-      "longitude": "-153.33333000"
+      "longitude": "-153.33333000",
+      "locales": [
+         {
+            "AR": "منطقة جزيرة كودياك"
+         }
+      ]
    },
    {
       "name": "Kodiak Station",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "57.76587000",
-      "longitude": "-152.60004000"
+      "longitude": "-152.60004000",
+      "locales": [
+         {
+            "AR": "محطة كودياك"
+         }
+      ]
    },
    {
       "name": "Kotzebue",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "66.89846000",
-      "longitude": "-162.59809000"
+      "longitude": "-162.59809000",
+      "locales": [
+         {
+            "AR": "كوتزبيو"
+         }
+      ]
    },
    {
       "name": "Lake and Peninsula Borough",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "57.00056000",
-      "longitude": "-158.00056000"
+      "longitude": "-158.00056000",
+      "locales": [
+         {
+            "AR": "البحيرة وشبه الجزيرة بورو"
+         }
+      ]
    },
    {
       "name": "Lakes",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "61.60713000",
-      "longitude": "-149.30861000"
+      "longitude": "-149.30861000",
+      "locales": [
+         {
+            "AR": "البحيرات"
+         }
+      ]
    },
    {
       "name": "Lazy Mountain",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "61.62611000",
-      "longitude": "-148.94556000"
+      "longitude": "-148.94556000",
+      "locales": [
+         {
+            "AR": "جبل كسول"
+         }
+      ]
    },
    {
       "name": "Matanuska-Susitna Borough",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "62.50056000",
-      "longitude": "-150.00556000"
+      "longitude": "-150.00556000",
+      "locales": [
+         {
+            "AR": "ماتانوسكا-سوسيتنا بورو"
+         }
+      ]
    },
    {
       "name": "Meadow Lakes",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "61.62472000",
-      "longitude": "-149.60111000"
+      "longitude": "-149.60111000",
+      "locales": [
+         {
+            "AR": "مرج البحيرات"
+         }
+      ]
    },
    {
       "name": "Metlakatla",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "55.12848000",
-      "longitude": "-131.57519000"
+      "longitude": "-131.57519000",
+      "locales": [
+         {
+            "AR": "ميتلاكاتلا"
+         }
+      ]
    },
    {
       "name": "Nikiski",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "60.69028000",
-      "longitude": "-151.28889000"
+      "longitude": "-151.28889000",
+      "locales": [
+         {
+            "AR": "نيكيسكي"
+         }
+      ]
    },
    {
       "name": "Nome",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "64.50111000",
-      "longitude": "-165.40639000"
+      "longitude": "-165.40639000",
+      "locales": [
+         {
+            "AR": "اسم"
+         }
+      ]
    },
    {
       "name": "Nome Census Area",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "64.83333000",
-      "longitude": "-163.75056000"
+      "longitude": "-163.75056000",
+      "locales": [
+         {
+            "AR": "منطقة التعداد الاسمي"
+         }
+      ]
    },
    {
       "name": "North Pole",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "64.75111000",
-      "longitude": "-147.34944000"
+      "longitude": "-147.34944000",
+      "locales": [
+         {
+            "AR": "القطب الشمالي"
+         }
+      ]
    },
    {
       "name": "North Slope Borough",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "69.25056000",
-      "longitude": "-152.00056000"
+      "longitude": "-152.00056000",
+      "locales": [
+         {
+            "AR": "شمال المنحدر بورو"
+         }
+      ]
    },
    {
       "name": "Northwest Arctic Borough",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "66.83333000",
-      "longitude": "-161.00056000"
+      "longitude": "-161.00056000",
+      "locales": [
+         {
+            "AR": "شمال غرب المنطقة القطبية الشمالية"
+         }
+      ]
    },
    {
       "name": "Palmer",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "61.59941000",
-      "longitude": "-149.11456000"
+      "longitude": "-149.11456000",
+      "locales": [
+         {
+            "AR": "بالمر"
+         }
+      ]
    },
    {
       "name": "Petersburg",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "56.81250000",
-      "longitude": "-132.95556000"
+      "longitude": "-132.95556000",
+      "locales": [
+         {
+            "AR": "بطرسبورغ"
+         }
+      ]
    },
    {
       "name": "Petersburg Borough",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "56.76529000",
-      "longitude": "-133.19313000"
+      "longitude": "-133.19313000",
+      "locales": [
+         {
+            "AR": "منطقة بطرسبورغ"
+         }
+      ]
    },
    {
       "name": "Prudhoe Bay",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "70.25528000",
-      "longitude": "-148.33722000"
+      "longitude": "-148.33722000",
+      "locales": [
+         {
+            "AR": "خليج برودو"
+         }
+      ]
    },
    {
       "name": "Ridgeway",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "60.53194000",
-      "longitude": "-151.08528000"
+      "longitude": "-151.08528000",
+      "locales": [
+         {
+            "AR": "ريدجواي"
+         }
+      ]
    },
    {
       "name": "Salcha",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "64.52399000",
-      "longitude": "-146.90210000"
+      "longitude": "-146.90210000",
+      "locales": [
+         {
+            "AR": "سالشا"
+         }
+      ]
    },
    {
       "name": "Sand Point",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "55.33655000",
-      "longitude": "-160.49880000"
+      "longitude": "-160.49880000",
+      "locales": [
+         {
+            "AR": "نقطة الرمال"
+         }
+      ]
    },
    {
       "name": "Seward",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "60.10426000",
-      "longitude": "-149.44350000"
+      "longitude": "-149.44350000",
+      "locales": [
+         {
+            "AR": "سيوارد"
+         }
+      ]
    },
    {
       "name": "Sitka",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "57.05315000",
-      "longitude": "-135.33088000"
+      "longitude": "-135.33088000",
+      "locales": [
+         {
+            "AR": "سيتكا"
+         }
+      ]
    },
    {
       "name": "Sitka City and Borough",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "57.08255000",
-      "longitude": "-135.26917000"
+      "longitude": "-135.26917000",
+      "locales": [
+         {
+            "AR": "مدينة سيتكا وبورو"
+         }
+      ]
    },
    {
       "name": "Skagway Municipality",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "59.46852000",
-      "longitude": "-135.30596000"
+      "longitude": "-135.30596000",
+      "locales": [
+         {
+            "AR": "بلدية سكاغواي"
+         }
+      ]
    },
    {
       "name": "Soldotna",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "60.48778000",
-      "longitude": "-151.05833000"
+      "longitude": "-151.05833000",
+      "locales": [
+         {
+            "AR": "سولدوتنا"
+         }
+      ]
    },
    {
       "name": "Southeast Fairbanks Census Area",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "63.75056000",
-      "longitude": "-143.25056000"
+      "longitude": "-143.25056000",
+      "locales": [
+         {
+            "AR": "منطقة تعداد جنوب شرق فيربانكس"
+         }
+      ]
    },
    {
       "name": "Sterling",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "60.53722000",
-      "longitude": "-150.76472000"
+      "longitude": "-150.76472000",
+      "locales": [
+         {
+            "AR": "الجنيه الاسترليني"
+         }
+      ]
    },
    {
       "name": "Sutton-Alpine",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "61.77789000",
-      "longitude": "-148.76450000"
+      "longitude": "-148.76450000",
+      "locales": [
+         {
+            "AR": "ساتون جبال الألب"
+         }
+      ]
    },
    {
       "name": "Tanaina",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "61.62694000",
-      "longitude": "-149.42806000"
+      "longitude": "-149.42806000",
+      "locales": [
+         {
+            "AR": "تانينا"
+         }
+      ]
    },
    {
       "name": "Tok",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "63.33667000",
-      "longitude": "-142.98556000"
+      "longitude": "-142.98556000",
+      "locales": [
+         {
+            "AR": "توك"
+         }
+      ]
    },
    {
       "name": "Unalaska",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "53.87413000",
-      "longitude": "-166.53408000"
+      "longitude": "-166.53408000",
+      "locales": [
+         {
+            "AR": "أونالاسكا"
+         }
+      ]
    },
    {
       "name": "Valdez",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "61.13083000",
-      "longitude": "-146.34833000"
+      "longitude": "-146.34833000",
+      "locales": [
+         {
+            "AR": "فالديز"
+         }
+      ]
    },
    {
       "name": "Valdez-Cordova Census Area",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "61.50056000",
-      "longitude": "-144.50056000"
+      "longitude": "-144.50056000",
+      "locales": [
+         {
+            "AR": "منطقة تعداد فالديز-كوردوفا"
+         }
+      ]
    },
    {
       "name": "Wasilla",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "61.58090000",
-      "longitude": "-149.44150000"
+      "longitude": "-149.44150000",
+      "locales": [
+         {
+            "AR": "واسيلا"
+         }
+      ]
    },
    {
       "name": "Willow",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "61.74722000",
-      "longitude": "-150.03750000"
+      "longitude": "-150.03750000",
+      "locales": [
+         {
+            "AR": "الصفصاف"
+         }
+      ]
    },
    {
       "name": "Wrangell",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "56.47083000",
-      "longitude": "-132.37667000"
+      "longitude": "-132.37667000",
+      "locales": [
+         {
+            "AR": "رانجيل"
+         }
+      ]
    },
    {
       "name": "Y",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "62.16129000",
-      "longitude": "-149.85075000"
+      "longitude": "-149.85075000",
+      "locales": [
+         {
+            "AR": "ي"
+         }
+      ]
    },
    {
       "name": "Yakutat City and Borough",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "59.66667000",
-      "longitude": "-139.13333000"
+      "longitude": "-139.13333000",
+      "locales": [
+         {
+            "AR": "مدينة ياكوتات وبورو"
+         }
+      ]
    },
    {
       "name": "Yukon-Koyukuk Census Area",
       "countryCode": "US",
       "stateCode": "AK",
       "latitude": "65.70000000",
-      "longitude": "-152.71667000"
+      "longitude": "-152.71667000",
+      "locales": [
+         {
+            "AR": "منطقة تعداد يوكون-كويوكوك"
+         }
+      ]
    }
 ]

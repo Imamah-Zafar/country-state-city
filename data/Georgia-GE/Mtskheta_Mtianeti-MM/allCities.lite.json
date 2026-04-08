@@ -2,41 +2,81 @@
    {
       "name": "Akhalgori",
       "countryCode": "GE",
-      "stateCode": "MM"
+      "stateCode": "MM",
+      "locales": [
+         {
+            "AR": "أخالجوري"
+         }
+      ]
    },
    {
       "name": "Dzegvi",
       "countryCode": "GE",
-      "stateCode": "MM"
+      "stateCode": "MM",
+      "locales": [
+         {
+            "AR": "دزجفي"
+         }
+      ]
    },
    {
       "name": "Gudauri",
       "countryCode": "GE",
-      "stateCode": "MM"
+      "stateCode": "MM",
+      "locales": [
+         {
+            "AR": "جودوري"
+         }
+      ]
    },
    {
       "name": "Java",
       "countryCode": "GE",
-      "stateCode": "MM"
+      "stateCode": "MM",
+      "locales": [
+         {
+            "AR": "جافا"
+         }
+      ]
    },
    {
       "name": "Mtskheta",
       "countryCode": "GE",
-      "stateCode": "MM"
+      "stateCode": "MM",
+      "locales": [
+         {
+            "AR": "متسخيتا"
+         }
+      ]
    },
    {
       "name": "P’asanauri",
       "countryCode": "GE",
-      "stateCode": "MM"
+      "stateCode": "MM",
+      "locales": [
+         {
+            "AR": "باسانوري"
+         }
+      ]
    },
    {
       "name": "Step’antsminda",
       "countryCode": "GE",
-      "stateCode": "MM"
+      "stateCode": "MM",
+      "locales": [
+         {
+            "AR": "ستيب’أنتسميندا"
+         }
+      ]
    },
    {
       "name": "Zhinvali",
       "countryCode": "GE",
-      "stateCode": "MM"
+      "stateCode": "MM",
+      "locales": [
+         {
+            "AR": "زينفالي"
+         }
+      ]
    }
 ]

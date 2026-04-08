@@ -4,83 +4,143 @@
       "countryCode": "TH",
       "stateCode": "54",
       "latitude": "17.91667000",
-      "longitude": "100.03333000"
+      "longitude": "100.03333000",
+      "locales": [
+         {
+            "AR": "أمفو دن تشاي"
+         }
+      ]
    },
    {
       "name": "Amphoe Long",
       "countryCode": "TH",
       "stateCode": "54",
       "latitude": "18.14262000",
-      "longitude": "99.90901000"
+      "longitude": "99.90901000",
+      "locales": [
+         {
+            "AR": "أمفو لونج"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Phrae",
       "countryCode": "TH",
       "stateCode": "54",
       "latitude": "18.12258000",
-      "longitude": "100.25620000"
+      "longitude": "100.25620000",
+      "locales": [
+         {
+            "AR": "أمفو موينج فراي"
+         }
+      ]
    },
    {
       "name": "Amphoe Nong Muang Khai",
       "countryCode": "TH",
       "stateCode": "54",
       "latitude": "18.28845000",
-      "longitude": "100.15231000"
+      "longitude": "100.15231000",
+      "locales": [
+         {
+            "AR": "أمفوي نونج موانج خاي"
+         }
+      ]
    },
    {
       "name": "Amphoe Rong Kwang",
       "countryCode": "TH",
       "stateCode": "54",
       "latitude": "18.32614000",
-      "longitude": "100.39418000"
+      "longitude": "100.39418000",
+      "locales": [
+         {
+            "AR": "أمفوي رونج كوانج"
+         }
+      ]
    },
    {
       "name": "Amphoe Song",
       "countryCode": "TH",
       "stateCode": "54",
       "latitude": "18.57006000",
-      "longitude": "100.22911000"
+      "longitude": "100.22911000",
+      "locales": [
+         {
+            "AR": "أغنية امفو"
+         }
+      ]
    },
    {
       "name": "Amphoe Sung Men",
       "countryCode": "TH",
       "stateCode": "54",
       "latitude": "18.03542000",
-      "longitude": "100.12538000"
+      "longitude": "100.12538000",
+      "locales": [
+         {
+            "AR": "أمفو سونغ مين"
+         }
+      ]
    },
    {
       "name": "Amphoe Wang Chin",
       "countryCode": "TH",
       "stateCode": "54",
       "latitude": "17.86667000",
-      "longitude": "99.64990000"
+      "longitude": "99.64990000",
+      "locales": [
+         {
+            "AR": "أمفوي وانغ تشين"
+         }
+      ]
    },
    {
       "name": "Den Chai",
       "countryCode": "TH",
       "stateCode": "54",
       "latitude": "17.98372000",
-      "longitude": "100.05217000"
+      "longitude": "100.05217000",
+      "locales": [
+         {
+            "AR": "دن تشاي"
+         }
+      ]
    },
    {
       "name": "Long",
       "countryCode": "TH",
       "stateCode": "54",
       "latitude": "18.07422000",
-      "longitude": "99.83073000"
+      "longitude": "99.83073000",
+      "locales": [
+         {
+            "AR": "طويل"
+         }
+      ]
    },
    {
       "name": "Phrae",
       "countryCode": "TH",
       "stateCode": "54",
       "latitude": "18.14589000",
-      "longitude": "100.14103000"
+      "longitude": "100.14103000",
+      "locales": [
+         {
+            "AR": "فراي"
+         }
+      ]
    },
    {
       "name": "Rong Kwang",
       "countryCode": "TH",
       "stateCode": "54",
       "latitude": "18.33903000",
-      "longitude": "100.31736000"
+      "longitude": "100.31736000",
+      "locales": [
+         {
+            "AR": "رونغ كوانغ"
+         }
+      ]
    }
 ]

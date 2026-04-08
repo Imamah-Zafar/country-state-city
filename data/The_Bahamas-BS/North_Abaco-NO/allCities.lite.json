@@ -2,6 +2,11 @@
    {
       "name": "Cooper’s Town",
       "countryCode": "BS",
-      "stateCode": "NO"
+      "stateCode": "NO",
+      "locales": [
+         {
+            "AR": "مدينة كوبر"
+         }
+      ]
    }
 ]

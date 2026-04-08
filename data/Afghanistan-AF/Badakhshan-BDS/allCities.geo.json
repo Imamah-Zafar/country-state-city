@@ -4,41 +4,71 @@
       "countryCode": "AF",
       "stateCode": "BDS",
       "latitude": "36.68333000",
-      "longitude": "71.53333000"
+      "longitude": "71.53333000",
+      "locales": [
+         {
+            "AR": "اششام"
+         }
+      ]
    },
    {
       "name": "Fayzabad",
       "countryCode": "AF",
       "stateCode": "BDS",
       "latitude": "37.11664000",
-      "longitude": "70.58002000"
+      "longitude": "70.58002000",
+      "locales": [
+         {
+            "AR": "فايز آباد"
+         }
+      ]
    },
    {
       "name": "Jurm",
       "countryCode": "AF",
       "stateCode": "BDS",
       "latitude": "36.86477000",
-      "longitude": "70.83421000"
+      "longitude": "70.83421000",
+      "locales": [
+         {
+            "AR": "جورم"
+         }
+      ]
    },
    {
       "name": "Khandūd",
       "countryCode": "AF",
       "stateCode": "BDS",
       "latitude": "36.95127000",
-      "longitude": "72.31800000"
+      "longitude": "72.31800000",
+      "locales": [
+         {
+            "AR": "خندود"
+         }
+      ]
    },
    {
       "name": "Rāghistān",
       "countryCode": "AF",
       "stateCode": "BDS",
       "latitude": "37.66079000",
-      "longitude": "70.67346000"
+      "longitude": "70.67346000",
+      "locales": [
+         {
+            "AR": "راجستان"
+         }
+      ]
    },
    {
       "name": "Wākhān",
       "countryCode": "AF",
       "stateCode": "BDS",
       "latitude": "37.05710000",
-      "longitude": "73.34928000"
+      "longitude": "73.34928000",
+      "locales": [
+         {
+            "AR": "واخان"
+         }
+      ]
    }
 ]

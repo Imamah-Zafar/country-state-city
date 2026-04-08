@@ -4,34 +4,59 @@
       "countryCode": "KH",
       "stateCode": "5",
       "latitude": "11.45332000",
-      "longitude": "104.52085000"
+      "longitude": "104.52085000",
+      "locales": [
+         {
+            "AR": "كامبونج سبيو"
+         }
+      ]
    },
    {
       "name": "Krŏng Chbar Mon",
       "countryCode": "KH",
       "stateCode": "5",
       "latitude": "11.47091000",
-      "longitude": "104.50655000"
+      "longitude": "104.50655000",
+      "locales": [
+         {
+            "AR": "كرونج شبار مون"
+         }
+      ]
    },
    {
       "name": "Srŏk Basedth",
       "countryCode": "KH",
       "stateCode": "5",
       "latitude": "11.18432000",
-      "longitude": "104.53584000"
+      "longitude": "104.53584000",
+      "locales": [
+         {
+            "AR": "سروك أساسث"
+         }
+      ]
    },
    {
       "name": "Srŏk Kông Pĭsei",
       "countryCode": "KH",
       "stateCode": "5",
       "latitude": "11.31648000",
-      "longitude": "104.65992000"
+      "longitude": "104.65992000",
+      "locales": [
+         {
+            "AR": "سروك كونغ بيسي"
+         }
+      ]
    },
    {
       "name": "Srŏk Ŏdŏngk",
       "countryCode": "KH",
       "stateCode": "5",
       "latitude": "11.66845000",
-      "longitude": "104.61224000"
+      "longitude": "104.61224000",
+      "locales": [
+         {
+            "AR": "سروك أودونجك"
+         }
+      ]
    }
 ]

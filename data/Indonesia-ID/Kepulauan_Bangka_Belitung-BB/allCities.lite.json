@@ -2,61 +2,121 @@
    {
       "name": "Kabupaten Bangka",
       "countryCode": "ID",
-      "stateCode": "BB"
+      "stateCode": "BB",
+      "locales": [
+         {
+            "AR": "كابوباتين بانجكا"
+         }
+      ]
    },
    {
       "name": "Kabupaten Bangka Barat",
       "countryCode": "ID",
-      "stateCode": "BB"
+      "stateCode": "BB",
+      "locales": [
+         {
+            "AR": "كابوباتن بانجكا بارات"
+         }
+      ]
    },
    {
       "name": "Kabupaten Bangka Selatan",
       "countryCode": "ID",
-      "stateCode": "BB"
+      "stateCode": "BB",
+      "locales": [
+         {
+            "AR": "كابوباتين بانجكا سيلاتان"
+         }
+      ]
    },
    {
       "name": "Kabupaten Bangka Tengah",
       "countryCode": "ID",
-      "stateCode": "BB"
+      "stateCode": "BB",
+      "locales": [
+         {
+            "AR": "كابوباتين بانجكا تينجاه"
+         }
+      ]
    },
    {
       "name": "Kabupaten Belitung",
       "countryCode": "ID",
-      "stateCode": "BB"
+      "stateCode": "BB",
+      "locales": [
+         {
+            "AR": "كابوباتين بيليتونج"
+         }
+      ]
    },
    {
       "name": "Kabupaten Belitung Timur",
       "countryCode": "ID",
-      "stateCode": "BB"
+      "stateCode": "BB",
+      "locales": [
+         {
+            "AR": "كابوباتن بيليتونج تيمور"
+         }
+      ]
    },
    {
       "name": "Kota Pangkal Pinang",
       "countryCode": "ID",
-      "stateCode": "BB"
+      "stateCode": "BB",
+      "locales": [
+         {
+            "AR": "كوتا بانكال بينانج"
+         }
+      ]
    },
    {
       "name": "Manggar",
       "countryCode": "ID",
-      "stateCode": "BB"
+      "stateCode": "BB",
+      "locales": [
+         {
+            "AR": "مانجار"
+         }
+      ]
    },
    {
       "name": "Muntok",
       "countryCode": "ID",
-      "stateCode": "BB"
+      "stateCode": "BB",
+      "locales": [
+         {
+            "AR": "مونتوك"
+         }
+      ]
    },
    {
       "name": "Pangkalpinang",
       "countryCode": "ID",
-      "stateCode": "BB"
+      "stateCode": "BB",
+      "locales": [
+         {
+            "AR": "بانجكالبينانج"
+         }
+      ]
    },
    {
       "name": "Sungailiat",
       "countryCode": "ID",
-      "stateCode": "BB"
+      "stateCode": "BB",
+      "locales": [
+         {
+            "AR": "سنجيليات"
+         }
+      ]
    },
    {
       "name": "Tanjung Pandan",
       "countryCode": "ID",
-      "stateCode": "BB"
+      "stateCode": "BB",
+      "locales": [
+         {
+            "AR": "تانجونج باندان"
+         }
+      ]
    }
 ]

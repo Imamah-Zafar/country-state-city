@@ -2,31 +2,61 @@
    {
       "name": "Cacaopera",
       "countryCode": "SV",
-      "stateCode": "MO"
+      "stateCode": "MO",
+      "locales": [
+         {
+            "AR": "كاكاوبيرا"
+         }
+      ]
    },
    {
       "name": "Corinto",
       "countryCode": "SV",
-      "stateCode": "MO"
+      "stateCode": "MO",
+      "locales": [
+         {
+            "AR": "كورينتو"
+         }
+      ]
    },
    {
       "name": "Guatajiagua",
       "countryCode": "SV",
-      "stateCode": "MO"
+      "stateCode": "MO",
+      "locales": [
+         {
+            "AR": "غواتاجياغوا"
+         }
+      ]
    },
    {
       "name": "Jocoro",
       "countryCode": "SV",
-      "stateCode": "MO"
+      "stateCode": "MO",
+      "locales": [
+         {
+            "AR": "جوكورو"
+         }
+      ]
    },
    {
       "name": "San Francisco",
       "countryCode": "SV",
-      "stateCode": "MO"
+      "stateCode": "MO",
+      "locales": [
+         {
+            "AR": "سان فرانسيسكو"
+         }
+      ]
    },
    {
       "name": "Sociedad",
       "countryCode": "SV",
-      "stateCode": "MO"
+      "stateCode": "MO",
+      "locales": [
+         {
+            "AR": "سوسيداد"
+         }
+      ]
    }
 ]

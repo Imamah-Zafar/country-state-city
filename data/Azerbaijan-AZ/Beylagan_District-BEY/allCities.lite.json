@@ -2,26 +2,51 @@
    {
       "name": "Beylagan",
       "countryCode": "AZ",
-      "stateCode": "BEY"
+      "stateCode": "BEY",
+      "locales": [
+         {
+            "AR": "بيلجان"
+         }
+      ]
    },
    {
       "name": "Birinci Aşıqlı",
       "countryCode": "AZ",
-      "stateCode": "BEY"
+      "stateCode": "BEY",
+      "locales": [
+         {
+            "AR": "بيرينسي عاشقلي"
+         }
+      ]
    },
    {
       "name": "Dünyamalılar",
       "countryCode": "AZ",
-      "stateCode": "BEY"
+      "stateCode": "BEY",
+      "locales": [
+         {
+            "AR": "دنياماليلار"
+         }
+      ]
    },
    {
       "name": "Orjonikidze",
       "countryCode": "AZ",
-      "stateCode": "BEY"
+      "stateCode": "BEY",
+      "locales": [
+         {
+            "AR": "أورجونيكيدزه"
+         }
+      ]
    },
    {
       "name": "Yuxarı Aran",
       "countryCode": "AZ",
-      "stateCode": "BEY"
+      "stateCode": "BEY",
+      "locales": [
+         {
+            "AR": "يوكساري آران"
+         }
+      ]
    }
 ]

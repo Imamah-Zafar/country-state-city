@@ -4,20 +4,35 @@
       "countryCode": "TD",
       "stateCode": "OD",
       "latitude": "13.82916000",
-      "longitude": "20.83240000"
+      "longitude": "20.83240000",
+      "locales": [
+         {
+            "AR": "أبيشي"
+         }
+      ]
    },
    {
       "name": "Adré",
       "countryCode": "TD",
       "stateCode": "OD",
       "latitude": "13.46648000",
-      "longitude": "22.19875000"
+      "longitude": "22.19875000",
+      "locales": [
+         {
+            "AR": "أدري"
+         }
+      ]
    },
    {
       "name": "Goz Béïda",
       "countryCode": "TD",
       "stateCode": "OD",
       "latitude": "13.94563000",
-      "longitude": "20.54680000"
+      "longitude": "20.54680000",
+      "locales": [
+         {
+            "AR": "جوز بيدا"
+         }
+      ]
    }
 ]

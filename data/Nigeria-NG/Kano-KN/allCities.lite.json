@@ -2,16 +2,31 @@
    {
       "name": "Dan Gora",
       "countryCode": "NG",
-      "stateCode": "KN"
+      "stateCode": "KN",
+      "locales": [
+         {
+            "AR": "دان جورا"
+         }
+      ]
    },
    {
       "name": "Gaya",
       "countryCode": "NG",
-      "stateCode": "KN"
+      "stateCode": "KN",
+      "locales": [
+         {
+            "AR": "جايا"
+         }
+      ]
    },
    {
       "name": "Kano",
       "countryCode": "NG",
-      "stateCode": "KN"
+      "stateCode": "KN",
+      "locales": [
+         {
+            "AR": "كانو"
+         }
+      ]
    }
 ]

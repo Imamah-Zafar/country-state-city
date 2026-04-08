@@ -2,46 +2,91 @@
    {
       "name": "Coyah",
       "countryCode": "GN",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "كوياه"
+         }
+      ]
    },
    {
       "name": "Dubréka",
       "countryCode": "GN",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "دوبريكا"
+         }
+      ]
    },
    {
       "name": "Forécariah",
       "countryCode": "GN",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "فوريكاريا"
+         }
+      ]
    },
    {
       "name": "Kindia",
       "countryCode": "GN",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "كينديا"
+         }
+      ]
    },
    {
       "name": "Préfecture de Dubréka",
       "countryCode": "GN",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "محافظة دوبريكا"
+         }
+      ]
    },
    {
       "name": "Préfecture de Forécariah",
       "countryCode": "GN",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "محافظة فوريكاريا"
+         }
+      ]
    },
    {
       "name": "Telimele Prefecture",
       "countryCode": "GN",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "ولاية تيليميلي"
+         }
+      ]
    },
    {
       "name": "Tondon",
       "countryCode": "GN",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "توندون"
+         }
+      ]
    },
    {
       "name": "Télimélé",
       "countryCode": "GN",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "تيليميلي"
+         }
+      ]
    }
 ]

@@ -2,21 +2,41 @@
    {
       "name": "Fasito‘outa",
       "countryCode": "WS",
-      "stateCode": "AA"
+      "stateCode": "AA",
+      "locales": [
+         {
+            "AR": "فاسيتووتا"
+         }
+      ]
    },
    {
       "name": "Leulumoega",
       "countryCode": "WS",
-      "stateCode": "AA"
+      "stateCode": "AA",
+      "locales": [
+         {
+            "AR": "لولومويجا"
+         }
+      ]
    },
    {
       "name": "Nofoali‘i",
       "countryCode": "WS",
-      "stateCode": "AA"
+      "stateCode": "AA",
+      "locales": [
+         {
+            "AR": "نوفوالي"
+         }
+      ]
    },
    {
       "name": "Satapuala",
       "countryCode": "WS",
-      "stateCode": "AA"
+      "stateCode": "AA",
+      "locales": [
+         {
+            "AR": "ساتابوالا"
+         }
+      ]
    }
 ]

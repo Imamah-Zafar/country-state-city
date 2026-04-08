@@ -2,11 +2,21 @@
    {
       "name": "Assab",
       "countryCode": "ER",
-      "stateCode": "DK"
+      "stateCode": "DK",
+      "locales": [
+         {
+            "AR": "عصب"
+         }
+      ]
    },
    {
       "name": "Edd",
       "countryCode": "ER",
-      "stateCode": "DK"
+      "stateCode": "DK",
+      "locales": [
+         {
+            "AR": "إد"
+         }
+      ]
    }
 ]

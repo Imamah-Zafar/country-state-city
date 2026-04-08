@@ -4,13 +4,23 @@
       "countryCode": "MD",
       "stateCode": "TE",
       "latitude": "47.50525000",
-      "longitude": "28.27687000"
+      "longitude": "28.27687000",
+      "locales": [
+         {
+            "AR": "ميندريستي"
+         }
+      ]
    },
    {
       "name": "Teleneşti",
       "countryCode": "MD",
       "stateCode": "TE",
       "latitude": "47.50110000",
-      "longitude": "28.36536000"
+      "longitude": "28.36536000",
+      "locales": [
+         {
+            "AR": "Teleneşti"
+         }
+      ]
    }
 ]

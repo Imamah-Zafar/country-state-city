@@ -2,11 +2,21 @@
    {
       "name": "Pajo",
       "countryCode": "BT",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "باجو"
+         }
+      ]
    },
    {
       "name": "Punākha",
       "countryCode": "BT",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "بوناخا"
+         }
+      ]
    }
 ]

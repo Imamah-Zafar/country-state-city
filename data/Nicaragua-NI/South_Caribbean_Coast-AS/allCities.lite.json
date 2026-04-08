@@ -2,51 +2,101 @@
    {
       "name": "Bluefields",
       "countryCode": "NI",
-      "stateCode": "AS"
+      "stateCode": "AS",
+      "locales": [
+         {
+            "AR": "بلوفيلدز"
+         }
+      ]
    },
    {
       "name": "Bocana de Paiwas",
       "countryCode": "NI",
-      "stateCode": "AS"
+      "stateCode": "AS",
+      "locales": [
+         {
+            "AR": "بوكانا دي بايواس"
+         }
+      ]
    },
    {
       "name": "Corn Island",
       "countryCode": "NI",
-      "stateCode": "AS"
+      "stateCode": "AS",
+      "locales": [
+         {
+            "AR": "جزيرة الذرة"
+         }
+      ]
    },
    {
       "name": "El Rama",
       "countryCode": "NI",
-      "stateCode": "AS"
+      "stateCode": "AS",
+      "locales": [
+         {
+            "AR": "الرامة"
+         }
+      ]
    },
    {
       "name": "El Tortuguero",
       "countryCode": "NI",
-      "stateCode": "AS"
+      "stateCode": "AS",
+      "locales": [
+         {
+            "AR": "إل تورتوجويرو"
+         }
+      ]
    },
    {
       "name": "Kukrahill",
       "countryCode": "NI",
-      "stateCode": "AS"
+      "stateCode": "AS",
+      "locales": [
+         {
+            "AR": "كوكراهيل"
+         }
+      ]
    },
    {
       "name": "La Cruz de Río Grande",
       "countryCode": "NI",
-      "stateCode": "AS"
+      "stateCode": "AS",
+      "locales": [
+         {
+            "AR": "لا كروز دي ريو غراندي"
+         }
+      ]
    },
    {
       "name": "Laguna de Perlas",
       "countryCode": "NI",
-      "stateCode": "AS"
+      "stateCode": "AS",
+      "locales": [
+         {
+            "AR": "لاجونا دي بيرلاس"
+         }
+      ]
    },
    {
       "name": "Muelle de los Bueyes",
       "countryCode": "NI",
-      "stateCode": "AS"
+      "stateCode": "AS",
+      "locales": [
+         {
+            "AR": "مولي دي لوس بوييس"
+         }
+      ]
    },
    {
       "name": "Nueva Guinea",
       "countryCode": "NI",
-      "stateCode": "AS"
+      "stateCode": "AS",
+      "locales": [
+         {
+            "AR": "نويفا غينيا"
+         }
+      ]
    }
 ]

@@ -2,16 +2,31 @@
    {
       "name": "Boumahra Ahmed",
       "countryCode": "DZ",
-      "stateCode": "24"
+      "stateCode": "24",
+      "locales": [
+         {
+            "AR": "بومهرة أحمد"
+         }
+      ]
    },
    {
       "name": "Guelma",
       "countryCode": "DZ",
-      "stateCode": "24"
+      "stateCode": "24",
+      "locales": [
+         {
+            "AR": "قالمة"
+         }
+      ]
    },
    {
       "name": "Héliopolis",
       "countryCode": "DZ",
-      "stateCode": "24"
+      "stateCode": "24",
+      "locales": [
+         {
+            "AR": "هليوبوليس"
+         }
+      ]
    }
 ]

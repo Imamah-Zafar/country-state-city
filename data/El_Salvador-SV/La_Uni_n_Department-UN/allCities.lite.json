@@ -2,41 +2,81 @@
    {
       "name": "Anamorós",
       "countryCode": "SV",
-      "stateCode": "UN"
+      "stateCode": "UN",
+      "locales": [
+         {
+            "AR": "أناموروس"
+         }
+      ]
    },
    {
       "name": "Conchagua",
       "countryCode": "SV",
-      "stateCode": "UN"
+      "stateCode": "UN",
+      "locales": [
+         {
+            "AR": "كونتشاجوا"
+         }
+      ]
    },
    {
       "name": "Intipucá",
       "countryCode": "SV",
-      "stateCode": "UN"
+      "stateCode": "UN",
+      "locales": [
+         {
+            "AR": "انتيبوكا"
+         }
+      ]
    },
    {
       "name": "La Unión",
       "countryCode": "SV",
-      "stateCode": "UN"
+      "stateCode": "UN",
+      "locales": [
+         {
+            "AR": "لا يونيون"
+         }
+      ]
    },
    {
       "name": "Nueva Esparta",
       "countryCode": "SV",
-      "stateCode": "UN"
+      "stateCode": "UN",
+      "locales": [
+         {
+            "AR": "نويفا اسبارتا"
+         }
+      ]
    },
    {
       "name": "Pasaquina",
       "countryCode": "SV",
-      "stateCode": "UN"
+      "stateCode": "UN",
+      "locales": [
+         {
+            "AR": "باساكوينا"
+         }
+      ]
    },
    {
       "name": "San Alejo",
       "countryCode": "SV",
-      "stateCode": "UN"
+      "stateCode": "UN",
+      "locales": [
+         {
+            "AR": "سان أليخو"
+         }
+      ]
    },
    {
       "name": "Santa Rosa de Lima",
       "countryCode": "SV",
-      "stateCode": "UN"
+      "stateCode": "UN",
+      "locales": [
+         {
+            "AR": "سانتا روزا دي ليما"
+         }
+      ]
    }
 ]

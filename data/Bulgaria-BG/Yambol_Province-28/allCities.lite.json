@@ -2,46 +2,91 @@
    {
       "name": "Bolyarovo",
       "countryCode": "BG",
-      "stateCode": "28"
+      "stateCode": "28",
+      "locales": [
+         {
+            "AR": "بولياروفو"
+         }
+      ]
    },
    {
       "name": "Elhovo",
       "countryCode": "BG",
-      "stateCode": "28"
+      "stateCode": "28",
+      "locales": [
+         {
+            "AR": "الهوفو"
+         }
+      ]
    },
    {
       "name": "Obshtina Bolyarovo",
       "countryCode": "BG",
-      "stateCode": "28"
+      "stateCode": "28",
+      "locales": [
+         {
+            "AR": "أوبشتينا بولياروفو"
+         }
+      ]
    },
    {
       "name": "Obshtina Elhovo",
       "countryCode": "BG",
-      "stateCode": "28"
+      "stateCode": "28",
+      "locales": [
+         {
+            "AR": "اوبشتينا الهوفو"
+         }
+      ]
    },
    {
       "name": "Obshtina Straldzha",
       "countryCode": "BG",
-      "stateCode": "28"
+      "stateCode": "28",
+      "locales": [
+         {
+            "AR": "أوبشتينا سترالدزا"
+         }
+      ]
    },
    {
       "name": "Obshtina Tundzha",
       "countryCode": "BG",
-      "stateCode": "28"
+      "stateCode": "28",
+      "locales": [
+         {
+            "AR": "اوبشتينا توندزا"
+         }
+      ]
    },
    {
       "name": "Obshtina Yambol",
       "countryCode": "BG",
-      "stateCode": "28"
+      "stateCode": "28",
+      "locales": [
+         {
+            "AR": "أوبشتينا يامبول"
+         }
+      ]
    },
    {
       "name": "Straldzha",
       "countryCode": "BG",
-      "stateCode": "28"
+      "stateCode": "28",
+      "locales": [
+         {
+            "AR": "سترالدزا"
+         }
+      ]
    },
    {
       "name": "Yambol",
       "countryCode": "BG",
-      "stateCode": "28"
+      "stateCode": "28",
+      "locales": [
+         {
+            "AR": "يامبول"
+         }
+      ]
    }
 ]

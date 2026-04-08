@@ -2,36 +2,71 @@
    {
       "name": "Al Bawīţī",
       "countryCode": "EG",
-      "stateCode": "GZ"
+      "stateCode": "GZ",
+      "locales": [
+         {
+            "AR": "الباويطي"
+         }
+      ]
    },
    {
       "name": "Al Ḩawāmidīyah",
       "countryCode": "EG",
-      "stateCode": "GZ"
+      "stateCode": "GZ",
+      "locales": [
+         {
+            "AR": "الحوامدية"
+         }
+      ]
    },
    {
       "name": "Al ‘Ayyāţ",
       "countryCode": "EG",
-      "stateCode": "GZ"
+      "stateCode": "GZ",
+      "locales": [
+         {
+            "AR": "العياط"
+         }
+      ]
    },
    {
       "name": "Awsīm",
       "countryCode": "EG",
-      "stateCode": "GZ"
+      "stateCode": "GZ",
+      "locales": [
+         {
+            "AR": "أوسيم"
+         }
+      ]
    },
    {
       "name": "Aş Şaff",
       "countryCode": "EG",
-      "stateCode": "GZ"
+      "stateCode": "GZ",
+      "locales": [
+         {
+            "AR": "الصف"
+         }
+      ]
    },
    {
       "name": "Giza",
       "countryCode": "EG",
-      "stateCode": "GZ"
+      "stateCode": "GZ",
+      "locales": [
+         {
+            "AR": "الجيزة"
+         }
+      ]
    },
    {
       "name": "Madīnat Sittah Uktūbar",
       "countryCode": "EG",
-      "stateCode": "GZ"
+      "stateCode": "GZ",
+      "locales": [
+         {
+            "AR": "مدينة سته أوكتوبار"
+         }
+      ]
    }
 ]

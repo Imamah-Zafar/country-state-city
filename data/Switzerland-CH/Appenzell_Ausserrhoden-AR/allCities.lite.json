@@ -2,76 +2,151 @@
    {
       "name": "Bezirk Hinterland",
       "countryCode": "CH",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "بيزيرك المناطق النائية"
+         }
+      ]
    },
    {
       "name": "Bezirk Mittelland",
       "countryCode": "CH",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "بيزيرك ميتلاند"
+         }
+      ]
    },
    {
       "name": "Bezirk Vorderland",
       "countryCode": "CH",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "بيزيرك فوردرلاند"
+         }
+      ]
    },
    {
       "name": "Bühler",
       "countryCode": "CH",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "بوهلر"
+         }
+      ]
    },
    {
       "name": "Gais",
       "countryCode": "CH",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "جايز"
+         }
+      ]
    },
    {
       "name": "Heiden",
       "countryCode": "CH",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "هايدن"
+         }
+      ]
    },
    {
       "name": "Herisau",
       "countryCode": "CH",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "هيريساو"
+         }
+      ]
    },
    {
       "name": "Rehetobel",
       "countryCode": "CH",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "ريهيتوبيل"
+         }
+      ]
    },
    {
       "name": "Schwellbrunn",
       "countryCode": "CH",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "شويلبرون"
+         }
+      ]
    },
    {
       "name": "Speicher",
       "countryCode": "CH",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "سبايكر"
+         }
+      ]
    },
    {
       "name": "Teufen",
       "countryCode": "CH",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "تيوفين"
+         }
+      ]
    },
    {
       "name": "Trogen",
       "countryCode": "CH",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "تروجن"
+         }
+      ]
    },
    {
       "name": "Urnäsch",
       "countryCode": "CH",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "أورنش"
+         }
+      ]
    },
    {
       "name": "Waldstatt",
       "countryCode": "CH",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "فالستات"
+         }
+      ]
    },
    {
       "name": "Walzenhausen",
       "countryCode": "CH",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "فالزنهاوزن"
+         }
+      ]
    }
 ]

@@ -2,61 +2,121 @@
    {
       "name": "Abasha",
       "countryCode": "GE",
-      "stateCode": "SZ"
+      "stateCode": "SZ",
+      "locales": [
+         {
+            "AR": "عبشا"
+         }
+      ]
    },
    {
       "name": "Jvari",
       "countryCode": "GE",
-      "stateCode": "SZ"
+      "stateCode": "SZ",
+      "locales": [
+         {
+            "AR": "جفاري"
+         }
+      ]
    },
    {
       "name": "Khobi",
       "countryCode": "GE",
-      "stateCode": "SZ"
+      "stateCode": "SZ",
+      "locales": [
+         {
+            "AR": "خوبي"
+         }
+      ]
    },
    {
       "name": "Kveda Chkhorots’q’u",
       "countryCode": "GE",
-      "stateCode": "SZ"
+      "stateCode": "SZ",
+      "locales": [
+         {
+            "AR": "كفيدا تشخوروتسكو"
+         }
+      ]
    },
    {
       "name": "Mart’vili",
       "countryCode": "GE",
-      "stateCode": "SZ"
+      "stateCode": "SZ",
+      "locales": [
+         {
+            "AR": "مارتفيلي"
+         }
+      ]
    },
    {
       "name": "Mest’ia",
       "countryCode": "GE",
-      "stateCode": "SZ"
+      "stateCode": "SZ",
+      "locales": [
+         {
+            "AR": "ميستيا"
+         }
+      ]
    },
    {
       "name": "Mest’iis Munitsip’alit’et’i",
       "countryCode": "GE",
-      "stateCode": "SZ"
+      "stateCode": "SZ",
+      "locales": [
+         {
+            "AR": "Mest'iis Munitsip'alit'et'i"
+         }
+      ]
    },
    {
       "name": "Orsant’ia",
       "countryCode": "GE",
-      "stateCode": "SZ"
+      "stateCode": "SZ",
+      "locales": [
+         {
+            "AR": "أورسانتيا"
+         }
+      ]
    },
    {
       "name": "P’ot’i",
       "countryCode": "GE",
-      "stateCode": "SZ"
+      "stateCode": "SZ",
+      "locales": [
+         {
+            "AR": "بوتي"
+         }
+      ]
    },
    {
       "name": "Senak’i",
       "countryCode": "GE",
-      "stateCode": "SZ"
+      "stateCode": "SZ",
+      "locales": [
+         {
+            "AR": "سيناكي"
+         }
+      ]
    },
    {
       "name": "Tsalenjikha",
       "countryCode": "GE",
-      "stateCode": "SZ"
+      "stateCode": "SZ",
+      "locales": [
+         {
+            "AR": "تسالنجيخا"
+         }
+      ]
    },
    {
       "name": "Zugdidi",
       "countryCode": "GE",
-      "stateCode": "SZ"
+      "stateCode": "SZ",
+      "locales": [
+         {
+            "AR": "زوغديدي"
+         }
+      ]
    }
 ]

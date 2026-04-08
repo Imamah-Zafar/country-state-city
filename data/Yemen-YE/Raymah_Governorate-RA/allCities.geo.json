@@ -4,41 +4,71 @@
       "countryCode": "YE",
       "stateCode": "RA",
       "latitude": "14.68990000",
-      "longitude": "43.61960000"
+      "longitude": "43.61960000",
+      "locales": [
+         {
+            "AR": "الجبين"
+         }
+      ]
    },
    {
       "name": "Al Jafariyah",
       "countryCode": "YE",
       "stateCode": "RA",
       "latitude": "14.51960000",
-      "longitude": "43.58170000"
+      "longitude": "43.58170000",
+      "locales": [
+         {
+            "AR": "الجعفرية"
+         }
+      ]
    },
    {
       "name": "As Salafiyah",
       "countryCode": "YE",
       "stateCode": "RA",
       "latitude": "14.68660000",
-      "longitude": "43.82160000"
+      "longitude": "43.82160000",
+      "locales": [
+         {
+            "AR": "كالسلفية"
+         }
+      ]
    },
    {
       "name": "Bilad At Ta'am",
       "countryCode": "YE",
       "stateCode": "RA",
       "latitude": "14.83820000",
-      "longitude": "43.60780000"
+      "longitude": "43.60780000",
+      "locales": [
+         {
+            "AR": "بلاد الطعام"
+         }
+      ]
    },
    {
       "name": "Kusmah",
       "countryCode": "YE",
       "stateCode": "RA",
       "latitude": "14.54740000",
-      "longitude": "43.68330000"
+      "longitude": "43.68330000",
+      "locales": [
+         {
+            "AR": "كوسما"
+         }
+      ]
    },
    {
       "name": "Mazhar",
       "countryCode": "YE",
       "stateCode": "RA",
       "latitude": "14.57090000",
-      "longitude": "43.76070000"
+      "longitude": "43.76070000",
+      "locales": [
+         {
+            "AR": "مظهر"
+         }
+      ]
    }
 ]

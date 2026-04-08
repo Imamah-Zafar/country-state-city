@@ -2,61 +2,121 @@
    {
       "name": "Aguié",
       "countryCode": "NE",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "أغوييه"
+         }
+      ]
    },
    {
       "name": "Dakoro",
       "countryCode": "NE",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "داكورو"
+         }
+      ]
    },
    {
       "name": "Département de Dakoro",
       "countryCode": "NE",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "مقاطعة داكورو"
+         }
+      ]
    },
    {
       "name": "Département de Mayahi",
       "countryCode": "NE",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "قسم ماياهي"
+         }
+      ]
    },
    {
       "name": "Département de Tessaoua",
       "countryCode": "NE",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "مقاطعة تيساوا"
+         }
+      ]
    },
    {
       "name": "Département d’Aguié",
       "countryCode": "NE",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "مقاطعة داجوي"
+         }
+      ]
    },
    {
       "name": "Guidan Roumdji Department",
       "countryCode": "NE",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "قسم غيدان رومدجي"
+         }
+      ]
    },
    {
       "name": "Madarounfa",
       "countryCode": "NE",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "مادارونفا"
+         }
+      ]
    },
    {
       "name": "Maradi",
       "countryCode": "NE",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "مارادي"
+         }
+      ]
    },
    {
       "name": "Mayahi",
       "countryCode": "NE",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "ماياهي"
+         }
+      ]
    },
    {
       "name": "Tessaoua",
       "countryCode": "NE",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "تيساوا"
+         }
+      ]
    },
    {
       "name": "Tibiri",
       "countryCode": "NE",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "تيبيري"
+         }
+      ]
    }
 ]

@@ -2,181 +2,361 @@
    {
       "name": "Anenii Noi District",
       "isoCode": "AN",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "منطقة أنيني نوي"
+         }
+      ]
    },
    {
       "name": "Bălți Municipality",
       "isoCode": "BA",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "بلدية بالتي"
+         }
+      ]
    },
    {
       "name": "Bender Municipality",
       "isoCode": "BD",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "بلدية بندر"
+         }
+      ]
    },
    {
       "name": "Briceni District",
       "isoCode": "BR",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "منطقة بريسيني"
+         }
+      ]
    },
    {
       "name": "Basarabeasca District",
       "isoCode": "BS",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "منطقة باسارابياسكا"
+         }
+      ]
    },
    {
       "name": "Cahul District",
       "isoCode": "CA",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "منطقة كاهول"
+         }
+      ]
    },
    {
       "name": "Călărași District",
       "isoCode": "CL",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "منطقة كالاراتشي"
+         }
+      ]
    },
    {
       "name": "Cimișlia District",
       "isoCode": "CM",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "منطقة سيميليا"
+         }
+      ]
    },
    {
       "name": "Criuleni District",
       "isoCode": "CR",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "منطقة كريوليني"
+         }
+      ]
    },
    {
       "name": "Căușeni District",
       "isoCode": "CS",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "منطقة كوزيني"
+         }
+      ]
    },
    {
       "name": "Cantemir District",
       "isoCode": "CT",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "منطقة كانتيمير"
+         }
+      ]
    },
    {
       "name": "Chișinău Municipality",
       "isoCode": "CU",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "بلدية كيشيناو"
+         }
+      ]
    },
    {
       "name": "Dondușeni District",
       "isoCode": "DO",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "منطقة دوندوشيني"
+         }
+      ]
    },
    {
       "name": "Drochia District",
       "isoCode": "DR",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "منطقة دروتشيا"
+         }
+      ]
    },
    {
       "name": "Dubăsari District",
       "isoCode": "DU",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "منطقة دوباساري"
+         }
+      ]
    },
    {
       "name": "Edineț District",
       "isoCode": "ED",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "منطقة إدينت"
+         }
+      ]
    },
    {
       "name": "Fălești District",
       "isoCode": "FA",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "منطقة فليشتي"
+         }
+      ]
    },
    {
       "name": "Florești District",
       "isoCode": "FL",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "منطقة فلوريتي"
+         }
+      ]
    },
    {
       "name": "Gagauzia",
       "isoCode": "GA",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "جاجوزيا"
+         }
+      ]
    },
    {
       "name": "Glodeni District",
       "isoCode": "GL",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "منطقة جلوديني"
+         }
+      ]
    },
    {
       "name": "Hîncești District",
       "isoCode": "HI",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "منطقة هينسيتي"
+         }
+      ]
    },
    {
       "name": "Ialoveni District",
       "isoCode": "IA",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "منطقة يالوفيني"
+         }
+      ]
    },
    {
       "name": "Nisporeni District",
       "isoCode": "NI",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "منطقة نيسبوريني"
+         }
+      ]
    },
    {
       "name": "Ocnița District",
       "isoCode": "OC",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "منطقة أوكنيتا"
+         }
+      ]
    },
    {
       "name": "Orhei District",
       "isoCode": "OR",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "منطقة أورهي"
+         }
+      ]
    },
    {
       "name": "Rezina District",
       "isoCode": "RE",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "منطقة ريزينا"
+         }
+      ]
    },
    {
       "name": "Rîșcani District",
       "isoCode": "RI",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "منطقة ريشكاني"
+         }
+      ]
    },
    {
       "name": "Șoldănești District",
       "isoCode": "SD",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "منطقة أولدانيتي"
+         }
+      ]
    },
    {
       "name": "Sîngerei District",
       "isoCode": "SI",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "منطقة سينجيري"
+         }
+      ]
    },
    {
       "name": "Transnistria autonomous territorial unit",
       "isoCode": "SN",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "وحدة ترانسنيستريا الإقليمية المتمتعة بالحكم الذاتي"
+         }
+      ]
    },
    {
       "name": "Soroca District",
       "isoCode": "SO",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "منطقة سوروكا"
+         }
+      ]
    },
    {
       "name": "Strășeni District",
       "isoCode": "ST",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "منطقة ستراسيني"
+         }
+      ]
    },
    {
       "name": "Ștefan Vodă District",
       "isoCode": "SV",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "منطقة ستيفان فودا"
+         }
+      ]
    },
    {
       "name": "Taraclia District",
       "isoCode": "TA",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "منطقة تاراكليا"
+         }
+      ]
    },
    {
       "name": "Telenești District",
       "isoCode": "TE",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "منطقة تيلينيتي"
+         }
+      ]
    },
    {
       "name": "Ungheni District",
       "isoCode": "UN",
-      "countryCode": "MD"
+      "countryCode": "MD",
+      "locales": [
+         {
+            "AR": "منطقة أونغيني"
+         }
+      ]
    }
 ]

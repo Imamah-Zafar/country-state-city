@@ -2,6 +2,11 @@
    {
       "name": "Dunmore Town",
       "countryCode": "BS",
-      "stateCode": "HI"
+      "stateCode": "HI",
+      "locales": [
+         {
+            "AR": "مدينة دونمور"
+         }
+      ]
    }
 ]

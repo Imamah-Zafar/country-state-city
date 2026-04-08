@@ -2,11 +2,21 @@
    {
       "name": "Deskle",
       "countryCode": "SI",
-      "stateCode": "044"
+      "stateCode": "044",
+      "locales": [
+         {
+            "AR": "مكتب"
+         }
+      ]
    },
    {
       "name": "Kanal",
       "countryCode": "SI",
-      "stateCode": "044"
+      "stateCode": "044",
+      "locales": [
+         {
+            "AR": "قناة"
+         }
+      ]
    }
 ]

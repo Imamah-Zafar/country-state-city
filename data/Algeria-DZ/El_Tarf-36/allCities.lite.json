@@ -2,21 +2,41 @@
    {
       "name": "Ben Mehidi",
       "countryCode": "DZ",
-      "stateCode": "36"
+      "stateCode": "36",
+      "locales": [
+         {
+            "AR": "بن مهدي"
+         }
+      ]
    },
    {
       "name": "Besbes",
       "countryCode": "DZ",
-      "stateCode": "36"
+      "stateCode": "36",
+      "locales": [
+         {
+            "AR": "بسبيس"
+         }
+      ]
    },
    {
       "name": "El Kala",
       "countryCode": "DZ",
-      "stateCode": "36"
+      "stateCode": "36",
+      "locales": [
+         {
+            "AR": "القالة"
+         }
+      ]
    },
    {
       "name": "El Tarf",
       "countryCode": "DZ",
-      "stateCode": "36"
+      "stateCode": "36",
+      "locales": [
+         {
+            "AR": "الطارف"
+         }
+      ]
    }
 ]

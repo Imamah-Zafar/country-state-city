@@ -4,62 +4,107 @@
       "countryCode": "IQ",
       "stateCode": "AN",
       "latitude": "33.34913000",
-      "longitude": "43.78599000"
+      "longitude": "43.78599000",
+      "locales": [
+         {
+            "AR": "الفلوجة"
+         }
+      ]
    },
    {
       "name": "Ar Ruţbah",
       "countryCode": "IQ",
       "stateCode": "AN",
       "latitude": "33.03718000",
-      "longitude": "40.28586000"
+      "longitude": "40.28586000",
+      "locales": [
+         {
+            "AR": "الرطوبه"
+         }
+      ]
    },
    {
       "name": "Hīt",
       "countryCode": "IQ",
       "stateCode": "AN",
       "latitude": "33.63664000",
-      "longitude": "42.82768000"
+      "longitude": "42.82768000",
+      "locales": [
+         {
+            "AR": "يضرب"
+         }
+      ]
    },
    {
       "name": "Hīt District",
       "countryCode": "IQ",
       "stateCode": "AN",
       "latitude": "33.73482000",
-      "longitude": "42.68228000"
+      "longitude": "42.68228000",
+      "locales": [
+         {
+            "AR": "منطقة هيت"
+         }
+      ]
    },
    {
       "name": "Ramadi",
       "countryCode": "IQ",
       "stateCode": "AN",
       "latitude": "33.42056000",
-      "longitude": "43.30778000"
+      "longitude": "43.30778000",
+      "locales": [
+         {
+            "AR": "الرمادي"
+         }
+      ]
    },
    {
       "name": "Rāwah",
       "countryCode": "IQ",
       "stateCode": "AN",
       "latitude": "34.48229000",
-      "longitude": "41.91898000"
+      "longitude": "41.91898000",
+      "locales": [
+         {
+            "AR": "راوه"
+         }
+      ]
    },
    {
       "name": "Ḩadīthah",
       "countryCode": "IQ",
       "stateCode": "AN",
       "latitude": "34.13661000",
-      "longitude": "42.37727000"
+      "longitude": "42.37727000",
+      "locales": [
+         {
+            "AR": "حديثة"
+         }
+      ]
    },
    {
       "name": "‘Anah",
       "countryCode": "IQ",
       "stateCode": "AN",
       "latitude": "34.36857000",
-      "longitude": "41.98194000"
+      "longitude": "41.98194000",
+      "locales": [
+         {
+            "AR": "آنا"
+         }
+      ]
    },
    {
       "name": "‘Anat al Qadīmah",
       "countryCode": "IQ",
       "stateCode": "AN",
       "latitude": "34.46934000",
-      "longitude": "41.94223000"
+      "longitude": "41.94223000",
+      "locales": [
+         {
+            "AR": "عنة القديمة"
+         }
+      ]
    }
 ]

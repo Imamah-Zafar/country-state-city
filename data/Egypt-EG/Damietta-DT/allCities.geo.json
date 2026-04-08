@@ -4,20 +4,35 @@
       "countryCode": "EG",
       "stateCode": "DT",
       "latitude": "31.20864000",
-      "longitude": "31.63528000"
+      "longitude": "31.63528000",
+      "locales": [
+         {
+            "AR": "الزرقاء"
+         }
+      ]
    },
    {
       "name": "Damietta",
       "countryCode": "EG",
       "stateCode": "DT",
       "latitude": "31.41648000",
-      "longitude": "31.81332000"
+      "longitude": "31.81332000",
+      "locales": [
+         {
+            "AR": "دمياط"
+         }
+      ]
    },
    {
       "name": "Fāraskūr",
       "countryCode": "EG",
       "stateCode": "DT",
       "latitude": "31.32977000",
-      "longitude": "31.71507000"
+      "longitude": "31.71507000",
+      "locales": [
+         {
+            "AR": "فارسكور"
+         }
+      ]
    }
 ]

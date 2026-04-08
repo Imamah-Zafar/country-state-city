@@ -2,6 +2,11 @@
    {
       "name": "Tolmin",
       "countryCode": "SI",
-      "stateCode": "128"
+      "stateCode": "128",
+      "locales": [
+         {
+            "AR": "تولمين"
+         }
+      ]
    }
 ]

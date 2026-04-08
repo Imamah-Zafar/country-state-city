@@ -4,13 +4,23 @@
       "countryCode": "KE",
       "stateCode": "21",
       "latitude": "-2.27169000",
-      "longitude": "40.90201000"
+      "longitude": "40.90201000",
+      "locales": [
+         {
+            "AR": "لامو"
+         }
+      ]
    },
    {
       "name": "Witu",
       "countryCode": "KE",
       "stateCode": "21",
       "latitude": "-2.38892000",
-      "longitude": "40.43827000"
+      "longitude": "40.43827000",
+      "locales": [
+         {
+            "AR": "ويتو"
+         }
+      ]
    }
 ]

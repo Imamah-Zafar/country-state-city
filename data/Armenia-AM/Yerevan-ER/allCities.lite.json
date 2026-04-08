@@ -2,31 +2,61 @@
    {
       "name": "Arabkir",
       "countryCode": "AM",
-      "stateCode": "ER"
+      "stateCode": "ER",
+      "locales": [
+         {
+            "AR": "أرابكير"
+         }
+      ]
    },
    {
       "name": "Argavand",
       "countryCode": "AM",
-      "stateCode": "ER"
+      "stateCode": "ER",
+      "locales": [
+         {
+            "AR": "أرجافاند"
+         }
+      ]
    },
    {
       "name": "Jrashen",
       "countryCode": "AM",
-      "stateCode": "ER"
+      "stateCode": "ER",
+      "locales": [
+         {
+            "AR": "جراشين"
+         }
+      ]
    },
    {
       "name": "K’anak’erravan",
       "countryCode": "AM",
-      "stateCode": "ER"
+      "stateCode": "ER",
+      "locales": [
+         {
+            "AR": "كاناك رافان"
+         }
+      ]
    },
    {
       "name": "Vardadzor",
       "countryCode": "AM",
-      "stateCode": "ER"
+      "stateCode": "ER",
+      "locales": [
+         {
+            "AR": "فاردادزور"
+         }
+      ]
    },
    {
       "name": "Yerevan",
       "countryCode": "AM",
-      "stateCode": "ER"
+      "stateCode": "ER",
+      "locales": [
+         {
+            "AR": "يريفان"
+         }
+      ]
    }
 ]

@@ -2,41 +2,81 @@
    {
       "name": "El Jícaro",
       "countryCode": "GT",
-      "stateCode": "PR"
+      "stateCode": "PR",
+      "locales": [
+         {
+            "AR": "إل جيكارو"
+         }
+      ]
    },
    {
       "name": "Guastatoya",
       "countryCode": "GT",
-      "stateCode": "PR"
+      "stateCode": "PR",
+      "locales": [
+         {
+            "AR": "جواستاتويا"
+         }
+      ]
    },
    {
       "name": "Morazán",
       "countryCode": "GT",
-      "stateCode": "PR"
+      "stateCode": "PR",
+      "locales": [
+         {
+            "AR": "مورازان"
+         }
+      ]
    },
    {
       "name": "San Agustín Acasaguastlán",
       "countryCode": "GT",
-      "stateCode": "PR"
+      "stateCode": "PR",
+      "locales": [
+         {
+            "AR": "سان أجوستين أكاساجواستلان"
+         }
+      ]
    },
    {
       "name": "San Antonio La Paz",
       "countryCode": "GT",
-      "stateCode": "PR"
+      "stateCode": "PR",
+      "locales": [
+         {
+            "AR": "سان أنطونيو لاباز"
+         }
+      ]
    },
    {
       "name": "San Cristóbal Acasaguastlán",
       "countryCode": "GT",
-      "stateCode": "PR"
+      "stateCode": "PR",
+      "locales": [
+         {
+            "AR": "سان كريستوبال أكاساجواستلان"
+         }
+      ]
    },
    {
       "name": "Sanarate",
       "countryCode": "GT",
-      "stateCode": "PR"
+      "stateCode": "PR",
+      "locales": [
+         {
+            "AR": "ساناراتي"
+         }
+      ]
    },
    {
       "name": "Sansare",
       "countryCode": "GT",
-      "stateCode": "PR"
+      "stateCode": "PR",
+      "locales": [
+         {
+            "AR": "سانساري"
+         }
+      ]
    }
 ]

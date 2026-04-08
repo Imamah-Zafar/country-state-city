@@ -2,46 +2,91 @@
    {
       "name": "Carmelo",
       "countryCode": "UY",
-      "stateCode": "CO"
+      "stateCode": "CO",
+      "locales": [
+         {
+            "AR": "كارميلو"
+         }
+      ]
    },
    {
       "name": "Colonia del Sacramento",
       "countryCode": "UY",
-      "stateCode": "CO"
+      "stateCode": "CO",
+      "locales": [
+         {
+            "AR": "كولونيا ديل ساكرامنتو"
+         }
+      ]
    },
    {
       "name": "Florencio Sánchez",
       "countryCode": "UY",
-      "stateCode": "CO"
+      "stateCode": "CO",
+      "locales": [
+         {
+            "AR": "فلورنسيو سانشيز"
+         }
+      ]
    },
    {
       "name": "Juan L. Lacaze",
       "countryCode": "UY",
-      "stateCode": "CO"
+      "stateCode": "CO",
+      "locales": [
+         {
+            "AR": "خوان إل لاكاز"
+         }
+      ]
    },
    {
       "name": "Nueva Helvecia",
       "countryCode": "UY",
-      "stateCode": "CO"
+      "stateCode": "CO",
+      "locales": [
+         {
+            "AR": "نويفا هلفيسيا"
+         }
+      ]
    },
    {
       "name": "Nueva Palmira",
       "countryCode": "UY",
-      "stateCode": "CO"
+      "stateCode": "CO",
+      "locales": [
+         {
+            "AR": "نويفا بالميرا"
+         }
+      ]
    },
    {
       "name": "Ombúes de Lavalle",
       "countryCode": "UY",
-      "stateCode": "CO"
+      "stateCode": "CO",
+      "locales": [
+         {
+            "AR": "أومبويس دي لافال"
+         }
+      ]
    },
    {
       "name": "Rosario",
       "countryCode": "UY",
-      "stateCode": "CO"
+      "stateCode": "CO",
+      "locales": [
+         {
+            "AR": "روزاريو"
+         }
+      ]
    },
    {
       "name": "Tarariras",
       "countryCode": "UY",
-      "stateCode": "CO"
+      "stateCode": "CO",
+      "locales": [
+         {
+            "AR": "تاريراس"
+         }
+      ]
    }
 ]

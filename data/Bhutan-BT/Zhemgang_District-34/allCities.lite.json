@@ -2,11 +2,21 @@
    {
       "name": "Panbang",
       "countryCode": "BT",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "بانبانج"
+         }
+      ]
    },
    {
       "name": "Shemgang",
       "countryCode": "BT",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "شيمجانج"
+         }
+      ]
    }
 ]

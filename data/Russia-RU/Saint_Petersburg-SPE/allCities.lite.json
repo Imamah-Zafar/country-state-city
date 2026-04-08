@@ -2,291 +2,581 @@
    {
       "name": "Admiralteisky",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "أدميرالتيسكي"
+         }
+      ]
    },
    {
       "name": "Aleksandrovskaya",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "ألكساندروفسكايا"
+         }
+      ]
    },
    {
       "name": "Avtovo",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "أفتوفو"
+         }
+      ]
    },
    {
       "name": "Beloostrov",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "بيلوستروف"
+         }
+      ]
    },
    {
       "name": "Centralniy",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "سنترالني"
+         }
+      ]
    },
    {
       "name": "Dachnoye",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "داتشنوي"
+         }
+      ]
    },
    {
       "name": "Frunzenskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "فرونزينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Gorelovo",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "جوريلوفو"
+         }
+      ]
    },
    {
       "name": "Grazhdanka",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "غرازدانكا"
+         }
+      ]
    },
    {
       "name": "Kolomyagi",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "كولومياجي"
+         }
+      ]
    },
    {
       "name": "Kolpino",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "كولبينو"
+         }
+      ]
    },
    {
       "name": "Komarovo",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "كوماروفو"
+         }
+      ]
    },
    {
       "name": "Komendantsky aerodrom",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "مطار كوميندانتسكي"
+         }
+      ]
    },
    {
       "name": "Krasnogvargeisky",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "كراسنوجفارجيسكي"
+         }
+      ]
    },
    {
       "name": "Krasnoye Selo",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "كراسنوي سيلو"
+         }
+      ]
    },
    {
       "name": "Kronshtadt",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "كرونشتات"
+         }
+      ]
    },
    {
       "name": "Kupchino",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "كوبشينو"
+         }
+      ]
    },
    {
       "name": "Kurortnyy Rayon",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "كورورتني رايون"
+         }
+      ]
    },
    {
       "name": "Kushelevka",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "كوشيليفكا"
+         }
+      ]
    },
    {
       "name": "Lakhtinskiy",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "لاختينسكي"
+         }
+      ]
    },
    {
       "name": "Levashovo",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "ليفاشوفو"
+         }
+      ]
    },
    {
       "name": "Lisiy Nos",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "رقم ليسي"
+         }
+      ]
    },
    {
       "name": "Lomonosov",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "لومونوسوف"
+         }
+      ]
    },
    {
       "name": "Metallostroy",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "ميتالوستروي"
+         }
+      ]
    },
    {
       "name": "Molodezhnoye",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "مولودجنوي"
+         }
+      ]
    },
    {
       "name": "Novaya Derevnya",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "نوفايا ديريفنيا"
+         }
+      ]
    },
    {
       "name": "Obukhovo",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "أوبوخوفو"
+         }
+      ]
    },
    {
       "name": "Ol’gino",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "أولجينو"
+         }
+      ]
    },
    {
       "name": "Ozerki",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "أوزركي"
+         }
+      ]
    },
    {
       "name": "Pargolovo",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "بارجولوفو"
+         }
+      ]
    },
    {
       "name": "Pavlovsk",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "بافلوفسك"
+         }
+      ]
    },
    {
       "name": "Pesochnyy",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "بيسوشني"
+         }
+      ]
    },
    {
       "name": "Peterhof",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "بيترهوف"
+         }
+      ]
    },
    {
       "name": "Petro-Slavyanka",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "بترو سلافيانكا"
+         }
+      ]
    },
    {
       "name": "Petrodvorets",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "بترودفوريتس"
+         }
+      ]
    },
    {
       "name": "Petrogradka",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "بتروغرادكا"
+         }
+      ]
    },
    {
       "name": "Pontonnyy",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "بونتوني"
+         }
+      ]
    },
    {
       "name": "Primorskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "بريمورسكي رايون"
+         }
+      ]
    },
    {
       "name": "Pushkin",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "بوشكين"
+         }
+      ]
    },
    {
       "name": "Razliv",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "رازليف"
+         }
+      ]
    },
    {
       "name": "Repino",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "ريبينو"
+         }
+      ]
    },
    {
       "name": "Saint Petersburg",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "سانت بطرسبرغ"
+         }
+      ]
    },
    {
       "name": "Sapërnyy",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "سابيرني"
+         }
+      ]
    },
    {
       "name": "Sestroretsk",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "سيستروريتسك"
+         }
+      ]
    },
    {
       "name": "Shushary",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "الششري"
+         }
+      ]
    },
    {
       "name": "Shuvalovo",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "شوفالوفو"
+         }
+      ]
    },
    {
       "name": "Solnechnoye",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "سولنيشنوي"
+         }
+      ]
    },
    {
       "name": "Sosnovaya Polyana",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "سوسنوفايا بوليانا"
+         }
+      ]
    },
    {
       "name": "Sosnovka",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "سوسنوفكا"
+         }
+      ]
    },
    {
       "name": "Staraya Derevnya",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "ستارايا ديريفنيا"
+         }
+      ]
    },
    {
       "name": "Strel'na",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "ستريلنا"
+         }
+      ]
    },
    {
       "name": "Tarkhovka",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "تاخوفكا"
+         }
+      ]
    },
    {
       "name": "Tyarlevo",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "تيارليفو"
+         }
+      ]
    },
    {
       "name": "Uritsk",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "أوريتسك"
+         }
+      ]
    },
    {
       "name": "Ust’-Izhora",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "أوست إيزورا"
+         }
+      ]
    },
    {
       "name": "Vasileostrovskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "فاسيليوستروفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Vasyl'evsky Ostrov",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "فاسيليفسكي أوستروف"
+         }
+      ]
    },
    {
       "name": "Zelenogorsk",
       "countryCode": "RU",
-      "stateCode": "SPE"
+      "stateCode": "SPE",
+      "locales": [
+         {
+            "AR": "زيلينوجورسك"
+         }
+      ]
    }
 ]

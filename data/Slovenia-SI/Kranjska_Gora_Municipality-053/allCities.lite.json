@@ -2,11 +2,21 @@
    {
       "name": "Kranjska Gora",
       "countryCode": "SI",
-      "stateCode": "053"
+      "stateCode": "053",
+      "locales": [
+         {
+            "AR": "كرانجسكا جورا"
+         }
+      ]
    },
    {
       "name": "Mojstrana",
       "countryCode": "SI",
-      "stateCode": "053"
+      "stateCode": "053",
+      "locales": [
+         {
+            "AR": "موجسترانا"
+         }
+      ]
    }
 ]

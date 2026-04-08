@@ -4,76 +4,131 @@
       "isoCode": "01",
       "countryCode": "LI",
       "latitude": "42.05283570",
-      "longitude": "-88.03668480"
+      "longitude": "-88.03668480",
+      "locales": [
+         {
+            "AR": "بالزرز"
+         }
+      ]
    },
    {
       "name": "Eschen",
       "isoCode": "02",
       "countryCode": "LI",
       "latitude": "40.76695740",
-      "longitude": "-73.95228210"
+      "longitude": "-73.95228210",
+      "locales": [
+         {
+            "AR": "إشن"
+         }
+      ]
    },
    {
       "name": "Gamprin",
       "isoCode": "03",
       "countryCode": "LI",
       "latitude": "47.21324900",
-      "longitude": "9.50251950"
+      "longitude": "9.50251950",
+      "locales": [
+         {
+            "AR": "جامبرين"
+         }
+      ]
    },
    {
       "name": "Mauren",
       "isoCode": "04",
       "countryCode": "LI",
       "latitude": "47.21892850",
-      "longitude": "9.54173500"
+      "longitude": "9.54173500",
+      "locales": [
+         {
+            "AR": "مورين"
+         }
+      ]
    },
    {
       "name": "Planken",
       "isoCode": "05",
       "countryCode": "LI",
       "latitude": "40.66505760",
-      "longitude": "-73.50479800"
+      "longitude": "-73.50479800",
+      "locales": [
+         {
+            "AR": "لوح خشبي"
+         }
+      ]
    },
    {
       "name": "Ruggell",
       "isoCode": "06",
       "countryCode": "LI",
       "latitude": "47.25292220",
-      "longitude": "9.54021270"
+      "longitude": "9.54021270",
+      "locales": [
+         {
+            "AR": "روجيل"
+         }
+      ]
    },
    {
       "name": "Schaan",
       "isoCode": "07",
       "countryCode": "LI",
       "latitude": "47.12043400",
-      "longitude": "9.59416020"
+      "longitude": "9.59416020",
+      "locales": [
+         {
+            "AR": "شان"
+         }
+      ]
    },
    {
       "name": "Schellenberg",
       "isoCode": "08",
       "countryCode": "LI",
       "latitude": "47.23096600",
-      "longitude": "9.54678430"
+      "longitude": "9.54678430",
+      "locales": [
+         {
+            "AR": "شيلينبيرج"
+         }
+      ]
    },
    {
       "name": "Triesen",
       "isoCode": "09",
       "countryCode": "LI",
       "latitude": "47.10979880",
-      "longitude": "9.52482960"
+      "longitude": "9.52482960",
+      "locales": [
+         {
+            "AR": "تريسن"
+         }
+      ]
    },
    {
       "name": "Triesenberg",
       "isoCode": "10",
       "countryCode": "LI",
       "latitude": "47.12245110",
-      "longitude": "9.57019850"
+      "longitude": "9.57019850",
+      "locales": [
+         {
+            "AR": "تريسنبيرج"
+         }
+      ]
    },
    {
       "name": "Vaduz",
       "isoCode": "11",
       "countryCode": "LI",
       "latitude": "47.14103030",
-      "longitude": "9.52092770"
+      "longitude": "9.52092770",
+      "locales": [
+         {
+            "AR": "فادوز"
+         }
+      ]
    }
 ]

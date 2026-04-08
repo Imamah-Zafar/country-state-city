@@ -2,6 +2,11 @@
    {
       "name": "Skopje",
       "countryCode": "MK",
-      "stateCode": "38"
+      "stateCode": "38",
+      "locales": [
+         {
+            "AR": "سكوبي"
+         }
+      ]
    }
 ]

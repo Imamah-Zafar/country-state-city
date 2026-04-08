@@ -2,21 +2,41 @@
    {
       "name": "Hotinja Vas",
       "countryCode": "SI",
-      "stateCode": "160"
+      "stateCode": "160",
+      "locales": [
+         {
+            "AR": "هوتينجا فاس"
+         }
+      ]
    },
    {
       "name": "Radizel",
       "countryCode": "SI",
-      "stateCode": "160"
+      "stateCode": "160",
+      "locales": [
+         {
+            "AR": "راديزيل"
+         }
+      ]
    },
    {
       "name": "Rogoza",
       "countryCode": "SI",
-      "stateCode": "160"
+      "stateCode": "160",
+      "locales": [
+         {
+            "AR": "روجوزا"
+         }
+      ]
    },
    {
       "name": "Spodnje Hoče",
       "countryCode": "SI",
-      "stateCode": "160"
+      "stateCode": "160",
+      "locales": [
+         {
+            "AR": "سبودنجي هوتشي"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Shushi",
       "countryCode": "AZ",
-      "stateCode": "SUS"
+      "stateCode": "SUS",
+      "locales": [
+         {
+            "AR": "شوشي"
+         }
+      ]
    }
 ]

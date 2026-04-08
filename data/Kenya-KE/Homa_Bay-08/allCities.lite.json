@@ -2,16 +2,31 @@
    {
       "name": "Homa Bay",
       "countryCode": "KE",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "خليج هوما"
+         }
+      ]
    },
    {
       "name": "Oyugis",
       "countryCode": "KE",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "أويوغيس"
+         }
+      ]
    },
    {
       "name": "Rachuonyo District",
       "countryCode": "KE",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "منطقة راتشونيو"
+         }
+      ]
    }
 ]

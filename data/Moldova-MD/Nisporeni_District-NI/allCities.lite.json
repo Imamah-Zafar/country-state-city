@@ -2,6 +2,11 @@
    {
       "name": "Nisporeni",
       "countryCode": "MD",
-      "stateCode": "NI"
+      "stateCode": "NI",
+      "locales": [
+         {
+            "AR": "نيسبوريني"
+         }
+      ]
    }
 ]

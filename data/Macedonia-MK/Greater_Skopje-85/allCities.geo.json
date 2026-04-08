@@ -4,34 +4,59 @@
       "countryCode": "MK",
       "stateCode": "85",
       "latitude": "42.00009000",
-      "longitude": "21.19265000"
+      "longitude": "21.19265000",
+      "locales": [
+         {
+            "AR": "بويجان"
+         }
+      ]
    },
    {
       "name": "Dračevo",
       "countryCode": "MK",
       "stateCode": "85",
       "latitude": "41.93667000",
-      "longitude": "21.52167000"
+      "longitude": "21.52167000",
+      "locales": [
+         {
+            "AR": "دراتشيفو"
+         }
+      ]
    },
    {
       "name": "Ljubin",
       "countryCode": "MK",
       "stateCode": "85",
       "latitude": "42.00139000",
-      "longitude": "21.30917000"
+      "longitude": "21.30917000",
+      "locales": [
+         {
+            "AR": "ليوبين"
+         }
+      ]
    },
    {
       "name": "Saraj",
       "countryCode": "MK",
       "stateCode": "85",
       "latitude": "42.00000000",
-      "longitude": "21.32778000"
+      "longitude": "21.32778000",
+      "locales": [
+         {
+            "AR": "سراج"
+         }
+      ]
    },
    {
       "name": "Usje",
       "countryCode": "MK",
       "stateCode": "85",
       "latitude": "41.95871000",
-      "longitude": "21.45835000"
+      "longitude": "21.45835000",
+      "locales": [
+         {
+            "AR": "Usje"
+         }
+      ]
    }
 ]

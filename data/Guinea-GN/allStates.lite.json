@@ -2,201 +2,401 @@
    {
       "name": "Boké Region",
       "isoCode": "B",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "منطقة بوكي"
+         }
+      ]
    },
    {
       "name": "Beyla Prefecture",
       "isoCode": "BE",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "ولاية بيلا"
+         }
+      ]
    },
    {
       "name": "Boffa Prefecture",
       "isoCode": "BF",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "ولاية بوفا"
+         }
+      ]
    },
    {
       "name": "Boké Prefecture",
       "isoCode": "BK",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "محافظة بوكي"
+         }
+      ]
    },
    {
       "name": "Conakry",
       "isoCode": "C",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "كوناكري"
+         }
+      ]
    },
    {
       "name": "Coyah Prefecture",
       "isoCode": "CO",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "محافظة كوياه"
+         }
+      ]
    },
    {
       "name": "Kindia Region",
       "isoCode": "D",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "منطقة كينديا"
+         }
+      ]
    },
    {
       "name": "Dabola Prefecture",
       "isoCode": "DB",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "ولاية دابولا"
+         }
+      ]
    },
    {
       "name": "Dinguiraye Prefecture",
       "isoCode": "DI",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "محافظة دينغيراي"
+         }
+      ]
    },
    {
       "name": "Dalaba Prefecture",
       "isoCode": "DL",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "ولاية دالابا"
+         }
+      ]
    },
    {
       "name": "Dubréka Prefecture",
       "isoCode": "DU",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "محافظة دوبريكا"
+         }
+      ]
    },
    {
       "name": "Faranah Prefecture",
       "isoCode": "FA",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "ولاية فارانة"
+         }
+      ]
    },
    {
       "name": "Forécariah Prefecture",
       "isoCode": "FO",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "محافظة فوريكاريا"
+         }
+      ]
    },
    {
       "name": "Fria Prefecture",
       "isoCode": "FR",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "ولاية فريا"
+         }
+      ]
    },
    {
       "name": "Gaoual Prefecture",
       "isoCode": "GA",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "ولاية جاوال"
+         }
+      ]
    },
    {
       "name": "Guéckédou Prefecture",
       "isoCode": "GU",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "محافظة غويكيدو"
+         }
+      ]
    },
    {
       "name": "Kankan Region",
       "isoCode": "K",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "منطقة كانكان"
+         }
+      ]
    },
    {
       "name": "Kankan Prefecture",
       "isoCode": "KA",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "ولاية كانكان"
+         }
+      ]
    },
    {
       "name": "Koubia Prefecture",
       "isoCode": "KB",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "ولاية كوبيا"
+         }
+      ]
    },
    {
       "name": "Kindia Prefecture",
       "isoCode": "KD",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "محافظة كينديا"
+         }
+      ]
    },
    {
       "name": "Kérouané Prefecture",
       "isoCode": "KE",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "ولاية كيرواني"
+         }
+      ]
    },
    {
       "name": "Koundara Prefecture",
       "isoCode": "KN",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "محافظة كوندارا"
+         }
+      ]
    },
    {
       "name": "Kouroussa Prefecture",
       "isoCode": "KO",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "ولاية كوروسا"
+         }
+      ]
    },
    {
       "name": "Kissidougou Prefecture",
       "isoCode": "KS",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "محافظة كيسيدوغو"
+         }
+      ]
    },
    {
       "name": "Labé Region",
       "isoCode": "L",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "منطقة لابي"
+         }
+      ]
    },
    {
       "name": "Labé Prefecture",
       "isoCode": "LA",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "ولاية لابي"
+         }
+      ]
    },
    {
       "name": "Lélouma Prefecture",
       "isoCode": "LE",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "ولاية ليلوما"
+         }
+      ]
    },
    {
       "name": "Lola Prefecture",
       "isoCode": "LO",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "ولاية لولا"
+         }
+      ]
    },
    {
       "name": "Mamou Region",
       "isoCode": "M",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "منطقة مامو"
+         }
+      ]
    },
    {
       "name": "Macenta Prefecture",
       "isoCode": "MC",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "محافظة ماسينتا"
+         }
+      ]
    },
    {
       "name": "Mandiana Prefecture",
       "isoCode": "MD",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "ولاية مانديانا"
+         }
+      ]
    },
    {
       "name": "Mali Prefecture",
       "isoCode": "ML",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "ولاية مالي"
+         }
+      ]
    },
    {
       "name": "Mamou Prefecture",
       "isoCode": "MM",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "ولاية مامو"
+         }
+      ]
    },
    {
       "name": "Nzérékoré Region",
       "isoCode": "N",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "منطقة نزيريكوري"
+         }
+      ]
    },
    {
       "name": "Nzérékoré Prefecture",
       "isoCode": "NZ",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "(محافظة نزيريكوري)."
+         }
+      ]
    },
    {
       "name": "Pita Prefecture",
       "isoCode": "PI",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "ولاية بيتا"
+         }
+      ]
    },
    {
       "name": "Siguiri Prefecture",
       "isoCode": "SI",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "محافظة سيغيري"
+         }
+      ]
    },
    {
       "name": "Télimélé Prefecture",
       "isoCode": "TE",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "ولاية تيليميلي"
+         }
+      ]
    },
    {
       "name": "Tougué Prefecture",
       "isoCode": "TO",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "ولاية توغي"
+         }
+      ]
    },
    {
       "name": "Yomou Prefecture",
       "isoCode": "YO",
-      "countryCode": "GN"
+      "countryCode": "GN",
+      "locales": [
+         {
+            "AR": "محافظة يومو"
+         }
+      ]
    }
 ]

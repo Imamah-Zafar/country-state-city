@@ -4,13 +4,23 @@
       "countryCode": "SI",
       "stateCode": "103",
       "latitude": "46.52139000",
-      "longitude": "14.98694000"
+      "longitude": "14.98694000",
+      "locales": [
+         {
+            "AR": "كوتلجي"
+         }
+      ]
    },
    {
       "name": "Ravne na Koroškem",
       "countryCode": "SI",
       "stateCode": "103",
       "latitude": "46.54306000",
-      "longitude": "14.96917000"
+      "longitude": "14.96917000",
+      "locales": [
+         {
+            "AR": "رافني نا كوروشكم"
+         }
+      ]
    }
 ]

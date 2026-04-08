@@ -2,36 +2,71 @@
    {
       "name": "Blanquillo",
       "countryCode": "UY",
-      "stateCode": "DU"
+      "stateCode": "DU",
+      "locales": [
+         {
+            "AR": "بلانكيلو"
+         }
+      ]
    },
    {
       "name": "Carlos Reyles",
       "countryCode": "UY",
-      "stateCode": "DU"
+      "stateCode": "DU",
+      "locales": [
+         {
+            "AR": "كارلوس ريلس"
+         }
+      ]
    },
    {
       "name": "Durazno",
       "countryCode": "UY",
-      "stateCode": "DU"
+      "stateCode": "DU",
+      "locales": [
+         {
+            "AR": "دورازنو"
+         }
+      ]
    },
    {
       "name": "La Paloma",
       "countryCode": "UY",
-      "stateCode": "DU"
+      "stateCode": "DU",
+      "locales": [
+         {
+            "AR": "لا بالوما"
+         }
+      ]
    },
    {
       "name": "Santa Bernardina",
       "countryCode": "UY",
-      "stateCode": "DU"
+      "stateCode": "DU",
+      "locales": [
+         {
+            "AR": "سانتا برناردينا"
+         }
+      ]
    },
    {
       "name": "Sarandí del Yi",
       "countryCode": "UY",
-      "stateCode": "DU"
+      "stateCode": "DU",
+      "locales": [
+         {
+            "AR": "ساراندي ديل يي"
+         }
+      ]
    },
    {
       "name": "Villa del Carmen",
       "countryCode": "UY",
-      "stateCode": "DU"
+      "stateCode": "DU",
+      "locales": [
+         {
+            "AR": "فيلا ديل كارمن"
+         }
+      ]
    }
 ]

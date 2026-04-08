@@ -2,21 +2,41 @@
    {
       "name": "Altıağac",
       "countryCode": "AZ",
-      "stateCode": "XIZ"
+      "stateCode": "XIZ",
+      "locales": [
+         {
+            "AR": "التيجاك"
+         }
+      ]
    },
    {
       "name": "Khyzy",
       "countryCode": "AZ",
-      "stateCode": "XIZ"
+      "stateCode": "XIZ",
+      "locales": [
+         {
+            "AR": "خيزي"
+         }
+      ]
    },
    {
       "name": "Kilyazi",
       "countryCode": "AZ",
-      "stateCode": "XIZ"
+      "stateCode": "XIZ",
+      "locales": [
+         {
+            "AR": "كيليازي"
+         }
+      ]
    },
    {
       "name": "Şuraabad",
       "countryCode": "AZ",
-      "stateCode": "XIZ"
+      "stateCode": "XIZ",
+      "locales": [
+         {
+            "AR": "شوراباد"
+         }
+      ]
    }
 ]

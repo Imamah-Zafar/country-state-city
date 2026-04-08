@@ -4,41 +4,71 @@
       "countryCode": "KE",
       "stateCode": "04",
       "latitude": "0.46005000",
-      "longitude": "34.11169000"
+      "longitude": "34.11169000",
+      "locales": [
+         {
+            "AR": "بوسيا"
+         }
+      ]
    },
    {
       "name": "Luanda",
       "countryCode": "KE",
       "stateCode": "04",
       "latitude": "0.31354000",
-      "longitude": "34.07146000"
+      "longitude": "34.07146000",
+      "locales": [
+         {
+            "AR": "لواندا"
+         }
+      ]
    },
    {
       "name": "Lugulu",
       "countryCode": "KE",
       "stateCode": "04",
       "latitude": "0.39337000",
-      "longitude": "34.30399000"
+      "longitude": "34.30399000",
+      "locales": [
+         {
+            "AR": "لوجولو"
+         }
+      ]
    },
    {
       "name": "Malaba",
       "countryCode": "KE",
       "stateCode": "04",
       "latitude": "0.63513000",
-      "longitude": "34.28165000"
+      "longitude": "34.28165000",
+      "locales": [
+         {
+            "AR": "مالابا"
+         }
+      ]
    },
    {
       "name": "Nambare",
       "countryCode": "KE",
       "stateCode": "04",
       "latitude": "0.45813000",
-      "longitude": "34.25353000"
+      "longitude": "34.25353000",
+      "locales": [
+         {
+            "AR": "نامباري"
+         }
+      ]
    },
    {
       "name": "Port Victoria",
       "countryCode": "KE",
       "stateCode": "04",
       "latitude": "0.09809000",
-      "longitude": "33.97248000"
+      "longitude": "33.97248000",
+      "locales": [
+         {
+            "AR": "بورت فيكتوريا"
+         }
+      ]
    }
 ]

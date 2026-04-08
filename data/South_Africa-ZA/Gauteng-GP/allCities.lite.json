@@ -2,196 +2,391 @@
    {
       "name": "Alberton",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "ألبرتون"
+         }
+      ]
    },
    {
       "name": "Benoni",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "بينوني"
+         }
+      ]
    },
    {
       "name": "Boksburg",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "بوكسبرغ"
+         }
+      ]
    },
    {
       "name": "Brakpan",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "براكبان"
+         }
+      ]
    },
    {
       "name": "Bronkhorstspruit",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "برونخورستسبرويت"
+         }
+      ]
    },
    {
       "name": "Carletonville",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "كارلتونفيل"
+         }
+      ]
    },
    {
       "name": "Centurion",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "سنتوريون"
+         }
+      ]
    },
    {
       "name": "City of Johannesburg Metropolitan Municipality",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "بلدية مدينة جوهانسبرج متروبوليتان"
+         }
+      ]
    },
    {
       "name": "City of Tshwane Metropolitan Municipality",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "بلدية مدينة تشواني متروبوليتان"
+         }
+      ]
    },
    {
       "name": "Cullinan",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "كولينان"
+         }
+      ]
    },
    {
       "name": "Diepsloot",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "ديبسلوت"
+         }
+      ]
    },
    {
       "name": "Eastleigh",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "إيستلي"
+         }
+      ]
    },
    {
       "name": "Eden Glen",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "إيدن جلين"
+         }
+      ]
    },
    {
       "name": "Eden Glen Ext 60",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "عدن جلين تحويلة 60"
+         }
+      ]
    },
    {
       "name": "Edenvale",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "إيدنفيل"
+         }
+      ]
    },
    {
       "name": "Ekangala",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "إكانجالا"
+         }
+      ]
    },
    {
       "name": "Ekurhuleni Metropolitan Municipality",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "بلدية إيكورهوليني متروبوليتان"
+         }
+      ]
    },
    {
       "name": "Heidelberg",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "هايدلبرغ"
+         }
+      ]
    },
    {
       "name": "Johannesburg",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "جوهانسبرغ"
+         }
+      ]
    },
    {
       "name": "Krugersdorp",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "كروغرسدورب"
+         }
+      ]
    },
    {
       "name": "Mabopane",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "مابوباني"
+         }
+      ]
    },
    {
       "name": "Midrand",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "ميدراند"
+         }
+      ]
    },
    {
       "name": "Midstream",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "منتصف الطريق"
+         }
+      ]
    },
    {
       "name": "Modderfontein",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "مودرفونتين"
+         }
+      ]
    },
    {
       "name": "Muldersdriseloop",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "Muldersdriseloop"
+         }
+      ]
    },
    {
       "name": "Nigel",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "نايجل"
+         }
+      ]
    },
    {
       "name": "Orange Farm",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "مزرعة البرتقال"
+         }
+      ]
    },
    {
       "name": "Pretoria",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "بريتوريا"
+         }
+      ]
    },
    {
       "name": "Randburg",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "راندبرج"
+         }
+      ]
    },
    {
       "name": "Randfontein",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "راندفونتين"
+         }
+      ]
    },
    {
       "name": "Roodepoort",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "روديبورت"
+         }
+      ]
    },
    {
       "name": "Sedibeng District Municipality",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "بلدية منطقة سيديبينج"
+         }
+      ]
    },
    {
       "name": "Soweto",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "سويتو"
+         }
+      ]
    },
    {
       "name": "Springs",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "الينابيع"
+         }
+      ]
    },
    {
       "name": "Tembisa",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "تمبيسا"
+         }
+      ]
    },
    {
       "name": "Vanderbijlpark",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "فاندربيجلبارك"
+         }
+      ]
    },
    {
       "name": "Vereeniging",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "فيرينجينج"
+         }
+      ]
    },
    {
       "name": "West Rand District Municipality",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "بلدية منطقة غرب راند"
+         }
+      ]
    },
    {
       "name": "Westonaria",
       "countryCode": "ZA",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "ويستوناريا"
+         }
+      ]
    }
 ]

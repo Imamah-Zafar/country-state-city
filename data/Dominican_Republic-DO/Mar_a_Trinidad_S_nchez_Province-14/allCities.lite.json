@@ -2,31 +2,61 @@
    {
       "name": "Arroyo Salado",
       "countryCode": "DO",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "أرويو سالادو"
+         }
+      ]
    },
    {
       "name": "Cabrera",
       "countryCode": "DO",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "كابريرا"
+         }
+      ]
    },
    {
       "name": "El Factor",
       "countryCode": "DO",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "العامل"
+         }
+      ]
    },
    {
       "name": "La Entrada",
       "countryCode": "DO",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "لا إنترادا"
+         }
+      ]
    },
    {
       "name": "Nagua",
       "countryCode": "DO",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "ناجوا"
+         }
+      ]
    },
    {
       "name": "Río San Juan",
       "countryCode": "DO",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "ريو سان خوان"
+         }
+      ]
    }
 ]

@@ -2,36 +2,71 @@
    {
       "name": "Akpınar",
       "countryCode": "TR",
-      "stateCode": "40"
+      "stateCode": "40",
+      "locales": [
+         {
+            "AR": "أكبينار"
+         }
+      ]
    },
    {
       "name": "Akçakent İlçesi",
       "countryCode": "TR",
-      "stateCode": "40"
+      "stateCode": "40",
+      "locales": [
+         {
+            "AR": "أكجاكنت إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Boztepe İlçesi",
       "countryCode": "TR",
-      "stateCode": "40"
+      "stateCode": "40",
+      "locales": [
+         {
+            "AR": "بوزتيبي إلسيسي"
+         }
+      ]
    },
    {
       "name": "Kaman",
       "countryCode": "TR",
-      "stateCode": "40"
+      "stateCode": "40",
+      "locales": [
+         {
+            "AR": "كامان"
+         }
+      ]
    },
    {
       "name": "Kırşehir",
       "countryCode": "TR",
-      "stateCode": "40"
+      "stateCode": "40",
+      "locales": [
+         {
+            "AR": "كيرشهير"
+         }
+      ]
    },
    {
       "name": "Mucur",
       "countryCode": "TR",
-      "stateCode": "40"
+      "stateCode": "40",
+      "locales": [
+         {
+            "AR": "موكور"
+         }
+      ]
    },
    {
       "name": "Çiçekdağı",
       "countryCode": "TR",
-      "stateCode": "40"
+      "stateCode": "40",
+      "locales": [
+         {
+            "AR": "شيشكداجى"
+         }
+      ]
    }
 ]

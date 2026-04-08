@@ -2,41 +2,81 @@
    {
       "name": "Amnat Charoen",
       "countryCode": "TH",
-      "stateCode": "37"
+      "stateCode": "37",
+      "locales": [
+         {
+            "AR": "امنات شارون"
+         }
+      ]
    },
    {
       "name": "Amphoe Chanuman",
       "countryCode": "TH",
-      "stateCode": "37"
+      "stateCode": "37",
+      "locales": [
+         {
+            "AR": "أمفو تشانومان"
+         }
+      ]
    },
    {
       "name": "Amphoe Hua Taphan",
       "countryCode": "TH",
-      "stateCode": "37"
+      "stateCode": "37",
+      "locales": [
+         {
+            "AR": "أمفو هوا تافان"
+         }
+      ]
    },
    {
       "name": "Amphoe Lue Amnat",
       "countryCode": "TH",
-      "stateCode": "37"
+      "stateCode": "37",
+      "locales": [
+         {
+            "AR": "أمفو لوي أمنات"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Amnat Charoen",
       "countryCode": "TH",
-      "stateCode": "37"
+      "stateCode": "37",
+      "locales": [
+         {
+            "AR": "أمفوي موينج أمنات تشارون"
+         }
+      ]
    },
    {
       "name": "Amphoe Pathum Ratchawongsa",
       "countryCode": "TH",
-      "stateCode": "37"
+      "stateCode": "37",
+      "locales": [
+         {
+            "AR": "أمفوي باثوم راتشاونجسا"
+         }
+      ]
    },
    {
       "name": "Amphoe Phana",
       "countryCode": "TH",
-      "stateCode": "37"
+      "stateCode": "37",
+      "locales": [
+         {
+            "AR": "أمفو فانا"
+         }
+      ]
    },
    {
       "name": "Amphoe Senangkhanikhom",
       "countryCode": "TH",
-      "stateCode": "37"
+      "stateCode": "37",
+      "locales": [
+         {
+            "AR": "أمفوي سينانجخانيكوم"
+         }
+      ]
    }
 ]

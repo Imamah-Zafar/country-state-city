@@ -4,55 +4,95 @@
       "countryCode": "SV",
       "stateCode": "SO",
       "latitude": "13.59278000",
-      "longitude": "-89.82750000"
+      "longitude": "-89.82750000",
+      "locales": [
+         {
+            "AR": "اكاجوتلا"
+         }
+      ]
    },
    {
       "name": "Armenia",
       "countryCode": "SV",
       "stateCode": "SO",
       "latitude": "13.74361000",
-      "longitude": "-89.49889000"
+      "longitude": "-89.49889000",
+      "locales": [
+         {
+            "AR": "أرمينيا"
+         }
+      ]
    },
    {
       "name": "Izalco",
       "countryCode": "SV",
       "stateCode": "SO",
       "latitude": "13.74472000",
-      "longitude": "-89.67306000"
+      "longitude": "-89.67306000",
+      "locales": [
+         {
+            "AR": "إيزالكو"
+         }
+      ]
    },
    {
       "name": "Juayúa",
       "countryCode": "SV",
       "stateCode": "SO",
       "latitude": "13.84139000",
-      "longitude": "-89.74556000"
+      "longitude": "-89.74556000",
+      "locales": [
+         {
+            "AR": "خوايوا"
+         }
+      ]
    },
    {
       "name": "Nahuizalco",
       "countryCode": "SV",
       "stateCode": "SO",
       "latitude": "13.77750000",
-      "longitude": "-89.73667000"
+      "longitude": "-89.73667000",
+      "locales": [
+         {
+            "AR": "ناهويزالكو"
+         }
+      ]
    },
    {
       "name": "San Antonio del Monte",
       "countryCode": "SV",
       "stateCode": "SO",
       "latitude": "13.71639000",
-      "longitude": "-89.73833000"
+      "longitude": "-89.73833000",
+      "locales": [
+         {
+            "AR": "سان أنطونيو ديل مونتي"
+         }
+      ]
    },
    {
       "name": "Sonsonate",
       "countryCode": "SV",
       "stateCode": "SO",
       "latitude": "13.71889000",
-      "longitude": "-89.72417000"
+      "longitude": "-89.72417000",
+      "locales": [
+         {
+            "AR": "سونسوناتي"
+         }
+      ]
    },
    {
       "name": "Sonzacate",
       "countryCode": "SV",
       "stateCode": "SO",
       "latitude": "13.73417000",
-      "longitude": "-89.71472000"
+      "longitude": "-89.71472000",
+      "locales": [
+         {
+            "AR": "سونزاكات"
+         }
+      ]
    }
 ]

@@ -4,13 +4,23 @@
       "countryCode": "CV",
       "stateCode": "RG",
       "latitude": "17.20171000",
-      "longitude": "-25.09217000"
+      "longitude": "-25.09217000",
+      "locales": [
+         {
+            "AR": "بونتا دو سول"
+         }
+      ]
    },
    {
       "name": "Ribeira Grande",
       "countryCode": "CV",
       "stateCode": "RG",
       "latitude": "17.18250000",
-      "longitude": "-25.06500000"
+      "longitude": "-25.06500000",
+      "locales": [
+         {
+            "AR": "ريبيرا غراندي"
+         }
+      ]
    }
 ]

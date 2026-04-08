@@ -4,13 +4,23 @@
       "isoCode": "P",
       "countryCode": "ST",
       "latitude": "1.61393810",
-      "longitude": "7.40569280"
+      "longitude": "7.40569280",
+      "locales": [
+         {
+            "AR": "مقاطعة برينسيبي"
+         }
+      ]
    },
    {
       "name": "São Tomé Province",
       "isoCode": "S",
       "countryCode": "ST",
       "latitude": "0.33019240",
-      "longitude": "6.73334300"
+      "longitude": "6.73334300",
+      "locales": [
+         {
+            "AR": "مقاطعة ساو تومي"
+         }
+      ]
    }
 ]

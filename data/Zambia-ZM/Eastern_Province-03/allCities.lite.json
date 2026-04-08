@@ -2,26 +2,51 @@
    {
       "name": "Chadiza",
       "countryCode": "ZM",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "تشاديزا"
+         }
+      ]
    },
    {
       "name": "Chipata",
       "countryCode": "ZM",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "تشيباتا"
+         }
+      ]
    },
    {
       "name": "Lundazi",
       "countryCode": "ZM",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "لوندزي"
+         }
+      ]
    },
    {
       "name": "Nyimba",
       "countryCode": "ZM",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "نيمبا"
+         }
+      ]
    },
    {
       "name": "Petauke",
       "countryCode": "ZM",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "بيتاوكي"
+         }
+      ]
    }
 ]

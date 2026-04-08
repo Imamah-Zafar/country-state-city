@@ -2,181 +2,361 @@
    {
       "name": "Agarak",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "أجاراك"
+         }
+      ]
    },
    {
       "name": "Akht’ala",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "أختالة"
+         }
+      ]
    },
    {
       "name": "Alaverdi",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "ألافيردي"
+         }
+      ]
    },
    {
       "name": "Arevashogh",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "أريفاشوغ"
+         }
+      ]
    },
    {
       "name": "Bazum",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "بازوم"
+         }
+      ]
    },
    {
       "name": "Chochkan",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "تشوشكان"
+         }
+      ]
    },
    {
       "name": "Darpas",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "دارباس"
+         }
+      ]
    },
    {
       "name": "Dsegh",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "دسيج"
+         }
+      ]
    },
    {
       "name": "Fioletovo",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "فيوليتوفو"
+         }
+      ]
    },
    {
       "name": "Gogaran",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "جوجاران"
+         }
+      ]
    },
    {
       "name": "Gugark’",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "جوجارك"
+         }
+      ]
    },
    {
       "name": "Gyulagarak",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "جيولاجاراك"
+         }
+      ]
    },
    {
       "name": "Jrashen",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "جراشين"
+         }
+      ]
    },
    {
       "name": "Lerrnants’k’",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "ليرننتسك"
+         }
+      ]
    },
    {
       "name": "Lerrnapat",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "ليرنابات"
+         }
+      ]
    },
    {
       "name": "Lerrnavan",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "ليرنافان"
+         }
+      ]
    },
    {
       "name": "Lorut",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "لوروت"
+         }
+      ]
    },
    {
       "name": "Margahovit",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "مارغاهوفيت"
+         }
+      ]
    },
    {
       "name": "Mets Parni",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "ميتس بارني"
+         }
+      ]
    },
    {
       "name": "Metsavan",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "ميتسافان"
+         }
+      ]
    },
    {
       "name": "Norashen",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "نوراشن"
+         }
+      ]
    },
    {
       "name": "Odzun",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "أودزون"
+         }
+      ]
    },
    {
       "name": "Sarahart’",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "سارارت"
+         }
+      ]
    },
    {
       "name": "Saramej",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "سارامج"
+         }
+      ]
    },
    {
       "name": "Shahumyan",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "شاهوميان"
+         }
+      ]
    },
    {
       "name": "Shirakamut",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "شيراكاموت"
+         }
+      ]
    },
    {
       "name": "Shnogh",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "شنوج"
+         }
+      ]
    },
    {
       "name": "Spitak",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "سبيتاك"
+         }
+      ]
    },
    {
       "name": "Step’anavan",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "ستيبانفان"
+         }
+      ]
    },
    {
       "name": "Tashir",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "تاشير"
+         }
+      ]
    },
    {
       "name": "Tsaghkaber",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "تسغكبير"
+         }
+      ]
    },
    {
       "name": "Urrut",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "أوروت"
+         }
+      ]
    },
    {
       "name": "Vahagni",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "فاهاجني"
+         }
+      ]
    },
    {
       "name": "Vanadzor",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "فانادزور"
+         }
+      ]
    },
    {
       "name": "Vardablur",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "فاردابلور"
+         }
+      ]
    },
    {
       "name": "Yeghegnut",
       "countryCode": "AM",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "الجوز"
+         }
+      ]
    }
 ]

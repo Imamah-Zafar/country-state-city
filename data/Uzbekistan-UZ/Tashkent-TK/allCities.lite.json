@@ -2,11 +2,21 @@
    {
       "name": "Bektemir",
       "countryCode": "UZ",
-      "stateCode": "TK"
+      "stateCode": "TK",
+      "locales": [
+         {
+            "AR": "بكتيمير"
+         }
+      ]
    },
    {
       "name": "Tashkent",
       "countryCode": "UZ",
-      "stateCode": "TK"
+      "stateCode": "TK",
+      "locales": [
+         {
+            "AR": "طشقند"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Baltinava",
       "countryCode": "LV",
-      "stateCode": "014"
+      "stateCode": "014",
+      "locales": [
+         {
+            "AR": "بالتينافا"
+         }
+      ]
    }
 ]

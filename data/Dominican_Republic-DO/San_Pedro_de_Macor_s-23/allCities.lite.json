@@ -2,26 +2,51 @@
    {
       "name": "El Puerto",
       "countryCode": "DO",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "إل بويرتو"
+         }
+      ]
    },
    {
       "name": "Los Llanos",
       "countryCode": "DO",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "لوس يانوس"
+         }
+      ]
    },
    {
       "name": "Quisqueya",
       "countryCode": "DO",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "كيسكيا"
+         }
+      ]
    },
    {
       "name": "Ramón Santana",
       "countryCode": "DO",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "رامون سانتانا"
+         }
+      ]
    },
    {
       "name": "San Pedro de Macorís",
       "countryCode": "DO",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "سان بيدرو دي ماكوريس"
+         }
+      ]
    }
 ]

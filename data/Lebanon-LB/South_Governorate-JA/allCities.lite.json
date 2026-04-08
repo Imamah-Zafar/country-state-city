@@ -2,21 +2,41 @@
    {
       "name": "En Nâqoûra",
       "countryCode": "LB",
-      "stateCode": "JA"
+      "stateCode": "JA",
+      "locales": [
+         {
+            "AR": "الناقورة"
+         }
+      ]
    },
    {
       "name": "Ghazieh",
       "countryCode": "LB",
-      "stateCode": "JA"
+      "stateCode": "JA",
+      "locales": [
+         {
+            "AR": "الغازية"
+         }
+      ]
    },
    {
       "name": "Sidon",
       "countryCode": "LB",
-      "stateCode": "JA"
+      "stateCode": "JA",
+      "locales": [
+         {
+            "AR": "صيدا"
+         }
+      ]
    },
    {
       "name": "Tyre",
       "countryCode": "LB",
-      "stateCode": "JA"
+      "stateCode": "JA",
+      "locales": [
+         {
+            "AR": "صور"
+         }
+      ]
    }
 ]

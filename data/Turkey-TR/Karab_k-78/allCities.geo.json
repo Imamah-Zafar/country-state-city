@@ -4,48 +4,83 @@
       "countryCode": "TR",
       "stateCode": "78",
       "latitude": "41.42289000",
-      "longitude": "32.95761000"
+      "longitude": "32.95761000",
+      "locales": [
+         {
+            "AR": "افلاني"
+         }
+      ]
    },
    {
       "name": "Eskipazar İlçesi",
       "countryCode": "TR",
       "stateCode": "78",
       "latitude": "40.95207000",
-      "longitude": "32.54604000"
+      "longitude": "32.54604000",
+      "locales": [
+         {
+            "AR": "اسكيبازار إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Gözyeri",
       "countryCode": "TR",
       "stateCode": "78",
       "latitude": "40.86596000",
-      "longitude": "32.54167000"
+      "longitude": "32.54167000",
+      "locales": [
+         {
+            "AR": "جوزيري"
+         }
+      ]
    },
    {
       "name": "Karabük",
       "countryCode": "TR",
       "stateCode": "78",
       "latitude": "41.20488000",
-      "longitude": "32.62768000"
+      "longitude": "32.62768000",
+      "locales": [
+         {
+            "AR": "كارابوك"
+         }
+      ]
    },
    {
       "name": "Ovacık İlçesi",
       "countryCode": "TR",
       "stateCode": "78",
       "latitude": "41.08029000",
-      "longitude": "32.93224000"
+      "longitude": "32.93224000",
+      "locales": [
+         {
+            "AR": "أوفاجيك إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Safranbolu",
       "countryCode": "TR",
       "stateCode": "78",
       "latitude": "41.25083000",
-      "longitude": "32.69417000"
+      "longitude": "32.69417000",
+      "locales": [
+         {
+            "AR": "سافرانبولو"
+         }
+      ]
    },
    {
       "name": "Yenice",
       "countryCode": "TR",
       "stateCode": "78",
       "latitude": "41.19962000",
-      "longitude": "32.33133000"
+      "longitude": "32.33133000",
+      "locales": [
+         {
+            "AR": "ينيس"
+         }
+      ]
    }
 ]

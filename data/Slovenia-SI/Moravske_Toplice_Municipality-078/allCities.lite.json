@@ -2,6 +2,11 @@
    {
       "name": "Moravske Toplice",
       "countryCode": "SI",
-      "stateCode": "078"
+      "stateCode": "078",
+      "locales": [
+         {
+            "AR": "مورافسكي توبليس"
+         }
+      ]
    }
 ]

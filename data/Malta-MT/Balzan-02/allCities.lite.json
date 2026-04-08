@@ -2,6 +2,11 @@
    {
       "name": "Balzan",
       "countryCode": "MT",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "بلزان"
+         }
+      ]
    }
 ]

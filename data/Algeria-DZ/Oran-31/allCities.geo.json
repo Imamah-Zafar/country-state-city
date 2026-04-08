@@ -4,55 +4,95 @@
       "countryCode": "DZ",
       "stateCode": "31",
       "latitude": "35.80389000",
-      "longitude": "-0.30178000"
+      "longitude": "-0.30178000",
+      "locales": [
+         {
+            "AR": "عين البيا"
+         }
+      ]
    },
    {
       "name": "Bir el Djir",
       "countryCode": "DZ",
       "stateCode": "31",
       "latitude": "35.72000000",
-      "longitude": "-0.54500000"
+      "longitude": "-0.54500000",
+      "locales": [
+         {
+            "AR": "بئر الجير"
+         }
+      ]
    },
    {
       "name": "Bou Tlelis",
       "countryCode": "DZ",
       "stateCode": "31",
       "latitude": "35.57272000",
-      "longitude": "-0.89960000"
+      "longitude": "-0.89960000",
+      "locales": [
+         {
+            "AR": "بو طليس"
+         }
+      ]
    },
    {
       "name": "Es Senia",
       "countryCode": "DZ",
       "stateCode": "31",
       "latitude": "35.64779000",
-      "longitude": "-0.62397000"
+      "longitude": "-0.62397000",
+      "locales": [
+         {
+            "AR": "السانيا"
+         }
+      ]
    },
    {
       "name": "Mers el Kebir",
       "countryCode": "DZ",
       "stateCode": "31",
       "latitude": "35.72790000",
-      "longitude": "-0.70810000"
+      "longitude": "-0.70810000",
+      "locales": [
+         {
+            "AR": "مرسى الكبير"
+         }
+      ]
    },
    {
       "name": "Oran",
       "countryCode": "DZ",
       "stateCode": "31",
       "latitude": "35.69906000",
-      "longitude": "-0.63588000"
+      "longitude": "-0.63588000",
+      "locales": [
+         {
+            "AR": "وهران"
+         }
+      ]
    },
    {
       "name": "Sidi ech Chahmi",
       "countryCode": "DZ",
       "stateCode": "31",
       "latitude": "35.65903000",
-      "longitude": "-0.52168000"
+      "longitude": "-0.52168000",
+      "locales": [
+         {
+            "AR": "سيدي الشحمي"
+         }
+      ]
    },
    {
       "name": "’Aïn el Turk",
       "countryCode": "DZ",
       "stateCode": "31",
       "latitude": "35.74381000",
-      "longitude": "-0.76930000"
+      "longitude": "-0.76930000",
+      "locales": [
+         {
+            "AR": "عين الترك"
+         }
+      ]
    }
 ]

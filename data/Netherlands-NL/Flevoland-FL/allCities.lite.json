@@ -2,71 +2,141 @@
    {
       "name": "Almere Stad",
       "countryCode": "NL",
-      "stateCode": "FL"
+      "stateCode": "FL",
+      "locales": [
+         {
+            "AR": "ألمير ستاد"
+         }
+      ]
    },
    {
       "name": "Biddinghuizen",
       "countryCode": "NL",
-      "stateCode": "FL"
+      "stateCode": "FL",
+      "locales": [
+         {
+            "AR": "بيدنجهويزن"
+         }
+      ]
    },
    {
       "name": "Dronten",
       "countryCode": "NL",
-      "stateCode": "FL"
+      "stateCode": "FL",
+      "locales": [
+         {
+            "AR": "درونتن"
+         }
+      ]
    },
    {
       "name": "Emmeloord",
       "countryCode": "NL",
-      "stateCode": "FL"
+      "stateCode": "FL",
+      "locales": [
+         {
+            "AR": "إيميلورد"
+         }
+      ]
    },
    {
       "name": "Ens",
       "countryCode": "NL",
-      "stateCode": "FL"
+      "stateCode": "FL",
+      "locales": [
+         {
+            "AR": "إنس"
+         }
+      ]
    },
    {
       "name": "Gemeente Almere",
       "countryCode": "NL",
-      "stateCode": "FL"
+      "stateCode": "FL",
+      "locales": [
+         {
+            "AR": "جيمينتي ألمير"
+         }
+      ]
    },
    {
       "name": "Gemeente Dronten",
       "countryCode": "NL",
-      "stateCode": "FL"
+      "stateCode": "FL",
+      "locales": [
+         {
+            "AR": "جيمينتي درونتن"
+         }
+      ]
    },
    {
       "name": "Gemeente Lelystad",
       "countryCode": "NL",
-      "stateCode": "FL"
+      "stateCode": "FL",
+      "locales": [
+         {
+            "AR": "جيمينتي ليليستاد"
+         }
+      ]
    },
    {
       "name": "Gemeente Noordoostpolder",
       "countryCode": "NL",
-      "stateCode": "FL"
+      "stateCode": "FL",
+      "locales": [
+         {
+            "AR": "Gemeente Noordoostpolder"
+         }
+      ]
    },
    {
       "name": "Gemeente Urk",
       "countryCode": "NL",
-      "stateCode": "FL"
+      "stateCode": "FL",
+      "locales": [
+         {
+            "AR": "جيمينتي أورك"
+         }
+      ]
    },
    {
       "name": "Gemeente Zeewolde",
       "countryCode": "NL",
-      "stateCode": "FL"
+      "stateCode": "FL",
+      "locales": [
+         {
+            "AR": "جيمينتي زيولد"
+         }
+      ]
    },
    {
       "name": "Lelystad",
       "countryCode": "NL",
-      "stateCode": "FL"
+      "stateCode": "FL",
+      "locales": [
+         {
+            "AR": "ليليستاد"
+         }
+      ]
    },
    {
       "name": "Urk",
       "countryCode": "NL",
-      "stateCode": "FL"
+      "stateCode": "FL",
+      "locales": [
+         {
+            "AR": "أورك"
+         }
+      ]
    },
    {
       "name": "Zeewolde",
       "countryCode": "NL",
-      "stateCode": "FL"
+      "stateCode": "FL",
+      "locales": [
+         {
+            "AR": "زيولدي"
+         }
+      ]
    }
 ]

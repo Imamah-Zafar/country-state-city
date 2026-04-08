@@ -2,211 +2,421 @@
    {
       "name": "Alba",
       "isoCode": "AB",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "ألبا"
+         }
+      ]
    },
    {
       "name": "Arges",
       "isoCode": "AG",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "آرجيس"
+         }
+      ]
    },
    {
       "name": "Arad County",
       "isoCode": "AR",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة أراد"
+         }
+      ]
    },
    {
       "name": "Bucharest",
       "isoCode": "B",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "بوخارست"
+         }
+      ]
    },
    {
       "name": "Bacău County",
       "isoCode": "BC",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة باكاو"
+         }
+      ]
    },
    {
       "name": "Bihor County",
       "isoCode": "BH",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة بيهور"
+         }
+      ]
    },
    {
       "name": "Bistrița-Năsăud County",
       "isoCode": "BN",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة بيستريتسا ناسود"
+         }
+      ]
    },
    {
       "name": "Braila",
       "isoCode": "BR",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "برايلا"
+         }
+      ]
    },
    {
       "name": "Botoșani County",
       "isoCode": "BT",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة بوتوشاني"
+         }
+      ]
    },
    {
       "name": "Brașov County",
       "isoCode": "BV",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة براشوف"
+         }
+      ]
    },
    {
       "name": "Buzău County",
       "isoCode": "BZ",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة بوزاو"
+         }
+      ]
    },
    {
       "name": "Cluj County",
       "isoCode": "CJ",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة كلوج"
+         }
+      ]
    },
    {
       "name": "Călărași County",
       "isoCode": "CL",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة كالاراتشي"
+         }
+      ]
    },
    {
       "name": "Caraș-Severin County",
       "isoCode": "CS",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة كاراش سيفيرين"
+         }
+      ]
    },
    {
       "name": "Constanța County",
       "isoCode": "CT",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة كونستانتا"
+         }
+      ]
    },
    {
       "name": "Covasna County",
       "isoCode": "CV",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة كوفاسنا"
+         }
+      ]
    },
    {
       "name": "Dâmbovița County",
       "isoCode": "DB",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة دامبوفيتشا"
+         }
+      ]
    },
    {
       "name": "Dolj County",
       "isoCode": "DJ",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة دولج"
+         }
+      ]
    },
    {
       "name": "Gorj County",
       "isoCode": "GJ",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة غورج"
+         }
+      ]
    },
    {
       "name": "Galați County",
       "isoCode": "GL",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة جالاتي"
+         }
+      ]
    },
    {
       "name": "Giurgiu County",
       "isoCode": "GR",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة جورجيو"
+         }
+      ]
    },
    {
       "name": "Hunedoara County",
       "isoCode": "HD",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة هونيدوارا"
+         }
+      ]
    },
    {
       "name": "Harghita County",
       "isoCode": "HR",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة هارغيتا"
+         }
+      ]
    },
    {
       "name": "Ilfov County",
       "isoCode": "IF",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة إلفوف"
+         }
+      ]
    },
    {
       "name": "Ialomița County",
       "isoCode": "IL",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة يالوميتا"
+         }
+      ]
    },
    {
       "name": "Iași County",
       "isoCode": "IS",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة ياش"
+         }
+      ]
    },
    {
       "name": "Mehedinți County",
       "isoCode": "MH",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة مهيديني"
+         }
+      ]
    },
    {
       "name": "Maramureș County",
       "isoCode": "MM",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة ماراموريس"
+         }
+      ]
    },
    {
       "name": "Mureș County",
       "isoCode": "MS",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة موريش"
+         }
+      ]
    },
    {
       "name": "Neamț County",
       "isoCode": "NT",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة نيامتس"
+         }
+      ]
    },
    {
       "name": "Olt County",
       "isoCode": "OT",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة أولت"
+         }
+      ]
    },
    {
       "name": "Prahova County",
       "isoCode": "PH",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة براهوفا"
+         }
+      ]
    },
    {
       "name": "Sibiu County",
       "isoCode": "SB",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة سيبيو"
+         }
+      ]
    },
    {
       "name": "Sălaj County",
       "isoCode": "SJ",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة سالاج"
+         }
+      ]
    },
    {
       "name": "Satu Mare County",
       "isoCode": "SM",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة ساتو ماري"
+         }
+      ]
    },
    {
       "name": "Suceava County",
       "isoCode": "SV",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة سوسيفا"
+         }
+      ]
    },
    {
       "name": "Tulcea County",
       "isoCode": "TL",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة تولسيا"
+         }
+      ]
    },
    {
       "name": "Timiș County",
       "isoCode": "TM",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة تيميش"
+         }
+      ]
    },
    {
       "name": "Teleorman County",
       "isoCode": "TR",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة تيلورمان"
+         }
+      ]
    },
    {
       "name": "Vâlcea County",
       "isoCode": "VL",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة فالسيا"
+         }
+      ]
    },
    {
       "name": "Vrancea County",
       "isoCode": "VN",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة فرانكيا"
+         }
+      ]
    },
    {
       "name": "Vaslui County",
       "isoCode": "VS",
-      "countryCode": "RO"
+      "countryCode": "RO",
+      "locales": [
+         {
+            "AR": "مقاطعة فاسلوي"
+         }
+      ]
    }
 ]

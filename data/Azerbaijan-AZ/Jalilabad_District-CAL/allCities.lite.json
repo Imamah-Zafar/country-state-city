@@ -2,11 +2,21 @@
    {
       "name": "Jalilabad",
       "countryCode": "AZ",
-      "stateCode": "CAL"
+      "stateCode": "CAL",
+      "locales": [
+         {
+            "AR": "جليل آباد"
+         }
+      ]
    },
    {
       "name": "Prishibinskoye",
       "countryCode": "AZ",
-      "stateCode": "CAL"
+      "stateCode": "CAL",
+      "locales": [
+         {
+            "AR": "بريشيبينسكوي"
+         }
+      ]
    }
 ]

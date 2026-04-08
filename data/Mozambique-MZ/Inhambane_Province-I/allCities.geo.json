@@ -4,13 +4,23 @@
       "countryCode": "MZ",
       "stateCode": "I",
       "latitude": "-23.86500000",
-      "longitude": "35.38333000"
+      "longitude": "35.38333000",
+      "locales": [
+         {
+            "AR": "إنهامبان"
+         }
+      ]
    },
    {
       "name": "Maxixe",
       "countryCode": "MZ",
       "stateCode": "I",
       "latitude": "-23.85972000",
-      "longitude": "35.34722000"
+      "longitude": "35.34722000",
+      "locales": [
+         {
+            "AR": "ماكسيكس"
+         }
+      ]
    }
 ]

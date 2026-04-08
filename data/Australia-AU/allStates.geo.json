@@ -4,55 +4,95 @@
       "isoCode": "ACT",
       "countryCode": "AU",
       "latitude": "-35.47346790",
-      "longitude": "149.01236790"
+      "longitude": "149.01236790",
+      "locales": [
+         {
+            "AR": "إقليم العاصمة الأسترالية"
+         }
+      ]
    },
    {
       "name": "New South Wales",
       "isoCode": "NSW",
       "countryCode": "AU",
       "latitude": "-31.25321830",
-      "longitude": "146.92109900"
+      "longitude": "146.92109900",
+      "locales": [
+         {
+            "AR": "نيو ساوث ويلز"
+         }
+      ]
    },
    {
       "name": "Northern Territory",
       "isoCode": "NT",
       "countryCode": "AU",
       "latitude": "-19.49141080",
-      "longitude": "132.55096030"
+      "longitude": "132.55096030",
+      "locales": [
+         {
+            "AR": "الإقليم الشمالي"
+         }
+      ]
    },
    {
       "name": "Queensland",
       "isoCode": "QLD",
       "countryCode": "AU",
       "latitude": "-20.91757380",
-      "longitude": "142.70279560"
+      "longitude": "142.70279560",
+      "locales": [
+         {
+            "AR": "كوينزلاند"
+         }
+      ]
    },
    {
       "name": "South Australia",
       "isoCode": "SA",
       "countryCode": "AU",
       "latitude": "-30.00023150",
-      "longitude": "136.20915470"
+      "longitude": "136.20915470",
+      "locales": [
+         {
+            "AR": "جنوب أستراليا"
+         }
+      ]
    },
    {
       "name": "Tasmania",
       "isoCode": "TAS",
       "countryCode": "AU",
       "latitude": "-41.45451960",
-      "longitude": "145.97066470"
+      "longitude": "145.97066470",
+      "locales": [
+         {
+            "AR": "تسمانيا"
+         }
+      ]
    },
    {
       "name": "Victoria",
       "isoCode": "VIC",
       "countryCode": "AU",
       "latitude": "-36.48564230",
-      "longitude": "140.97794250"
+      "longitude": "140.97794250",
+      "locales": [
+         {
+            "AR": "فيكتوريا"
+         }
+      ]
    },
    {
       "name": "Western Australia",
       "isoCode": "WA",
       "countryCode": "AU",
       "latitude": "-27.67281680",
-      "longitude": "121.62830980"
+      "longitude": "121.62830980",
+      "locales": [
+         {
+            "AR": "أستراليا الغربية"
+         }
+      ]
    }
 ]

@@ -2,126 +2,251 @@
    {
       "name": "Banteay Meanchey",
       "isoCode": "1",
-      "countryCode": "KH"
+      "countryCode": "KH",
+      "locales": [
+         {
+            "AR": "بانتي مينشي"
+         }
+      ]
    },
    {
       "name": "Kratie",
       "isoCode": "10",
-      "countryCode": "KH"
+      "countryCode": "KH",
+      "locales": [
+         {
+            "AR": "كراتي"
+         }
+      ]
    },
    {
       "name": "Mondulkiri",
       "isoCode": "11",
-      "countryCode": "KH"
+      "countryCode": "KH",
+      "locales": [
+         {
+            "AR": "موندولكيري"
+         }
+      ]
    },
    {
       "name": "Phnom Penh",
       "isoCode": "12",
-      "countryCode": "KH"
+      "countryCode": "KH",
+      "locales": [
+         {
+            "AR": "بنوم بنه"
+         }
+      ]
    },
    {
       "name": "Preah Vihear",
       "isoCode": "13",
-      "countryCode": "KH"
+      "countryCode": "KH",
+      "locales": [
+         {
+            "AR": "بريا فيهيار"
+         }
+      ]
    },
    {
       "name": "Prey Veng",
       "isoCode": "14",
-      "countryCode": "KH"
+      "countryCode": "KH",
+      "locales": [
+         {
+            "AR": "فريسة فنغ"
+         }
+      ]
    },
    {
       "name": "Pursat",
       "isoCode": "15",
-      "countryCode": "KH"
+      "countryCode": "KH",
+      "locales": [
+         {
+            "AR": "بورسات"
+         }
+      ]
    },
    {
       "name": "Ratanakiri",
       "isoCode": "16",
-      "countryCode": "KH"
+      "countryCode": "KH",
+      "locales": [
+         {
+            "AR": "راتاناكيري"
+         }
+      ]
    },
    {
       "name": "Siem Reap",
       "isoCode": "17",
-      "countryCode": "KH"
+      "countryCode": "KH",
+      "locales": [
+         {
+            "AR": "سييم ريب"
+         }
+      ]
    },
    {
       "name": "Sihanoukville",
       "isoCode": "18",
-      "countryCode": "KH"
+      "countryCode": "KH",
+      "locales": [
+         {
+            "AR": "سيهانوكفيل"
+         }
+      ]
    },
    {
       "name": "Stung Treng",
       "isoCode": "19",
-      "countryCode": "KH"
+      "countryCode": "KH",
+      "locales": [
+         {
+            "AR": "ستونج ترينج"
+         }
+      ]
    },
    {
       "name": "Battambang",
       "isoCode": "2",
-      "countryCode": "KH"
+      "countryCode": "KH",
+      "locales": [
+         {
+            "AR": "باتامبانغ"
+         }
+      ]
    },
    {
       "name": "Svay Rieng",
       "isoCode": "20",
-      "countryCode": "KH"
+      "countryCode": "KH",
+      "locales": [
+         {
+            "AR": "سفاي رينغ"
+         }
+      ]
    },
    {
       "name": "Takeo",
       "isoCode": "21",
-      "countryCode": "KH"
+      "countryCode": "KH",
+      "locales": [
+         {
+            "AR": "تاكيو"
+         }
+      ]
    },
    {
       "name": "Oddar Meanchey",
       "isoCode": "22",
-      "countryCode": "KH"
+      "countryCode": "KH",
+      "locales": [
+         {
+            "AR": "أودار مينشي"
+         }
+      ]
    },
    {
       "name": "Kep",
       "isoCode": "23",
-      "countryCode": "KH"
+      "countryCode": "KH",
+      "locales": [
+         {
+            "AR": "كيب"
+         }
+      ]
    },
    {
       "name": "Pailin",
       "isoCode": "24",
-      "countryCode": "KH"
+      "countryCode": "KH",
+      "locales": [
+         {
+            "AR": "بايلين"
+         }
+      ]
    },
    {
       "name": "Kampong Cham",
       "isoCode": "3",
-      "countryCode": "KH"
+      "countryCode": "KH",
+      "locales": [
+         {
+            "AR": "كامبونج تشام"
+         }
+      ]
    },
    {
       "name": "Kampong Chhnang",
       "isoCode": "4",
-      "countryCode": "KH"
+      "countryCode": "KH",
+      "locales": [
+         {
+            "AR": "كامبونج شنانج"
+         }
+      ]
    },
    {
       "name": "Kampong Speu",
       "isoCode": "5",
-      "countryCode": "KH"
+      "countryCode": "KH",
+      "locales": [
+         {
+            "AR": "كامبونج سبيو"
+         }
+      ]
    },
    {
       "name": "Kampong Thom",
       "isoCode": "6",
-      "countryCode": "KH"
+      "countryCode": "KH",
+      "locales": [
+         {
+            "AR": "كامبونج توم"
+         }
+      ]
    },
    {
       "name": "Kampot",
       "isoCode": "7",
-      "countryCode": "KH"
+      "countryCode": "KH",
+      "locales": [
+         {
+            "AR": "كامبوت"
+         }
+      ]
    },
    {
       "name": "Kandal",
       "isoCode": "8",
-      "countryCode": "KH"
+      "countryCode": "KH",
+      "locales": [
+         {
+            "AR": "كاندال"
+         }
+      ]
    },
    {
       "name": "Koh Kong",
       "isoCode": "9",
-      "countryCode": "KH"
+      "countryCode": "KH",
+      "locales": [
+         {
+            "AR": "كوه كونج"
+         }
+      ]
    },
    {
       "name": "Tai Po District",
       "isoCode": "NTP",
-      "countryCode": "KH"
+      "countryCode": "KH",
+      "locales": [
+         {
+            "AR": "منطقة تاي بو"
+         }
+      ]
    }
 ]

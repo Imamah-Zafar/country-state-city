@@ -2,16 +2,31 @@
    {
       "name": "Abu Ghraib District",
       "countryCode": "IQ",
-      "stateCode": "BG"
+      "stateCode": "BG",
+      "locales": [
+         {
+            "AR": "منطقة أبو غريب"
+         }
+      ]
    },
    {
       "name": "Abū Ghurayb",
       "countryCode": "IQ",
-      "stateCode": "BG"
+      "stateCode": "BG",
+      "locales": [
+         {
+            "AR": "أبو غريب"
+         }
+      ]
    },
    {
       "name": "Baghdad",
       "countryCode": "IQ",
-      "stateCode": "BG"
+      "stateCode": "BG",
+      "locales": [
+         {
+            "AR": "بغداد"
+         }
+      ]
    }
 ]

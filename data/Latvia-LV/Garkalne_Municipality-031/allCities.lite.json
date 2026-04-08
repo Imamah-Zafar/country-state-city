@@ -2,6 +2,11 @@
    {
       "name": "Garkalne",
       "countryCode": "LV",
-      "stateCode": "031"
+      "stateCode": "031",
+      "locales": [
+         {
+            "AR": "جاركالين"
+         }
+      ]
    }
 ]

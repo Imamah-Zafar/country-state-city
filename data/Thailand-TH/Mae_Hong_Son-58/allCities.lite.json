@@ -2,41 +2,81 @@
    {
       "name": "Amphoe Khun Yuam",
       "countryCode": "TH",
-      "stateCode": "58"
+      "stateCode": "58",
+      "locales": [
+         {
+            "AR": "أمفوي خون يوام"
+         }
+      ]
    },
    {
       "name": "Amphoe Mae La Noi",
       "countryCode": "TH",
-      "stateCode": "58"
+      "stateCode": "58",
+      "locales": [
+         {
+            "AR": "أمفو ماي لا نوي"
+         }
+      ]
    },
    {
       "name": "Amphoe Mae Sariang",
       "countryCode": "TH",
-      "stateCode": "58"
+      "stateCode": "58",
+      "locales": [
+         {
+            "AR": "أمفوي ماي ساريانج"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Mae Hong Son",
       "countryCode": "TH",
-      "stateCode": "58"
+      "stateCode": "58",
+      "locales": [
+         {
+            "AR": "أمفوي موينج ماي هونج سون"
+         }
+      ]
    },
    {
       "name": "Amphoe Pai",
       "countryCode": "TH",
-      "stateCode": "58"
+      "stateCode": "58",
+      "locales": [
+         {
+            "AR": "أمفوي باي"
+         }
+      ]
    },
    {
       "name": "Amphoe Pang Mapha",
       "countryCode": "TH",
-      "stateCode": "58"
+      "stateCode": "58",
+      "locales": [
+         {
+            "AR": "أمفوي بانج مافا"
+         }
+      ]
    },
    {
       "name": "Amphoe Sop Moei",
       "countryCode": "TH",
-      "stateCode": "58"
+      "stateCode": "58",
+      "locales": [
+         {
+            "AR": "أمفو سوب موي"
+         }
+      ]
    },
    {
       "name": "Mae Hong Son",
       "countryCode": "TH",
-      "stateCode": "58"
+      "stateCode": "58",
+      "locales": [
+         {
+            "AR": "ماي هونغ سون"
+         }
+      ]
    }
 ]

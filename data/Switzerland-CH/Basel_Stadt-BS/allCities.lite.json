@@ -2,16 +2,31 @@
    {
       "name": "Basel",
       "countryCode": "CH",
-      "stateCode": "BS"
+      "stateCode": "BS",
+      "locales": [
+         {
+            "AR": "بازل"
+         }
+      ]
    },
    {
       "name": "Bettingen",
       "countryCode": "CH",
-      "stateCode": "BS"
+      "stateCode": "BS",
+      "locales": [
+         {
+            "AR": "بيتينغن"
+         }
+      ]
    },
    {
       "name": "Riehen",
       "countryCode": "CH",
-      "stateCode": "BS"
+      "stateCode": "BS",
+      "locales": [
+         {
+            "AR": "ريهين"
+         }
+      ]
    }
 ]

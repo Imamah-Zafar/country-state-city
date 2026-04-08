@@ -2,6 +2,11 @@
    {
       "name": "Bolands",
       "countryCode": "AG",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "بولاندز"
+         }
+      ]
    }
 ]

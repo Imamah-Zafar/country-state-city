@@ -2,41 +2,81 @@
    {
       "name": "Aïn Oussera",
       "countryCode": "DZ",
-      "stateCode": "17"
+      "stateCode": "17",
+      "locales": [
+         {
+            "AR": "عين وعسرة"
+         }
+      ]
    },
    {
       "name": "Birine",
       "countryCode": "DZ",
-      "stateCode": "17"
+      "stateCode": "17",
+      "locales": [
+         {
+            "AR": "بيرين"
+         }
+      ]
    },
    {
       "name": "Charef",
       "countryCode": "DZ",
-      "stateCode": "17"
+      "stateCode": "17",
+      "locales": [
+         {
+            "AR": "شارف"
+         }
+      ]
    },
    {
       "name": "Dar Chioukh",
       "countryCode": "DZ",
-      "stateCode": "17"
+      "stateCode": "17",
+      "locales": [
+         {
+            "AR": "دار الشيوخ"
+         }
+      ]
    },
    {
       "name": "Djelfa",
       "countryCode": "DZ",
-      "stateCode": "17"
+      "stateCode": "17",
+      "locales": [
+         {
+            "AR": "الجلفة"
+         }
+      ]
    },
    {
       "name": "El Idrissia",
       "countryCode": "DZ",
-      "stateCode": "17"
+      "stateCode": "17",
+      "locales": [
+         {
+            "AR": "الإدريسية"
+         }
+      ]
    },
    {
       "name": "Messaad",
       "countryCode": "DZ",
-      "stateCode": "17"
+      "stateCode": "17",
+      "locales": [
+         {
+            "AR": "مسعد"
+         }
+      ]
    },
    {
       "name": "’Aïn el Bell",
       "countryCode": "DZ",
-      "stateCode": "17"
+      "stateCode": "17",
+      "locales": [
+         {
+            "AR": "عين الجرس"
+         }
+      ]
    }
 ]

@@ -2,51 +2,101 @@
    {
       "name": "Cimin",
       "countryCode": "TR",
-      "stateCode": "24"
+      "stateCode": "24",
+      "locales": [
+         {
+            "AR": "سيمين"
+         }
+      ]
    },
    {
       "name": "Erzincan",
       "countryCode": "TR",
-      "stateCode": "24"
+      "stateCode": "24",
+      "locales": [
+         {
+            "AR": "ارزينجان"
+         }
+      ]
    },
    {
       "name": "Kemah",
       "countryCode": "TR",
-      "stateCode": "24"
+      "stateCode": "24",
+      "locales": [
+         {
+            "AR": "كيما"
+         }
+      ]
    },
    {
       "name": "Kemaliye",
       "countryCode": "TR",
-      "stateCode": "24"
+      "stateCode": "24",
+      "locales": [
+         {
+            "AR": "الكمالية"
+         }
+      ]
    },
    {
       "name": "Otlukbeli",
       "countryCode": "TR",
-      "stateCode": "24"
+      "stateCode": "24",
+      "locales": [
+         {
+            "AR": "أوتلوكبيلي"
+         }
+      ]
    },
    {
       "name": "Refahiye",
       "countryCode": "TR",
-      "stateCode": "24"
+      "stateCode": "24",
+      "locales": [
+         {
+            "AR": "رفاهية"
+         }
+      ]
    },
    {
       "name": "Tercan",
       "countryCode": "TR",
-      "stateCode": "24"
+      "stateCode": "24",
+      "locales": [
+         {
+            "AR": "تيركان"
+         }
+      ]
    },
    {
       "name": "Çayırlı İlçesi",
       "countryCode": "TR",
-      "stateCode": "24"
+      "stateCode": "24",
+      "locales": [
+         {
+            "AR": "تشايرلي إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Üzümlü İlçesi",
       "countryCode": "TR",
-      "stateCode": "24"
+      "stateCode": "24",
+      "locales": [
+         {
+            "AR": "أوزوملو إلتشيسي"
+         }
+      ]
    },
    {
       "name": "İliç İlçesi",
       "countryCode": "TR",
-      "stateCode": "24"
+      "stateCode": "24",
+      "locales": [
+         {
+            "AR": "إليش إلتشيسي"
+         }
+      ]
    }
 ]

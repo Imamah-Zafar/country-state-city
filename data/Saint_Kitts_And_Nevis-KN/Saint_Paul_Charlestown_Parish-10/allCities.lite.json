@@ -2,6 +2,11 @@
    {
       "name": "Charlestown",
       "countryCode": "KN",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "تشارلزتاون"
+         }
+      ]
    }
 ]

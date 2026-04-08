@@ -2,41 +2,81 @@
    {
       "name": "Bulls",
       "countryCode": "NZ",
-      "stateCode": "MWT"
+      "stateCode": "MWT",
+      "locales": [
+         {
+            "AR": "الثيران"
+         }
+      ]
    },
    {
       "name": "Foxton",
       "countryCode": "NZ",
-      "stateCode": "MWT"
+      "stateCode": "MWT",
+      "locales": [
+         {
+            "AR": "فوكستون"
+         }
+      ]
    },
    {
       "name": "Horowhenua District",
       "countryCode": "NZ",
-      "stateCode": "MWT"
+      "stateCode": "MWT",
+      "locales": [
+         {
+            "AR": "منطقة هوروهينوا"
+         }
+      ]
    },
    {
       "name": "Levin",
       "countryCode": "NZ",
-      "stateCode": "MWT"
+      "stateCode": "MWT",
+      "locales": [
+         {
+            "AR": "ليفين"
+         }
+      ]
    },
    {
       "name": "Manawatu District",
       "countryCode": "NZ",
-      "stateCode": "MWT"
+      "stateCode": "MWT",
+      "locales": [
+         {
+            "AR": "منطقة ماناواتو"
+         }
+      ]
    },
    {
       "name": "Palmerston North",
       "countryCode": "NZ",
-      "stateCode": "MWT"
+      "stateCode": "MWT",
+      "locales": [
+         {
+            "AR": "بالمرستون نورث"
+         }
+      ]
    },
    {
       "name": "Waiouru",
       "countryCode": "NZ",
-      "stateCode": "MWT"
+      "stateCode": "MWT",
+      "locales": [
+         {
+            "AR": "وايورو"
+         }
+      ]
    },
    {
       "name": "Wanganui",
       "countryCode": "NZ",
-      "stateCode": "MWT"
+      "stateCode": "MWT",
+      "locales": [
+         {
+            "AR": "وانجانوي"
+         }
+      ]
    }
 ]

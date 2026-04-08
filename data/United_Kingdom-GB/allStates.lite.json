@@ -2,1236 +2,2471 @@
    {
       "name": "Armagh, Banbridge and Craigavon",
       "isoCode": "ABC",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "أرماغ وبانبريدج وكرايجافون"
+         }
+      ]
    },
    {
       "name": "Aberdeenshire",
       "isoCode": "ABD",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "أبردينشاير"
+         }
+      ]
    },
    {
       "name": "Aberdeen",
       "isoCode": "ABE",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "أبردين"
+         }
+      ]
    },
    {
       "name": "Argyll and Bute",
       "isoCode": "AGB",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "أرجيل وبوت"
+         }
+      ]
    },
    {
       "name": "Ards and North Down",
       "isoCode": "AND",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "أرد والشمال داون"
+         }
+      ]
    },
    {
       "name": "Antrim and Newtownabbey",
       "isoCode": "ANN",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "أنتريم ونيوتاونابي"
+         }
+      ]
    },
    {
       "name": "Angus",
       "isoCode": "ANS",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "أنجوس"
+         }
+      ]
    },
    {
       "name": "Antrim",
       "isoCode": "ANT",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "أنتريم"
+         }
+      ]
    },
    {
       "name": "Ards",
       "isoCode": "ARD",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "أرد"
+         }
+      ]
    },
    {
       "name": "Armagh City and District Council",
       "isoCode": "ARM",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مدينة أرماغ ومجلس المنطقة"
+         }
+      ]
    },
    {
       "name": "Bath and North East Somerset",
       "isoCode": "BAS",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "باث وشمال شرق سومرست"
+         }
+      ]
    },
    {
       "name": "Blackburn with Darwen",
       "isoCode": "BBD",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "بلاكبيرن مع داروين"
+         }
+      ]
    },
    {
       "name": "Bedford",
       "isoCode": "BDF",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "بيدفورد"
+         }
+      ]
    },
    {
       "name": "London Borough of Barking and Dagenham",
       "isoCode": "BDG",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "(لندن بورو أوف باركينج وداجنهام)."
+         }
+      ]
    },
    {
       "name": "London Borough of Brent",
       "isoCode": "BEN",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "لندن منطقة برنت"
+         }
+      ]
    },
    {
       "name": "London Borough of Bexley",
       "isoCode": "BEX",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "لندن حي بيكسلي"
+         }
+      ]
    },
    {
       "name": "Belfast district",
       "isoCode": "BFS",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "منطقة بلفاست"
+         }
+      ]
    },
    {
       "name": "Bridgend County Borough",
       "isoCode": "BGE",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مقاطعة بريدجيند بورو"
+         }
+      ]
    },
    {
       "name": "Blaenau Gwent County Borough",
       "isoCode": "BGW",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مقاطعة بلايناو جوينت بورو"
+         }
+      ]
    },
    {
       "name": "Birmingham",
       "isoCode": "BIR",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "برمنغهام"
+         }
+      ]
    },
    {
       "name": "Buckinghamshire",
       "isoCode": "BKM",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "باكينجهامشير"
+         }
+      ]
    },
    {
       "name": "Ballymena Borough",
       "isoCode": "BLA",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "منطقة باليمينا"
+         }
+      ]
    },
    {
       "name": "Ballymoney",
       "isoCode": "BLY",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "باليموني"
+         }
+      ]
    },
    {
       "name": "Bournemouth",
       "isoCode": "BMH",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "بورنموث"
+         }
+      ]
    },
    {
       "name": "Banbridge",
       "isoCode": "BNB",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "بانبريدج"
+         }
+      ]
    },
    {
       "name": "London Borough of Barnet",
       "isoCode": "BNE",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "لندن بورو أوف بارنت"
+         }
+      ]
    },
    {
       "name": "Brighton and Hove",
       "isoCode": "BNH",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "برايتون وهوف"
+         }
+      ]
    },
    {
       "name": "Barnsley",
       "isoCode": "BNS",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "بارنسلي"
+         }
+      ]
    },
    {
       "name": "Bolton",
       "isoCode": "BOL",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "بولتون"
+         }
+      ]
    },
    {
       "name": "Blackpool",
       "isoCode": "BPL",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "بلاكبول"
+         }
+      ]
    },
    {
       "name": "Bracknell Forest",
       "isoCode": "BRC",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "غابة براكنيل"
+         }
+      ]
    },
    {
       "name": "Bradford",
       "isoCode": "BRD",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "برادفورد"
+         }
+      ]
    },
    {
       "name": "London Borough of Bromley",
       "isoCode": "BRY",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "لندن بورو أوف بروملي"
+         }
+      ]
    },
    {
       "name": "City of Bristol",
       "isoCode": "BST",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مدينة بريستول"
+         }
+      ]
    },
    {
       "name": "Bury",
       "isoCode": "BUR",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "دفن"
+         }
+      ]
    },
    {
       "name": "Cambridgeshire",
       "isoCode": "CAM",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "كامبريدجشير"
+         }
+      ]
    },
    {
       "name": "Caerphilly County Borough",
       "isoCode": "CAY",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مقاطعة كيرفيلي بورو"
+         }
+      ]
    },
    {
       "name": "Central Bedfordshire",
       "isoCode": "CBF",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "وسط بيدفوردشير"
+         }
+      ]
    },
    {
       "name": "Causeway Coast and Glens",
       "isoCode": "CCG",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "ساحل كوزواي وجلينز"
+         }
+      ]
    },
    {
       "name": "Ceredigion",
       "isoCode": "CGN",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "شهادة"
+         }
+      ]
    },
    {
       "name": "Craigavon Borough Council",
       "isoCode": "CGV",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مجلس مدينة كريجافون"
+         }
+      ]
    },
    {
       "name": "Cheshire East",
       "isoCode": "CHE",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "شيشاير الشرق"
+         }
+      ]
    },
    {
       "name": "Cheshire West and Chester",
       "isoCode": "CHW",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "شيشاير ويست وتشيستر"
+         }
+      ]
    },
    {
       "name": "Carrickfergus Borough Council",
       "isoCode": "CKF",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مجلس منطقة كاريكفِرجَس"
+         }
+      ]
    },
    {
       "name": "Cookstown District Council",
       "isoCode": "CKT",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مجلس مقاطعة كوكستاون"
+         }
+      ]
    },
    {
       "name": "Calderdale",
       "isoCode": "CLD",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "كالديرديل"
+         }
+      ]
    },
    {
       "name": "Clackmannanshire",
       "isoCode": "CLK",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "كلاكمانانشاير"
+         }
+      ]
    },
    {
       "name": "Coleraine Borough Council",
       "isoCode": "CLR",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مجلس مدينة كوليرين"
+         }
+      ]
    },
    {
       "name": "Cumbria",
       "isoCode": "CMA",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "كمبريا"
+         }
+      ]
    },
    {
       "name": "London Borough of Camden",
       "isoCode": "CMD",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "لندن حي كامدن"
+         }
+      ]
    },
    {
       "name": "Carmarthenshire",
       "isoCode": "CMN",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "كارمارثينشاير"
+         }
+      ]
    },
    {
       "name": "Cornwall",
       "isoCode": "CON",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "كورنوال"
+         }
+      ]
    },
    {
       "name": "Coventry",
       "isoCode": "COV",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "كوفنتري"
+         }
+      ]
    },
    {
       "name": "City and County of Cardiff",
       "isoCode": "CRF",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مدينة ومقاطعة كارديف"
+         }
+      ]
    },
    {
       "name": "London Borough of Croydon",
       "isoCode": "CRY",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "لندن بورو أوف كرويدون"
+         }
+      ]
    },
    {
       "name": "Castlereagh",
       "isoCode": "CSR",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "كاسلريه"
+         }
+      ]
    },
    {
       "name": "Conwy County Borough",
       "isoCode": "CWY",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مقاطعة كونوي بورو"
+         }
+      ]
    },
    {
       "name": "Darlington",
       "isoCode": "DAL",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "دارلينجتون"
+         }
+      ]
    },
    {
       "name": "Derbyshire",
       "isoCode": "DBY",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "ديربيشاير"
+         }
+      ]
    },
    {
       "name": "Denbighshire",
       "isoCode": "DEN",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "دينبيشاير"
+         }
+      ]
    },
    {
       "name": "City of Derby",
       "isoCode": "DER",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مدينة ديربي"
+         }
+      ]
    },
    {
       "name": "Devon",
       "isoCode": "DEV",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "ديفون"
+         }
+      ]
    },
    {
       "name": "Dungannon and South Tyrone Borough Council",
       "isoCode": "DGN",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مجلس دونجانون وساوث تيرون بورو"
+         }
+      ]
    },
    {
       "name": "Dumfries and Galloway",
       "isoCode": "DGY",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "دومفريز وجالواي"
+         }
+      ]
    },
    {
       "name": "Doncaster",
       "isoCode": "DNC",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "دونكاستر"
+         }
+      ]
    },
    {
       "name": "Dundee",
       "isoCode": "DND",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "دندي"
+         }
+      ]
    },
    {
       "name": "Dorset",
       "isoCode": "DOR",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "دورست"
+         }
+      ]
    },
    {
       "name": "Down District Council",
       "isoCode": "DOW",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مجلس منطقة داون"
+         }
+      ]
    },
    {
       "name": "Derry City and Strabane",
       "isoCode": "DRS",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "ديري سيتي وسترابان"
+         }
+      ]
    },
    {
       "name": "Derry City Council",
       "isoCode": "DRY",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مجلس مدينة ديري"
+         }
+      ]
    },
    {
       "name": "Dudley",
       "isoCode": "DUD",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "دودلي"
+         }
+      ]
    },
    {
       "name": "County Durham",
       "isoCode": "DUR",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مقاطعة دورهام"
+         }
+      ]
    },
    {
       "name": "London Borough of Ealing",
       "isoCode": "EAL",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "لندن منطقة إيلينغ"
+         }
+      ]
    },
    {
       "name": "East Ayrshire",
       "isoCode": "EAY",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "شرق ايرشاير"
+         }
+      ]
    },
    {
       "name": "Edinburgh",
       "isoCode": "EDH",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "ادنبره"
+         }
+      ]
    },
    {
       "name": "East Dunbartonshire",
       "isoCode": "EDU",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "شرق دونبارتونشاير"
+         }
+      ]
    },
    {
       "name": "East Lothian",
       "isoCode": "ELN",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "شرق لوثيان"
+         }
+      ]
    },
    {
       "name": "Outer Hebrides",
       "isoCode": "ELS",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "هبريدس الخارجية"
+         }
+      ]
    },
    {
       "name": "London Borough of Enfield",
       "isoCode": "ENF",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "لندن بورو أوف إنفيلد"
+         }
+      ]
    },
    {
       "name": "England",
       "isoCode": "ENG",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "انجلترا"
+         }
+      ]
    },
    {
       "name": "East Renfrewshire",
       "isoCode": "ERW",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "شرق رينفروشاير"
+         }
+      ]
    },
    {
       "name": "East Riding of Yorkshire",
       "isoCode": "ERY",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "(الدائرة الشرقية في يوركشاير)."
+         }
+      ]
    },
    {
       "name": "Essex",
       "isoCode": "ESS",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "إسيكس"
+         }
+      ]
    },
    {
       "name": "East Sussex",
       "isoCode": "ESX",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "شرق ساسكس"
+         }
+      ]
    },
    {
       "name": "Falkirk",
       "isoCode": "FAL",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "فالكيرك"
+         }
+      ]
    },
    {
       "name": "Fermanagh District Council",
       "isoCode": "FER",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مجلس مقاطعة فيرماناغ"
+         }
+      ]
    },
    {
       "name": "Fife",
       "isoCode": "FIF",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "فايف"
+         }
+      ]
    },
    {
       "name": "Flintshire",
       "isoCode": "FLN",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "فلينتشاير"
+         }
+      ]
    },
    {
       "name": "Fermanagh and Omagh",
       "isoCode": "FMO",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "فيرماناغ وأوماغ"
+         }
+      ]
    },
    {
       "name": "Gateshead",
       "isoCode": "GAT",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "جيتسهيد"
+         }
+      ]
    },
    {
       "name": "Glasgow",
       "isoCode": "GLG",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "جلاسكو"
+         }
+      ]
    },
    {
       "name": "Gloucestershire",
       "isoCode": "GLS",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "جلوسيسترشاير"
+         }
+      ]
    },
    {
       "name": "Royal Borough of Greenwich",
       "isoCode": "GRE",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "رويال بورو أوف غرينتش"
+         }
+      ]
    },
    {
       "name": "Gwynedd",
       "isoCode": "GWN",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "جوينيد"
+         }
+      ]
    },
    {
       "name": "Halton",
       "isoCode": "HAL",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "هالتون"
+         }
+      ]
    },
    {
       "name": "Hampshire",
       "isoCode": "HAM",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "هامبشاير"
+         }
+      ]
    },
    {
       "name": "London Borough of Havering",
       "isoCode": "HAV",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "لندن بحي هافرينج"
+         }
+      ]
    },
    {
       "name": "London Borough of Hackney",
       "isoCode": "HCK",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "لندن بحي هاكني"
+         }
+      ]
    },
    {
       "name": "Herefordshire",
       "isoCode": "HEF",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "هيريفوردشاير"
+         }
+      ]
    },
    {
       "name": "London Borough of Hillingdon",
       "isoCode": "HIL",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "لندن بورو أوف هيلينجدون"
+         }
+      ]
    },
    {
       "name": "Highland",
       "isoCode": "HLD",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "المرتفعات"
+         }
+      ]
    },
    {
       "name": "London Borough of Hammersmith and Fulham",
       "isoCode": "HMF",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "لندن بورو هامرسميث وفولهام"
+         }
+      ]
    },
    {
       "name": "London Borough of Hounslow",
       "isoCode": "HNS",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "لندن بورو هونسلو"
+         }
+      ]
    },
    {
       "name": "Hartlepool",
       "isoCode": "HPL",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "هارتلبول"
+         }
+      ]
    },
    {
       "name": "Hertfordshire",
       "isoCode": "HRT",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "هيرتفوردشاير"
+         }
+      ]
    },
    {
       "name": "London Borough of Harrow",
       "isoCode": "HRW",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "لندن بورو أوف هارو"
+         }
+      ]
    },
    {
       "name": "London Borough of Haringey",
       "isoCode": "HRY",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "لندن بورو أوف هارينجي"
+         }
+      ]
    },
    {
       "name": "Isles of Scilly",
       "isoCode": "IOS",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "جزر سيلي"
+         }
+      ]
    },
    {
       "name": "Isle of Wight",
       "isoCode": "IOW",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "جزيرة وايت"
+         }
+      ]
    },
    {
       "name": "London Borough of Islington",
       "isoCode": "ISL",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "لندن بورو أوف إسلينغتون"
+         }
+      ]
    },
    {
       "name": "Inverclyde",
       "isoCode": "IVC",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "إنفيركلايد"
+         }
+      ]
    },
    {
       "name": "Royal Borough of Kensington and Chelsea",
       "isoCode": "KEC",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "رويال بورو كنسينغتون وتشيلسي"
+         }
+      ]
    },
    {
       "name": "Kent",
       "isoCode": "KEN",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "كينت"
+         }
+      ]
    },
    {
       "name": "City of Kingston upon Hull",
       "isoCode": "KHL",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مدينة كينغستون أبون هال"
+         }
+      ]
    },
    {
       "name": "Kirklees",
       "isoCode": "KIR",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "كيركليس"
+         }
+      ]
    },
    {
       "name": "Royal Borough of Kingston upon Thames",
       "isoCode": "KTT",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "رويال بورو كينجستون أبون تيمز"
+         }
+      ]
    },
    {
       "name": "Knowsley",
       "isoCode": "KWL",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "نوسلي"
+         }
+      ]
    },
    {
       "name": "Lancashire",
       "isoCode": "LAN",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "لانكشاير"
+         }
+      ]
    },
    {
       "name": "Lisburn and Castlereagh",
       "isoCode": "LBC",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "ليسبورن وكاسلريه"
+         }
+      ]
    },
    {
       "name": "London Borough of Lambeth",
       "isoCode": "LBH",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "لندن بحي لامبيث"
+         }
+      ]
    },
    {
       "name": "City of Leicester",
       "isoCode": "LCE",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مدينة ليستر"
+         }
+      ]
    },
    {
       "name": "Leeds",
       "isoCode": "LDS",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "ليدز"
+         }
+      ]
    },
    {
       "name": "Leicestershire",
       "isoCode": "LEC",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "ليسترشاير"
+         }
+      ]
    },
    {
       "name": "London Borough of Lewisham",
       "isoCode": "LEW",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "لندن بورو أوف لويشام"
+         }
+      ]
    },
    {
       "name": "Lincolnshire",
       "isoCode": "LIN",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "لينكولنشاير"
+         }
+      ]
    },
    {
       "name": "Liverpool",
       "isoCode": "LIV",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "ليفربول"
+         }
+      ]
    },
    {
       "name": "Limavady Borough Council",
       "isoCode": "LMV",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مجلس مدينة ليمافادي"
+         }
+      ]
    },
    {
       "name": "City of London",
       "isoCode": "LND",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مدينة لندن"
+         }
+      ]
    },
    {
       "name": "Larne Borough Council",
       "isoCode": "LRN",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مجلس لارن بورو"
+         }
+      ]
    },
    {
       "name": "Lisburn City Council",
       "isoCode": "LSB",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مجلس مدينة ليسبورن"
+         }
+      ]
    },
    {
       "name": "Manchester",
       "isoCode": "MAN",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مانشستر"
+         }
+      ]
    },
    {
       "name": "Middlesbrough",
       "isoCode": "MDB",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "ميدلسبره"
+         }
+      ]
    },
    {
       "name": "Medway",
       "isoCode": "MDW",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "ميدواي"
+         }
+      ]
    },
    {
       "name": "Mid and East Antrim",
       "isoCode": "MEA",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "منتصف وشرق أنتريم"
+         }
+      ]
    },
    {
       "name": "Magherafelt District Council",
       "isoCode": "MFT",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مجلس مقاطعة ماغيرافيلت"
+         }
+      ]
    },
    {
       "name": "Milton Keynes",
       "isoCode": "MIK",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "ميلتون كينز"
+         }
+      ]
    },
    {
       "name": "Midlothian",
       "isoCode": "MLN",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "ميدلوثيان"
+         }
+      ]
    },
    {
       "name": "Monmouthshire",
       "isoCode": "MON",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مونماوثشاير"
+         }
+      ]
    },
    {
       "name": "London Borough of Merton",
       "isoCode": "MRT",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "لندن بورو أوف ميرتون"
+         }
+      ]
    },
    {
       "name": "Moray",
       "isoCode": "MRY",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "موراي"
+         }
+      ]
    },
    {
       "name": "Merthyr Tydfil County Borough",
       "isoCode": "MTY",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مقاطعة ميرثير تيدفيل"
+         }
+      ]
    },
    {
       "name": "Mid Ulster",
       "isoCode": "MUL",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "منتصف أولستر"
+         }
+      ]
    },
    {
       "name": "Moyle District Council",
       "isoCode": "MYL",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مجلس مقاطعة مويل"
+         }
+      ]
    },
    {
       "name": "North Ayrshire",
       "isoCode": "NAY",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "شمال ايرشاير"
+         }
+      ]
    },
    {
       "name": "Northumberland",
       "isoCode": "NBL",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "نورثمبرلاند"
+         }
+      ]
    },
    {
       "name": "North Down Borough Council",
       "isoCode": "NDN",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مجلس شمال داون بورو"
+         }
+      ]
    },
    {
       "name": "North East Lincolnshire",
       "isoCode": "NEL",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "شمال شرق لينكولنشاير"
+         }
+      ]
    },
    {
       "name": "Newcastle upon Tyne",
       "isoCode": "NET",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "نيوكاسل أبون تاين"
+         }
+      ]
    },
    {
       "name": "Norfolk",
       "isoCode": "NFK",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "نورفولك"
+         }
+      ]
    },
    {
       "name": "City of Nottingham",
       "isoCode": "NGM",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مدينة نوتنغهام"
+         }
+      ]
    },
    {
       "name": "Northern Ireland",
       "isoCode": "NIR",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "أيرلندا الشمالية"
+         }
+      ]
    },
    {
       "name": "North Lanarkshire",
       "isoCode": "NLK",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "شمال لاناركشاير"
+         }
+      ]
    },
    {
       "name": "North Lincolnshire",
       "isoCode": "NLN",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "شمال لينكولنشاير"
+         }
+      ]
    },
    {
       "name": "Newry, Mourne and Down",
       "isoCode": "NMD",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "نيوري ومورن وداون"
+         }
+      ]
    },
    {
       "name": "North Somerset",
       "isoCode": "NSM",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "شمال سومرست"
+         }
+      ]
    },
    {
       "name": "Newtownabbey Borough Council",
       "isoCode": "NTA",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مجلس مدينة نيوتاونبي"
+         }
+      ]
    },
    {
       "name": "Northamptonshire",
       "isoCode": "NTH",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "نورثهامبتونشاير"
+         }
+      ]
    },
    {
       "name": "Neath Port Talbot County Borough",
       "isoCode": "NTL",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "(مقاطعة نيث بورت تالبوت)."
+         }
+      ]
    },
    {
       "name": "Nottinghamshire",
       "isoCode": "NTT",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "نوتنغهامشاير"
+         }
+      ]
    },
    {
       "name": "North Tyneside",
       "isoCode": "NTY",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "شمال تينيسايد"
+         }
+      ]
    },
    {
       "name": "London Borough of Newham",
       "isoCode": "NWM",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "لندن بحي نيوهام"
+         }
+      ]
    },
    {
       "name": "Newport",
       "isoCode": "NWP",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "نيوبورت"
+         }
+      ]
    },
    {
       "name": "North Yorkshire",
       "isoCode": "NYK",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "شمال يوركشاير"
+         }
+      ]
    },
    {
       "name": "Newry and Mourne District Council",
       "isoCode": "NYM",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مجلس مقاطعة نيوري ومورن"
+         }
+      ]
    },
    {
       "name": "Oldham",
       "isoCode": "OLD",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "أولدهام"
+         }
+      ]
    },
    {
       "name": "Omagh District Council",
       "isoCode": "OMH",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مجلس منطقة أوماغ"
+         }
+      ]
    },
    {
       "name": "Orkney Islands",
       "isoCode": "ORK",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "جزر أوركني"
+         }
+      ]
    },
    {
       "name": "Oxfordshire",
       "isoCode": "OXF",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "أوكسفوردشاير"
+         }
+      ]
    },
    {
       "name": "Pembrokeshire",
       "isoCode": "PEM",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "بيمبروكشاير"
+         }
+      ]
    },
    {
       "name": "Perth and Kinross",
       "isoCode": "PKN",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "بيرث وكينروس"
+         }
+      ]
    },
    {
       "name": "City of Plymouth",
       "isoCode": "PLY",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مدينة بليموث"
+         }
+      ]
    },
    {
       "name": "Poole",
       "isoCode": "POL",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "بول"
+         }
+      ]
    },
    {
       "name": "City of Portsmouth",
       "isoCode": "POR",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مدينة بورتسموث"
+         }
+      ]
    },
    {
       "name": "Powys",
       "isoCode": "POW",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "بوويز"
+         }
+      ]
    },
    {
       "name": "City of Peterborough",
       "isoCode": "PTE",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مدينة بيتربورو"
+         }
+      ]
    },
    {
       "name": "Redcar and Cleveland",
       "isoCode": "RCC",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "ريدكار وكليفلاند"
+         }
+      ]
    },
    {
       "name": "Rochdale",
       "isoCode": "RCH",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "روتشديل"
+         }
+      ]
    },
    {
       "name": "Rhondda Cynon Taf",
       "isoCode": "RCT",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "روندا سينون تاف"
+         }
+      ]
    },
    {
       "name": "London Borough of Redbridge",
       "isoCode": "RDB",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "لندن بورو أوف ريدبريدج"
+         }
+      ]
    },
    {
       "name": "Reading",
       "isoCode": "RDG",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "قراءة"
+         }
+      ]
    },
    {
       "name": "Renfrewshire",
       "isoCode": "RFW",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "رينفروشاير"
+         }
+      ]
    },
    {
       "name": "London Borough of Richmond upon Thames",
       "isoCode": "RIC",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "لندن بورو أوف ريتشموند أبون تيمز"
+         }
+      ]
    },
    {
       "name": "Rotherham",
       "isoCode": "ROT",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "روثرهام"
+         }
+      ]
    },
    {
       "name": "Rutland",
       "isoCode": "RUT",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "روتلاند"
+         }
+      ]
    },
    {
       "name": "Sandwell",
       "isoCode": "SAW",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "ساندويل"
+         }
+      ]
    },
    {
       "name": "South Ayrshire",
       "isoCode": "SAY",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "جنوب ايرشاير"
+         }
+      ]
    },
    {
       "name": "Scottish Borders",
       "isoCode": "SCB",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "الحدود الاسكتلندية"
+         }
+      ]
    },
    {
       "name": "Scotland",
       "isoCode": "SCT",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "اسكتلندا"
+         }
+      ]
    },
    {
       "name": "Suffolk",
       "isoCode": "SFK",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "سوفولك"
+         }
+      ]
    },
    {
       "name": "Sefton",
       "isoCode": "SFT",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "سيفتون"
+         }
+      ]
    },
    {
       "name": "South Gloucestershire",
       "isoCode": "SGC",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "جنوب جلوسيسترشاير"
+         }
+      ]
    },
    {
       "name": "Ascension Island",
       "isoCode": "SH-AC",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "جزيرة الصعود"
+         }
+      ]
    },
    {
       "name": "Saint Helena",
       "isoCode": "SH-HL",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "سانت هيلانة"
+         }
+      ]
    },
    {
       "name": "Sheffield",
       "isoCode": "SHF",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "شيفيلد"
+         }
+      ]
    },
    {
       "name": "St Helens",
       "isoCode": "SHN",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "سانت هيلينز"
+         }
+      ]
    },
    {
       "name": "Shropshire",
       "isoCode": "SHR",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "شروبشاير"
+         }
+      ]
    },
    {
       "name": "Stockport",
       "isoCode": "SKP",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "ستوكبورت"
+         }
+      ]
    },
    {
       "name": "Salford",
       "isoCode": "SLF",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "سالفورد"
+         }
+      ]
    },
    {
       "name": "Slough",
       "isoCode": "SLG",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مستنقع"
+         }
+      ]
    },
    {
       "name": "South Lanarkshire",
       "isoCode": "SLK",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "جنوب لاناركشاير"
+         }
+      ]
    },
    {
       "name": "City of Sunderland",
       "isoCode": "SND",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مدينة سندرلاند"
+         }
+      ]
    },
    {
       "name": "Solihull",
       "isoCode": "SOL",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "سوليهال"
+         }
+      ]
    },
    {
       "name": "Somerset",
       "isoCode": "SOM",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "سومرست"
+         }
+      ]
    },
    {
       "name": "Southend-on-Sea",
       "isoCode": "SOS",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "ساوثيند أون سي"
+         }
+      ]
    },
    {
       "name": "Surrey",
       "isoCode": "SRY",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "ساري"
+         }
+      ]
    },
    {
       "name": "Strabane District Council",
       "isoCode": "STB",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مجلس مقاطعة سترابان"
+         }
+      ]
    },
    {
       "name": "City of Stoke-on-Trent",
       "isoCode": "STE",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مدينة ستوك أون ترينت"
+         }
+      ]
    },
    {
       "name": "Stirling",
       "isoCode": "STG",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "ستيرلينغ"
+         }
+      ]
    },
    {
       "name": "City of Southampton",
       "isoCode": "STH",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مدينة ساوثامبتون"
+         }
+      ]
    },
    {
       "name": "London Borough of Sutton",
       "isoCode": "STN",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "لندن بورو أوف ساتون"
+         }
+      ]
    },
    {
       "name": "Staffordshire",
       "isoCode": "STS",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "ستافوردشاير"
+         }
+      ]
    },
    {
       "name": "Stockton-on-Tees",
       "isoCode": "STT",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "ستوكتون أون تيز"
+         }
+      ]
    },
    {
       "name": "South Tyneside",
       "isoCode": "STY",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "جنوب تينيسايد"
+         }
+      ]
    },
    {
       "name": "City and County of Swansea",
       "isoCode": "SWA",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مدينة ومقاطعة سوانسي"
+         }
+      ]
    },
    {
       "name": "Swindon",
       "isoCode": "SWD",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "سويندون"
+         }
+      ]
    },
    {
       "name": "London Borough of Southwark",
       "isoCode": "SWK",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "لندن بورو أوف ساوثوارك"
+         }
+      ]
    },
    {
       "name": "Tameside",
       "isoCode": "TAM",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "تامسايد"
+         }
+      ]
    },
    {
       "name": "Telford and Wrekin",
       "isoCode": "TFW",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "تيلفورد وريكين"
+         }
+      ]
    },
    {
       "name": "Thurrock",
       "isoCode": "THR",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "ثوروك"
+         }
+      ]
    },
    {
       "name": "Torbay",
       "isoCode": "TOB",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "تورباي"
+         }
+      ]
    },
    {
       "name": "Torfaen",
       "isoCode": "TOF",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "تورفين"
+         }
+      ]
    },
    {
       "name": "Trafford",
       "isoCode": "TRF",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "ترافورد"
+         }
+      ]
    },
    {
       "name": "London Borough of Tower Hamlets",
       "isoCode": "TWH",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "لندن بورو أوف تاور هامليتس"
+         }
+      ]
    },
    {
       "name": "United Kingdom",
       "isoCode": "UKM",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "المملكة المتحدة"
+         }
+      ]
    },
    {
       "name": "Vale of Glamorgan",
       "isoCode": "VGL",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "وادي جلامورجان"
+         }
+      ]
    },
    {
       "name": "Warwickshire",
       "isoCode": "WAR",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "وارويكشاير"
+         }
+      ]
    },
    {
       "name": "West Berkshire",
       "isoCode": "WBK",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "غرب بيركشاير"
+         }
+      ]
    },
    {
       "name": "West Dunbartonshire",
       "isoCode": "WDU",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "(غرب دونبارتونشاير)."
+         }
+      ]
    },
    {
       "name": "London Borough of Waltham Forest",
       "isoCode": "WFT",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "لندن بورو أوف والثام فورست"
+         }
+      ]
    },
    {
       "name": "Metropolitan Borough of Wigan",
       "isoCode": "WGN",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "متروبوليتان بورو من ويغان"
+         }
+      ]
    },
    {
       "name": "Wiltshire",
       "isoCode": "WIL",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "ويلتشير"
+         }
+      ]
    },
    {
       "name": "Wakefield",
       "isoCode": "WKF",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "ويكفيلد"
+         }
+      ]
    },
    {
       "name": "Walsall",
       "isoCode": "WLL",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "والسال"
+         }
+      ]
    },
    {
       "name": "West Lothian",
       "isoCode": "WLN",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "لوثيان الغربية"
+         }
+      ]
    },
    {
       "name": "Wales",
       "isoCode": "WLS",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "ويلز"
+         }
+      ]
    },
    {
       "name": "City of Wolverhampton",
       "isoCode": "WLV",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مدينة ولفرهامبتون"
+         }
+      ]
    },
    {
       "name": "London Borough of Wandsworth",
       "isoCode": "WND",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "لندن بورو واندسوورث"
+         }
+      ]
    },
    {
       "name": "Windsor and Maidenhead",
       "isoCode": "WNM",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "وندسور وميدنهيد"
+         }
+      ]
    },
    {
       "name": "Wokingham",
       "isoCode": "WOK",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "ووكينغهام"
+         }
+      ]
    },
    {
       "name": "Worcestershire",
       "isoCode": "WOR",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "رسيستيرشاير"
+         }
+      ]
    },
    {
       "name": "Wirral",
       "isoCode": "WRL",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "ويرال"
+         }
+      ]
    },
    {
       "name": "Warrington",
       "isoCode": "WRT",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "وارينغتون"
+         }
+      ]
    },
    {
       "name": "Wrexham County Borough",
       "isoCode": "WRX",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مقاطعة ريكسهام بورو"
+         }
+      ]
    },
    {
       "name": "City of Westminster",
       "isoCode": "WSM",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مدينة وستمنستر"
+         }
+      ]
    },
    {
       "name": "West Sussex",
       "isoCode": "WSX",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "غرب ساسكس"
+         }
+      ]
    },
    {
       "name": "City of York",
       "isoCode": "YOR",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "مدينة يورك"
+         }
+      ]
    },
    {
       "name": "Shetland Islands",
       "isoCode": "ZET",
-      "countryCode": "GB"
+      "countryCode": "GB",
+      "locales": [
+         {
+            "AR": "جزر شيتلاند"
+         }
+      ]
    }
 ]

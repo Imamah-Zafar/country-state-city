@@ -2,16 +2,31 @@
    {
       "name": "Gandajika",
       "countryCode": "CD",
-      "stateCode": "KE"
+      "stateCode": "KE",
+      "locales": [
+         {
+            "AR": "غانداجيكا"
+         }
+      ]
    },
    {
       "name": "Kabinda",
       "countryCode": "CD",
-      "stateCode": "KE"
+      "stateCode": "KE",
+      "locales": [
+         {
+            "AR": "كابيندا"
+         }
+      ]
    },
    {
       "name": "Mbuji-Mayi",
       "countryCode": "CD",
-      "stateCode": "KE"
+      "stateCode": "KE",
+      "locales": [
+         {
+            "AR": "مبوجي مايي"
+         }
+      ]
    }
 ]

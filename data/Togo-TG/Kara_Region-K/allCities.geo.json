@@ -4,48 +4,83 @@
       "countryCode": "TG",
       "stateCode": "K",
       "latitude": "9.35000000",
-      "longitude": "1.26667000"
+      "longitude": "1.26667000",
+      "locales": [
+         {
+            "AR": "بافيلو"
+         }
+      ]
    },
    {
       "name": "Bassar",
       "countryCode": "TG",
       "stateCode": "K",
       "latitude": "9.25025000",
-      "longitude": "0.78213000"
+      "longitude": "0.78213000",
+      "locales": [
+         {
+            "AR": "بصار"
+         }
+      ]
    },
    {
       "name": "Kandé",
       "countryCode": "TG",
       "stateCode": "K",
       "latitude": "9.95778000",
-      "longitude": "1.04472000"
+      "longitude": "1.04472000",
+      "locales": [
+         {
+            "AR": "كاندي"
+         }
+      ]
    },
    {
       "name": "Kara",
       "countryCode": "TG",
       "stateCode": "K",
       "latitude": "9.55111000",
-      "longitude": "1.18611000"
+      "longitude": "1.18611000",
+      "locales": [
+         {
+            "AR": "كارا"
+         }
+      ]
    },
    {
       "name": "Niamtougou",
       "countryCode": "TG",
       "stateCode": "K",
       "latitude": "9.76806000",
-      "longitude": "1.10528000"
+      "longitude": "1.10528000",
+      "locales": [
+         {
+            "AR": "نيامتوغو"
+         }
+      ]
    },
    {
       "name": "Pagouda",
       "countryCode": "TG",
       "stateCode": "K",
       "latitude": "9.75250000",
-      "longitude": "1.32778000"
+      "longitude": "1.32778000",
+      "locales": [
+         {
+            "AR": "معبد"
+         }
+      ]
    },
    {
       "name": "Préfecture de Bassar",
       "countryCode": "TG",
       "stateCode": "K",
       "latitude": "9.25000000",
-      "longitude": "0.75000000"
+      "longitude": "0.75000000",
+      "locales": [
+         {
+            "AR": "محافظة باسار"
+         }
+      ]
    }
 ]

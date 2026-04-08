@@ -2,6 +2,11 @@
    {
       "name": "Am Timan",
       "countryCode": "TD",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "ام تيمان"
+         }
+      ]
    }
 ]

@@ -2,16 +2,31 @@
    {
       "name": "Fram",
       "countryCode": "SI",
-      "stateCode": "098"
+      "stateCode": "098",
+      "locales": [
+         {
+            "AR": "فرام"
+         }
+      ]
    },
    {
       "name": "Morje",
       "countryCode": "SI",
-      "stateCode": "098"
+      "stateCode": "098",
+      "locales": [
+         {
+            "AR": "مورجي"
+         }
+      ]
    },
    {
       "name": "Rače",
       "countryCode": "SI",
-      "stateCode": "098"
+      "stateCode": "098",
+      "locales": [
+         {
+            "AR": "سباق"
+         }
+      ]
    }
 ]

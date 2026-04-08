@@ -4,13 +4,23 @@
       "countryCode": "TW",
       "stateCode": "TXG",
       "latitude": "24.14690000",
-      "longitude": "120.68390000"
+      "longitude": "120.68390000",
+      "locales": [
+         {
+            "AR": "تايتشونغ"
+         }
+      ]
    },
    {
       "name": "Taichung City",
       "countryCode": "TW",
       "stateCode": "TXG",
       "latitude": "24.15472000",
-      "longitude": "120.67297000"
+      "longitude": "120.67297000",
+      "locales": [
+         {
+            "AR": "مدينة تايتشونغ"
+         }
+      ]
    }
 ]

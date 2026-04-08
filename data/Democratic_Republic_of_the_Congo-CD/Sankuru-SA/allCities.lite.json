@@ -2,11 +2,21 @@
    {
       "name": "Lodja",
       "countryCode": "CD",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "لودجا"
+         }
+      ]
    },
    {
       "name": "Lusambo",
       "countryCode": "CD",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "لوسامبو"
+         }
+      ]
    }
 ]

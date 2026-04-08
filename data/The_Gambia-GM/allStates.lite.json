@@ -2,31 +2,61 @@
    {
       "name": "Banjul",
       "isoCode": "B",
-      "countryCode": "GM"
+      "countryCode": "GM",
+      "locales": [
+         {
+            "AR": "بانجول"
+         }
+      ]
    },
    {
       "name": "Lower River Division",
       "isoCode": "L",
-      "countryCode": "GM"
+      "countryCode": "GM",
+      "locales": [
+         {
+            "AR": "قسم النهر السفلي"
+         }
+      ]
    },
    {
       "name": "Central River Division",
       "isoCode": "M",
-      "countryCode": "GM"
+      "countryCode": "GM",
+      "locales": [
+         {
+            "AR": "قسم النهر الأوسط"
+         }
+      ]
    },
    {
       "name": "North Bank Division",
       "isoCode": "N",
-      "countryCode": "GM"
+      "countryCode": "GM",
+      "locales": [
+         {
+            "AR": "قسم الضفة الشمالية"
+         }
+      ]
    },
    {
       "name": "Upper River Division",
       "isoCode": "U",
-      "countryCode": "GM"
+      "countryCode": "GM",
+      "locales": [
+         {
+            "AR": "قسم النهر العلوي"
+         }
+      ]
    },
    {
       "name": "West Coast Division",
       "isoCode": "W",
-      "countryCode": "GM"
+      "countryCode": "GM",
+      "locales": [
+         {
+            "AR": "قسم الساحل الغربي"
+         }
+      ]
    }
 ]

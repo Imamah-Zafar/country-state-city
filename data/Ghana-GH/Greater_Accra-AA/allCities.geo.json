@@ -4,55 +4,95 @@
       "countryCode": "GH",
       "stateCode": "AA",
       "latitude": "5.55602000",
-      "longitude": "-0.19690000"
+      "longitude": "-0.19690000",
+      "locales": [
+         {
+            "AR": "أكرا"
+         }
+      ]
    },
    {
       "name": "Atsiaman",
       "countryCode": "GH",
       "stateCode": "AA",
       "latitude": "5.69775000",
-      "longitude": "-0.32824000"
+      "longitude": "-0.32824000",
+      "locales": [
+         {
+            "AR": "اتسيامان"
+         }
+      ]
    },
    {
       "name": "Dome",
       "countryCode": "GH",
       "stateCode": "AA",
       "latitude": "5.65003000",
-      "longitude": "-0.23610000"
+      "longitude": "-0.23610000",
+      "locales": [
+         {
+            "AR": "قبة"
+         }
+      ]
    },
    {
       "name": "Gbawe",
       "countryCode": "GH",
       "stateCode": "AA",
       "latitude": "5.57692000",
-      "longitude": "-0.31038000"
+      "longitude": "-0.31038000",
+      "locales": [
+         {
+            "AR": "غباوي"
+         }
+      ]
    },
    {
       "name": "Medina Estates",
       "countryCode": "GH",
       "stateCode": "AA",
       "latitude": "5.66580000",
-      "longitude": "-0.16307000"
+      "longitude": "-0.16307000",
+      "locales": [
+         {
+            "AR": "عقارات المدينة المنورة"
+         }
+      ]
    },
    {
       "name": "Nungua",
       "countryCode": "GH",
       "stateCode": "AA",
       "latitude": "5.60105000",
-      "longitude": "-0.07713000"
+      "longitude": "-0.07713000",
+      "locales": [
+         {
+            "AR": "نونجوا"
+         }
+      ]
    },
    {
       "name": "Tema",
       "countryCode": "GH",
       "stateCode": "AA",
       "latitude": "5.66980000",
-      "longitude": "-0.01657000"
+      "longitude": "-0.01657000",
+      "locales": [
+         {
+            "AR": "تيما"
+         }
+      ]
    },
    {
       "name": "Teshi Old Town",
       "countryCode": "GH",
       "stateCode": "AA",
       "latitude": "5.58365000",
-      "longitude": "-0.10722000"
+      "longitude": "-0.10722000",
+      "locales": [
+         {
+            "AR": "مدينة تيشي القديمة"
+         }
+      ]
    }
 ]

@@ -2,51 +2,101 @@
    {
       "name": "Dambulla",
       "countryCode": "LK",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "دامبولا"
+         }
+      ]
    },
    {
       "name": "Hatton",
       "countryCode": "LK",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "هاتون"
+         }
+      ]
    },
    {
       "name": "Kandy",
       "countryCode": "LK",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "كاندي"
+         }
+      ]
    },
    {
       "name": "Kandy District",
       "countryCode": "LK",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "منطقة كاندي"
+         }
+      ]
    },
    {
       "name": "Matale",
       "countryCode": "LK",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "ماتالي"
+         }
+      ]
    },
    {
       "name": "Matale District",
       "countryCode": "LK",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "منطقة ماتالي"
+         }
+      ]
    },
    {
       "name": "Nuwara Eliya",
       "countryCode": "LK",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "نوارا إليا"
+         }
+      ]
    },
    {
       "name": "Nuwara Eliya District",
       "countryCode": "LK",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "منطقة نوارا إليا"
+         }
+      ]
    },
    {
       "name": "Sigiriya",
       "countryCode": "LK",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "سيجيريا"
+         }
+      ]
    },
    {
       "name": "Talawakele",
       "countryCode": "LK",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "تالاواكيلي"
+         }
+      ]
    }
 ]

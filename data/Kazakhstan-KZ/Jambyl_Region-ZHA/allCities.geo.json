@@ -4,111 +4,191 @@
       "countryCode": "KZ",
       "stateCode": "ZHA",
       "latitude": "45.00000000",
-      "longitude": "72.78333000"
+      "longitude": "72.78333000",
+      "locales": [
+         {
+            "AR": "اقبقاي"
+         }
+      ]
    },
    {
       "name": "Chu",
       "countryCode": "KZ",
       "stateCode": "ZHA",
       "latitude": "43.60334000",
-      "longitude": "73.75919000"
+      "longitude": "73.75919000",
+      "locales": [
+         {
+            "AR": "تشو"
+         }
+      ]
    },
    {
       "name": "Georgiyevka",
       "countryCode": "KZ",
       "stateCode": "ZHA",
       "latitude": "43.03882000",
-      "longitude": "74.71287000"
+      "longitude": "74.71287000",
+      "locales": [
+         {
+            "AR": "جورجييفكا"
+         }
+      ]
    },
    {
       "name": "Granitogorsk",
       "countryCode": "KZ",
       "stateCode": "ZHA",
       "latitude": "42.74400000",
-      "longitude": "73.46848000"
+      "longitude": "73.46848000",
+      "locales": [
+         {
+            "AR": "جرانيتوجورسك"
+         }
+      ]
    },
    {
       "name": "Karatau",
       "countryCode": "KZ",
       "stateCode": "ZHA",
       "latitude": "43.17869000",
-      "longitude": "70.46768000"
+      "longitude": "70.46768000",
+      "locales": [
+         {
+            "AR": "كاراتو"
+         }
+      ]
    },
    {
       "name": "Khantaū",
       "countryCode": "KZ",
       "stateCode": "ZHA",
       "latitude": "44.22744000",
-      "longitude": "73.79555000"
+      "longitude": "73.79555000",
+      "locales": [
+         {
+            "AR": "خانتاو"
+         }
+      ]
    },
    {
       "name": "Lugovoy",
       "countryCode": "KZ",
       "stateCode": "ZHA",
       "latitude": "42.94197000",
-      "longitude": "72.76098000"
+      "longitude": "72.76098000",
+      "locales": [
+         {
+            "AR": "لوجوفوي"
+         }
+      ]
    },
    {
       "name": "Lugovoye",
       "countryCode": "KZ",
       "stateCode": "ZHA",
       "latitude": "42.91010000",
-      "longitude": "72.72066000"
+      "longitude": "72.72066000",
+      "locales": [
+         {
+            "AR": "لوجوفوي"
+         }
+      ]
    },
    {
       "name": "Merke",
       "countryCode": "KZ",
       "stateCode": "ZHA",
       "latitude": "42.86976000",
-      "longitude": "73.18463000"
+      "longitude": "73.18463000",
+      "locales": [
+         {
+            "AR": "ميرك"
+         }
+      ]
    },
    {
       "name": "Moyynkum",
       "countryCode": "KZ",
       "stateCode": "ZHA",
       "latitude": "44.28461000",
-      "longitude": "72.93920000"
+      "longitude": "72.93920000",
+      "locales": [
+         {
+            "AR": "موينكوم"
+         }
+      ]
    },
    {
       "name": "Mynaral",
       "countryCode": "KZ",
       "stateCode": "ZHA",
       "latitude": "45.41611000",
-      "longitude": "73.68444000"
+      "longitude": "73.68444000",
+      "locales": [
+         {
+            "AR": "مينارال"
+         }
+      ]
    },
    {
       "name": "Oytal",
       "countryCode": "KZ",
       "stateCode": "ZHA",
       "latitude": "42.90573000",
-      "longitude": "73.26972000"
+      "longitude": "73.26972000",
+      "locales": [
+         {
+            "AR": "اويتال"
+         }
+      ]
    },
    {
       "name": "Sarykemer",
       "countryCode": "KZ",
       "stateCode": "ZHA",
       "latitude": "43.00000000",
-      "longitude": "71.50000000"
+      "longitude": "71.50000000",
+      "locales": [
+         {
+            "AR": "ساريكيمر"
+         }
+      ]
    },
    {
       "name": "Shyghanaq",
       "countryCode": "KZ",
       "stateCode": "ZHA",
       "latitude": "44.83056000",
-      "longitude": "70.00194000"
+      "longitude": "70.00194000",
+      "locales": [
+         {
+            "AR": "شيغاناق"
+         }
+      ]
    },
    {
       "name": "Taraz",
       "countryCode": "KZ",
       "stateCode": "ZHA",
       "latitude": "42.90000000",
-      "longitude": "71.36667000"
+      "longitude": "71.36667000",
+      "locales": [
+         {
+            "AR": "تاراز"
+         }
+      ]
    },
    {
       "name": "Zhangatas",
       "countryCode": "KZ",
       "stateCode": "ZHA",
       "latitude": "43.56222000",
-      "longitude": "69.73428000"
+      "longitude": "69.73428000",
+      "locales": [
+         {
+            "AR": "تشانغاتاس"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Tišina",
       "countryCode": "SI",
-      "stateCode": "010"
+      "stateCode": "010",
+      "locales": [
+         {
+            "AR": "تيسينا"
+         }
+      ]
    }
 ]

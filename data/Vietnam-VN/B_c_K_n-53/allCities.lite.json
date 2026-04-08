@@ -2,36 +2,71 @@
    {
       "name": "Bắc Kạn",
       "countryCode": "VN",
-      "stateCode": "53"
+      "stateCode": "53",
+      "locales": [
+         {
+            "AR": "باك كان"
+         }
+      ]
    },
    {
       "name": "Huyện Ba Bể",
       "countryCode": "VN",
-      "stateCode": "53"
+      "stateCode": "53",
+      "locales": [
+         {
+            "AR": "هوين با بو"
+         }
+      ]
    },
    {
       "name": "Huyện Bạch Thông",
       "countryCode": "VN",
-      "stateCode": "53"
+      "stateCode": "53",
+      "locales": [
+         {
+            "AR": "هوين باش ثونج"
+         }
+      ]
    },
    {
       "name": "Huyện Chợ Đồn",
       "countryCode": "VN",
-      "stateCode": "53"
+      "stateCode": "53",
+      "locales": [
+         {
+            "AR": "Huyện Chợ Đồn"
+         }
+      ]
    },
    {
       "name": "Huyện Na Rì",
       "countryCode": "VN",
-      "stateCode": "53"
+      "stateCode": "53",
+      "locales": [
+         {
+            "AR": "هوين نا ري"
+         }
+      ]
    },
    {
       "name": "Huyện Ngân Sơn",
       "countryCode": "VN",
-      "stateCode": "53"
+      "stateCode": "53",
+      "locales": [
+         {
+            "AR": "هوين نجان سون"
+         }
+      ]
    },
    {
       "name": "Thị Xã Bắc Kạn",
       "countryCode": "VN",
-      "stateCode": "53"
+      "stateCode": "53",
+      "locales": [
+         {
+            "AR": "Thị Xà Bắc Kạn"
+         }
+      ]
    }
 ]

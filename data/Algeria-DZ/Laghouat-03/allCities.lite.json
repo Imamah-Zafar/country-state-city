@@ -2,11 +2,21 @@
    {
       "name": "Aflou",
       "countryCode": "DZ",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "أفلو"
+         }
+      ]
    },
    {
       "name": "Laghouat",
       "countryCode": "DZ",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "الأغواط"
+         }
+      ]
    }
 ]

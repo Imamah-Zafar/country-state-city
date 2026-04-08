@@ -2,11 +2,21 @@
    {
       "name": "Byumba",
       "countryCode": "RW",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "بيومبا"
+         }
+      ]
    },
    {
       "name": "Musanze",
       "countryCode": "RW",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "موسانزي"
+         }
+      ]
    }
 ]

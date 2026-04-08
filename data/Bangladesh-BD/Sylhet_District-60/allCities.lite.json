@@ -2,41 +2,81 @@
    {
       "name": "Baniachang",
       "countryCode": "BD",
-      "stateCode": "60"
+      "stateCode": "60",
+      "locales": [
+         {
+            "AR": "بانياتشانغ"
+         }
+      ]
    },
    {
       "name": "Chhātak",
       "countryCode": "BD",
-      "stateCode": "60"
+      "stateCode": "60",
+      "locales": [
+         {
+            "AR": "تشاتاك"
+         }
+      ]
    },
    {
       "name": "Habiganj",
       "countryCode": "BD",
-      "stateCode": "60"
+      "stateCode": "60",
+      "locales": [
+         {
+            "AR": "هابيجانج"
+         }
+      ]
    },
    {
       "name": "Jahedpur",
       "countryCode": "BD",
-      "stateCode": "60"
+      "stateCode": "60",
+      "locales": [
+         {
+            "AR": "جاهدبور"
+         }
+      ]
    },
    {
       "name": "Maulavi Bāzār",
       "countryCode": "BD",
-      "stateCode": "60"
+      "stateCode": "60",
+      "locales": [
+         {
+            "AR": "مولوي بازار"
+         }
+      ]
    },
    {
       "name": "Maulvibazar",
       "countryCode": "BD",
-      "stateCode": "60"
+      "stateCode": "60",
+      "locales": [
+         {
+            "AR": "مولفيبازار"
+         }
+      ]
    },
    {
       "name": "Sunamganj",
       "countryCode": "BD",
-      "stateCode": "60"
+      "stateCode": "60",
+      "locales": [
+         {
+            "AR": "سونامجانج"
+         }
+      ]
    },
    {
       "name": "Sylhet",
       "countryCode": "BD",
-      "stateCode": "60"
+      "stateCode": "60",
+      "locales": [
+         {
+            "AR": "سيلهيت"
+         }
+      ]
    }
 ]

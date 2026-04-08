@@ -4,48 +4,83 @@
       "countryCode": "PE",
       "stateCode": "MDD",
       "latitude": "-11.35000000",
-      "longitude": "-69.58333000"
+      "longitude": "-69.58333000",
+      "locales": [
+         {
+            "AR": "ايبيريا"
+         }
+      ]
    },
    {
       "name": "Provincia de Manú",
       "countryCode": "PE",
       "stateCode": "MDD",
       "latitude": "-12.25000000",
-      "longitude": "-71.00000000"
+      "longitude": "-71.00000000",
+      "locales": [
+         {
+            "AR": "مقاطعة دي مانو"
+         }
+      ]
    },
    {
       "name": "Provincia de Tahuamanú",
       "countryCode": "PE",
       "stateCode": "MDD",
       "latitude": "-11.25000000",
-      "longitude": "-70.50000000"
+      "longitude": "-70.50000000",
+      "locales": [
+         {
+            "AR": "مقاطعة تاهوامانو"
+         }
+      ]
    },
    {
       "name": "Provincia de Tambopata",
       "countryCode": "PE",
       "stateCode": "MDD",
       "latitude": "-12.19948000",
-      "longitude": "-70.05006000"
+      "longitude": "-70.05006000",
+      "locales": [
+         {
+            "AR": "مقاطعة تامبوباتا"
+         }
+      ]
    },
    {
       "name": "Puerto Maldonado",
       "countryCode": "PE",
       "stateCode": "MDD",
       "latitude": "-12.59331000",
-      "longitude": "-69.18913000"
+      "longitude": "-69.18913000",
+      "locales": [
+         {
+            "AR": "بويرتو مالدونادو"
+         }
+      ]
    },
    {
       "name": "Salvación",
       "countryCode": "PE",
       "stateCode": "MDD",
       "latitude": "-12.83605000",
-      "longitude": "-71.36490000"
+      "longitude": "-71.36490000",
+      "locales": [
+         {
+            "AR": "خلاص"
+         }
+      ]
    },
    {
       "name": "Tambopata",
       "countryCode": "PE",
       "stateCode": "MDD",
       "latitude": "-12.67191000",
-      "longitude": "-69.35547000"
+      "longitude": "-69.35547000",
+      "locales": [
+         {
+            "AR": "تامبوباتا"
+         }
+      ]
    }
 ]

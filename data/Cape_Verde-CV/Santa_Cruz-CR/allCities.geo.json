@@ -4,13 +4,23 @@
       "countryCode": "CV",
       "stateCode": "CR",
       "latitude": "15.13750000",
-      "longitude": "-23.53083000"
+      "longitude": "-23.53083000",
+      "locales": [
+         {
+            "AR": "بيدرا باديجو"
+         }
+      ]
    },
    {
       "name": "Santa Cruz",
       "countryCode": "CV",
       "stateCode": "CR",
       "latitude": "15.13333000",
-      "longitude": "-23.56667000"
+      "longitude": "-23.56667000",
+      "locales": [
+         {
+            "AR": "سانتا كروز"
+         }
+      ]
    }
 ]

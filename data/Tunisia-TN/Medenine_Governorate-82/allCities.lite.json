@@ -2,41 +2,81 @@
    {
       "name": "Ben Gardane",
       "countryCode": "TN",
-      "stateCode": "82"
+      "stateCode": "82",
+      "locales": [
+         {
+            "AR": "بن قردان"
+         }
+      ]
    },
    {
       "name": "Beni Kheddache",
       "countryCode": "TN",
-      "stateCode": "82"
+      "stateCode": "82",
+      "locales": [
+         {
+            "AR": "بني خداش"
+         }
+      ]
    },
    {
       "name": "Erriadh",
       "countryCode": "TN",
-      "stateCode": "82"
+      "stateCode": "82",
+      "locales": [
+         {
+            "AR": "الرياض"
+         }
+      ]
    },
    {
       "name": "Houmt El Souk",
       "countryCode": "TN",
-      "stateCode": "82"
+      "stateCode": "82",
+      "locales": [
+         {
+            "AR": "حومة السوق"
+         }
+      ]
    },
    {
       "name": "Jerba Midoun",
       "countryCode": "TN",
-      "stateCode": "82"
+      "stateCode": "82",
+      "locales": [
+         {
+            "AR": "جربة ميدون"
+         }
+      ]
    },
    {
       "name": "Medenine",
       "countryCode": "TN",
-      "stateCode": "82"
+      "stateCode": "82",
+      "locales": [
+         {
+            "AR": "مدنين"
+         }
+      ]
    },
    {
       "name": "Midoun",
       "countryCode": "TN",
-      "stateCode": "82"
+      "stateCode": "82",
+      "locales": [
+         {
+            "AR": "ميدون"
+         }
+      ]
    },
    {
       "name": "Zarzis",
       "countryCode": "TN",
-      "stateCode": "82"
+      "stateCode": "82",
+      "locales": [
+         {
+            "AR": "جرجيس"
+         }
+      ]
    }
 ]

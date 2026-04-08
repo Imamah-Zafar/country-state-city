@@ -2,11 +2,21 @@
    {
       "name": "El Fahs",
       "countryCode": "TN",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "الفحص"
+         }
+      ]
    },
    {
       "name": "Zaghouan",
       "countryCode": "TN",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "زغوان"
+         }
+      ]
    }
 ]

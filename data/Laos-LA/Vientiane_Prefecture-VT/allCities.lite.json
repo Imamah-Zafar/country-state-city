@@ -2,6 +2,11 @@
    {
       "name": "Vientiane",
       "countryCode": "LA",
-      "stateCode": "VT"
+      "stateCode": "VT",
+      "locales": [
+         {
+            "AR": "فينتيان"
+         }
+      ]
    }
 ]

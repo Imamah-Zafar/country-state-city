@@ -2,46 +2,91 @@
    {
       "name": "Bago",
       "countryCode": "MM",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "باجو"
+         }
+      ]
    },
    {
       "name": "Letpandan",
       "countryCode": "MM",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "ليتباندان"
+         }
+      ]
    },
    {
       "name": "Nyaunglebin",
       "countryCode": "MM",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "نيونجلبين"
+         }
+      ]
    },
    {
       "name": "Paungde",
       "countryCode": "MM",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "باونجدي"
+         }
+      ]
    },
    {
       "name": "Pyay",
       "countryCode": "MM",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "باياي"
+         }
+      ]
    },
    {
       "name": "Pyu",
       "countryCode": "MM",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "بيو"
+         }
+      ]
    },
    {
       "name": "Taungoo",
       "countryCode": "MM",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "تاونغو"
+         }
+      ]
    },
    {
       "name": "Thanatpin",
       "countryCode": "MM",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "ثاناتبين"
+         }
+      ]
    },
    {
       "name": "Tharyarwady",
       "countryCode": "MM",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "ثارياروادي"
+         }
+      ]
    }
 ]

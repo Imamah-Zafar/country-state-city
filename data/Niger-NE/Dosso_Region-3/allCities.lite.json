@@ -2,41 +2,81 @@
    {
       "name": "Boboye Department",
       "countryCode": "NE",
-      "stateCode": "3"
+      "stateCode": "3",
+      "locales": [
+         {
+            "AR": "قسم بوبوي"
+         }
+      ]
    },
    {
       "name": "Dogondoutchi",
       "countryCode": "NE",
-      "stateCode": "3"
+      "stateCode": "3",
+      "locales": [
+         {
+            "AR": "دوجوندوتشي"
+         }
+      ]
    },
    {
       "name": "Dosso",
       "countryCode": "NE",
-      "stateCode": "3"
+      "stateCode": "3",
+      "locales": [
+         {
+            "AR": "دوسو"
+         }
+      ]
    },
    {
       "name": "Département de Dogondoutchi",
       "countryCode": "NE",
-      "stateCode": "3"
+      "stateCode": "3",
+      "locales": [
+         {
+            "AR": "مقاطعة دوجوندوتشي"
+         }
+      ]
    },
    {
       "name": "Département de Dosso",
       "countryCode": "NE",
-      "stateCode": "3"
+      "stateCode": "3",
+      "locales": [
+         {
+            "AR": "قسم دوسو"
+         }
+      ]
    },
    {
       "name": "Département de Gaya",
       "countryCode": "NE",
-      "stateCode": "3"
+      "stateCode": "3",
+      "locales": [
+         {
+            "AR": "قسم دي جايا"
+         }
+      ]
    },
    {
       "name": "Département de Loga",
       "countryCode": "NE",
-      "stateCode": "3"
+      "stateCode": "3",
+      "locales": [
+         {
+            "AR": "قسم لوغا"
+         }
+      ]
    },
    {
       "name": "Gaya",
       "countryCode": "NE",
-      "stateCode": "3"
+      "stateCode": "3",
+      "locales": [
+         {
+            "AR": "جايا"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Alice Town",
       "countryCode": "BS",
-      "stateCode": "BI"
+      "stateCode": "BI",
+      "locales": [
+         {
+            "AR": "أليس تاون"
+         }
+      ]
    }
 ]

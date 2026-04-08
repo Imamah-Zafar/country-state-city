@@ -2,31 +2,61 @@
    {
       "name": "Bahau",
       "countryCode": "MY",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "باهاو"
+         }
+      ]
    },
    {
       "name": "Kampung Baharu Nilai",
       "countryCode": "MY",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "كامبونج باهارو نيلاي"
+         }
+      ]
    },
    {
       "name": "Kuala Pilah",
       "countryCode": "MY",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "كوالا بيلا"
+         }
+      ]
    },
    {
       "name": "Port Dickson",
       "countryCode": "MY",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "بورت ديكسون"
+         }
+      ]
    },
    {
       "name": "Seremban",
       "countryCode": "MY",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "سيريمبان"
+         }
+      ]
    },
    {
       "name": "Tampin",
       "countryCode": "MY",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "تامبين"
+         }
+      ]
    }
 ]

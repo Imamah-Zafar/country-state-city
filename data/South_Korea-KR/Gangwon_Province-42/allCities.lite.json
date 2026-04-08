@@ -2,151 +2,301 @@
    {
       "name": "Cheorwon-gun",
       "countryCode": "KR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "تشيوروون غون"
+         }
+      ]
    },
    {
       "name": "Chuncheon",
       "countryCode": "KR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "تشانشيون"
+         }
+      ]
    },
    {
       "name": "Chuncheon-si",
       "countryCode": "KR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "تشنتشون-سي"
+         }
+      ]
    },
    {
       "name": "Donghae-si",
       "countryCode": "KR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "دونغهي-سي"
+         }
+      ]
    },
    {
       "name": "Gangneung",
       "countryCode": "KR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "جانجنيونج"
+         }
+      ]
    },
    {
       "name": "Gangneung-si",
       "countryCode": "KR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "جانجنيونج سي"
+         }
+      ]
    },
    {
       "name": "Goseong-gun",
       "countryCode": "KR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "كوسونغ غون"
+         }
+      ]
    },
    {
       "name": "Hoengseong-gun",
       "countryCode": "KR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "هوينجسيونج جون"
+         }
+      ]
    },
    {
       "name": "Hongcheon-gun",
       "countryCode": "KR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "هونغتشون غون"
+         }
+      ]
    },
    {
       "name": "Hongch’ŏn",
       "countryCode": "KR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "هونغتشين"
+         }
+      ]
    },
    {
       "name": "Hwacheon",
       "countryCode": "KR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "هواتشون"
+         }
+      ]
    },
    {
       "name": "Hwacheon-gun",
       "countryCode": "KR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "هواتشون غون"
+         }
+      ]
    },
    {
       "name": "Inje-gun",
       "countryCode": "KR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "إنجي غون"
+         }
+      ]
    },
    {
       "name": "Jeongseon-gun",
       "countryCode": "KR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "جونغسون غون"
+         }
+      ]
    },
    {
       "name": "Kosong",
       "countryCode": "KR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "كوسونغ"
+         }
+      ]
    },
    {
       "name": "Neietsu",
       "countryCode": "KR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "نيتيتسو"
+         }
+      ]
    },
    {
       "name": "Pyeongchang",
       "countryCode": "KR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "بيونغ تشانغ"
+         }
+      ]
    },
    {
       "name": "Pyeongchang-gun",
       "countryCode": "KR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "بيونغ تشانغ غون"
+         }
+      ]
    },
    {
       "name": "Samcheok-si",
       "countryCode": "KR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "سامتشوك سي"
+         }
+      ]
    },
    {
       "name": "Santyoku",
       "countryCode": "KR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "سانتيوكو"
+         }
+      ]
    },
    {
       "name": "Sokcho",
       "countryCode": "KR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "سوكشو"
+         }
+      ]
    },
    {
       "name": "Sokcho-si",
       "countryCode": "KR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "سوكشو-سي"
+         }
+      ]
    },
    {
       "name": "Taebaek-si",
       "countryCode": "KR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "تايبيك سي"
+         }
+      ]
    },
    {
       "name": "Tonghae",
       "countryCode": "KR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "تونغهاي"
+         }
+      ]
    },
    {
       "name": "T’aebaek",
       "countryCode": "KR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "تبايك"
+         }
+      ]
    },
    {
       "name": "Wonju-si",
       "countryCode": "KR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "ونجو سي"
+         }
+      ]
    },
    {
       "name": "Wŏnju",
       "countryCode": "KR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "ونجو"
+         }
+      ]
    },
    {
       "name": "Yanggu",
       "countryCode": "KR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "يانغجو"
+         }
+      ]
    },
    {
       "name": "Yanggu-gun",
       "countryCode": "KR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "يانغغو غون"
+         }
+      ]
    },
    {
       "name": "Yangyang-gun",
       "countryCode": "KR",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "يانغيانغ غون"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Ol Kalou",
       "countryCode": "KE",
-      "stateCode": "35"
+      "stateCode": "35",
+      "locales": [
+         {
+            "AR": "أول كالو"
+         }
+      ]
    }
 ]

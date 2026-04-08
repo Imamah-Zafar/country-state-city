@@ -2,26 +2,51 @@
    {
       "name": "José Batlle y Ordóñez",
       "countryCode": "UY",
-      "stateCode": "LA"
+      "stateCode": "LA",
+      "locales": [
+         {
+            "AR": "خوسيه باتل إي أوردونيز"
+         }
+      ]
    },
    {
       "name": "José Pedro Varela",
       "countryCode": "UY",
-      "stateCode": "LA"
+      "stateCode": "LA",
+      "locales": [
+         {
+            "AR": "خوسيه بيدرو فاريلا"
+         }
+      ]
    },
    {
       "name": "Mariscala",
       "countryCode": "UY",
-      "stateCode": "LA"
+      "stateCode": "LA",
+      "locales": [
+         {
+            "AR": "ماريسكالا"
+         }
+      ]
    },
    {
       "name": "Minas",
       "countryCode": "UY",
-      "stateCode": "LA"
+      "stateCode": "LA",
+      "locales": [
+         {
+            "AR": "ميناس"
+         }
+      ]
    },
    {
       "name": "Solís de Mataojo",
       "countryCode": "UY",
-      "stateCode": "LA"
+      "stateCode": "LA",
+      "locales": [
+         {
+            "AR": "سوليس دي ماتاوجو"
+         }
+      ]
    }
 ]

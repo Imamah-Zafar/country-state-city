@@ -2,36 +2,71 @@
    {
       "name": "Bahçe İlçesi",
       "countryCode": "TR",
-      "stateCode": "80"
+      "stateCode": "80",
+      "locales": [
+         {
+            "AR": "بهجة إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Düziçi İlçesi",
       "countryCode": "TR",
-      "stateCode": "80"
+      "stateCode": "80",
+      "locales": [
+         {
+            "AR": "دوزيتشي إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Hasanbeyli",
       "countryCode": "TR",
-      "stateCode": "80"
+      "stateCode": "80",
+      "locales": [
+         {
+            "AR": "حسنبيلي"
+         }
+      ]
    },
    {
       "name": "Kadirli",
       "countryCode": "TR",
-      "stateCode": "80"
+      "stateCode": "80",
+      "locales": [
+         {
+            "AR": "قادرلي"
+         }
+      ]
    },
    {
       "name": "Osmaniye",
       "countryCode": "TR",
-      "stateCode": "80"
+      "stateCode": "80",
+      "locales": [
+         {
+            "AR": "عثمانية"
+         }
+      ]
    },
    {
       "name": "Sumbas İlçesi",
       "countryCode": "TR",
-      "stateCode": "80"
+      "stateCode": "80",
+      "locales": [
+         {
+            "AR": "سومباس إلسيسي"
+         }
+      ]
    },
    {
       "name": "Toprakkale",
       "countryCode": "TR",
-      "stateCode": "80"
+      "stateCode": "80",
+      "locales": [
+         {
+            "AR": "توبراكالي"
+         }
+      ]
    }
 ]

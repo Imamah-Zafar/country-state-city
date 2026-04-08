@@ -4,48 +4,83 @@
       "isoCode": "01",
       "countryCode": "GD",
       "latitude": null,
-      "longitude": null
+      "longitude": null,
+      "locales": [
+         {
+            "AR": "أبرشية القديس أندرو"
+         }
+      ]
    },
    {
       "name": "Saint David Parish",
       "isoCode": "02",
       "countryCode": "GD",
       "latitude": null,
-      "longitude": null
+      "longitude": null,
+      "locales": [
+         {
+            "AR": "أبرشية القديس ديفيد"
+         }
+      ]
    },
    {
       "name": "Saint George Parish",
       "isoCode": "03",
       "countryCode": "GD",
       "latitude": null,
-      "longitude": null
+      "longitude": null,
+      "locales": [
+         {
+            "AR": "أبرشية القديس جورج"
+         }
+      ]
    },
    {
       "name": "Saint John Parish",
       "isoCode": "04",
       "countryCode": "GD",
       "latitude": "30.11183310",
-      "longitude": "-90.48799160"
+      "longitude": "-90.48799160",
+      "locales": [
+         {
+            "AR": "أبرشية القديس يوحنا"
+         }
+      ]
    },
    {
       "name": "Saint Mark Parish",
       "isoCode": "05",
       "countryCode": "GD",
       "latitude": "40.58818630",
-      "longitude": "-73.94957010"
+      "longitude": "-73.94957010",
+      "locales": [
+         {
+            "AR": "أبرشية القديس مرقس"
+         }
+      ]
    },
    {
       "name": "Saint Patrick Parish",
       "isoCode": "06",
       "countryCode": "GD",
       "latitude": null,
-      "longitude": null
+      "longitude": null,
+      "locales": [
+         {
+            "AR": "أبرشية القديس باتريك"
+         }
+      ]
    },
    {
       "name": "Carriacou and Petite Martinique",
       "isoCode": "10",
       "countryCode": "GD",
       "latitude": "12.47858880",
-      "longitude": "-61.44938420"
+      "longitude": "-61.44938420",
+      "locales": [
+         {
+            "AR": "كارياكو ومارتينيك الصغيرة"
+         }
+      ]
    }
 ]

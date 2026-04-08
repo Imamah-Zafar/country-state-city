@@ -2,6 +2,11 @@
    {
       "name": "Ganja",
       "countryCode": "AZ",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "غانجا"
+         }
+      ]
    }
 ]

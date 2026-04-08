@@ -2,186 +2,371 @@
    {
       "name": "Abia",
       "isoCode": "AB",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "ابيا"
+         }
+      ]
    },
    {
       "name": "Adamawa",
       "isoCode": "AD",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "أداماوا"
+         }
+      ]
    },
    {
       "name": "Akwa Ibom",
       "isoCode": "AK",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "أكوا إيبوم"
+         }
+      ]
    },
    {
       "name": "Anambra",
       "isoCode": "AN",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "أنامبرا"
+         }
+      ]
    },
    {
       "name": "Bauchi",
       "isoCode": "BA",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "باوتشي"
+         }
+      ]
    },
    {
       "name": "Benue",
       "isoCode": "BE",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "بينو"
+         }
+      ]
    },
    {
       "name": "Borno",
       "isoCode": "BO",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "بورنو"
+         }
+      ]
    },
    {
       "name": "Bayelsa",
       "isoCode": "BY",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "بايلسا"
+         }
+      ]
    },
    {
       "name": "Cross River",
       "isoCode": "CR",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "كروس ريفر"
+         }
+      ]
    },
    {
       "name": "Delta",
       "isoCode": "DE",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "دلتا"
+         }
+      ]
    },
    {
       "name": "Ebonyi",
       "isoCode": "EB",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "الأبنوس"
+         }
+      ]
    },
    {
       "name": "Edo",
       "isoCode": "ED",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "ايدو"
+         }
+      ]
    },
    {
       "name": "Ekiti",
       "isoCode": "EK",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "إيكيتي"
+         }
+      ]
    },
    {
       "name": "Enugu",
       "isoCode": "EN",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "إينوجو"
+         }
+      ]
    },
    {
       "name": "Abuja Federal Capital Territory",
       "isoCode": "FC",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "منطقة العاصمة الفيدرالية أبوجا"
+         }
+      ]
    },
    {
       "name": "Gombe",
       "isoCode": "GO",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "جومبي"
+         }
+      ]
    },
    {
       "name": "Imo",
       "isoCode": "IM",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "المنظمة البحرية الدولية"
+         }
+      ]
    },
    {
       "name": "Jigawa",
       "isoCode": "JI",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "جيجاوا"
+         }
+      ]
    },
    {
       "name": "Kaduna",
       "isoCode": "KD",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "كادونا"
+         }
+      ]
    },
    {
       "name": "Kebbi",
       "isoCode": "KE",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "كيبي"
+         }
+      ]
    },
    {
       "name": "Kano",
       "isoCode": "KN",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "كانو"
+         }
+      ]
    },
    {
       "name": "Kogi",
       "isoCode": "KO",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "كوجي"
+         }
+      ]
    },
    {
       "name": "Katsina",
       "isoCode": "KT",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "كاتسينا"
+         }
+      ]
    },
    {
       "name": "Kwara",
       "isoCode": "KW",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "كوارة"
+         }
+      ]
    },
    {
       "name": "Lagos",
       "isoCode": "LA",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "لاغوس"
+         }
+      ]
    },
    {
       "name": "Nasarawa",
       "isoCode": "NA",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "ناساراوا"
+         }
+      ]
    },
    {
       "name": "Niger",
       "isoCode": "NI",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "النيجر"
+         }
+      ]
    },
    {
       "name": "Ogun",
       "isoCode": "OG",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "أوجون"
+         }
+      ]
    },
    {
       "name": "Ondo",
       "isoCode": "ON",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "أوندو"
+         }
+      ]
    },
    {
       "name": "Osun",
       "isoCode": "OS",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "أوسون"
+         }
+      ]
    },
    {
       "name": "Oyo",
       "isoCode": "OY",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "أويو"
+         }
+      ]
    },
    {
       "name": "Plateau",
       "isoCode": "PL",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "هضبة"
+         }
+      ]
    },
    {
       "name": "Rivers",
       "isoCode": "RI",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "الأنهار"
+         }
+      ]
    },
    {
       "name": "Sokoto",
       "isoCode": "SO",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "سوكوتو"
+         }
+      ]
    },
    {
       "name": "Taraba",
       "isoCode": "TA",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "تارابا"
+         }
+      ]
    },
    {
       "name": "Yobe",
       "isoCode": "YO",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "يوبي"
+         }
+      ]
    },
    {
       "name": "Zamfara",
       "isoCode": "ZA",
-      "countryCode": "NG"
+      "countryCode": "NG",
+      "locales": [
+         {
+            "AR": "زامفارا"
+         }
+      ]
    }
 ]

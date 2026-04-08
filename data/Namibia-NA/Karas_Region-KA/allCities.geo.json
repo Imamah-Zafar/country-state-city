@@ -4,48 +4,83 @@
       "countryCode": "NA",
       "stateCode": "KA",
       "latitude": "-26.48333000",
-      "longitude": "17.15000000"
+      "longitude": "17.15000000",
+      "locales": [
+         {
+            "AR": "بيثاني"
+         }
+      ]
    },
    {
       "name": "Karasburg",
       "countryCode": "NA",
       "stateCode": "KA",
       "latitude": "-28.01667000",
-      "longitude": "18.75000000"
+      "longitude": "18.75000000",
+      "locales": [
+         {
+            "AR": "كاراسبورج"
+         }
+      ]
    },
    {
       "name": "Keetmanshoop",
       "countryCode": "NA",
       "stateCode": "KA",
       "latitude": "-26.58333000",
-      "longitude": "18.13333000"
+      "longitude": "18.13333000",
+      "locales": [
+         {
+            "AR": "كيتمانشوب"
+         }
+      ]
    },
    {
       "name": "Lüderitz",
       "countryCode": "NA",
       "stateCode": "KA",
       "latitude": "-26.64807000",
-      "longitude": "15.15383000"
+      "longitude": "15.15383000",
+      "locales": [
+         {
+            "AR": "لودريتز"
+         }
+      ]
    },
    {
       "name": "Oranjemund",
       "countryCode": "NA",
       "stateCode": "KA",
       "latitude": "-28.55000000",
-      "longitude": "16.43333000"
+      "longitude": "16.43333000",
+      "locales": [
+         {
+            "AR": "أورانجيموند"
+         }
+      ]
    },
    {
       "name": "Tses",
       "countryCode": "NA",
       "stateCode": "KA",
       "latitude": "-25.88333000",
-      "longitude": "18.00000000"
+      "longitude": "18.00000000",
+      "locales": [
+         {
+            "AR": "Tses"
+         }
+      ]
    },
    {
       "name": "Warmbad",
       "countryCode": "NA",
       "stateCode": "KA",
       "latitude": "-28.45000000",
-      "longitude": "18.73333000"
+      "longitude": "18.73333000",
+      "locales": [
+         {
+            "AR": "وارمباد"
+         }
+      ]
    }
 ]

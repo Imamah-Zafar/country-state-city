@@ -4,237 +4,407 @@
       "countryCode": "AR",
       "stateCode": "Q",
       "latitude": "-39.23686000",
-      "longitude": "-70.91970000"
+      "longitude": "-70.91970000",
+      "locales": [
+         {
+            "AR": "ألومينيه"
+         }
+      ]
    },
    {
       "name": "Andacollo",
       "countryCode": "AR",
       "stateCode": "Q",
       "latitude": "-37.17945000",
-      "longitude": "-70.66912000"
+      "longitude": "-70.66912000",
+      "locales": [
+         {
+            "AR": "أنداكولو"
+         }
+      ]
    },
    {
       "name": "Añelo",
       "countryCode": "AR",
       "stateCode": "Q",
       "latitude": "-38.35441000",
-      "longitude": "-68.78840000"
+      "longitude": "-68.78840000",
+      "locales": [
+         {
+            "AR": "أنيلو"
+         }
+      ]
    },
    {
       "name": "Barrancas",
       "countryCode": "AR",
       "stateCode": "Q",
       "latitude": "-36.82344000",
-      "longitude": "-69.91564000"
+      "longitude": "-69.91564000",
+      "locales": [
+         {
+            "AR": "بارانكاس"
+         }
+      ]
    },
    {
       "name": "Buta Ranquil",
       "countryCode": "AR",
       "stateCode": "Q",
       "latitude": "-37.05222000",
-      "longitude": "-69.87713000"
+      "longitude": "-69.87713000",
+      "locales": [
+         {
+            "AR": "بوتا رانكويل"
+         }
+      ]
    },
    {
       "name": "Centenario",
       "countryCode": "AR",
       "stateCode": "Q",
       "latitude": "-38.82955000",
-      "longitude": "-68.13180000"
+      "longitude": "-68.13180000",
+      "locales": [
+         {
+            "AR": "المئوية"
+         }
+      ]
    },
    {
       "name": "Chos Malal",
       "countryCode": "AR",
       "stateCode": "Q",
       "latitude": "-37.37809000",
-      "longitude": "-70.27085000"
+      "longitude": "-70.27085000",
+      "locales": [
+         {
+            "AR": "تشوس ملال"
+         }
+      ]
    },
    {
       "name": "Cutral-Có",
       "countryCode": "AR",
       "stateCode": "Q",
       "latitude": "-38.93424000",
-      "longitude": "-69.23052000"
+      "longitude": "-69.23052000",
+      "locales": [
+         {
+            "AR": "كوترال-كو"
+         }
+      ]
    },
    {
       "name": "Departamento de Aluminé",
       "countryCode": "AR",
       "stateCode": "Q",
       "latitude": "-39.16667000",
-      "longitude": "-71.00000000"
+      "longitude": "-71.00000000",
+      "locales": [
+         {
+            "AR": "قسم الألومينيه"
+         }
+      ]
    },
    {
       "name": "Departamento de Añelo",
       "countryCode": "AR",
       "stateCode": "Q",
       "latitude": "-38.16667000",
-      "longitude": "-69.00000000"
+      "longitude": "-69.00000000",
+      "locales": [
+         {
+            "AR": "قسم أنيلو"
+         }
+      ]
    },
    {
       "name": "Departamento de Catán-Lil",
       "countryCode": "AR",
       "stateCode": "Q",
       "latitude": "-39.50000000",
-      "longitude": "-70.33333000"
+      "longitude": "-70.33333000",
+      "locales": [
+         {
+            "AR": "قسم كاتان ليل"
+         }
+      ]
    },
    {
       "name": "Departamento de Chos-Malal",
       "countryCode": "AR",
       "stateCode": "Q",
       "latitude": "-36.91667000",
-      "longitude": "-70.16667000"
+      "longitude": "-70.16667000",
+      "locales": [
+         {
+            "AR": "قسم دي تشوس ملال"
+         }
+      ]
    },
    {
       "name": "Departamento de Collón-Curá",
       "countryCode": "AR",
       "stateCode": "Q",
       "latitude": "-40.08333000",
-      "longitude": "-70.16667000"
+      "longitude": "-70.16667000",
+      "locales": [
+         {
+            "AR": "Departamento de Collón-Curá"
+         }
+      ]
    },
    {
       "name": "Departamento de Confluencia",
       "countryCode": "AR",
       "stateCode": "Q",
       "latitude": "-38.83333000",
-      "longitude": "-68.83333000"
+      "longitude": "-68.83333000",
+      "locales": [
+         {
+            "AR": "قسم الكونفلونسيا"
+         }
+      ]
    },
    {
       "name": "Departamento de Lácar",
       "countryCode": "AR",
       "stateCode": "Q",
       "latitude": "-40.25000000",
-      "longitude": "-71.20000000"
+      "longitude": "-71.20000000",
+      "locales": [
+         {
+            "AR": "قسم لاكار"
+         }
+      ]
    },
    {
       "name": "Departamento de Minas",
       "countryCode": "AR",
       "stateCode": "Q",
       "latitude": "-36.83333000",
-      "longitude": "-70.83333000"
+      "longitude": "-70.83333000",
+      "locales": [
+         {
+            "AR": "قسم دي ميناس"
+         }
+      ]
    },
    {
       "name": "Departamento de Zapala",
       "countryCode": "AR",
       "stateCode": "Q",
       "latitude": "-39.00000000",
-      "longitude": "-69.83333000"
+      "longitude": "-69.83333000",
+      "locales": [
+         {
+            "AR": "قسم دي زابالا"
+         }
+      ]
    },
    {
       "name": "El Huecú",
       "countryCode": "AR",
       "stateCode": "Q",
       "latitude": "-37.64522000",
-      "longitude": "-70.58006000"
+      "longitude": "-70.58006000",
+      "locales": [
+         {
+            "AR": "إل هويكو"
+         }
+      ]
    },
    {
       "name": "Junín de los Andes",
       "countryCode": "AR",
       "stateCode": "Q",
       "latitude": "-39.95043000",
-      "longitude": "-71.06936000"
+      "longitude": "-71.06936000",
+      "locales": [
+         {
+            "AR": "جونين دي لوس الأنديز"
+         }
+      ]
    },
    {
       "name": "Las Coloradas",
       "countryCode": "AR",
       "stateCode": "Q",
       "latitude": "-39.55534000",
-      "longitude": "-70.59491000"
+      "longitude": "-70.59491000",
+      "locales": [
+         {
+            "AR": "لاس كولوراداس"
+         }
+      ]
    },
    {
       "name": "Las Lajas",
       "countryCode": "AR",
       "stateCode": "Q",
       "latitude": "-38.52322000",
-      "longitude": "-70.36745000"
+      "longitude": "-70.36745000",
+      "locales": [
+         {
+            "AR": "لاس لاخاس"
+         }
+      ]
    },
    {
       "name": "Las Ovejas",
       "countryCode": "AR",
       "stateCode": "Q",
       "latitude": "-36.98881000",
-      "longitude": "-70.74991000"
+      "longitude": "-70.74991000",
+      "locales": [
+         {
+            "AR": "لاس أوفيخاس"
+         }
+      ]
    },
    {
       "name": "Loncopué",
       "countryCode": "AR",
       "stateCode": "Q",
       "latitude": "-38.07284000",
-      "longitude": "-70.61609000"
+      "longitude": "-70.61609000",
+      "locales": [
+         {
+            "AR": "لونكوبوي"
+         }
+      ]
    },
    {
       "name": "Mariano Moreno",
       "countryCode": "AR",
       "stateCode": "Q",
       "latitude": "-38.75029000",
-      "longitude": "-70.02367000"
+      "longitude": "-70.02367000",
+      "locales": [
+         {
+            "AR": "ماريانو مورينو"
+         }
+      ]
    },
    {
       "name": "Neuquén",
       "countryCode": "AR",
       "stateCode": "Q",
       "latitude": "-38.95161000",
-      "longitude": "-68.05910000"
+      "longitude": "-68.05910000",
+      "locales": [
+         {
+            "AR": "نيوكوين"
+         }
+      ]
    },
    {
       "name": "Picún Leufú",
       "countryCode": "AR",
       "stateCode": "Q",
       "latitude": "-39.51614000",
-      "longitude": "-69.28765000"
+      "longitude": "-69.28765000",
+      "locales": [
+         {
+            "AR": "بيكون ليوفو"
+         }
+      ]
    },
    {
       "name": "Piedra del Águila",
       "countryCode": "AR",
       "stateCode": "Q",
       "latitude": "-40.04811000",
-      "longitude": "-70.07410000"
+      "longitude": "-70.07410000",
+      "locales": [
+         {
+            "AR": "بيدرا ديل أغيلا"
+         }
+      ]
    },
    {
       "name": "Plaza Huincul",
       "countryCode": "AR",
       "stateCode": "Q",
       "latitude": "-38.92598000",
-      "longitude": "-69.20863000"
+      "longitude": "-69.20863000",
+      "locales": [
+         {
+            "AR": "بلازا هوينكول"
+         }
+      ]
    },
    {
       "name": "Plottier",
       "countryCode": "AR",
       "stateCode": "Q",
       "latitude": "-38.96667000",
-      "longitude": "-68.23333000"
+      "longitude": "-68.23333000",
+      "locales": [
+         {
+            "AR": "بلوتييه"
+         }
+      ]
    },
    {
       "name": "San Martín de los Andes",
       "countryCode": "AR",
       "stateCode": "Q",
       "latitude": "-40.15789000",
-      "longitude": "-71.35337000"
+      "longitude": "-71.35337000",
+      "locales": [
+         {
+            "AR": "سان مارتين دي لوس أنديس"
+         }
+      ]
    },
    {
       "name": "Senillosa",
       "countryCode": "AR",
       "stateCode": "Q",
       "latitude": "-39.01412000",
-      "longitude": "-68.43281000"
+      "longitude": "-68.43281000",
+      "locales": [
+         {
+            "AR": "سينيلوسا"
+         }
+      ]
    },
    {
       "name": "Villa La Angostura",
       "countryCode": "AR",
       "stateCode": "Q",
       "latitude": "-40.76173000",
-      "longitude": "-71.64631000"
+      "longitude": "-71.64631000",
+      "locales": [
+         {
+            "AR": "فيلا لا أنجوستورا"
+         }
+      ]
    },
    {
       "name": "Vista Alegre",
       "countryCode": "AR",
       "stateCode": "Q",
       "latitude": "-38.75000000",
-      "longitude": "-68.18333000"
+      "longitude": "-68.18333000",
+      "locales": [
+         {
+            "AR": "فيستا أليغري"
+         }
+      ]
    },
    {
       "name": "Zapala",
       "countryCode": "AR",
       "stateCode": "Q",
       "latitude": "-38.89916000",
-      "longitude": "-70.05442000"
+      "longitude": "-70.05442000",
+      "locales": [
+         {
+            "AR": "زابالا"
+         }
+      ]
    }
 ]

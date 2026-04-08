@@ -2,6 +2,11 @@
    {
       "name": "Sur",
       "countryCode": "OM",
-      "stateCode": "SH"
+      "stateCode": "SH",
+      "locales": [
+         {
+            "AR": "صور"
+         }
+      ]
    }
 ]

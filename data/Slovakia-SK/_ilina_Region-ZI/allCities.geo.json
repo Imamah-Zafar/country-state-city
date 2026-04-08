@@ -4,244 +4,419 @@
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "49.22404000",
-      "longitude": "18.55878000"
+      "longitude": "18.55878000",
+      "locales": [
+         {
+            "AR": "بايتشا"
+         }
+      ]
    },
    {
       "name": "Dolný Kubín",
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "49.20983000",
-      "longitude": "19.30341000"
+      "longitude": "19.30341000",
+      "locales": [
+         {
+            "AR": "دولني كوبين"
+         }
+      ]
    },
    {
       "name": "Hybe",
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "49.04439000",
-      "longitude": "19.82895000"
+      "longitude": "19.82895000",
+      "locales": [
+         {
+            "AR": "هايبي"
+         }
+      ]
    },
    {
       "name": "Krasňany",
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "49.21491000",
-      "longitude": "18.88718000"
+      "longitude": "18.88718000",
+      "locales": [
+         {
+            "AR": "كراساني"
+         }
+      ]
    },
    {
       "name": "Kysucké Nové Mesto",
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "49.30000000",
-      "longitude": "18.78333000"
+      "longitude": "18.78333000",
+      "locales": [
+         {
+            "AR": "كيسوكي نوفي ميستو"
+         }
+      ]
    },
    {
       "name": "Liptovský Hrádok",
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "49.03962000",
-      "longitude": "19.72335000"
+      "longitude": "19.72335000",
+      "locales": [
+         {
+            "AR": "ليبتوفسكي هرادوك"
+         }
+      ]
    },
    {
       "name": "Liptovský Mikuláš",
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "49.08061000",
-      "longitude": "19.62218000"
+      "longitude": "19.62218000",
+      "locales": [
+         {
+            "AR": "ليبتوفسكي ميكولاش"
+         }
+      ]
    },
    {
       "name": "Lúčky",
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "49.12944000",
-      "longitude": "19.40228000"
+      "longitude": "19.40228000",
+      "locales": [
+         {
+            "AR": "محظوظ"
+         }
+      ]
    },
    {
       "name": "Martin",
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "49.06651000",
-      "longitude": "18.92399000"
+      "longitude": "18.92399000",
+      "locales": [
+         {
+            "AR": "مارتن"
+         }
+      ]
    },
    {
       "name": "Nižná",
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "49.31046000",
-      "longitude": "19.52428000"
+      "longitude": "19.52428000",
+      "locales": [
+         {
+            "AR": "نيجنا"
+         }
+      ]
    },
    {
       "name": "Námestovo",
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "49.40790000",
-      "longitude": "19.48032000"
+      "longitude": "19.48032000",
+      "locales": [
+         {
+            "AR": "ناميستوفو"
+         }
+      ]
    },
    {
       "name": "Okres Bytča",
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "49.22267000",
-      "longitude": "18.55844000"
+      "longitude": "18.55844000",
+      "locales": [
+         {
+            "AR": "أوكريس بايتشا"
+         }
+      ]
    },
    {
       "name": "Okres Dolný Kubín",
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "49.20000000",
-      "longitude": "19.30000000"
+      "longitude": "19.30000000",
+      "locales": [
+         {
+            "AR": "أوكريس دولني كوبين"
+         }
+      ]
    },
    {
       "name": "Okres Kysucké Nové Mesto",
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "49.30206000",
-      "longitude": "18.78603000"
+      "longitude": "18.78603000",
+      "locales": [
+         {
+            "AR": "أوكريس كيسوكي نوفي ميستو"
+         }
+      ]
    },
    {
       "name": "Okres Liptovský Mikuláš",
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "49.08333000",
-      "longitude": "19.61667000"
+      "longitude": "19.61667000",
+      "locales": [
+         {
+            "AR": "أوكريس ليبتوفسكي ميكولاش"
+         }
+      ]
    },
    {
       "name": "Okres Martin",
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "49.06667000",
-      "longitude": "18.93333000"
+      "longitude": "18.93333000",
+      "locales": [
+         {
+            "AR": "أوكريس مارتن"
+         }
+      ]
    },
    {
       "name": "Okres Namestovo",
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "49.40651000",
-      "longitude": "19.47670000"
+      "longitude": "19.47670000",
+      "locales": [
+         {
+            "AR": "أوكريس ناميستوفو"
+         }
+      ]
    },
    {
       "name": "Okres Ružomberok",
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "49.07494000",
-      "longitude": "19.30083000"
+      "longitude": "19.30083000",
+      "locales": [
+         {
+            "AR": "أوكريس روجومبيروك"
+         }
+      ]
    },
    {
       "name": "Okres Turčianske Teplice",
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "48.86283000",
-      "longitude": "18.85759000"
+      "longitude": "18.85759000",
+      "locales": [
+         {
+            "AR": "أوكريس تورتشيانسكي تبليتسه"
+         }
+      ]
    },
    {
       "name": "Okres Tvrdošín",
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "49.33421000",
-      "longitude": "19.55461000"
+      "longitude": "19.55461000",
+      "locales": [
+         {
+            "AR": "أوكريس تفردوسين"
+         }
+      ]
    },
    {
       "name": "Okres Čadca",
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "49.43333000",
-      "longitude": "18.78333000"
+      "longitude": "18.78333000",
+      "locales": [
+         {
+            "AR": "أوكريس كادكا"
+         }
+      ]
    },
    {
       "name": "Okres Žilina",
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "49.22303000",
-      "longitude": "18.74044000"
+      "longitude": "18.74044000",
+      "locales": [
+         {
+            "AR": "أوكريس زيلينا"
+         }
+      ]
    },
    {
       "name": "Oravská Lesná",
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "49.36672000",
-      "longitude": "19.18093000"
+      "longitude": "19.18093000",
+      "locales": [
+         {
+            "AR": "أورافسكا ليسنا"
+         }
+      ]
    },
    {
       "name": "Oravský Podzámok",
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "49.25939000",
-      "longitude": "19.35690000"
+      "longitude": "19.35690000",
+      "locales": [
+         {
+            "AR": "أورافسكي بودزاموك"
+         }
+      ]
    },
    {
       "name": "Pribylina",
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "49.09950000",
-      "longitude": "19.79427000"
+      "longitude": "19.79427000",
+      "locales": [
+         {
+            "AR": "بريبيلينا"
+         }
+      ]
    },
    {
       "name": "Rajec",
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "49.08899000",
-      "longitude": "18.64007000"
+      "longitude": "18.64007000",
+      "locales": [
+         {
+            "AR": "راجيك"
+         }
+      ]
    },
    {
       "name": "Ružomberok",
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "49.07480000",
-      "longitude": "19.30751000"
+      "longitude": "19.30751000",
+      "locales": [
+         {
+            "AR": "روجومبيروك"
+         }
+      ]
    },
    {
       "name": "Terchová",
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "49.25895000",
-      "longitude": "19.02935000"
+      "longitude": "19.02935000",
+      "locales": [
+         {
+            "AR": "تيرشوفا"
+         }
+      ]
    },
    {
       "name": "Trstená",
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "49.36101000",
-      "longitude": "19.61249000"
+      "longitude": "19.61249000",
+      "locales": [
+         {
+            "AR": "ترستينا"
+         }
+      ]
    },
    {
       "name": "Turzovka",
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "49.40429000",
-      "longitude": "18.62258000"
+      "longitude": "18.62258000",
+      "locales": [
+         {
+            "AR": "تورزوفكا"
+         }
+      ]
    },
    {
       "name": "Turčianske Teplice",
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "48.86225000",
-      "longitude": "18.86048000"
+      "longitude": "18.86048000",
+      "locales": [
+         {
+            "AR": "تورتشيانسكي تبليتسه"
+         }
+      ]
    },
    {
       "name": "Tvrdošín",
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "49.33700000",
-      "longitude": "19.55600000"
+      "longitude": "19.55600000",
+      "locales": [
+         {
+            "AR": "تفردوسين"
+         }
+      ]
    },
    {
       "name": "Vrútky",
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "49.11328000",
-      "longitude": "18.91714000"
+      "longitude": "18.91714000",
+      "locales": [
+         {
+            "AR": "فروتكي"
+         }
+      ]
    },
    {
       "name": "Čadca",
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "49.43503000",
-      "longitude": "18.78895000"
+      "longitude": "18.78895000",
+      "locales": [
+         {
+            "AR": "شادكا"
+         }
+      ]
    },
    {
       "name": "Žilina",
       "countryCode": "SK",
       "stateCode": "ZI",
       "latitude": "49.22315000",
-      "longitude": "18.73941000"
+      "longitude": "18.73941000",
+      "locales": [
+         {
+            "AR": "زيلينا"
+         }
+      ]
    }
 ]

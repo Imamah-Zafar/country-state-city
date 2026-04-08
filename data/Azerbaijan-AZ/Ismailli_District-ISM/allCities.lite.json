@@ -2,11 +2,21 @@
    {
       "name": "Basqal",
       "countryCode": "AZ",
-      "stateCode": "ISM"
+      "stateCode": "ISM",
+      "locales": [
+         {
+            "AR": "باسقال"
+         }
+      ]
    },
    {
       "name": "İsmayıllı",
       "countryCode": "AZ",
-      "stateCode": "ISM"
+      "stateCode": "ISM",
+      "locales": [
+         {
+            "AR": "إسماعيلي"
+         }
+      ]
    }
 ]

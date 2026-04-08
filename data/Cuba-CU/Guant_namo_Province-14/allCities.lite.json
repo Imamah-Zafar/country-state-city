@@ -2,31 +2,61 @@
    {
       "name": "Baracoa",
       "countryCode": "CU",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "باراكوا"
+         }
+      ]
    },
    {
       "name": "Guantánamo",
       "countryCode": "CU",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "غوانتانامو"
+         }
+      ]
    },
    {
       "name": "Maisí",
       "countryCode": "CU",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "مايسي"
+         }
+      ]
    },
    {
       "name": "Municipio de Guantánamo",
       "countryCode": "CU",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "بلدية غوانتانامو"
+         }
+      ]
    },
    {
       "name": "Río Guayabal de Yateras",
       "countryCode": "CU",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "ريو غوايابال دي ياتيراس"
+         }
+      ]
    },
    {
       "name": "San Antonio del Sur",
       "countryCode": "CU",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "سان أنطونيو ديل سور"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Madona",
       "countryCode": "LV",
-      "stateCode": "059"
+      "stateCode": "059",
+      "locales": [
+         {
+            "AR": "مادونا"
+         }
+      ]
    }
 ]

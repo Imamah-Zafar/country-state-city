@@ -4,83 +4,143 @@
       "countryCode": "TR",
       "stateCode": "60",
       "latitude": "40.37583000",
-      "longitude": "36.90444000"
+      "longitude": "36.90444000",
+      "locales": [
+         {
+            "AR": "ألموس"
+         }
+      ]
    },
    {
       "name": "Artova",
       "countryCode": "TR",
       "stateCode": "60",
       "latitude": "40.11578000",
-      "longitude": "36.30010000"
+      "longitude": "36.30010000",
+      "locales": [
+         {
+            "AR": "أرتوفا"
+         }
+      ]
    },
    {
       "name": "Başçiftlik",
       "countryCode": "TR",
       "stateCode": "60",
       "latitude": "40.54694000",
-      "longitude": "37.16917000"
+      "longitude": "37.16917000",
+      "locales": [
+         {
+            "AR": "باشيشيفتليك"
+         }
+      ]
    },
    {
       "name": "Erbaa",
       "countryCode": "TR",
       "stateCode": "60",
       "latitude": "40.71390000",
-      "longitude": "36.59364000"
+      "longitude": "36.59364000",
+      "locales": [
+         {
+            "AR": "اربعة"
+         }
+      ]
    },
    {
       "name": "Niksar",
       "countryCode": "TR",
       "stateCode": "60",
       "latitude": "40.60509000",
-      "longitude": "36.97174000"
+      "longitude": "36.97174000",
+      "locales": [
+         {
+            "AR": "نيكسار"
+         }
+      ]
    },
    {
       "name": "Pazar",
       "countryCode": "TR",
       "stateCode": "60",
       "latitude": "40.27652000",
-      "longitude": "36.28347000"
+      "longitude": "36.28347000",
+      "locales": [
+         {
+            "AR": "بازار"
+         }
+      ]
    },
    {
       "name": "Reşadiye",
       "countryCode": "TR",
       "stateCode": "60",
       "latitude": "40.43284000",
-      "longitude": "37.37652000"
+      "longitude": "37.37652000",
+      "locales": [
+         {
+            "AR": "رشادية"
+         }
+      ]
    },
    {
       "name": "Sulusaray",
       "countryCode": "TR",
       "stateCode": "60",
       "latitude": "39.99389000",
-      "longitude": "36.08404000"
+      "longitude": "36.08404000",
+      "locales": [
+         {
+            "AR": "سولوساراي"
+         }
+      ]
    },
    {
       "name": "Tokat",
       "countryCode": "TR",
       "stateCode": "60",
       "latitude": "40.31389000",
-      "longitude": "36.55444000"
+      "longitude": "36.55444000",
+      "locales": [
+         {
+            "AR": "توكات"
+         }
+      ]
    },
    {
       "name": "Turhal",
       "countryCode": "TR",
       "stateCode": "60",
       "latitude": "40.38750000",
-      "longitude": "36.08111000"
+      "longitude": "36.08111000",
+      "locales": [
+         {
+            "AR": "تورحال"
+         }
+      ]
    },
    {
       "name": "Yeşilyurt İlçesi",
       "countryCode": "TR",
       "stateCode": "60",
       "latitude": "39.99916000",
-      "longitude": "36.23479000"
+      "longitude": "36.23479000",
+      "locales": [
+         {
+            "AR": "يشيليورت إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Zile",
       "countryCode": "TR",
       "stateCode": "60",
       "latitude": "40.30306000",
-      "longitude": "35.88639000"
+      "longitude": "35.88639000",
+      "locales": [
+         {
+            "AR": "زيلي"
+         }
+      ]
    }
 ]

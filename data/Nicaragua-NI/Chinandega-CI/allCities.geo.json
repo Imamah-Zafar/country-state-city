@@ -4,83 +4,143 @@
       "countryCode": "NI",
       "stateCode": "CI",
       "latitude": "12.57758000",
-      "longitude": "-87.02705000"
+      "longitude": "-87.02705000",
+      "locales": [
+         {
+            "AR": "تشيتشيغالبا"
+         }
+      ]
    },
    {
       "name": "Chinandega",
       "countryCode": "NI",
       "stateCode": "CI",
       "latitude": "12.62937000",
-      "longitude": "-87.13105000"
+      "longitude": "-87.13105000",
+      "locales": [
+         {
+            "AR": "شينانديجا"
+         }
+      ]
    },
    {
       "name": "Cinco Pinos",
       "countryCode": "NI",
       "stateCode": "CI",
       "latitude": "13.22956000",
-      "longitude": "-86.86808000"
+      "longitude": "-86.86808000",
+      "locales": [
+         {
+            "AR": "سينكو بينوس"
+         }
+      ]
    },
    {
       "name": "Corinto",
       "countryCode": "NI",
       "stateCode": "CI",
       "latitude": "12.48250000",
-      "longitude": "-87.17304000"
+      "longitude": "-87.17304000",
+      "locales": [
+         {
+            "AR": "كورينتو"
+         }
+      ]
    },
    {
       "name": "El Realejo",
       "countryCode": "NI",
       "stateCode": "CI",
       "latitude": "12.54333000",
-      "longitude": "-87.16517000"
+      "longitude": "-87.16517000",
+      "locales": [
+         {
+            "AR": "رياليخو"
+         }
+      ]
    },
    {
       "name": "El Viejo",
       "countryCode": "NI",
       "stateCode": "CI",
       "latitude": "12.66348000",
-      "longitude": "-87.16663000"
+      "longitude": "-87.16663000",
+      "locales": [
+         {
+            "AR": "إل فيجو"
+         }
+      ]
    },
    {
       "name": "Jiquilillo",
       "countryCode": "NI",
       "stateCode": "CI",
       "latitude": "12.74593000",
-      "longitude": "-87.45160000"
+      "longitude": "-87.45160000",
+      "locales": [
+         {
+            "AR": "جيكيليلو"
+         }
+      ]
    },
    {
       "name": "Municipio de San Francisco del Norte",
       "countryCode": "NI",
       "stateCode": "CI",
       "latitude": "13.21187000",
-      "longitude": "-86.77107000"
+      "longitude": "-86.77107000",
+      "locales": [
+         {
+            "AR": "بلدية سان فرانسيسكو ديل نورتي"
+         }
+      ]
    },
    {
       "name": "Posoltega",
       "countryCode": "NI",
       "stateCode": "CI",
       "latitude": "12.54422000",
-      "longitude": "-86.97982000"
+      "longitude": "-86.97982000",
+      "locales": [
+         {
+            "AR": "بوسولتيجا"
+         }
+      ]
    },
    {
       "name": "Puerto Morazán",
       "countryCode": "NI",
       "stateCode": "CI",
       "latitude": "12.85042000",
-      "longitude": "-87.17167000"
+      "longitude": "-87.17167000",
+      "locales": [
+         {
+            "AR": "بويرتو مورازان"
+         }
+      ]
    },
    {
       "name": "Santo Tomás del Norte",
       "countryCode": "NI",
       "stateCode": "CI",
       "latitude": "13.18610000",
-      "longitude": "-86.92267000"
+      "longitude": "-86.92267000",
+      "locales": [
+         {
+            "AR": "سانتو توماس ديل نورتي"
+         }
+      ]
    },
    {
       "name": "Somotillo",
       "countryCode": "NI",
       "stateCode": "CI",
       "latitude": "13.04387000",
-      "longitude": "-86.90506000"
+      "longitude": "-86.90506000",
+      "locales": [
+         {
+            "AR": "سوموتيلو"
+         }
+      ]
    }
 ]

@@ -4,55 +4,95 @@
       "countryCode": "EG",
       "stateCode": "BH",
       "latitude": "30.91018000",
-      "longitude": "30.17438000"
+      "longitude": "30.17438000",
+      "locales": [
+         {
+            "AR": "أبو المطامير"
+         }
+      ]
    },
    {
       "name": "Ad Dilinjāt",
       "countryCode": "EG",
       "stateCode": "BH",
       "latitude": "30.82796000",
-      "longitude": "30.53552000"
+      "longitude": "30.53552000",
+      "locales": [
+         {
+            "AR": "الدلنجات"
+         }
+      ]
    },
    {
       "name": "Damanhūr",
       "countryCode": "EG",
       "stateCode": "BH",
       "latitude": "31.03408000",
-      "longitude": "30.46823000"
+      "longitude": "30.46823000",
+      "locales": [
+         {
+            "AR": "دمنهور"
+         }
+      ]
    },
    {
       "name": "Idkū",
       "countryCode": "EG",
       "stateCode": "BH",
       "latitude": "31.30730000",
-      "longitude": "30.29810000"
+      "longitude": "30.29810000",
+      "locales": [
+         {
+            "AR": "إدكو"
+         }
+      ]
    },
    {
       "name": "Kafr ad Dawwār",
       "countryCode": "EG",
       "stateCode": "BH",
       "latitude": "31.13379000",
-      "longitude": "30.12969000"
+      "longitude": "30.12969000",
+      "locales": [
+         {
+            "AR": "كفر الدوار"
+         }
+      ]
    },
    {
       "name": "Kawm Ḩamādah",
       "countryCode": "EG",
       "stateCode": "BH",
       "latitude": "30.76128000",
-      "longitude": "30.69972000"
+      "longitude": "30.69972000",
+      "locales": [
+         {
+            "AR": "كوم حمادة"
+         }
+      ]
    },
    {
       "name": "Rosetta",
       "countryCode": "EG",
       "stateCode": "BH",
       "latitude": "31.39951000",
-      "longitude": "30.41718000"
+      "longitude": "30.41718000",
+      "locales": [
+         {
+            "AR": "رشيد"
+         }
+      ]
    },
    {
       "name": "Ḩawsh ‘Īsá",
       "countryCode": "EG",
       "stateCode": "BH",
       "latitude": "30.91280000",
-      "longitude": "30.29019000"
+      "longitude": "30.29019000",
+      "locales": [
+         {
+            "AR": "حوش عيسى"
+         }
+      ]
    }
 ]

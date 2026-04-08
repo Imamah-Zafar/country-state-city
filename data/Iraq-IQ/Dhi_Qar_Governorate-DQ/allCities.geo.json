@@ -4,20 +4,35 @@
       "countryCode": "IQ",
       "stateCode": "DQ",
       "latitude": "31.40906000",
-      "longitude": "46.17270000"
+      "longitude": "46.17270000",
+      "locales": [
+         {
+            "AR": "الشطرة"
+         }
+      ]
    },
    {
       "name": "Nasiriyah",
       "countryCode": "IQ",
       "stateCode": "DQ",
       "latitude": "31.05799000",
-      "longitude": "46.25726000"
+      "longitude": "46.25726000",
+      "locales": [
+         {
+            "AR": "الناصرية"
+         }
+      ]
    },
    {
       "name": "Nāḩiyat al Fuhūd",
       "countryCode": "IQ",
       "stateCode": "DQ",
       "latitude": "30.96972000",
-      "longitude": "46.72278000"
+      "longitude": "46.72278000",
+      "locales": [
+         {
+            "AR": "ناحية الفهود"
+         }
+      ]
    }
 ]

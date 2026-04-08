@@ -2,31 +2,61 @@
    {
       "name": "Altunhisar",
       "countryCode": "TR",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "التونحصار"
+         }
+      ]
    },
    {
       "name": "Bor",
       "countryCode": "TR",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "بور"
+         }
+      ]
    },
    {
       "name": "Niğde",
       "countryCode": "TR",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "نيغدة"
+         }
+      ]
    },
    {
       "name": "Ulukisla",
       "countryCode": "TR",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "أولوكيسلا"
+         }
+      ]
    },
    {
       "name": "Çamardı İlçesi",
       "countryCode": "TR",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "كاماردي إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Çiftlik",
       "countryCode": "TR",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "شيفتليك"
+         }
+      ]
    }
 ]

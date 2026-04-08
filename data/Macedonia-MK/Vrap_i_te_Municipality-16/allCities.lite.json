@@ -2,16 +2,31 @@
    {
       "name": "Dobri Dol",
       "countryCode": "MK",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "دوبري دول"
+         }
+      ]
    },
    {
       "name": "Negotino",
       "countryCode": "MK",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "نيجوتينو"
+         }
+      ]
    },
    {
       "name": "Vrapčište",
       "countryCode": "MK",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "الحقيقة"
+         }
+      ]
    }
 ]

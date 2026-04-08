@@ -2,121 +2,241 @@
    {
       "name": "Azuay",
       "isoCode": "A",
-      "countryCode": "EC"
+      "countryCode": "EC",
+      "locales": [
+         {
+            "AR": "أزواي"
+         }
+      ]
    },
    {
       "name": "Bolívar",
       "isoCode": "B",
-      "countryCode": "EC"
+      "countryCode": "EC",
+      "locales": [
+         {
+            "AR": "بوليفار"
+         }
+      ]
    },
    {
       "name": "Carchi",
       "isoCode": "C",
-      "countryCode": "EC"
+      "countryCode": "EC",
+      "locales": [
+         {
+            "AR": "كارشي"
+         }
+      ]
    },
    {
       "name": "Orellana",
       "isoCode": "D",
-      "countryCode": "EC"
+      "countryCode": "EC",
+      "locales": [
+         {
+            "AR": "أوريانا"
+         }
+      ]
    },
    {
       "name": "Esmeraldas",
       "isoCode": "E",
-      "countryCode": "EC"
+      "countryCode": "EC",
+      "locales": [
+         {
+            "AR": "إزميرالداس"
+         }
+      ]
    },
    {
       "name": "Cañar",
       "isoCode": "F",
-      "countryCode": "EC"
+      "countryCode": "EC",
+      "locales": [
+         {
+            "AR": "كانيار"
+         }
+      ]
    },
    {
       "name": "Guayas",
       "isoCode": "G",
-      "countryCode": "EC"
+      "countryCode": "EC",
+      "locales": [
+         {
+            "AR": "غواياس"
+         }
+      ]
    },
    {
       "name": "Chimborazo",
       "isoCode": "H",
-      "countryCode": "EC"
+      "countryCode": "EC",
+      "locales": [
+         {
+            "AR": "شيمبورازو"
+         }
+      ]
    },
    {
       "name": "Imbabura",
       "isoCode": "I",
-      "countryCode": "EC"
+      "countryCode": "EC",
+      "locales": [
+         {
+            "AR": "إمبابورا"
+         }
+      ]
    },
    {
       "name": "Loja",
       "isoCode": "L",
-      "countryCode": "EC"
+      "countryCode": "EC",
+      "locales": [
+         {
+            "AR": "لوخا"
+         }
+      ]
    },
    {
       "name": "Manabí",
       "isoCode": "M",
-      "countryCode": "EC"
+      "countryCode": "EC",
+      "locales": [
+         {
+            "AR": "مانابي"
+         }
+      ]
    },
    {
       "name": "Napo",
       "isoCode": "N",
-      "countryCode": "EC"
+      "countryCode": "EC",
+      "locales": [
+         {
+            "AR": "نابو"
+         }
+      ]
    },
    {
       "name": "El Oro",
       "isoCode": "O",
-      "countryCode": "EC"
+      "countryCode": "EC",
+      "locales": [
+         {
+            "AR": "الاورو"
+         }
+      ]
    },
    {
       "name": "Pichincha",
       "isoCode": "P",
-      "countryCode": "EC"
+      "countryCode": "EC",
+      "locales": [
+         {
+            "AR": "بيتشينشا"
+         }
+      ]
    },
    {
       "name": "Los Ríos",
       "isoCode": "R",
-      "countryCode": "EC"
+      "countryCode": "EC",
+      "locales": [
+         {
+            "AR": "لوس ريوس"
+         }
+      ]
    },
    {
       "name": "Morona-Santiago",
       "isoCode": "S",
-      "countryCode": "EC"
+      "countryCode": "EC",
+      "locales": [
+         {
+            "AR": "مورونا سانتياغو"
+         }
+      ]
    },
    {
       "name": "Santo Domingo de los Tsáchilas",
       "isoCode": "SD",
-      "countryCode": "EC"
+      "countryCode": "EC",
+      "locales": [
+         {
+            "AR": "سانتو دومينغو دي لوس تساتشيلاس"
+         }
+      ]
    },
    {
       "name": "Santa Elena",
       "isoCode": "SE",
-      "countryCode": "EC"
+      "countryCode": "EC",
+      "locales": [
+         {
+            "AR": "سانتا ايلينا"
+         }
+      ]
    },
    {
       "name": "Tungurahua",
       "isoCode": "T",
-      "countryCode": "EC"
+      "countryCode": "EC",
+      "locales": [
+         {
+            "AR": "تونغوراهوا"
+         }
+      ]
    },
    {
       "name": "Sucumbíos",
       "isoCode": "U",
-      "countryCode": "EC"
+      "countryCode": "EC",
+      "locales": [
+         {
+            "AR": "سوكومبيوس"
+         }
+      ]
    },
    {
       "name": "Galápagos",
       "isoCode": "W",
-      "countryCode": "EC"
+      "countryCode": "EC",
+      "locales": [
+         {
+            "AR": "غالاباغوس"
+         }
+      ]
    },
    {
       "name": "Cotopaxi",
       "isoCode": "X",
-      "countryCode": "EC"
+      "countryCode": "EC",
+      "locales": [
+         {
+            "AR": "كوتوباكسي"
+         }
+      ]
    },
    {
       "name": "Pastaza",
       "isoCode": "Y",
-      "countryCode": "EC"
+      "countryCode": "EC",
+      "locales": [
+         {
+            "AR": "باستازا"
+         }
+      ]
    },
    {
       "name": "Zamora Chinchipe",
       "isoCode": "Z",
-      "countryCode": "EC"
+      "countryCode": "EC",
+      "locales": [
+         {
+            "AR": "زامورا تشينشيب"
+         }
+      ]
    }
 ]

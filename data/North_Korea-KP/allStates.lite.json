@@ -2,56 +2,111 @@
    {
       "name": "Pyongyang",
       "isoCode": "01",
-      "countryCode": "KP"
+      "countryCode": "KP",
+      "locales": [
+         {
+            "AR": "بيونغ يانغ"
+         }
+      ]
    },
    {
       "name": "South Pyongan Province",
       "isoCode": "02",
-      "countryCode": "KP"
+      "countryCode": "KP",
+      "locales": [
+         {
+            "AR": "مقاطعة بيونغان الجنوبية"
+         }
+      ]
    },
    {
       "name": "North Pyongan Province",
       "isoCode": "03",
-      "countryCode": "KP"
+      "countryCode": "KP",
+      "locales": [
+         {
+            "AR": "مقاطعة شمال بيونغان"
+         }
+      ]
    },
    {
       "name": "Chagang Province",
       "isoCode": "04",
-      "countryCode": "KP"
+      "countryCode": "KP",
+      "locales": [
+         {
+            "AR": "مقاطعة تشاجانج"
+         }
+      ]
    },
    {
       "name": "South Hwanghae Province",
       "isoCode": "05",
-      "countryCode": "KP"
+      "countryCode": "KP",
+      "locales": [
+         {
+            "AR": "مقاطعة هوانغهاي الجنوبية"
+         }
+      ]
    },
    {
       "name": "North Hwanghae Province",
       "isoCode": "06",
-      "countryCode": "KP"
+      "countryCode": "KP",
+      "locales": [
+         {
+            "AR": "مقاطعة هوانغهاي الشمالية"
+         }
+      ]
    },
    {
       "name": "Kangwon Province",
       "isoCode": "07",
-      "countryCode": "KP"
+      "countryCode": "KP",
+      "locales": [
+         {
+            "AR": "مقاطعة كانجوون"
+         }
+      ]
    },
    {
       "name": "South Hamgyong Province",
       "isoCode": "08",
-      "countryCode": "KP"
+      "countryCode": "KP",
+      "locales": [
+         {
+            "AR": "مقاطعة هامغيونغ الجنوبية"
+         }
+      ]
    },
    {
       "name": "North Hamgyong Province",
       "isoCode": "09",
-      "countryCode": "KP"
+      "countryCode": "KP",
+      "locales": [
+         {
+            "AR": "مقاطعة شمال هامغيونغ"
+         }
+      ]
    },
    {
       "name": "Ryanggang Province",
       "isoCode": "10",
-      "countryCode": "KP"
+      "countryCode": "KP",
+      "locales": [
+         {
+            "AR": "مقاطعة ريانغجانج"
+         }
+      ]
    },
    {
       "name": "Rason",
       "isoCode": "13",
-      "countryCode": "KP"
+      "countryCode": "KP",
+      "locales": [
+         {
+            "AR": "راسون"
+         }
+      ]
    }
 ]

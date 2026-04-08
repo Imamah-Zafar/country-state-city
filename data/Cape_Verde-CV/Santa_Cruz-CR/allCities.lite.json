@@ -2,11 +2,21 @@
    {
       "name": "Pedra Badejo",
       "countryCode": "CV",
-      "stateCode": "CR"
+      "stateCode": "CR",
+      "locales": [
+         {
+            "AR": "بيدرا باديجو"
+         }
+      ]
    },
    {
       "name": "Santa Cruz",
       "countryCode": "CV",
-      "stateCode": "CR"
+      "stateCode": "CR",
+      "locales": [
+         {
+            "AR": "سانتا كروز"
+         }
+      ]
    }
 ]

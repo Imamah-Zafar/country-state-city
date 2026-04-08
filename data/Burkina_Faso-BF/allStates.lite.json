@@ -2,286 +2,571 @@
    {
       "name": "Boucle du Mouhoun Region",
       "isoCode": "01",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "منطقة بوكل دو موهون"
+         }
+      ]
    },
    {
       "name": "Cascades Region",
       "isoCode": "02",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "منطقة الشلالات"
+         }
+      ]
    },
    {
       "name": "Centre",
       "isoCode": "03",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مركز"
+         }
+      ]
    },
    {
       "name": "Centre-Est Region",
       "isoCode": "04",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "المنطقة الوسطى الشرقية"
+         }
+      ]
    },
    {
       "name": "Centre-Nord Region",
       "isoCode": "05",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "منطقة وسط الشمال"
+         }
+      ]
    },
    {
       "name": "Centre-Ouest Region",
       "isoCode": "06",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "المنطقة الوسطى الغربية"
+         }
+      ]
    },
    {
       "name": "Centre-Sud Region",
       "isoCode": "07",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "منطقة الجنوب الأوسط"
+         }
+      ]
    },
    {
       "name": "Est Region",
       "isoCode": "08",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "المنطقة الشرقية"
+         }
+      ]
    },
    {
       "name": "Hauts-Bassins Region",
       "isoCode": "09",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "منطقة أوت باسينز"
+         }
+      ]
    },
    {
       "name": "Nord Region, Burkina Faso",
       "isoCode": "10",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "منطقة الشمال، بوركينا فاسو"
+         }
+      ]
    },
    {
       "name": "Plateau-Central Region",
       "isoCode": "11",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "منطقة الهضبة الوسطى"
+         }
+      ]
    },
    {
       "name": "Sahel Region",
       "isoCode": "12",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "منطقة الساحل"
+         }
+      ]
    },
    {
       "name": "Sud-Ouest Region",
       "isoCode": "13",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "المنطقة الجنوبية الغربية"
+         }
+      ]
    },
    {
       "name": "Balé Province",
       "isoCode": "BAL",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة بالي"
+         }
+      ]
    },
    {
       "name": "Bam Province",
       "isoCode": "BAM",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة بم"
+         }
+      ]
    },
    {
       "name": "Banwa Province",
       "isoCode": "BAN",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "محافظة بنوا"
+         }
+      ]
    },
    {
       "name": "Bazèga Province",
       "isoCode": "BAZ",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "محافظة بازيجا"
+         }
+      ]
    },
    {
       "name": "Bougouriba Province",
       "isoCode": "BGR",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "ولاية بوقريبة"
+         }
+      ]
    },
    {
       "name": "Boulgou",
       "isoCode": "BLG",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "بولجو"
+         }
+      ]
    },
    {
       "name": "Comoé Province",
       "isoCode": "COM",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة كوموي"
+         }
+      ]
    },
    {
       "name": "Ganzourgou Province",
       "isoCode": "GAN",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة جانزوركو"
+         }
+      ]
    },
    {
       "name": "Gnagna Province",
       "isoCode": "GNA",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة غنانا"
+         }
+      ]
    },
    {
       "name": "Gourma Province",
       "isoCode": "GOU",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة جورما"
+         }
+      ]
    },
    {
       "name": "Houet Province",
       "isoCode": "HOU",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة الحوت"
+         }
+      ]
    },
    {
       "name": "Ioba Province",
       "isoCode": "IOB",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة إيوبا"
+         }
+      ]
    },
    {
       "name": "Kadiogo Province",
       "isoCode": "KAD",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة كاديوغو"
+         }
+      ]
    },
    {
       "name": "Kénédougou Province",
       "isoCode": "KEN",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة كينيدوغو"
+         }
+      ]
    },
    {
       "name": "Komondjari Province",
       "isoCode": "KMD",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة كومونجاري"
+         }
+      ]
    },
    {
       "name": "Kompienga Province",
       "isoCode": "KMP",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة كومبينجا"
+         }
+      ]
    },
    {
       "name": "Koulpélogo Province",
       "isoCode": "KOP",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة كولبيلوغو"
+         }
+      ]
    },
    {
       "name": "Kossi Province",
       "isoCode": "KOS",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة كوسي"
+         }
+      ]
    },
    {
       "name": "Kouritenga Province",
       "isoCode": "KOT",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة كوريتنجا"
+         }
+      ]
    },
    {
       "name": "Kourwéogo Province",
       "isoCode": "KOW",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة كورويوغو"
+         }
+      ]
    },
    {
       "name": "Léraba Province",
       "isoCode": "LER",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة ليرابا"
+         }
+      ]
    },
    {
       "name": "Loroum Province",
       "isoCode": "LOR",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة لوروم"
+         }
+      ]
    },
    {
       "name": "Mouhoun",
       "isoCode": "MOU",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "موهون"
+         }
+      ]
    },
    {
       "name": "Namentenga Province",
       "isoCode": "NAM",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة نامنتينجا"
+         }
+      ]
    },
    {
       "name": "Nahouri Province",
       "isoCode": "NAO",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "محافظة الناهوري"
+         }
+      ]
    },
    {
       "name": "Nayala Province",
       "isoCode": "NAY",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "ولاية نيالا"
+         }
+      ]
    },
    {
       "name": "Noumbiel Province",
       "isoCode": "NOU",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة نومبيل"
+         }
+      ]
    },
    {
       "name": "Oubritenga Province",
       "isoCode": "OUB",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة أوبريتنغا"
+         }
+      ]
    },
    {
       "name": "Oudalan Province",
       "isoCode": "OUD",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "ولاية أودالان"
+         }
+      ]
    },
    {
       "name": "Passoré Province",
       "isoCode": "PAS",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة باسوري"
+         }
+      ]
    },
    {
       "name": "Poni Province",
       "isoCode": "PON",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة بوني"
+         }
+      ]
    },
    {
       "name": "Séno Province",
       "isoCode": "SEN",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة سينو"
+         }
+      ]
    },
    {
       "name": "Sissili Province",
       "isoCode": "SIS",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة سيسيلي"
+         }
+      ]
    },
    {
       "name": "Sanmatenga Province",
       "isoCode": "SMT",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة سانماتنجا"
+         }
+      ]
    },
    {
       "name": "Sanguié Province",
       "isoCode": "SNG",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة سانغيي"
+         }
+      ]
    },
    {
       "name": "Soum Province",
       "isoCode": "SOM",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "محافظة سوم"
+         }
+      ]
    },
    {
       "name": "Sourou Province",
       "isoCode": "SOR",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة سورو"
+         }
+      ]
    },
    {
       "name": "Tapoa Province",
       "isoCode": "TAP",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة تابوا"
+         }
+      ]
    },
    {
       "name": "Tuy Province",
       "isoCode": "TUI",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة توي"
+         }
+      ]
    },
    {
       "name": "Yagha Province",
       "isoCode": "YAG",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة ياغا"
+         }
+      ]
    },
    {
       "name": "Yatenga Province",
       "isoCode": "YAT",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة ياتينجا"
+         }
+      ]
    },
    {
       "name": "Ziro Province",
       "isoCode": "ZIR",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة زيرو"
+         }
+      ]
    },
    {
       "name": "Zondoma Province",
       "isoCode": "ZON",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة زوندوما"
+         }
+      ]
    },
    {
       "name": "Zoundwéogo Province",
       "isoCode": "ZOU",
-      "countryCode": "BF"
+      "countryCode": "BF",
+      "locales": [
+         {
+            "AR": "مقاطعة زوندويوغو"
+         }
+      ]
    }
 ]

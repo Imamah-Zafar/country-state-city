@@ -2,31 +2,61 @@
    {
       "name": "Southern District",
       "isoCode": "D",
-      "countryCode": "IL"
+      "countryCode": "IL",
+      "locales": [
+         {
+            "AR": "المنطقة الجنوبية"
+         }
+      ]
    },
    {
       "name": "Haifa District",
       "isoCode": "HA",
-      "countryCode": "IL"
+      "countryCode": "IL",
+      "locales": [
+         {
+            "AR": "منطقة حيفا"
+         }
+      ]
    },
    {
       "name": "Jerusalem District",
       "isoCode": "JM",
-      "countryCode": "IL"
+      "countryCode": "IL",
+      "locales": [
+         {
+            "AR": "منطقة القدس"
+         }
+      ]
    },
    {
       "name": "Central District",
       "isoCode": "M",
-      "countryCode": "IL"
+      "countryCode": "IL",
+      "locales": [
+         {
+            "AR": "المنطقة الوسطى"
+         }
+      ]
    },
    {
       "name": "Tel Aviv District",
       "isoCode": "TA",
-      "countryCode": "IL"
+      "countryCode": "IL",
+      "locales": [
+         {
+            "AR": "منطقة تل أبيب"
+         }
+      ]
    },
    {
       "name": "Northern District",
       "isoCode": "Z",
-      "countryCode": "IL"
+      "countryCode": "IL",
+      "locales": [
+         {
+            "AR": "المنطقة الشمالية"
+         }
+      ]
    }
 ]

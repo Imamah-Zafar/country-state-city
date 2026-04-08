@@ -2,16 +2,31 @@
    {
       "name": "Al Mishkhāb",
       "countryCode": "IQ",
-      "stateCode": "NA"
+      "stateCode": "NA",
+      "locales": [
+         {
+            "AR": "المشخاب"
+         }
+      ]
    },
    {
       "name": "Kufa",
       "countryCode": "IQ",
-      "stateCode": "NA"
+      "stateCode": "NA",
+      "locales": [
+         {
+            "AR": "الكوفة"
+         }
+      ]
    },
    {
       "name": "Najaf",
       "countryCode": "IQ",
-      "stateCode": "NA"
+      "stateCode": "NA",
+      "locales": [
+         {
+            "AR": "النجف"
+         }
+      ]
    }
 ]

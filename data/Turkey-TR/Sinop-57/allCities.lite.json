@@ -2,46 +2,91 @@
    {
       "name": "Boyabat",
       "countryCode": "TR",
-      "stateCode": "57"
+      "stateCode": "57",
+      "locales": [
+         {
+            "AR": "بويابات"
+         }
+      ]
    },
    {
       "name": "Dikmen",
       "countryCode": "TR",
-      "stateCode": "57"
+      "stateCode": "57",
+      "locales": [
+         {
+            "AR": "ديكمن"
+         }
+      ]
    },
    {
       "name": "Durağan",
       "countryCode": "TR",
-      "stateCode": "57"
+      "stateCode": "57",
+      "locales": [
+         {
+            "AR": "دوراغان"
+         }
+      ]
    },
    {
       "name": "Erfelek",
       "countryCode": "TR",
-      "stateCode": "57"
+      "stateCode": "57",
+      "locales": [
+         {
+            "AR": "إرفيليك"
+         }
+      ]
    },
    {
       "name": "Gerze",
       "countryCode": "TR",
-      "stateCode": "57"
+      "stateCode": "57",
+      "locales": [
+         {
+            "AR": "غيرزي"
+         }
+      ]
    },
    {
       "name": "Merkez",
       "countryCode": "TR",
-      "stateCode": "57"
+      "stateCode": "57",
+      "locales": [
+         {
+            "AR": "مركز"
+         }
+      ]
    },
    {
       "name": "Saraydüzü",
       "countryCode": "TR",
-      "stateCode": "57"
+      "stateCode": "57",
+      "locales": [
+         {
+            "AR": "سارايدوزو"
+         }
+      ]
    },
    {
       "name": "Sinop",
       "countryCode": "TR",
-      "stateCode": "57"
+      "stateCode": "57",
+      "locales": [
+         {
+            "AR": "سينوب"
+         }
+      ]
    },
    {
       "name": "Türkeli",
       "countryCode": "TR",
-      "stateCode": "57"
+      "stateCode": "57",
+      "locales": [
+         {
+            "AR": "توركلي"
+         }
+      ]
    }
 ]

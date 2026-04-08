@@ -4,62 +4,107 @@
       "countryCode": "YE",
       "stateCode": "MW",
       "latitude": "15.48170000",
-      "longitude": "43.36770000"
+      "longitude": "43.36770000",
+      "locales": [
+         {
+            "AR": "الخبط"
+         }
+      ]
    },
    {
       "name": "Al Mahwait",
       "countryCode": "YE",
       "stateCode": "MW",
       "latitude": "15.41170000",
-      "longitude": "43.56630000"
+      "longitude": "43.56630000",
+      "locales": [
+         {
+            "AR": "المحويت"
+         }
+      ]
    },
    {
       "name": "Al Maḩwīt",
       "countryCode": "YE",
       "stateCode": "MW",
       "latitude": "15.47007000",
-      "longitude": "43.54481000"
+      "longitude": "43.54481000",
+      "locales": [
+         {
+            "AR": "المحويت"
+         }
+      ]
    },
    {
       "name": "Ar Rujum",
       "countryCode": "YE",
       "stateCode": "MW",
       "latitude": "15.41010000",
-      "longitude": "43.66060000"
+      "longitude": "43.66060000",
+      "locales": [
+         {
+            "AR": "الرجم"
+         }
+      ]
    },
    {
       "name": "Aţ Ţawīlah",
       "countryCode": "YE",
       "stateCode": "MW",
       "latitude": "15.44165000",
-      "longitude": "43.77484000"
+      "longitude": "43.77484000",
+      "locales": [
+         {
+            "AR": "الطويلة"
+         }
+      ]
    },
    {
       "name": "Bani Sa'd",
       "countryCode": "YE",
       "stateCode": "MW",
       "latitude": "15.23550000",
-      "longitude": "43.51560000"
+      "longitude": "43.51560000",
+      "locales": [
+         {
+            "AR": "بني سعد"
+         }
+      ]
    },
    {
       "name": "Hufash",
       "countryCode": "YE",
       "stateCode": "MW",
       "latitude": "15.37470000",
-      "longitude": "43.42650000"
+      "longitude": "43.42650000",
+      "locales": [
+         {
+            "AR": "حفاش"
+         }
+      ]
    },
    {
       "name": "Milhan",
       "countryCode": "YE",
       "stateCode": "MW",
       "latitude": "15.32240000",
-      "longitude": "43.33180000"
+      "longitude": "43.33180000",
+      "locales": [
+         {
+            "AR": "ميلهان"
+         }
+      ]
    },
    {
       "name": "Shibām Kawkabān",
       "countryCode": "YE",
       "stateCode": "MW",
       "latitude": "15.50277000",
-      "longitude": "43.84237000"
+      "longitude": "43.84237000",
+      "locales": [
+         {
+            "AR": "شبام كوكبان"
+         }
+      ]
    }
 ]

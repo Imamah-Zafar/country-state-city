@@ -2,11 +2,21 @@
    {
       "name": "Bongandanga",
       "countryCode": "CD",
-      "stateCode": "SU"
+      "stateCode": "SU",
+      "locales": [
+         {
+            "AR": "بونجاندانجا"
+         }
+      ]
    },
    {
       "name": "Libenge",
       "countryCode": "CD",
-      "stateCode": "SU"
+      "stateCode": "SU",
+      "locales": [
+         {
+            "AR": "ليبنج"
+         }
+      ]
    }
 ]

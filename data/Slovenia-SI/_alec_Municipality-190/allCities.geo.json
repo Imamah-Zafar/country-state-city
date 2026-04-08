@@ -4,27 +4,47 @@
       "countryCode": "SI",
       "stateCode": "190",
       "latitude": "46.27418000",
-      "longitude": "15.15186000"
+      "longitude": "15.15186000",
+      "locales": [
+         {
+            "AR": "جوتوفلي"
+         }
+      ]
    },
    {
       "name": "Zabukovica",
       "countryCode": "SI",
       "stateCode": "190",
       "latitude": "46.21408000",
-      "longitude": "15.15954000"
+      "longitude": "15.15954000",
+      "locales": [
+         {
+            "AR": "زابوكوفيتشا"
+         }
+      ]
    },
    {
       "name": "Šempeter v Savinj. Dolini",
       "countryCode": "SI",
       "stateCode": "190",
       "latitude": "46.25639000",
-      "longitude": "15.12194000"
+      "longitude": "15.12194000",
+      "locales": [
+         {
+            "AR": "سيمبيتر ضد سافينج. دوليني"
+         }
+      ]
    },
    {
       "name": "Žalec",
       "countryCode": "SI",
       "stateCode": "190",
       "latitude": "46.25151000",
-      "longitude": "15.16482000"
+      "longitude": "15.16482000",
+      "locales": [
+         {
+            "AR": "جاليك"
+         }
+      ]
    }
 ]

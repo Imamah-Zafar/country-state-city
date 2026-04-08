@@ -2,16 +2,31 @@
    {
       "name": "Bilicenii Vechi",
       "countryCode": "MD",
-      "stateCode": "SI"
+      "stateCode": "SI",
+      "locales": [
+         {
+            "AR": "بيليسيني فيتشي"
+         }
+      ]
    },
    {
       "name": "Biruinţa",
       "countryCode": "MD",
-      "stateCode": "SI"
+      "stateCode": "SI",
+      "locales": [
+         {
+            "AR": "بيروينتا"
+         }
+      ]
    },
    {
       "name": "Sîngerei",
       "countryCode": "MD",
-      "stateCode": "SI"
+      "stateCode": "SI",
+      "locales": [
+         {
+            "AR": "سينجيري"
+         }
+      ]
    }
 ]

@@ -2,11 +2,21 @@
    {
       "name": "Ivančna Gorica",
       "countryCode": "SI",
-      "stateCode": "039"
+      "stateCode": "039",
+      "locales": [
+         {
+            "AR": "إيفانشنا جوريكا"
+         }
+      ]
    },
    {
       "name": "Šentvid pri Stični",
       "countryCode": "SI",
-      "stateCode": "039"
+      "stateCode": "039",
+      "locales": [
+         {
+            "AR": "Šentvid pri Stični"
+         }
+      ]
    }
 ]

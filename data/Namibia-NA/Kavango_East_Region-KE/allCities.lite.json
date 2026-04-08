@@ -2,6 +2,11 @@
    {
       "name": "Rundu",
       "countryCode": "NA",
-      "stateCode": "KE"
+      "stateCode": "KE",
+      "locales": [
+         {
+            "AR": "روندو"
+         }
+      ]
    }
 ]

@@ -2,11 +2,21 @@
    {
       "name": "Gorobinci",
       "countryCode": "MK",
-      "stateCode": "69"
+      "stateCode": "69",
+      "locales": [
+         {
+            "AR": "جوروبينشي"
+         }
+      ]
    },
    {
       "name": "Sveti Nikole",
       "countryCode": "MK",
-      "stateCode": "69"
+      "stateCode": "69",
+      "locales": [
+         {
+            "AR": "سفيتي نيكول"
+         }
+      ]
    }
 ]

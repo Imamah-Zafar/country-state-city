@@ -4,55 +4,95 @@
       "countryCode": "BF",
       "stateCode": "10",
       "latitude": "13.20776000",
-      "longitude": "-2.35893000"
+      "longitude": "-2.35893000",
+      "locales": [
+         {
+            "AR": "جورسي"
+         }
+      ]
    },
    {
       "name": "Ouahigouya",
       "countryCode": "BF",
       "stateCode": "10",
       "latitude": "13.58278000",
-      "longitude": "-2.42158000"
+      "longitude": "-2.42158000",
+      "locales": [
+         {
+            "AR": "أواهيجويا"
+         }
+      ]
    },
    {
       "name": "Province du Loroum",
       "countryCode": "BF",
       "stateCode": "10",
       "latitude": "13.91667000",
-      "longitude": "-2.16667000"
+      "longitude": "-2.16667000",
+      "locales": [
+         {
+            "AR": "مقاطعة دو لوروم"
+         }
+      ]
    },
    {
       "name": "Province du Passoré",
       "countryCode": "BF",
       "stateCode": "10",
       "latitude": "12.91667000",
-      "longitude": "-2.16667000"
+      "longitude": "-2.16667000",
+      "locales": [
+         {
+            "AR": "مقاطعة دو باسوريه"
+         }
+      ]
    },
    {
       "name": "Province du Yatenga",
       "countryCode": "BF",
       "stateCode": "10",
       "latitude": "13.58333000",
-      "longitude": "-2.41667000"
+      "longitude": "-2.41667000",
+      "locales": [
+         {
+            "AR": "مقاطعة دو ياتينجا"
+         }
+      ]
    },
    {
       "name": "Province du Zondoma",
       "countryCode": "BF",
       "stateCode": "10",
       "latitude": "13.18333000",
-      "longitude": "-2.36667000"
+      "longitude": "-2.36667000",
+      "locales": [
+         {
+            "AR": "مقاطعة دو زوندوما"
+         }
+      ]
    },
    {
       "name": "Titao",
       "countryCode": "BF",
       "stateCode": "10",
       "latitude": "13.76667000",
-      "longitude": "-2.06667000"
+      "longitude": "-2.06667000",
+      "locales": [
+         {
+            "AR": "تيتاو"
+         }
+      ]
    },
    {
       "name": "Yako",
       "countryCode": "BF",
       "stateCode": "10",
       "latitude": "12.95910000",
-      "longitude": "-2.26075000"
+      "longitude": "-2.26075000",
+      "locales": [
+         {
+            "AR": "ياكو"
+         }
+      ]
    }
 ]

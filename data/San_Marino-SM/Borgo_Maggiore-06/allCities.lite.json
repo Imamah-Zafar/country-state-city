@@ -2,6 +2,11 @@
    {
       "name": "Borgo Maggiore",
       "countryCode": "SM",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "بورجو ماجيوري"
+         }
+      ]
    }
 ]

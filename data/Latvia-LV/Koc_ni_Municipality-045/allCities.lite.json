@@ -2,6 +2,11 @@
    {
       "name": "Kocēni",
       "countryCode": "LV",
-      "stateCode": "045"
+      "stateCode": "045",
+      "locales": [
+         {
+            "AR": "كوتشيني"
+         }
+      ]
    }
 ]

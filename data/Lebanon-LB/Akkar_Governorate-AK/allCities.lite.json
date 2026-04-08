@@ -2,6 +2,11 @@
    {
       "name": "Caza de Aakkar",
       "countryCode": "LB",
-      "stateCode": "AK"
+      "stateCode": "AK",
+      "locales": [
+         {
+            "AR": "قضاء عكار"
+         }
+      ]
    }
 ]

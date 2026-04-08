@@ -4,55 +4,95 @@
       "isoCode": "AK",
       "countryCode": "LB",
       "latitude": "34.53287630",
-      "longitude": "36.13281320"
+      "longitude": "36.13281320",
+      "locales": [
+         {
+            "AR": "محافظة عكار"
+         }
+      ]
    },
    {
       "name": "North Governorate",
       "isoCode": "AS",
       "countryCode": "LB",
       "latitude": "34.43806250",
-      "longitude": "35.83082330"
+      "longitude": "35.83082330",
+      "locales": [
+         {
+            "AR": "محافظة الشمال"
+         }
+      ]
    },
    {
       "name": "Beirut Governorate",
       "isoCode": "BA",
       "countryCode": "LB",
       "latitude": "33.88861060",
-      "longitude": "35.49547720"
+      "longitude": "35.49547720",
+      "locales": [
+         {
+            "AR": "محافظة بيروت"
+         }
+      ]
    },
    {
       "name": "Baalbek-Hermel Governorate",
       "isoCode": "BH",
       "countryCode": "LB",
       "latitude": "34.26585560",
-      "longitude": "36.34980970"
+      "longitude": "36.34980970",
+      "locales": [
+         {
+            "AR": "محافظة بعلبك الهرمل"
+         }
+      ]
    },
    {
       "name": "Beqaa Governorate",
       "isoCode": "BI",
       "countryCode": "LB",
       "latitude": "33.84626620",
-      "longitude": "35.90194890"
+      "longitude": "35.90194890",
+      "locales": [
+         {
+            "AR": "محافظة البقاع"
+         }
+      ]
    },
    {
       "name": "South Governorate",
       "isoCode": "JA",
       "countryCode": "LB",
       "latitude": "33.27214790",
-      "longitude": "35.20327780"
+      "longitude": "35.20327780",
+      "locales": [
+         {
+            "AR": "محافظة الجنوب"
+         }
+      ]
    },
    {
       "name": "Mount Lebanon Governorate",
       "isoCode": "JL",
       "countryCode": "LB",
       "latitude": "33.81008580",
-      "longitude": "35.59731390"
+      "longitude": "35.59731390",
+      "locales": [
+         {
+            "AR": "محافظة جبل لبنان"
+         }
+      ]
    },
    {
       "name": "Nabatieh Governorate",
       "isoCode": "NA",
       "countryCode": "LB",
       "latitude": "33.37716930",
-      "longitude": "35.48382930"
+      "longitude": "35.48382930",
+      "locales": [
+         {
+            "AR": "محافظة النبطية"
+         }
+      ]
    }
 ]

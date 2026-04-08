@@ -2,51 +2,101 @@
    {
       "name": "Anka",
       "countryCode": "NG",
-      "stateCode": "ZA"
+      "stateCode": "ZA",
+      "locales": [
+         {
+            "AR": "أنكا"
+         }
+      ]
    },
    {
       "name": "Dan Sadau",
       "countryCode": "NG",
-      "stateCode": "ZA"
+      "stateCode": "ZA",
+      "locales": [
+         {
+            "AR": "دان ساداو"
+         }
+      ]
    },
    {
       "name": "Gummi",
       "countryCode": "NG",
-      "stateCode": "ZA"
+      "stateCode": "ZA",
+      "locales": [
+         {
+            "AR": "غائر"
+         }
+      ]
    },
    {
       "name": "Gusau",
       "countryCode": "NG",
-      "stateCode": "ZA"
+      "stateCode": "ZA",
+      "locales": [
+         {
+            "AR": "جوساو"
+         }
+      ]
    },
    {
       "name": "Kaura Namoda",
       "countryCode": "NG",
-      "stateCode": "ZA"
+      "stateCode": "ZA",
+      "locales": [
+         {
+            "AR": "كورا نامودا"
+         }
+      ]
    },
    {
       "name": "Kwatarkwashi",
       "countryCode": "NG",
-      "stateCode": "ZA"
+      "stateCode": "ZA",
+      "locales": [
+         {
+            "AR": "كواتاركواشي"
+         }
+      ]
    },
    {
       "name": "Maru",
       "countryCode": "NG",
-      "stateCode": "ZA"
+      "stateCode": "ZA",
+      "locales": [
+         {
+            "AR": "مارو"
+         }
+      ]
    },
    {
       "name": "Moriki",
       "countryCode": "NG",
-      "stateCode": "ZA"
+      "stateCode": "ZA",
+      "locales": [
+         {
+            "AR": "موريكي"
+         }
+      ]
    },
    {
       "name": "Sauri",
       "countryCode": "NG",
-      "stateCode": "ZA"
+      "stateCode": "ZA",
+      "locales": [
+         {
+            "AR": "سوري"
+         }
+      ]
    },
    {
       "name": "Tsafe",
       "countryCode": "NG",
-      "stateCode": "ZA"
+      "stateCode": "ZA",
+      "locales": [
+         {
+            "AR": "تسافى"
+         }
+      ]
    }
 ]

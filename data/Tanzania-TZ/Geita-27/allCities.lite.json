@@ -2,41 +2,81 @@
    {
       "name": "Buseresere",
       "countryCode": "TZ",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "بوسيريسير"
+         }
+      ]
    },
    {
       "name": "Chato",
       "countryCode": "TZ",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "تشاتو"
+         }
+      ]
    },
    {
       "name": "Geita",
       "countryCode": "TZ",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "جيتا"
+         }
+      ]
    },
    {
       "name": "Kasamwa",
       "countryCode": "TZ",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "قساموا"
+         }
+      ]
    },
    {
       "name": "Katoro",
       "countryCode": "TZ",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "كاتورو"
+         }
+      ]
    },
    {
       "name": "Masumbwe",
       "countryCode": "TZ",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "ماسومبوي"
+         }
+      ]
    },
    {
       "name": "Ushirombo",
       "countryCode": "TZ",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "أوشيرومبو"
+         }
+      ]
    },
    {
       "name": "Uyovu",
       "countryCode": "TZ",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "أويوفو"
+         }
+      ]
    }
 ]

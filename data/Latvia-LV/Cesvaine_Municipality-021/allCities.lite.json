@@ -2,6 +2,11 @@
    {
       "name": "Cesvaine",
       "countryCode": "LV",
-      "stateCode": "021"
+      "stateCode": "021",
+      "locales": [
+         {
+            "AR": "سيسفين"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Qazax",
       "countryCode": "AZ",
-      "stateCode": "QAZ"
+      "stateCode": "QAZ",
+      "locales": [
+         {
+            "AR": "قازاكس"
+         }
+      ]
    }
 ]

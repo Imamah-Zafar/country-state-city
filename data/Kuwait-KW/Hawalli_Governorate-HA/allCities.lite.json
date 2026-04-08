@@ -2,26 +2,51 @@
    {
       "name": "Ar Rumaythīyah",
       "countryCode": "KW",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "الرميثية"
+         }
+      ]
    },
    {
       "name": "As Sālimīyah",
       "countryCode": "KW",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "السالمية"
+         }
+      ]
    },
    {
       "name": "Bayān",
       "countryCode": "KW",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "بيان"
+         }
+      ]
    },
    {
       "name": "Salwá",
       "countryCode": "KW",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "سلوى"
+         }
+      ]
    },
    {
       "name": "Ḩawallī",
       "countryCode": "KW",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "حولي"
+         }
+      ]
    }
 ]

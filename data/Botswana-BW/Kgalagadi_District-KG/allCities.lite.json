@@ -2,31 +2,61 @@
    {
       "name": "Hukuntsi",
       "countryCode": "BW",
-      "stateCode": "KG"
+      "stateCode": "KG",
+      "locales": [
+         {
+            "AR": "هوكونتسي"
+         }
+      ]
    },
    {
       "name": "Kang",
       "countryCode": "BW",
-      "stateCode": "KG"
+      "stateCode": "KG",
+      "locales": [
+         {
+            "AR": "كانغ"
+         }
+      ]
    },
    {
       "name": "Lehututu",
       "countryCode": "BW",
-      "stateCode": "KG"
+      "stateCode": "KG",
+      "locales": [
+         {
+            "AR": "ليهوتوت"
+         }
+      ]
    },
    {
       "name": "Manyana",
       "countryCode": "BW",
-      "stateCode": "KG"
+      "stateCode": "KG",
+      "locales": [
+         {
+            "AR": "مانيانا"
+         }
+      ]
    },
    {
       "name": "Tshabong",
       "countryCode": "BW",
-      "stateCode": "KG"
+      "stateCode": "KG",
+      "locales": [
+         {
+            "AR": "تشابونج"
+         }
+      ]
    },
    {
       "name": "Werda",
       "countryCode": "BW",
-      "stateCode": "KG"
+      "stateCode": "KG",
+      "locales": [
+         {
+            "AR": "فيردا"
+         }
+      ]
    }
 ]

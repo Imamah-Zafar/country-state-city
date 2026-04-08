@@ -2,361 +2,721 @@
    {
       "name": "Anbu",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "أنبو"
+         }
+      ]
    },
    {
       "name": "Chaozhou",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "تشاوتشو"
+         }
+      ]
    },
    {
       "name": "Chenghua",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "تشنغهوا"
+         }
+      ]
    },
    {
       "name": "Daliang",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "داليانغ"
+         }
+      ]
    },
    {
       "name": "Danshui",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "دانشوي"
+         }
+      ]
    },
    {
       "name": "Dasha",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "داشا"
+         }
+      ]
    },
    {
       "name": "Dongguan",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "دونغقوان"
+         }
+      ]
    },
    {
       "name": "Donghai",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "دونغهاي"
+         }
+      ]
    },
    {
       "name": "Ducheng",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "دوتشنغ"
+         }
+      ]
    },
    {
       "name": "Encheng",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "انتشنغ"
+         }
+      ]
    },
    {
       "name": "Foshan",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "فوشان"
+         }
+      ]
    },
    {
       "name": "Foshan Shi",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "فوشان شي"
+         }
+      ]
    },
    {
       "name": "Gaoyao",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "غاوياو"
+         }
+      ]
    },
    {
       "name": "Gaozhou",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "جاوزهو"
+         }
+      ]
    },
    {
       "name": "Guangzhou",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "قوانغتشو"
+         }
+      ]
    },
    {
       "name": "Guangzhou Shi",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "قوانغتشو شي"
+         }
+      ]
    },
    {
       "name": "Haikuotiankong",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "هايكوتيانكونج"
+         }
+      ]
    },
    {
       "name": "Haimen",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "هايمن"
+         }
+      ]
    },
    {
       "name": "Hepo",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "هيبو"
+         }
+      ]
    },
    {
       "name": "Heyuan",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "هييوان"
+         }
+      ]
    },
    {
       "name": "Huaicheng",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "هوايتشنغ"
+         }
+      ]
    },
    {
       "name": "Huanggang",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "هوانغقانغ"
+         }
+      ]
    },
    {
       "name": "Huazhou",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "هواتشو"
+         }
+      ]
    },
    {
       "name": "Huicheng",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "هويتشنغ"
+         }
+      ]
    },
    {
       "name": "Huizhou",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "هويتشو"
+         }
+      ]
    },
    {
       "name": "Humen",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "هومين"
+         }
+      ]
    },
    {
       "name": "Jiangmen",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "جيانغمن"
+         }
+      ]
    },
    {
       "name": "Jiazi",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "جيازي"
+         }
+      ]
    },
    {
       "name": "Jieshi",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "جيشي"
+         }
+      ]
    },
    {
       "name": "Jieyang",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "جييانغ"
+         }
+      ]
    },
    {
       "name": "Lecheng",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "ليتشنغ"
+         }
+      ]
    },
    {
       "name": "Lianjiang",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "ليانجيانغ"
+         }
+      ]
    },
    {
       "name": "Lianzhou",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "ليانتشو"
+         }
+      ]
    },
    {
       "name": "Licheng",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "ليتشنغ"
+         }
+      ]
    },
    {
       "name": "Lubu",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "لوبو"
+         }
+      ]
    },
    {
       "name": "Luocheng",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "لوشينغ"
+         }
+      ]
    },
    {
       "name": "Luoyang",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "لويانغ"
+         }
+      ]
    },
    {
       "name": "Maba",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "مابا"
+         }
+      ]
    },
    {
       "name": "Maoming",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "ماومينغ"
+         }
+      ]
    },
    {
       "name": "Meizhou",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "ميتشو"
+         }
+      ]
    },
    {
       "name": "Nanfeng",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "نانفينج"
+         }
+      ]
    },
    {
       "name": "Pingshan",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "بينغشان"
+         }
+      ]
    },
    {
       "name": "Puning",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "بونينج"
+         }
+      ]
    },
    {
       "name": "Qingyuan",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "تشينغيوان"
+         }
+      ]
    },
    {
       "name": "Sanshui",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "سانشوي"
+         }
+      ]
    },
    {
       "name": "Shantou",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "شانتو"
+         }
+      ]
    },
    {
       "name": "Shanwei",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "شانوي"
+         }
+      ]
    },
    {
       "name": "Shaoguan",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "شاوقوان"
+         }
+      ]
    },
    {
       "name": "Shaping",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "تشكيل"
+         }
+      ]
    },
    {
       "name": "Shenzhen",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "شنتشن"
+         }
+      ]
    },
    {
       "name": "Shilong",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "شيلونج"
+         }
+      ]
    },
    {
       "name": "Shiqi",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "شيكي"
+         }
+      ]
    },
    {
       "name": "Shiqiao",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "شيكياو"
+         }
+      ]
    },
    {
       "name": "Shiwan",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "شيوان"
+         }
+      ]
    },
    {
       "name": "Shixing",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "شيشينج"
+         }
+      ]
    },
    {
       "name": "Taishan",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "تايشان"
+         }
+      ]
    },
    {
       "name": "Tangping",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "تانغبينج"
+         }
+      ]
    },
    {
       "name": "Wuchuan",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "وتشوان"
+         }
+      ]
    },
    {
       "name": "Xingning",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "شينغنينغ"
+         }
+      ]
    },
    {
       "name": "Xinhui",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "شينهوي"
+         }
+      ]
    },
    {
       "name": "Xinyi",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "شينيى"
+         }
+      ]
    },
    {
       "name": "Xiongzhou",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "شيونغتشو"
+         }
+      ]
    },
    {
       "name": "Xucheng",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "شيوتشنغ"
+         }
+      ]
    },
    {
       "name": "Yangchun",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "يانغتشون"
+         }
+      ]
    },
    {
       "name": "Yangjiang",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "يانغجيانغ"
+         }
+      ]
    },
    {
       "name": "Yingcheng",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "ينجتشنغ"
+         }
+      ]
    },
    {
       "name": "Yunfu",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "يونفو"
+         }
+      ]
    },
    {
       "name": "Zhanjiang",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "تشانجيانغ"
+         }
+      ]
    },
    {
       "name": "Zhaoqing",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "تشاوتشينج"
+         }
+      ]
    },
    {
       "name": "Zhongshan",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "تشونغشان"
+         }
+      ]
    },
    {
       "name": "Zhongshan Prefecture",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "ولاية تشونغشان"
+         }
+      ]
    },
    {
       "name": "Zhuhai",
       "countryCode": "CN",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "تشوهاى"
+         }
+      ]
    }
 ]

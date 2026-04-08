@@ -2,6 +2,11 @@
    {
       "name": "Iecava",
       "countryCode": "LV",
-      "stateCode": "034"
+      "stateCode": "034",
+      "locales": [
+         {
+            "AR": "إيكافا"
+         }
+      ]
    }
 ]

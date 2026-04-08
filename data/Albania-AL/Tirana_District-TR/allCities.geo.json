@@ -4,76 +4,131 @@
       "countryCode": "AL",
       "stateCode": "TR",
       "latitude": "41.18127000",
-      "longitude": "19.55579000"
+      "longitude": "19.55579000",
+      "locales": [
+         {
+            "AR": "باشكيا كافاجي"
+         }
+      ]
    },
    {
       "name": "Bashkia Vorë",
       "countryCode": "AL",
       "stateCode": "TR",
       "latitude": "41.39804000",
-      "longitude": "19.67703000"
+      "longitude": "19.67703000",
+      "locales": [
+         {
+            "AR": "باشكيا فوري"
+         }
+      ]
    },
    {
       "name": "Kamëz",
       "countryCode": "AL",
       "stateCode": "TR",
       "latitude": "41.38167000",
-      "longitude": "19.76028000"
+      "longitude": "19.76028000",
+      "locales": [
+         {
+            "AR": "كاميز"
+         }
+      ]
    },
    {
       "name": "Kavajë",
       "countryCode": "AL",
       "stateCode": "TR",
       "latitude": "41.18556000",
-      "longitude": "19.55694000"
+      "longitude": "19.55694000",
+      "locales": [
+         {
+            "AR": "كافاجي"
+         }
+      ]
    },
    {
       "name": "Krrabë",
       "countryCode": "AL",
       "stateCode": "TR",
       "latitude": "41.21556000",
-      "longitude": "19.97139000"
+      "longitude": "19.97139000",
+      "locales": [
+         {
+            "AR": "كرابي"
+         }
+      ]
    },
    {
       "name": "Rrethi i Kavajës",
       "countryCode": "AL",
       "stateCode": "TR",
       "latitude": "41.16667000",
-      "longitude": "19.58333000"
+      "longitude": "19.58333000",
+      "locales": [
+         {
+            "AR": "ريثي وكافاجيس"
+         }
+      ]
    },
    {
       "name": "Rrethi i Tiranës",
       "countryCode": "AL",
       "stateCode": "TR",
       "latitude": "41.33333000",
-      "longitude": "19.91667000"
+      "longitude": "19.91667000",
+      "locales": [
+         {
+            "AR": "ريثي وتيرانيس"
+         }
+      ]
    },
    {
       "name": "Rrogozhinë",
       "countryCode": "AL",
       "stateCode": "TR",
       "latitude": "41.07639000",
-      "longitude": "19.66528000"
+      "longitude": "19.66528000",
+      "locales": [
+         {
+            "AR": "روجوجيني"
+         }
+      ]
    },
    {
       "name": "Sinaballaj",
       "countryCode": "AL",
       "stateCode": "TR",
       "latitude": "41.06889000",
-      "longitude": "19.69944000"
+      "longitude": "19.69944000",
+      "locales": [
+         {
+            "AR": "سينابالاج"
+         }
+      ]
    },
    {
       "name": "Tirana",
       "countryCode": "AL",
       "stateCode": "TR",
       "latitude": "41.32750000",
-      "longitude": "19.81889000"
+      "longitude": "19.81889000",
+      "locales": [
+         {
+            "AR": "تيرانا"
+         }
+      ]
    },
    {
       "name": "Vorë",
       "countryCode": "AL",
       "stateCode": "TR",
       "latitude": "41.39083000",
-      "longitude": "19.65500000"
+      "longitude": "19.65500000",
+      "locales": [
+         {
+            "AR": "مرة أخرى"
+         }
+      ]
    }
 ]

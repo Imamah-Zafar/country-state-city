@@ -2,6 +2,11 @@
    {
       "name": "Lodwar",
       "countryCode": "KE",
-      "stateCode": "43"
+      "stateCode": "43",
+      "locales": [
+         {
+            "AR": "لودوار"
+         }
+      ]
    }
 ]

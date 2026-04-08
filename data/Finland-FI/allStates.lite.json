@@ -2,106 +2,211 @@
    {
       "name": "Åland Islands",
       "isoCode": "01",
-      "countryCode": "FI"
+      "countryCode": "FI",
+      "locales": [
+         {
+            "AR": "جزر آلاند"
+         }
+      ]
    },
    {
       "name": "South Karelia",
       "isoCode": "02",
-      "countryCode": "FI"
+      "countryCode": "FI",
+      "locales": [
+         {
+            "AR": "جنوب كاريليا"
+         }
+      ]
    },
    {
       "name": "Southern Ostrobothnia",
       "isoCode": "03",
-      "countryCode": "FI"
+      "countryCode": "FI",
+      "locales": [
+         {
+            "AR": "جنوب أوستروبوثنيا"
+         }
+      ]
    },
    {
       "name": "Southern Savonia",
       "isoCode": "04",
-      "countryCode": "FI"
+      "countryCode": "FI",
+      "locales": [
+         {
+            "AR": "جنوب سافونيا"
+         }
+      ]
    },
    {
       "name": "Kainuu",
       "isoCode": "05",
-      "countryCode": "FI"
+      "countryCode": "FI",
+      "locales": [
+         {
+            "AR": "كاينو"
+         }
+      ]
    },
    {
       "name": "Tavastia Proper",
       "isoCode": "06",
-      "countryCode": "FI"
+      "countryCode": "FI",
+      "locales": [
+         {
+            "AR": "تافاستيا السليم"
+         }
+      ]
    },
    {
       "name": "Central Ostrobothnia",
       "isoCode": "07",
-      "countryCode": "FI"
+      "countryCode": "FI",
+      "locales": [
+         {
+            "AR": "بوثنيا الوسطى"
+         }
+      ]
    },
    {
       "name": "Central Finland",
       "isoCode": "08",
-      "countryCode": "FI"
+      "countryCode": "FI",
+      "locales": [
+         {
+            "AR": "فنلندا الوسطى"
+         }
+      ]
    },
    {
       "name": "Kymenlaakso",
       "isoCode": "09",
-      "countryCode": "FI"
+      "countryCode": "FI",
+      "locales": [
+         {
+            "AR": "كيمينلاكسو"
+         }
+      ]
    },
    {
       "name": "Pirkanmaa",
       "isoCode": "11",
-      "countryCode": "FI"
+      "countryCode": "FI",
+      "locales": [
+         {
+            "AR": "بيركانما"
+         }
+      ]
    },
    {
       "name": "Ostrobothnia",
       "isoCode": "12",
-      "countryCode": "FI"
+      "countryCode": "FI",
+      "locales": [
+         {
+            "AR": "بوثنيا عظمية"
+         }
+      ]
    },
    {
       "name": "North Karelia",
       "isoCode": "13",
-      "countryCode": "FI"
+      "countryCode": "FI",
+      "locales": [
+         {
+            "AR": "شمال كاريليا"
+         }
+      ]
    },
    {
       "name": "Northern Ostrobothnia",
       "isoCode": "14",
-      "countryCode": "FI"
+      "countryCode": "FI",
+      "locales": [
+         {
+            "AR": "بوثنيا الشمالية"
+         }
+      ]
    },
    {
       "name": "Northern Savonia",
       "isoCode": "15",
-      "countryCode": "FI"
+      "countryCode": "FI",
+      "locales": [
+         {
+            "AR": "شمال سافونيا"
+         }
+      ]
    },
    {
       "name": "Päijänne Tavastia",
       "isoCode": "16",
-      "countryCode": "FI"
+      "countryCode": "FI",
+      "locales": [
+         {
+            "AR": "بيجان تافاستيا"
+         }
+      ]
    },
    {
       "name": "Satakunta",
       "isoCode": "17",
-      "countryCode": "FI"
+      "countryCode": "FI",
+      "locales": [
+         {
+            "AR": "ساتاكونتا"
+         }
+      ]
    },
    {
       "name": "Uusimaa",
       "isoCode": "18",
-      "countryCode": "FI"
+      "countryCode": "FI",
+      "locales": [
+         {
+            "AR": "أوسيما"
+         }
+      ]
    },
    {
       "name": "Finland Proper",
       "isoCode": "19",
-      "countryCode": "FI"
+      "countryCode": "FI",
+      "locales": [
+         {
+            "AR": "فنلندا السليم"
+         }
+      ]
    },
    {
       "name": "Eastern Finland Province",
       "isoCode": "IS",
-      "countryCode": "FI"
+      "countryCode": "FI",
+      "locales": [
+         {
+            "AR": "مقاطعة شرق فنلندا"
+         }
+      ]
    },
    {
       "name": "Lapland",
       "isoCode": "LL",
-      "countryCode": "FI"
+      "countryCode": "FI",
+      "locales": [
+         {
+            "AR": "لابلاند"
+         }
+      ]
    },
    {
       "name": "Oulu Province",
       "isoCode": "OL",
-      "countryCode": "FI"
+      "countryCode": "FI",
+      "locales": [
+         {
+            "AR": "مقاطعة أولو"
+         }
+      ]
    }
 ]

@@ -4,27 +4,47 @@
       "countryCode": "SL",
       "stateCode": "W",
       "latitude": "8.48714000",
-      "longitude": "-13.23560000"
+      "longitude": "-13.23560000",
+      "locales": [
+         {
+            "AR": "فريتاون"
+         }
+      ]
    },
    {
       "name": "Hastings",
       "countryCode": "SL",
       "stateCode": "W",
       "latitude": "8.37994000",
-      "longitude": "-13.13693000"
+      "longitude": "-13.13693000",
+      "locales": [
+         {
+            "AR": "هاستينغز"
+         }
+      ]
    },
    {
       "name": "Kent",
       "countryCode": "SL",
       "stateCode": "W",
       "latitude": "8.33333000",
-      "longitude": "-13.06667000"
+      "longitude": "-13.06667000",
+      "locales": [
+         {
+            "AR": "كينت"
+         }
+      ]
    },
    {
       "name": "Waterloo",
       "countryCode": "SL",
       "stateCode": "W",
       "latitude": "8.33890000",
-      "longitude": "-13.07091000"
+      "longitude": "-13.07091000",
+      "locales": [
+         {
+            "AR": "واترلو"
+         }
+      ]
    }
 ]

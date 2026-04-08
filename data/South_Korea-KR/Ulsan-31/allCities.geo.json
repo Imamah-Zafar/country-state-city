@@ -4,41 +4,71 @@
       "countryCode": "KR",
       "stateCode": "31",
       "latitude": "35.58243000",
-      "longitude": "129.36049000"
+      "longitude": "129.36049000",
+      "locales": [
+         {
+            "AR": "بوك غو"
+         }
+      ]
    },
    {
       "name": "Dong-gu",
       "countryCode": "KR",
       "stateCode": "31",
       "latitude": "35.50470000",
-      "longitude": "129.41860000"
+      "longitude": "129.41860000",
+      "locales": [
+         {
+            "AR": "دونغ غو"
+         }
+      ]
    },
    {
       "name": "Jung-gu",
       "countryCode": "KR",
       "stateCode": "31",
       "latitude": "35.56840000",
-      "longitude": "129.33226000"
+      "longitude": "129.33226000",
+      "locales": [
+         {
+            "AR": "جونغ غو"
+         }
+      ]
    },
    {
       "name": "Nam-gu",
       "countryCode": "KR",
       "stateCode": "31",
       "latitude": "35.54382000",
-      "longitude": "129.32917000"
+      "longitude": "129.32917000",
+      "locales": [
+         {
+            "AR": "نام غو"
+         }
+      ]
    },
    {
       "name": "Ulju-gun",
       "countryCode": "KR",
       "stateCode": "31",
       "latitude": "35.56233000",
-      "longitude": "129.12690000"
+      "longitude": "129.12690000",
+      "locales": [
+         {
+            "AR": "أولجو غون"
+         }
+      ]
    },
    {
       "name": "Ulsan",
       "countryCode": "KR",
       "stateCode": "31",
       "latitude": "35.53722000",
-      "longitude": "129.31667000"
+      "longitude": "129.31667000",
+      "locales": [
+         {
+            "AR": "أولسان"
+         }
+      ]
    }
 ]

@@ -2,11 +2,21 @@
    {
       "name": "Bučin",
       "countryCode": "MK",
-      "stateCode": "46"
+      "stateCode": "46",
+      "locales": [
+         {
+            "AR": "بوتسين"
+         }
+      ]
    },
    {
       "name": "Krusevo",
       "countryCode": "MK",
-      "stateCode": "46"
+      "stateCode": "46",
+      "locales": [
+         {
+            "AR": "كروسيفو"
+         }
+      ]
    }
 ]

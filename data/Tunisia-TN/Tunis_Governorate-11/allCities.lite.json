@@ -2,31 +2,61 @@
    {
       "name": "Al Marsá",
       "countryCode": "TN",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "المرسى"
+         }
+      ]
    },
    {
       "name": "Carthage",
       "countryCode": "TN",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "قرطاج"
+         }
+      ]
    },
    {
       "name": "La Goulette",
       "countryCode": "TN",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "حلق الوادي"
+         }
+      ]
    },
    {
       "name": "La Mohammedia",
       "countryCode": "TN",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "المحمدية"
+         }
+      ]
    },
    {
       "name": "Sidi Bou Saïd",
       "countryCode": "TN",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "سيدي بوسعيد"
+         }
+      ]
    },
    {
       "name": "Tunis",
       "countryCode": "TN",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "تونس"
+         }
+      ]
    }
 ]

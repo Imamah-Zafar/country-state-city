@@ -2,6 +2,11 @@
    {
       "name": "Piņķi",
       "countryCode": "LV",
-      "stateCode": "012"
+      "stateCode": "012",
+      "locales": [
+         {
+            "AR": "Piņķi"
+         }
+      ]
    }
 ]

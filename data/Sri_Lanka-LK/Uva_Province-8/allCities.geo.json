@@ -4,55 +4,95 @@
       "countryCode": "LK",
       "stateCode": "8",
       "latitude": "6.98020000",
-      "longitude": "81.05770000"
+      "longitude": "81.05770000",
+      "locales": [
+         {
+            "AR": "بادولا"
+         }
+      ]
    },
    {
       "name": "Badulla District",
       "countryCode": "LK",
       "stateCode": "8",
       "latitude": "6.98472000",
-      "longitude": "81.05639000"
+      "longitude": "81.05639000",
+      "locales": [
+         {
+            "AR": "منطقة بادولا"
+         }
+      ]
    },
    {
       "name": "Ella Town",
       "countryCode": "LK",
       "stateCode": "8",
       "latitude": "6.87560000",
-      "longitude": "81.04630000"
+      "longitude": "81.04630000",
+      "locales": [
+         {
+            "AR": "مدينة ايلا"
+         }
+      ]
    },
    {
       "name": "Haputale",
       "countryCode": "LK",
       "stateCode": "8",
       "latitude": "6.76566000",
-      "longitude": "80.95104000"
+      "longitude": "80.95104000",
+      "locales": [
+         {
+            "AR": "هابوتال"
+         }
+      ]
    },
    {
       "name": "Kataragama",
       "countryCode": "LK",
       "stateCode": "8",
       "latitude": "6.41340000",
-      "longitude": "81.33460000"
+      "longitude": "81.33460000",
+      "locales": [
+         {
+            "AR": "كاتاراجاما"
+         }
+      ]
    },
    {
       "name": "Monaragala",
       "countryCode": "LK",
       "stateCode": "8",
       "latitude": "6.87140000",
-      "longitude": "81.34870000"
+      "longitude": "81.34870000",
+      "locales": [
+         {
+            "AR": "موناراجالا"
+         }
+      ]
    },
    {
       "name": "Moneragala District",
       "countryCode": "LK",
       "stateCode": "8",
       "latitude": "6.66667000",
-      "longitude": "81.33333000"
+      "longitude": "81.33333000",
+      "locales": [
+         {
+            "AR": "منطقة مونيراجالا"
+         }
+      ]
    },
    {
       "name": "Wellawaya",
       "countryCode": "LK",
       "stateCode": "8",
       "latitude": "6.73694000",
-      "longitude": "81.10279000"
+      "longitude": "81.10279000",
+      "locales": [
+         {
+            "AR": "ويلاوايا"
+         }
+      ]
    }
 ]

@@ -2,51 +2,101 @@
    {
       "name": "Amphoe Bannang Sata",
       "countryCode": "TH",
-      "stateCode": "95"
+      "stateCode": "95",
+      "locales": [
+         {
+            "AR": "أمفو بانانج ساتا"
+         }
+      ]
    },
    {
       "name": "Amphoe Betong",
       "countryCode": "TH",
-      "stateCode": "95"
+      "stateCode": "95",
+      "locales": [
+         {
+            "AR": "أمفو بيتونج"
+         }
+      ]
    },
    {
       "name": "Amphoe Kabang",
       "countryCode": "TH",
-      "stateCode": "95"
+      "stateCode": "95",
+      "locales": [
+         {
+            "AR": "أمفو كابانج"
+         }
+      ]
    },
    {
       "name": "Amphoe Krong Pinang",
       "countryCode": "TH",
-      "stateCode": "95"
+      "stateCode": "95",
+      "locales": [
+         {
+            "AR": "أمفو كرونج بينانج"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Yala",
       "countryCode": "TH",
-      "stateCode": "95"
+      "stateCode": "95",
+      "locales": [
+         {
+            "AR": "أمفو موينج يالا"
+         }
+      ]
    },
    {
       "name": "Amphoe Raman",
       "countryCode": "TH",
-      "stateCode": "95"
+      "stateCode": "95",
+      "locales": [
+         {
+            "AR": "أمفو رامان"
+         }
+      ]
    },
    {
       "name": "Amphoe Than To",
       "countryCode": "TH",
-      "stateCode": "95"
+      "stateCode": "95",
+      "locales": [
+         {
+            "AR": "أمفو من ل"
+         }
+      ]
    },
    {
       "name": "Amphoe Yaha",
       "countryCode": "TH",
-      "stateCode": "95"
+      "stateCode": "95",
+      "locales": [
+         {
+            "AR": "امفو ياها"
+         }
+      ]
    },
    {
       "name": "Betong",
       "countryCode": "TH",
-      "stateCode": "95"
+      "stateCode": "95",
+      "locales": [
+         {
+            "AR": "بيتونج"
+         }
+      ]
    },
    {
       "name": "Yala",
       "countryCode": "TH",
-      "stateCode": "95"
+      "stateCode": "95",
+      "locales": [
+         {
+            "AR": "يالا"
+         }
+      ]
    }
 ]

@@ -4,146 +4,251 @@
       "isoCode": "BA",
       "countryCode": "LY",
       "latitude": "32.11942420",
-      "longitude": "20.08679090"
+      "longitude": "20.08679090",
+      "locales": [
+         {
+            "AR": "بنغازي"
+         }
+      ]
    },
    {
       "name": "Derna District",
       "isoCode": "DR",
       "countryCode": "LY",
       "latitude": "32.75561300",
-      "longitude": "22.63774320"
+      "longitude": "22.63774320",
+      "locales": [
+         {
+            "AR": "منطقة درنة"
+         }
+      ]
    },
    {
       "name": "Ghat District",
       "isoCode": "GT",
       "countryCode": "LY",
       "latitude": "24.96403710",
-      "longitude": "10.17592850"
+      "longitude": "10.17592850",
+      "locales": [
+         {
+            "AR": "منطقة غات"
+         }
+      ]
    },
    {
       "name": "Jabal al Akhdar",
       "isoCode": "JA",
       "countryCode": "LY",
       "latitude": "23.18560810",
-      "longitude": "57.37138790"
+      "longitude": "57.37138790",
+      "locales": [
+         {
+            "AR": "الجبل الأخضر"
+         }
+      ]
    },
    {
       "name": "Jabal al Gharbi District",
       "isoCode": "JG",
       "countryCode": "LY",
       "latitude": "30.26380320",
-      "longitude": "12.80547530"
+      "longitude": "12.80547530",
+      "locales": [
+         {
+            "AR": "منطقة الجبل الغربي"
+         }
+      ]
    },
    {
       "name": "Jafara",
       "isoCode": "JI",
       "countryCode": "LY",
       "latitude": "32.45259040",
-      "longitude": "12.94355360"
+      "longitude": "12.94355360",
+      "locales": [
+         {
+            "AR": "جعفارة"
+         }
+      ]
    },
    {
       "name": "Jufra",
       "isoCode": "JU",
       "countryCode": "LY",
       "latitude": "27.98351350",
-      "longitude": "16.91225100"
+      "longitude": "16.91225100",
+      "locales": [
+         {
+            "AR": "الجفرة"
+         }
+      ]
    },
    {
       "name": "Kufra District",
       "isoCode": "KF",
       "countryCode": "LY",
       "latitude": "23.31123890",
-      "longitude": "21.85685860"
+      "longitude": "21.85685860",
+      "locales": [
+         {
+            "AR": "منطقة الكفرة"
+         }
+      ]
    },
    {
       "name": "Murqub",
       "isoCode": "MB",
       "countryCode": "LY",
       "latitude": "32.45996770",
-      "longitude": "14.10013260"
+      "longitude": "14.10013260",
+      "locales": [
+         {
+            "AR": "مرقب"
+         }
+      ]
    },
    {
       "name": "Misrata District",
       "isoCode": "MI",
       "countryCode": "LY",
       "latitude": "32.32558840",
-      "longitude": "15.09925560"
+      "longitude": "15.09925560",
+      "locales": [
+         {
+            "AR": "منطقة مصراتة"
+         }
+      ]
    },
    {
       "name": "Marj District",
       "isoCode": "MJ",
       "countryCode": "LY",
       "latitude": "32.05503630",
-      "longitude": "21.18911510"
+      "longitude": "21.18911510",
+      "locales": [
+         {
+            "AR": "منطقة المرج"
+         }
+      ]
    },
    {
       "name": "Murzuq District",
       "isoCode": "MQ",
       "countryCode": "LY",
       "latitude": "25.91822620",
-      "longitude": "13.92600010"
+      "longitude": "13.92600010",
+      "locales": [
+         {
+            "AR": "منطقة مرزق"
+         }
+      ]
    },
    {
       "name": "Nalut District",
       "isoCode": "NL",
       "countryCode": "LY",
       "latitude": "31.87423480",
-      "longitude": "10.97504840"
+      "longitude": "10.97504840",
+      "locales": [
+         {
+            "AR": "منطقة نالوت"
+         }
+      ]
    },
    {
       "name": "Nuqat al Khams",
       "isoCode": "NQ",
       "countryCode": "LY",
       "latitude": "32.69149090",
-      "longitude": "11.88917210"
+      "longitude": "11.88917210",
+      "locales": [
+         {
+            "AR": "نقطة الخمس"
+         }
+      ]
    },
    {
       "name": "Sabha District",
       "isoCode": "SB",
       "countryCode": "LY",
       "latitude": "27.03654060",
-      "longitude": "14.42902360"
+      "longitude": "14.42902360",
+      "locales": [
+         {
+            "AR": "منطقة سبها"
+         }
+      ]
    },
    {
       "name": "Sirte District",
       "isoCode": "SR",
       "countryCode": "LY",
       "latitude": "31.18968900",
-      "longitude": "16.57019270"
+      "longitude": "16.57019270",
+      "locales": [
+         {
+            "AR": "منطقة سرت"
+         }
+      ]
    },
    {
       "name": "Tripoli District",
       "isoCode": "TB",
       "countryCode": "LY",
       "latitude": "32.64080210",
-      "longitude": "13.26634790"
+      "longitude": "13.26634790",
+      "locales": [
+         {
+            "AR": "منطقة طرابلس"
+         }
+      ]
    },
    {
       "name": "Al Wahat District",
       "isoCode": "WA",
       "countryCode": "LY",
       "latitude": "29.04668080",
-      "longitude": "21.85685860"
+      "longitude": "21.85685860",
+      "locales": [
+         {
+            "AR": "حي الواحات"
+         }
+      ]
    },
    {
       "name": "Wadi al Hayaa District",
       "isoCode": "WD",
       "countryCode": "LY",
       "latitude": "26.42259260",
-      "longitude": "12.62162110"
+      "longitude": "12.62162110",
+      "locales": [
+         {
+            "AR": "منطقة وادي الحياة"
+         }
+      ]
    },
    {
       "name": "Wadi al Shatii District",
       "isoCode": "WS",
       "countryCode": "LY",
       "latitude": "27.73514680",
-      "longitude": "12.43805810"
+      "longitude": "12.43805810",
+      "locales": [
+         {
+            "AR": "منطقة وادي الشاطئ"
+         }
+      ]
    },
    {
       "name": "Zawiya District",
       "isoCode": "ZA",
       "countryCode": "LY",
       "latitude": "32.76302820",
-      "longitude": "12.73649620"
+      "longitude": "12.73649620",
+      "locales": [
+         {
+            "AR": "حي الزاوية"
+         }
+      ]
    }
 ]

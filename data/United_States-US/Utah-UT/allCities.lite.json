@@ -2,1036 +2,2071 @@
    {
       "name": "Alpine",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "جبال الألب"
+         }
+      ]
    },
    {
       "name": "American Fork",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "الشوكة الأمريكية"
+         }
+      ]
    },
    {
       "name": "Aurora",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "أورورا"
+         }
+      ]
    },
    {
       "name": "Ballard",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "بالارد"
+         }
+      ]
    },
    {
       "name": "Beaver",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "سمور"
+         }
+      ]
    },
    {
       "name": "Beaver County",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مقاطعة بيفر"
+         }
+      ]
    },
    {
       "name": "Benjamin",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "بنيامين"
+         }
+      ]
    },
    {
       "name": "Benson",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "بينسون"
+         }
+      ]
    },
    {
       "name": "Blanding",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "بلاندينج"
+         }
+      ]
    },
    {
       "name": "Bluffdale",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "بلوفديل"
+         }
+      ]
    },
    {
       "name": "Bountiful",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "وفير"
+         }
+      ]
    },
    {
       "name": "Box Elder County",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مقاطعة بوكس ​​إلدر"
+         }
+      ]
    },
    {
       "name": "Brigham City",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مدينة بريجهام"
+         }
+      ]
    },
    {
       "name": "Cache County",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مقاطعة كاش"
+         }
+      ]
    },
    {
       "name": "Canyon Rim",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "كانيون ريم"
+         }
+      ]
    },
    {
       "name": "Carbon County",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مقاطعة الكربون"
+         }
+      ]
    },
    {
       "name": "Carbonville",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "كاربونفيل"
+         }
+      ]
    },
    {
       "name": "Castle Dale",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "قلعة ديل"
+         }
+      ]
    },
    {
       "name": "Cedar City",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مدينة سيدار"
+         }
+      ]
    },
    {
       "name": "Cedar Hills",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "سيدار هيلز"
+         }
+      ]
    },
    {
       "name": "Centerfield",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "سنترفيلد"
+         }
+      ]
    },
    {
       "name": "Centerville",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "سنترفيل"
+         }
+      ]
    },
    {
       "name": "Clearfield",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "كليرفيلد"
+         }
+      ]
    },
    {
       "name": "Clinton",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "كلينتون"
+         }
+      ]
    },
    {
       "name": "Coalville",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "كولفيل"
+         }
+      ]
    },
    {
       "name": "Cottonwood Heights",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مرتفعات كوتونوود"
+         }
+      ]
    },
    {
       "name": "Daggett County",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مقاطعة داجيت"
+         }
+      ]
    },
    {
       "name": "Daniel",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "دانيال"
+         }
+      ]
    },
    {
       "name": "Davis County",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مقاطعة ديفيس"
+         }
+      ]
    },
    {
       "name": "Delta",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "دلتا"
+         }
+      ]
    },
    {
       "name": "Draper",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "درابر"
+         }
+      ]
    },
    {
       "name": "Duchesne",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "دوتشيسن"
+         }
+      ]
    },
    {
       "name": "Duchesne County",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مقاطعة دوتشيسن"
+         }
+      ]
    },
    {
       "name": "Eagle Mountain",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "جبل النسر"
+         }
+      ]
    },
    {
       "name": "East Carbon City",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مدينة شرق الكربون"
+         }
+      ]
    },
    {
       "name": "East Millcreek",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "شرق ميلكريك"
+         }
+      ]
    },
    {
       "name": "Elk Ridge",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "إلك ريدج"
+         }
+      ]
    },
    {
       "name": "Elwood",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "إلوود"
+         }
+      ]
    },
    {
       "name": "Emery County",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مقاطعة ايمري"
+         }
+      ]
    },
    {
       "name": "Enoch",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "اينوك"
+         }
+      ]
    },
    {
       "name": "Enterprise",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مَشرُوع"
+         }
+      ]
    },
    {
       "name": "Ephraim",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "افرايم"
+         }
+      ]
    },
    {
       "name": "Erda",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "إردا"
+         }
+      ]
    },
    {
       "name": "Fairview",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "فيرفيو"
+         }
+      ]
    },
    {
       "name": "Farmington",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "فارمنجتون"
+         }
+      ]
    },
    {
       "name": "Farr West",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "فار ويست"
+         }
+      ]
    },
    {
       "name": "Ferron",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "فيرون"
+         }
+      ]
    },
    {
       "name": "Fillmore",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "فيلمور"
+         }
+      ]
    },
    {
       "name": "Fountain Green",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "النافورة الخضراء"
+         }
+      ]
    },
    {
       "name": "Francis",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "فرانسيس"
+         }
+      ]
    },
    {
       "name": "Fruit Heights",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مرتفعات الفاكهة"
+         }
+      ]
    },
    {
       "name": "Garfield County",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مقاطعة غارفيلد"
+         }
+      ]
    },
    {
       "name": "Garland",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "جارلاند"
+         }
+      ]
    },
    {
       "name": "Genola",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "جينولا"
+         }
+      ]
    },
    {
       "name": "Grand County",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مقاطعة جراند"
+         }
+      ]
    },
    {
       "name": "Granite",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "الجرانيت"
+         }
+      ]
    },
    {
       "name": "Grantsville",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "جرانتسفيل"
+         }
+      ]
    },
    {
       "name": "Gunnison",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "غونيسون"
+         }
+      ]
    },
    {
       "name": "Harrisville",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "هاريسفيل"
+         }
+      ]
    },
    {
       "name": "Heber City",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مدينة هيبر"
+         }
+      ]
    },
    {
       "name": "Helper",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "المساعد"
+         }
+      ]
    },
    {
       "name": "Herriman",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "هيريمان"
+         }
+      ]
    },
    {
       "name": "Highland",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "المرتفعات"
+         }
+      ]
    },
    {
       "name": "Hildale",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "هيلديل"
+         }
+      ]
    },
    {
       "name": "Hill Air Force Base",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "قاعدة هيل الجوية"
+         }
+      ]
    },
    {
       "name": "Holladay",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "هولاداي"
+         }
+      ]
    },
    {
       "name": "Honeyville",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "هانيفيل"
+         }
+      ]
    },
    {
       "name": "Hooper",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "هوبر"
+         }
+      ]
    },
    {
       "name": "Huntington",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "هنتنغتون"
+         }
+      ]
    },
    {
       "name": "Hurricane",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "إعصار"
+         }
+      ]
    },
    {
       "name": "Hyde Park",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "هايد بارك"
+         }
+      ]
    },
    {
       "name": "Hyrum",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "هيروم"
+         }
+      ]
    },
    {
       "name": "Iron County",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مقاطعة الحديد"
+         }
+      ]
    },
    {
       "name": "Ivins",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "ايفينز"
+         }
+      ]
    },
    {
       "name": "Juab County",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مقاطعة جوب"
+         }
+      ]
    },
    {
       "name": "Junction",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "تقاطع"
+         }
+      ]
    },
    {
       "name": "Kamas",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "كاماس"
+         }
+      ]
    },
    {
       "name": "Kanab",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "كناب"
+         }
+      ]
    },
    {
       "name": "Kane County",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مقاطعة كين"
+         }
+      ]
    },
    {
       "name": "Kaysville",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "كايسفيل"
+         }
+      ]
    },
    {
       "name": "Kearns",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "كيرنز"
+         }
+      ]
    },
    {
       "name": "LaVerkin",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "لافيركين"
+         }
+      ]
    },
    {
       "name": "Layton",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "لايتون"
+         }
+      ]
    },
    {
       "name": "Lehi",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "ليهي"
+         }
+      ]
    },
    {
       "name": "Lewiston",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "لويستون"
+         }
+      ]
    },
    {
       "name": "Liberty",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "الحرية"
+         }
+      ]
    },
    {
       "name": "Lindon",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "ليندون"
+         }
+      ]
    },
    {
       "name": "Little Cottonwood Creek Valley",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "وادي كوتونوود كريك الصغير"
+         }
+      ]
    },
    {
       "name": "Loa",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "لوا"
+         }
+      ]
    },
    {
       "name": "Logan",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "لوغان"
+         }
+      ]
    },
    {
       "name": "Maeser",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مايزر"
+         }
+      ]
    },
    {
       "name": "Magna",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "ماجنا"
+         }
+      ]
    },
    {
       "name": "Manila",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مانيلا"
+         }
+      ]
    },
    {
       "name": "Manti",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مانتي"
+         }
+      ]
    },
    {
       "name": "Mapleton",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مابلتون"
+         }
+      ]
    },
    {
       "name": "Marriott-Slaterville",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "ماريوت سلاترفيل"
+         }
+      ]
    },
    {
       "name": "Mendon",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "ميندون"
+         }
+      ]
    },
    {
       "name": "Midvale",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "ميدفال"
+         }
+      ]
    },
    {
       "name": "Midway",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "منتصف الطريق"
+         }
+      ]
    },
    {
       "name": "Milford",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "ميلفورد"
+         }
+      ]
    },
    {
       "name": "Millard County",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مقاطعة ميلارد"
+         }
+      ]
    },
    {
       "name": "Millcreek",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "ميلكريك"
+         }
+      ]
    },
    {
       "name": "Millville",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "ميلفيل"
+         }
+      ]
    },
    {
       "name": "Moab",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "موآب"
+         }
+      ]
    },
    {
       "name": "Mona",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "منى"
+         }
+      ]
    },
    {
       "name": "Monroe",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مونرو"
+         }
+      ]
    },
    {
       "name": "Monticello",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مونتيسيلو"
+         }
+      ]
    },
    {
       "name": "Morgan",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مورغان"
+         }
+      ]
    },
    {
       "name": "Morgan County",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مقاطعة مورغان"
+         }
+      ]
    },
    {
       "name": "Moroni",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "موروني"
+         }
+      ]
    },
    {
       "name": "Mount Olympus",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "جبل أوليمبوس"
+         }
+      ]
    },
    {
       "name": "Mount Pleasant",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "ماونت بليزانت"
+         }
+      ]
    },
    {
       "name": "Mountain Green",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "الجبل الاخضر"
+         }
+      ]
    },
    {
       "name": "Murray",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "موراي"
+         }
+      ]
    },
    {
       "name": "Naples",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "نابولي"
+         }
+      ]
    },
    {
       "name": "Nephi",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "نافي"
+         }
+      ]
    },
    {
       "name": "Nibley",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "نيبلي"
+         }
+      ]
    },
    {
       "name": "North Logan",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "شمال لوغان"
+         }
+      ]
    },
    {
       "name": "North Ogden",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "شمال أوغدن"
+         }
+      ]
    },
    {
       "name": "North Salt Lake",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "شمال سولت ليك"
+         }
+      ]
    },
    {
       "name": "Oakley",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "أوكلي"
+         }
+      ]
    },
    {
       "name": "Ogden",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "أوغدن"
+         }
+      ]
    },
    {
       "name": "Oquirrh",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "أكيررة"
+         }
+      ]
    },
    {
       "name": "Orangeville",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "أورانجفيل"
+         }
+      ]
    },
    {
       "name": "Orem",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "أوريم"
+         }
+      ]
    },
    {
       "name": "Panguitch",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "بانجيتش"
+         }
+      ]
    },
    {
       "name": "Park City",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "بارك سيتي"
+         }
+      ]
    },
    {
       "name": "Parowan",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "باروان"
+         }
+      ]
    },
    {
       "name": "Payson",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "بايسون"
+         }
+      ]
    },
    {
       "name": "Perry",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "بيري"
+         }
+      ]
    },
    {
       "name": "Piute County",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مقاطعة بيوتي"
+         }
+      ]
    },
    {
       "name": "Plain City",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "المدينة البسيطة"
+         }
+      ]
    },
    {
       "name": "Pleasant Grove",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "بليزانت جروف"
+         }
+      ]
    },
    {
       "name": "Pleasant View",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "منظر لطيف"
+         }
+      ]
    },
    {
       "name": "Price",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "سعر"
+         }
+      ]
    },
    {
       "name": "Providence",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "العناية الإلهية"
+         }
+      ]
    },
    {
       "name": "Provo",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "بروفو"
+         }
+      ]
    },
    {
       "name": "Randolph",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "راندولف"
+         }
+      ]
    },
    {
       "name": "Rich County",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مقاطعة غنية"
+         }
+      ]
    },
    {
       "name": "Richfield",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "ريتشفيلد"
+         }
+      ]
    },
    {
       "name": "Richmond",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "ريتشموند"
+         }
+      ]
    },
    {
       "name": "River Heights",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مرتفعات النهر"
+         }
+      ]
    },
    {
       "name": "Riverdale",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "ريفرديل"
+         }
+      ]
    },
    {
       "name": "Riverton",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "ريفرتون"
+         }
+      ]
    },
    {
       "name": "Roosevelt",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "روزفلت"
+         }
+      ]
    },
    {
       "name": "Roy",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "روي"
+         }
+      ]
    },
    {
       "name": "Saint George",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "القديس جورج"
+         }
+      ]
    },
    {
       "name": "Salem",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "سالم"
+         }
+      ]
    },
    {
       "name": "Salina",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "سالينا"
+         }
+      ]
    },
    {
       "name": "Salt Lake City",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مدينة سولت ليك"
+         }
+      ]
    },
    {
       "name": "Salt Lake County",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مقاطعة سولت ليك"
+         }
+      ]
    },
    {
       "name": "San Juan County",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مقاطعة سان خوان"
+         }
+      ]
    },
    {
       "name": "Sandy",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "ساندي"
+         }
+      ]
    },
    {
       "name": "Sandy Hills",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "ساندي هيلز"
+         }
+      ]
    },
    {
       "name": "Sanpete County",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مقاطعة سانبيتي"
+         }
+      ]
    },
    {
       "name": "Santa Clara",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "سانتا كلارا"
+         }
+      ]
    },
    {
       "name": "Santaquin",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "سانتاكين"
+         }
+      ]
    },
    {
       "name": "Saratoga Springs",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "ساراتوجا سبرينجز"
+         }
+      ]
    },
    {
       "name": "Sevier County",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مقاطعة سيفير"
+         }
+      ]
    },
    {
       "name": "Silver Summit",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "القمة الفضية"
+         }
+      ]
    },
    {
       "name": "Smithfield",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "سميثفيلد"
+         }
+      ]
    },
    {
       "name": "Snyderville",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "سنايدرفيل"
+         }
+      ]
    },
    {
       "name": "South Jordan",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "جنوب الأردن"
+         }
+      ]
    },
    {
       "name": "South Jordan Heights",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مرتفعات جنوب الأردن"
+         }
+      ]
    },
    {
       "name": "South Ogden",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "جنوب أوغدن"
+         }
+      ]
    },
    {
       "name": "South Salt Lake",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "جنوب سولت ليك"
+         }
+      ]
    },
    {
       "name": "South Weber",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "جنوب ويبر"
+         }
+      ]
    },
    {
       "name": "South Willard",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "جنوب ويلارد"
+         }
+      ]
    },
    {
       "name": "Spanish Fork",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "الشوكة الاسبانية"
+         }
+      ]
    },
    {
       "name": "Spring City",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مدينة الربيع"
+         }
+      ]
    },
    {
       "name": "Spring Glen",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "ربيع جلين"
+         }
+      ]
    },
    {
       "name": "Springville",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "سبرينجفيل"
+         }
+      ]
    },
    {
       "name": "Stansbury park",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "حديقة ستانسبيري"
+         }
+      ]
    },
    {
       "name": "Summit County",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مقاطعة القمة"
+         }
+      ]
    },
    {
       "name": "Summit Park",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "سوميت بارك"
+         }
+      ]
    },
    {
       "name": "Sunset",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "غروب"
+         }
+      ]
    },
    {
       "name": "Syracuse",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "سيراكيوز"
+         }
+      ]
    },
    {
       "name": "Taylorsville",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "تايلورسفيل"
+         }
+      ]
    },
    {
       "name": "Tooele",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "تويلي"
+         }
+      ]
    },
    {
       "name": "Tooele County",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مقاطعة تويلي"
+         }
+      ]
    },
    {
       "name": "Toquerville",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "توكيرفيل"
+         }
+      ]
    },
    {
       "name": "Tremonton",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "تريمونتون"
+         }
+      ]
    },
    {
       "name": "Uintah",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "ينتاه"
+         }
+      ]
    },
    {
       "name": "Uintah County",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مقاطعة ينتاه"
+         }
+      ]
    },
    {
       "name": "Utah County",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مقاطعة يوتا"
+         }
+      ]
    },
    {
       "name": "Vernal",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "ربيعي"
+         }
+      ]
    },
    {
       "name": "Vineyard",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "كرم"
+         }
+      ]
    },
    {
       "name": "Wasatch County",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مقاطعة واساتش"
+         }
+      ]
    },
    {
       "name": "Washington",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "واشنطن"
+         }
+      ]
    },
    {
       "name": "Washington County",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مقاطعة واشنطن"
+         }
+      ]
    },
    {
       "name": "Washington Terrace",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "واشنطن تيراس"
+         }
+      ]
    },
    {
       "name": "Wayne County",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مقاطعة واين"
+         }
+      ]
    },
    {
       "name": "Weber County",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مقاطعة ويبر"
+         }
+      ]
    },
    {
       "name": "Wellington",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "ويلينغتون"
+         }
+      ]
    },
    {
       "name": "Wellsville",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "ويلسفيل"
+         }
+      ]
    },
    {
       "name": "Wendover",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "ويندوفر"
+         }
+      ]
    },
    {
       "name": "West Bountiful",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "الغرب الوفيرة"
+         }
+      ]
    },
    {
       "name": "West Haven",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "ويست هافن"
+         }
+      ]
    },
    {
       "name": "West Jordan",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "غرب الأردن"
+         }
+      ]
    },
    {
       "name": "West Mountain",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "الجبل الغربي"
+         }
+      ]
    },
    {
       "name": "West Point",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "ويست بوينت"
+         }
+      ]
    },
    {
       "name": "West Valley City",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "مدينة الوادي الغربي"
+         }
+      ]
    },
    {
       "name": "White City",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "المدينة البيضاء"
+         }
+      ]
    },
    {
       "name": "Willard",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "ويلارد"
+         }
+      ]
    },
    {
       "name": "Wolf Creek",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "وولف كريك"
+         }
+      ]
    },
    {
       "name": "Woodland Hills",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "وودلاند هيلز"
+         }
+      ]
    },
    {
       "name": "Woods Cross",
       "countryCode": "US",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "وودز كروس"
+         }
+      ]
    }
 ]

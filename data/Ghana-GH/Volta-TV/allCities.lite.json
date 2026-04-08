@@ -2,36 +2,71 @@
    {
       "name": "Aflao",
       "countryCode": "GH",
-      "stateCode": "TV"
+      "stateCode": "TV",
+      "locales": [
+         {
+            "AR": "أفلاو"
+         }
+      ]
    },
    {
       "name": "Anloga",
       "countryCode": "GH",
-      "stateCode": "TV"
+      "stateCode": "TV",
+      "locales": [
+         {
+            "AR": "أنلوجا"
+         }
+      ]
    },
    {
       "name": "Ho",
       "countryCode": "GH",
-      "stateCode": "TV"
+      "stateCode": "TV",
+      "locales": [
+         {
+            "AR": "هو"
+         }
+      ]
    },
    {
       "name": "Hohoe",
       "countryCode": "GH",
-      "stateCode": "TV"
+      "stateCode": "TV",
+      "locales": [
+         {
+            "AR": "هوهو"
+         }
+      ]
    },
    {
       "name": "Keta",
       "countryCode": "GH",
-      "stateCode": "TV"
+      "stateCode": "TV",
+      "locales": [
+         {
+            "AR": "كيتا"
+         }
+      ]
    },
    {
       "name": "Kete Krachi",
       "countryCode": "GH",
-      "stateCode": "TV"
+      "stateCode": "TV",
+      "locales": [
+         {
+            "AR": "كيتي كراتشي"
+         }
+      ]
    },
    {
       "name": "Kpandu",
       "countryCode": "GH",
-      "stateCode": "TV"
+      "stateCode": "TV",
+      "locales": [
+         {
+            "AR": "كباندو"
+         }
+      ]
    }
 ]

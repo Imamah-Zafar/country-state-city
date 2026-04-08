@@ -4,41 +4,71 @@
       "countryCode": "PG",
       "stateCode": "SHM",
       "latitude": "-6.28208000",
-      "longitude": "143.99354000"
+      "longitude": "143.99354000",
+      "locales": [
+         {
+            "AR": "يااليبو"
+         }
+      ]
    },
    {
       "name": "Ialibu Pangia",
       "countryCode": "PG",
       "stateCode": "SHM",
       "latitude": "-6.16667000",
-      "longitude": "144.00000000"
+      "longitude": "144.00000000",
+      "locales": [
+         {
+            "AR": "الياليبو بانجيا"
+         }
+      ]
    },
    {
       "name": "Imbonggu",
       "countryCode": "PG",
       "stateCode": "SHM",
       "latitude": "-6.16667000",
-      "longitude": "144.00000000"
+      "longitude": "144.00000000",
+      "locales": [
+         {
+            "AR": "إمبونغو"
+         }
+      ]
    },
    {
       "name": "Kagua Erave",
       "countryCode": "PG",
       "stateCode": "SHM",
       "latitude": "-6.66667000",
-      "longitude": "144.00000000"
+      "longitude": "144.00000000",
+      "locales": [
+         {
+            "AR": "كاغوا ايريف"
+         }
+      ]
    },
    {
       "name": "Mendi",
       "countryCode": "PG",
       "stateCode": "SHM",
       "latitude": "-6.14755000",
-      "longitude": "143.65633000"
+      "longitude": "143.65633000",
+      "locales": [
+         {
+            "AR": "مندي"
+         }
+      ]
    },
    {
       "name": "Nipa Kutubu",
       "countryCode": "PG",
       "stateCode": "SHM",
       "latitude": "-6.33333000",
-      "longitude": "143.33333000"
+      "longitude": "143.33333000",
+      "locales": [
+         {
+            "AR": "نيبا كوتوبو"
+         }
+      ]
    }
 ]

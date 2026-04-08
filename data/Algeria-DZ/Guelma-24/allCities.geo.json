@@ -4,20 +4,35 @@
       "countryCode": "DZ",
       "stateCode": "24",
       "latitude": "36.45833000",
-      "longitude": "7.51389000"
+      "longitude": "7.51389000",
+      "locales": [
+         {
+            "AR": "بومهرة أحمد"
+         }
+      ]
    },
    {
       "name": "Guelma",
       "countryCode": "DZ",
       "stateCode": "24",
       "latitude": "36.46214000",
-      "longitude": "7.42608000"
+      "longitude": "7.42608000",
+      "locales": [
+         {
+            "AR": "قالمة"
+         }
+      ]
    },
    {
       "name": "Héliopolis",
       "countryCode": "DZ",
       "stateCode": "24",
       "latitude": "36.50361000",
-      "longitude": "7.44278000"
+      "longitude": "7.44278000",
+      "locales": [
+         {
+            "AR": "هليوبوليس"
+         }
+      ]
    }
 ]

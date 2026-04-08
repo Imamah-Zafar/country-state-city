@@ -2,6 +2,11 @@
    {
       "name": "Ropaži",
       "countryCode": "LV",
-      "stateCode": "080"
+      "stateCode": "080",
+      "locales": [
+         {
+            "AR": "روبازي"
+         }
+      ]
    }
 ]

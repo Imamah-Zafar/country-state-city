@@ -2,11 +2,21 @@
    {
       "name": "Brokopondo",
       "countryCode": "SR",
-      "stateCode": "BR"
+      "stateCode": "BR",
+      "locales": [
+         {
+            "AR": "بروكوبوندو"
+         }
+      ]
    },
    {
       "name": "Brownsweg",
       "countryCode": "SR",
-      "stateCode": "BR"
+      "stateCode": "BR",
+      "locales": [
+         {
+            "AR": "براونزفيغ"
+         }
+      ]
    }
 ]

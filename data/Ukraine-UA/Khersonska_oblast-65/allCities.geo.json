@@ -4,307 +4,527 @@
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.45135000",
-      "longitude": "33.86889000"
+      "longitude": "33.86889000",
+      "locales": [
+         {
+            "AR": "أسكانيا نوفا"
+         }
+      ]
    },
    {
       "name": "Bekhtery",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.24790000",
-      "longitude": "32.29123000"
+      "longitude": "32.29123000",
+      "locales": [
+         {
+            "AR": "بختري"
+         }
+      ]
    },
    {
       "name": "Beryslav",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.84152000",
-      "longitude": "33.42838000"
+      "longitude": "33.42838000",
+      "locales": [
+         {
+            "AR": "بيريسلاف"
+         }
+      ]
    },
    {
       "name": "Bilozerka",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.62480000",
-      "longitude": "32.44251000"
+      "longitude": "32.44251000",
+      "locales": [
+         {
+            "AR": "بيلوزيركا"
+         }
+      ]
    },
    {
       "name": "Brylivka",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.42476000",
-      "longitude": "33.14721000"
+      "longitude": "33.14721000",
+      "locales": [
+         {
+            "AR": "بريليفكا"
+         }
+      ]
    },
    {
       "name": "Chaplynka",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.36507000",
-      "longitude": "33.54027000"
+      "longitude": "33.54027000",
+      "locales": [
+         {
+            "AR": "تشابلينكا"
+         }
+      ]
    },
    {
       "name": "Chornobayivka",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.69411000",
-      "longitude": "32.55371000"
+      "longitude": "32.55371000",
+      "locales": [
+         {
+            "AR": "Chornobayivka"
+         }
+      ]
    },
    {
       "name": "Chornyanka",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.65222000",
-      "longitude": "33.35904000"
+      "longitude": "33.35904000",
+      "locales": [
+         {
+            "AR": "تشيرنيانكا"
+         }
+      ]
    },
    {
       "name": "Chulakivka",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.35763000",
-      "longitude": "32.35140000"
+      "longitude": "32.35140000",
+      "locales": [
+         {
+            "AR": "تشولاكيفكا"
+         }
+      ]
    },
    {
       "name": "Dnipryany",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.74631000",
-      "longitude": "33.27288000"
+      "longitude": "33.27288000",
+      "locales": [
+         {
+            "AR": "دنيبرياني"
+         }
+      ]
    },
    {
       "name": "Dudchany",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "47.18557000",
-      "longitude": "33.76390000"
+      "longitude": "33.76390000",
+      "locales": [
+         {
+            "AR": "دودشاني"
+         }
+      ]
    },
    {
       "name": "Heniches’k",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.17592000",
-      "longitude": "34.80340000"
+      "longitude": "34.80340000",
+      "locales": [
+         {
+            "AR": "هينيتشيسك"
+         }
+      ]
    },
    {
       "name": "Heniches’kyy Rayon",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.26451000",
-      "longitude": "34.74488000"
+      "longitude": "34.74488000",
+      "locales": [
+         {
+            "AR": "هينيشيسكي رايون"
+         }
+      ]
    },
    {
       "name": "Hola Prystan’",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.52719000",
-      "longitude": "32.52417000"
+      "longitude": "32.52417000",
+      "locales": [
+         {
+            "AR": "هولا بريستان"
+         }
+      ]
    },
    {
       "name": "Hornostayivka",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "47.00777000",
-      "longitude": "33.72899000"
+      "longitude": "33.72899000",
+      "locales": [
+         {
+            "AR": "هورنوستايفكا"
+         }
+      ]
    },
    {
       "name": "Ivanivka",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.72082000",
-      "longitude": "34.55298000"
+      "longitude": "34.55298000",
+      "locales": [
+         {
+            "AR": "إيفانيفكا"
+         }
+      ]
    },
    {
       "name": "Kakhovka",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.81371000",
-      "longitude": "33.48698000"
+      "longitude": "33.48698000",
+      "locales": [
+         {
+            "AR": "كاخوفكا"
+         }
+      ]
    },
    {
       "name": "Kalanchak",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.25623000",
-      "longitude": "33.29070000"
+      "longitude": "33.29070000",
+      "locales": [
+         {
+            "AR": "كالانتشاك"
+         }
+      ]
    },
    {
       "name": "Kayiry",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.94537000",
-      "longitude": "33.70591000"
+      "longitude": "33.70591000",
+      "locales": [
+         {
+            "AR": "كاييري"
+         }
+      ]
    },
    {
       "name": "Kherson",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.65581000",
-      "longitude": "32.61780000"
+      "longitude": "32.61780000",
+      "locales": [
+         {
+            "AR": "خيرسون"
+         }
+      ]
    },
    {
       "name": "Komyshany",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.63716000",
-      "longitude": "32.50719000"
+      "longitude": "32.50719000",
+      "locales": [
+         {
+            "AR": "كوميشاني"
+         }
+      ]
    },
    {
       "name": "Kozachi Laheri",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.70372000",
-      "longitude": "32.97760000"
+      "longitude": "32.97760000",
+      "locales": [
+         {
+            "AR": "كوزاتشي لاهيري"
+         }
+      ]
    },
    {
       "name": "Krasne",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.13088000",
-      "longitude": "32.76910000"
+      "longitude": "32.76910000",
+      "locales": [
+         {
+            "AR": "كراسن"
+         }
+      ]
    },
    {
       "name": "Lazurne",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.08400000",
-      "longitude": "32.52955000"
+      "longitude": "32.52955000",
+      "locales": [
+         {
+            "AR": "لازورن"
+         }
+      ]
    },
    {
       "name": "Lyubymivka",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.81063000",
-      "longitude": "33.56862000"
+      "longitude": "33.56862000",
+      "locales": [
+         {
+            "AR": "ليوبيميفكا"
+         }
+      ]
    },
    {
       "name": "Malokakhovka",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.78142000",
-      "longitude": "33.44790000"
+      "longitude": "33.44790000",
+      "locales": [
+         {
+            "AR": "مالوكاخوفكا"
+         }
+      ]
    },
    {
       "name": "Nova Kakhovka",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.75451000",
-      "longitude": "33.34864000"
+      "longitude": "33.34864000",
+      "locales": [
+         {
+            "AR": "نوفا كاخوفكا"
+         }
+      ]
    },
    {
       "name": "Nova Mayachka",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.59996000",
-      "longitude": "33.22707000"
+      "longitude": "33.22707000",
+      "locales": [
+         {
+            "AR": "نوفا ماياتشكا"
+         }
+      ]
    },
    {
       "name": "Novofedorivka",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.17128000",
-      "longitude": "32.31781000"
+      "longitude": "32.31781000",
+      "locales": [
+         {
+            "AR": "نوفوفيدوريفكا"
+         }
+      ]
    },
    {
       "name": "Novooleksiyivka",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.22472000",
-      "longitude": "34.64031000"
+      "longitude": "34.64031000",
+      "locales": [
+         {
+            "AR": "نوفوليكسييفكا"
+         }
+      ]
    },
    {
       "name": "Novovorontsovka",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "47.50035000",
-      "longitude": "33.91748000"
+      "longitude": "33.91748000",
+      "locales": [
+         {
+            "AR": "نوفوفورونتسوفكا"
+         }
+      ]
    },
    {
       "name": "Nyzhni Sirohozy",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.84842000",
-      "longitude": "34.38044000"
+      "longitude": "34.38044000",
+      "locales": [
+         {
+            "AR": "نيجني سيروهوزي"
+         }
+      ]
    },
    {
       "name": "Partyzany",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.33383000",
-      "longitude": "34.75314000"
+      "longitude": "34.75314000",
+      "locales": [
+         {
+            "AR": "بارتيزاني"
+         }
+      ]
    },
    {
       "name": "Radens’k",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.54860000",
-      "longitude": "32.92787000"
+      "longitude": "32.92787000",
+      "locales": [
+         {
+            "AR": "رادينسك"
+         }
+      ]
    },
    {
       "name": "Skadovs’k",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.11610000",
-      "longitude": "32.91124000"
+      "longitude": "32.91124000",
+      "locales": [
+         {
+            "AR": "سكادوفسك"
+         }
+      ]
    },
    {
       "name": "Stanislav",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.56909000",
-      "longitude": "32.14777000"
+      "longitude": "32.14777000",
+      "locales": [
+         {
+            "AR": "ستانيسلاف"
+         }
+      ]
    },
    {
       "name": "Tsyurupyns’k",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.61842000",
-      "longitude": "32.71890000"
+      "longitude": "32.71890000",
+      "locales": [
+         {
+            "AR": "تسيوروبينسك"
+         }
+      ]
    },
    {
       "name": "Velyka Lepetykha",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "47.17572000",
-      "longitude": "33.94362000"
+      "longitude": "33.94362000",
+      "locales": [
+         {
+            "AR": "فيليكا ليبيتيخا"
+         }
+      ]
    },
    {
       "name": "Velyka Oleksandrivka",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "47.31969000",
-      "longitude": "33.30373000"
+      "longitude": "33.30373000",
+      "locales": [
+         {
+            "AR": "فيليكا أولكساندريفكا"
+         }
+      ]
    },
    {
       "name": "Velyki Kopani",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.48684000",
-      "longitude": "32.97498000"
+      "longitude": "32.97498000",
+      "locales": [
+         {
+            "AR": "فيليكي كوباني"
+         }
+      ]
    },
    {
       "name": "Verkhniy Rohachyk",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "47.25053000",
-      "longitude": "34.33797000"
+      "longitude": "34.33797000",
+      "locales": [
+         {
+            "AR": "فيرخني روهاتشيك"
+         }
+      ]
    },
    {
       "name": "Vynohradove",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.36957000",
-      "longitude": "32.93980000"
+      "longitude": "32.93980000",
+      "locales": [
+         {
+            "AR": "فينوهرادوف"
+         }
+      ]
    },
    {
       "name": "Vysokopillya",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "47.49187000",
-      "longitude": "33.53061000"
+      "longitude": "33.53061000",
+      "locales": [
+         {
+            "AR": "فيسوكوبيليا"
+         }
+      ]
    },
    {
       "name": "Zaliznyy Port",
       "countryCode": "UA",
       "stateCode": "65",
       "latitude": "46.12337000",
-      "longitude": "32.29892000"
+      "longitude": "32.29892000",
+      "locales": [
+         {
+            "AR": "ميناء زاليزني"
+         }
+      ]
    }
 ]

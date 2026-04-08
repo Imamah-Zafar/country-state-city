@@ -2,11 +2,21 @@
    {
       "name": "Sensuntepeque",
       "countryCode": "SV",
-      "stateCode": "CA"
+      "stateCode": "CA",
+      "locales": [
+         {
+            "AR": "سينسونتيبيكي"
+         }
+      ]
    },
    {
       "name": "Victoria",
       "countryCode": "SV",
-      "stateCode": "CA"
+      "stateCode": "CA",
+      "locales": [
+         {
+            "AR": "فيكتوريا"
+         }
+      ]
    }
 ]

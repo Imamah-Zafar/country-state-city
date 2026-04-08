@@ -2,41 +2,81 @@
    {
       "name": "Castillos",
       "countryCode": "UY",
-      "stateCode": "RO"
+      "stateCode": "RO",
+      "locales": [
+         {
+            "AR": "كاستيوس"
+         }
+      ]
    },
    {
       "name": "Cebollatí",
       "countryCode": "UY",
-      "stateCode": "RO"
+      "stateCode": "RO",
+      "locales": [
+         {
+            "AR": "سيبولاتي"
+         }
+      ]
    },
    {
       "name": "Chui",
       "countryCode": "UY",
-      "stateCode": "RO"
+      "stateCode": "RO",
+      "locales": [
+         {
+            "AR": "تشوي"
+         }
+      ]
    },
    {
       "name": "Dieciocho de Julio",
       "countryCode": "UY",
-      "stateCode": "RO"
+      "stateCode": "RO",
+      "locales": [
+         {
+            "AR": "ديسيوتشو دي خوليو"
+         }
+      ]
    },
    {
       "name": "La Paloma",
       "countryCode": "UY",
-      "stateCode": "RO"
+      "stateCode": "RO",
+      "locales": [
+         {
+            "AR": "لا بالوما"
+         }
+      ]
    },
    {
       "name": "Lascano",
       "countryCode": "UY",
-      "stateCode": "RO"
+      "stateCode": "RO",
+      "locales": [
+         {
+            "AR": "لاسكانو"
+         }
+      ]
    },
    {
       "name": "Rocha",
       "countryCode": "UY",
-      "stateCode": "RO"
+      "stateCode": "RO",
+      "locales": [
+         {
+            "AR": "روشا"
+         }
+      ]
    },
    {
       "name": "Velázquez",
       "countryCode": "UY",
-      "stateCode": "RO"
+      "stateCode": "RO",
+      "locales": [
+         {
+            "AR": "فيلاسكيز"
+         }
+      ]
    }
 ]

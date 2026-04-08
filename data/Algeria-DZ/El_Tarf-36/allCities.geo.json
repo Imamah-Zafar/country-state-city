@@ -4,27 +4,47 @@
       "countryCode": "DZ",
       "stateCode": "36",
       "latitude": "36.76967000",
-      "longitude": "7.90641000"
+      "longitude": "7.90641000",
+      "locales": [
+         {
+            "AR": "بن مهدي"
+         }
+      ]
    },
    {
       "name": "Besbes",
       "countryCode": "DZ",
       "stateCode": "36",
       "latitude": "36.70222000",
-      "longitude": "7.84722000"
+      "longitude": "7.84722000",
+      "locales": [
+         {
+            "AR": "بسبيس"
+         }
+      ]
    },
    {
       "name": "El Kala",
       "countryCode": "DZ",
       "stateCode": "36",
       "latitude": "36.89556000",
-      "longitude": "8.44333000"
+      "longitude": "8.44333000",
+      "locales": [
+         {
+            "AR": "القالة"
+         }
+      ]
    },
    {
       "name": "El Tarf",
       "countryCode": "DZ",
       "stateCode": "36",
       "latitude": "36.76720000",
-      "longitude": "8.31377000"
+      "longitude": "8.31377000",
+      "locales": [
+         {
+            "AR": "الطارف"
+         }
+      ]
    }
 ]

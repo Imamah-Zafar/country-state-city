@@ -2,61 +2,121 @@
    {
       "name": "Abu Dhabi Island and Internal Islands City",
       "countryCode": "AE",
-      "stateCode": "AZ"
+      "stateCode": "AZ",
+      "locales": [
+         {
+            "AR": "جزيرة أبوظبي ومدينة الجزر الداخلية"
+         }
+      ]
    },
    {
       "name": "Abu Dhabi Municipality",
       "countryCode": "AE",
-      "stateCode": "AZ"
+      "stateCode": "AZ",
+      "locales": [
+         {
+            "AR": "بلدية أبوظبي"
+         }
+      ]
    },
    {
       "name": "Al Ain City",
       "countryCode": "AE",
-      "stateCode": "AZ"
+      "stateCode": "AZ",
+      "locales": [
+         {
+            "AR": "مدينة العين"
+         }
+      ]
    },
    {
       "name": "Al Ain Municipality",
       "countryCode": "AE",
-      "stateCode": "AZ"
+      "stateCode": "AZ",
+      "locales": [
+         {
+            "AR": "بلدية العين"
+         }
+      ]
    },
    {
       "name": "Al Dhafra",
       "countryCode": "AE",
-      "stateCode": "AZ"
+      "stateCode": "AZ",
+      "locales": [
+         {
+            "AR": "الظفرة"
+         }
+      ]
    },
    {
       "name": "Al Shamkhah City",
       "countryCode": "AE",
-      "stateCode": "AZ"
+      "stateCode": "AZ",
+      "locales": [
+         {
+            "AR": "مدينة الشامخة"
+         }
+      ]
    },
    {
       "name": "Ar Ruways",
       "countryCode": "AE",
-      "stateCode": "AZ"
+      "stateCode": "AZ",
+      "locales": [
+         {
+            "AR": "الرويس"
+         }
+      ]
    },
    {
       "name": "Bani Yas City",
       "countryCode": "AE",
-      "stateCode": "AZ"
+      "stateCode": "AZ",
+      "locales": [
+         {
+            "AR": "مدينة بني ياس"
+         }
+      ]
    },
    {
       "name": "Khalifah A City",
       "countryCode": "AE",
-      "stateCode": "AZ"
+      "stateCode": "AZ",
+      "locales": [
+         {
+            "AR": "مدينة خليفة أ"
+         }
+      ]
    },
    {
       "name": "Musaffah",
       "countryCode": "AE",
-      "stateCode": "AZ"
+      "stateCode": "AZ",
+      "locales": [
+         {
+            "AR": "مصفح"
+         }
+      ]
    },
    {
       "name": "Muzayri‘",
       "countryCode": "AE",
-      "stateCode": "AZ"
+      "stateCode": "AZ",
+      "locales": [
+         {
+            "AR": "المزيرعي"
+         }
+      ]
    },
    {
       "name": "Zayed City",
       "countryCode": "AE",
-      "stateCode": "AZ"
+      "stateCode": "AZ",
+      "locales": [
+         {
+            "AR": "مدينة زايد"
+         }
+      ]
    }
 ]

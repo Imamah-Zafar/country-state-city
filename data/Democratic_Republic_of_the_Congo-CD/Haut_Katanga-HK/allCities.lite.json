@@ -2,26 +2,51 @@
    {
       "name": "Haut Katanga",
       "countryCode": "CD",
-      "stateCode": "HK"
+      "stateCode": "HK",
+      "locales": [
+         {
+            "AR": "هوت كاتانغا"
+         }
+      ]
    },
    {
       "name": "Kambove",
       "countryCode": "CD",
-      "stateCode": "HK"
+      "stateCode": "HK",
+      "locales": [
+         {
+            "AR": "كامبوف"
+         }
+      ]
    },
    {
       "name": "Kipushi",
       "countryCode": "CD",
-      "stateCode": "HK"
+      "stateCode": "HK",
+      "locales": [
+         {
+            "AR": "كيبوشي"
+         }
+      ]
    },
    {
       "name": "Likasi",
       "countryCode": "CD",
-      "stateCode": "HK"
+      "stateCode": "HK",
+      "locales": [
+         {
+            "AR": "ليكاسي"
+         }
+      ]
    },
    {
       "name": "Lubumbashi",
       "countryCode": "CD",
-      "stateCode": "HK"
+      "stateCode": "HK",
+      "locales": [
+         {
+            "AR": "لوبومباشي"
+         }
+      ]
    }
 ]

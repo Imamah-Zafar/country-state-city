@@ -2,6 +2,11 @@
    {
       "name": "Gizo",
       "countryCode": "SB",
-      "stateCode": "WE"
+      "stateCode": "WE",
+      "locales": [
+         {
+            "AR": "جيزو"
+         }
+      ]
    }
 ]

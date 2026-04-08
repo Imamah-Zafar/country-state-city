@@ -2,106 +2,211 @@
    {
       "name": "Chimbu Province",
       "isoCode": "CPK",
-      "countryCode": "PG"
+      "countryCode": "PG",
+      "locales": [
+         {
+            "AR": "مقاطعة شيمبو"
+         }
+      ]
    },
    {
       "name": "Central Province",
       "isoCode": "CPM",
-      "countryCode": "PG"
+      "countryCode": "PG",
+      "locales": [
+         {
+            "AR": "المحافظة الوسطى"
+         }
+      ]
    },
    {
       "name": "East New Britain",
       "isoCode": "EBR",
-      "countryCode": "PG"
+      "countryCode": "PG",
+      "locales": [
+         {
+            "AR": "شرق بريطانيا الجديدة"
+         }
+      ]
    },
    {
       "name": "Eastern Highlands Province",
       "isoCode": "EHG",
-      "countryCode": "PG"
+      "countryCode": "PG",
+      "locales": [
+         {
+            "AR": "محافظة المرتفعات الشرقية"
+         }
+      ]
    },
    {
       "name": "Enga Province",
       "isoCode": "EPW",
-      "countryCode": "PG"
+      "countryCode": "PG",
+      "locales": [
+         {
+            "AR": "مقاطعة إنجا"
+         }
+      ]
    },
    {
       "name": "Gulf",
       "isoCode": "GPK",
-      "countryCode": "PG"
+      "countryCode": "PG",
+      "locales": [
+         {
+            "AR": "الخليج"
+         }
+      ]
    },
    {
       "name": "Hela",
       "isoCode": "HLA",
-      "countryCode": "PG"
+      "countryCode": "PG",
+      "locales": [
+         {
+            "AR": "هيلا"
+         }
+      ]
    },
    {
       "name": "Jiwaka Province",
       "isoCode": "JWK",
-      "countryCode": "PG"
+      "countryCode": "PG",
+      "locales": [
+         {
+            "AR": "مقاطعة جيواكا"
+         }
+      ]
    },
    {
       "name": "Milne Bay Province",
       "isoCode": "MBA",
-      "countryCode": "PG"
+      "countryCode": "PG",
+      "locales": [
+         {
+            "AR": "مقاطعة ميلن باي"
+         }
+      ]
    },
    {
       "name": "Morobe Province",
       "isoCode": "MPL",
-      "countryCode": "PG"
+      "countryCode": "PG",
+      "locales": [
+         {
+            "AR": "مقاطعة موروبي"
+         }
+      ]
    },
    {
       "name": "Madang Province",
       "isoCode": "MPM",
-      "countryCode": "PG"
+      "countryCode": "PG",
+      "locales": [
+         {
+            "AR": "مقاطعة مادانج"
+         }
+      ]
    },
    {
       "name": "Manus Province",
       "isoCode": "MRL",
-      "countryCode": "PG"
+      "countryCode": "PG",
+      "locales": [
+         {
+            "AR": "مقاطعة مانوس"
+         }
+      ]
    },
    {
       "name": "Port Moresby",
       "isoCode": "NCD",
-      "countryCode": "PG"
+      "countryCode": "PG",
+      "locales": [
+         {
+            "AR": "بورت مورسبي"
+         }
+      ]
    },
    {
       "name": "New Ireland Province",
       "isoCode": "NIK",
-      "countryCode": "PG"
+      "countryCode": "PG",
+      "locales": [
+         {
+            "AR": "مقاطعة أيرلندا الجديدة"
+         }
+      ]
    },
    {
       "name": "Oro Province",
       "isoCode": "NPP",
-      "countryCode": "PG"
+      "countryCode": "PG",
+      "locales": [
+         {
+            "AR": "مقاطعة أورو"
+         }
+      ]
    },
    {
       "name": "Bougainville",
       "isoCode": "NSB",
-      "countryCode": "PG"
+      "countryCode": "PG",
+      "locales": [
+         {
+            "AR": "بوغانفيل"
+         }
+      ]
    },
    {
       "name": "Sandaun Province",
       "isoCode": "SAN",
-      "countryCode": "PG"
+      "countryCode": "PG",
+      "locales": [
+         {
+            "AR": "ولاية سندون"
+         }
+      ]
    },
    {
       "name": "Southern Highlands Province",
       "isoCode": "SHM",
-      "countryCode": "PG"
+      "countryCode": "PG",
+      "locales": [
+         {
+            "AR": "مقاطعة المرتفعات الجنوبية"
+         }
+      ]
    },
    {
       "name": "West New Britain Province",
       "isoCode": "WBK",
-      "countryCode": "PG"
+      "countryCode": "PG",
+      "locales": [
+         {
+            "AR": "مقاطعة غرب بريطانيا الجديدة"
+         }
+      ]
    },
    {
       "name": "Western Highlands Province",
       "isoCode": "WHM",
-      "countryCode": "PG"
+      "countryCode": "PG",
+      "locales": [
+         {
+            "AR": "مقاطعة المرتفعات الغربية"
+         }
+      ]
    },
    {
       "name": "Western Province",
       "isoCode": "WPD",
-      "countryCode": "PG"
+      "countryCode": "PG",
+      "locales": [
+         {
+            "AR": "المنطقة الغربية"
+         }
+      ]
    }
 ]

@@ -2,16 +2,31 @@
    {
       "name": "Al Abyār",
       "countryCode": "LY",
-      "stateCode": "MJ"
+      "stateCode": "MJ",
+      "locales": [
+         {
+            "AR": "الأبيار"
+         }
+      ]
    },
    {
       "name": "Al Marj",
       "countryCode": "LY",
-      "stateCode": "MJ"
+      "stateCode": "MJ",
+      "locales": [
+         {
+            "AR": "المرج"
+         }
+      ]
    },
    {
       "name": "Tūkrah",
       "countryCode": "LY",
-      "stateCode": "MJ"
+      "stateCode": "MJ",
+      "locales": [
+         {
+            "AR": "توكرة"
+         }
+      ]
    }
 ]

@@ -2,31 +2,61 @@
    {
       "name": "Bamnet Narong",
       "countryCode": "TH",
-      "stateCode": "36"
+      "stateCode": "36",
+      "locales": [
+         {
+            "AR": "بامنت نارونج"
+         }
+      ]
    },
    {
       "name": "Chaiyaphum",
       "countryCode": "TH",
-      "stateCode": "36"
+      "stateCode": "36",
+      "locales": [
+         {
+            "AR": "تشايافوم"
+         }
+      ]
    },
    {
       "name": "Kaeng Khro",
       "countryCode": "TH",
-      "stateCode": "36"
+      "stateCode": "36",
+      "locales": [
+         {
+            "AR": "كاينج خرو"
+         }
+      ]
    },
    {
       "name": "Kaset Sombun",
       "countryCode": "TH",
-      "stateCode": "36"
+      "stateCode": "36",
+      "locales": [
+         {
+            "AR": "كاسيت سومبون"
+         }
+      ]
    },
    {
       "name": "Nakhon Nayok",
       "countryCode": "TH",
-      "stateCode": "36"
+      "stateCode": "36",
+      "locales": [
+         {
+            "AR": "ناخون نايوك"
+         }
+      ]
    },
    {
       "name": "Phu Khiao",
       "countryCode": "TH",
-      "stateCode": "36"
+      "stateCode": "36",
+      "locales": [
+         {
+            "AR": "فو كياو"
+         }
+      ]
    }
 ]

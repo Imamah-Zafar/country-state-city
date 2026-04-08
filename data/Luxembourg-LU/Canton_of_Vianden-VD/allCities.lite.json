@@ -2,16 +2,31 @@
    {
       "name": "Putscheid",
       "countryCode": "LU",
-      "stateCode": "VD"
+      "stateCode": "VD",
+      "locales": [
+         {
+            "AR": "بوتشيد"
+         }
+      ]
    },
    {
       "name": "Tandel",
       "countryCode": "LU",
-      "stateCode": "VD"
+      "stateCode": "VD",
+      "locales": [
+         {
+            "AR": "تاندل"
+         }
+      ]
    },
    {
       "name": "Vianden",
       "countryCode": "LU",
-      "stateCode": "VD"
+      "stateCode": "VD",
+      "locales": [
+         {
+            "AR": "فياندين"
+         }
+      ]
    }
 ]

@@ -4,34 +4,59 @@
       "countryCode": "VN",
       "stateCode": "24",
       "latitude": "17.11239000",
-      "longitude": "106.70471000"
+      "longitude": "106.70471000",
+      "locales": [
+         {
+            "AR": "هوين لو ثوي"
+         }
+      ]
    },
    {
       "name": "Huyện Quảng Ninh",
       "countryCode": "VN",
       "stateCode": "24",
       "latitude": "17.27067000",
-      "longitude": "106.51387000"
+      "longitude": "106.51387000",
+      "locales": [
+         {
+            "AR": "هوين كوانج نينه"
+         }
+      ]
    },
    {
       "name": "Huyện Quảng Trạch",
       "countryCode": "VN",
       "stateCode": "24",
       "latitude": "17.83447000",
-      "longitude": "106.36705000"
+      "longitude": "106.36705000",
+      "locales": [
+         {
+            "AR": "هوين كوانج تراش"
+         }
+      ]
    },
    {
       "name": "Huyện Tuyên Hóa",
       "countryCode": "VN",
       "stateCode": "24",
       "latitude": "17.91323000",
-      "longitude": "106.02678000"
+      "longitude": "106.02678000",
+      "locales": [
+         {
+            "AR": "هوين توين هوا"
+         }
+      ]
    },
    {
       "name": "Kwang Binh",
       "countryCode": "VN",
       "stateCode": "24",
       "latitude": "17.46885000",
-      "longitude": "106.62226000"
+      "longitude": "106.62226000",
+      "locales": [
+         {
+            "AR": "كوانغ بينه"
+         }
+      ]
    }
 ]

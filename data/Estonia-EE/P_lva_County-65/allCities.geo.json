@@ -4,41 +4,71 @@
       "countryCode": "EE",
       "stateCode": "65",
       "latitude": "57.98306000",
-      "longitude": "26.75639000"
+      "longitude": "26.75639000",
+      "locales": [
+         {
+            "AR": "كانيبي"
+         }
+      ]
    },
    {
       "name": "Kanepi vald",
       "countryCode": "EE",
       "stateCode": "65",
       "latitude": "57.98058000",
-      "longitude": "26.76151000"
+      "longitude": "26.76151000",
+      "locales": [
+         {
+            "AR": "كانيبي فالد"
+         }
+      ]
    },
    {
       "name": "Põlva",
       "countryCode": "EE",
       "stateCode": "65",
       "latitude": "58.06028000",
-      "longitude": "27.06944000"
+      "longitude": "27.06944000",
+      "locales": [
+         {
+            "AR": "بولفا"
+         }
+      ]
    },
    {
       "name": "Põlva vald",
       "countryCode": "EE",
       "stateCode": "65",
       "latitude": "58.08368000",
-      "longitude": "26.98242000"
+      "longitude": "26.98242000",
+      "locales": [
+         {
+            "AR": "بولفا فالد"
+         }
+      ]
    },
    {
       "name": "Räpina",
       "countryCode": "EE",
       "stateCode": "65",
       "latitude": "58.09806000",
-      "longitude": "27.46361000"
+      "longitude": "27.46361000",
+      "locales": [
+         {
+            "AR": "رابينا"
+         }
+      ]
    },
    {
       "name": "Räpina vald",
       "countryCode": "EE",
       "stateCode": "65",
       "latitude": "58.10777000",
-      "longitude": "27.38580000"
+      "longitude": "27.38580000",
+      "locales": [
+         {
+            "AR": "رابينا فالد"
+         }
+      ]
    }
 ]

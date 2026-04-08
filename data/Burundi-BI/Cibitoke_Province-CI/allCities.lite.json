@@ -2,6 +2,11 @@
    {
       "name": "Cibitoke",
       "countryCode": "BI",
-      "stateCode": "CI"
+      "stateCode": "CI",
+      "locales": [
+         {
+            "AR": "سيبيتوك"
+         }
+      ]
    }
 ]

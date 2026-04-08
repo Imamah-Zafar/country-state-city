@@ -4,27 +4,47 @@
       "countryCode": "OM",
       "stateCode": "BA",
       "latitude": "23.67872000",
-      "longitude": "57.88605000"
+      "longitude": "57.88605000",
+      "locales": [
+         {
+            "AR": "بركاء"
+         }
+      ]
    },
    {
       "name": "Bayt al ‘Awābī",
       "countryCode": "OM",
       "stateCode": "BA",
       "latitude": "23.30324000",
-      "longitude": "57.52459000"
+      "longitude": "57.52459000",
+      "locales": [
+         {
+            "AR": "بيت العوابي"
+         }
+      ]
    },
    {
       "name": "Oman Smart Future City",
       "countryCode": "OM",
       "stateCode": "BA",
       "latitude": "23.65270000",
-      "longitude": "57.59926000"
+      "longitude": "57.59926000",
+      "locales": [
+         {
+            "AR": "عمان مدينة المستقبل الذكية"
+         }
+      ]
    },
    {
       "name": "Rustaq",
       "countryCode": "OM",
       "stateCode": "BA",
       "latitude": "23.39083000",
-      "longitude": "57.42444000"
+      "longitude": "57.42444000",
+      "locales": [
+         {
+            "AR": "الرستاق"
+         }
+      ]
    }
 ]

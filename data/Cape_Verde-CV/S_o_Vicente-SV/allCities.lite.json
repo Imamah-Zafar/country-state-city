@@ -2,6 +2,11 @@
    {
       "name": "Mindelo",
       "countryCode": "CV",
-      "stateCode": "SV"
+      "stateCode": "SV",
+      "locales": [
+         {
+            "AR": "مينديلو"
+         }
+      ]
    }
 ]

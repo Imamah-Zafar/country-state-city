@@ -2,6 +2,11 @@
    {
       "name": "Keren",
       "countryCode": "ER",
-      "stateCode": "AN"
+      "stateCode": "AN",
+      "locales": [
+         {
+            "AR": "كيرين"
+         }
+      ]
    }
 ]

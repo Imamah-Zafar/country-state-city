@@ -2,11 +2,21 @@
    {
       "name": "Taichung",
       "countryCode": "TW",
-      "stateCode": "TXG"
+      "stateCode": "TXG",
+      "locales": [
+         {
+            "AR": "تايتشونغ"
+         }
+      ]
    },
    {
       "name": "Taichung City",
       "countryCode": "TW",
-      "stateCode": "TXG"
+      "stateCode": "TXG",
+      "locales": [
+         {
+            "AR": "مدينة تايتشونغ"
+         }
+      ]
    }
 ]

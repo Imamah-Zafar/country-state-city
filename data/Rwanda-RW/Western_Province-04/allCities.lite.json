@@ -2,16 +2,31 @@
    {
       "name": "Cyangugu",
       "countryCode": "RW",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "سيانجوجو"
+         }
+      ]
    },
    {
       "name": "Gisenyi",
       "countryCode": "RW",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "جيسيني"
+         }
+      ]
    },
    {
       "name": "Kibuye",
       "countryCode": "RW",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "كيبوي"
+         }
+      ]
    }
 ]

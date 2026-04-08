@@ -2,6 +2,11 @@
    {
       "name": "Islamabad",
       "countryCode": "PK",
-      "stateCode": "IS"
+      "stateCode": "IS",
+      "locales": [
+         {
+            "AR": "اسلام اباد"
+         }
+      ]
    }
 ]

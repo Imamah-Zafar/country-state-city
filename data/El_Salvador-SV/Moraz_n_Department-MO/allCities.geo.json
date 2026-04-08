@@ -4,41 +4,71 @@
       "countryCode": "SV",
       "stateCode": "MO",
       "latitude": "13.76667000",
-      "longitude": "-88.08333000"
+      "longitude": "-88.08333000",
+      "locales": [
+         {
+            "AR": "كاكاوبيرا"
+         }
+      ]
    },
    {
       "name": "Corinto",
       "countryCode": "SV",
       "stateCode": "MO",
       "latitude": "13.81083000",
-      "longitude": "-87.97139000"
+      "longitude": "-87.97139000",
+      "locales": [
+         {
+            "AR": "كورينتو"
+         }
+      ]
    },
    {
       "name": "Guatajiagua",
       "countryCode": "SV",
       "stateCode": "MO",
       "latitude": "13.66667000",
-      "longitude": "-88.20000000"
+      "longitude": "-88.20000000",
+      "locales": [
+         {
+            "AR": "غواتاجياغوا"
+         }
+      ]
    },
    {
       "name": "Jocoro",
       "countryCode": "SV",
       "stateCode": "MO",
       "latitude": "13.61667000",
-      "longitude": "-88.01667000"
+      "longitude": "-88.01667000",
+      "locales": [
+         {
+            "AR": "جوكورو"
+         }
+      ]
    },
    {
       "name": "San Francisco",
       "countryCode": "SV",
       "stateCode": "MO",
       "latitude": "13.70000000",
-      "longitude": "-88.10000000"
+      "longitude": "-88.10000000",
+      "locales": [
+         {
+            "AR": "سان فرانسيسكو"
+         }
+      ]
    },
    {
       "name": "Sociedad",
       "countryCode": "SV",
       "stateCode": "MO",
       "latitude": "13.70000000",
-      "longitude": "-88.01667000"
+      "longitude": "-88.01667000",
+      "locales": [
+         {
+            "AR": "سوسيداد"
+         }
+      ]
    }
 ]

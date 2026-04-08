@@ -4,111 +4,191 @@
       "isoCode": "002",
       "countryCode": "PW",
       "latitude": "7.44558590",
-      "longitude": "134.50308780"
+      "longitude": "134.50308780",
+      "locales": [
+         {
+            "AR": "ايميليك"
+         }
+      ]
    },
    {
       "name": "Airai",
       "isoCode": "004",
       "countryCode": "PW",
       "latitude": "7.39661180",
-      "longitude": "134.56902250"
+      "longitude": "134.56902250",
+      "locales": [
+         {
+            "AR": "ايراي"
+         }
+      ]
    },
    {
       "name": "Angaur",
       "isoCode": "010",
       "countryCode": "PW",
       "latitude": "6.90922300",
-      "longitude": "134.13879340"
+      "longitude": "134.13879340",
+      "locales": [
+         {
+            "AR": "أنجور"
+         }
+      ]
    },
    {
       "name": "Hatohobei",
       "isoCode": "050",
       "countryCode": "PW",
       "latitude": "3.00706580",
-      "longitude": "131.12377810"
+      "longitude": "131.12377810",
+      "locales": [
+         {
+            "AR": "هاتوهوبي"
+         }
+      ]
    },
    {
       "name": "Kayangel",
       "isoCode": "100",
       "countryCode": "PW",
       "latitude": "8.07000000",
-      "longitude": "134.70277800"
+      "longitude": "134.70277800",
+      "locales": [
+         {
+            "AR": "كايانجيل"
+         }
+      ]
    },
    {
       "name": "Koror",
       "isoCode": "150",
       "countryCode": "PW",
       "latitude": "7.33756460",
-      "longitude": "134.48894690"
+      "longitude": "134.48894690",
+      "locales": [
+         {
+            "AR": "كورور"
+         }
+      ]
    },
    {
       "name": "Melekeok",
       "isoCode": "212",
       "countryCode": "PW",
       "latitude": "7.51502860",
-      "longitude": "134.59725180"
+      "longitude": "134.59725180",
+      "locales": [
+         {
+            "AR": "ميليكيوك"
+         }
+      ]
    },
    {
       "name": "Ngaraard",
       "isoCode": "214",
       "countryCode": "PW",
       "latitude": "7.60794000",
-      "longitude": "134.63486450"
+      "longitude": "134.63486450",
+      "locales": [
+         {
+            "AR": "نجارارد"
+         }
+      ]
    },
    {
       "name": "Ngarchelong",
       "isoCode": "218",
       "countryCode": "PW",
       "latitude": "7.71054690",
-      "longitude": "134.63016460"
+      "longitude": "134.63016460",
+      "locales": [
+         {
+            "AR": "نجارشيلونج"
+         }
+      ]
    },
    {
       "name": "Ngardmau",
       "isoCode": "222",
       "countryCode": "PW",
       "latitude": "7.58504860",
-      "longitude": "134.55960890"
+      "longitude": "134.55960890",
+      "locales": [
+         {
+            "AR": "نجاردماو"
+         }
+      ]
    },
    {
       "name": "Ngatpang",
       "isoCode": "224",
       "countryCode": "PW",
       "latitude": "7.47109940",
-      "longitude": "134.52664660"
+      "longitude": "134.52664660",
+      "locales": [
+         {
+            "AR": "نجاتبانج"
+         }
+      ]
    },
    {
       "name": "Ngchesar",
       "isoCode": "226",
       "countryCode": "PW",
       "latitude": "7.45232800",
-      "longitude": "134.57843420"
+      "longitude": "134.57843420",
+      "locales": [
+         {
+            "AR": "نجشيسار"
+         }
+      ]
    },
    {
       "name": "Ngeremlengui",
       "isoCode": "227",
       "countryCode": "PW",
       "latitude": "7.51983970",
-      "longitude": "134.55960890"
+      "longitude": "134.55960890",
+      "locales": [
+         {
+            "AR": "نجيريملينجوي"
+         }
+      ]
    },
    {
       "name": "Ngiwal",
       "isoCode": "228",
       "countryCode": "PW",
       "latitude": "7.56147640",
-      "longitude": "134.61606190"
+      "longitude": "134.61606190",
+      "locales": [
+         {
+            "AR": "نجيوال"
+         }
+      ]
    },
    {
       "name": "Peleliu",
       "isoCode": "350",
       "countryCode": "PW",
       "latitude": "7.00229060",
-      "longitude": "134.24316280"
+      "longitude": "134.24316280",
+      "locales": [
+         {
+            "AR": "بيليليو"
+         }
+      ]
    },
    {
       "name": "Sonsorol",
       "isoCode": "370",
       "countryCode": "PW",
       "latitude": "5.32681190",
-      "longitude": "132.22391170"
+      "longitude": "132.22391170",
+      "locales": [
+         {
+            "AR": "سونسورول"
+         }
+      ]
    }
 ]

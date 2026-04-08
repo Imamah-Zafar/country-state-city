@@ -2,36 +2,71 @@
    {
       "name": "Saint Andrew Parish",
       "isoCode": "01",
-      "countryCode": "GD"
+      "countryCode": "GD",
+      "locales": [
+         {
+            "AR": "أبرشية القديس أندرو"
+         }
+      ]
    },
    {
       "name": "Saint David Parish",
       "isoCode": "02",
-      "countryCode": "GD"
+      "countryCode": "GD",
+      "locales": [
+         {
+            "AR": "أبرشية القديس ديفيد"
+         }
+      ]
    },
    {
       "name": "Saint George Parish",
       "isoCode": "03",
-      "countryCode": "GD"
+      "countryCode": "GD",
+      "locales": [
+         {
+            "AR": "أبرشية القديس جورج"
+         }
+      ]
    },
    {
       "name": "Saint John Parish",
       "isoCode": "04",
-      "countryCode": "GD"
+      "countryCode": "GD",
+      "locales": [
+         {
+            "AR": "أبرشية القديس يوحنا"
+         }
+      ]
    },
    {
       "name": "Saint Mark Parish",
       "isoCode": "05",
-      "countryCode": "GD"
+      "countryCode": "GD",
+      "locales": [
+         {
+            "AR": "أبرشية القديس مرقس"
+         }
+      ]
    },
    {
       "name": "Saint Patrick Parish",
       "isoCode": "06",
-      "countryCode": "GD"
+      "countryCode": "GD",
+      "locales": [
+         {
+            "AR": "أبرشية القديس باتريك"
+         }
+      ]
    },
    {
       "name": "Carriacou and Petite Martinique",
       "isoCode": "10",
-      "countryCode": "GD"
+      "countryCode": "GD",
+      "locales": [
+         {
+            "AR": "كارياكو ومارتينيك الصغيرة"
+         }
+      ]
    }
 ]

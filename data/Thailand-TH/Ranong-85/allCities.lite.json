@@ -2,31 +2,61 @@
    {
       "name": "Amphoe Kapoe",
       "countryCode": "TH",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "أمفو كابوي"
+         }
+      ]
    },
    {
       "name": "Amphoe Kra Buri",
       "countryCode": "TH",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "أمفو كرا بوري"
+         }
+      ]
    },
    {
       "name": "Amphoe La-un",
       "countryCode": "TH",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "أمفو لا أون"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Ranong",
       "countryCode": "TH",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "أمفوي موينج رانونج"
+         }
+      ]
    },
    {
       "name": "Amphoe Suk Samran",
       "countryCode": "TH",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "أمفو سوك سمران"
+         }
+      ]
    },
    {
       "name": "Ranong",
       "countryCode": "TH",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "رانونج"
+         }
+      ]
    }
 ]

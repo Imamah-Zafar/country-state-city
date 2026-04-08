@@ -2,11 +2,21 @@
    {
       "name": "KaTembe",
       "countryCode": "MZ",
-      "stateCode": "MPM"
+      "stateCode": "MPM",
+      "locales": [
+         {
+            "AR": "كاتيمبي"
+         }
+      ]
    },
    {
       "name": "Maputo",
       "countryCode": "MZ",
-      "stateCode": "MPM"
+      "stateCode": "MPM",
+      "locales": [
+         {
+            "AR": "مابوتو"
+         }
+      ]
    }
 ]

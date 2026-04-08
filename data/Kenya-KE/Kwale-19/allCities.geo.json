@@ -4,34 +4,59 @@
       "countryCode": "KE",
       "stateCode": "19",
       "latitude": "-4.42402000",
-      "longitude": "39.50588000"
+      "longitude": "39.50588000",
+      "locales": [
+         {
+            "AR": "غازي"
+         }
+      ]
    },
    {
       "name": "Kinango",
       "countryCode": "KE",
       "stateCode": "19",
       "latitude": "-4.13723000",
-      "longitude": "39.31528000"
+      "longitude": "39.31528000",
+      "locales": [
+         {
+            "AR": "كينانجو"
+         }
+      ]
    },
    {
       "name": "Kwale",
       "countryCode": "KE",
       "stateCode": "19",
       "latitude": "-4.17375000",
-      "longitude": "39.45206000"
+      "longitude": "39.45206000",
+      "locales": [
+         {
+            "AR": "كوالي"
+         }
+      ]
    },
    {
       "name": "Sawa Sawa",
       "countryCode": "KE",
       "stateCode": "19",
       "latitude": "-4.47166000",
-      "longitude": "39.48463000"
+      "longitude": "39.48463000",
+      "locales": [
+         {
+            "AR": "سوا سوا"
+         }
+      ]
    },
    {
       "name": "Shimoni",
       "countryCode": "KE",
       "stateCode": "19",
       "latitude": "-4.64756000",
-      "longitude": "39.38175000"
+      "longitude": "39.38175000",
+      "locales": [
+         {
+            "AR": "شيموني"
+         }
+      ]
    }
 ]

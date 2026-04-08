@@ -2,21 +2,41 @@
    {
       "name": "Assa-Zag",
       "countryCode": "MA",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "آسا الزاك"
+         }
+      ]
    },
    {
       "name": "Guelmim",
       "countryCode": "MA",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "كلميم"
+         }
+      ]
    },
    {
       "name": "Sidi Ifni",
       "countryCode": "MA",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "سيدي افني"
+         }
+      ]
    },
    {
       "name": "Tan-Tan",
       "countryCode": "MA",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "طانطان"
+         }
+      ]
    }
 ]

@@ -2,36 +2,71 @@
    {
       "name": "Brest Region",
       "isoCode": "BR",
-      "countryCode": "BY"
+      "countryCode": "BY",
+      "locales": [
+         {
+            "AR": "منطقة بريست"
+         }
+      ]
    },
    {
       "name": "Minsk",
       "isoCode": "HM",
-      "countryCode": "BY"
+      "countryCode": "BY",
+      "locales": [
+         {
+            "AR": "مينسك"
+         }
+      ]
    },
    {
       "name": "Gomel Region",
       "isoCode": "HO",
-      "countryCode": "BY"
+      "countryCode": "BY",
+      "locales": [
+         {
+            "AR": "منطقة غوميل"
+         }
+      ]
    },
    {
       "name": "Grodno Region",
       "isoCode": "HR",
-      "countryCode": "BY"
+      "countryCode": "BY",
+      "locales": [
+         {
+            "AR": "منطقة غرودنو"
+         }
+      ]
    },
    {
       "name": "Mogilev Region",
       "isoCode": "MA",
-      "countryCode": "BY"
+      "countryCode": "BY",
+      "locales": [
+         {
+            "AR": "منطقة موغيليف"
+         }
+      ]
    },
    {
       "name": "Minsk Region",
       "isoCode": "MI",
-      "countryCode": "BY"
+      "countryCode": "BY",
+      "locales": [
+         {
+            "AR": "منطقة مينسك"
+         }
+      ]
    },
    {
       "name": "Vitebsk Region",
       "isoCode": "VI",
-      "countryCode": "BY"
+      "countryCode": "BY",
+      "locales": [
+         {
+            "AR": "منطقة فيتبسك"
+         }
+      ]
    }
 ]

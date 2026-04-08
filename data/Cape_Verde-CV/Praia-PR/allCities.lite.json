@@ -2,6 +2,11 @@
    {
       "name": "Praia",
       "countryCode": "CV",
-      "stateCode": "PR"
+      "stateCode": "PR",
+      "locales": [
+         {
+            "AR": "برايا"
+         }
+      ]
    }
 ]

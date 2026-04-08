@@ -2,6 +2,11 @@
    {
       "name": "Leskova Dolina",
       "countryCode": "SI",
-      "stateCode": "065"
+      "stateCode": "065",
+      "locales": [
+         {
+            "AR": "ليسكوفا دولينا"
+         }
+      ]
    }
 ]

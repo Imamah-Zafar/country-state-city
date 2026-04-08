@@ -2,46 +2,91 @@
    {
       "name": "Cam Ranh",
       "countryCode": "VN",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "كام رانه"
+         }
+      ]
    },
    {
       "name": "Huyện Diên Khánh",
       "countryCode": "VN",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "هوين دين خانه"
+         }
+      ]
    },
    {
       "name": "Huyện Khánh Sơn",
       "countryCode": "VN",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "هوين خانه سون"
+         }
+      ]
    },
    {
       "name": "Huyện Khánh Vĩnh",
       "countryCode": "VN",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "هوين خانه فينه"
+         }
+      ]
    },
    {
       "name": "Huyện Vạn Ninh",
       "countryCode": "VN",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "هوين فان نينه"
+         }
+      ]
    },
    {
       "name": "Nha Trang",
       "countryCode": "VN",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "نها ترانج"
+         }
+      ]
    },
    {
       "name": "Thành Phố Cam Ranh",
       "countryCode": "VN",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "ثانه فو كام رانه"
+         }
+      ]
    },
    {
       "name": "Thành Phố Nha Trang",
       "countryCode": "VN",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "ثانه فو نها ترانج"
+         }
+      ]
    },
    {
       "name": "Thị Xã Ninh Hòa",
       "countryCode": "VN",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "ثو اكسا نينه هوا"
+         }
+      ]
    }
 ]

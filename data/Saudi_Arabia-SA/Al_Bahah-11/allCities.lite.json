@@ -2,741 +2,1481 @@
    {
       "name": "Abu Hisani",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "ابو حساني"
+         }
+      ]
    },
    {
       "name": "Abu Qirfah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "أبو قرفة"
+         }
+      ]
    },
    {
       "name": "Abu Shu`ayb",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "أبو شعيب"
+         }
+      ]
    },
    {
       "name": "Abu `Urwah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "أبو عروة"
+         }
+      ]
    },
    {
       "name": "Ad Dabbah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الضبة"
+         }
+      ]
    },
    {
       "name": "Ad Dawh",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الإعلان دوه"
+         }
+      ]
    },
    {
       "name": "Ad Dur",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "دور"
+         }
+      ]
    },
    {
       "name": "Al Adl",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "العدل"
+         }
+      ]
    },
    {
       "name": "Al Ashraf",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الأشرف"
+         }
+      ]
    },
    {
       "name": "Al Bahah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الباحة"
+         }
+      ]
    },
    {
       "name": "Al Balad",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "البلد"
+         }
+      ]
    },
    {
       "name": "Al Barabir",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "البرابير"
+         }
+      ]
    },
    {
       "name": "Al Bi'ar",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "آل بيار"
+         }
+      ]
    },
    {
       "name": "Al Birk",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "آل بيرك"
+         }
+      ]
    },
    {
       "name": "Al Buraykah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "البريقة"
+         }
+      ]
    },
    {
       "name": "Al Fawwarah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الفوارة"
+         }
+      ]
    },
    {
       "name": "Al Faydah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الفايضة"
+         }
+      ]
    },
    {
       "name": "Al Fazz",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "آل فزاز"
+         }
+      ]
    },
    {
       "name": "Al Gharith",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الغارث"
+         }
+      ]
    },
    {
       "name": "Al Ghassalah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الغساله"
+         }
+      ]
    },
    {
       "name": "Al Ghulah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الغولة"
+         }
+      ]
    },
    {
       "name": "Al Hada",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الهدا"
+         }
+      ]
    },
    {
       "name": "Al Halaqah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الحلقة"
+         }
+      ]
    },
    {
       "name": "Al Hamimah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الحميمة"
+         }
+      ]
    },
    {
       "name": "Al Harra', Makkah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الحرة، مكة المكرمة"
+         }
+      ]
    },
    {
       "name": "Al Hawiyah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الحوية"
+         }
+      ]
    },
    {
       "name": "Al Iskan",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "آل الإسكان"
+         }
+      ]
    },
    {
       "name": "Al Jadidah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الجديدة"
+         }
+      ]
    },
    {
       "name": "Al Jami`ah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الجامعة"
+         }
+      ]
    },
    {
       "name": "Al Jid`",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "آل الجيد"
+         }
+      ]
    },
    {
       "name": "Al Ju`ranah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الجعرانة"
+         }
+      ]
    },
    {
       "name": "Al Khadra', Makkah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الخضراء، مكة المكرمة"
+         }
+      ]
    },
    {
       "name": "Al Khalas",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الخلاص"
+         }
+      ]
    },
    {
       "name": "Al Khamrah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الخمرة"
+         }
+      ]
    },
    {
       "name": "Al Khaydar",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "آل الخضر"
+         }
+      ]
    },
    {
       "name": "Al Khayf",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الخيف"
+         }
+      ]
    },
    {
       "name": "Al Khulasah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الخلاصة"
+         }
+      ]
    },
    {
       "name": "Al Kidwah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "القدوة"
+         }
+      ]
    },
    {
       "name": "Al Kura`",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الكُرع"
+         }
+      ]
    },
    {
       "name": "Al Ma`rash",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "المعرش"
+         }
+      ]
    },
    {
       "name": "Al Madiq, Makkah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "المضيق، مكة"
+         }
+      ]
    },
    {
       "name": "Al Maghal",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "المغال"
+         }
+      ]
    },
    {
       "name": "Al Mahjar",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "المحجر"
+         }
+      ]
    },
    {
       "name": "Al Maqrah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "المقرة"
+         }
+      ]
    },
    {
       "name": "Al Masarrah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "المسرة"
+         }
+      ]
    },
    {
       "name": "Al Masfalah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "المسفلة"
+         }
+      ]
    },
    {
       "name": "Al Mashayikh",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "المشايخ"
+         }
+      ]
    },
    {
       "name": "Al Mathnah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "المثنى"
+         }
+      ]
    },
    {
       "name": "Al Mindak",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "المندك"
+         }
+      ]
    },
    {
       "name": "Al Mubarak",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "المبارك"
+         }
+      ]
    },
    {
       "name": "Al Mudawwarah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "المدورة"
+         }
+      ]
    },
    {
       "name": "Al Mulayha'",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "المليحة"
+         }
+      ]
    },
    {
       "name": "Al Mundassah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "المنداسة"
+         }
+      ]
    },
    {
       "name": "Al Muqayti`",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "المقيطعي"
+         }
+      ]
    },
    {
       "name": "Al Muqr",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "المقر"
+         }
+      ]
    },
    {
       "name": "Al Muwayh",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "المويه"
+         }
+      ]
    },
    {
       "name": "Al Qadimah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "القديمة"
+         }
+      ]
    },
    {
       "name": "Al Qararah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "القرارة"
+         }
+      ]
    },
    {
       "name": "Al Qaryat",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "القريات"
+         }
+      ]
    },
    {
       "name": "Al Qawba`iyah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "القوبعية"
+         }
+      ]
    },
    {
       "name": "Al Qirshan",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "القرشان"
+         }
+      ]
    },
    {
       "name": "Al Qu`tubah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "القطوبه"
+         }
+      ]
    },
    {
       "name": "Al Qufayf",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "القفيف"
+         }
+      ]
    },
    {
       "name": "Al Qushashiyah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "القشاشية"
+         }
+      ]
    },
    {
       "name": "Al Ukhaydir",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الاخيضر"
+         }
+      ]
    },
    {
       "name": "Al Waht",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الوهط"
+         }
+      ]
    },
    {
       "name": "Al Ābār",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "العبار"
+         }
+      ]
    },
    {
       "name": "Ar Rabwah as Sufla",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الربوة مثل السفلة"
+         }
+      ]
    },
    {
       "name": "Ar Rafah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "رفح"
+         }
+      ]
    },
    {
       "name": "Ar Rawdah ash Shamaliyah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الروضة الشمالية"
+         }
+      ]
    },
    {
       "name": "Ar Rudaymah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الرضيمة"
+         }
+      ]
    },
    {
       "name": "Arya`",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "آريا"
+         }
+      ]
    },
    {
       "name": "As Sadr",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "كما الصدر"
+         }
+      ]
    },
    {
       "name": "As Samd ash Shamali",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "كما صمد الرماد الشمالي"
+         }
+      ]
    },
    {
       "name": "As Sayl al Kabir",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "السيل الكبير"
+         }
+      ]
    },
    {
       "name": "As Sayl as Saghir",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الصايل الصغير"
+         }
+      ]
    },
    {
       "name": "As Sifyani",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "كما سيفياني"
+         }
+      ]
    },
    {
       "name": "As Sudayrah, Makkah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "السديرة، مكة المكرمة"
+         }
+      ]
    },
    {
       "name": "As Suwadah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "السويداء"
+         }
+      ]
    },
    {
       "name": "Ash Shajwah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الشجوة"
+         }
+      ]
    },
    {
       "name": "Ash Shamiyah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الشامية"
+         }
+      ]
    },
    {
       "name": "Ash Shara'i`",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الشرع"
+         }
+      ]
    },
    {
       "name": "Ash Shaybi",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الشايبي"
+         }
+      ]
    },
    {
       "name": "Ash Shi`b",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الشعيب"
+         }
+      ]
    },
    {
       "name": "Ash Shishah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الشيشة"
+         }
+      ]
    },
    {
       "name": "Ash Shumaysi",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الشميسي"
+         }
+      ]
    },
    {
       "name": "Ash Shuwaybit",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الشويبط"
+         }
+      ]
    },
    {
       "name": "At Tan`im",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "عند التنعيم"
+         }
+      ]
    },
    {
       "name": "At Tarfa'",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "في الطرفة"
+         }
+      ]
    },
    {
       "name": "At Turqi",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "عند تركي"
+         }
+      ]
    },
    {
       "name": "Az Zaymah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الزايمة"
+         }
+      ]
    },
    {
       "name": "Az Zilal",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "عز ظلال"
+         }
+      ]
    },
    {
       "name": "Az Zughbah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الزغبة"
+         }
+      ]
    },
    {
       "name": "Az Zurra`",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الزوراء"
+         }
+      ]
    },
    {
       "name": "Az Zuwayb",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الزويب"
+         }
+      ]
    },
    {
       "name": "Bahrat al Qadimah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "بحرة القديمة"
+         }
+      ]
    },
    {
       "name": "Bahwil",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "بهويل"
+         }
+      ]
    },
    {
       "name": "Baranah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "بارانة"
+         }
+      ]
    },
    {
       "name": "Barzah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "برزة"
+         }
+      ]
    },
    {
       "name": "Bashm",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "بشم"
+         }
+      ]
    },
    {
       "name": "Buraykah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "البريقة"
+         }
+      ]
    },
    {
       "name": "Burayman",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "بريمان"
+         }
+      ]
    },
    {
       "name": "CITY GHRAN",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "مدينة غران"
+         }
+      ]
    },
    {
       "name": "Dabyah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "دبية"
+         }
+      ]
    },
    {
       "name": "Dahaban",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "ذهبان"
+         }
+      ]
    },
    {
       "name": "Dughaybjah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "دغيبجة"
+         }
+      ]
    },
    {
       "name": "Fayd",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "فيض"
+         }
+      ]
    },
    {
       "name": "Ghran",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "غران"
+         }
+      ]
    },
    {
       "name": "Hadda'",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "حدة"
+         }
+      ]
    },
    {
       "name": "Haddat ash Sham",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "حدت الشام"
+         }
+      ]
    },
    {
       "name": "Hadhah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "هداه"
+         }
+      ]
    },
    {
       "name": "Hajrah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "هجرة"
+         }
+      ]
    },
    {
       "name": "Hajur",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "حجور"
+         }
+      ]
    },
    {
       "name": "Halamah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "حلمة"
+         }
+      ]
    },
    {
       "name": "Husnah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "حسنة"
+         }
+      ]
    },
    {
       "name": "Jarwal",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "جروال"
+         }
+      ]
    },
    {
       "name": "Jeddah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "جدة"
+         }
+      ]
    },
    {
       "name": "Julayyil",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "جليل"
+         }
+      ]
    },
    {
       "name": "Khumrah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الخمرة"
+         }
+      ]
    },
    {
       "name": "Kulakh",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "كولاخ"
+         }
+      ]
    },
    {
       "name": "Madrakah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "مدركة"
+         }
+      ]
    },
    {
       "name": "Mafruq",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "المفرق"
+         }
+      ]
    },
    {
       "name": "Malakan",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "مالاكان"
+         }
+      ]
    },
    {
       "name": "Mashajji",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "مشاجي"
+         }
+      ]
    },
    {
       "name": "Masihat Mahd al Hayl",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "ماشية مهد الهيل"
+         }
+      ]
    },
    {
       "name": "Maskar",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "مسكر"
+         }
+      ]
    },
    {
       "name": "Matiyah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "ماتيا"
+         }
+      ]
    },
    {
       "name": "Mecca",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "مكة"
+         }
+      ]
    },
    {
       "name": "Mina",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "مينا"
+         }
+      ]
    },
    {
       "name": "Murshidiyah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "المرشدية"
+         }
+      ]
    },
    {
       "name": "Mushrif",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "مشرف"
+         }
+      ]
    },
    {
       "name": "Nughayshiyah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "النغيشية"
+         }
+      ]
    },
    {
       "name": "Nuzlat al Faqin",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "نزلة الفقيين"
+         }
+      ]
    },
    {
       "name": "Qiya",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "قيا"
+         }
+      ]
    },
    {
       "name": "Quwayzah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "القويزة"
+         }
+      ]
    },
    {
       "name": "Rabwah Ghran",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "ربوة غران"
+         }
+      ]
    },
    {
       "name": "Raqiyah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "رقية"
+         }
+      ]
    },
    {
       "name": "Sabuhah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "صبوحة"
+         }
+      ]
    },
    {
       "name": "Shi`b `amir",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "شعب عامر"
+         }
+      ]
    },
    {
       "name": "Shira`ayn",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "شراعين"
+         }
+      ]
    },
    {
       "name": "Sulaym",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "سليم"
+         }
+      ]
    },
    {
       "name": "Sumaymah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "سميحة"
+         }
+      ]
    },
    {
       "name": "Suways",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "السويس"
+         }
+      ]
    },
    {
       "name": "Ta'if",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الطائف"
+         }
+      ]
    },
    {
       "name": "Tharwah",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "ثروة"
+         }
+      ]
    },
    {
       "name": "Thuwal",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "ثول"
+         }
+      ]
    },
    {
       "name": "Usfan",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "عسفان"
+         }
+      ]
    },
    {
       "name": "Wadi al Jalil",
       "countryCode": "SA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "وادي الجليل"
+         }
+      ]
    }
 ]

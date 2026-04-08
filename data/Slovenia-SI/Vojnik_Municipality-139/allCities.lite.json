@@ -2,6 +2,11 @@
    {
       "name": "Vojnik",
       "countryCode": "SI",
-      "stateCode": "139"
+      "stateCode": "139",
+      "locales": [
+         {
+            "AR": "فوينيك"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Moussoro",
       "countryCode": "TD",
-      "stateCode": "BG"
+      "stateCode": "BG",
+      "locales": [
+         {
+            "AR": "موسورو"
+         }
+      ]
    }
 ]

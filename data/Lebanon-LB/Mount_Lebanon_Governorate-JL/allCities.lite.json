@@ -2,31 +2,61 @@
    {
       "name": "Baabda",
       "countryCode": "LB",
-      "stateCode": "JL"
+      "stateCode": "JL",
+      "locales": [
+         {
+            "AR": "بعبدا"
+         }
+      ]
    },
    {
       "name": "Bhamdoun",
       "countryCode": "LB",
-      "stateCode": "JL"
+      "stateCode": "JL",
+      "locales": [
+         {
+            "AR": "بحمدون"
+         }
+      ]
    },
    {
       "name": "Bhamdoûn el Mhatta",
       "countryCode": "LB",
-      "stateCode": "JL"
+      "stateCode": "JL",
+      "locales": [
+         {
+            "AR": "بحمدون المحطة"
+         }
+      ]
    },
    {
       "name": "Caza de Baabda",
       "countryCode": "LB",
-      "stateCode": "JL"
+      "stateCode": "JL",
+      "locales": [
+         {
+            "AR": "قضاء بعبدا"
+         }
+      ]
    },
    {
       "name": "Jbaïl",
       "countryCode": "LB",
-      "stateCode": "JL"
+      "stateCode": "JL",
+      "locales": [
+         {
+            "AR": "جبيل"
+         }
+      ]
    },
    {
       "name": "Jounieh",
       "countryCode": "LB",
-      "stateCode": "JL"
+      "stateCode": "JL",
+      "locales": [
+         {
+            "AR": "جونيه"
+         }
+      ]
    }
 ]

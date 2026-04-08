@@ -4,20 +4,35 @@
       "countryCode": "MK",
       "stateCode": "47",
       "latitude": "42.14167000",
-      "longitude": "21.69639000"
+      "longitude": "21.69639000",
+      "locales": [
+         {
+            "AR": "بيدينجي"
+         }
+      ]
    },
    {
       "name": "Kumanovo",
       "countryCode": "MK",
       "stateCode": "47",
       "latitude": "42.13222000",
-      "longitude": "21.71444000"
+      "longitude": "21.71444000",
+      "locales": [
+         {
+            "AR": "كومانوفو"
+         }
+      ]
    },
    {
       "name": "Romanovci",
       "countryCode": "MK",
       "stateCode": "47",
       "latitude": "42.09472000",
-      "longitude": "21.69306000"
+      "longitude": "21.69306000",
+      "locales": [
+         {
+            "AR": "رومانوفسي"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Al Qunayţirah",
       "countryCode": "SY",
-      "stateCode": "QU"
+      "stateCode": "QU",
+      "locales": [
+         {
+            "AR": "القنيطرة"
+         }
+      ]
    }
 ]

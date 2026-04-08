@@ -2,51 +2,101 @@
    {
       "name": "Abhar",
       "countryCode": "IR",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "ابهار"
+         }
+      ]
    },
    {
       "name": "Alvand",
       "countryCode": "IR",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "ألفاند"
+         }
+      ]
    },
    {
       "name": "Khorramdarreh",
       "countryCode": "IR",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "خرمدره"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Khodābandeh",
       "countryCode": "IR",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "شهرستان خدابنده"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Māhneshān",
       "countryCode": "IR",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "شهرستان ماهنشان"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Zanjān",
       "countryCode": "IR",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "شهرستان زنجان"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Ījrūd",
       "countryCode": "IR",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "شهرستان إيجرود"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Ţārom",
       "countryCode": "IR",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "شهرستان تاروم"
+         }
+      ]
    },
    {
       "name": "Soltaniyeh",
       "countryCode": "IR",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "سلطانية"
+         }
+      ]
    },
    {
       "name": "Zanjān",
       "countryCode": "IR",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "زنجان"
+         }
+      ]
    }
 ]

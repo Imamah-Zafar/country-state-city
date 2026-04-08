@@ -2,6 +2,11 @@
    {
       "name": "Jaunpils",
       "countryCode": "LV",
-      "stateCode": "040"
+      "stateCode": "040",
+      "locales": [
+         {
+            "AR": "جونبيلز"
+         }
+      ]
    }
 ]

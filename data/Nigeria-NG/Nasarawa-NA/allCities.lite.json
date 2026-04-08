@@ -2,31 +2,61 @@
    {
       "name": "Buga",
       "countryCode": "NG",
-      "stateCode": "NA"
+      "stateCode": "NA",
+      "locales": [
+         {
+            "AR": "بوجا"
+         }
+      ]
    },
    {
       "name": "Doma",
       "countryCode": "NG",
-      "stateCode": "NA"
+      "stateCode": "NA",
+      "locales": [
+         {
+            "AR": "دوما"
+         }
+      ]
    },
    {
       "name": "Keffi",
       "countryCode": "NG",
-      "stateCode": "NA"
+      "stateCode": "NA",
+      "locales": [
+         {
+            "AR": "كيفي"
+         }
+      ]
    },
    {
       "name": "Lafia",
       "countryCode": "NG",
-      "stateCode": "NA"
+      "stateCode": "NA",
+      "locales": [
+         {
+            "AR": "لافيا"
+         }
+      ]
    },
    {
       "name": "Nasarawa",
       "countryCode": "NG",
-      "stateCode": "NA"
+      "stateCode": "NA",
+      "locales": [
+         {
+            "AR": "ناساراوا"
+         }
+      ]
    },
    {
       "name": "Wamba",
       "countryCode": "NG",
-      "stateCode": "NA"
+      "stateCode": "NA",
+      "locales": [
+         {
+            "AR": "وامبا"
+         }
+      ]
    }
 ]

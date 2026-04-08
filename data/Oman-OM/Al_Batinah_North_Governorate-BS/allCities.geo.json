@@ -4,41 +4,71 @@
       "countryCode": "OM",
       "stateCode": "BS",
       "latitude": "23.97144000",
-      "longitude": "57.09313000"
+      "longitude": "57.09313000",
+      "locales": [
+         {
+            "AR": "الخابورة"
+         }
+      ]
    },
    {
       "name": "As Suwayq",
       "countryCode": "OM",
       "stateCode": "BS",
       "latitude": "23.84944000",
-      "longitude": "57.43861000"
+      "longitude": "57.43861000",
+      "locales": [
+         {
+            "AR": "كما السويق"
+         }
+      ]
    },
    {
       "name": "Liwá",
       "countryCode": "OM",
       "stateCode": "BS",
       "latitude": "24.53077000",
-      "longitude": "56.56300000"
+      "longitude": "56.56300000",
+      "locales": [
+         {
+            "AR": "ليوا"
+         }
+      ]
    },
    {
       "name": "Shināş",
       "countryCode": "OM",
       "stateCode": "BS",
       "latitude": "24.74260000",
-      "longitude": "56.46698000"
+      "longitude": "56.46698000",
+      "locales": [
+         {
+            "AR": "شناص"
+         }
+      ]
    },
    {
       "name": "Sohar",
       "countryCode": "OM",
       "stateCode": "BS",
       "latitude": "24.34745000",
-      "longitude": "56.70937000"
+      "longitude": "56.70937000",
+      "locales": [
+         {
+            "AR": "صحار"
+         }
+      ]
    },
    {
       "name": "Şaḩam",
       "countryCode": "OM",
       "stateCode": "BS",
       "latitude": "24.17222000",
-      "longitude": "56.88861000"
+      "longitude": "56.88861000",
+      "locales": [
+         {
+            "AR": "سحام"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Kratovo",
       "countryCode": "MK",
-      "stateCode": "43"
+      "stateCode": "43",
+      "locales": [
+         {
+            "AR": "كراتوفو"
+         }
+      ]
    }
 ]

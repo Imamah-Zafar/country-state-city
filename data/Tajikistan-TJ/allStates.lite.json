@@ -2,21 +2,41 @@
    {
       "name": "Gorno-Badakhshan Autonomous Province",
       "isoCode": "GB",
-      "countryCode": "TJ"
+      "countryCode": "TJ",
+      "locales": [
+         {
+            "AR": "مقاطعة غورنو بادخشان المتمتعة بالحكم الذاتي"
+         }
+      ]
    },
    {
       "name": "Khatlon Province",
       "isoCode": "KT",
-      "countryCode": "TJ"
+      "countryCode": "TJ",
+      "locales": [
+         {
+            "AR": "محافظة خاتلون"
+         }
+      ]
    },
    {
       "name": "districts of Republican Subordination",
       "isoCode": "RA",
-      "countryCode": "TJ"
+      "countryCode": "TJ",
+      "locales": [
+         {
+            "AR": "مناطق التبعية الجمهورية"
+         }
+      ]
    },
    {
       "name": "Sughd Province",
       "isoCode": "SU",
-      "countryCode": "TJ"
+      "countryCode": "TJ",
+      "locales": [
+         {
+            "AR": "محافظة سُغد"
+         }
+      ]
    }
 ]

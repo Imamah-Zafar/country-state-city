@@ -4,27 +4,47 @@
       "countryCode": "VN",
       "stateCode": "54",
       "latitude": "21.27307000",
-      "longitude": "106.19460000"
+      "longitude": "106.19460000",
+      "locales": [
+         {
+            "AR": "بيك جيانج"
+         }
+      ]
    },
    {
       "name": "Huyện Lục Nam",
       "countryCode": "VN",
       "stateCode": "54",
       "latitude": "21.27548000",
-      "longitude": "106.46519000"
+      "longitude": "106.46519000",
+      "locales": [
+         {
+            "AR": "هوين ليك نام"
+         }
+      ]
    },
    {
       "name": "Huyện Lục Ngạn",
       "countryCode": "VN",
       "stateCode": "54",
       "latitude": "21.43719000",
-      "longitude": "106.65845000"
+      "longitude": "106.65845000",
+      "locales": [
+         {
+            "AR": "هوين ليك نجان"
+         }
+      ]
    },
    {
       "name": "Huyện Yên Thế",
       "countryCode": "VN",
       "stateCode": "54",
       "latitude": "21.51667000",
-      "longitude": "106.11689000"
+      "longitude": "106.11689000",
+      "locales": [
+         {
+            "AR": "هوين ين ثو"
+         }
+      ]
    }
 ]

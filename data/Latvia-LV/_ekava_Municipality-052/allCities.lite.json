@@ -2,11 +2,21 @@
    {
       "name": "Baloži",
       "countryCode": "LV",
-      "stateCode": "052"
+      "stateCode": "052",
+      "locales": [
+         {
+            "AR": "بالوزي"
+         }
+      ]
    },
    {
       "name": "Ķekava",
       "countryCode": "LV",
-      "stateCode": "052"
+      "stateCode": "052",
+      "locales": [
+         {
+            "AR": "سيكافا"
+         }
+      ]
    }
 ]

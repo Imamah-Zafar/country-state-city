@@ -2,21 +2,41 @@
    {
       "name": "Lanchkhuti",
       "countryCode": "GE",
-      "stateCode": "GU"
+      "stateCode": "GU",
+      "locales": [
+         {
+            "AR": "لانتشخوتي"
+         }
+      ]
    },
    {
       "name": "Naruja",
       "countryCode": "GE",
-      "stateCode": "GU"
+      "stateCode": "GU",
+      "locales": [
+         {
+            "AR": "ناروجا"
+         }
+      ]
    },
    {
       "name": "Ozurgeti",
       "countryCode": "GE",
-      "stateCode": "GU"
+      "stateCode": "GU",
+      "locales": [
+         {
+            "AR": "أوزورجيتي"
+         }
+      ]
    },
    {
       "name": "Urek’i",
       "countryCode": "GE",
-      "stateCode": "GU"
+      "stateCode": "GU",
+      "locales": [
+         {
+            "AR": "أوريكي"
+         }
+      ]
    }
 ]

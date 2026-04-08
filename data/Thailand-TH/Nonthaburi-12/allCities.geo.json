@@ -4,76 +4,131 @@
       "countryCode": "TH",
       "stateCode": "12",
       "latitude": "13.92641000",
-      "longitude": "100.39360000"
+      "longitude": "100.39360000",
+      "locales": [
+         {
+            "AR": "أمفوي بانج بوا ثونغ"
+         }
+      ]
    },
    {
       "name": "Amphoe Bang Kruai",
       "countryCode": "TH",
       "stateCode": "12",
       "latitude": "13.80249000",
-      "longitude": "100.41525000"
+      "longitude": "100.41525000",
+      "locales": [
+         {
+            "AR": "أمفوي بانج كرواي"
+         }
+      ]
    },
    {
       "name": "Amphoe Bang Yai",
       "countryCode": "TH",
       "stateCode": "12",
       "latitude": "13.85385000",
-      "longitude": "100.37318000"
+      "longitude": "100.37318000",
+      "locales": [
+         {
+            "AR": "أمفوي بانج ياي"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Nonthaburi",
       "countryCode": "TH",
       "stateCode": "12",
       "latitude": "13.85581000",
-      "longitude": "100.49264000"
+      "longitude": "100.49264000",
+      "locales": [
+         {
+            "AR": "أمفو موينج نونثابوري"
+         }
+      ]
    },
    {
       "name": "Amphoe Pak Kret",
       "countryCode": "TH",
       "stateCode": "12",
       "latitude": "13.91626000",
-      "longitude": "100.50397000"
+      "longitude": "100.50397000",
+      "locales": [
+         {
+            "AR": "أمفوي باك كريت"
+         }
+      ]
    },
    {
       "name": "Amphoe Sai Noi",
       "countryCode": "TH",
       "stateCode": "12",
       "latitude": "14.00627000",
-      "longitude": "100.31072000"
+      "longitude": "100.31072000",
+      "locales": [
+         {
+            "AR": "أمفو ساي نوي"
+         }
+      ]
    },
    {
       "name": "Bang Bua Thong",
       "countryCode": "TH",
       "stateCode": "12",
       "latitude": "13.91783000",
-      "longitude": "100.42403000"
+      "longitude": "100.42403000",
+      "locales": [
+         {
+            "AR": "بانج بوا ثونج"
+         }
+      ]
    },
    {
       "name": "Bang Kruai",
       "countryCode": "TH",
       "stateCode": "12",
       "latitude": "13.80500000",
-      "longitude": "100.47283000"
+      "longitude": "100.47283000",
+      "locales": [
+         {
+            "AR": "بانج كرواي"
+         }
+      ]
    },
    {
       "name": "Bang Yai",
       "countryCode": "TH",
       "stateCode": "12",
       "latitude": "13.84341000",
-      "longitude": "100.36251000"
+      "longitude": "100.36251000",
+      "locales": [
+         {
+            "AR": "بانج ياي"
+         }
+      ]
    },
    {
       "name": "Mueang Nonthaburi",
       "countryCode": "TH",
       "stateCode": "12",
       "latitude": "13.86075000",
-      "longitude": "100.51477000"
+      "longitude": "100.51477000",
+      "locales": [
+         {
+            "AR": "موينج نونثابوري"
+         }
+      ]
    },
    {
       "name": "Pak Kret",
       "countryCode": "TH",
       "stateCode": "12",
       "latitude": "13.91301000",
-      "longitude": "100.49883000"
+      "longitude": "100.49883000",
+      "locales": [
+         {
+            "AR": "باك كريت"
+         }
+      ]
    }
 ]

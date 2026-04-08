@@ -4,34 +4,59 @@
       "countryCode": "SN",
       "stateCode": "LG",
       "latitude": "15.34844000",
-      "longitude": "-15.47993000"
+      "longitude": "-15.47993000",
+      "locales": [
+         {
+            "AR": "دارا"
+         }
+      ]
    },
    {
       "name": "Guéoul",
       "countryCode": "SN",
       "stateCode": "LG",
       "latitude": "15.48333000",
-      "longitude": "-16.35000000"
+      "longitude": "-16.35000000",
+      "locales": [
+         {
+            "AR": "جيول"
+         }
+      ]
    },
    {
       "name": "Linguere Department",
       "countryCode": "SN",
       "stateCode": "LG",
       "latitude": "15.35900000",
-      "longitude": "-15.15800000"
+      "longitude": "-15.15800000",
+      "locales": [
+         {
+            "AR": "قسم اللغات"
+         }
+      ]
    },
    {
       "name": "Louga",
       "countryCode": "SN",
       "stateCode": "LG",
       "latitude": "15.61867000",
-      "longitude": "-16.22436000"
+      "longitude": "-16.22436000",
+      "locales": [
+         {
+            "AR": "لوغا"
+         }
+      ]
    },
    {
       "name": "Ndibène Dahra",
       "countryCode": "SN",
       "stateCode": "LG",
       "latitude": "15.33380000",
-      "longitude": "-15.47660000"
+      "longitude": "-15.47660000",
+      "locales": [
+         {
+            "AR": "نديبين ضهرة"
+         }
+      ]
    }
 ]

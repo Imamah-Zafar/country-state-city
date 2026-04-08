@@ -4,13 +4,23 @@
       "countryCode": "LV",
       "stateCode": "090",
       "latitude": "57.16061000",
-      "longitude": "23.22527000"
+      "longitude": "23.22527000",
+      "locales": [
+         {
+            "AR": "انجور"
+         }
+      ]
    },
    {
       "name": "Tukums",
       "countryCode": "LV",
       "stateCode": "090",
       "latitude": "56.96764000",
-      "longitude": "23.15554000"
+      "longitude": "23.15554000",
+      "locales": [
+         {
+            "AR": "توكومس"
+         }
+      ]
    }
 ]

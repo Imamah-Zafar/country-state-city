@@ -4,111 +4,191 @@
       "isoCode": "01",
       "countryCode": "CU",
       "latitude": "22.40762560",
-      "longitude": "-83.84730150"
+      "longitude": "-83.84730150",
+      "locales": [
+         {
+            "AR": "مقاطعة بينار ديل ريو"
+         }
+      ]
    },
    {
       "name": "Havana Province",
       "isoCode": "03",
       "countryCode": "CU",
       "latitude": "23.05406980",
-      "longitude": "-82.34518900"
+      "longitude": "-82.34518900",
+      "locales": [
+         {
+            "AR": "مقاطعة هافانا"
+         }
+      ]
    },
    {
       "name": "Matanzas Province",
       "isoCode": "04",
       "countryCode": "CU",
       "latitude": "22.57671230",
-      "longitude": "-81.33994140"
+      "longitude": "-81.33994140",
+      "locales": [
+         {
+            "AR": "مقاطعة ماتانزاس"
+         }
+      ]
    },
    {
       "name": "Villa Clara Province",
       "isoCode": "05",
       "countryCode": "CU",
       "latitude": "22.49372040",
-      "longitude": "-79.91927020"
+      "longitude": "-79.91927020",
+      "locales": [
+         {
+            "AR": "مقاطعة فيلا كلارا"
+         }
+      ]
    },
    {
       "name": "Cienfuegos Province",
       "isoCode": "06",
       "countryCode": "CU",
       "latitude": "22.23797830",
-      "longitude": "-80.36586500"
+      "longitude": "-80.36586500",
+      "locales": [
+         {
+            "AR": "مقاطعة سيينفويغوس"
+         }
+      ]
    },
    {
       "name": "Sancti Spíritus Province",
       "isoCode": "07",
       "countryCode": "CU",
       "latitude": "21.99382140",
-      "longitude": "-79.47038850"
+      "longitude": "-79.47038850",
+      "locales": [
+         {
+            "AR": "مقاطعة سانكتي سبيريتوس"
+         }
+      ]
    },
    {
       "name": "Ciego de Ávila Province",
       "isoCode": "08",
       "countryCode": "CU",
       "latitude": "21.93295150",
-      "longitude": "-78.56608520"
+      "longitude": "-78.56608520",
+      "locales": [
+         {
+            "AR": "(مقاطعة سييغو دي أفيلا)."
+         }
+      ]
    },
    {
       "name": "Camagüey Province",
       "isoCode": "09",
       "countryCode": "CU",
       "latitude": "21.21672470",
-      "longitude": "-77.74520810"
+      "longitude": "-77.74520810",
+      "locales": [
+         {
+            "AR": "مقاطعة كاماغوي"
+         }
+      ]
    },
    {
       "name": "Las Tunas Province",
       "isoCode": "10",
       "countryCode": "CU",
       "latitude": "21.06051620",
-      "longitude": "-76.91820970"
+      "longitude": "-76.91820970",
+      "locales": [
+         {
+            "AR": "مقاطعة لاس توناس"
+         }
+      ]
    },
    {
       "name": "Holguín Province",
       "isoCode": "11",
       "countryCode": "CU",
       "latitude": "20.78378930",
-      "longitude": "-75.80690820"
+      "longitude": "-75.80690820",
+      "locales": [
+         {
+            "AR": "مقاطعة هولغوين"
+         }
+      ]
    },
    {
       "name": "Granma Province",
       "isoCode": "12",
       "countryCode": "CU",
       "latitude": "20.38449020",
-      "longitude": "-76.64127120"
+      "longitude": "-76.64127120",
+      "locales": [
+         {
+            "AR": "مقاطعة غرانما"
+         }
+      ]
    },
    {
       "name": "Santiago de Cuba Province",
       "isoCode": "13",
       "countryCode": "CU",
       "latitude": "20.23976820",
-      "longitude": "-75.99276520"
+      "longitude": "-75.99276520",
+      "locales": [
+         {
+            "AR": "مقاطعة سانتياغو دي كوبا"
+         }
+      ]
    },
    {
       "name": "Guantánamo Province",
       "isoCode": "14",
       "countryCode": "CU",
       "latitude": "20.14559170",
-      "longitude": "-74.87410450"
+      "longitude": "-74.87410450",
+      "locales": [
+         {
+            "AR": "مقاطعة غوانتانامو"
+         }
+      ]
    },
    {
       "name": "Artemisa Province",
       "isoCode": "15",
       "countryCode": "CU",
       "latitude": "22.75229030",
-      "longitude": "-82.99316070"
+      "longitude": "-82.99316070",
+      "locales": [
+         {
+            "AR": "مقاطعة ارتميسا"
+         }
+      ]
    },
    {
       "name": "Mayabeque Province",
       "isoCode": "16",
       "countryCode": "CU",
       "latitude": "22.89265290",
-      "longitude": "-81.95348150"
+      "longitude": "-81.95348150",
+      "locales": [
+         {
+            "AR": "مقاطعة مايابيكي"
+         }
+      ]
    },
    {
       "name": "Isla de la Juventud",
       "isoCode": "99",
       "countryCode": "CU",
       "latitude": "21.70847370",
-      "longitude": "-82.82202320"
+      "longitude": "-82.82202320",
+      "locales": [
+         {
+            "AR": "جزيرة لا جوفينتود"
+         }
+      ]
    }
 ]

@@ -2,26 +2,51 @@
    {
       "name": "Al Mayādīn",
       "countryCode": "SY",
-      "stateCode": "DY"
+      "stateCode": "DY",
+      "locales": [
+         {
+            "AR": "الميادين"
+         }
+      ]
    },
    {
       "name": "Deir ez-Zor",
       "countryCode": "SY",
-      "stateCode": "DY"
+      "stateCode": "DY",
+      "locales": [
+         {
+            "AR": "دير الزور"
+         }
+      ]
    },
    {
       "name": "Hajīn",
       "countryCode": "SY",
-      "stateCode": "DY"
+      "stateCode": "DY",
+      "locales": [
+         {
+            "AR": "هجين"
+         }
+      ]
    },
    {
       "name": "Subaykhān",
       "countryCode": "SY",
-      "stateCode": "DY"
+      "stateCode": "DY",
+      "locales": [
+         {
+            "AR": "صبيخان"
+         }
+      ]
    },
    {
       "name": "Ālbū Kamāl",
       "countryCode": "SY",
-      "stateCode": "DY"
+      "stateCode": "DY",
+      "locales": [
+         {
+            "AR": "آلبو كمال"
+         }
+      ]
    }
 ]

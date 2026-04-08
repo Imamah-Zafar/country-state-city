@@ -2,11 +2,21 @@
    {
       "name": "Leribe",
       "countryCode": "LS",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "ليريبي"
+         }
+      ]
    },
    {
       "name": "Maputsoe",
       "countryCode": "LS",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "مابوتسوي"
+         }
+      ]
    }
 ]

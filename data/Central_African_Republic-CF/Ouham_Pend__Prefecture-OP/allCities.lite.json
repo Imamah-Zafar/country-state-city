@@ -2,16 +2,31 @@
    {
       "name": "Bocaranga",
       "countryCode": "CF",
-      "stateCode": "OP"
+      "stateCode": "OP",
+      "locales": [
+         {
+            "AR": "بوكارانجا"
+         }
+      ]
    },
    {
       "name": "Bozoum",
       "countryCode": "CF",
-      "stateCode": "OP"
+      "stateCode": "OP",
+      "locales": [
+         {
+            "AR": "بوزوم"
+         }
+      ]
    },
    {
       "name": "Paoua",
       "countryCode": "CF",
-      "stateCode": "OP"
+      "stateCode": "OP",
+      "locales": [
+         {
+            "AR": "باوا"
+         }
+      ]
    }
 ]

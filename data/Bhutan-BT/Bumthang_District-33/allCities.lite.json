@@ -2,6 +2,11 @@
    {
       "name": "Jakar",
       "countryCode": "BT",
-      "stateCode": "33"
+      "stateCode": "33",
+      "locales": [
+         {
+            "AR": "جاكار"
+         }
+      ]
    }
 ]

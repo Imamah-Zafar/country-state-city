@@ -4,55 +4,95 @@
       "isoCode": "BC",
       "countryCode": "SK",
       "latitude": "48.53124990",
-      "longitude": "19.38287400"
+      "longitude": "19.38287400",
+      "locales": [
+         {
+            "AR": "منطقة بانسكا بيستريتسا"
+         }
+      ]
    },
    {
       "name": "Bratislava Region",
       "isoCode": "BL",
       "countryCode": "SK",
       "latitude": "48.31183040",
-      "longitude": "17.19732990"
+      "longitude": "17.19732990",
+      "locales": [
+         {
+            "AR": "منطقة براتيسلافا"
+         }
+      ]
    },
    {
       "name": "Košice Region",
       "isoCode": "KI",
       "countryCode": "SK",
       "latitude": "48.63757370",
-      "longitude": "21.08342250"
+      "longitude": "21.08342250",
+      "locales": [
+         {
+            "AR": "منطقة كوشيتسه"
+         }
+      ]
    },
    {
       "name": "Nitra Region",
       "isoCode": "NI",
       "countryCode": "SK",
       "latitude": "48.01437650",
-      "longitude": "18.54165040"
+      "longitude": "18.54165040",
+      "locales": [
+         {
+            "AR": "منطقة نيترا"
+         }
+      ]
    },
    {
       "name": "Prešov Region",
       "isoCode": "PV",
       "countryCode": "SK",
       "latitude": "49.17167730",
-      "longitude": "21.37420010"
+      "longitude": "21.37420010",
+      "locales": [
+         {
+            "AR": "منطقة بريشوف"
+         }
+      ]
    },
    {
       "name": "Trnava Region",
       "isoCode": "TA",
       "countryCode": "SK",
       "latitude": "48.39438980",
-      "longitude": "17.72162050"
+      "longitude": "17.72162050",
+      "locales": [
+         {
+            "AR": "منطقة ترنافا"
+         }
+      ]
    },
    {
       "name": "Trenčín Region",
       "isoCode": "TC",
       "countryCode": "SK",
       "latitude": "48.80867580",
-      "longitude": "18.23240260"
+      "longitude": "18.23240260",
+      "locales": [
+         {
+            "AR": "منطقة ترينسين"
+         }
+      ]
    },
    {
       "name": "Žilina Region",
       "isoCode": "ZI",
       "countryCode": "SK",
       "latitude": "49.20314350",
-      "longitude": "19.36457330"
+      "longitude": "19.36457330",
+      "locales": [
+         {
+            "AR": "منطقة زيلينا"
+         }
+      ]
    }
 ]

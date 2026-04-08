@@ -2,36 +2,71 @@
    {
       "name": "Bethanie",
       "countryCode": "NA",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "بيثاني"
+         }
+      ]
    },
    {
       "name": "Karasburg",
       "countryCode": "NA",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "كاراسبورج"
+         }
+      ]
    },
    {
       "name": "Keetmanshoop",
       "countryCode": "NA",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "كيتمانشوب"
+         }
+      ]
    },
    {
       "name": "Lüderitz",
       "countryCode": "NA",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "لودريتز"
+         }
+      ]
    },
    {
       "name": "Oranjemund",
       "countryCode": "NA",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "أورانجيموند"
+         }
+      ]
    },
    {
       "name": "Tses",
       "countryCode": "NA",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "Tses"
+         }
+      ]
    },
    {
       "name": "Warmbad",
       "countryCode": "NA",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "وارمباد"
+         }
+      ]
    }
 ]

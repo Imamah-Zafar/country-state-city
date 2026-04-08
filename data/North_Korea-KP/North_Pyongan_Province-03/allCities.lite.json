@@ -2,61 +2,121 @@
    {
       "name": "Chŏngju",
       "countryCode": "KP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "تشونغجو"
+         }
+      ]
    },
    {
       "name": "Chŏngju-gun",
       "countryCode": "KP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "تشونغجو غون"
+         }
+      ]
    },
    {
       "name": "Kujang-ŭp",
       "countryCode": "KP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "كوجانج-آب"
+         }
+      ]
    },
    {
       "name": "Kusŏng",
       "countryCode": "KP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "كوسونج"
+         }
+      ]
    },
    {
       "name": "Kwaksan",
       "countryCode": "KP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "كواكسان"
+         }
+      ]
    },
    {
       "name": "Panghyŏn-dong",
       "countryCode": "KP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "بانغهين دونغ"
+         }
+      ]
    },
    {
       "name": "Pukchil-lodongjagu",
       "countryCode": "KP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "بوكتشيل-لودونجاجو"
+         }
+      ]
    },
    {
       "name": "Sakchu-ŭp",
       "countryCode": "KP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "Sakchu-ŭp"
+         }
+      ]
    },
    {
       "name": "Sinŭiju",
       "countryCode": "KP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "سينيجو"
+         }
+      ]
    },
    {
       "name": "Yŏmju-ŭp",
       "countryCode": "KP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "Yŏmju-ŭp"
+         }
+      ]
    },
    {
       "name": "Yŏngbyŏn",
       "countryCode": "KP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "يونجبين"
+         }
+      ]
    },
    {
       "name": "Ŭiju",
       "countryCode": "KP",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "Ŭiju"
+         }
+      ]
    }
 ]

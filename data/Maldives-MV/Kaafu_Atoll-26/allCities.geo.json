@@ -4,27 +4,47 @@
       "countryCode": "MV",
       "stateCode": "26",
       "latitude": "3.90045000",
-      "longitude": "73.46623000"
+      "longitude": "73.46623000",
+      "locales": [
+         {
+            "AR": "جوريدهو"
+         }
+      ]
    },
    {
       "name": "Hulhumale",
       "countryCode": "MV",
       "stateCode": "26",
       "latitude": "4.21169000",
-      "longitude": "73.54008000"
+      "longitude": "73.54008000",
+      "locales": [
+         {
+            "AR": "هولهومالي"
+         }
+      ]
    },
    {
       "name": "Maafushi",
       "countryCode": "MV",
       "stateCode": "26",
       "latitude": "3.94231000",
-      "longitude": "73.49070000"
+      "longitude": "73.49070000",
+      "locales": [
+         {
+            "AR": "مافوشي"
+         }
+      ]
    },
    {
       "name": "Male",
       "countryCode": "MV",
       "stateCode": "26",
       "latitude": "4.17521000",
-      "longitude": "73.50916000"
+      "longitude": "73.50916000",
+      "locales": [
+         {
+            "AR": "ذكر"
+         }
+      ]
    }
 ]

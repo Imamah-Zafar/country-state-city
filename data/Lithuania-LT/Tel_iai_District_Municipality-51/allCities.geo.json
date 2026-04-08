@@ -4,55 +4,95 @@
       "countryCode": "LT",
       "stateCode": "51",
       "latitude": "56.31667000",
-      "longitude": "22.33333000"
+      "longitude": "22.33333000",
+      "locales": [
+         {
+            "AR": "مزيكياي"
+         }
+      ]
    },
    {
       "name": "Plateliai",
       "countryCode": "LT",
       "stateCode": "51",
       "latitude": "56.04657000",
-      "longitude": "21.81615000"
+      "longitude": "21.81615000",
+      "locales": [
+         {
+            "AR": "الصفائح الدموية"
+         }
+      ]
    },
    {
       "name": "Plunge",
       "countryCode": "LT",
       "stateCode": "51",
       "latitude": "55.91139000",
-      "longitude": "21.84417000"
+      "longitude": "21.84417000",
+      "locales": [
+         {
+            "AR": "يغرق"
+         }
+      ]
    },
    {
       "name": "Rietavas",
       "countryCode": "LT",
       "stateCode": "51",
       "latitude": "55.72375000",
-      "longitude": "21.93266000"
+      "longitude": "21.93266000",
+      "locales": [
+         {
+            "AR": "ريتافاس"
+         }
+      ]
    },
    {
       "name": "Seda",
       "countryCode": "LT",
       "stateCode": "51",
       "latitude": "56.16854000",
-      "longitude": "22.09071000"
+      "longitude": "22.09071000",
+      "locales": [
+         {
+            "AR": "سيدا"
+         }
+      ]
    },
    {
       "name": "Telsiai",
       "countryCode": "LT",
       "stateCode": "51",
       "latitude": "55.98139000",
-      "longitude": "22.24722000"
+      "longitude": "22.24722000",
+      "locales": [
+         {
+            "AR": "تيلسياي"
+         }
+      ]
    },
    {
       "name": "Varniai",
       "countryCode": "LT",
       "stateCode": "51",
       "latitude": "55.74435000",
-      "longitude": "22.37251000"
+      "longitude": "22.37251000",
+      "locales": [
+         {
+            "AR": "فارنياي"
+         }
+      ]
    },
    {
       "name": "Viekšniai",
       "countryCode": "LT",
       "stateCode": "51",
       "latitude": "56.23598000",
-      "longitude": "22.51667000"
+      "longitude": "22.51667000",
+      "locales": [
+         {
+            "AR": "فيكسنياي"
+         }
+      ]
    }
 ]

@@ -2,36 +2,71 @@
    {
       "name": "Kaputa",
       "countryCode": "ZM",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "كابوتا"
+         }
+      ]
    },
    {
       "name": "Kasama",
       "countryCode": "ZM",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "قسامة"
+         }
+      ]
    },
    {
       "name": "Luwingu",
       "countryCode": "ZM",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "لوينجو"
+         }
+      ]
    },
    {
       "name": "Mbala",
       "countryCode": "ZM",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "مبالا"
+         }
+      ]
    },
    {
       "name": "Mporokoso",
       "countryCode": "ZM",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "مبوروكوسو"
+         }
+      ]
    },
    {
       "name": "Mpulungu",
       "countryCode": "ZM",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "مبولونجو"
+         }
+      ]
    },
    {
       "name": "Mungwi",
       "countryCode": "ZM",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "مونجوي"
+         }
+      ]
    }
 ]

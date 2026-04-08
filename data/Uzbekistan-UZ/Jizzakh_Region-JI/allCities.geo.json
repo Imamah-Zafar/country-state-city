@@ -4,41 +4,71 @@
       "countryCode": "UZ",
       "stateCode": "JI",
       "latitude": "40.12694000",
-      "longitude": "68.49444000"
+      "longitude": "68.49444000",
+      "locales": [
+         {
+            "AR": "داشتوبود"
+         }
+      ]
    },
    {
       "name": "Dŭstlik",
       "countryCode": "UZ",
       "stateCode": "JI",
       "latitude": "40.52472000",
-      "longitude": "68.03583000"
+      "longitude": "68.03583000",
+      "locales": [
+         {
+            "AR": "دستليك"
+         }
+      ]
    },
    {
       "name": "Gagarin",
       "countryCode": "UZ",
       "stateCode": "JI",
       "latitude": "40.66194000",
-      "longitude": "68.17222000"
+      "longitude": "68.17222000",
+      "locales": [
+         {
+            "AR": "جاجارين"
+         }
+      ]
    },
    {
       "name": "Jizzax",
       "countryCode": "UZ",
       "stateCode": "JI",
       "latitude": "40.11583000",
-      "longitude": "67.84222000"
+      "longitude": "67.84222000",
+      "locales": [
+         {
+            "AR": "جيزاكس"
+         }
+      ]
    },
    {
       "name": "Paxtakor",
       "countryCode": "UZ",
       "stateCode": "JI",
       "latitude": "40.31528000",
-      "longitude": "67.95444000"
+      "longitude": "67.95444000",
+      "locales": [
+         {
+            "AR": "باكستاكور"
+         }
+      ]
    },
    {
       "name": "Zomin",
       "countryCode": "UZ",
       "stateCode": "JI",
       "latitude": "39.96056000",
-      "longitude": "68.39583000"
+      "longitude": "68.39583000",
+      "locales": [
+         {
+            "AR": "زومين"
+         }
+      ]
    }
 ]

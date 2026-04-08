@@ -4,13 +4,23 @@
       "countryCode": "EG",
       "stateCode": "SUZ",
       "latitude": "29.60018000",
-      "longitude": "32.31671000"
+      "longitude": "32.31671000",
+      "locales": [
+         {
+            "AR": "العين السخنة"
+         }
+      ]
    },
    {
       "name": "Suez",
       "countryCode": "EG",
       "stateCode": "SUZ",
       "latitude": "29.97371000",
-      "longitude": "32.52627000"
+      "longitude": "32.52627000",
+      "locales": [
+         {
+            "AR": "السويس"
+         }
+      ]
    }
 ]

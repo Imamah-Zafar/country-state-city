@@ -2,21 +2,41 @@
    {
       "name": "Kangema",
       "countryCode": "KE",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "كانجيما"
+         }
+      ]
    },
    {
       "name": "Karuri",
       "countryCode": "KE",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "كاروري"
+         }
+      ]
    },
    {
       "name": "Maragua",
       "countryCode": "KE",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "ماراجوا"
+         }
+      ]
    },
    {
       "name": "Murang’a",
       "countryCode": "KE",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "مورانجا"
+         }
+      ]
    }
 ]

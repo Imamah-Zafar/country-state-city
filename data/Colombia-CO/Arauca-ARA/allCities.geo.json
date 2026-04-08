@@ -4,48 +4,83 @@
       "countryCode": "CO",
       "stateCode": "ARA",
       "latitude": "7.08471000",
-      "longitude": "-70.75908000"
+      "longitude": "-70.75908000",
+      "locales": [
+         {
+            "AR": "أراوكا"
+         }
+      ]
    },
    {
       "name": "Arauquita",
       "countryCode": "CO",
       "stateCode": "ARA",
       "latitude": "7.02917000",
-      "longitude": "-71.42806000"
+      "longitude": "-71.42806000",
+      "locales": [
+         {
+            "AR": "أراوكيتا"
+         }
+      ]
    },
    {
       "name": "Cravo Norte",
       "countryCode": "CO",
       "stateCode": "ARA",
       "latitude": "6.30173000",
-      "longitude": "-70.20415000"
+      "longitude": "-70.20415000",
+      "locales": [
+         {
+            "AR": "كرافو نورتي"
+         }
+      ]
    },
    {
       "name": "Fortul",
       "countryCode": "CO",
       "stateCode": "ARA",
       "latitude": "6.74611000",
-      "longitude": "-71.85667000"
+      "longitude": "-71.85667000",
+      "locales": [
+         {
+            "AR": "فورتول"
+         }
+      ]
    },
    {
       "name": "Puerto Rondón",
       "countryCode": "CO",
       "stateCode": "ARA",
       "latitude": "6.28048000",
-      "longitude": "-71.10000000"
+      "longitude": "-71.10000000",
+      "locales": [
+         {
+            "AR": "بويرتو روندون"
+         }
+      ]
    },
    {
       "name": "Saravena",
       "countryCode": "CO",
       "stateCode": "ARA",
       "latitude": "6.96319000",
-      "longitude": "-71.88230000"
+      "longitude": "-71.88230000",
+      "locales": [
+         {
+            "AR": "سارافينا"
+         }
+      ]
    },
    {
       "name": "Tame",
       "countryCode": "CO",
       "stateCode": "ARA",
       "latitude": "6.46065000",
-      "longitude": "-71.73618000"
+      "longitude": "-71.73618000",
+      "locales": [
+         {
+            "AR": "ترويض"
+         }
+      ]
    }
 ]

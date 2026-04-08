@@ -2,61 +2,121 @@
    {
       "name": "Bankim",
       "countryCode": "CM",
-      "stateCode": "AD"
+      "stateCode": "AD",
+      "locales": [
+         {
+            "AR": "بانكيم"
+         }
+      ]
    },
    {
       "name": "Banyo",
       "countryCode": "CM",
-      "stateCode": "AD"
+      "stateCode": "AD",
+      "locales": [
+         {
+            "AR": "بانيو"
+         }
+      ]
    },
    {
       "name": "Bélel",
       "countryCode": "CM",
-      "stateCode": "AD"
+      "stateCode": "AD",
+      "locales": [
+         {
+            "AR": "بيليل"
+         }
+      ]
    },
    {
       "name": "Djohong",
       "countryCode": "CM",
-      "stateCode": "AD"
+      "stateCode": "AD",
+      "locales": [
+         {
+            "AR": "دجوهونج"
+         }
+      ]
    },
    {
       "name": "Kontcha",
       "countryCode": "CM",
-      "stateCode": "AD"
+      "stateCode": "AD",
+      "locales": [
+         {
+            "AR": "كونتشا"
+         }
+      ]
    },
    {
       "name": "Mayo-Banyo",
       "countryCode": "CM",
-      "stateCode": "AD"
+      "stateCode": "AD",
+      "locales": [
+         {
+            "AR": "مايو بانيو"
+         }
+      ]
    },
    {
       "name": "Meïganga",
       "countryCode": "CM",
-      "stateCode": "AD"
+      "stateCode": "AD",
+      "locales": [
+         {
+            "AR": "ميجانجا"
+         }
+      ]
    },
    {
       "name": "Ngaoundéré",
       "countryCode": "CM",
-      "stateCode": "AD"
+      "stateCode": "AD",
+      "locales": [
+         {
+            "AR": "نغاونديري"
+         }
+      ]
    },
    {
       "name": "Somié",
       "countryCode": "CM",
-      "stateCode": "AD"
+      "stateCode": "AD",
+      "locales": [
+         {
+            "AR": "Somé"
+         }
+      ]
    },
    {
       "name": "Tibati",
       "countryCode": "CM",
-      "stateCode": "AD"
+      "stateCode": "AD",
+      "locales": [
+         {
+            "AR": "تيباتي"
+         }
+      ]
    },
    {
       "name": "Tignère",
       "countryCode": "CM",
-      "stateCode": "AD"
+      "stateCode": "AD",
+      "locales": [
+         {
+            "AR": "تينير"
+         }
+      ]
    },
    {
       "name": "Vina",
       "countryCode": "CM",
-      "stateCode": "AD"
+      "stateCode": "AD",
+      "locales": [
+         {
+            "AR": "فينا"
+         }
+      ]
    }
 ]

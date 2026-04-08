@@ -4,55 +4,95 @@
       "countryCode": "NG",
       "stateCode": "LA",
       "latitude": "6.44880000",
-      "longitude": "3.35901000"
+      "longitude": "3.35901000",
+      "locales": [
+         {
+            "AR": "أبابا"
+         }
+      ]
    },
    {
       "name": "Badagry",
       "countryCode": "NG",
       "stateCode": "LA",
       "latitude": "6.41502000",
-      "longitude": "2.88132000"
+      "longitude": "2.88132000",
+      "locales": [
+         {
+            "AR": "باداغري"
+         }
+      ]
    },
    {
       "name": "Ebute Ikorodu",
       "countryCode": "NG",
       "stateCode": "LA",
       "latitude": "6.60086000",
-      "longitude": "3.48818000"
+      "longitude": "3.48818000",
+      "locales": [
+         {
+            "AR": "إيبوت إيكورودو"
+         }
+      ]
    },
    {
       "name": "Ejirin",
       "countryCode": "NG",
       "stateCode": "LA",
       "latitude": "6.61423000",
-      "longitude": "3.90019000"
+      "longitude": "3.90019000",
+      "locales": [
+         {
+            "AR": "إيجيرين"
+         }
+      ]
    },
    {
       "name": "Epe",
       "countryCode": "NG",
       "stateCode": "LA",
       "latitude": "6.58412000",
-      "longitude": "3.98336000"
+      "longitude": "3.98336000",
+      "locales": [
+         {
+            "AR": "إيبي"
+         }
+      ]
    },
    {
       "name": "Ikeja",
       "countryCode": "NG",
       "stateCode": "LA",
       "latitude": "6.59651000",
-      "longitude": "3.34205000"
+      "longitude": "3.34205000",
+      "locales": [
+         {
+            "AR": "إيكيجا"
+         }
+      ]
    },
    {
       "name": "Lagos",
       "countryCode": "NG",
       "stateCode": "LA",
       "latitude": "6.45407000",
-      "longitude": "3.39467000"
+      "longitude": "3.39467000",
+      "locales": [
+         {
+            "AR": "لاغوس"
+         }
+      ]
    },
    {
       "name": "Makoko",
       "countryCode": "NG",
       "stateCode": "LA",
       "latitude": "6.49611000",
-      "longitude": "3.38778000"
+      "longitude": "3.38778000",
+      "locales": [
+         {
+            "AR": "ماكوكو"
+         }
+      ]
    }
 ]

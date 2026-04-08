@@ -2,41 +2,81 @@
    {
       "name": "Huyện Cam Lộ",
       "countryCode": "VN",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "هوين كام لو"
+         }
+      ]
    },
    {
       "name": "Huyện Gio Linh",
       "countryCode": "VN",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "هوين جيو لينه"
+         }
+      ]
    },
    {
       "name": "Huyện Hướng Hóa",
       "countryCode": "VN",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "هوين هونج هوا"
+         }
+      ]
    },
    {
       "name": "Huyện Hải Lăng",
       "countryCode": "VN",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "هوين هاي لانج"
+         }
+      ]
    },
    {
       "name": "Huyện Triệu Phong",
       "countryCode": "VN",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "هوين تريو فونج"
+         }
+      ]
    },
    {
       "name": "Huyện Vĩnh Linh",
       "countryCode": "VN",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "هوين فينه لينه"
+         }
+      ]
    },
    {
       "name": "Huyện Đa Krông",
       "countryCode": "VN",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "هوين دا كرونج"
+         }
+      ]
    },
    {
       "name": "Ðông Hà",
       "countryCode": "VN",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "أونج ها"
+         }
+      ]
    }
 ]

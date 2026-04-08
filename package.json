@@ -14,7 +14,9 @@
 		"minify": "ts-node src/scripts/minify.ts",
 		"split-data":"ts-node src/scripts/splitLargeDatasetFiles-CSC.ts",
 		"update-data":"ts-node src/scripts/combineSplitFilesToMakeALargeDatasetFiles-CSC.ts",
-		"update-data-with-gz":"gz=true ts-node src/scripts/combineSplitFilesToMakeALargeDatasetFiles-CSC.ts"
+		"update-data-with-gz":"gz=true ts-node src/scripts/combineSplitFilesToMakeALargeDatasetFiles-CSC.ts",
+		"translate-data":"python3 src/scripts/translate_en_to_ar.py",
+		"translate-data-en-ar":"python3 src/scripts/translate_en_to_ar.py --source-lang en --target-lang ar --locale-key AR"
 	},
 	"author": "harpreetkhalsagtbit@gmail.com",
 	"license": "GPL-3.0",

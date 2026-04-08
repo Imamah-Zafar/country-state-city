@@ -2,11 +2,21 @@
    {
       "name": "Għajnsielem",
       "countryCode": "MT",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "جاجنسيليم"
+         }
+      ]
    },
    {
       "name": "Hal Gharghur",
       "countryCode": "MT",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "هال غرغور"
+         }
+      ]
    }
 ]

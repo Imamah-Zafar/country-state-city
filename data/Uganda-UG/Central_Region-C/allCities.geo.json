@@ -4,209 +4,359 @@
       "countryCode": "UG",
       "stateCode": "C",
       "latitude": "-0.12855000",
-      "longitude": "31.62527000"
+      "longitude": "31.62527000",
+      "locales": [
+         {
+            "AR": "منطقة بوكومانسيمبى"
+         }
+      ]
    },
    {
       "name": "Buvuma District",
       "countryCode": "UG",
       "stateCode": "C",
       "latitude": "-0.36744000",
-      "longitude": "33.20071000"
+      "longitude": "33.20071000",
+      "locales": [
+         {
+            "AR": "منطقة بوفوما"
+         }
+      ]
    },
    {
       "name": "Bweyogerere",
       "countryCode": "UG",
       "stateCode": "C",
       "latitude": "0.35773000",
-      "longitude": "32.66332000"
+      "longitude": "32.66332000",
+      "locales": [
+         {
+            "AR": "بويوجيرير"
+         }
+      ]
    },
    {
       "name": "Byakabanda",
       "countryCode": "UG",
       "stateCode": "C",
       "latitude": "-0.74250000",
-      "longitude": "31.40639000"
+      "longitude": "31.40639000",
+      "locales": [
+         {
+            "AR": "بياكاباندا"
+         }
+      ]
    },
    {
       "name": "Entebbe",
       "countryCode": "UG",
       "stateCode": "C",
       "latitude": "0.05621000",
-      "longitude": "32.47949000"
+      "longitude": "32.47949000",
+      "locales": [
+         {
+            "AR": "عنتيبي"
+         }
+      ]
    },
    {
       "name": "Gomba District",
       "countryCode": "UG",
       "stateCode": "C",
       "latitude": "0.20017000",
-      "longitude": "31.75023000"
+      "longitude": "31.75023000",
+      "locales": [
+         {
+            "AR": "منطقة جومبا"
+         }
+      ]
    },
    {
       "name": "Kajansi",
       "countryCode": "UG",
       "stateCode": "C",
       "latitude": "0.21548000",
-      "longitude": "32.53453000"
+      "longitude": "32.53453000",
+      "locales": [
+         {
+            "AR": "كاجانسي"
+         }
+      ]
    },
    {
       "name": "Kampala",
       "countryCode": "UG",
       "stateCode": "C",
       "latitude": "0.31628000",
-      "longitude": "32.58219000"
+      "longitude": "32.58219000",
+      "locales": [
+         {
+            "AR": "كمبالا"
+         }
+      ]
    },
    {
       "name": "Kampala District",
       "countryCode": "UG",
       "stateCode": "C",
       "latitude": "0.33508000",
-      "longitude": "32.58313000"
+      "longitude": "32.58313000",
+      "locales": [
+         {
+            "AR": "منطقة كمبالا"
+         }
+      ]
    },
    {
       "name": "Kanoni",
       "countryCode": "UG",
       "stateCode": "C",
       "latitude": "0.17722000",
-      "longitude": "31.88111000"
+      "longitude": "31.88111000",
+      "locales": [
+         {
+            "AR": "كانوني"
+         }
+      ]
    },
    {
       "name": "Kayunga",
       "countryCode": "UG",
       "stateCode": "C",
       "latitude": "0.70250000",
-      "longitude": "32.88861000"
+      "longitude": "32.88861000",
+      "locales": [
+         {
+            "AR": "كايونجا"
+         }
+      ]
    },
    {
       "name": "Kiboga",
       "countryCode": "UG",
       "stateCode": "C",
       "latitude": "0.91611000",
-      "longitude": "31.77417000"
+      "longitude": "31.77417000",
+      "locales": [
+         {
+            "AR": "كيبوجا"
+         }
+      ]
    },
    {
       "name": "Kireka",
       "countryCode": "UG",
       "stateCode": "C",
       "latitude": "0.34750000",
-      "longitude": "32.64917000"
+      "longitude": "32.64917000",
+      "locales": [
+         {
+            "AR": "كيريكا"
+         }
+      ]
    },
    {
       "name": "Kyotera",
       "countryCode": "UG",
       "stateCode": "C",
       "latitude": "-0.61556000",
-      "longitude": "31.51750000"
+      "longitude": "31.51750000",
+      "locales": [
+         {
+            "AR": "كيوتيرا"
+         }
+      ]
    },
    {
       "name": "Lugazi",
       "countryCode": "UG",
       "stateCode": "C",
       "latitude": "0.36788000",
-      "longitude": "32.93760000"
+      "longitude": "32.93760000",
+      "locales": [
+         {
+            "AR": "لوغازي"
+         }
+      ]
    },
    {
       "name": "Luwero",
       "countryCode": "UG",
       "stateCode": "C",
       "latitude": "0.84917000",
-      "longitude": "32.47306000"
+      "longitude": "32.47306000",
+      "locales": [
+         {
+            "AR": "لويرو"
+         }
+      ]
    },
    {
       "name": "Lyantonde",
       "countryCode": "UG",
       "stateCode": "C",
       "latitude": "-0.40306000",
-      "longitude": "31.15722000"
+      "longitude": "31.15722000",
+      "locales": [
+         {
+            "AR": "ليانتوند"
+         }
+      ]
    },
    {
       "name": "Masaka",
       "countryCode": "UG",
       "stateCode": "C",
       "latitude": "-0.33379000",
-      "longitude": "31.73409000"
+      "longitude": "31.73409000",
+      "locales": [
+         {
+            "AR": "ماساكا"
+         }
+      ]
    },
    {
       "name": "Mityana",
       "countryCode": "UG",
       "stateCode": "C",
       "latitude": "0.41750000",
-      "longitude": "32.02278000"
+      "longitude": "32.02278000",
+      "locales": [
+         {
+            "AR": "ميتيانا"
+         }
+      ]
    },
    {
       "name": "Mpigi",
       "countryCode": "UG",
       "stateCode": "C",
       "latitude": "0.22500000",
-      "longitude": "32.31361000"
+      "longitude": "32.31361000",
+      "locales": [
+         {
+            "AR": "مبيجي"
+         }
+      ]
    },
    {
       "name": "Mubende",
       "countryCode": "UG",
       "stateCode": "C",
       "latitude": "0.55849000",
-      "longitude": "31.39489000"
+      "longitude": "31.39489000",
+      "locales": [
+         {
+            "AR": "موبيندي"
+         }
+      ]
    },
    {
       "name": "Mubende District",
       "countryCode": "UG",
       "stateCode": "C",
       "latitude": "0.50000000",
-      "longitude": "31.50000000"
+      "longitude": "31.50000000",
+      "locales": [
+         {
+            "AR": "منطقة موبيندي"
+         }
+      ]
    },
    {
       "name": "Mukono",
       "countryCode": "UG",
       "stateCode": "C",
       "latitude": "0.35333000",
-      "longitude": "32.75528000"
+      "longitude": "32.75528000",
+      "locales": [
+         {
+            "AR": "موكونو"
+         }
+      ]
    },
    {
       "name": "Nakasongola",
       "countryCode": "UG",
       "stateCode": "C",
       "latitude": "1.30889000",
-      "longitude": "32.45639000"
+      "longitude": "32.45639000",
+      "locales": [
+         {
+            "AR": "ناكاسونجولا"
+         }
+      ]
    },
    {
       "name": "Namasuba",
       "countryCode": "UG",
       "stateCode": "C",
       "latitude": "0.68944000",
-      "longitude": "32.42139000"
+      "longitude": "32.42139000",
+      "locales": [
+         {
+            "AR": "ناماسوبا"
+         }
+      ]
    },
    {
       "name": "Njeru",
       "countryCode": "UG",
       "stateCode": "C",
       "latitude": "0.44166000",
-      "longitude": "33.17917000"
+      "longitude": "33.17917000",
+      "locales": [
+         {
+            "AR": "نجيرو"
+         }
+      ]
    },
    {
       "name": "Sembabule",
       "countryCode": "UG",
       "stateCode": "C",
       "latitude": "-0.07722000",
-      "longitude": "31.45667000"
+      "longitude": "31.45667000",
+      "locales": [
+         {
+            "AR": "سمبابولي"
+         }
+      ]
    },
    {
       "name": "Wakiso",
       "countryCode": "UG",
       "stateCode": "C",
       "latitude": "0.40444000",
-      "longitude": "32.45944000"
+      "longitude": "32.45944000",
+      "locales": [
+         {
+            "AR": "واكيسو"
+         }
+      ]
    },
    {
       "name": "Wakiso District",
       "countryCode": "UG",
       "stateCode": "C",
       "latitude": "0.23763000",
-      "longitude": "32.47836000"
+      "longitude": "32.47836000",
+      "locales": [
+         {
+            "AR": "منطقة واكيسو"
+         }
+      ]
    },
    {
       "name": "Wobulenzi",
       "countryCode": "UG",
       "stateCode": "C",
       "latitude": "0.72833000",
-      "longitude": "32.51222000"
+      "longitude": "32.51222000",
+      "locales": [
+         {
+            "AR": "ووبولنزي"
+         }
+      ]
    }
 ]

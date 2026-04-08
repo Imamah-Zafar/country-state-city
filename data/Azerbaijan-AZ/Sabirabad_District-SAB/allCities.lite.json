@@ -2,6 +2,11 @@
    {
       "name": "Sabirabad",
       "countryCode": "AZ",
-      "stateCode": "SAB"
+      "stateCode": "SAB",
+      "locales": [
+         {
+            "AR": "صابر آباد"
+         }
+      ]
    }
 ]

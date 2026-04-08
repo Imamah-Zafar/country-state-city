@@ -2,166 +2,331 @@
    {
       "name": "Amazonas",
       "isoCode": "AMA",
-      "countryCode": "CO"
+      "countryCode": "CO",
+      "locales": [
+         {
+            "AR": "أمازوناس"
+         }
+      ]
    },
    {
       "name": "Antioquia",
       "isoCode": "ANT",
-      "countryCode": "CO"
+      "countryCode": "CO",
+      "locales": [
+         {
+            "AR": "أنتيوكيا"
+         }
+      ]
    },
    {
       "name": "Arauca",
       "isoCode": "ARA",
-      "countryCode": "CO"
+      "countryCode": "CO",
+      "locales": [
+         {
+            "AR": "أراوكا"
+         }
+      ]
    },
    {
       "name": "Atlántico",
       "isoCode": "ATL",
-      "countryCode": "CO"
+      "countryCode": "CO",
+      "locales": [
+         {
+            "AR": "أتلانتيكو"
+         }
+      ]
    },
    {
       "name": "Bolívar",
       "isoCode": "BOL",
-      "countryCode": "CO"
+      "countryCode": "CO",
+      "locales": [
+         {
+            "AR": "بوليفار"
+         }
+      ]
    },
    {
       "name": "Boyacá",
       "isoCode": "BOY",
-      "countryCode": "CO"
+      "countryCode": "CO",
+      "locales": [
+         {
+            "AR": "بوياكا"
+         }
+      ]
    },
    {
       "name": "Caldas",
       "isoCode": "CAL",
-      "countryCode": "CO"
+      "countryCode": "CO",
+      "locales": [
+         {
+            "AR": "كالداس"
+         }
+      ]
    },
    {
       "name": "Caquetá",
       "isoCode": "CAQ",
-      "countryCode": "CO"
+      "countryCode": "CO",
+      "locales": [
+         {
+            "AR": "كاكويتا"
+         }
+      ]
    },
    {
       "name": "Casanare",
       "isoCode": "CAS",
-      "countryCode": "CO"
+      "countryCode": "CO",
+      "locales": [
+         {
+            "AR": "كازاناري"
+         }
+      ]
    },
    {
       "name": "Cauca",
       "isoCode": "CAU",
-      "countryCode": "CO"
+      "countryCode": "CO",
+      "locales": [
+         {
+            "AR": "كاوكا"
+         }
+      ]
    },
    {
       "name": "Cesar",
       "isoCode": "CES",
-      "countryCode": "CO"
+      "countryCode": "CO",
+      "locales": [
+         {
+            "AR": "سيزار"
+         }
+      ]
    },
    {
       "name": "Chocó",
       "isoCode": "CHO",
-      "countryCode": "CO"
+      "countryCode": "CO",
+      "locales": [
+         {
+            "AR": "تشوكو"
+         }
+      ]
    },
    {
       "name": "Córdoba",
       "isoCode": "COR",
-      "countryCode": "CO"
+      "countryCode": "CO",
+      "locales": [
+         {
+            "AR": "قرطبة"
+         }
+      ]
    },
    {
       "name": "Cundinamarca",
       "isoCode": "CUN",
-      "countryCode": "CO"
+      "countryCode": "CO",
+      "locales": [
+         {
+            "AR": "كونديناماركا"
+         }
+      ]
    },
    {
       "name": "Bogotá D.C.",
       "isoCode": "DC",
-      "countryCode": "CO"
+      "countryCode": "CO",
+      "locales": [
+         {
+            "AR": "بوغوتا العاصمة"
+         }
+      ]
    },
    {
       "name": "Guainía",
       "isoCode": "GUA",
-      "countryCode": "CO"
+      "countryCode": "CO",
+      "locales": [
+         {
+            "AR": "غوينيا"
+         }
+      ]
    },
    {
       "name": "Guaviare",
       "isoCode": "GUV",
-      "countryCode": "CO"
+      "countryCode": "CO",
+      "locales": [
+         {
+            "AR": "جوافياري"
+         }
+      ]
    },
    {
       "name": "Huila",
       "isoCode": "HUI",
-      "countryCode": "CO"
+      "countryCode": "CO",
+      "locales": [
+         {
+            "AR": "هويلا"
+         }
+      ]
    },
    {
       "name": "La Guajira",
       "isoCode": "LAG",
-      "countryCode": "CO"
+      "countryCode": "CO",
+      "locales": [
+         {
+            "AR": "لا غواخيرا"
+         }
+      ]
    },
    {
       "name": "Magdalena",
       "isoCode": "MAG",
-      "countryCode": "CO"
+      "countryCode": "CO",
+      "locales": [
+         {
+            "AR": "ماجدالينا"
+         }
+      ]
    },
    {
       "name": "Meta",
       "isoCode": "MET",
-      "countryCode": "CO"
+      "countryCode": "CO",
+      "locales": [
+         {
+            "AR": "ميتا"
+         }
+      ]
    },
    {
       "name": "Nariño",
       "isoCode": "NAR",
-      "countryCode": "CO"
+      "countryCode": "CO",
+      "locales": [
+         {
+            "AR": "نارينيو"
+         }
+      ]
    },
    {
       "name": "Norte de Santander",
       "isoCode": "NSA",
-      "countryCode": "CO"
+      "countryCode": "CO",
+      "locales": [
+         {
+            "AR": "نورتي دي سانتاندير"
+         }
+      ]
    },
    {
       "name": "Putumayo",
       "isoCode": "PUT",
-      "countryCode": "CO"
+      "countryCode": "CO",
+      "locales": [
+         {
+            "AR": "بوتومايو"
+         }
+      ]
    },
    {
       "name": "Quindío",
       "isoCode": "QUI",
-      "countryCode": "CO"
+      "countryCode": "CO",
+      "locales": [
+         {
+            "AR": "كوينديو"
+         }
+      ]
    },
    {
       "name": "Risaralda",
       "isoCode": "RIS",
-      "countryCode": "CO"
+      "countryCode": "CO",
+      "locales": [
+         {
+            "AR": "ريسارالدا"
+         }
+      ]
    },
    {
       "name": "Santander",
       "isoCode": "SAN",
-      "countryCode": "CO"
+      "countryCode": "CO",
+      "locales": [
+         {
+            "AR": "سانتاندر"
+         }
+      ]
    },
    {
       "name": "Archipiélago de San Andrés, Providencia y Santa Catalina",
       "isoCode": "SAP",
-      "countryCode": "CO"
+      "countryCode": "CO",
+      "locales": [
+         {
+            "AR": "أرخبيل سان أندريس، بروفيدنسيا وسانتا كاتالينا"
+         }
+      ]
    },
    {
       "name": "Sucre",
       "isoCode": "SUC",
-      "countryCode": "CO"
+      "countryCode": "CO",
+      "locales": [
+         {
+            "AR": "سوكري"
+         }
+      ]
    },
    {
       "name": "Tolima",
       "isoCode": "TOL",
-      "countryCode": "CO"
+      "countryCode": "CO",
+      "locales": [
+         {
+            "AR": "توليما"
+         }
+      ]
    },
    {
       "name": "Valle del Cauca",
       "isoCode": "VAC",
-      "countryCode": "CO"
+      "countryCode": "CO",
+      "locales": [
+         {
+            "AR": "فالي ديل كاوكا"
+         }
+      ]
    },
    {
       "name": "Vaupés",
       "isoCode": "VAU",
-      "countryCode": "CO"
+      "countryCode": "CO",
+      "locales": [
+         {
+            "AR": "فوبيس"
+         }
+      ]
    },
    {
       "name": "Vichada",
       "isoCode": "VID",
-      "countryCode": "CO"
+      "countryCode": "CO",
+      "locales": [
+         {
+            "AR": "فيشادا"
+         }
+      ]
    }
 ]

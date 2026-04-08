@@ -4,90 +4,155 @@
       "countryCode": "CN",
       "stateCode": "JS",
       "latitude": "31.72322000",
-      "longitude": "119.59794000"
+      "longitude": "119.59794000",
+      "locales": [
+         {
+            "AR": "تشانغتشو"
+         }
+      ]
    },
    {
       "name": "HuaiAn",
       "countryCode": "CN",
       "stateCode": "JS",
       "latitude": "33.29433000",
-      "longitude": "118.87350000"
+      "longitude": "118.87350000",
+      "locales": [
+         {
+            "AR": "هوايان"
+         }
+      ]
    },
    {
       "name": "LianYunGang",
       "countryCode": "CN",
       "stateCode": "JS",
       "latitude": "34.84065000",
-      "longitude": "119.17730000"
+      "longitude": "119.17730000",
+      "locales": [
+         {
+            "AR": "ليانيونجانج"
+         }
+      ]
    },
    {
       "name": "NanJing",
       "countryCode": "CN",
       "stateCode": "JS",
       "latitude": "31.32751000",
-      "longitude": "118.89210000"
+      "longitude": "118.89210000",
+      "locales": [
+         {
+            "AR": "نانجينغ"
+         }
+      ]
    },
    {
       "name": "NanTong",
       "countryCode": "CN",
       "stateCode": "JS",
       "latitude": "32.00986000",
-      "longitude": "120.85737000"
+      "longitude": "120.85737000",
+      "locales": [
+         {
+            "AR": "نانتونغ"
+         }
+      ]
    },
    {
       "name": "SuQian",
       "countryCode": "CN",
       "stateCode": "JS",
       "latitude": "33.96271000",
-      "longitude": "118.24239000"
+      "longitude": "118.24239000",
+      "locales": [
+         {
+            "AR": "سوتشيان"
+         }
+      ]
    },
    {
       "name": "SuZhou",
       "countryCode": "CN",
       "stateCode": "JS",
       "latitude": "31.30227000",
-      "longitude": "120.63132000"
+      "longitude": "120.63132000",
+      "locales": [
+         {
+            "AR": "سوتشو"
+         }
+      ]
    },
    {
       "name": "TaiZhou",
       "countryCode": "CN",
       "stateCode": "JS",
       "latitude": "32.31841000",
-      "longitude": "119.88116000"
+      "longitude": "119.88116000",
+      "locales": [
+         {
+            "AR": "تايتشو"
+         }
+      ]
    },
    {
       "name": "WuXi",
       "countryCode": "CN",
       "stateCode": "JS",
       "latitude": "31.52853000",
-      "longitude": "120.28429000"
+      "longitude": "120.28429000",
+      "locales": [
+         {
+            "AR": "ووشي"
+         }
+      ]
    },
    {
       "name": "XuZhou",
       "countryCode": "CN",
       "stateCode": "JS",
       "latitude": "34.28823000",
-      "longitude": "117.18554000"
+      "longitude": "117.18554000",
+      "locales": [
+         {
+            "AR": "شوتشو"
+         }
+      ]
    },
    {
       "name": "YanCheng",
       "countryCode": "CN",
       "stateCode": "JS",
       "latitude": "33.20107000",
-      "longitude": "120.50102000"
+      "longitude": "120.50102000",
+      "locales": [
+         {
+            "AR": "يانتشنغ"
+         }
+      ]
    },
    {
       "name": "YangZhou",
       "countryCode": "CN",
       "stateCode": "JS",
       "latitude": "32.39463000",
-      "longitude": "119.43157000"
+      "longitude": "119.43157000",
+      "locales": [
+         {
+            "AR": "يانغتشو"
+         }
+      ]
    },
    {
       "name": "ZhenJiang",
       "countryCode": "CN",
       "stateCode": "JS",
       "latitude": "32.13188000",
-      "longitude": "119.43396000"
+      "longitude": "119.43396000",
+      "locales": [
+         {
+            "AR": "تشنجيانغ"
+         }
+      ]
    }
 ]

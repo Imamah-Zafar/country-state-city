@@ -4,20 +4,35 @@
       "countryCode": "SD",
       "stateCode": "GD",
       "latitude": "14.03493000",
-      "longitude": "35.38344000"
+      "longitude": "35.38344000",
+      "locales": [
+         {
+            "AR": "القضارف"
+         }
+      ]
    },
    {
       "name": "Al Ḩawātah",
       "countryCode": "SD",
       "stateCode": "GD",
       "latitude": "13.41667000",
-      "longitude": "34.63333000"
+      "longitude": "34.63333000",
+      "locales": [
+         {
+            "AR": "الحواطة"
+         }
+      ]
    },
    {
       "name": "Doka",
       "countryCode": "SD",
       "stateCode": "GD",
       "latitude": "13.51667000",
-      "longitude": "35.76667000"
+      "longitude": "35.76667000",
+      "locales": [
+         {
+            "AR": "دوكا"
+         }
+      ]
    }
 ]

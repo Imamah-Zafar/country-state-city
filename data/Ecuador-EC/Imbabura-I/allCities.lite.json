@@ -2,26 +2,51 @@
    {
       "name": "Atuntaqui",
       "countryCode": "EC",
-      "stateCode": "I"
+      "stateCode": "I",
+      "locales": [
+         {
+            "AR": "أتونتاكي"
+         }
+      ]
    },
    {
       "name": "Cotacachi",
       "countryCode": "EC",
-      "stateCode": "I"
+      "stateCode": "I",
+      "locales": [
+         {
+            "AR": "كوتاكاتشي"
+         }
+      ]
    },
    {
       "name": "Ibarra",
       "countryCode": "EC",
-      "stateCode": "I"
+      "stateCode": "I",
+      "locales": [
+         {
+            "AR": "إيبارا"
+         }
+      ]
    },
    {
       "name": "Otavalo",
       "countryCode": "EC",
-      "stateCode": "I"
+      "stateCode": "I",
+      "locales": [
+         {
+            "AR": "أوتافالو"
+         }
+      ]
    },
    {
       "name": "Pimampiro",
       "countryCode": "EC",
-      "stateCode": "I"
+      "stateCode": "I",
+      "locales": [
+         {
+            "AR": "بيمامبيرو"
+         }
+      ]
    }
 ]

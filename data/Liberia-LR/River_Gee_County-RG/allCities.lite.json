@@ -2,6 +2,11 @@
    {
       "name": "Fish Town",
       "countryCode": "LR",
-      "stateCode": "RG"
+      "stateCode": "RG",
+      "locales": [
+         {
+            "AR": "مدينة الأسماك"
+         }
+      ]
    }
 ]

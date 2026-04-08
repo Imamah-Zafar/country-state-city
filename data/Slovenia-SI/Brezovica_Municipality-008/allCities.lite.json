@@ -2,26 +2,51 @@
    {
       "name": "Brezovica pri Ljubljani",
       "countryCode": "SI",
-      "stateCode": "008"
+      "stateCode": "008",
+      "locales": [
+         {
+            "AR": "بريزوفيتشا بري ليوبلاني"
+         }
+      ]
    },
    {
       "name": "Notranje Gorice",
       "countryCode": "SI",
-      "stateCode": "008"
+      "stateCode": "008",
+      "locales": [
+         {
+            "AR": "نوترانجي جوريس"
+         }
+      ]
    },
    {
       "name": "Opština Ljubljana-Vič-Rudnik",
       "countryCode": "SI",
-      "stateCode": "008"
+      "stateCode": "008",
+      "locales": [
+         {
+            "AR": "أوبشتينا ليوبليانا-فيتش-رودنيك"
+         }
+      ]
    },
    {
       "name": "Rečica ob Savinji",
       "countryCode": "SI",
-      "stateCode": "008"
+      "stateCode": "008",
+      "locales": [
+         {
+            "AR": "Rečica ob Savinji"
+         }
+      ]
    },
    {
       "name": "Vnanje Gorice",
       "countryCode": "SI",
-      "stateCode": "008"
+      "stateCode": "008",
+      "locales": [
+         {
+            "AR": "فنانجي جوريس"
+         }
+      ]
    }
 ]

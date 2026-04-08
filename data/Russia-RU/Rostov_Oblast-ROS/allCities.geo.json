@@ -4,762 +4,1307 @@
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.25838000",
-      "longitude": "39.86675000"
+      "longitude": "39.86675000",
+      "locales": [
+         {
+            "AR": "أكساي"
+         }
+      ]
    },
    {
       "name": "Almaznyy",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "48.04476000",
-      "longitude": "40.04501000"
+      "longitude": "40.04501000",
+      "locales": [
+         {
+            "AR": "المازني"
+         }
+      ]
    },
    {
       "name": "Anastasiyevka",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.56072000",
-      "longitude": "38.52837000"
+      "longitude": "38.52837000",
+      "locales": [
+         {
+            "AR": "أناستاسيفكا"
+         }
+      ]
    },
    {
       "name": "Ayutinskiy",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.78228000",
-      "longitude": "40.14763000"
+      "longitude": "40.14763000",
+      "locales": [
+         {
+            "AR": "أيوتنسكي"
+         }
+      ]
    },
    {
       "name": "Azov",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.10779000",
-      "longitude": "39.41648000"
+      "longitude": "39.41648000",
+      "locales": [
+         {
+            "AR": "أزوف"
+         }
+      ]
    },
    {
       "name": "Bagayevskaya",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.32411000",
-      "longitude": "40.38791000"
+      "longitude": "40.38791000",
+      "locales": [
+         {
+            "AR": "باجايفسكايا"
+         }
+      ]
    },
    {
       "name": "Bataysk",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.13975000",
-      "longitude": "39.75181000"
+      "longitude": "39.75181000",
+      "locales": [
+         {
+            "AR": "باتايسك"
+         }
+      ]
    },
    {
       "name": "Belaya Kalitva",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "48.18585000",
-      "longitude": "40.77424000"
+      "longitude": "40.77424000",
+      "locales": [
+         {
+            "AR": "بيلايا كاليتفا"
+         }
+      ]
    },
    {
       "name": "Bokovskaya",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "49.22899000",
-      "longitude": "41.83060000"
+      "longitude": "41.83060000",
+      "locales": [
+         {
+            "AR": "بوكوفسكايا"
+         }
+      ]
    },
    {
       "name": "Bystrogorskiy",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "48.20813000",
-      "longitude": "41.14097000"
+      "longitude": "41.14097000",
+      "locales": [
+         {
+            "AR": "بيستروجورسكي"
+         }
+      ]
    },
    {
       "name": "Chaltyr",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.28477000",
-      "longitude": "39.48232000"
+      "longitude": "39.48232000",
+      "locales": [
+         {
+            "AR": "تشالتير"
+         }
+      ]
    },
    {
       "name": "Chertkovo",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "49.38451000",
-      "longitude": "40.14723000"
+      "longitude": "40.14723000",
+      "locales": [
+         {
+            "AR": "تشيرتكوفو"
+         }
+      ]
    },
    {
       "name": "Donetsk",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "48.33962000",
-      "longitude": "39.95948000"
+      "longitude": "39.95948000",
+      "locales": [
+         {
+            "AR": "دونيتسك"
+         }
+      ]
    },
    {
       "name": "Donskoy",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.41404000",
-      "longitude": "40.25742000"
+      "longitude": "40.25742000",
+      "locales": [
+         {
+            "AR": "دونسكوي"
+         }
+      ]
    },
    {
       "name": "Dubovskoye",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.41420000",
-      "longitude": "42.76970000"
+      "longitude": "42.76970000",
+      "locales": [
+         {
+            "AR": "دوبوفسكوي"
+         }
+      ]
    },
    {
       "name": "Gigant",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "46.50665000",
-      "longitude": "41.34185000"
+      "longitude": "41.34185000",
+      "locales": [
+         {
+            "AR": "عملاق"
+         }
+      ]
    },
    {
       "name": "Glubokiy",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "48.52716000",
-      "longitude": "40.33144000"
+      "longitude": "40.33144000",
+      "locales": [
+         {
+            "AR": "جلوبوكي"
+         }
+      ]
    },
    {
       "name": "Gornyatskiy",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "48.29649000",
-      "longitude": "40.92404000"
+      "longitude": "40.92404000",
+      "locales": [
+         {
+            "AR": "جورنياتسكي"
+         }
+      ]
    },
    {
       "name": "Gornyy",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.81592000",
-      "longitude": "40.20363000"
+      "longitude": "40.20363000",
+      "locales": [
+         {
+            "AR": "جورني"
+         }
+      ]
    },
    {
       "name": "Grushevskaya",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.44056000",
-      "longitude": "39.95111000"
+      "longitude": "39.95111000",
+      "locales": [
+         {
+            "AR": "جروشيفسكايا"
+         }
+      ]
    },
    {
       "name": "Gukovo",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "48.06212000",
-      "longitude": "39.93550000"
+      "longitude": "39.93550000",
+      "locales": [
+         {
+            "AR": "جوكوفو"
+         }
+      ]
    },
    {
       "name": "Gundorovskiy",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "46.78047000",
-      "longitude": "41.89680000"
+      "longitude": "41.89680000",
+      "locales": [
+         {
+            "AR": "جوندوروفسكي"
+         }
+      ]
    },
    {
       "name": "Kagal’nitskaya",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "46.88056000",
-      "longitude": "40.14657000"
+      "longitude": "40.14657000",
+      "locales": [
+         {
+            "AR": "كاجالنيتسكايا"
+         }
+      ]
    },
    {
       "name": "Kalinin",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.24678000",
-      "longitude": "39.51088000"
+      "longitude": "39.51088000",
+      "locales": [
+         {
+            "AR": "كالينين"
+         }
+      ]
    },
    {
       "name": "Kamenolomni",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.66853000",
-      "longitude": "40.20510000"
+      "longitude": "40.20510000",
+      "locales": [
+         {
+            "AR": "كامينولومني"
+         }
+      ]
    },
    {
       "name": "Kamensk-Shakhtinskiy",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "48.31779000",
-      "longitude": "40.25948000"
+      "longitude": "40.25948000",
+      "locales": [
+         {
+            "AR": "كامينسك شاختينسكي"
+         }
+      ]
    },
    {
       "name": "Kashary",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "49.04001000",
-      "longitude": "41.00557000"
+      "longitude": "41.00557000",
+      "locales": [
+         {
+            "AR": "كشري"
+         }
+      ]
    },
    {
       "name": "Kazanskaya",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "49.79333000",
-      "longitude": "41.14667000"
+      "longitude": "41.14667000",
+      "locales": [
+         {
+            "AR": "كازانسكايا"
+         }
+      ]
    },
    {
       "name": "Kirovskaya",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "46.97480000",
-      "longitude": "40.04020000"
+      "longitude": "40.04020000",
+      "locales": [
+         {
+            "AR": "كيروفسكايا"
+         }
+      ]
    },
    {
       "name": "Koksovyy",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "48.19742000",
-      "longitude": "40.64325000"
+      "longitude": "40.64325000",
+      "locales": [
+         {
+            "AR": "كوكسوفي"
+         }
+      ]
    },
    {
       "name": "Konstantinovsk",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.58278000",
-      "longitude": "41.09222000"
+      "longitude": "41.09222000",
+      "locales": [
+         {
+            "AR": "كونستانتينوفسك"
+         }
+      ]
    },
    {
       "name": "Krasnaya Polyana",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "46.11293000",
-      "longitude": "41.50157000"
+      "longitude": "41.50157000",
+      "locales": [
+         {
+            "AR": "كراسنايا بوليانا"
+         }
+      ]
    },
    {
       "name": "Krasnoarmeyskiy",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.01140000",
-      "longitude": "42.20720000"
+      "longitude": "42.20720000",
+      "locales": [
+         {
+            "AR": "كراسنوارميسكي"
+         }
+      ]
    },
    {
       "name": "Krasnovka",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "48.81769000",
-      "longitude": "40.09226000"
+      "longitude": "40.09226000",
+      "locales": [
+         {
+            "AR": "كراسنوفكا"
+         }
+      ]
    },
    {
       "name": "Krasnoyarskaya",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.65010000",
-      "longitude": "42.04430000"
+      "longitude": "42.04430000",
+      "locales": [
+         {
+            "AR": "كراسنويارسكايا"
+         }
+      ]
    },
    {
       "name": "Krasnyy Sulin",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.89221000",
-      "longitude": "40.07037000"
+      "longitude": "40.07037000",
+      "locales": [
+         {
+            "AR": "كراسني سولين"
+         }
+      ]
    },
    {
       "name": "Krasyukovskaya",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.55222000",
-      "longitude": "40.10885000"
+      "longitude": "40.10885000",
+      "locales": [
+         {
+            "AR": "كراسيوكوفسكايا"
+         }
+      ]
    },
    {
       "name": "Krivyanskaya",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.39689000",
-      "longitude": "40.16680000"
+      "longitude": "40.16680000",
+      "locales": [
+         {
+            "AR": "كريفيانسكايا"
+         }
+      ]
    },
    {
       "name": "Krym",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.30025000",
-      "longitude": "39.51637000"
+      "longitude": "39.51637000",
+      "locales": [
+         {
+            "AR": "كريم"
+         }
+      ]
    },
    {
       "name": "Kuleshovka",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.07802000",
-      "longitude": "39.55794000"
+      "longitude": "39.55794000",
+      "locales": [
+         {
+            "AR": "كوليشوفكا"
+         }
+      ]
    },
    {
       "name": "Kuybyshevo",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.81228000",
-      "longitude": "38.90731000"
+      "longitude": "38.90731000",
+      "locales": [
+         {
+            "AR": "كويبيشيفو"
+         }
+      ]
    },
    {
       "name": "Letnik",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "46.01100000",
-      "longitude": "41.26570000"
+      "longitude": "41.26570000",
+      "locales": [
+         {
+            "AR": "ليتنيك"
+         }
+      ]
    },
    {
       "name": "Likhovskoy",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "48.15188000",
-      "longitude": "40.17925000"
+      "longitude": "40.17925000",
+      "locales": [
+         {
+            "AR": "ليخوفسكوي"
+         }
+      ]
    },
    {
       "name": "Likhoy",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "48.12662000",
-      "longitude": "40.20556000"
+      "longitude": "40.20556000",
+      "locales": [
+         {
+            "AR": "ليخوي"
+         }
+      ]
    },
    {
       "name": "Martynovskiy Rayon",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.24867000",
-      "longitude": "41.49792000"
+      "longitude": "41.49792000",
+      "locales": [
+         {
+            "AR": "مارتينوفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Masalovka",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "48.40372000",
-      "longitude": "40.26064000"
+      "longitude": "40.26064000",
+      "locales": [
+         {
+            "AR": "ماسالوفكا"
+         }
+      ]
    },
    {
       "name": "Matveyev Kurgan",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.56450000",
-      "longitude": "38.86947000"
+      "longitude": "38.86947000",
+      "locales": [
+         {
+            "AR": "ماتفييف كورغان"
+         }
+      ]
    },
    {
       "name": "Mayskiy",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.69600000",
-      "longitude": "40.10259000"
+      "longitude": "40.10259000",
+      "locales": [
+         {
+            "AR": "مايسكي"
+         }
+      ]
    },
    {
       "name": "Mechetinskaya",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "46.77130000",
-      "longitude": "40.45597000"
+      "longitude": "40.45597000",
+      "locales": [
+         {
+            "AR": "ميتشينسكايا"
+         }
+      ]
    },
    {
       "name": "Melikhovskaya",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.48106000",
-      "longitude": "40.48669000"
+      "longitude": "40.48669000",
+      "locales": [
+         {
+            "AR": "ميليخوفسكايا"
+         }
+      ]
    },
    {
       "name": "Millerovo",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "48.92265000",
-      "longitude": "40.39673000"
+      "longitude": "40.39673000",
+      "locales": [
+         {
+            "AR": "ميليروفو"
+         }
+      ]
    },
    {
       "name": "Milyutinskaya",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "48.62788000",
-      "longitude": "41.66788000"
+      "longitude": "41.66788000",
+      "locales": [
+         {
+            "AR": "ميليوتينسكايا"
+         }
+      ]
    },
    {
       "name": "Milyutinskiy Rayon",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "48.66550000",
-      "longitude": "41.74981000"
+      "longitude": "41.74981000",
+      "locales": [
+         {
+            "AR": "ميليوتنسكي رايون"
+         }
+      ]
    },
    {
       "name": "Morozovsk",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "48.35502000",
-      "longitude": "41.82627000"
+      "longitude": "41.82627000",
+      "locales": [
+         {
+            "AR": "موروزوفسك"
+         }
+      ]
    },
    {
       "name": "Nedvigovka",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.26873000",
-      "longitude": "39.34880000"
+      "longitude": "39.34880000",
+      "locales": [
+         {
+            "AR": "نيدفيجوفكا"
+         }
+      ]
    },
    {
       "name": "Nikolayevskaya",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.61391000",
-      "longitude": "41.50230000"
+      "longitude": "41.50230000",
+      "locales": [
+         {
+            "AR": "نيكولايفسكايا"
+         }
+      ]
    },
    {
       "name": "Novobataysk",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "46.89806000",
-      "longitude": "39.78194000"
+      "longitude": "39.78194000",
+      "locales": [
+         {
+            "AR": "نوفوباتايسك"
+         }
+      ]
    },
    {
       "name": "Novobessergenovka",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.18465000",
-      "longitude": "38.84625000"
+      "longitude": "38.84625000",
+      "locales": [
+         {
+            "AR": "نوفوبيسيرجينوفكا"
+         }
+      ]
    },
    {
       "name": "Novocherkassk",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.42096000",
-      "longitude": "40.09185000"
+      "longitude": "40.09185000",
+      "locales": [
+         {
+            "AR": "نوفوتشركاسك"
+         }
+      ]
    },
    {
       "name": "Novoshakhtinsk",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.76037000",
-      "longitude": "39.93335000"
+      "longitude": "39.93335000",
+      "locales": [
+         {
+            "AR": "نوفوشاختينسك"
+         }
+      ]
    },
    {
       "name": "Novyy Yegorlyk",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "46.39270000",
-      "longitude": "41.87162000"
+      "longitude": "41.87162000",
+      "locales": [
+         {
+            "AR": "نوفي إيجورليك"
+         }
+      ]
    },
    {
       "name": "Oblivskaya",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "48.53616000",
-      "longitude": "42.50138000"
+      "longitude": "42.50138000",
+      "locales": [
+         {
+            "AR": "أوبليفسكايا"
+         }
+      ]
    },
    {
       "name": "Ol’ginskaya",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.18794000",
-      "longitude": "39.94925000"
+      "longitude": "39.94925000",
+      "locales": [
+         {
+            "AR": "أولجينسكايا"
+         }
+      ]
    },
    {
       "name": "Orlovskiy",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "46.87139000",
-      "longitude": "42.05917000"
+      "longitude": "42.05917000",
+      "locales": [
+         {
+            "AR": "أورلوفسكي"
+         }
+      ]
    },
    {
       "name": "Persianovka",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.52972000",
-      "longitude": "39.41833000"
+      "longitude": "39.41833000",
+      "locales": [
+         {
+            "AR": "فارسيوفكا"
+         }
+      ]
    },
    {
       "name": "Peschanokopskoye",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "46.19517000",
-      "longitude": "41.08143000"
+      "longitude": "41.08143000",
+      "locales": [
+         {
+            "AR": "بيشانوكوبسكوي"
+         }
+      ]
    },
    {
       "name": "Peshkovo",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.01867000",
-      "longitude": "39.38845000"
+      "longitude": "39.38845000",
+      "locales": [
+         {
+            "AR": "بيشكوفو"
+         }
+      ]
    },
    {
       "name": "Pokrovskoye",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.41570000",
-      "longitude": "38.89706000"
+      "longitude": "38.89706000",
+      "locales": [
+         {
+            "AR": "بوكروفسكي"
+         }
+      ]
    },
    {
       "name": "Port-Katon",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "46.87900000",
-      "longitude": "38.75600000"
+      "longitude": "38.75600000",
+      "locales": [
+         {
+            "AR": "بورت كاتون"
+         }
+      ]
    },
    {
       "name": "Primorka",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.28395000",
-      "longitude": "39.06408000"
+      "longitude": "39.06408000",
+      "locales": [
+         {
+            "AR": "بريموركا"
+         }
+      ]
    },
    {
       "name": "Proletarsk",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "46.70289000",
-      "longitude": "41.72717000"
+      "longitude": "41.72717000",
+      "locales": [
+         {
+            "AR": "بروليتارسك"
+         }
+      ]
    },
    {
       "name": "Rassvet",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "46.83333000",
-      "longitude": "40.75000000"
+      "longitude": "40.75000000",
+      "locales": [
+         {
+            "AR": "راسفيت"
+         }
+      ]
    },
    {
       "name": "Remontnoye",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "46.56140000",
-      "longitude": "43.65010000"
+      "longitude": "43.65010000",
+      "locales": [
+         {
+            "AR": "ريمونتنوي"
+         }
+      ]
    },
    {
       "name": "Rodionovo-Nesvetaiskoye",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.60000000",
-      "longitude": "39.70000000"
+      "longitude": "39.70000000",
+      "locales": [
+         {
+            "AR": "روديونوفو-نسفيتايسكوي"
+         }
+      ]
    },
    {
       "name": "Rodionovo-Nesvetayskaya",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.61033000",
-      "longitude": "39.71212000"
+      "longitude": "39.71212000",
+      "locales": [
+         {
+            "AR": "روديونوفو-نيسفيتايسكايا"
+         }
+      ]
    },
    {
       "name": "Romanovskaya",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.54260000",
-      "longitude": "42.02850000"
+      "longitude": "42.02850000",
+      "locales": [
+         {
+            "AR": "رومانوفسكايا"
+         }
+      ]
    },
    {
       "name": "Rostov-na-Donu",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.23135000",
-      "longitude": "39.72328000"
+      "longitude": "39.72328000",
+      "locales": [
+         {
+            "AR": "روستوف نا دونو"
+         }
+      ]
    },
    {
       "name": "Sal’sk",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "46.47470000",
-      "longitude": "41.54114000"
+      "longitude": "41.54114000",
+      "locales": [
+         {
+            "AR": "سالسك"
+         }
+      ]
    },
    {
       "name": "Samarskoye",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "46.93700000",
-      "longitude": "39.68810000"
+      "longitude": "39.68810000",
+      "locales": [
+         {
+            "AR": "سامارسكوي"
+         }
+      ]
    },
    {
       "name": "Sambek",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.74306000",
-      "longitude": "39.83083000"
+      "longitude": "39.83083000",
+      "locales": [
+         {
+            "AR": "سامبيك"
+         }
+      ]
    },
    {
       "name": "Sandata",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "46.27081000",
-      "longitude": "41.75834000"
+      "longitude": "41.75834000",
+      "locales": [
+         {
+            "AR": "سانداتا"
+         }
+      ]
    },
    {
       "name": "Semikarakorsk",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.51675000",
-      "longitude": "40.80577000"
+      "longitude": "40.80577000",
+      "locales": [
+         {
+            "AR": "سيميكاركورسك"
+         }
+      ]
    },
    {
       "name": "Shakhty",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.70911000",
-      "longitude": "40.21443000"
+      "longitude": "40.21443000",
+      "locales": [
+         {
+            "AR": "شاختي"
+         }
+      ]
    },
    {
       "name": "Sholokhovskiy",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "48.28071000",
-      "longitude": "41.04592000"
+      "longitude": "41.04592000",
+      "locales": [
+         {
+            "AR": "شولوكوفسكي"
+         }
+      ]
    },
    {
       "name": "Sinegorskiy",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "48.01389000",
-      "longitude": "40.84468000"
+      "longitude": "40.84468000",
+      "locales": [
+         {
+            "AR": "سينيجورسكي"
+         }
+      ]
    },
    {
       "name": "Sinyavskoye",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.27703000",
-      "longitude": "39.27888000"
+      "longitude": "39.27888000",
+      "locales": [
+         {
+            "AR": "سينيافسكوي"
+         }
+      ]
    },
    {
       "name": "Sokolovo-Kundryuchenskiy",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.83536000",
-      "longitude": "39.94711000"
+      "longitude": "39.94711000",
+      "locales": [
+         {
+            "AR": "سوكولوفو كوندريوتشنسكي"
+         }
+      ]
    },
    {
       "name": "Sovetskaya",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "49.00912000",
-      "longitude": "42.12178000"
+      "longitude": "42.12178000",
+      "locales": [
+         {
+            "AR": "سوفيتسكايا"
+         }
+      ]
    },
    {
       "name": "Staraya Stanitsa",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "48.34579000",
-      "longitude": "40.29376000"
+      "longitude": "40.29376000",
+      "locales": [
+         {
+            "AR": "ستارايا ستانيتسا"
+         }
+      ]
    },
    {
       "name": "Starocherkasskaya",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.24077000",
-      "longitude": "40.04186000"
+      "longitude": "40.04186000",
+      "locales": [
+         {
+            "AR": "ستاروتشيركاسكايا"
+         }
+      ]
    },
    {
       "name": "Taganrog",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.23617000",
-      "longitude": "38.89688000"
+      "longitude": "38.89688000",
+      "locales": [
+         {
+            "AR": "تاغانروغ"
+         }
+      ]
    },
    {
       "name": "Talovyy",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.80765000",
-      "longitude": "40.10943000"
+      "longitude": "40.10943000",
+      "locales": [
+         {
+            "AR": "تالوفي"
+         }
+      ]
    },
    {
       "name": "Tanais",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.26837000",
-      "longitude": "39.33425000"
+      "longitude": "39.33425000",
+      "locales": [
+         {
+            "AR": "تانيس"
+         }
+      ]
    },
    {
       "name": "Tarasovskiy",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "48.72727000",
-      "longitude": "40.36267000"
+      "longitude": "40.36267000",
+      "locales": [
+         {
+            "AR": "تاراسوفسكي"
+         }
+      ]
    },
    {
       "name": "Tatsinskiy",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "48.19677000",
-      "longitude": "41.27558000"
+      "longitude": "41.27558000",
+      "locales": [
+         {
+            "AR": "تاتسينسكي"
+         }
+      ]
    },
    {
       "name": "Tselina",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "46.53381000",
-      "longitude": "41.03284000"
+      "longitude": "41.03284000",
+      "locales": [
+         {
+            "AR": "تسيلينا"
+         }
+      ]
    },
    {
       "name": "Tsimlyansk",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.64611000",
-      "longitude": "42.10194000"
+      "longitude": "42.10194000",
+      "locales": [
+         {
+            "AR": "تسيمليانسك"
+         }
+      ]
    },
    {
       "name": "Uglegorskiy",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "48.24274000",
-      "longitude": "41.25310000"
+      "longitude": "41.25310000",
+      "locales": [
+         {
+            "AR": "أوجليجورسكي"
+         }
+      ]
    },
    {
       "name": "Uglerodovskiy",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "48.14558000",
-      "longitude": "40.06352000"
+      "longitude": "40.06352000",
+      "locales": [
+         {
+            "AR": "أوغليرودوفسكي"
+         }
+      ]
    },
    {
       "name": "Ust’-Donetskiy",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.64189000",
-      "longitude": "40.87182000"
+      "longitude": "40.87182000",
+      "locales": [
+         {
+            "AR": "أوست دونيتسكي"
+         }
+      ]
    },
    {
       "name": "Veshenskaya",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "49.63033000",
-      "longitude": "41.73340000"
+      "longitude": "41.73340000",
+      "locales": [
+         {
+            "AR": "فيشنسكايا"
+         }
+      ]
    },
    {
       "name": "Vesëlyy",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.09338000",
-      "longitude": "40.74220000"
+      "longitude": "40.74220000",
+      "locales": [
+         {
+            "AR": "فيسليلي"
+         }
+      ]
    },
    {
       "name": "Volgodonsk",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.51361000",
-      "longitude": "42.15139000"
+      "longitude": "42.15139000",
+      "locales": [
+         {
+            "AR": "فولجودونسك"
+         }
+      ]
    },
    {
       "name": "Yegorlykskaya",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "46.56564000",
-      "longitude": "40.65621000"
+      "longitude": "40.65621000",
+      "locales": [
+         {
+            "AR": "إيجورليكسكايا"
+         }
+      ]
    },
    {
       "name": "Zavetnoye",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.11944000",
-      "longitude": "43.89028000"
+      "longitude": "43.89028000",
+      "locales": [
+         {
+            "AR": "زافيتني"
+         }
+      ]
    },
    {
       "name": "Zernograd",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "46.84518000",
-      "longitude": "40.30834000"
+      "longitude": "40.30834000",
+      "locales": [
+         {
+            "AR": "زيرنوغراد"
+         }
+      ]
    },
    {
       "name": "Zhirnov",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "48.17089000",
-      "longitude": "41.12608000"
+      "longitude": "41.12608000",
+      "locales": [
+         {
+            "AR": "جيرنوف"
+         }
+      ]
    },
    {
       "name": "Zimovniki",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "47.14740000",
-      "longitude": "42.47210000"
+      "longitude": "42.47210000",
+      "locales": [
+         {
+            "AR": "زيموفنيكي"
+         }
+      ]
    },
    {
       "name": "Zverevo",
       "countryCode": "RU",
       "stateCode": "ROS",
       "latitude": "48.02108000",
-      "longitude": "40.12282000"
+      "longitude": "40.12282000",
+      "locales": [
+         {
+            "AR": "زفيريفو"
+         }
+      ]
    }
 ]

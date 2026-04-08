@@ -4,125 +4,215 @@
       "countryCode": "IR",
       "stateCode": "15",
       "latitude": "33.86419000",
-      "longitude": "48.26258000"
+      "longitude": "48.26258000",
+      "locales": [
+         {
+            "AR": "العشتار"
+         }
+      ]
    },
    {
       "name": "Alīgūdarz",
       "countryCode": "IR",
       "stateCode": "15",
       "latitude": "33.40400000",
-      "longitude": "49.69179000"
+      "longitude": "49.69179000",
+      "locales": [
+         {
+            "AR": "عليغودارز"
+         }
+      ]
    },
    {
       "name": "Aznā",
       "countryCode": "IR",
       "stateCode": "15",
       "latitude": "33.45643000",
-      "longitude": "49.45646000"
+      "longitude": "49.45646000",
+      "locales": [
+         {
+            "AR": "أزنا"
+         }
+      ]
    },
    {
       "name": "Borūjerd",
       "countryCode": "IR",
       "stateCode": "15",
       "latitude": "33.89730000",
-      "longitude": "48.75160000"
+      "longitude": "48.75160000",
+      "locales": [
+         {
+            "AR": "بروجرد"
+         }
+      ]
    },
    {
       "name": "Delfan",
       "countryCode": "IR",
       "stateCode": "15",
       "latitude": "34.05000000",
-      "longitude": "47.78333000"
+      "longitude": "47.78333000",
+      "locales": [
+         {
+            "AR": "دلفان"
+         }
+      ]
    },
    {
       "name": "Khorramabad",
       "countryCode": "IR",
       "stateCode": "15",
       "latitude": "33.48778000",
-      "longitude": "48.35583000"
+      "longitude": "48.35583000",
+      "locales": [
+         {
+            "AR": "خرم آباد"
+         }
+      ]
    },
    {
       "name": "Kūhdasht",
       "countryCode": "IR",
       "stateCode": "15",
       "latitude": "33.53335000",
-      "longitude": "47.60999000"
+      "longitude": "47.60999000",
+      "locales": [
+         {
+            "AR": "كوهدشت"
+         }
+      ]
    },
    {
       "name": "Nūrābād",
       "countryCode": "IR",
       "stateCode": "15",
       "latitude": "34.07340000",
-      "longitude": "47.97250000"
+      "longitude": "47.97250000",
+      "locales": [
+         {
+            "AR": "نوراباد"
+         }
+      ]
    },
    {
       "name": "Pol-e Dokhtar",
       "countryCode": "IR",
       "stateCode": "15",
       "latitude": "33.16667000",
-      "longitude": "48.00000000"
+      "longitude": "48.00000000",
+      "locales": [
+         {
+            "AR": "بولي دختار"
+         }
+      ]
    },
    {
       "name": "Rumeshkhan County",
       "countryCode": "IR",
       "stateCode": "15",
       "latitude": "33.27960000",
-      "longitude": "47.48995000"
+      "longitude": "47.48995000",
+      "locales": [
+         {
+            "AR": "مقاطعة روميشخان"
+         }
+      ]
    },
    {
       "name": "Selseleh",
       "countryCode": "IR",
       "stateCode": "15",
       "latitude": "33.83333000",
-      "longitude": "48.16667000"
+      "longitude": "48.16667000",
+      "locales": [
+         {
+            "AR": "سلسلة"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Alīgūdarz",
       "countryCode": "IR",
       "stateCode": "15",
       "latitude": "33.08333000",
-      "longitude": "49.48333000"
+      "longitude": "49.48333000",
+      "locales": [
+         {
+            "AR": "شهرستان عليغودارز"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Aznā",
       "countryCode": "IR",
       "stateCode": "15",
       "latitude": "33.46667000",
-      "longitude": "49.41667000"
+      "longitude": "49.41667000",
+      "locales": [
+         {
+            "AR": "شهرستان اذنا"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Borūjerd",
       "countryCode": "IR",
       "stateCode": "15",
       "latitude": "33.88333000",
-      "longitude": "48.71667000"
+      "longitude": "48.71667000",
+      "locales": [
+         {
+            "AR": "شهرستان بروجرد"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Dūreh",
       "countryCode": "IR",
       "stateCode": "15",
       "latitude": "33.61667000",
-      "longitude": "47.91667000"
+      "longitude": "47.91667000",
+      "locales": [
+         {
+            "AR": "شهرستان دوريه"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Khorramābād",
       "countryCode": "IR",
       "stateCode": "15",
       "latitude": "33.38333000",
-      "longitude": "48.58333000"
+      "longitude": "48.58333000",
+      "locales": [
+         {
+            "AR": "شهرستان خرم آباد"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Kūhdasht",
       "countryCode": "IR",
       "stateCode": "15",
       "latitude": "33.51667000",
-      "longitude": "47.40000000"
+      "longitude": "47.40000000",
+      "locales": [
+         {
+            "AR": "شهرستان كوهدشت"
+         }
+      ]
    },
    {
       "name": "Vasīān",
       "countryCode": "IR",
       "stateCode": "15",
       "latitude": "33.49083000",
-      "longitude": "48.04917000"
+      "longitude": "48.04917000",
+      "locales": [
+         {
+            "AR": "فاسيان"
+         }
+      ]
    }
 ]

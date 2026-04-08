@@ -2,31 +2,61 @@
    {
       "name": "Ain Ebel",
       "countryCode": "LB",
-      "stateCode": "NA"
+      "stateCode": "NA",
+      "locales": [
+         {
+            "AR": "عين إبل"
+         }
+      ]
    },
    {
       "name": "Caza de Bent Jbaïl",
       "countryCode": "LB",
-      "stateCode": "NA"
+      "stateCode": "NA",
+      "locales": [
+         {
+            "AR": "قضاء بنت جبيل"
+         }
+      ]
    },
    {
       "name": "Caza de Nabatîyé",
       "countryCode": "LB",
-      "stateCode": "NA"
+      "stateCode": "NA",
+      "locales": [
+         {
+            "AR": "قضاء النبطية"
+         }
+      ]
    },
    {
       "name": "Habboûch",
       "countryCode": "LB",
-      "stateCode": "NA"
+      "stateCode": "NA",
+      "locales": [
+         {
+            "AR": "حبوش"
+         }
+      ]
    },
    {
       "name": "Marjayoûn",
       "countryCode": "LB",
-      "stateCode": "NA"
+      "stateCode": "NA",
+      "locales": [
+         {
+            "AR": "مرجعيون"
+         }
+      ]
    },
    {
       "name": "Nabatîyé et Tahta",
       "countryCode": "LB",
-      "stateCode": "NA"
+      "stateCode": "NA",
+      "locales": [
+         {
+            "AR": "النبطية وطهطا"
+         }
+      ]
    }
 ]

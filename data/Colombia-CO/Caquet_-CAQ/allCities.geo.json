@@ -4,111 +4,191 @@
       "countryCode": "CO",
       "stateCode": "CAQ",
       "latitude": "1.26325000",
-      "longitude": "-75.95366000"
+      "longitude": "-75.95366000",
+      "locales": [
+         {
+            "AR": "ألبانيا"
+         }
+      ]
    },
    {
       "name": "Belén de Los Andaquies",
       "countryCode": "CO",
       "stateCode": "CAQ",
       "latitude": "1.41667000",
-      "longitude": "-75.91667000"
+      "longitude": "-75.91667000",
+      "locales": [
+         {
+            "AR": "بيلين دي لوس أنداكيس"
+         }
+      ]
    },
    {
       "name": "Cartagena del Chairá",
       "countryCode": "CO",
       "stateCode": "CAQ",
       "latitude": "1.33488000",
-      "longitude": "-74.84289000"
+      "longitude": "-74.84289000",
+      "locales": [
+         {
+            "AR": "قرطاجنة ديل تشيرا"
+         }
+      ]
    },
    {
       "name": "Curillo",
       "countryCode": "CO",
       "stateCode": "CAQ",
       "latitude": "1.03327000",
-      "longitude": "-75.91907000"
+      "longitude": "-75.91907000",
+      "locales": [
+         {
+            "AR": "كوريلو"
+         }
+      ]
    },
    {
       "name": "El Doncello",
       "countryCode": "CO",
       "stateCode": "CAQ",
       "latitude": "1.67817000",
-      "longitude": "-75.28466000"
+      "longitude": "-75.28466000",
+      "locales": [
+         {
+            "AR": "إل دونسيلو"
+         }
+      ]
    },
    {
       "name": "El Paujil",
       "countryCode": "CO",
       "stateCode": "CAQ",
       "latitude": "1.57085000",
-      "longitude": "-75.31403000"
+      "longitude": "-75.31403000",
+      "locales": [
+         {
+            "AR": "البوجيل"
+         }
+      ]
    },
    {
       "name": "Florencia",
       "countryCode": "CO",
       "stateCode": "CAQ",
       "latitude": "1.71619000",
-      "longitude": "-75.59624000"
+      "longitude": "-75.59624000",
+      "locales": [
+         {
+            "AR": "فلورنسيا"
+         }
+      ]
    },
    {
       "name": "La Montañita",
       "countryCode": "CO",
       "stateCode": "CAQ",
       "latitude": "1.46389000",
-      "longitude": "-75.30363000"
+      "longitude": "-75.30363000",
+      "locales": [
+         {
+            "AR": "لا مونتانيتا"
+         }
+      ]
    },
    {
       "name": "Milán",
       "countryCode": "CO",
       "stateCode": "CAQ",
       "latitude": "1.29034000",
-      "longitude": "-75.50757000"
+      "longitude": "-75.50757000",
+      "locales": [
+         {
+            "AR": "ميلان"
+         }
+      ]
    },
    {
       "name": "Morelia",
       "countryCode": "CO",
       "stateCode": "CAQ",
       "latitude": "1.48747000",
-      "longitude": "-75.72581000"
+      "longitude": "-75.72581000",
+      "locales": [
+         {
+            "AR": "موريليا"
+         }
+      ]
    },
    {
       "name": "Puerto Rico",
       "countryCode": "CO",
       "stateCode": "CAQ",
       "latitude": "1.90999000",
-      "longitude": "-75.15931000"
+      "longitude": "-75.15931000",
+      "locales": [
+         {
+            "AR": "بورتوريكو"
+         }
+      ]
    },
    {
       "name": "San José del Fragua",
       "countryCode": "CO",
       "stateCode": "CAQ",
       "latitude": "1.30780000",
-      "longitude": "-76.16554000"
+      "longitude": "-76.16554000",
+      "locales": [
+         {
+            "AR": "سان خوسيه ديل فراغوا"
+         }
+      ]
    },
    {
       "name": "San Vicente del Caguán",
       "countryCode": "CO",
       "stateCode": "CAQ",
       "latitude": "2.11527888",
-      "longitude": "-74.77777777"
+      "longitude": "-74.77777777",
+      "locales": [
+         {
+            "AR": "سان فيسنتي ديل كاجوان"
+         }
+      ]
    },
    {
       "name": "Solano",
       "countryCode": "CO",
       "stateCode": "CAQ",
       "latitude": "0.22842000",
-      "longitude": "-73.27597000"
+      "longitude": "-73.27597000",
+      "locales": [
+         {
+            "AR": "سولانو"
+         }
+      ]
    },
    {
       "name": "Solita",
       "countryCode": "CO",
       "stateCode": "CAQ",
       "latitude": "0.87583333",
-      "longitude": "-75.61972222"
+      "longitude": "-75.61972222",
+      "locales": [
+         {
+            "AR": "سوليتا"
+         }
+      ]
    },
    {
       "name": "Valparaíso",
       "countryCode": "CO",
       "stateCode": "CAQ",
       "latitude": "1.19403000",
-      "longitude": "-75.70746000"
+      "longitude": "-75.70746000",
+      "locales": [
+         {
+            "AR": "فالبارايسو"
+         }
+      ]
    }
 ]

@@ -2,16 +2,31 @@
    {
       "name": "Batroûn",
       "countryCode": "LB",
-      "stateCode": "AS"
+      "stateCode": "AS",
+      "locales": [
+         {
+            "AR": "البترون"
+         }
+      ]
    },
    {
       "name": "Bcharré",
       "countryCode": "LB",
-      "stateCode": "AS"
+      "stateCode": "AS",
+      "locales": [
+         {
+            "AR": "بشري"
+         }
+      ]
    },
    {
       "name": "Tripoli",
       "countryCode": "LB",
-      "stateCode": "AS"
+      "stateCode": "AS",
+      "locales": [
+         {
+            "AR": "طرابلس"
+         }
+      ]
    }
 ]

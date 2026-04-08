@@ -2,11 +2,21 @@
    {
       "name": "Hacıqabul",
       "countryCode": "AZ",
-      "stateCode": "HAC"
+      "stateCode": "HAC",
+      "locales": [
+         {
+            "AR": "هاجيكابول"
+         }
+      ]
    },
    {
       "name": "Mughan",
       "countryCode": "AZ",
-      "stateCode": "HAC"
+      "stateCode": "HAC",
+      "locales": [
+         {
+            "AR": "موغان"
+         }
+      ]
    }
 ]

@@ -2,16 +2,31 @@
    {
       "name": "Dalandzadgad",
       "countryCode": "MN",
-      "stateCode": "053"
+      "stateCode": "053",
+      "locales": [
+         {
+            "AR": "دالاندزادجاد"
+         }
+      ]
    },
    {
       "name": "Hanhongor",
       "countryCode": "MN",
-      "stateCode": "053"
+      "stateCode": "053",
+      "locales": [
+         {
+            "AR": "هانهونجور"
+         }
+      ]
    },
    {
       "name": "Nomgon Sum",
       "countryCode": "MN",
-      "stateCode": "053"
+      "stateCode": "053",
+      "locales": [
+         {
+            "AR": "مجموع الاسمي"
+         }
+      ]
    }
 ]

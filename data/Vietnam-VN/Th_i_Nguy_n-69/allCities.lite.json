@@ -2,6 +2,11 @@
    {
       "name": "Thái Nguyên",
       "countryCode": "VN",
-      "stateCode": "69"
+      "stateCode": "69",
+      "locales": [
+         {
+            "AR": "ثاي نجوين"
+         }
+      ]
    }
 ]

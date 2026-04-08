@@ -4,48 +4,83 @@
       "countryCode": "VN",
       "stateCode": "66",
       "latitude": "20.82170000",
-      "longitude": "105.97455000"
+      "longitude": "105.97455000",
+      "locales": [
+         {
+            "AR": "هوين خواي تشاو"
+         }
+      ]
    },
    {
       "name": "Huyện Kim Động",
       "countryCode": "VN",
       "stateCode": "66",
       "latitude": "20.74645000",
-      "longitude": "106.03632000"
+      "longitude": "106.03632000",
+      "locales": [
+         {
+            "AR": "هوين كيم دونغ"
+         }
+      ]
    },
    {
       "name": "Huyện Mỹ Hào",
       "countryCode": "VN",
       "stateCode": "66",
       "latitude": "20.93210000",
-      "longitude": "106.10630000"
+      "longitude": "106.10630000",
+      "locales": [
+         {
+            "AR": "هوين مو هاو"
+         }
+      ]
    },
    {
       "name": "Huyện Phù Cừ",
       "countryCode": "VN",
       "stateCode": "66",
       "latitude": "20.70997000",
-      "longitude": "106.19744000"
+      "longitude": "106.19744000",
+      "locales": [
+         {
+            "AR": "هوين فو كو"
+         }
+      ]
    },
    {
       "name": "Huyện Tiên Lữ",
       "countryCode": "VN",
       "stateCode": "66",
       "latitude": "20.68490000",
-      "longitude": "106.12513000"
+      "longitude": "106.12513000",
+      "locales": [
+         {
+            "AR": "هوين تيان لو"
+         }
+      ]
    },
    {
       "name": "Huyện Ân Thi",
       "countryCode": "VN",
       "stateCode": "66",
       "latitude": "20.81086000",
-      "longitude": "106.09995000"
+      "longitude": "106.09995000",
+      "locales": [
+         {
+            "AR": "هوين آن ثي"
+         }
+      ]
    },
    {
       "name": "Hưng Yên",
       "countryCode": "VN",
       "stateCode": "66",
       "latitude": "20.64637000",
-      "longitude": "106.05112000"
+      "longitude": "106.05112000",
+      "locales": [
+         {
+            "AR": "هونغ ين"
+         }
+      ]
    }
 ]

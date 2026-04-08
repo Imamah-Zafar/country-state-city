@@ -2,11 +2,21 @@
    {
       "name": "Karosta",
       "countryCode": "LV",
-      "stateCode": "LPX"
+      "stateCode": "LPX",
+      "locales": [
+         {
+            "AR": "كاروستا"
+         }
+      ]
    },
    {
       "name": "Liepāja",
       "countryCode": "LV",
-      "stateCode": "LPX"
+      "stateCode": "LPX",
+      "locales": [
+         {
+            "AR": "ليباجا"
+         }
+      ]
    }
 ]

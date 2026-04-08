@@ -4,13 +4,23 @@
       "countryCode": "ER",
       "stateCode": "DK",
       "latitude": "13.00917000",
-      "longitude": "42.73944000"
+      "longitude": "42.73944000",
+      "locales": [
+         {
+            "AR": "عصب"
+         }
+      ]
    },
    {
       "name": "Edd",
       "countryCode": "ER",
       "stateCode": "DK",
       "latitude": "13.93088000",
-      "longitude": "41.69380000"
+      "longitude": "41.69380000",
+      "locales": [
+         {
+            "AR": "إد"
+         }
+      ]
    }
 ]

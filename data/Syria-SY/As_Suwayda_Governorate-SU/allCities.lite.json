@@ -2,36 +2,71 @@
    {
       "name": "As-Suwayda",
       "countryCode": "SY",
-      "stateCode": "SU"
+      "stateCode": "SU",
+      "locales": [
+         {
+            "AR": "السويداء"
+         }
+      ]
    },
    {
       "name": "As-Suwayda District",
       "countryCode": "SY",
-      "stateCode": "SU"
+      "stateCode": "SU",
+      "locales": [
+         {
+            "AR": "منطقة السويداء"
+         }
+      ]
    },
    {
       "name": "Salkhad District",
       "countryCode": "SY",
-      "stateCode": "SU"
+      "stateCode": "SU",
+      "locales": [
+         {
+            "AR": "منطقة صلخد"
+         }
+      ]
    },
    {
       "name": "Shahba District",
       "countryCode": "SY",
-      "stateCode": "SU"
+      "stateCode": "SU",
+      "locales": [
+         {
+            "AR": "منطقة الشهباء"
+         }
+      ]
    },
    {
       "name": "Shahbā",
       "countryCode": "SY",
-      "stateCode": "SU"
+      "stateCode": "SU",
+      "locales": [
+         {
+            "AR": "شهبا"
+         }
+      ]
    },
    {
       "name": "Şalkhad",
       "countryCode": "SY",
-      "stateCode": "SU"
+      "stateCode": "SU",
+      "locales": [
+         {
+            "AR": "شلخد"
+         }
+      ]
    },
    {
       "name": "Şalākhid",
       "countryCode": "SY",
-      "stateCode": "SU"
+      "stateCode": "SU",
+      "locales": [
+         {
+            "AR": "صلاحاخيد"
+         }
+      ]
    }
 ]

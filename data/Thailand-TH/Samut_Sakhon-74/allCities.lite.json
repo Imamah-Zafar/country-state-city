@@ -2,31 +2,61 @@
    {
       "name": "Amphoe Ban Phaeo",
       "countryCode": "TH",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "أمفوي بان فايو"
+         }
+      ]
    },
    {
       "name": "Amphoe Krathum Baen",
       "countryCode": "TH",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "أمفو كراتوم باين"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Samut Sakhon",
       "countryCode": "TH",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "أمفوي موينج ساموت ساخون"
+         }
+      ]
    },
    {
       "name": "Ban Phaeo",
       "countryCode": "TH",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "بان فايو"
+         }
+      ]
    },
    {
       "name": "Krathum Baen",
       "countryCode": "TH",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "كراثوم باين"
+         }
+      ]
    },
    {
       "name": "Samut Sakhon",
       "countryCode": "TH",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "ساموت ساخون"
+         }
+      ]
    }
 ]

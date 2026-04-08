@@ -4,48 +4,83 @@
       "countryCode": "NA",
       "stateCode": "KU",
       "latitude": "-17.00388000",
-      "longitude": "13.24825000"
+      "longitude": "13.24825000",
+      "locales": [
+         {
+            "AR": "دائرة إيبوبا"
+         }
+      ]
    },
    {
       "name": "Khorixas",
       "countryCode": "NA",
       "stateCode": "KU",
       "latitude": "-20.36667000",
-      "longitude": "14.96667000"
+      "longitude": "14.96667000",
+      "locales": [
+         {
+            "AR": "خوريكساس"
+         }
+      ]
    },
    {
       "name": "Khorixas Constituency",
       "countryCode": "NA",
       "stateCode": "KU",
       "latitude": "-20.36792000",
-      "longitude": "14.95996000"
+      "longitude": "14.95996000",
+      "locales": [
+         {
+            "AR": "دائرة خوريكساس"
+         }
+      ]
    },
    {
       "name": "Opuwo",
       "countryCode": "NA",
       "stateCode": "KU",
       "latitude": "-18.06068000",
-      "longitude": "13.83998000"
+      "longitude": "13.83998000",
+      "locales": [
+         {
+            "AR": "أوبوو"
+         }
+      ]
    },
    {
       "name": "Opuwo Constituency",
       "countryCode": "NA",
       "stateCode": "KU",
       "latitude": "-18.54247000",
-      "longitude": "13.51617000"
+      "longitude": "13.51617000",
+      "locales": [
+         {
+            "AR": "دائرة أوبوو"
+         }
+      ]
    },
    {
       "name": "Outjo",
       "countryCode": "NA",
       "stateCode": "KU",
       "latitude": "-20.11667000",
-      "longitude": "16.15000000"
+      "longitude": "16.15000000",
+      "locales": [
+         {
+            "AR": "أوتجو"
+         }
+      ]
    },
    {
       "name": "Sesfontein Constituency",
       "countryCode": "NA",
       "stateCode": "KU",
       "latitude": "-19.56106000",
-      "longitude": "13.76530000"
+      "longitude": "13.76530000",
+      "locales": [
+         {
+            "AR": "دائرة سيسفونتين"
+         }
+      ]
    }
 ]

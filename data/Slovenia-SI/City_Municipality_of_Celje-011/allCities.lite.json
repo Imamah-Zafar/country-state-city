@@ -2,16 +2,31 @@
    {
       "name": "Celje",
       "countryCode": "SI",
-      "stateCode": "011"
+      "stateCode": "011",
+      "locales": [
+         {
+            "AR": "سيلجي"
+         }
+      ]
    },
    {
       "name": "Ljubečna",
       "countryCode": "SI",
-      "stateCode": "011"
+      "stateCode": "011",
+      "locales": [
+         {
+            "AR": "ليوبيكنا"
+         }
+      ]
    },
    {
       "name": "Trnovlje pri Celju",
       "countryCode": "SI",
-      "stateCode": "011"
+      "stateCode": "011",
+      "locales": [
+         {
+            "AR": "Trnovlje pri Celju"
+         }
+      ]
    }
 ]

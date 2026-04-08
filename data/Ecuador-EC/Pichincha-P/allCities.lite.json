@@ -2,26 +2,51 @@
    {
       "name": "Cayambe",
       "countryCode": "EC",
-      "stateCode": "P"
+      "stateCode": "P",
+      "locales": [
+         {
+            "AR": "كايامبي"
+         }
+      ]
    },
    {
       "name": "Machachi",
       "countryCode": "EC",
-      "stateCode": "P"
+      "stateCode": "P",
+      "locales": [
+         {
+            "AR": "ماتاشي"
+         }
+      ]
    },
    {
       "name": "Quito",
       "countryCode": "EC",
-      "stateCode": "P"
+      "stateCode": "P",
+      "locales": [
+         {
+            "AR": "كيتو"
+         }
+      ]
    },
    {
       "name": "Sangolquí",
       "countryCode": "EC",
-      "stateCode": "P"
+      "stateCode": "P",
+      "locales": [
+         {
+            "AR": "سانجولكي"
+         }
+      ]
    },
    {
       "name": "Tutamandahostel",
       "countryCode": "EC",
-      "stateCode": "P"
+      "stateCode": "P",
+      "locales": [
+         {
+            "AR": "توتاماندا هوستل"
+         }
+      ]
    }
 ]

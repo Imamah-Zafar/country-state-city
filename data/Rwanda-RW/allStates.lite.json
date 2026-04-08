@@ -2,26 +2,51 @@
    {
       "name": "Kigali district",
       "isoCode": "01",
-      "countryCode": "RW"
+      "countryCode": "RW",
+      "locales": [
+         {
+            "AR": "منطقة كيجالي"
+         }
+      ]
    },
    {
       "name": "Eastern Province",
       "isoCode": "02",
-      "countryCode": "RW"
+      "countryCode": "RW",
+      "locales": [
+         {
+            "AR": "المنطقة الشرقية"
+         }
+      ]
    },
    {
       "name": "Northern Province",
       "isoCode": "03",
-      "countryCode": "RW"
+      "countryCode": "RW",
+      "locales": [
+         {
+            "AR": "المحافظة الشمالية"
+         }
+      ]
    },
    {
       "name": "Western Province",
       "isoCode": "04",
-      "countryCode": "RW"
+      "countryCode": "RW",
+      "locales": [
+         {
+            "AR": "المنطقة الغربية"
+         }
+      ]
    },
    {
       "name": "Southern Province",
       "isoCode": "05",
-      "countryCode": "RW"
+      "countryCode": "RW",
+      "locales": [
+         {
+            "AR": "المحافظة الجنوبية"
+         }
+      ]
    }
 ]

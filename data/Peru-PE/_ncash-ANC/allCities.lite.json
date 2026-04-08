@@ -2,146 +2,291 @@
    {
       "name": "Asuncion",
       "countryCode": "PE",
-      "stateCode": "ANC"
+      "stateCode": "ANC",
+      "locales": [
+         {
+            "AR": "أسونسيون"
+         }
+      ]
    },
    {
       "name": "Carhuaz",
       "countryCode": "PE",
-      "stateCode": "ANC"
+      "stateCode": "ANC",
+      "locales": [
+         {
+            "AR": "كارهواز"
+         }
+      ]
    },
    {
       "name": "Carlos Fermin Fitzcarrald",
       "countryCode": "PE",
-      "stateCode": "ANC"
+      "stateCode": "ANC",
+      "locales": [
+         {
+            "AR": "كارلوس فيرمين فيتزكارالد"
+         }
+      ]
    },
    {
       "name": "Carás",
       "countryCode": "PE",
-      "stateCode": "ANC"
+      "stateCode": "ANC",
+      "locales": [
+         {
+            "AR": "كاراس"
+         }
+      ]
    },
    {
       "name": "Chimbote",
       "countryCode": "PE",
-      "stateCode": "ANC"
+      "stateCode": "ANC",
+      "locales": [
+         {
+            "AR": "شيمبوتي"
+         }
+      ]
    },
    {
       "name": "Coishco",
       "countryCode": "PE",
-      "stateCode": "ANC"
+      "stateCode": "ANC",
+      "locales": [
+         {
+            "AR": "كوشكو"
+         }
+      ]
    },
    {
       "name": "Huaraz",
       "countryCode": "PE",
-      "stateCode": "ANC"
+      "stateCode": "ANC",
+      "locales": [
+         {
+            "AR": "هواراز"
+         }
+      ]
    },
    {
       "name": "Huarmey",
       "countryCode": "PE",
-      "stateCode": "ANC"
+      "stateCode": "ANC",
+      "locales": [
+         {
+            "AR": "هوارمي"
+         }
+      ]
    },
    {
       "name": "Pomabamba",
       "countryCode": "PE",
-      "stateCode": "ANC"
+      "stateCode": "ANC",
+      "locales": [
+         {
+            "AR": "بومبامبا"
+         }
+      ]
    },
    {
       "name": "Provincia de Aija",
       "countryCode": "PE",
-      "stateCode": "ANC"
+      "stateCode": "ANC",
+      "locales": [
+         {
+            "AR": "مقاطعة إيجا"
+         }
+      ]
    },
    {
       "name": "Provincia de Antonio Raymondi",
       "countryCode": "PE",
-      "stateCode": "ANC"
+      "stateCode": "ANC",
+      "locales": [
+         {
+            "AR": "مقاطعة أنطونيو ريموندي"
+         }
+      ]
    },
    {
       "name": "Provincia de Bolognesi",
       "countryCode": "PE",
-      "stateCode": "ANC"
+      "stateCode": "ANC",
+      "locales": [
+         {
+            "AR": "مقاطعة بولونيزي"
+         }
+      ]
    },
    {
       "name": "Provincia de Carhuaz",
       "countryCode": "PE",
-      "stateCode": "ANC"
+      "stateCode": "ANC",
+      "locales": [
+         {
+            "AR": "مقاطعة دي كارهواز"
+         }
+      ]
    },
    {
       "name": "Provincia de Casma",
       "countryCode": "PE",
-      "stateCode": "ANC"
+      "stateCode": "ANC",
+      "locales": [
+         {
+            "AR": "مقاطعة دي كاسما"
+         }
+      ]
    },
    {
       "name": "Provincia de Corongo",
       "countryCode": "PE",
-      "stateCode": "ANC"
+      "stateCode": "ANC",
+      "locales": [
+         {
+            "AR": "مقاطعة كورونجو"
+         }
+      ]
    },
    {
       "name": "Provincia de Huaraz",
       "countryCode": "PE",
-      "stateCode": "ANC"
+      "stateCode": "ANC",
+      "locales": [
+         {
+            "AR": "مقاطعة هواراز"
+         }
+      ]
    },
    {
       "name": "Provincia de Huari",
       "countryCode": "PE",
-      "stateCode": "ANC"
+      "stateCode": "ANC",
+      "locales": [
+         {
+            "AR": "مقاطعة هواري"
+         }
+      ]
    },
    {
       "name": "Provincia de Huarmey",
       "countryCode": "PE",
-      "stateCode": "ANC"
+      "stateCode": "ANC",
+      "locales": [
+         {
+            "AR": "مقاطعة دي هوارمي"
+         }
+      ]
    },
    {
       "name": "Provincia de Huaylas",
       "countryCode": "PE",
-      "stateCode": "ANC"
+      "stateCode": "ANC",
+      "locales": [
+         {
+            "AR": "مقاطعة هوايلاس"
+         }
+      ]
    },
    {
       "name": "Provincia de Mariscal Luzuriaga",
       "countryCode": "PE",
-      "stateCode": "ANC"
+      "stateCode": "ANC",
+      "locales": [
+         {
+            "AR": "مقاطعة ماريسكال لوزورياجا"
+         }
+      ]
    },
    {
       "name": "Provincia de Pallasca",
       "countryCode": "PE",
-      "stateCode": "ANC"
+      "stateCode": "ANC",
+      "locales": [
+         {
+            "AR": "مقاطعة بالاسكا"
+         }
+      ]
    },
    {
       "name": "Provincia de Pomabamba",
       "countryCode": "PE",
-      "stateCode": "ANC"
+      "stateCode": "ANC",
+      "locales": [
+         {
+            "AR": "مقاطعة دي بومامبامبا"
+         }
+      ]
    },
    {
       "name": "Provincia de Recuay",
       "countryCode": "PE",
-      "stateCode": "ANC"
+      "stateCode": "ANC",
+      "locales": [
+         {
+            "AR": "مقاطعة دي ريكواي"
+         }
+      ]
    },
    {
       "name": "Provincia de Santa",
       "countryCode": "PE",
-      "stateCode": "ANC"
+      "stateCode": "ANC",
+      "locales": [
+         {
+            "AR": "مقاطعة سانتا"
+         }
+      ]
    },
    {
       "name": "Provincia de Sihuas",
       "countryCode": "PE",
-      "stateCode": "ANC"
+      "stateCode": "ANC",
+      "locales": [
+         {
+            "AR": "مقاطعة سيهواس"
+         }
+      ]
    },
    {
       "name": "Provincia de Yungay",
       "countryCode": "PE",
-      "stateCode": "ANC"
+      "stateCode": "ANC",
+      "locales": [
+         {
+            "AR": "مقاطعة يونغاي"
+         }
+      ]
    },
    {
       "name": "Puerto Santa",
       "countryCode": "PE",
-      "stateCode": "ANC"
+      "stateCode": "ANC",
+      "locales": [
+         {
+            "AR": "بويرتو سانتا"
+         }
+      ]
    },
    {
       "name": "Yauya",
       "countryCode": "PE",
-      "stateCode": "ANC"
+      "stateCode": "ANC",
+      "locales": [
+         {
+            "AR": "ياويا"
+         }
+      ]
    },
    {
       "name": "Yungay",
       "countryCode": "PE",
-      "stateCode": "ANC"
+      "stateCode": "ANC",
+      "locales": [
+         {
+            "AR": "يونغاي"
+         }
+      ]
    }
 ]

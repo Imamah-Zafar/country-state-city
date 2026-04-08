@@ -2,6 +2,11 @@
    {
       "name": "Baş Göynük",
       "countryCode": "AZ",
-      "stateCode": "SAK"
+      "stateCode": "SAK",
+      "locales": [
+         {
+            "AR": "باش جوينوك"
+         }
+      ]
    }
 ]

@@ -4,62 +4,107 @@
       "countryCode": "TZ",
       "stateCode": "21",
       "latitude": "-10.80000000",
-      "longitude": "35.05000000"
+      "longitude": "35.05000000",
+      "locales": [
+         {
+            "AR": "كيجونسيرا"
+         }
+      ]
    },
    {
       "name": "Liuli",
       "countryCode": "TZ",
       "stateCode": "21",
       "latitude": "-11.08333000",
-      "longitude": "34.63333000"
+      "longitude": "34.63333000",
+      "locales": [
+         {
+            "AR": "ليولي"
+         }
+      ]
    },
    {
       "name": "Mahanje",
       "countryCode": "TZ",
       "stateCode": "21",
       "latitude": "-9.93333000",
-      "longitude": "35.33333000"
+      "longitude": "35.33333000",
+      "locales": [
+         {
+            "AR": "ماهانجي"
+         }
+      ]
    },
    {
       "name": "Maposeni",
       "countryCode": "TZ",
       "stateCode": "21",
       "latitude": "-10.58333000",
-      "longitude": "35.40000000"
+      "longitude": "35.40000000",
+      "locales": [
+         {
+            "AR": "مابوسيني"
+         }
+      ]
    },
    {
       "name": "Matiri",
       "countryCode": "TZ",
       "stateCode": "21",
       "latitude": "-10.75000000",
-      "longitude": "34.90000000"
+      "longitude": "34.90000000",
+      "locales": [
+         {
+            "AR": "ماتيري"
+         }
+      ]
    },
    {
       "name": "Mbamba Bay",
       "countryCode": "TZ",
       "stateCode": "21",
       "latitude": "-11.28333000",
-      "longitude": "34.76667000"
+      "longitude": "34.76667000",
+      "locales": [
+         {
+            "AR": "خليج مبامبا"
+         }
+      ]
    },
    {
       "name": "Mbinga",
       "countryCode": "TZ",
       "stateCode": "21",
       "latitude": "-10.93333000",
-      "longitude": "35.01667000"
+      "longitude": "35.01667000",
+      "locales": [
+         {
+            "AR": "مبنجا"
+         }
+      ]
    },
    {
       "name": "Songea",
       "countryCode": "TZ",
       "stateCode": "21",
       "latitude": "-10.68333000",
-      "longitude": "35.65000000"
+      "longitude": "35.65000000",
+      "locales": [
+         {
+            "AR": "سونجيا"
+         }
+      ]
    },
    {
       "name": "Tingi",
       "countryCode": "TZ",
       "stateCode": "21",
       "latitude": "-11.30000000",
-      "longitude": "35.03333000"
+      "longitude": "35.03333000",
+      "locales": [
+         {
+            "AR": "تينجي"
+         }
+      ]
    }
 ]

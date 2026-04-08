@@ -2,16 +2,31 @@
    {
       "name": "Bohinjska Bistrica",
       "countryCode": "SI",
-      "stateCode": "004"
+      "stateCode": "004",
+      "locales": [
+         {
+            "AR": "بوهينجسكا بيستريكا"
+         }
+      ]
    },
    {
       "name": "Dragomer",
       "countryCode": "SI",
-      "stateCode": "004"
+      "stateCode": "004",
+      "locales": [
+         {
+            "AR": "دراجومر"
+         }
+      ]
    },
    {
       "name": "Log pri Brezovici",
       "countryCode": "SI",
-      "stateCode": "004"
+      "stateCode": "004",
+      "locales": [
+         {
+            "AR": "سجل بريزوفيتشي"
+         }
+      ]
    }
 ]

@@ -4,34 +4,59 @@
       "countryCode": "EG",
       "stateCode": "FYM",
       "latitude": "29.30995000",
-      "longitude": "30.84180000"
+      "longitude": "30.84180000",
+      "locales": [
+         {
+            "AR": "الفيوم"
+         }
+      ]
    },
    {
       "name": "Al Wāsiţah",
       "countryCode": "EG",
       "stateCode": "FYM",
       "latitude": "29.33778000",
-      "longitude": "31.20556000"
+      "longitude": "31.20556000",
+      "locales": [
+         {
+            "AR": "الواسطية"
+         }
+      ]
    },
    {
       "name": "Ibshawāy",
       "countryCode": "EG",
       "stateCode": "FYM",
       "latitude": "29.35896000",
-      "longitude": "30.68061000"
+      "longitude": "30.68061000",
+      "locales": [
+         {
+            "AR": "ابشواي"
+         }
+      ]
    },
    {
       "name": "Iţsā",
       "countryCode": "EG",
       "stateCode": "FYM",
       "latitude": "29.23760000",
-      "longitude": "30.78944000"
+      "longitude": "30.78944000",
+      "locales": [
+         {
+            "AR": "عيسى"
+         }
+      ]
    },
    {
       "name": "Ţāmiyah",
       "countryCode": "EG",
       "stateCode": "FYM",
       "latitude": "29.47639000",
-      "longitude": "30.96119000"
+      "longitude": "30.96119000",
+      "locales": [
+         {
+            "AR": "طامية"
+         }
+      ]
    }
 ]

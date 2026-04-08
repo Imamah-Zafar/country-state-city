@@ -2,11 +2,21 @@
    {
       "name": "Ar Rayyān",
       "countryCode": "QA",
-      "stateCode": "RA"
+      "stateCode": "RA",
+      "locales": [
+         {
+            "AR": "الريان"
+         }
+      ]
    },
    {
       "name": "Umm Bāb",
       "countryCode": "QA",
-      "stateCode": "RA"
+      "stateCode": "RA",
+      "locales": [
+         {
+            "AR": "ام باب"
+         }
+      ]
    }
 ]

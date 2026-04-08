@@ -2,6 +2,11 @@
    {
       "name": "Baiti",
       "countryCode": "NR",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "بيتي"
+         }
+      ]
    }
 ]

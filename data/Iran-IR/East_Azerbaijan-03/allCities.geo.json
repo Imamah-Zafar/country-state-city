@@ -4,160 +4,275 @@
       "countryCode": "IR",
       "stateCode": "03",
       "latitude": "38.47740000",
-      "longitude": "47.06990000"
+      "longitude": "47.06990000",
+      "locales": [
+         {
+            "AR": "أهار"
+         }
+      ]
    },
    {
       "name": "Bonāb",
       "countryCode": "IR",
       "stateCode": "03",
       "latitude": "37.34040000",
-      "longitude": "46.05610000"
+      "longitude": "46.05610000",
+      "locales": [
+         {
+            "AR": "بوناب"
+         }
+      ]
    },
    {
       "name": "Hashtrūd",
       "countryCode": "IR",
       "stateCode": "03",
       "latitude": "37.47790000",
-      "longitude": "47.05080000"
+      "longitude": "47.05080000",
+      "locales": [
+         {
+            "AR": "هشترود"
+         }
+      ]
    },
    {
       "name": "Marand",
       "countryCode": "IR",
       "stateCode": "03",
       "latitude": "38.43290000",
-      "longitude": "45.77490000"
+      "longitude": "45.77490000",
+      "locales": [
+         {
+            "AR": "ماراند"
+         }
+      ]
    },
    {
       "name": "Sarāb",
       "countryCode": "IR",
       "stateCode": "03",
       "latitude": "37.94080000",
-      "longitude": "47.53670000"
+      "longitude": "47.53670000",
+      "locales": [
+         {
+            "AR": "سراب"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Bonāb",
       "countryCode": "IR",
       "stateCode": "03",
       "latitude": "37.33338000",
-      "longitude": "46.00009000"
+      "longitude": "46.00009000",
+      "locales": [
+         {
+            "AR": "شهرستان بوناب"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Bostānābād",
       "countryCode": "IR",
       "stateCode": "03",
       "latitude": "37.83333000",
-      "longitude": "46.83333000"
+      "longitude": "46.83333000",
+      "locales": [
+         {
+            "AR": "شهرستان بستان آباد"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Chārāvīmāq",
       "countryCode": "IR",
       "stateCode": "03",
       "latitude": "37.10012000",
-      "longitude": "47.06680000"
+      "longitude": "47.06680000",
+      "locales": [
+         {
+            "AR": "شهرستان شارافيماق"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Hashtrūd",
       "countryCode": "IR",
       "stateCode": "03",
       "latitude": "37.46670000",
-      "longitude": "46.91680000"
+      "longitude": "46.91680000",
+      "locales": [
+         {
+            "AR": "شهرستان هشترود"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Herīs",
       "countryCode": "IR",
       "stateCode": "03",
       "latitude": "38.23058000",
-      "longitude": "46.84011000"
+      "longitude": "46.84011000",
+      "locales": [
+         {
+            "AR": "شهرستان هيريس"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Jolfā",
       "countryCode": "IR",
       "stateCode": "03",
       "latitude": "38.83343000",
-      "longitude": "45.91680000"
+      "longitude": "45.91680000",
+      "locales": [
+         {
+            "AR": "شهرستان جلفا"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Khodā Āfarīn",
       "countryCode": "IR",
       "stateCode": "03",
       "latitude": "39.06667000",
-      "longitude": "46.95000000"
+      "longitude": "46.95000000",
+      "locales": [
+         {
+            "AR": "شهرستان خودا عفرين"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Malekān",
       "countryCode": "IR",
       "stateCode": "03",
       "latitude": "37.13338000",
-      "longitude": "46.21667000"
+      "longitude": "46.21667000",
+      "locales": [
+         {
+            "AR": "شهرستان ملكان"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Marāgheh",
       "countryCode": "IR",
       "stateCode": "03",
       "latitude": "37.38061000",
-      "longitude": "46.39372000"
+      "longitude": "46.39372000",
+      "locales": [
+         {
+            "AR": "شهرستان مراغة"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Mīāneh",
       "countryCode": "IR",
       "stateCode": "03",
       "latitude": "37.41667000",
-      "longitude": "47.70000000"
+      "longitude": "47.70000000",
+      "locales": [
+         {
+            "AR": "شهرستان ميانه"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Oskū",
       "countryCode": "IR",
       "stateCode": "03",
       "latitude": "37.95005000",
-      "longitude": "45.88340000"
+      "longitude": "45.88340000",
+      "locales": [
+         {
+            "AR": "شهرستان أوسكو"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Sarāb",
       "countryCode": "IR",
       "stateCode": "03",
       "latitude": "37.98340000",
-      "longitude": "47.46679000"
+      "longitude": "47.46679000",
+      "locales": [
+         {
+            "AR": "شهرستان سراب"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Tabrīz",
       "countryCode": "IR",
       "stateCode": "03",
       "latitude": "38.08333000",
-      "longitude": "46.28333000"
+      "longitude": "46.28333000",
+      "locales": [
+         {
+            "AR": "شهرستان تبريز"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Varzaqān",
       "countryCode": "IR",
       "stateCode": "03",
       "latitude": "38.59492000",
-      "longitude": "46.46397000"
+      "longitude": "46.46397000",
+      "locales": [
+         {
+            "AR": "شهرستان فرزكان"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Āz̄arshahr",
       "countryCode": "IR",
       "stateCode": "03",
       "latitude": "37.75001000",
-      "longitude": "45.83334000"
+      "longitude": "45.83334000",
+      "locales": [
+         {
+            "AR": "شهرستان ازهرشهر"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e ‘Ajab Shīr",
       "countryCode": "IR",
       "stateCode": "03",
       "latitude": "37.50002000",
-      "longitude": "45.83342000"
+      "longitude": "45.83342000",
+      "locales": [
+         {
+            "AR": "شهرستان عجب شير"
+         }
+      ]
    },
    {
       "name": "Tabriz",
       "countryCode": "IR",
       "stateCode": "03",
       "latitude": "38.08000000",
-      "longitude": "46.29190000"
+      "longitude": "46.29190000",
+      "locales": [
+         {
+            "AR": "تبريز"
+         }
+      ]
    },
    {
       "name": "‘Ajab Shīr",
       "countryCode": "IR",
       "stateCode": "03",
       "latitude": "37.47760000",
-      "longitude": "45.89430000"
+      "longitude": "45.89430000",
+      "locales": [
+         {
+            "AR": "عجب شير"
+         }
+      ]
    }
 ]

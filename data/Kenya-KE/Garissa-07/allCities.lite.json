@@ -2,6 +2,11 @@
    {
       "name": "Garissa",
       "countryCode": "KE",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "جاريسا"
+         }
+      ]
    }
 ]

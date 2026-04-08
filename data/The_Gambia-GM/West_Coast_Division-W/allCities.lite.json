@@ -2,66 +2,131 @@
    {
       "name": "Abuko",
       "countryCode": "GM",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "أبوكو"
+         }
+      ]
    },
    {
       "name": "Brikama",
       "countryCode": "GM",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "بريكاما"
+         }
+      ]
    },
    {
       "name": "Foni Bondali",
       "countryCode": "GM",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "فوني بوندالي"
+         }
+      ]
    },
    {
       "name": "Foni Brefet",
       "countryCode": "GM",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "فوني بريفيت"
+         }
+      ]
    },
    {
       "name": "Foni Jarrol",
       "countryCode": "GM",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "فوني جارول"
+         }
+      ]
    },
    {
       "name": "Foni Kansala",
       "countryCode": "GM",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "فوني كانسالا"
+         }
+      ]
    },
    {
       "name": "Gunjur",
       "countryCode": "GM",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "جونجور"
+         }
+      ]
    },
    {
       "name": "Kombo Central District",
       "countryCode": "GM",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "منطقة كومبو المركزية"
+         }
+      ]
    },
    {
       "name": "Kombo East District",
       "countryCode": "GM",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "منطقة شرق كومبو"
+         }
+      ]
    },
    {
       "name": "Kombo North District",
       "countryCode": "GM",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "منطقة كومبو الشمالية"
+         }
+      ]
    },
    {
       "name": "Kombo South District",
       "countryCode": "GM",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "منطقة كومبو الجنوبية"
+         }
+      ]
    },
    {
       "name": "Somita",
       "countryCode": "GM",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "سوميتا"
+         }
+      ]
    },
    {
       "name": "Sukuta",
       "countryCode": "GM",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "سوكوتا"
+         }
+      ]
    }
 ]

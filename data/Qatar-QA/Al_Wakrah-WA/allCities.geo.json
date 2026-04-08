@@ -4,20 +4,35 @@
       "countryCode": "QA",
       "stateCode": "WA",
       "latitude": "25.17151000",
-      "longitude": "51.60337000"
+      "longitude": "51.60337000",
+      "locales": [
+         {
+            "AR": "الوكرة"
+         }
+      ]
    },
    {
       "name": "Al Wukayr",
       "countryCode": "QA",
       "stateCode": "WA",
       "latitude": "25.15107000",
-      "longitude": "51.53718000"
+      "longitude": "51.53718000",
+      "locales": [
+         {
+            "AR": "الوكير"
+         }
+      ]
    },
    {
       "name": "Musay‘īd",
       "countryCode": "QA",
       "stateCode": "WA",
       "latitude": "24.99226000",
-      "longitude": "51.55067000"
+      "longitude": "51.55067000",
+      "locales": [
+         {
+            "AR": "مسعيد"
+         }
+      ]
    }
 ]

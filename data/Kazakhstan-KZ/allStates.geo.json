@@ -4,118 +4,203 @@
       "isoCode": "AKM",
       "countryCode": "KZ",
       "latitude": "51.91653200",
-      "longitude": "69.41104940"
+      "longitude": "69.41104940",
+      "locales": [
+         {
+            "AR": "منطقة أكمولا"
+         }
+      ]
    },
    {
       "name": "Aktobe Region",
       "isoCode": "AKT",
       "countryCode": "KZ",
       "latitude": "48.77970780",
-      "longitude": "57.99743780"
+      "longitude": "57.99743780",
+      "locales": [
+         {
+            "AR": "منطقة أكتوبي"
+         }
+      ]
    },
    {
       "name": "Almaty",
       "isoCode": "ALA",
       "countryCode": "KZ",
       "latitude": "43.22201460",
-      "longitude": "76.85124850"
+      "longitude": "76.85124850",
+      "locales": [
+         {
+            "AR": "ألماتي"
+         }
+      ]
    },
    {
       "name": "Almaty Region",
       "isoCode": "ALM",
       "countryCode": "KZ",
       "latitude": "45.01192270",
-      "longitude": "78.42293920"
+      "longitude": "78.42293920",
+      "locales": [
+         {
+            "AR": "منطقة ألماتي"
+         }
+      ]
    },
    {
       "name": "Nur-Sultan",
       "isoCode": "AST",
       "countryCode": "KZ",
       "latitude": "51.16052270",
-      "longitude": "71.47035580"
+      "longitude": "71.47035580",
+      "locales": [
+         {
+            "AR": "نور سلطان"
+         }
+      ]
    },
    {
       "name": "Atyrau Region",
       "isoCode": "ATY",
       "countryCode": "KZ",
       "latitude": "47.10761880",
-      "longitude": "51.91413300"
+      "longitude": "51.91413300",
+      "locales": [
+         {
+            "AR": "منطقة أتيراو"
+         }
+      ]
    },
    {
       "name": "Baikonur",
       "isoCode": "BAY",
       "countryCode": "KZ",
       "latitude": "45.96458510",
-      "longitude": "63.30524280"
+      "longitude": "63.30524280",
+      "locales": [
+         {
+            "AR": "بايكونور"
+         }
+      ]
    },
    {
       "name": "Karaganda Region",
       "isoCode": "KAR",
       "countryCode": "KZ",
       "latitude": "47.90221820",
-      "longitude": "71.77068070"
+      "longitude": "71.77068070",
+      "locales": [
+         {
+            "AR": "منطقة كاراجاندا"
+         }
+      ]
    },
    {
       "name": "Kostanay Region",
       "isoCode": "KUS",
       "countryCode": "KZ",
       "latitude": "51.50770960",
-      "longitude": "64.04790730"
+      "longitude": "64.04790730",
+      "locales": [
+         {
+            "AR": "منطقة كوستاناي"
+         }
+      ]
    },
    {
       "name": "Kyzylorda Region",
       "isoCode": "KZY",
       "countryCode": "KZ",
       "latitude": "44.69226130",
-      "longitude": "62.65718850"
+      "longitude": "62.65718850",
+      "locales": [
+         {
+            "AR": "منطقة كيزيلوردا"
+         }
+      ]
    },
    {
       "name": "Mangystau Region",
       "isoCode": "MAN",
       "countryCode": "KZ",
       "latitude": "44.59080200",
-      "longitude": "53.84995080"
+      "longitude": "53.84995080",
+      "locales": [
+         {
+            "AR": "منطقة مانجيستاو"
+         }
+      ]
    },
    {
       "name": "Pavlodar Region",
       "isoCode": "PAV",
       "countryCode": "KZ",
       "latitude": "52.28784440",
-      "longitude": "76.97334530"
+      "longitude": "76.97334530",
+      "locales": [
+         {
+            "AR": "منطقة بافلودار"
+         }
+      ]
    },
    {
       "name": "North Kazakhstan Region",
       "isoCode": "SEV",
       "countryCode": "KZ",
       "latitude": "54.16220660",
-      "longitude": "69.93870710"
+      "longitude": "69.93870710",
+      "locales": [
+         {
+            "AR": "منطقة شمال كازاخستان"
+         }
+      ]
    },
    {
       "name": "East Kazakhstan Region",
       "isoCode": "VOS",
       "countryCode": "KZ",
       "latitude": "48.70626870",
-      "longitude": "80.79225340"
+      "longitude": "80.79225340",
+      "locales": [
+         {
+            "AR": "منطقة شرق كازاخستان"
+         }
+      ]
    },
    {
       "name": "Turkestan Region",
       "isoCode": "YUZ",
       "countryCode": "KZ",
       "latitude": "43.36669580",
-      "longitude": "68.40944050"
+      "longitude": "68.40944050",
+      "locales": [
+         {
+            "AR": "منطقة تركستان"
+         }
+      ]
    },
    {
       "name": "West Kazakhstan Province",
       "isoCode": "ZAP",
       "countryCode": "KZ",
       "latitude": "49.56797270",
-      "longitude": "50.80666160"
+      "longitude": "50.80666160",
+      "locales": [
+         {
+            "AR": "مقاطعة غرب كازاخستان"
+         }
+      ]
    },
    {
       "name": "Jambyl Region",
       "isoCode": "ZHA",
       "countryCode": "KZ",
       "latitude": "44.22203080",
-      "longitude": "72.36579670"
+      "longitude": "72.36579670",
+      "locales": [
+         {
+            "AR": "منطقة جمبيل"
+         }
+      ]
    }
 ]

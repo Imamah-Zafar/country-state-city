@@ -2,46 +2,91 @@
    {
       "name": "Ciudad Sandino",
       "countryCode": "NI",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "سيوداد ساندينو"
+         }
+      ]
    },
    {
       "name": "El Crucero",
       "countryCode": "NI",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "إل كروسيرو"
+         }
+      ]
    },
    {
       "name": "Managua",
       "countryCode": "NI",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "ماناغوا"
+         }
+      ]
    },
    {
       "name": "Masachapa",
       "countryCode": "NI",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "ماساشابا"
+         }
+      ]
    },
    {
       "name": "San Rafael del Sur",
       "countryCode": "NI",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "سان رافائيل ديل سور"
+         }
+      ]
    },
    {
       "name": "Ticuantepe",
       "countryCode": "NI",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "تيكوانتيبي"
+         }
+      ]
    },
    {
       "name": "Tipitapa",
       "countryCode": "NI",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "تيبيتابا"
+         }
+      ]
    },
    {
       "name": "Valle San Francisco",
       "countryCode": "NI",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "فالي سان فرانسيسكو"
+         }
+      ]
    },
    {
       "name": "Villa El Carmen",
       "countryCode": "NI",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "فيلا الكارمن"
+         }
+      ]
    }
 ]

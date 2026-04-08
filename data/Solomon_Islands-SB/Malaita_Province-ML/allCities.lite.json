@@ -2,6 +2,11 @@
    {
       "name": "Auki",
       "countryCode": "SB",
-      "stateCode": "ML"
+      "stateCode": "ML",
+      "locales": [
+         {
+            "AR": "أوكي"
+         }
+      ]
    }
 ]

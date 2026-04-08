@@ -2,6 +2,11 @@
    {
       "name": "Voinjama",
       "countryCode": "LR",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "فوانجاما"
+         }
+      ]
    }
 ]

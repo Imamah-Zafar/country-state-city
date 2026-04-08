@@ -4,356 +4,611 @@
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "15.33528000",
-      "longitude": "-88.55306000"
+      "longitude": "-88.55306000",
+      "locales": [
+         {
+            "AR": "أغوالوت"
+         }
+      ]
    },
    {
       "name": "Arada",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "14.85000000",
-      "longitude": "-88.30000000"
+      "longitude": "-88.30000000",
+      "locales": [
+         {
+            "AR": "أرادا"
+         }
+      ]
    },
    {
       "name": "Atima",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "14.93333000",
-      "longitude": "-88.48333000"
+      "longitude": "-88.48333000",
+      "locales": [
+         {
+            "AR": "اتيمة"
+         }
+      ]
    },
    {
       "name": "Azacualpa",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "14.71667000",
-      "longitude": "-88.10000000"
+      "longitude": "-88.10000000",
+      "locales": [
+         {
+            "AR": "أزاكوالبا"
+         }
+      ]
    },
    {
       "name": "Berlín",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "14.83333000",
-      "longitude": "-88.50000000"
+      "longitude": "-88.50000000",
+      "locales": [
+         {
+            "AR": "برلين"
+         }
+      ]
    },
    {
       "name": "Callejones",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "15.16667000",
-      "longitude": "-88.65000000"
+      "longitude": "-88.65000000",
+      "locales": [
+         {
+            "AR": "كاليخونيس"
+         }
+      ]
    },
    {
       "name": "Camalote",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "15.33333000",
-      "longitude": "-88.33333000"
+      "longitude": "-88.33333000",
+      "locales": [
+         {
+            "AR": "كمالوت"
+         }
+      ]
    },
    {
       "name": "Casa Quemada",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "15.26667000",
-      "longitude": "-88.55000000"
+      "longitude": "-88.55000000",
+      "locales": [
+         {
+            "AR": "كازا كيمادا"
+         }
+      ]
    },
    {
       "name": "Ceguaca",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "14.80000000",
-      "longitude": "-88.20000000"
+      "longitude": "-88.20000000",
+      "locales": [
+         {
+            "AR": "سيجواكا"
+         }
+      ]
    },
    {
       "name": "Chinda",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "15.11667000",
-      "longitude": "-88.20000000"
+      "longitude": "-88.20000000",
+      "locales": [
+         {
+            "AR": "شيندا"
+         }
+      ]
    },
    {
       "name": "Concepción del Norte",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "15.20227000",
-      "longitude": "-88.13728000"
+      "longitude": "-88.13728000",
+      "locales": [
+         {
+            "AR": "كونسيبسيون ديل نورتي"
+         }
+      ]
    },
    {
       "name": "Concepción del Sur",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "14.81263000",
-      "longitude": "-88.15316000"
+      "longitude": "-88.15316000",
+      "locales": [
+         {
+            "AR": "كونسيبسيون ديل سور"
+         }
+      ]
    },
    {
       "name": "Correderos",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "15.41667000",
-      "longitude": "-88.45000000"
+      "longitude": "-88.45000000",
+      "locales": [
+         {
+            "AR": "كوريديروس"
+         }
+      ]
    },
    {
       "name": "El Ciruelo",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "15.30000000",
-      "longitude": "-88.50000000"
+      "longitude": "-88.50000000",
+      "locales": [
+         {
+            "AR": "السيرويلو"
+         }
+      ]
    },
    {
       "name": "El Corozal",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "15.06667000",
-      "longitude": "-88.61667000"
+      "longitude": "-88.61667000",
+      "locales": [
+         {
+            "AR": "الكوروزال"
+         }
+      ]
    },
    {
       "name": "El Mochito",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "14.86667000",
-      "longitude": "-88.08333000"
+      "longitude": "-88.08333000",
+      "locales": [
+         {
+            "AR": "الموتشيتو"
+         }
+      ]
    },
    {
       "name": "El Níspero",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "14.75957000",
-      "longitude": "-88.34438000"
+      "longitude": "-88.34438000",
+      "locales": [
+         {
+            "AR": "النيسبيرو"
+         }
+      ]
    },
    {
       "name": "Guacamaya",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "15.01667000",
-      "longitude": "-88.15000000"
+      "longitude": "-88.15000000",
+      "locales": [
+         {
+            "AR": "جواكامايا"
+         }
+      ]
    },
    {
       "name": "Gualala",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "14.98000000",
-      "longitude": "-88.17000000"
+      "longitude": "-88.17000000",
+      "locales": [
+         {
+            "AR": "جوالالا"
+         }
+      ]
    },
    {
       "name": "Gualjoco",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "14.95000000",
-      "longitude": "-88.23333000"
+      "longitude": "-88.23333000",
+      "locales": [
+         {
+            "AR": "جوالجوكو"
+         }
+      ]
    },
    {
       "name": "Ilama",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "15.06667000",
-      "longitude": "-88.21667000"
+      "longitude": "-88.21667000",
+      "locales": [
+         {
+            "AR": "إيلاما"
+         }
+      ]
    },
    {
       "name": "Joconal",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "15.35444000",
-      "longitude": "-88.63556000"
+      "longitude": "-88.63556000",
+      "locales": [
+         {
+            "AR": "جوكونال"
+         }
+      ]
    },
    {
       "name": "La Flecha",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "15.28333000",
-      "longitude": "-88.48333000"
+      "longitude": "-88.48333000",
+      "locales": [
+         {
+            "AR": "لا فليشا"
+         }
+      ]
    },
    {
       "name": "Laguna Verde",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "15.20000000",
-      "longitude": "-88.16667000"
+      "longitude": "-88.16667000",
+      "locales": [
+         {
+            "AR": "لاجونا فيردي"
+         }
+      ]
    },
    {
       "name": "Las Vegas",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "14.86636000",
-      "longitude": "-88.07233000"
+      "longitude": "-88.07233000",
+      "locales": [
+         {
+            "AR": "لاس فيجاس"
+         }
+      ]
    },
    {
       "name": "Las Vegas, Santa Barbara",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "14.87649000",
-      "longitude": "-88.07473000"
+      "longitude": "-88.07473000",
+      "locales": [
+         {
+            "AR": "لاس فيغاس، سانتا باربرا"
+         }
+      ]
    },
    {
       "name": "Loma Alta",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "15.39667000",
-      "longitude": "-88.55972000"
+      "longitude": "-88.55972000",
+      "locales": [
+         {
+            "AR": "لوما ألتا"
+         }
+      ]
    },
    {
       "name": "Macuelizo",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "15.26000000",
-      "longitude": "-88.66000000"
+      "longitude": "-88.66000000",
+      "locales": [
+         {
+            "AR": "ماكويليزو"
+         }
+      ]
    },
    {
       "name": "Naco",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "15.38333000",
-      "longitude": "-88.18333000"
+      "longitude": "-88.18333000",
+      "locales": [
+         {
+            "AR": "ناكو"
+         }
+      ]
    },
    {
       "name": "Naranjito",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "14.95000000",
-      "longitude": "-88.68333000"
+      "longitude": "-88.68333000",
+      "locales": [
+         {
+            "AR": "نارانجيتو"
+         }
+      ]
    },
    {
       "name": "Nueva Frontera",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "15.21000000",
-      "longitude": "-88.56000000"
+      "longitude": "-88.56000000",
+      "locales": [
+         {
+            "AR": "نويفا فرونتيرا"
+         }
+      ]
    },
    {
       "name": "Nueva Jalapa",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "14.91667000",
-      "longitude": "-88.33333000"
+      "longitude": "-88.33333000",
+      "locales": [
+         {
+            "AR": "نويفا جالابا"
+         }
+      ]
    },
    {
       "name": "Nuevo Celilac",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "14.97554000",
-      "longitude": "-88.36726000"
+      "longitude": "-88.36726000",
+      "locales": [
+         {
+            "AR": "نويفو سيليلاك"
+         }
+      ]
    },
    {
       "name": "Petoa",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "15.26667000",
-      "longitude": "-88.28333000"
+      "longitude": "-88.28333000",
+      "locales": [
+         {
+            "AR": "بيتوا"
+         }
+      ]
    },
    {
       "name": "Pinalejo",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "15.38333000",
-      "longitude": "-88.40000000"
+      "longitude": "-88.40000000",
+      "locales": [
+         {
+            "AR": "بيناليجو"
+         }
+      ]
    },
    {
       "name": "Protección",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "15.03333000",
-      "longitude": "-88.65000000"
+      "longitude": "-88.65000000",
+      "locales": [
+         {
+            "AR": "الحماية"
+         }
+      ]
    },
    {
       "name": "Quimistán",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "15.35000000",
-      "longitude": "-88.40000000"
+      "longitude": "-88.40000000",
+      "locales": [
+         {
+            "AR": "كيميستان"
+         }
+      ]
    },
    {
       "name": "San Francisco de Ojuera",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "14.67000000",
-      "longitude": "-88.21000000"
+      "longitude": "-88.21000000",
+      "locales": [
+         {
+            "AR": "سان فرانسيسكو دي أوجويرا"
+         }
+      ]
    },
    {
       "name": "San José de Colinas",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "15.03333000",
-      "longitude": "-88.30000000"
+      "longitude": "-88.30000000",
+      "locales": [
+         {
+            "AR": "سان خوسيه دي كوليناس"
+         }
+      ]
    },
    {
       "name": "San José de Tarros",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "15.30000000",
-      "longitude": "-88.70000000"
+      "longitude": "-88.70000000",
+      "locales": [
+         {
+            "AR": "سان خوسيه دي تاروس"
+         }
+      ]
    },
    {
       "name": "San Luis",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "15.08333000",
-      "longitude": "-88.38333000"
+      "longitude": "-88.38333000",
+      "locales": [
+         {
+            "AR": "سان لويس"
+         }
+      ]
    },
    {
       "name": "San Luis de Planes",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "14.98333000",
-      "longitude": "-88.13333000"
+      "longitude": "-88.13333000",
+      "locales": [
+         {
+            "AR": "سان لويس دي بلانيس"
+         }
+      ]
    },
    {
       "name": "San Marcos",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "15.30000000",
-      "longitude": "-88.41667000"
+      "longitude": "-88.41667000",
+      "locales": [
+         {
+            "AR": "سان ماركوس"
+         }
+      ]
    },
    {
       "name": "San Nicolás",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "14.91913000",
-      "longitude": "-88.37910000"
+      "longitude": "-88.37910000",
+      "locales": [
+         {
+            "AR": "سان نيكولاس"
+         }
+      ]
    },
    {
       "name": "San Pedro Zacapa",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "14.75000000",
-      "longitude": "-88.11667000"
+      "longitude": "-88.11667000",
+      "locales": [
+         {
+            "AR": "سان بيدرو زاكابا"
+         }
+      ]
    },
    {
       "name": "San Vicente Centenario",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "14.88333000",
-      "longitude": "-88.28333000"
+      "longitude": "-88.28333000",
+      "locales": [
+         {
+            "AR": "سان فيسينتي سينتيناريو"
+         }
+      ]
    },
    {
       "name": "Santa Bárbara",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "14.91944000",
-      "longitude": "-88.23611000"
+      "longitude": "-88.23611000",
+      "locales": [
+         {
+            "AR": "سانتا باربرا"
+         }
+      ]
    },
    {
       "name": "Santa Rita",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "14.76015000",
-      "longitude": "-88.26782000"
+      "longitude": "-88.26782000",
+      "locales": [
+         {
+            "AR": "سانتا ريتا"
+         }
+      ]
    },
    {
       "name": "Sula",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "15.25000000",
-      "longitude": "-88.56667000"
+      "longitude": "-88.56667000",
+      "locales": [
+         {
+            "AR": "سولا"
+         }
+      ]
    },
    {
       "name": "Tras Cerros",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "15.30000000",
-      "longitude": "-88.66667000"
+      "longitude": "-88.66667000",
+      "locales": [
+         {
+            "AR": "تراس سيروس"
+         }
+      ]
    },
    {
       "name": "Trinidad",
       "countryCode": "HN",
       "stateCode": "SB",
       "latitude": "15.13333000",
-      "longitude": "-88.23333000"
+      "longitude": "-88.23333000",
+      "locales": [
+         {
+            "AR": "ترينيداد"
+         }
+      ]
    }
 ]

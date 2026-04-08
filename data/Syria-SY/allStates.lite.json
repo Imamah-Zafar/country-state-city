@@ -2,71 +2,141 @@
    {
       "name": "Damascus Governorate",
       "isoCode": "DI",
-      "countryCode": "SY"
+      "countryCode": "SY",
+      "locales": [
+         {
+            "AR": "محافظة دمشق"
+         }
+      ]
    },
    {
       "name": "Daraa Governorate",
       "isoCode": "DR",
-      "countryCode": "SY"
+      "countryCode": "SY",
+      "locales": [
+         {
+            "AR": "محافظة درعا"
+         }
+      ]
    },
    {
       "name": "Deir ez-Zor Governorate",
       "isoCode": "DY",
-      "countryCode": "SY"
+      "countryCode": "SY",
+      "locales": [
+         {
+            "AR": "محافظة دير الزور"
+         }
+      ]
    },
    {
       "name": "Al-Hasakah Governorate",
       "isoCode": "HA",
-      "countryCode": "SY"
+      "countryCode": "SY",
+      "locales": [
+         {
+            "AR": "محافظة الحسكة"
+         }
+      ]
    },
    {
       "name": "Homs Governorate",
       "isoCode": "HI",
-      "countryCode": "SY"
+      "countryCode": "SY",
+      "locales": [
+         {
+            "AR": "محافظة حمص"
+         }
+      ]
    },
    {
       "name": "Aleppo Governorate",
       "isoCode": "HL",
-      "countryCode": "SY"
+      "countryCode": "SY",
+      "locales": [
+         {
+            "AR": "محافظة حلب"
+         }
+      ]
    },
    {
       "name": "Hama Governorate",
       "isoCode": "HM",
-      "countryCode": "SY"
+      "countryCode": "SY",
+      "locales": [
+         {
+            "AR": "محافظة حماة"
+         }
+      ]
    },
    {
       "name": "Idlib Governorate",
       "isoCode": "ID",
-      "countryCode": "SY"
+      "countryCode": "SY",
+      "locales": [
+         {
+            "AR": "محافظة ادلب"
+         }
+      ]
    },
    {
       "name": "Latakia Governorate",
       "isoCode": "LA",
-      "countryCode": "SY"
+      "countryCode": "SY",
+      "locales": [
+         {
+            "AR": "محافظة اللاذقية"
+         }
+      ]
    },
    {
       "name": "Quneitra Governorate",
       "isoCode": "QU",
-      "countryCode": "SY"
+      "countryCode": "SY",
+      "locales": [
+         {
+            "AR": "محافظة القنيطرة"
+         }
+      ]
    },
    {
       "name": "Al-Raqqah Governorate",
       "isoCode": "RA",
-      "countryCode": "SY"
+      "countryCode": "SY",
+      "locales": [
+         {
+            "AR": "محافظة الرقة"
+         }
+      ]
    },
    {
       "name": "Rif Dimashq Governorate",
       "isoCode": "RD",
-      "countryCode": "SY"
+      "countryCode": "SY",
+      "locales": [
+         {
+            "AR": "محافظة ريف دمشق"
+         }
+      ]
    },
    {
       "name": "As-Suwayda Governorate",
       "isoCode": "SU",
-      "countryCode": "SY"
+      "countryCode": "SY",
+      "locales": [
+         {
+            "AR": "محافظة السويداء"
+         }
+      ]
    },
    {
       "name": "Tartus Governorate",
       "isoCode": "TA",
-      "countryCode": "SY"
+      "countryCode": "SY",
+      "locales": [
+         {
+            "AR": "محافظة طرطوس"
+         }
+      ]
    }
 ]

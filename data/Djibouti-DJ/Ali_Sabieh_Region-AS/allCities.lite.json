@@ -2,16 +2,31 @@
    {
       "name": "'Ali Sabieh",
       "countryCode": "DJ",
-      "stateCode": "AS"
+      "stateCode": "AS",
+      "locales": [
+         {
+            "AR": "علي صبيح"
+         }
+      ]
    },
    {
       "name": "Goubétto",
       "countryCode": "DJ",
-      "stateCode": "AS"
+      "stateCode": "AS",
+      "locales": [
+         {
+            "AR": "جوبيتو"
+         }
+      ]
    },
    {
       "name": "Holhol",
       "countryCode": "DJ",
-      "stateCode": "AS"
+      "stateCode": "AS",
+      "locales": [
+         {
+            "AR": "هولهول"
+         }
+      ]
    }
 ]

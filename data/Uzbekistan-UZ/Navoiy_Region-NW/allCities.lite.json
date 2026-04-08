@@ -2,21 +2,41 @@
    {
       "name": "Navoiy",
       "countryCode": "UZ",
-      "stateCode": "NW"
+      "stateCode": "NW",
+      "locales": [
+         {
+            "AR": "نافوي"
+         }
+      ]
    },
    {
       "name": "Nurota",
       "countryCode": "UZ",
-      "stateCode": "NW"
+      "stateCode": "NW",
+      "locales": [
+         {
+            "AR": "نوروتا"
+         }
+      ]
    },
    {
       "name": "Qiziltepa",
       "countryCode": "UZ",
-      "stateCode": "NW"
+      "stateCode": "NW",
+      "locales": [
+         {
+            "AR": "كيزيلتيبا"
+         }
+      ]
    },
    {
       "name": "Yangirabot",
       "countryCode": "UZ",
-      "stateCode": "NW"
+      "stateCode": "NW",
+      "locales": [
+         {
+            "AR": "يانجيرابوت"
+         }
+      ]
    }
 ]

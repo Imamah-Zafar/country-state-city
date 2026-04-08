@@ -4,48 +4,83 @@
       "countryCode": "ZM",
       "stateCode": "01",
       "latitude": "-14.99307000",
-      "longitude": "22.67926000"
+      "longitude": "22.67926000",
+      "locales": [
+         {
+            "AR": "كالابو"
+         }
+      ]
    },
    {
       "name": "Kaoma",
       "countryCode": "ZM",
       "stateCode": "01",
       "latitude": "-14.78333000",
-      "longitude": "24.80000000"
+      "longitude": "24.80000000",
+      "locales": [
+         {
+            "AR": "كاوما"
+         }
+      ]
    },
    {
       "name": "Limulunga",
       "countryCode": "ZM",
       "stateCode": "01",
       "latitude": "-15.09691000",
-      "longitude": "23.13757000"
+      "longitude": "23.13757000",
+      "locales": [
+         {
+            "AR": "ليمولونجا"
+         }
+      ]
    },
    {
       "name": "Lukulu",
       "countryCode": "ZM",
       "stateCode": "01",
       "latitude": "-14.37067000",
-      "longitude": "23.24196000"
+      "longitude": "23.24196000",
+      "locales": [
+         {
+            "AR": "لوكولو"
+         }
+      ]
    },
    {
       "name": "Mongu",
       "countryCode": "ZM",
       "stateCode": "01",
       "latitude": "-15.24835000",
-      "longitude": "23.12741000"
+      "longitude": "23.12741000",
+      "locales": [
+         {
+            "AR": "مونغو"
+         }
+      ]
    },
    {
       "name": "Senanga",
       "countryCode": "ZM",
       "stateCode": "01",
       "latitude": "-16.11667000",
-      "longitude": "23.26667000"
+      "longitude": "23.26667000",
+      "locales": [
+         {
+            "AR": "سينانجا"
+         }
+      ]
    },
    {
       "name": "Sesheke",
       "countryCode": "ZM",
       "stateCode": "01",
       "latitude": "-17.47593000",
-      "longitude": "24.29684000"
+      "longitude": "24.29684000",
+      "locales": [
+         {
+            "AR": "سيشيكي"
+         }
+      ]
    }
 ]

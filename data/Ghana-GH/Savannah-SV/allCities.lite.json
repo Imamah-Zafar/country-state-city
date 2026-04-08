@@ -2,36 +2,71 @@
    {
       "name": "Bole",
       "countryCode": "GH",
-      "stateCode": "SV"
+      "stateCode": "SV",
+      "locales": [
+         {
+            "AR": "بولي"
+         }
+      ]
    },
    {
       "name": "Central Gonja",
       "countryCode": "GH",
-      "stateCode": "SV"
+      "stateCode": "SV",
+      "locales": [
+         {
+            "AR": "وسط جونجا"
+         }
+      ]
    },
    {
       "name": "East Gonja",
       "countryCode": "GH",
-      "stateCode": "SV"
+      "stateCode": "SV",
+      "locales": [
+         {
+            "AR": "شرق غونجا"
+         }
+      ]
    },
    {
       "name": "North East Gonja",
       "countryCode": "GH",
-      "stateCode": "SV"
+      "stateCode": "SV",
+      "locales": [
+         {
+            "AR": "شمال شرق غونجا"
+         }
+      ]
    },
    {
       "name": "North Gonja",
       "countryCode": "GH",
-      "stateCode": "SV"
+      "stateCode": "SV",
+      "locales": [
+         {
+            "AR": "شمال جونجا"
+         }
+      ]
    },
    {
       "name": "Sawla-Tuna-Kalba",
       "countryCode": "GH",
-      "stateCode": "SV"
+      "stateCode": "SV",
+      "locales": [
+         {
+            "AR": "صاولة-تونا-كلباء"
+         }
+      ]
    },
    {
       "name": "West Gonja",
       "countryCode": "GH",
-      "stateCode": "SV"
+      "stateCode": "SV",
+      "locales": [
+         {
+            "AR": "غرب جونجا"
+         }
+      ]
    }
 ]

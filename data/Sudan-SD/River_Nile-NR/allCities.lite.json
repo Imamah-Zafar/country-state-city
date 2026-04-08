@@ -2,31 +2,61 @@
    {
       "name": "Atbara",
       "countryCode": "SD",
-      "stateCode": "NR"
+      "stateCode": "NR",
+      "locales": [
+         {
+            "AR": "عطبرة"
+         }
+      ]
    },
    {
       "name": "Berber",
       "countryCode": "SD",
-      "stateCode": "NR"
+      "stateCode": "NR",
+      "locales": [
+         {
+            "AR": "البربر"
+         }
+      ]
    },
    {
       "name": "Ed Damer",
       "countryCode": "SD",
-      "stateCode": "NR"
+      "stateCode": "NR",
+      "locales": [
+         {
+            "AR": "إد دامر"
+         }
+      ]
    },
    {
       "name": "El Bauga",
       "countryCode": "SD",
-      "stateCode": "NR"
+      "stateCode": "NR",
+      "locales": [
+         {
+            "AR": "الباوجا"
+         }
+      ]
    },
    {
       "name": "El Matama",
       "countryCode": "SD",
-      "stateCode": "NR"
+      "stateCode": "NR",
+      "locales": [
+         {
+            "AR": "المتامة"
+         }
+      ]
    },
    {
       "name": "Shendi",
       "countryCode": "SD",
-      "stateCode": "NR"
+      "stateCode": "NR",
+      "locales": [
+         {
+            "AR": "شندي"
+         }
+      ]
    }
 ]

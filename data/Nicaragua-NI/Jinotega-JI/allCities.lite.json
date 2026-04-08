@@ -2,41 +2,81 @@
    {
       "name": "El Cuá",
       "countryCode": "NI",
-      "stateCode": "JI"
+      "stateCode": "JI",
+      "locales": [
+         {
+            "AR": "إل كوا"
+         }
+      ]
    },
    {
       "name": "Jinotega",
       "countryCode": "NI",
-      "stateCode": "JI"
+      "stateCode": "JI",
+      "locales": [
+         {
+            "AR": "جينوتيغا"
+         }
+      ]
    },
    {
       "name": "LLano de La Cruz",
       "countryCode": "NI",
-      "stateCode": "JI"
+      "stateCode": "JI",
+      "locales": [
+         {
+            "AR": "لانو دي لا كروز"
+         }
+      ]
    },
    {
       "name": "La Concordia",
       "countryCode": "NI",
-      "stateCode": "JI"
+      "stateCode": "JI",
+      "locales": [
+         {
+            "AR": "لا كونكورديا"
+         }
+      ]
    },
    {
       "name": "Las Praderas",
       "countryCode": "NI",
-      "stateCode": "JI"
+      "stateCode": "JI",
+      "locales": [
+         {
+            "AR": "لاس براديراس"
+         }
+      ]
    },
    {
       "name": "San José de Bocay",
       "countryCode": "NI",
-      "stateCode": "JI"
+      "stateCode": "JI",
+      "locales": [
+         {
+            "AR": "سان خوسيه دي بوكاي"
+         }
+      ]
    },
    {
       "name": "San Rafael del Norte",
       "countryCode": "NI",
-      "stateCode": "JI"
+      "stateCode": "JI",
+      "locales": [
+         {
+            "AR": "سان رافائيل ديل نورتي"
+         }
+      ]
    },
    {
       "name": "San Sebastián de Yalí",
       "countryCode": "NI",
-      "stateCode": "JI"
+      "stateCode": "JI",
+      "locales": [
+         {
+            "AR": "سان سيباستيان دي يالي"
+         }
+      ]
    }
 ]

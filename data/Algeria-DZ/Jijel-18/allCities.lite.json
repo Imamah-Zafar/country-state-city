@@ -2,6 +2,11 @@
    {
       "name": "Jijel",
       "countryCode": "DZ",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "جيجل"
+         }
+      ]
    }
 ]

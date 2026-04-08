@@ -2,11 +2,21 @@
    {
       "name": "Seda",
       "countryCode": "LV",
-      "stateCode": "096"
+      "stateCode": "096",
+      "locales": [
+         {
+            "AR": "سيدا"
+         }
+      ]
    },
    {
       "name": "Strenči",
       "countryCode": "LV",
-      "stateCode": "096"
+      "stateCode": "096",
+      "locales": [
+         {
+            "AR": "القوة"
+         }
+      ]
    }
 ]

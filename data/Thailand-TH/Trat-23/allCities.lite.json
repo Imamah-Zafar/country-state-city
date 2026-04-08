@@ -2,56 +2,111 @@
    {
       "name": "Amphoe Bo Rai",
       "countryCode": "TH",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "أمفو بو راي"
+         }
+      ]
    },
    {
       "name": "Amphoe Khao Saming",
       "countryCode": "TH",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "أمفو خاو سامينج"
+         }
+      ]
    },
    {
       "name": "Amphoe Khlong Yai",
       "countryCode": "TH",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "أمفوي خلونج ياي"
+         }
+      ]
    },
    {
       "name": "Amphoe Ko Chang",
       "countryCode": "TH",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "أمفو كو تشانغ"
+         }
+      ]
    },
    {
       "name": "Amphoe Ko Kut",
       "countryCode": "TH",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "أمفو كو كوت"
+         }
+      ]
    },
    {
       "name": "Amphoe Laem Ngop",
       "countryCode": "TH",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "أمفوي لايم نجوب"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Trat",
       "countryCode": "TH",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "أمفو موينج ترات"
+         }
+      ]
    },
    {
       "name": "Bo Rai",
       "countryCode": "TH",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "بو راي"
+         }
+      ]
    },
    {
       "name": "Khlong Yai",
       "countryCode": "TH",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "خلونج ياي"
+         }
+      ]
    },
    {
       "name": "Ko Chang Tai",
       "countryCode": "TH",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "كو تشانغ تاي"
+         }
+      ]
    },
    {
       "name": "Trat",
       "countryCode": "TH",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "ترات"
+         }
+      ]
    }
 ]

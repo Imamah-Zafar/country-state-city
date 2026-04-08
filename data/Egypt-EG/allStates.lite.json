@@ -2,136 +2,271 @@
    {
       "name": "Alexandria",
       "isoCode": "ALX",
-      "countryCode": "EG"
+      "countryCode": "EG",
+      "locales": [
+         {
+            "AR": "الإسكندرية"
+         }
+      ]
    },
    {
       "name": "Aswan",
       "isoCode": "ASN",
-      "countryCode": "EG"
+      "countryCode": "EG",
+      "locales": [
+         {
+            "AR": "أسوان"
+         }
+      ]
    },
    {
       "name": "Asyut",
       "isoCode": "AST",
-      "countryCode": "EG"
+      "countryCode": "EG",
+      "locales": [
+         {
+            "AR": "أسيوط"
+         }
+      ]
    },
    {
       "name": "Red Sea",
       "isoCode": "BA",
-      "countryCode": "EG"
+      "countryCode": "EG",
+      "locales": [
+         {
+            "AR": "البحر الأحمر"
+         }
+      ]
    },
    {
       "name": "Beheira",
       "isoCode": "BH",
-      "countryCode": "EG"
+      "countryCode": "EG",
+      "locales": [
+         {
+            "AR": "البحيرة"
+         }
+      ]
    },
    {
       "name": "Beni Suef",
       "isoCode": "BNS",
-      "countryCode": "EG"
+      "countryCode": "EG",
+      "locales": [
+         {
+            "AR": "بني سويف"
+         }
+      ]
    },
    {
       "name": "Cairo",
       "isoCode": "C",
-      "countryCode": "EG"
+      "countryCode": "EG",
+      "locales": [
+         {
+            "AR": "القاهرة"
+         }
+      ]
    },
    {
       "name": "Dakahlia",
       "isoCode": "DK",
-      "countryCode": "EG"
+      "countryCode": "EG",
+      "locales": [
+         {
+            "AR": "الدقهلية"
+         }
+      ]
    },
    {
       "name": "Damietta",
       "isoCode": "DT",
-      "countryCode": "EG"
+      "countryCode": "EG",
+      "locales": [
+         {
+            "AR": "دمياط"
+         }
+      ]
    },
    {
       "name": "Faiyum",
       "isoCode": "FYM",
-      "countryCode": "EG"
+      "countryCode": "EG",
+      "locales": [
+         {
+            "AR": "الفيوم"
+         }
+      ]
    },
    {
       "name": "Gharbia",
       "isoCode": "GH",
-      "countryCode": "EG"
+      "countryCode": "EG",
+      "locales": [
+         {
+            "AR": "الغربية"
+         }
+      ]
    },
    {
       "name": "Giza",
       "isoCode": "GZ",
-      "countryCode": "EG"
+      "countryCode": "EG",
+      "locales": [
+         {
+            "AR": "الجيزة"
+         }
+      ]
    },
    {
       "name": "Ismailia",
       "isoCode": "IS",
-      "countryCode": "EG"
+      "countryCode": "EG",
+      "locales": [
+         {
+            "AR": "الاسماعيلية"
+         }
+      ]
    },
    {
       "name": "South Sinai",
       "isoCode": "JS",
-      "countryCode": "EG"
+      "countryCode": "EG",
+      "locales": [
+         {
+            "AR": "جنوب سيناء"
+         }
+      ]
    },
    {
       "name": "Qalyubia",
       "isoCode": "KB",
-      "countryCode": "EG"
+      "countryCode": "EG",
+      "locales": [
+         {
+            "AR": "القليوبية"
+         }
+      ]
    },
    {
       "name": "Kafr el-Sheikh",
       "isoCode": "KFS",
-      "countryCode": "EG"
+      "countryCode": "EG",
+      "locales": [
+         {
+            "AR": "كفر الشيخ"
+         }
+      ]
    },
    {
       "name": "Qena",
       "isoCode": "KN",
-      "countryCode": "EG"
+      "countryCode": "EG",
+      "locales": [
+         {
+            "AR": "قنا"
+         }
+      ]
    },
    {
       "name": "Luxor",
       "isoCode": "LX",
-      "countryCode": "EG"
+      "countryCode": "EG",
+      "locales": [
+         {
+            "AR": "الأقصر"
+         }
+      ]
    },
    {
       "name": "Minya",
       "isoCode": "MN",
-      "countryCode": "EG"
+      "countryCode": "EG",
+      "locales": [
+         {
+            "AR": "المنيا"
+         }
+      ]
    },
    {
       "name": "Monufia",
       "isoCode": "MNF",
-      "countryCode": "EG"
+      "countryCode": "EG",
+      "locales": [
+         {
+            "AR": "المنوفية"
+         }
+      ]
    },
    {
       "name": "Matrouh",
       "isoCode": "MT",
-      "countryCode": "EG"
+      "countryCode": "EG",
+      "locales": [
+         {
+            "AR": "مطروح"
+         }
+      ]
    },
    {
       "name": "Port Said",
       "isoCode": "PTS",
-      "countryCode": "EG"
+      "countryCode": "EG",
+      "locales": [
+         {
+            "AR": "بورسعيد"
+         }
+      ]
    },
    {
       "name": "Sohag",
       "isoCode": "SHG",
-      "countryCode": "EG"
+      "countryCode": "EG",
+      "locales": [
+         {
+            "AR": "سوهاج"
+         }
+      ]
    },
    {
       "name": "Sharqia",
       "isoCode": "SHR",
-      "countryCode": "EG"
+      "countryCode": "EG",
+      "locales": [
+         {
+            "AR": "الشرقية"
+         }
+      ]
    },
    {
       "name": "North Sinai",
       "isoCode": "SIN",
-      "countryCode": "EG"
+      "countryCode": "EG",
+      "locales": [
+         {
+            "AR": "شمال سيناء"
+         }
+      ]
    },
    {
       "name": "Suez",
       "isoCode": "SUZ",
-      "countryCode": "EG"
+      "countryCode": "EG",
+      "locales": [
+         {
+            "AR": "السويس"
+         }
+      ]
    },
    {
       "name": "New Valley",
       "isoCode": "WAD",
-      "countryCode": "EG"
+      "countryCode": "EG",
+      "locales": [
+         {
+            "AR": "الوادي الجديد"
+         }
+      ]
    }
 ]

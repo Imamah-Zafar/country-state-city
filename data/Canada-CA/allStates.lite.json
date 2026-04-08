@@ -2,66 +2,131 @@
    {
       "name": "Alberta",
       "isoCode": "AB",
-      "countryCode": "CA"
+      "countryCode": "CA",
+      "locales": [
+         {
+            "AR": "ألبرتا"
+         }
+      ]
    },
    {
       "name": "British Columbia",
       "isoCode": "BC",
-      "countryCode": "CA"
+      "countryCode": "CA",
+      "locales": [
+         {
+            "AR": "كولومبيا البريطانية"
+         }
+      ]
    },
    {
       "name": "Manitoba",
       "isoCode": "MB",
-      "countryCode": "CA"
+      "countryCode": "CA",
+      "locales": [
+         {
+            "AR": "مانيتوبا"
+         }
+      ]
    },
    {
       "name": "New Brunswick",
       "isoCode": "NB",
-      "countryCode": "CA"
+      "countryCode": "CA",
+      "locales": [
+         {
+            "AR": "نيو برونزويك"
+         }
+      ]
    },
    {
       "name": "Newfoundland and Labrador",
       "isoCode": "NL",
-      "countryCode": "CA"
+      "countryCode": "CA",
+      "locales": [
+         {
+            "AR": "نيوفاوندلاند ولابرادور"
+         }
+      ]
    },
    {
       "name": "Nova Scotia",
       "isoCode": "NS",
-      "countryCode": "CA"
+      "countryCode": "CA",
+      "locales": [
+         {
+            "AR": "نوفا سكوتيا"
+         }
+      ]
    },
    {
       "name": "Northwest Territories",
       "isoCode": "NT",
-      "countryCode": "CA"
+      "countryCode": "CA",
+      "locales": [
+         {
+            "AR": "الأقاليم الشمالية الغربية"
+         }
+      ]
    },
    {
       "name": "Nunavut",
       "isoCode": "NU",
-      "countryCode": "CA"
+      "countryCode": "CA",
+      "locales": [
+         {
+            "AR": "نونافوت"
+         }
+      ]
    },
    {
       "name": "Ontario",
       "isoCode": "ON",
-      "countryCode": "CA"
+      "countryCode": "CA",
+      "locales": [
+         {
+            "AR": "أونتاريو"
+         }
+      ]
    },
    {
       "name": "Prince Edward Island",
       "isoCode": "PE",
-      "countryCode": "CA"
+      "countryCode": "CA",
+      "locales": [
+         {
+            "AR": "جزيرة الأمير إدوارد"
+         }
+      ]
    },
    {
       "name": "Quebec",
       "isoCode": "QC",
-      "countryCode": "CA"
+      "countryCode": "CA",
+      "locales": [
+         {
+            "AR": "كيبيك"
+         }
+      ]
    },
    {
       "name": "Saskatchewan",
       "isoCode": "SK",
-      "countryCode": "CA"
+      "countryCode": "CA",
+      "locales": [
+         {
+            "AR": "ساسكاتشوان"
+         }
+      ]
    },
    {
       "name": "Yukon",
       "isoCode": "YT",
-      "countryCode": "CA"
+      "countryCode": "CA",
+      "locales": [
+         {
+            "AR": "يوكون"
+         }
+      ]
    }
 ]

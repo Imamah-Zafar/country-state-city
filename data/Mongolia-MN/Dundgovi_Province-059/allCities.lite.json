@@ -2,6 +2,11 @@
    {
       "name": "Mandalgovi",
       "countryCode": "MN",
-      "stateCode": "059"
+      "stateCode": "059",
+      "locales": [
+         {
+            "AR": "ماندالجوفي"
+         }
+      ]
    }
 ]

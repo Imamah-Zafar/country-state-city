@@ -2,26 +2,51 @@
    {
       "name": "Kampong Speu",
       "countryCode": "KH",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "كامبونج سبيو"
+         }
+      ]
    },
    {
       "name": "Krŏng Chbar Mon",
       "countryCode": "KH",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "كرونج شبار مون"
+         }
+      ]
    },
    {
       "name": "Srŏk Basedth",
       "countryCode": "KH",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "سروك أساسث"
+         }
+      ]
    },
    {
       "name": "Srŏk Kông Pĭsei",
       "countryCode": "KH",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "سروك كونغ بيسي"
+         }
+      ]
    },
    {
       "name": "Srŏk Ŏdŏngk",
       "countryCode": "KH",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "سروك أودونجك"
+         }
+      ]
    }
 ]

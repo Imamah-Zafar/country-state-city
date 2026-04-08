@@ -2,31 +2,61 @@
    {
       "name": "Daru",
       "countryCode": "PG",
-      "stateCode": "WPD"
+      "stateCode": "WPD",
+      "locales": [
+         {
+            "AR": "دارو"
+         }
+      ]
    },
    {
       "name": "Kiunga",
       "countryCode": "PG",
-      "stateCode": "WPD"
+      "stateCode": "WPD",
+      "locales": [
+         {
+            "AR": "كيونجا"
+         }
+      ]
    },
    {
       "name": "Middle Fly",
       "countryCode": "PG",
-      "stateCode": "WPD"
+      "stateCode": "WPD",
+      "locales": [
+         {
+            "AR": "الذبابة الوسطى"
+         }
+      ]
    },
    {
       "name": "Morehead",
       "countryCode": "PG",
-      "stateCode": "WPD"
+      "stateCode": "WPD",
+      "locales": [
+         {
+            "AR": "مورهيد"
+         }
+      ]
    },
    {
       "name": "North Fly",
       "countryCode": "PG",
-      "stateCode": "WPD"
+      "stateCode": "WPD",
+      "locales": [
+         {
+            "AR": "طيران الشمال"
+         }
+      ]
    },
    {
       "name": "South Fly",
       "countryCode": "PG",
-      "stateCode": "WPD"
+      "stateCode": "WPD",
+      "locales": [
+         {
+            "AR": "طيران الجنوب"
+         }
+      ]
    }
 ]

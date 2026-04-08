@@ -2,16 +2,31 @@
    {
       "name": "Kara-Buurinskiy Rayon",
       "countryCode": "KG",
-      "stateCode": "T"
+      "stateCode": "T",
+      "locales": [
+         {
+            "AR": "كارا بورينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Talas",
       "countryCode": "KG",
-      "stateCode": "T"
+      "stateCode": "T",
+      "locales": [
+         {
+            "AR": "تالاس"
+         }
+      ]
    },
    {
       "name": "Talasskiy Rayon",
       "countryCode": "KG",
-      "stateCode": "T"
+      "stateCode": "T",
+      "locales": [
+         {
+            "AR": "تالاسكي رايون"
+         }
+      ]
    }
 ]

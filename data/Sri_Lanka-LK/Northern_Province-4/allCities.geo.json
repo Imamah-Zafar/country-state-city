@@ -4,55 +4,95 @@
       "countryCode": "LK",
       "stateCode": "4",
       "latitude": "9.66845000",
-      "longitude": "80.00742000"
+      "longitude": "80.00742000",
+      "locales": [
+         {
+            "AR": "جافنا"
+         }
+      ]
    },
    {
       "name": "Jaffna District",
       "countryCode": "LK",
       "stateCode": "4",
       "latitude": "9.75000000",
-      "longitude": "80.08333000"
+      "longitude": "80.08333000",
+      "locales": [
+         {
+            "AR": "منطقة جافنا"
+         }
+      ]
    },
    {
       "name": "Kilinochchi",
       "countryCode": "LK",
       "stateCode": "4",
       "latitude": "9.39610000",
-      "longitude": "80.39820000"
+      "longitude": "80.39820000",
+      "locales": [
+         {
+            "AR": "كيلينوتشي"
+         }
+      ]
    },
    {
       "name": "Kilinochchi District",
       "countryCode": "LK",
       "stateCode": "4",
       "latitude": "9.39487000",
-      "longitude": "80.40894000"
+      "longitude": "80.40894000",
+      "locales": [
+         {
+            "AR": "منطقة كيلينوتشي"
+         }
+      ]
    },
    {
       "name": "Point Pedro",
       "countryCode": "LK",
       "stateCode": "4",
       "latitude": "9.81667000",
-      "longitude": "80.23333000"
+      "longitude": "80.23333000",
+      "locales": [
+         {
+            "AR": "بوينت بيدرو"
+         }
+      ]
    },
    {
       "name": "Valvedditturai",
       "countryCode": "LK",
       "stateCode": "4",
       "latitude": "9.81667000",
-      "longitude": "80.16667000"
+      "longitude": "80.16667000",
+      "locales": [
+         {
+            "AR": "فالفيدديتوراي"
+         }
+      ]
    },
    {
       "name": "Vavuniya",
       "countryCode": "LK",
       "stateCode": "4",
       "latitude": "8.75140000",
-      "longitude": "80.49710000"
+      "longitude": "80.49710000",
+      "locales": [
+         {
+            "AR": "فافونيا"
+         }
+      ]
    },
    {
       "name": "Vavuniya District",
       "countryCode": "LK",
       "stateCode": "4",
       "latitude": "8.86134000",
-      "longitude": "80.47576000"
+      "longitude": "80.47576000",
+      "locales": [
+         {
+            "AR": "منطقة فافونيا"
+         }
+      ]
    }
 ]

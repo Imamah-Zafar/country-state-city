@@ -2,6 +2,11 @@
    {
       "name": "Robertsport",
       "countryCode": "LR",
-      "stateCode": "CM"
+      "stateCode": "CM",
+      "locales": [
+         {
+            "AR": "روبرتسبورت"
+         }
+      ]
    }
 ]

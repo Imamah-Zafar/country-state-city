@@ -2,21 +2,41 @@
    {
       "name": "Bangassou",
       "countryCode": "CF",
-      "stateCode": "MB"
+      "stateCode": "MB",
+      "locales": [
+         {
+            "AR": "بانجاسو"
+         }
+      ]
    },
    {
       "name": "Gambo",
       "countryCode": "CF",
-      "stateCode": "MB"
+      "stateCode": "MB",
+      "locales": [
+         {
+            "AR": "جامبو"
+         }
+      ]
    },
    {
       "name": "Ouango",
       "countryCode": "CF",
-      "stateCode": "MB"
+      "stateCode": "MB",
+      "locales": [
+         {
+            "AR": "أوانغو"
+         }
+      ]
    },
    {
       "name": "Rafai",
       "countryCode": "CF",
-      "stateCode": "MB"
+      "stateCode": "MB",
+      "locales": [
+         {
+            "AR": "الرفاعي"
+         }
+      ]
    }
 ]

@@ -2,31 +2,61 @@
    {
       "name": "Hakkâri",
       "countryCode": "TR",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "هكاري"
+         }
+      ]
    },
    {
       "name": "Karsani",
       "countryCode": "TR",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "كارساني"
+         }
+      ]
    },
    {
       "name": "Yüksekova",
       "countryCode": "TR",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "يوكسيكوفا"
+         }
+      ]
    },
    {
       "name": "Çukurca",
       "countryCode": "TR",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "تشوكورجا"
+         }
+      ]
    },
    {
       "name": "Şemdinli",
       "countryCode": "TR",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "شمدينلي"
+         }
+      ]
    },
    {
       "name": "Şemdinni İlçesi",
       "countryCode": "TR",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "شمديني إلتشيسي"
+         }
+      ]
    }
 ]

@@ -4,27 +4,47 @@
       "countryCode": "SI",
       "stateCode": "002",
       "latitude": "46.60528000",
-      "longitude": "16.24056000"
+      "longitude": "16.24056000",
+      "locales": [
+         {
+            "AR": "بيلتينسي"
+         }
+      ]
    },
    {
       "name": "Gančani",
       "countryCode": "SI",
       "stateCode": "002",
       "latitude": "46.63250000",
-      "longitude": "16.25111000"
+      "longitude": "16.25111000",
+      "locales": [
+         {
+            "AR": "جانكاني"
+         }
+      ]
    },
    {
       "name": "Lipovci",
       "countryCode": "SI",
       "stateCode": "002",
       "latitude": "46.62833000",
-      "longitude": "16.22806000"
+      "longitude": "16.22806000",
+      "locales": [
+         {
+            "AR": "ليبوفسي"
+         }
+      ]
    },
    {
       "name": "Zgornje Gorje",
       "countryCode": "SI",
       "stateCode": "002",
       "latitude": "46.37962000",
-      "longitude": "14.06937000"
+      "longitude": "14.06937000",
+      "locales": [
+         {
+            "AR": "زجورني جورجي"
+         }
+      ]
    }
 ]

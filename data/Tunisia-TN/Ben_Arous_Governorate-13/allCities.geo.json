@@ -4,34 +4,59 @@
       "countryCode": "TN",
       "stateCode": "13",
       "latitude": "36.75452000",
-      "longitude": "10.22167000"
+      "longitude": "10.22167000",
+      "locales": [
+         {
+            "AR": "بن عروس"
+         }
+      ]
    },
    {
       "name": "Hammam Lif",
       "countryCode": "TN",
       "stateCode": "13",
       "latitude": "36.71919000",
-      "longitude": "10.32233000"
+      "longitude": "10.32233000",
+      "locales": [
+         {
+            "AR": "همام ليف"
+         }
+      ]
    },
    {
       "name": "Hammam-Lif",
       "countryCode": "TN",
       "stateCode": "13",
       "latitude": "36.72866000",
-      "longitude": "10.34163000"
+      "longitude": "10.34163000",
+      "locales": [
+         {
+            "AR": "حمام الليف"
+         }
+      ]
    },
    {
       "name": "La Sebala du Mornag",
       "countryCode": "TN",
       "stateCode": "13",
       "latitude": "36.67931000",
-      "longitude": "10.29195000"
+      "longitude": "10.29195000",
+      "locales": [
+         {
+            "AR": "لا سيبالا دو مورناج"
+         }
+      ]
    },
    {
       "name": "Radès",
       "countryCode": "TN",
       "stateCode": "13",
       "latitude": "36.76946000",
-      "longitude": "10.27468000"
+      "longitude": "10.27468000",
+      "locales": [
+         {
+            "AR": "راديس"
+         }
+      ]
    }
 ]

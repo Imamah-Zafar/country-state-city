@@ -2,11 +2,21 @@
    {
       "name": "Tainan",
       "countryCode": "TW",
-      "stateCode": "TNN"
+      "stateCode": "TNN",
+      "locales": [
+         {
+            "AR": "تاينان"
+         }
+      ]
    },
    {
       "name": "Yujing",
       "countryCode": "TW",
-      "stateCode": "TNN"
+      "stateCode": "TNN",
+      "locales": [
+         {
+            "AR": "يوجينج"
+         }
+      ]
    }
 ]

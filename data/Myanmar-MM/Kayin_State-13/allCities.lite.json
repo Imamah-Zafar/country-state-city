@@ -2,46 +2,91 @@
    {
       "name": "Dellok",
       "countryCode": "MM",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "ديلوك"
+         }
+      ]
    },
    {
       "name": "Hpa-An",
       "countryCode": "MM",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "Hpa-An"
+         }
+      ]
    },
    {
       "name": "Klonhtoug",
       "countryCode": "MM",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "كلونختوغ"
+         }
+      ]
    },
    {
       "name": "Kyain Seikgyi Township",
       "countryCode": "MM",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "بلدة كيان سيكجي"
+         }
+      ]
    },
    {
       "name": "Mikenaungea",
       "countryCode": "MM",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "ميكيونجيا"
+         }
+      ]
    },
    {
       "name": "Myawadi",
       "countryCode": "MM",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "مياوادي"
+         }
+      ]
    },
    {
       "name": "Pulei",
       "countryCode": "MM",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "بولي"
+         }
+      ]
    },
    {
       "name": "Tagondaing",
       "countryCode": "MM",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "تاجونداينج"
+         }
+      ]
    },
    {
       "name": "Tamoowoug",
       "countryCode": "MM",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "تمووووج"
+         }
+      ]
    }
 ]

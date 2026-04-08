@@ -4,20 +4,35 @@
       "countryCode": "DO",
       "stateCode": "16",
       "latitude": "17.85782000",
-      "longitude": "-71.29311000"
+      "longitude": "-71.29311000",
+      "locales": [
+         {
+            "AR": "خوانتشو"
+         }
+      ]
    },
    {
       "name": "Oviedo",
       "countryCode": "DO",
       "stateCode": "16",
       "latitude": "17.80136000",
-      "longitude": "-71.40100000"
+      "longitude": "-71.40100000",
+      "locales": [
+         {
+            "AR": "أوفييدو"
+         }
+      ]
    },
    {
       "name": "Pedernales",
       "countryCode": "DO",
       "stateCode": "16",
       "latitude": "18.08333000",
-      "longitude": "-71.60000000"
+      "longitude": "-71.60000000",
+      "locales": [
+         {
+            "AR": "بدرناليس"
+         }
+      ]
    }
 ]

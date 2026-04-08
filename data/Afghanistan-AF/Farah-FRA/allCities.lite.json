@@ -2,6 +2,11 @@
    {
       "name": "Farah",
       "countryCode": "AF",
-      "stateCode": "FRA"
+      "stateCode": "FRA",
+      "locales": [
+         {
+            "AR": "فرح"
+         }
+      ]
    }
 ]

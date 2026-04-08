@@ -2,36 +2,71 @@
    {
       "name": "Ahuachapán",
       "countryCode": "SV",
-      "stateCode": "AH"
+      "stateCode": "AH",
+      "locales": [
+         {
+            "AR": "أهواتشابان"
+         }
+      ]
    },
    {
       "name": "Atiquizaya",
       "countryCode": "SV",
-      "stateCode": "AH"
+      "stateCode": "AH",
+      "locales": [
+         {
+            "AR": "أتيكويزايا"
+         }
+      ]
    },
    {
       "name": "Concepción de Ataco",
       "countryCode": "SV",
-      "stateCode": "AH"
+      "stateCode": "AH",
+      "locales": [
+         {
+            "AR": "مفهوم أتاكو"
+         }
+      ]
    },
    {
       "name": "Guaymango",
       "countryCode": "SV",
-      "stateCode": "AH"
+      "stateCode": "AH",
+      "locales": [
+         {
+            "AR": "جوايمانجو"
+         }
+      ]
    },
    {
       "name": "Jujutla",
       "countryCode": "SV",
-      "stateCode": "AH"
+      "stateCode": "AH",
+      "locales": [
+         {
+            "AR": "جوجوتلا"
+         }
+      ]
    },
    {
       "name": "San Francisco Menéndez",
       "countryCode": "SV",
-      "stateCode": "AH"
+      "stateCode": "AH",
+      "locales": [
+         {
+            "AR": "سان فرانسيسكو مينينديز"
+         }
+      ]
    },
    {
       "name": "Tacuba",
       "countryCode": "SV",
-      "stateCode": "AH"
+      "stateCode": "AH",
+      "locales": [
+         {
+            "AR": "تاكوبا"
+         }
+      ]
    }
 ]

@@ -2,21 +2,41 @@
    {
       "name": "Komo Margarima",
       "countryCode": "PG",
-      "stateCode": "HLA"
+      "stateCode": "HLA",
+      "locales": [
+         {
+            "AR": "كومو مارجريما"
+         }
+      ]
    },
    {
       "name": "Koroba-Lake Kopiago",
       "countryCode": "PG",
-      "stateCode": "HLA"
+      "stateCode": "HLA",
+      "locales": [
+         {
+            "AR": "كوروبا-بحيرة كوبياجو"
+         }
+      ]
    },
    {
       "name": "Tari",
       "countryCode": "PG",
-      "stateCode": "HLA"
+      "stateCode": "HLA",
+      "locales": [
+         {
+            "AR": "تاري"
+         }
+      ]
    },
    {
       "name": "Tari Pori",
       "countryCode": "PG",
-      "stateCode": "HLA"
+      "stateCode": "HLA",
+      "locales": [
+         {
+            "AR": "تاري بوري"
+         }
+      ]
    }
 ]

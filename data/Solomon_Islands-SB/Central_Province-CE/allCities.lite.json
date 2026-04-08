@@ -2,6 +2,11 @@
    {
       "name": "Tulagi",
       "countryCode": "SB",
-      "stateCode": "CE"
+      "stateCode": "CE",
+      "locales": [
+         {
+            "AR": "تولاجي"
+         }
+      ]
    }
 ]

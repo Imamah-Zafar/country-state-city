@@ -2,16 +2,31 @@
    {
       "name": "Kamnik",
       "countryCode": "SI",
-      "stateCode": "043"
+      "stateCode": "043",
+      "locales": [
+         {
+            "AR": "كامنيك"
+         }
+      ]
    },
    {
       "name": "Mekinje",
       "countryCode": "SI",
-      "stateCode": "043"
+      "stateCode": "043",
+      "locales": [
+         {
+            "AR": "مكينجي"
+         }
+      ]
    },
    {
       "name": "Šmarca",
       "countryCode": "SI",
-      "stateCode": "043"
+      "stateCode": "043",
+      "locales": [
+         {
+            "AR": "سماركا"
+         }
+      ]
    }
 ]

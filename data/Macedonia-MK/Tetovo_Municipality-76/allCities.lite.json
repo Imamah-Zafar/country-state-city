@@ -2,41 +2,81 @@
    {
       "name": "Dobrošte",
       "countryCode": "MK",
-      "stateCode": "76"
+      "stateCode": "76",
+      "locales": [
+         {
+            "AR": "دوبروست"
+         }
+      ]
    },
    {
       "name": "Džepčište",
       "countryCode": "MK",
-      "stateCode": "76"
+      "stateCode": "76",
+      "locales": [
+         {
+            "AR": "Džepčište"
+         }
+      ]
    },
    {
       "name": "Golema Rečica",
       "countryCode": "MK",
-      "stateCode": "76"
+      "stateCode": "76",
+      "locales": [
+         {
+            "AR": "جوليما ريسيكا"
+         }
+      ]
    },
    {
       "name": "Pirok",
       "countryCode": "MK",
-      "stateCode": "76"
+      "stateCode": "76",
+      "locales": [
+         {
+            "AR": "بيروك"
+         }
+      ]
    },
    {
       "name": "Poroj",
       "countryCode": "MK",
-      "stateCode": "76"
+      "stateCode": "76",
+      "locales": [
+         {
+            "AR": "بروج"
+         }
+      ]
    },
    {
       "name": "Selce",
       "countryCode": "MK",
-      "stateCode": "76"
+      "stateCode": "76",
+      "locales": [
+         {
+            "AR": "سيلس"
+         }
+      ]
    },
    {
       "name": "Tetovo",
       "countryCode": "MK",
-      "stateCode": "76"
+      "stateCode": "76",
+      "locales": [
+         {
+            "AR": "تيتوفو"
+         }
+      ]
    },
    {
       "name": "Šipkovica",
       "countryCode": "MK",
-      "stateCode": "76"
+      "stateCode": "76",
+      "locales": [
+         {
+            "AR": "شيبكوفيتشا"
+         }
+      ]
    }
 ]

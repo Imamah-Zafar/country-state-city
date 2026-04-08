@@ -2,41 +2,81 @@
    {
       "name": "Jalapa",
       "countryCode": "GT",
-      "stateCode": "JA"
+      "stateCode": "JA",
+      "locales": [
+         {
+            "AR": "جالابا"
+         }
+      ]
    },
    {
       "name": "Mataquescuintla",
       "countryCode": "GT",
-      "stateCode": "JA"
+      "stateCode": "JA",
+      "locales": [
+         {
+            "AR": "ماتاكيسكوينتلا"
+         }
+      ]
    },
    {
       "name": "Monjas",
       "countryCode": "GT",
-      "stateCode": "JA"
+      "stateCode": "JA",
+      "locales": [
+         {
+            "AR": "مونخاس"
+         }
+      ]
    },
    {
       "name": "Municipio de Jalapa",
       "countryCode": "GT",
-      "stateCode": "JA"
+      "stateCode": "JA",
+      "locales": [
+         {
+            "AR": "بلدية جالابا"
+         }
+      ]
    },
    {
       "name": "Municipio de Mataquescuintla",
       "countryCode": "GT",
-      "stateCode": "JA"
+      "stateCode": "JA",
+      "locales": [
+         {
+            "AR": "بلدية ماتاكيسكوينتلا"
+         }
+      ]
    },
    {
       "name": "San Luis Jilotepeque",
       "countryCode": "GT",
-      "stateCode": "JA"
+      "stateCode": "JA",
+      "locales": [
+         {
+            "AR": "سان لويس جيلوتيبيك"
+         }
+      ]
    },
    {
       "name": "San Manuel Chaparrón",
       "countryCode": "GT",
-      "stateCode": "JA"
+      "stateCode": "JA",
+      "locales": [
+         {
+            "AR": "سان مانويل تشابارون"
+         }
+      ]
    },
    {
       "name": "San Pedro Pinula",
       "countryCode": "GT",
-      "stateCode": "JA"
+      "stateCode": "JA",
+      "locales": [
+         {
+            "AR": "سان بيدرو بينولا"
+         }
+      ]
    }
 ]

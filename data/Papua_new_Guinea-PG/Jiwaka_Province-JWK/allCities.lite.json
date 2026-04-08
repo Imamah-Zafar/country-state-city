@@ -2,16 +2,31 @@
    {
       "name": "Angalimp South Wahgi",
       "countryCode": "PG",
-      "stateCode": "JWK"
+      "stateCode": "JWK",
+      "locales": [
+         {
+            "AR": "أنجاليمب جنوب واهجي"
+         }
+      ]
    },
    {
       "name": "Jimi",
       "countryCode": "PG",
-      "stateCode": "JWK"
+      "stateCode": "JWK",
+      "locales": [
+         {
+            "AR": "جيمي"
+         }
+      ]
    },
    {
       "name": "North Wahgi",
       "countryCode": "PG",
-      "stateCode": "JWK"
+      "stateCode": "JWK",
+      "locales": [
+         {
+            "AR": "شمال واجى"
+         }
+      ]
    }
 ]

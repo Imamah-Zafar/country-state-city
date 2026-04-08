@@ -2,11 +2,21 @@
    {
       "name": "Bamingui",
       "countryCode": "CF",
-      "stateCode": "BB"
+      "stateCode": "BB",
+      "locales": [
+         {
+            "AR": "بامينغي"
+         }
+      ]
    },
    {
       "name": "Ndélé",
       "countryCode": "CF",
-      "stateCode": "BB"
+      "stateCode": "BB",
+      "locales": [
+         {
+            "AR": "نديلي"
+         }
+      ]
    }
 ]

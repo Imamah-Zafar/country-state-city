@@ -4,20 +4,35 @@
       "countryCode": "OM",
       "stateCode": "MA",
       "latitude": "23.57769000",
-      "longitude": "58.39982000"
+      "longitude": "58.39982000",
+      "locales": [
+         {
+            "AR": "بوشر"
+         }
+      ]
    },
    {
       "name": "Muscat",
       "countryCode": "OM",
       "stateCode": "MA",
       "latitude": "23.58413000",
-      "longitude": "58.40778000"
+      "longitude": "58.40778000",
+      "locales": [
+         {
+            "AR": "المسكات عنب طيب الشذا"
+         }
+      ]
    },
    {
       "name": "Seeb",
       "countryCode": "OM",
       "stateCode": "MA",
       "latitude": "23.67027000",
-      "longitude": "58.18911000"
+      "longitude": "58.18911000",
+      "locales": [
+         {
+            "AR": "السيب"
+         }
+      ]
    }
 ]

@@ -4,20 +4,35 @@
       "countryCode": "EC",
       "stateCode": "SE",
       "latitude": "-2.23300000",
-      "longitude": "-80.91039000"
+      "longitude": "-80.91039000",
+      "locales": [
+         {
+            "AR": "لا ليبرتاد"
+         }
+      ]
    },
    {
       "name": "Salinas",
       "countryCode": "EC",
       "stateCode": "SE",
       "latitude": "-2.21452000",
-      "longitude": "-80.95151000"
+      "longitude": "-80.95151000",
+      "locales": [
+         {
+            "AR": "ساليناس"
+         }
+      ]
    },
    {
       "name": "Santa Elena",
       "countryCode": "EC",
       "stateCode": "SE",
       "latitude": "-2.22622000",
-      "longitude": "-80.85873000"
+      "longitude": "-80.85873000",
+      "locales": [
+         {
+            "AR": "سانتا ايلينا"
+         }
+      ]
    }
 ]

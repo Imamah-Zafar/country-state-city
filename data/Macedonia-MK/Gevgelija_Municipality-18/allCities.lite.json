@@ -2,11 +2,21 @@
    {
       "name": "Gevgelija",
       "countryCode": "MK",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "جيفجيليا"
+         }
+      ]
    },
    {
       "name": "Miravci",
       "countryCode": "MK",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "ميرافسي"
+         }
+      ]
    }
 ]

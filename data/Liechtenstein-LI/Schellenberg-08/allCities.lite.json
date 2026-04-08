@@ -2,6 +2,11 @@
    {
       "name": "Schellenberg",
       "countryCode": "LI",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "شيلينبيرج"
+         }
+      ]
    }
 ]

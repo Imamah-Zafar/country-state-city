@@ -2,51 +2,101 @@
    {
       "name": "Antonovo",
       "countryCode": "BG",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "أنتونوفو"
+         }
+      ]
    },
    {
       "name": "Obshtina Antonovo",
       "countryCode": "BG",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "أوبشتينا أنتونوفو"
+         }
+      ]
    },
    {
       "name": "Obshtina Omurtag",
       "countryCode": "BG",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "أوبشتينا أومورتاج"
+         }
+      ]
    },
    {
       "name": "Obshtina Opaka",
       "countryCode": "BG",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "أوبشتينا أوباكا"
+         }
+      ]
    },
    {
       "name": "Obshtina Popovo",
       "countryCode": "BG",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "أوبشتينا بوبوفو"
+         }
+      ]
    },
    {
       "name": "Obshtina Targovishte",
       "countryCode": "BG",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "أوبشتينا تارغوفيشت"
+         }
+      ]
    },
    {
       "name": "Omurtag",
       "countryCode": "BG",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "أومورتاج"
+         }
+      ]
    },
    {
       "name": "Opaka",
       "countryCode": "BG",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "أوباكا"
+         }
+      ]
    },
    {
       "name": "Popovo",
       "countryCode": "BG",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "بوبوفو"
+         }
+      ]
    },
    {
       "name": "Targovishte",
       "countryCode": "BG",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "تارغوفيشت"
+         }
+      ]
    }
 ]

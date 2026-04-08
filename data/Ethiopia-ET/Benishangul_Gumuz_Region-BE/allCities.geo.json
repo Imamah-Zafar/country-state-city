@@ -4,13 +4,23 @@
       "countryCode": "ET",
       "stateCode": "BE",
       "latitude": "10.00000000",
-      "longitude": "34.50000000"
+      "longitude": "34.50000000",
+      "locales": [
+         {
+            "AR": "أسوسا"
+         }
+      ]
    },
    {
       "name": "Metekel",
       "countryCode": "ET",
       "stateCode": "BE",
       "latitude": "10.42673000",
-      "longitude": "35.71975000"
+      "longitude": "35.71975000",
+      "locales": [
+         {
+            "AR": "ميتيكل"
+         }
+      ]
    }
 ]

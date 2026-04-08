@@ -2,316 +2,631 @@
    {
       "name": "Acquarossa",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "أكواروسا"
+         }
+      ]
    },
    {
       "name": "Agno",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "أجنو"
+         }
+      ]
    },
    {
       "name": "Airolo",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "ايرولو"
+         }
+      ]
    },
    {
       "name": "Arzo",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "أرزو"
+         }
+      ]
    },
    {
       "name": "Ascona",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "أسكونا"
+         }
+      ]
    },
    {
       "name": "Balerna",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "باليرنا"
+         }
+      ]
    },
    {
       "name": "Bellinzona",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "بيلينزونا"
+         }
+      ]
    },
    {
       "name": "Bellinzona District",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "منطقة بيلينزونا"
+         }
+      ]
    },
    {
       "name": "Biasca",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "بياسكا"
+         }
+      ]
    },
    {
       "name": "Bioggio",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "بيوجيو"
+         }
+      ]
    },
    {
       "name": "Blenio District",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "منطقة بلينيو"
+         }
+      ]
    },
    {
       "name": "Bodio",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "بوديو"
+         }
+      ]
    },
    {
       "name": "Brissago",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "بريساجو"
+         }
+      ]
    },
    {
       "name": "Cadempino",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "كاديمبينو"
+         }
+      ]
    },
    {
       "name": "Cadenazzo",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "كادينازو"
+         }
+      ]
    },
    {
       "name": "Cadro",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "كادرو"
+         }
+      ]
    },
    {
       "name": "Camorino",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "كامورينو"
+         }
+      ]
    },
    {
       "name": "Canobbio",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "كانوبيو"
+         }
+      ]
    },
    {
       "name": "Caslano",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "كاسلانو"
+         }
+      ]
    },
    {
       "name": "Castel San Pietro",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "كاستل سان بيترو"
+         }
+      ]
    },
    {
       "name": "Cevio",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "سيفيو"
+         }
+      ]
    },
    {
       "name": "Chiasso",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "تشياسو"
+         }
+      ]
    },
    {
       "name": "Claro",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "كلارو"
+         }
+      ]
    },
    {
       "name": "Comano",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "كومانو"
+         }
+      ]
    },
    {
       "name": "Cugnasco",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "كوجناسكو"
+         }
+      ]
    },
    {
       "name": "Faido",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "فايدو"
+         }
+      ]
    },
    {
       "name": "Giubiasco",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "جيوبياسكو"
+         }
+      ]
    },
    {
       "name": "Gordola",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "جوردولا"
+         }
+      ]
    },
    {
       "name": "Gravesano",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "غريفسانو"
+         }
+      ]
    },
    {
       "name": "Lavertezzo",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "لافيرتيزو"
+         }
+      ]
    },
    {
       "name": "Leventina District",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "منطقة ليفنتينا"
+         }
+      ]
    },
    {
       "name": "Ligornetto",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "ليجورنيتو"
+         }
+      ]
    },
    {
       "name": "Locarno",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "لوكارنو"
+         }
+      ]
    },
    {
       "name": "Locarno District",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "منطقة لوكارنو"
+         }
+      ]
    },
    {
       "name": "Lodrino",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "لودرينو"
+         }
+      ]
    },
    {
       "name": "Losone",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "وحيد"
+         }
+      ]
    },
    {
       "name": "Lugano",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "لوغانو"
+         }
+      ]
    },
    {
       "name": "Lugano District",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "منطقة لوغانو"
+         }
+      ]
    },
    {
       "name": "Lumino",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "لومينو"
+         }
+      ]
    },
    {
       "name": "Magadino",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "ماجادينو"
+         }
+      ]
    },
    {
       "name": "Malvaglia",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "مالفاليا"
+         }
+      ]
    },
    {
       "name": "Massagno",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "ماسانيو"
+         }
+      ]
    },
    {
       "name": "Melano",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "ميلانو"
+         }
+      ]
    },
    {
       "name": "Melide",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "ميليد"
+         }
+      ]
    },
    {
       "name": "Mendrisio",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "مندريسيو"
+         }
+      ]
    },
    {
       "name": "Mendrisio District",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "منطقة مندريسيو"
+         }
+      ]
    },
    {
       "name": "Minusio",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "مينيسيو"
+         }
+      ]
    },
    {
       "name": "Montagnola",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "مونتانيولا"
+         }
+      ]
    },
    {
       "name": "Monte Carasso",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "مونتي كاراسو"
+         }
+      ]
    },
    {
       "name": "Morbio Inferiore",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "موربيو الأدنى"
+         }
+      ]
    },
    {
       "name": "Muralto",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "مورالتو"
+         }
+      ]
    },
    {
       "name": "Novazzano",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "نوفازانو"
+         }
+      ]
    },
    {
       "name": "Pregassona",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "بريجاسونا"
+         }
+      ]
    },
    {
       "name": "Pura",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "بورا"
+         }
+      ]
    },
    {
       "name": "Riva San Vitale",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "ريفا سان فيتالي"
+         }
+      ]
    },
    {
       "name": "Riviera District",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "منطقة ريفييرا"
+         }
+      ]
    },
    {
       "name": "Sementina",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "سيمينتينا"
+         }
+      ]
    },
    {
       "name": "Sorengo",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "سورينجو"
+         }
+      ]
    },
    {
       "name": "Stabio",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "ستابيو"
+         }
+      ]
    },
    {
       "name": "Tesserete",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "تيسيريتي"
+         }
+      ]
    },
    {
       "name": "Vallemaggia District",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "منطقة فاليماجيا"
+         }
+      ]
    },
    {
       "name": "Verscio",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "فيرسيو"
+         }
+      ]
    },
    {
       "name": "Viganello",
       "countryCode": "CH",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "فيجانيلو"
+         }
+      ]
    }
 ]

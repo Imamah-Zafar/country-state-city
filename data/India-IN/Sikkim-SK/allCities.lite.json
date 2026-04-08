@@ -2,61 +2,121 @@
    {
       "name": "East District",
       "countryCode": "IN",
-      "stateCode": "SK"
+      "stateCode": "SK",
+      "locales": [
+         {
+            "AR": "منطقة الشرق"
+         }
+      ]
    },
    {
       "name": "Gangtok",
       "countryCode": "IN",
-      "stateCode": "SK"
+      "stateCode": "SK",
+      "locales": [
+         {
+            "AR": "جانجتوك"
+         }
+      ]
    },
    {
       "name": "Gyalshing",
       "countryCode": "IN",
-      "stateCode": "SK"
+      "stateCode": "SK",
+      "locales": [
+         {
+            "AR": "جيلشينغ"
+         }
+      ]
    },
    {
       "name": "Jorethang",
       "countryCode": "IN",
-      "stateCode": "SK"
+      "stateCode": "SK",
+      "locales": [
+         {
+            "AR": "جوريتانج"
+         }
+      ]
    },
    {
       "name": "Mangan",
       "countryCode": "IN",
-      "stateCode": "SK"
+      "stateCode": "SK",
+      "locales": [
+         {
+            "AR": "مانجان"
+         }
+      ]
    },
    {
       "name": "Namchi",
       "countryCode": "IN",
-      "stateCode": "SK"
+      "stateCode": "SK",
+      "locales": [
+         {
+            "AR": "نامتشي"
+         }
+      ]
    },
    {
       "name": "Naya Bazar",
       "countryCode": "IN",
-      "stateCode": "SK"
+      "stateCode": "SK",
+      "locales": [
+         {
+            "AR": "نايا بازار"
+         }
+      ]
    },
    {
       "name": "North District",
       "countryCode": "IN",
-      "stateCode": "SK"
+      "stateCode": "SK",
+      "locales": [
+         {
+            "AR": "منطقة الشمال"
+         }
+      ]
    },
    {
       "name": "Rangpo",
       "countryCode": "IN",
-      "stateCode": "SK"
+      "stateCode": "SK",
+      "locales": [
+         {
+            "AR": "رانجبو"
+         }
+      ]
    },
    {
       "name": "Singtam",
       "countryCode": "IN",
-      "stateCode": "SK"
+      "stateCode": "SK",
+      "locales": [
+         {
+            "AR": "سينغتام"
+         }
+      ]
    },
    {
       "name": "South District",
       "countryCode": "IN",
-      "stateCode": "SK"
+      "stateCode": "SK",
+      "locales": [
+         {
+            "AR": "منطقة الجنوب"
+         }
+      ]
    },
    {
       "name": "West District",
       "countryCode": "IN",
-      "stateCode": "SK"
+      "stateCode": "SK",
+      "locales": [
+         {
+            "AR": "المنطقة الغربية"
+         }
+      ]
    }
 ]

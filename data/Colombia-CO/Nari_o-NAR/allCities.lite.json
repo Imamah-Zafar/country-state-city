@@ -2,321 +2,641 @@
    {
       "name": "Aldana",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "الدانا"
+         }
+      ]
    },
    {
       "name": "Ancuya",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "أنكويا"
+         }
+      ]
    },
    {
       "name": "Arboleda",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "أربوليدا"
+         }
+      ]
    },
    {
       "name": "Barbacoas",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "بارباكواس"
+         }
+      ]
    },
    {
       "name": "Belén",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "بيلين"
+         }
+      ]
    },
    {
       "name": "Buesaco",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "بوساكو"
+         }
+      ]
    },
    {
       "name": "Chachagüí",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "تشاتشاغوي"
+         }
+      ]
    },
    {
       "name": "Colón",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "كولون"
+         }
+      ]
    },
    {
       "name": "Consaca",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "كونساكا"
+         }
+      ]
    },
    {
       "name": "Contadero",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "كونتاديرو"
+         }
+      ]
    },
    {
       "name": "Cuaspud",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "كاسبود"
+         }
+      ]
    },
    {
       "name": "Cumbal",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "كومبال"
+         }
+      ]
    },
    {
       "name": "Cumbitara",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "كومبيتارا"
+         }
+      ]
    },
    {
       "name": "Córdoba",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "قرطبة"
+         }
+      ]
    },
    {
       "name": "El Charco",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "التشاركو"
+         }
+      ]
    },
    {
       "name": "El Peñol",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "البينيول"
+         }
+      ]
    },
    {
       "name": "El Rosario",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "إل روزاريو"
+         }
+      ]
    },
    {
       "name": "El Tablón de Gómez",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "التابلون دي غوميز"
+         }
+      ]
    },
    {
       "name": "El Tambo",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "التامبو"
+         }
+      ]
    },
    {
       "name": "Francisco Pizarro",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "فرانسيسكو بيزارو"
+         }
+      ]
    },
    {
       "name": "Funes",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "فونيس"
+         }
+      ]
    },
    {
       "name": "Guachucal",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "غواتشوكال"
+         }
+      ]
    },
    {
       "name": "Guaitarilla",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "جيتاريلا"
+         }
+      ]
    },
    {
       "name": "Gualmatán",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "جوالماتان"
+         }
+      ]
    },
    {
       "name": "Iles",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "جزر"
+         }
+      ]
    },
    {
       "name": "Imués",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "إيموييس"
+         }
+      ]
    },
    {
       "name": "Ipiales",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "إبياليس"
+         }
+      ]
    },
    {
       "name": "La Cruz",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "لا كروز"
+         }
+      ]
    },
    {
       "name": "La Florida",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "لا فلوريدا"
+         }
+      ]
    },
    {
       "name": "La Llanada",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "لا يانادا"
+         }
+      ]
    },
    {
       "name": "La Tola",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "لا تولا"
+         }
+      ]
    },
    {
       "name": "La Unión",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "لا يونيون"
+         }
+      ]
    },
    {
       "name": "Leiva",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "ليفا"
+         }
+      ]
    },
    {
       "name": "Linares",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "ليناريس"
+         }
+      ]
    },
    {
       "name": "Los Andes",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "لوس الانديز"
+         }
+      ]
    },
    {
       "name": "Magüí Payán",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "ماجوي بايان"
+         }
+      ]
    },
    {
       "name": "Mallama",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "مالاما"
+         }
+      ]
    },
    {
       "name": "Mosquera",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "موسكيرا"
+         }
+      ]
    },
    {
       "name": "Nariño",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "نارينيو"
+         }
+      ]
    },
    {
       "name": "Olaya Herrera",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "أولايا هيريرا"
+         }
+      ]
    },
    {
       "name": "Ospina",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "أوسبينا"
+         }
+      ]
    },
    {
       "name": "Pasto",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "باستو"
+         }
+      ]
    },
    {
       "name": "Policarpa",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "بوليكاربا"
+         }
+      ]
    },
    {
       "name": "Potosí",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "بوتوسي"
+         }
+      ]
    },
    {
       "name": "Providencia",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "بروفيدنسيا"
+         }
+      ]
    },
    {
       "name": "Puerres",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "بويريس"
+         }
+      ]
    },
    {
       "name": "Pupiales",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "الشرنقة"
+         }
+      ]
    },
    {
       "name": "Ricaurte",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "ريكورتي"
+         }
+      ]
    },
    {
       "name": "Roberto Payán",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "روبرتو بايان"
+         }
+      ]
    },
    {
       "name": "Samaniego",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "سامانييغو"
+         }
+      ]
    },
    {
       "name": "San Bernardo",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "سان برناردو"
+         }
+      ]
    },
    {
       "name": "San José de Albán",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "سان خوسيه دي ألبان"
+         }
+      ]
    },
    {
       "name": "San Lorenzo",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "سان لورينزو"
+         }
+      ]
    },
    {
       "name": "San Pablo",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "سان بابلو"
+         }
+      ]
    },
    {
       "name": "San Pedro de Cartago",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "سان بيدرو دي كارتاجو"
+         }
+      ]
    },
    {
       "name": "Sandoná",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "ساندونا"
+         }
+      ]
    },
    {
       "name": "Santa Bárbara",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "سانتا باربرا"
+         }
+      ]
    },
    {
       "name": "Santacruz",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "سانتاكروز"
+         }
+      ]
    },
    {
       "name": "Sapuyes",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "سابويز"
+         }
+      ]
    },
    {
       "name": "Taminango",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "تامينانجو"
+         }
+      ]
    },
    {
       "name": "Tangua",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "تانغوا"
+         }
+      ]
    },
    {
       "name": "Tumaco",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "توماكو"
+         }
+      ]
    },
    {
       "name": "Túquerres",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "توكيريس"
+         }
+      ]
    },
    {
       "name": "Yacuanquer",
       "countryCode": "CO",
-      "stateCode": "NAR"
+      "stateCode": "NAR",
+      "locales": [
+         {
+            "AR": "ياكوانكير"
+         }
+      ]
    }
 ]

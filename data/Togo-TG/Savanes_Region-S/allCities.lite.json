@@ -2,11 +2,21 @@
    {
       "name": "Dapaong",
       "countryCode": "TG",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "داباونج"
+         }
+      ]
    },
    {
       "name": "Sansanné-Mango",
       "countryCode": "TG",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "سانساني مانجو"
+         }
+      ]
    }
 ]

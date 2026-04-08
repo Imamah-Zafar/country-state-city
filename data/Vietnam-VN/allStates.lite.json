@@ -2,316 +2,631 @@
    {
       "name": "Lai Châu",
       "isoCode": "01",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "لاي تشاو"
+         }
+      ]
    },
    {
       "name": "Lào Cai",
       "isoCode": "02",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "لاو كاي"
+         }
+      ]
    },
    {
       "name": "Hà Giang",
       "isoCode": "03",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "ها جيانج"
+         }
+      ]
    },
    {
       "name": "Cao Bằng",
       "isoCode": "04",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "تساو بانج"
+         }
+      ]
    },
    {
       "name": "Sơn La",
       "isoCode": "05",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "سان لا"
+         }
+      ]
    },
    {
       "name": "Yên Bái",
       "isoCode": "06",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "يين باي"
+         }
+      ]
    },
    {
       "name": "Tuyên Quang",
       "isoCode": "07",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "توين كوانج"
+         }
+      ]
    },
    {
       "name": "Lạng Sơn",
       "isoCode": "09",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "لانج سون"
+         }
+      ]
    },
    {
       "name": "Quảng Ninh",
       "isoCode": "13",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "كوانج نينه"
+         }
+      ]
    },
    {
       "name": "Hòa Bình",
       "isoCode": "14",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "هوا بينه"
+         }
+      ]
    },
    {
       "name": "Ninh Bình",
       "isoCode": "18",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "نينه بينه"
+         }
+      ]
    },
    {
       "name": "Thái Bình",
       "isoCode": "20",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "ثاي بينه"
+         }
+      ]
    },
    {
       "name": "Thanh Hóa",
       "isoCode": "21",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "ثانه هوا"
+         }
+      ]
    },
    {
       "name": "Nghệ An",
       "isoCode": "22",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "نغي آن"
+         }
+      ]
    },
    {
       "name": "Hà Tĩnh",
       "isoCode": "23",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "ها تينه"
+         }
+      ]
    },
    {
       "name": "Quảng Bình",
       "isoCode": "24",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "كوانج بينه"
+         }
+      ]
    },
    {
       "name": "Quảng Trị",
       "isoCode": "25",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "كوانج ترو"
+         }
+      ]
    },
    {
       "name": "Thừa Thiên-Huế",
       "isoCode": "26",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "ثيا ثين هوي"
+         }
+      ]
    },
    {
       "name": "Quảng Nam",
       "isoCode": "27",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "كوانج نام"
+         }
+      ]
    },
    {
       "name": "Kon Tum",
       "isoCode": "28",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "كون توم"
+         }
+      ]
    },
    {
       "name": "Quảng Ngãi",
       "isoCode": "29",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "كوانج نجاي"
+         }
+      ]
    },
    {
       "name": "Gia Lai",
       "isoCode": "30",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "جيا لاي"
+         }
+      ]
    },
    {
       "name": "Bình Định",
       "isoCode": "31",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "بينه أونه"
+         }
+      ]
    },
    {
       "name": "Phú Yên",
       "isoCode": "32",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "فو ين"
+         }
+      ]
    },
    {
       "name": "Đắk Lắk",
       "isoCode": "33",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "Đắk ليك"
+         }
+      ]
    },
    {
       "name": "Khánh Hòa",
       "isoCode": "34",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "خانه هوا"
+         }
+      ]
    },
    {
       "name": "Lâm Đồng",
       "isoCode": "35",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "لام دونغ"
+         }
+      ]
    },
    {
       "name": "Ninh Thuận",
       "isoCode": "36",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "نينه ثون"
+         }
+      ]
    },
    {
       "name": "Tây Ninh",
       "isoCode": "37",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "تاي نينه"
+         }
+      ]
    },
    {
       "name": "Đồng Nai",
       "isoCode": "39",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "دونغ ناي"
+         }
+      ]
    },
    {
       "name": "Bình Thuận",
       "isoCode": "40",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "بينه ثون"
+         }
+      ]
    },
    {
       "name": "Long An",
       "isoCode": "41",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "لونغ آن"
+         }
+      ]
    },
    {
       "name": "Bà Rịa-Vũng Tàu",
       "isoCode": "43",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "با ريا فونج تاو"
+         }
+      ]
    },
    {
       "name": "An Giang",
       "isoCode": "44",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "ان جيانج"
+         }
+      ]
    },
    {
       "name": "Đồng Tháp",
       "isoCode": "45",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "Đồng ثاب"
+         }
+      ]
    },
    {
       "name": "Tiền Giang",
       "isoCode": "46",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "تيان جيانج"
+         }
+      ]
    },
    {
       "name": "Kiên Giang",
       "isoCode": "47",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "كين جيانج"
+         }
+      ]
    },
    {
       "name": "Vĩnh Long",
       "isoCode": "49",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "فينه لونج"
+         }
+      ]
    },
    {
       "name": "Bến Tre",
       "isoCode": "50",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "بن تري"
+         }
+      ]
    },
    {
       "name": "Trà Vinh",
       "isoCode": "51",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "ترا فينه"
+         }
+      ]
    },
    {
       "name": "Sóc Trăng",
       "isoCode": "52",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "سوك ترانج"
+         }
+      ]
    },
    {
       "name": "Bắc Kạn",
       "isoCode": "53",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "باك كان"
+         }
+      ]
    },
    {
       "name": "Bắc Giang",
       "isoCode": "54",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "بيك جيانج"
+         }
+      ]
    },
    {
       "name": "Bạc Liêu",
       "isoCode": "55",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "باك ليو"
+         }
+      ]
    },
    {
       "name": "Bắc Ninh",
       "isoCode": "56",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "باك نينه"
+         }
+      ]
    },
    {
       "name": "Bình Dương",
       "isoCode": "57",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "بينه دونغ"
+         }
+      ]
    },
    {
       "name": "Bình Phước",
       "isoCode": "58",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "بينه فوك"
+         }
+      ]
    },
    {
       "name": "Cà Mau",
       "isoCode": "59",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "كا ماو"
+         }
+      ]
    },
    {
       "name": "Hải Dương",
       "isoCode": "61",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "هاي دونغ"
+         }
+      ]
    },
    {
       "name": "Hà Nam",
       "isoCode": "63",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "ها نام"
+         }
+      ]
    },
    {
       "name": "Hưng Yên",
       "isoCode": "66",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "هونغ ين"
+         }
+      ]
    },
    {
       "name": "Nam Định",
       "isoCode": "67",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "نام أونه"
+         }
+      ]
    },
    {
       "name": "Phú Thọ",
       "isoCode": "68",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "فو ثو"
+         }
+      ]
    },
    {
       "name": "Thái Nguyên",
       "isoCode": "69",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "ثاي نجوين"
+         }
+      ]
    },
    {
       "name": "Vĩnh Phúc",
       "isoCode": "70",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "فينه فوك"
+         }
+      ]
    },
    {
       "name": "Điện Biên",
       "isoCode": "71",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "ديان بيان"
+         }
+      ]
    },
    {
       "name": "Đắk Nông",
       "isoCode": "72",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "Đắk نونج"
+         }
+      ]
    },
    {
       "name": "Hậu Giang",
       "isoCode": "73",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "هوو جيانج"
+         }
+      ]
    },
    {
       "name": "Cần Thơ",
       "isoCode": "CT",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "كان ثو"
+         }
+      ]
    },
    {
       "name": "Đà Nẵng",
       "isoCode": "DN",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "دا نونج"
+         }
+      ]
    },
    {
       "name": "Hà Nội",
       "isoCode": "HN",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "ها ني"
+         }
+      ]
    },
    {
       "name": "Hải Phòng",
       "isoCode": "HP",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "هاي فونج"
+         }
+      ]
    },
    {
       "name": "Hồ Chí Minh",
       "isoCode": "SG",
-      "countryCode": "VN"
+      "countryCode": "VN",
+      "locales": [
+         {
+            "AR": "هو تشي مينه"
+         }
+      ]
    }
 ]

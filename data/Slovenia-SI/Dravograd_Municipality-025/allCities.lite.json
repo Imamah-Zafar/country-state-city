@@ -2,6 +2,11 @@
    {
       "name": "Dravograd",
       "countryCode": "SI",
-      "stateCode": "025"
+      "stateCode": "025",
+      "locales": [
+         {
+            "AR": "درافوغراد"
+         }
+      ]
    }
 ]

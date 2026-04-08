@@ -2,6 +2,11 @@
    {
       "name": "Starše",
       "countryCode": "SI",
-      "stateCode": "115"
+      "stateCode": "115",
+      "locales": [
+         {
+            "AR": "ستارسي"
+         }
+      ]
    }
 ]

@@ -2,36 +2,71 @@
    {
       "name": "Al Quşayr",
       "countryCode": "EG",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "القصير"
+         }
+      ]
    },
    {
       "name": "El Gouna",
       "countryCode": "EG",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "الجونة"
+         }
+      ]
    },
    {
       "name": "Hurghada",
       "countryCode": "EG",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "الغردقة"
+         }
+      ]
    },
    {
       "name": "Makadi Bay",
       "countryCode": "EG",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "خليج مكادي"
+         }
+      ]
    },
    {
       "name": "Marsa Alam",
       "countryCode": "EG",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "مرسى علم"
+         }
+      ]
    },
    {
       "name": "Ras Gharib",
       "countryCode": "EG",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "رأس غارب"
+         }
+      ]
    },
    {
       "name": "Safaga",
       "countryCode": "EG",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "سفاجا"
+         }
+      ]
    }
 ]

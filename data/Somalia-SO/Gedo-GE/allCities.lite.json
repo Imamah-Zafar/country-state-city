@@ -2,16 +2,31 @@
    {
       "name": "Baardheere",
       "countryCode": "SO",
-      "stateCode": "GE"
+      "stateCode": "GE",
+      "locales": [
+         {
+            "AR": "بارديري"
+         }
+      ]
    },
    {
       "name": "Garbahaarrey",
       "countryCode": "SO",
-      "stateCode": "GE"
+      "stateCode": "GE",
+      "locales": [
+         {
+            "AR": "جارباهاري"
+         }
+      ]
    },
    {
       "name": "Luuq",
       "countryCode": "SO",
-      "stateCode": "GE"
+      "stateCode": "GE",
+      "locales": [
+         {
+            "AR": "لوق"
+         }
+      ]
    }
 ]

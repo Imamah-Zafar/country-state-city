@@ -2,6 +2,11 @@
    {
       "name": "Aioun",
       "countryCode": "MR",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "العيون"
+         }
+      ]
    }
 ]

@@ -2,736 +2,1471 @@
    {
       "name": "Adunații-Copăceni",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "Adunatii-Copăceni"
+         }
+      ]
    },
    {
       "name": "Bolintin Deal",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "صفقة بولنتين"
+         }
+      ]
    },
    {
       "name": "Bolintin Vale",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "بولنتين فالي"
+         }
+      ]
    },
    {
       "name": "Braniștea",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "برانيتيا"
+         }
+      ]
    },
    {
       "name": "Brăniștari",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "برانيتاري"
+         }
+      ]
    },
    {
       "name": "Bucşani",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "بوكشاني"
+         }
+      ]
    },
    {
       "name": "Bulbucata",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "بولبوكاتا"
+         }
+      ]
    },
    {
       "name": "Buturugeni",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "بوتوروجيني"
+         }
+      ]
    },
    {
       "name": "Bâcu",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "باكو"
+         }
+      ]
    },
    {
       "name": "Băneasa",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "بنيسا"
+         }
+      ]
    },
    {
       "name": "Cartojani",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كارتوجاني"
+         }
+      ]
    },
    {
       "name": "Cetatea",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "الحيتان"
+         }
+      ]
    },
    {
       "name": "Chiriacu",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "شيرياكو"
+         }
+      ]
    },
    {
       "name": "Clejani",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كليجاني"
+         }
+      ]
    },
    {
       "name": "Colibaşi",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كوليباشي"
+         }
+      ]
    },
    {
       "name": "Comana",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومانا"
+         }
+      ]
    },
    {
       "name": "Comuna Adunaţii-Copăceni",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا Adunaţii-Copăceni"
+         }
+      ]
    },
    {
       "name": "Comuna Bolintin Deal",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "صفقة كومونا بولنتين"
+         }
+      ]
    },
    {
       "name": "Comuna Bucşani",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا بوكشاني"
+         }
+      ]
    },
    {
       "name": "Comuna Bulbucata",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا بولبوكاتا"
+         }
+      ]
    },
    {
       "name": "Comuna Buturugeni",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا بوتروجيني"
+         }
+      ]
    },
    {
       "name": "Comuna Băneasa",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا بانياسا"
+         }
+      ]
    },
    {
       "name": "Comuna Clejani",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا كليجاني"
+         }
+      ]
    },
    {
       "name": "Comuna Colibaşi",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا كوليباشي"
+         }
+      ]
    },
    {
       "name": "Comuna Comana",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا كومانا"
+         }
+      ]
    },
    {
       "name": "Comuna Cosoba",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا كوسوبا"
+         }
+      ]
    },
    {
       "name": "Comuna Crevedia Mare",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا كريفيديا ماري"
+         }
+      ]
    },
    {
       "name": "Comuna Călugăreni",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا كالوغاريني"
+         }
+      ]
    },
    {
       "name": "Comuna Daia",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا ضياء"
+         }
+      ]
    },
    {
       "name": "Comuna Frăteşti",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا فراتيشتي"
+         }
+      ]
    },
    {
       "name": "Comuna Ghimpaţi",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا غيمباتي"
+         }
+      ]
    },
    {
       "name": "Comuna Gogoşari",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا جوجوساري"
+         }
+      ]
    },
    {
       "name": "Comuna Gostinu",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا جوستينو"
+         }
+      ]
    },
    {
       "name": "Comuna Goştinari",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا جوستيناري"
+         }
+      ]
    },
    {
       "name": "Comuna Greaca",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا اليونان"
+         }
+      ]
    },
    {
       "name": "Comuna Grădinari",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا غراديناري"
+         }
+      ]
    },
    {
       "name": "Comuna Gãiseni",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا جايسيني"
+         }
+      ]
    },
    {
       "name": "Comuna Găujani",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا غوجاني"
+         }
+      ]
    },
    {
       "name": "Comuna Herăşti",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "مجتمع هيراشتي"
+         }
+      ]
    },
    {
       "name": "Comuna Hotarele",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا هوتاريلي"
+         }
+      ]
    },
    {
       "name": "Comuna Iepureşti",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا إيبوريستي"
+         }
+      ]
    },
    {
       "name": "Comuna Isvoarele",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا إسفاريلي"
+         }
+      ]
    },
    {
       "name": "Comuna Izvoarele",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا إزفوريلي"
+         }
+      ]
    },
    {
       "name": "Comuna Joiţa",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا جويتا"
+         }
+      ]
    },
    {
       "name": "Comuna Letca Nouă",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا ليتكا نوا"
+         }
+      ]
    },
    {
       "name": "Comuna Malu",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا مالو"
+         }
+      ]
    },
    {
       "name": "Comuna Mihai Bravu",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا ميهاي برافو"
+         }
+      ]
    },
    {
       "name": "Comuna Mârşa",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا مارسا"
+         }
+      ]
    },
    {
       "name": "Comuna Ogrezeni",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا أوغريزيني"
+         }
+      ]
    },
    {
       "name": "Comuna Oinacu",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا أويناكو"
+         }
+      ]
    },
    {
       "name": "Comuna Prundu",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا بروندو"
+         }
+      ]
    },
    {
       "name": "Comuna Putineiu",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا بوتينيو"
+         }
+      ]
    },
    {
       "name": "Comuna Roata De Jos",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا رواتا دي جوس"
+         }
+      ]
    },
    {
       "name": "Comuna Răsuceni",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا روسوسيني"
+         }
+      ]
    },
    {
       "name": "Comuna Schitu",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا شيتو"
+         }
+      ]
    },
    {
       "name": "Comuna Singureni",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا سينجوريني"
+         }
+      ]
    },
    {
       "name": "Comuna Slobozia",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا سلوبوزيا"
+         }
+      ]
    },
    {
       "name": "Comuna Stoeneşti",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "مجتمع ستونيستي"
+         }
+      ]
    },
    {
       "name": "Comuna Stăneşti",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "مجتمع ستانيستي"
+         }
+      ]
    },
    {
       "name": "Comuna Săbăreni",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا ساباريني"
+         }
+      ]
    },
    {
       "name": "Comuna Toporu",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا توبورو"
+         }
+      ]
    },
    {
       "name": "Comuna Ulmi",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا أولمي"
+         }
+      ]
    },
    {
       "name": "Comuna Valea Dragului",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا فاليا دراجولوي"
+         }
+      ]
    },
    {
       "name": "Comuna Vedea",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا فيديا"
+         }
+      ]
    },
    {
       "name": "Comuna Vânătorii Mici",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "Comuna Vânătorii Mici"
+         }
+      ]
    },
    {
       "name": "Comuna Vărăşti",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كومونا فاراستي"
+         }
+      ]
    },
    {
       "name": "Comună Floreşti-Stoeneşti",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "مجتمع Floreşti-Stoeneşti"
+         }
+      ]
    },
    {
       "name": "Copaciu",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كوباسيو"
+         }
+      ]
    },
    {
       "name": "Cosoba",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كوسوبا"
+         }
+      ]
    },
    {
       "name": "Crevedia Mare",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كريفيديا ماري"
+         }
+      ]
    },
    {
       "name": "Cucuruzu",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كوكوروزو"
+         }
+      ]
    },
    {
       "name": "Câmpurelu",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كامبيوريلو"
+         }
+      ]
    },
    {
       "name": "Călugăreni",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كالوغاريني"
+         }
+      ]
    },
    {
       "name": "Căscioarele",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "كاسيواريلي"
+         }
+      ]
    },
    {
       "name": "Daia",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "ضياء"
+         }
+      ]
    },
    {
       "name": "Dealu",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "ديلو"
+         }
+      ]
    },
    {
       "name": "Dobreni",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "دوبريني"
+         }
+      ]
    },
    {
       "name": "Dărăști-Vlașca",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "Dărăşti-Vlaşca"
+         }
+      ]
    },
    {
       "name": "Falaștoaca",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "فالاتواكا"
+         }
+      ]
    },
    {
       "name": "Florești",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "فلوريتي"
+         }
+      ]
    },
    {
       "name": "Frăteşti",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "frăteşti"
+         }
+      ]
    },
    {
       "name": "Ghimpați",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "غيمباتي"
+         }
+      ]
    },
    {
       "name": "Giurgiu",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "جورجيو"
+         }
+      ]
    },
    {
       "name": "Gogoşari",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "جوجوساري"
+         }
+      ]
    },
    {
       "name": "Gostinari",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "جوستيناري"
+         }
+      ]
    },
    {
       "name": "Gostinu",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "جوستينو"
+         }
+      ]
    },
    {
       "name": "Goştinari-Văcăreşti",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "Goştinari-Văcăreşti"
+         }
+      ]
    },
    {
       "name": "Greaca",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "اليونان"
+         }
+      ]
    },
    {
       "name": "Grădinari",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "غراديناري"
+         }
+      ]
    },
    {
       "name": "Grădiștea",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "السعادة"
+         }
+      ]
    },
    {
       "name": "Găiseni",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "جيسيني"
+         }
+      ]
    },
    {
       "name": "Găujani",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "غوجاني"
+         }
+      ]
    },
    {
       "name": "Herăști",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "هيراتي"
+         }
+      ]
    },
    {
       "name": "Hotarele",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "هوتاريلي"
+         }
+      ]
    },
    {
       "name": "Hulubești",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "هولوبيشتي"
+         }
+      ]
    },
    {
       "name": "Icoana",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "إيكونا"
+         }
+      ]
    },
    {
       "name": "Iepureşti",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "إيبوريستي"
+         }
+      ]
    },
    {
       "name": "Izvoarele",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "إزفوريلي"
+         }
+      ]
    },
    {
       "name": "Joiţa",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "جويتا"
+         }
+      ]
    },
    {
       "name": "Letca Nouă",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "ليتكا نوا"
+         }
+      ]
    },
    {
       "name": "Letca Veche",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "ليتكا فيتشي"
+         }
+      ]
    },
    {
       "name": "Malu",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "مالو"
+         }
+      ]
    },
    {
       "name": "Malu Spart",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "مالو سبارت"
+         }
+      ]
    },
    {
       "name": "Mihai Bravu",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "ميهاي برافو"
+         }
+      ]
    },
    {
       "name": "Mihai Vodă",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "ميهاي فودا"
+         }
+      ]
    },
    {
       "name": "Mihăileşti",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "ميهايليستي"
+         }
+      ]
    },
    {
       "name": "Milcovățu",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "ميلكوفاتو"
+         }
+      ]
    },
    {
       "name": "Municipiul Giurgiu",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "بلدية جورجيو"
+         }
+      ]
    },
    {
       "name": "Mârşa",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "مرسى"
+         }
+      ]
    },
    {
       "name": "Naipu",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "نايبو"
+         }
+      ]
    },
    {
       "name": "Novaci",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "نوفاتشي"
+         }
+      ]
    },
    {
       "name": "Ogrezeni",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "أوجريزيني"
+         }
+      ]
    },
    {
       "name": "Oinacu",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "أويناكو"
+         }
+      ]
    },
    {
       "name": "Oraş Bolintin-Vale",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "أوراس بولينتين فالي"
+         }
+      ]
    },
    {
       "name": "Oraş Mihãileşti",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "أوراس ميهايليستي"
+         }
+      ]
    },
    {
       "name": "Palanca",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "بالانكا"
+         }
+      ]
    },
    {
       "name": "Pietrele",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "بيتريل"
+         }
+      ]
    },
    {
       "name": "Pietrișu",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "بيتريسو"
+         }
+      ]
    },
    {
       "name": "Plopșoru",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "بلوبورو"
+         }
+      ]
    },
    {
       "name": "Popești",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "بوبشتي"
+         }
+      ]
    },
    {
       "name": "Prundu",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "بروندو"
+         }
+      ]
    },
    {
       "name": "Puieni",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "بوييني"
+         }
+      ]
    },
    {
       "name": "Putineiu",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "بوتينيو"
+         }
+      ]
    },
    {
       "name": "Pădureni",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "بادوريني"
+         }
+      ]
    },
    {
       "name": "Remuș",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "ارسل"
+         }
+      ]
    },
    {
       "name": "Roata de Jos",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "رواتا دي جوس"
+         }
+      ]
    },
    {
       "name": "Răsuceni",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "راسوسيني"
+         }
+      ]
    },
    {
       "name": "Sadina",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "سادينا"
+         }
+      ]
    },
    {
       "name": "Schitu",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "شيتو"
+         }
+      ]
    },
    {
       "name": "Singureni",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "سينجوريني"
+         }
+      ]
    },
    {
       "name": "Slobozia",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "سلوبوزيا"
+         }
+      ]
    },
    {
       "name": "Stoeneşti",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "ستونيستي"
+         }
+      ]
    },
    {
       "name": "Stăneşti",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "ستانيشتي"
+         }
+      ]
    },
    {
       "name": "Săbăreni",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "ساباريني"
+         }
+      ]
    },
    {
       "name": "Toporu",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "توبورو"
+         }
+      ]
    },
    {
       "name": "Trestieni",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "تريستيني"
+         }
+      ]
    },
    {
       "name": "Tântava",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "تانتافا"
+         }
+      ]
    },
    {
       "name": "Ulmi",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "أولمي"
+         }
+      ]
    },
    {
       "name": "Uzunu",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "أوزونو"
+         }
+      ]
    },
    {
       "name": "Valea Dragului",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "فاليا دراجولوي"
+         }
+      ]
    },
    {
       "name": "Vedea",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "فيديا"
+         }
+      ]
    },
    {
       "name": "Vieru",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "فييرو"
+         }
+      ]
    },
    {
       "name": "Vlad Țepeș",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "فلاد شيبيش"
+         }
+      ]
    },
    {
       "name": "Vânătorii Mari",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "فاناتوري ماري"
+         }
+      ]
    },
    {
       "name": "Vânătorii Mici",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "فاناتوري ميسي"
+         }
+      ]
    },
    {
       "name": "Vărăşti",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "في الحقيقة"
+         }
+      ]
    },
    {
       "name": "Zorile",
       "countryCode": "RO",
-      "stateCode": "GR"
+      "stateCode": "GR",
+      "locales": [
+         {
+            "AR": "زوريلي"
+         }
+      ]
    }
 ]

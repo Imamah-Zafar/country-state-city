@@ -2,36 +2,71 @@
    {
       "name": "El Palmar",
       "countryCode": "DO",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "إل بالمار"
+         }
+      ]
    },
    {
       "name": "Galván",
       "countryCode": "DO",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "جالفان"
+         }
+      ]
    },
    {
       "name": "La Uvilla",
       "countryCode": "DO",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "لا أوفيلا"
+         }
+      ]
    },
    {
       "name": "Los Ríos",
       "countryCode": "DO",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "لوس ريوس"
+         }
+      ]
    },
    {
       "name": "Neiba",
       "countryCode": "DO",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "نيبا"
+         }
+      ]
    },
    {
       "name": "Tamayo",
       "countryCode": "DO",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "تامايو"
+         }
+      ]
    },
    {
       "name": "Villa Jaragua",
       "countryCode": "DO",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "فيلا جاراجوا"
+         }
+      ]
    }
 ]

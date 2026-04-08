@@ -2,16 +2,31 @@
    {
       "name": "Las Terrenas",
       "countryCode": "DO",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "لاس تيريناس"
+         }
+      ]
    },
    {
       "name": "Samaná",
       "countryCode": "DO",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "سامانا"
+         }
+      ]
    },
    {
       "name": "Sánchez",
       "countryCode": "DO",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "سانشيز"
+         }
+      ]
    }
 ]

@@ -2,96 +2,191 @@
    {
       "name": "Central Region",
       "isoCode": "1",
-      "countryCode": "NP"
+      "countryCode": "NP",
+      "locales": [
+         {
+            "AR": "المنطقة الوسطى"
+         }
+      ]
    },
    {
       "name": "Mid-Western Region",
       "isoCode": "2",
-      "countryCode": "NP"
+      "countryCode": "NP",
+      "locales": [
+         {
+            "AR": "المنطقة الغربية الوسطى"
+         }
+      ]
    },
    {
       "name": "Western Region",
       "isoCode": "3",
-      "countryCode": "NP"
+      "countryCode": "NP",
+      "locales": [
+         {
+            "AR": "المنطقة الغربية"
+         }
+      ]
    },
    {
       "name": "Eastern Development Region",
       "isoCode": "4",
-      "countryCode": "NP"
+      "countryCode": "NP",
+      "locales": [
+         {
+            "AR": "المنطقة التنموية الشرقية"
+         }
+      ]
    },
    {
       "name": "Far-Western Development Region",
       "isoCode": "5",
-      "countryCode": "NP"
+      "countryCode": "NP",
+      "locales": [
+         {
+            "AR": "منطقة التنمية الغربية القصوى"
+         }
+      ]
    },
    {
       "name": "Bagmati Zone",
       "isoCode": "BA",
-      "countryCode": "NP"
+      "countryCode": "NP",
+      "locales": [
+         {
+            "AR": "منطقة باجماتي"
+         }
+      ]
    },
    {
       "name": "Bheri Zone",
       "isoCode": "BH",
-      "countryCode": "NP"
+      "countryCode": "NP",
+      "locales": [
+         {
+            "AR": "منطقة بحري"
+         }
+      ]
    },
    {
       "name": "Dhaulagiri Zone",
       "isoCode": "DH",
-      "countryCode": "NP"
+      "countryCode": "NP",
+      "locales": [
+         {
+            "AR": "منطقة داولاجيري"
+         }
+      ]
    },
    {
       "name": "Gandaki Zone",
       "isoCode": "GA",
-      "countryCode": "NP"
+      "countryCode": "NP",
+      "locales": [
+         {
+            "AR": "منطقة غانداكي"
+         }
+      ]
    },
    {
       "name": "Janakpur Zone",
       "isoCode": "JA",
-      "countryCode": "NP"
+      "countryCode": "NP",
+      "locales": [
+         {
+            "AR": "منطقة جاناكبور"
+         }
+      ]
    },
    {
       "name": "Karnali Zone",
       "isoCode": "KA",
-      "countryCode": "NP"
+      "countryCode": "NP",
+      "locales": [
+         {
+            "AR": "منطقة كارنالي"
+         }
+      ]
    },
    {
       "name": "Kosi Zone",
       "isoCode": "KO",
-      "countryCode": "NP"
+      "countryCode": "NP",
+      "locales": [
+         {
+            "AR": "منطقة كوسي"
+         }
+      ]
    },
    {
       "name": "Lumbini Zone",
       "isoCode": "LU",
-      "countryCode": "NP"
+      "countryCode": "NP",
+      "locales": [
+         {
+            "AR": "منطقة لومبيني"
+         }
+      ]
    },
    {
       "name": "Mahakali Zone",
       "isoCode": "MA",
-      "countryCode": "NP"
+      "countryCode": "NP",
+      "locales": [
+         {
+            "AR": "منطقة ماهاكالي"
+         }
+      ]
    },
    {
       "name": "Mechi Zone",
       "isoCode": "ME",
-      "countryCode": "NP"
+      "countryCode": "NP",
+      "locales": [
+         {
+            "AR": "منطقة ميتشي"
+         }
+      ]
    },
    {
       "name": "Narayani Zone",
       "isoCode": "NA",
-      "countryCode": "NP"
+      "countryCode": "NP",
+      "locales": [
+         {
+            "AR": "منطقة نارياني"
+         }
+      ]
    },
    {
       "name": "Rapti Zone",
       "isoCode": "RA",
-      "countryCode": "NP"
+      "countryCode": "NP",
+      "locales": [
+         {
+            "AR": "منطقة رابتي"
+         }
+      ]
    },
    {
       "name": "Sagarmatha Zone",
       "isoCode": "SA",
-      "countryCode": "NP"
+      "countryCode": "NP",
+      "locales": [
+         {
+            "AR": "منطقة ساجارماثا"
+         }
+      ]
    },
    {
       "name": "Seti Zone",
       "isoCode": "SE",
-      "countryCode": "NP"
+      "countryCode": "NP",
+      "locales": [
+         {
+            "AR": "منطقة سيتي"
+         }
+      ]
    }
 ]

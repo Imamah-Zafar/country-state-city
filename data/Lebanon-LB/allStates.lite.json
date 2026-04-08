@@ -2,41 +2,81 @@
    {
       "name": "Akkar Governorate",
       "isoCode": "AK",
-      "countryCode": "LB"
+      "countryCode": "LB",
+      "locales": [
+         {
+            "AR": "محافظة عكار"
+         }
+      ]
    },
    {
       "name": "North Governorate",
       "isoCode": "AS",
-      "countryCode": "LB"
+      "countryCode": "LB",
+      "locales": [
+         {
+            "AR": "محافظة الشمال"
+         }
+      ]
    },
    {
       "name": "Beirut Governorate",
       "isoCode": "BA",
-      "countryCode": "LB"
+      "countryCode": "LB",
+      "locales": [
+         {
+            "AR": "محافظة بيروت"
+         }
+      ]
    },
    {
       "name": "Baalbek-Hermel Governorate",
       "isoCode": "BH",
-      "countryCode": "LB"
+      "countryCode": "LB",
+      "locales": [
+         {
+            "AR": "محافظة بعلبك الهرمل"
+         }
+      ]
    },
    {
       "name": "Beqaa Governorate",
       "isoCode": "BI",
-      "countryCode": "LB"
+      "countryCode": "LB",
+      "locales": [
+         {
+            "AR": "محافظة البقاع"
+         }
+      ]
    },
    {
       "name": "South Governorate",
       "isoCode": "JA",
-      "countryCode": "LB"
+      "countryCode": "LB",
+      "locales": [
+         {
+            "AR": "محافظة الجنوب"
+         }
+      ]
    },
    {
       "name": "Mount Lebanon Governorate",
       "isoCode": "JL",
-      "countryCode": "LB"
+      "countryCode": "LB",
+      "locales": [
+         {
+            "AR": "محافظة جبل لبنان"
+         }
+      ]
    },
    {
       "name": "Nabatieh Governorate",
       "isoCode": "NA",
-      "countryCode": "LB"
+      "countryCode": "LB",
+      "locales": [
+         {
+            "AR": "محافظة النبطية"
+         }
+      ]
    }
 ]

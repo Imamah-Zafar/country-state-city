@@ -2,6 +2,11 @@
    {
       "name": "Bumba",
       "countryCode": "CD",
-      "stateCode": "MO"
+      "stateCode": "MO",
+      "locales": [
+         {
+            "AR": "بومبا"
+         }
+      ]
    }
 ]

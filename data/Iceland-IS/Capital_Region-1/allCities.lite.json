@@ -2,46 +2,91 @@
    {
       "name": "Garðabær",
       "countryCode": "IS",
-      "stateCode": "1"
+      "stateCode": "1",
+      "locales": [
+         {
+            "AR": "جارابير"
+         }
+      ]
    },
    {
       "name": "Hafnarfjörður",
       "countryCode": "IS",
-      "stateCode": "1"
+      "stateCode": "1",
+      "locales": [
+         {
+            "AR": "هافنارفجورور"
+         }
+      ]
    },
    {
       "name": "Kjósarhreppur",
       "countryCode": "IS",
-      "stateCode": "1"
+      "stateCode": "1",
+      "locales": [
+         {
+            "AR": "كجوسارهيبور"
+         }
+      ]
    },
    {
       "name": "Kópavogur",
       "countryCode": "IS",
-      "stateCode": "1"
+      "stateCode": "1",
+      "locales": [
+         {
+            "AR": "كوبافوغور"
+         }
+      ]
    },
    {
       "name": "Mosfellsbaer",
       "countryCode": "IS",
-      "stateCode": "1"
+      "stateCode": "1",
+      "locales": [
+         {
+            "AR": "موسفيلسبير"
+         }
+      ]
    },
    {
       "name": "Mosfellsbær",
       "countryCode": "IS",
-      "stateCode": "1"
+      "stateCode": "1",
+      "locales": [
+         {
+            "AR": "موسفيلسبير"
+         }
+      ]
    },
    {
       "name": "Reykjavík",
       "countryCode": "IS",
-      "stateCode": "1"
+      "stateCode": "1",
+      "locales": [
+         {
+            "AR": "ريكيافيك"
+         }
+      ]
    },
    {
       "name": "Seltjarnarnes",
       "countryCode": "IS",
-      "stateCode": "1"
+      "stateCode": "1",
+      "locales": [
+         {
+            "AR": "سيلتجارنارنس"
+         }
+      ]
    },
    {
       "name": "Álftanes",
       "countryCode": "IS",
-      "stateCode": "1"
+      "stateCode": "1",
+      "locales": [
+         {
+            "AR": "ألفتانيس"
+         }
+      ]
    }
 ]

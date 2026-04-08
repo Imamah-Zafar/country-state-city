@@ -2,16 +2,31 @@
    {
       "name": "Al Qadarif",
       "countryCode": "SD",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "القضارف"
+         }
+      ]
    },
    {
       "name": "Al Ḩawātah",
       "countryCode": "SD",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "الحواطة"
+         }
+      ]
    },
    {
       "name": "Doka",
       "countryCode": "SD",
-      "stateCode": "GD"
+      "stateCode": "GD",
+      "locales": [
+         {
+            "AR": "دوكا"
+         }
+      ]
    }
 ]

@@ -4,125 +4,215 @@
       "countryCode": "CH",
       "stateCode": "SH",
       "latitude": "47.69763000",
-      "longitude": "8.57431000"
+      "longitude": "8.57431000",
+      "locales": [
+         {
+            "AR": "بيرينجن"
+         }
+      ]
    },
    {
       "name": "Bezirk Oberklettgau",
       "countryCode": "CH",
       "stateCode": "SH",
       "latitude": "47.69893000",
-      "longitude": "8.51774000"
+      "longitude": "8.51774000",
+      "locales": [
+         {
+            "AR": "بيزيرك أوبركليتجاو"
+         }
+      ]
    },
    {
       "name": "Bezirk Reiat",
       "countryCode": "CH",
       "stateCode": "SH",
       "latitude": "47.74752000",
-      "longitude": "8.70821000"
+      "longitude": "8.70821000",
+      "locales": [
+         {
+            "AR": "بيزيرك ريات"
+         }
+      ]
    },
    {
       "name": "Bezirk Schaffhausen",
       "countryCode": "CH",
       "stateCode": "SH",
       "latitude": "47.69440000",
-      "longitude": "8.63525000"
+      "longitude": "8.63525000",
+      "locales": [
+         {
+            "AR": "بيزيرك شافهاوزن"
+         }
+      ]
    },
    {
       "name": "Bezirk Schleitheim",
       "countryCode": "CH",
       "stateCode": "SH",
       "latitude": "47.75000000",
-      "longitude": "8.51111000"
+      "longitude": "8.51111000",
+      "locales": [
+         {
+            "AR": "بيزيرك شلايتهايم"
+         }
+      ]
    },
    {
       "name": "Bezirk Stein",
       "countryCode": "CH",
       "stateCode": "SH",
       "latitude": "47.66429000",
-      "longitude": "8.84683000"
+      "longitude": "8.84683000",
+      "locales": [
+         {
+            "AR": "بيزيرك شتاين"
+         }
+      ]
    },
    {
       "name": "Bezirk Unterklettgau",
       "countryCode": "CH",
       "stateCode": "SH",
       "latitude": "47.68000000",
-      "longitude": "8.46333000"
+      "longitude": "8.46333000",
+      "locales": [
+         {
+            "AR": "بيزيرك أونتركليتجاو"
+         }
+      ]
    },
    {
       "name": "Hallau",
       "countryCode": "CH",
       "stateCode": "SH",
       "latitude": "47.69648000",
-      "longitude": "8.45827000"
+      "longitude": "8.45827000",
+      "locales": [
+         {
+            "AR": "هالو"
+         }
+      ]
    },
    {
       "name": "Löhningen",
       "countryCode": "CH",
       "stateCode": "SH",
       "latitude": "47.70121000",
-      "longitude": "8.55236000"
+      "longitude": "8.55236000",
+      "locales": [
+         {
+            "AR": "لونينجن"
+         }
+      ]
    },
    {
       "name": "Neuhausen",
       "countryCode": "CH",
       "stateCode": "SH",
       "latitude": "47.68579000",
-      "longitude": "8.61474000"
+      "longitude": "8.61474000",
+      "locales": [
+         {
+            "AR": "نيوهاوزن"
+         }
+      ]
    },
    {
       "name": "Neunkirch",
       "countryCode": "CH",
       "stateCode": "SH",
       "latitude": "47.69012000",
-      "longitude": "8.49981000"
+      "longitude": "8.49981000",
+      "locales": [
+         {
+            "AR": "نوينكيرش"
+         }
+      ]
    },
    {
       "name": "Ramsen",
       "countryCode": "CH",
       "stateCode": "SH",
       "latitude": "47.70797000",
-      "longitude": "8.80949000"
+      "longitude": "8.80949000",
+      "locales": [
+         {
+            "AR": "رامسن"
+         }
+      ]
    },
    {
       "name": "Schaffhausen",
       "countryCode": "CH",
       "stateCode": "SH",
       "latitude": "47.69732000",
-      "longitude": "8.63493000"
+      "longitude": "8.63493000",
+      "locales": [
+         {
+            "AR": "شافهاوزن"
+         }
+      ]
    },
    {
       "name": "Schleitheim",
       "countryCode": "CH",
       "stateCode": "SH",
       "latitude": "47.74818000",
-      "longitude": "8.48213000"
+      "longitude": "8.48213000",
+      "locales": [
+         {
+            "AR": "شلايتهايم"
+         }
+      ]
    },
    {
       "name": "Stein am Rhein",
       "countryCode": "CH",
       "stateCode": "SH",
       "latitude": "47.65933000",
-      "longitude": "8.85964000"
+      "longitude": "8.85964000",
+      "locales": [
+         {
+            "AR": "شتاين أم راين"
+         }
+      ]
    },
    {
       "name": "Stetten",
       "countryCode": "CH",
       "stateCode": "SH",
       "latitude": "47.74025000",
-      "longitude": "8.66298000"
+      "longitude": "8.66298000",
+      "locales": [
+         {
+            "AR": "ستيتن"
+         }
+      ]
    },
    {
       "name": "Thayngen",
       "countryCode": "CH",
       "stateCode": "SH",
       "latitude": "47.74717000",
-      "longitude": "8.70724000"
+      "longitude": "8.70724000",
+      "locales": [
+         {
+            "AR": "ثينجن"
+         }
+      ]
    },
    {
       "name": "Wilchingen",
       "countryCode": "CH",
       "stateCode": "SH",
       "latitude": "47.66745000",
-      "longitude": "8.46774000"
+      "longitude": "8.46774000",
+      "locales": [
+         {
+            "AR": "ويلكينجن"
+         }
+      ]
    }
 ]

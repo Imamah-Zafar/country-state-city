@@ -4,13 +4,23 @@
       "countryCode": "JO",
       "stateCode": "AQ",
       "latitude": "29.52667000",
-      "longitude": "35.00778000"
+      "longitude": "35.00778000",
+      "locales": [
+         {
+            "AR": "العقبة"
+         }
+      ]
    },
    {
       "name": "Tala Bay",
       "countryCode": "JO",
       "stateCode": "AQ",
       "latitude": "29.40842000",
-      "longitude": "34.97918000"
+      "longitude": "34.97918000",
+      "locales": [
+         {
+            "AR": "تالا باي"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Mulifanua",
       "countryCode": "WS",
-      "stateCode": "AL"
+      "stateCode": "AL",
+      "locales": [
+         {
+            "AR": "موليفانوا"
+         }
+      ]
    }
 ]

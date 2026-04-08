@@ -2,41 +2,81 @@
    {
       "name": "Bous",
       "countryCode": "LU",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "بوس"
+         }
+      ]
    },
    {
       "name": "Dalheim",
       "countryCode": "LU",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "دالهايم"
+         }
+      ]
    },
    {
       "name": "Lenningen",
       "countryCode": "LU",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "لينينجن"
+         }
+      ]
    },
    {
       "name": "Mondorf-les-Bains",
       "countryCode": "LU",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "موندورف ليه با"
+         }
+      ]
    },
    {
       "name": "Remich",
       "countryCode": "LU",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "ريميش"
+         }
+      ]
    },
    {
       "name": "Schengen",
       "countryCode": "LU",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "شنغن"
+         }
+      ]
    },
    {
       "name": "Stadtbredimus",
       "countryCode": "LU",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "ستاتبريديموس"
+         }
+      ]
    },
    {
       "name": "Waldbredimus",
       "countryCode": "LU",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "فالبريديموس"
+         }
+      ]
    }
 ]

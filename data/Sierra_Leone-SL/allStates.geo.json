@@ -4,27 +4,47 @@
       "isoCode": "E",
       "countryCode": "SL",
       "latitude": null,
-      "longitude": null
+      "longitude": null,
+      "locales": [
+         {
+            "AR": "المنطقة الشرقية"
+         }
+      ]
    },
    {
       "name": "Northern Province",
       "isoCode": "N",
       "countryCode": "SL",
       "latitude": null,
-      "longitude": null
+      "longitude": null,
+      "locales": [
+         {
+            "AR": "المحافظة الشمالية"
+         }
+      ]
    },
    {
       "name": "Southern Province",
       "isoCode": "S",
       "countryCode": "SL",
       "latitude": null,
-      "longitude": null
+      "longitude": null,
+      "locales": [
+         {
+            "AR": "المحافظة الجنوبية"
+         }
+      ]
    },
    {
       "name": "Western Area",
       "isoCode": "W",
       "countryCode": "SL",
       "latitude": "40.25459690",
-      "longitude": "-80.24554440"
+      "longitude": "-80.24554440",
+      "locales": [
+         {
+            "AR": "المنطقة الغربية"
+         }
+      ]
    }
 ]

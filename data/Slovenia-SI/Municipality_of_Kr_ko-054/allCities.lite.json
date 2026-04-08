@@ -2,16 +2,31 @@
    {
       "name": "Krško",
       "countryCode": "SI",
-      "stateCode": "054"
+      "stateCode": "054",
+      "locales": [
+         {
+            "AR": "كرشكو"
+         }
+      ]
    },
    {
       "name": "Leskovec pri Krškem",
       "countryCode": "SI",
-      "stateCode": "054"
+      "stateCode": "054",
+      "locales": [
+         {
+            "AR": "ليسكوفيك بري كرسكيم"
+         }
+      ]
    },
    {
       "name": "Senovo",
       "countryCode": "SI",
-      "stateCode": "054"
+      "stateCode": "054",
+      "locales": [
+         {
+            "AR": "سينوفو"
+         }
+      ]
    }
 ]

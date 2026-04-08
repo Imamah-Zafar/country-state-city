@@ -2,11 +2,21 @@
    {
       "name": "Chaguanas",
       "countryCode": "TT",
-      "stateCode": "CHA"
+      "stateCode": "CHA",
+      "locales": [
+         {
+            "AR": "تشاجوانا"
+         }
+      ]
    },
    {
       "name": "Ward of Chaguanas",
       "countryCode": "TT",
-      "stateCode": "CHA"
+      "stateCode": "CHA",
+      "locales": [
+         {
+            "AR": "حي تشاغواناس"
+         }
+      ]
    }
 ]

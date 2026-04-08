@@ -2,26 +2,51 @@
    {
       "name": "Gazi",
       "countryCode": "KE",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "غازي"
+         }
+      ]
    },
    {
       "name": "Kinango",
       "countryCode": "KE",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "كينانجو"
+         }
+      ]
    },
    {
       "name": "Kwale",
       "countryCode": "KE",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "كوالي"
+         }
+      ]
    },
    {
       "name": "Sawa Sawa",
       "countryCode": "KE",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "سوا سوا"
+         }
+      ]
    },
    {
       "name": "Shimoni",
       "countryCode": "KE",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "شيموني"
+         }
+      ]
    }
 ]

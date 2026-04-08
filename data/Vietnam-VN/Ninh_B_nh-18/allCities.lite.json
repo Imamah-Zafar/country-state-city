@@ -2,31 +2,61 @@
    {
       "name": "Huyện Hoa Lư",
       "countryCode": "VN",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "هوين هوا لو"
+         }
+      ]
    },
    {
       "name": "Huyện Kim Sơn",
       "countryCode": "VN",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "هوين كيم سون"
+         }
+      ]
    },
    {
       "name": "Huyện Nho Quan",
       "countryCode": "VN",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "هوين نهو تشيوان"
+         }
+      ]
    },
    {
       "name": "Huyện Yên Khánh",
       "countryCode": "VN",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "هوين ين خانه"
+         }
+      ]
    },
    {
       "name": "Huyện Yên Mô",
       "countryCode": "VN",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "هوين ين مو"
+         }
+      ]
    },
    {
       "name": "Ninh Bình",
       "countryCode": "VN",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "نينه بينه"
+         }
+      ]
    }
 ]

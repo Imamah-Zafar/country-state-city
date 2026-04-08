@@ -2,76 +2,151 @@
    {
       "name": "Harju County",
       "isoCode": "37",
-      "countryCode": "EE"
+      "countryCode": "EE",
+      "locales": [
+         {
+            "AR": "مقاطعة هارجو"
+         }
+      ]
    },
    {
       "name": "Hiiu County",
       "isoCode": "39",
-      "countryCode": "EE"
+      "countryCode": "EE",
+      "locales": [
+         {
+            "AR": "مقاطعة هيو"
+         }
+      ]
    },
    {
       "name": "Ida-Viru County",
       "isoCode": "44",
-      "countryCode": "EE"
+      "countryCode": "EE",
+      "locales": [
+         {
+            "AR": "مقاطعة إيدا-فيرو"
+         }
+      ]
    },
    {
       "name": "Jõgeva County",
       "isoCode": "49",
-      "countryCode": "EE"
+      "countryCode": "EE",
+      "locales": [
+         {
+            "AR": "مقاطعة يوجيفا"
+         }
+      ]
    },
    {
       "name": "Järva County",
       "isoCode": "51",
-      "countryCode": "EE"
+      "countryCode": "EE",
+      "locales": [
+         {
+            "AR": "مقاطعة يارفا"
+         }
+      ]
    },
    {
       "name": "Lääne County",
       "isoCode": "57",
-      "countryCode": "EE"
+      "countryCode": "EE",
+      "locales": [
+         {
+            "AR": "مقاطعة لين"
+         }
+      ]
    },
    {
       "name": "Lääne-Viru County",
       "isoCode": "59",
-      "countryCode": "EE"
+      "countryCode": "EE",
+      "locales": [
+         {
+            "AR": "مقاطعة لين-فيرو"
+         }
+      ]
    },
    {
       "name": "Põlva County",
       "isoCode": "65",
-      "countryCode": "EE"
+      "countryCode": "EE",
+      "locales": [
+         {
+            "AR": "مقاطعة بولفا"
+         }
+      ]
    },
    {
       "name": "Pärnu County",
       "isoCode": "67",
-      "countryCode": "EE"
+      "countryCode": "EE",
+      "locales": [
+         {
+            "AR": "مقاطعة بارنو"
+         }
+      ]
    },
    {
       "name": "Rapla County",
       "isoCode": "70",
-      "countryCode": "EE"
+      "countryCode": "EE",
+      "locales": [
+         {
+            "AR": "مقاطعة رابلا"
+         }
+      ]
    },
    {
       "name": "Saare County",
       "isoCode": "74",
-      "countryCode": "EE"
+      "countryCode": "EE",
+      "locales": [
+         {
+            "AR": "مقاطعة ساري"
+         }
+      ]
    },
    {
       "name": "Tartu County",
       "isoCode": "78",
-      "countryCode": "EE"
+      "countryCode": "EE",
+      "locales": [
+         {
+            "AR": "مقاطعة تارتو"
+         }
+      ]
    },
    {
       "name": "Valga County",
       "isoCode": "82",
-      "countryCode": "EE"
+      "countryCode": "EE",
+      "locales": [
+         {
+            "AR": "مقاطعة فالجا"
+         }
+      ]
    },
    {
       "name": "Viljandi County",
       "isoCode": "84",
-      "countryCode": "EE"
+      "countryCode": "EE",
+      "locales": [
+         {
+            "AR": "مقاطعة فيلجاندي"
+         }
+      ]
    },
    {
       "name": "Võru County",
       "isoCode": "86",
-      "countryCode": "EE"
+      "countryCode": "EE",
+      "locales": [
+         {
+            "AR": "مقاطعة فورو"
+         }
+      ]
    }
 ]

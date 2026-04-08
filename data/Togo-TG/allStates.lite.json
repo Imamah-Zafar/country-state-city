@@ -2,26 +2,51 @@
    {
       "name": "Centrale Region",
       "isoCode": "C",
-      "countryCode": "TG"
+      "countryCode": "TG",
+      "locales": [
+         {
+            "AR": "المنطقة الوسطى"
+         }
+      ]
    },
    {
       "name": "Kara Region",
       "isoCode": "K",
-      "countryCode": "TG"
+      "countryCode": "TG",
+      "locales": [
+         {
+            "AR": "منطقة كارا"
+         }
+      ]
    },
    {
       "name": "Maritime",
       "isoCode": "M",
-      "countryCode": "TG"
+      "countryCode": "TG",
+      "locales": [
+         {
+            "AR": "البحرية"
+         }
+      ]
    },
    {
       "name": "Plateaux Region",
       "isoCode": "P",
-      "countryCode": "TG"
+      "countryCode": "TG",
+      "locales": [
+         {
+            "AR": "منطقة الهضاب"
+         }
+      ]
    },
    {
       "name": "Savanes Region",
       "isoCode": "S",
-      "countryCode": "TG"
+      "countryCode": "TG",
+      "locales": [
+         {
+            "AR": "منطقة السافانا"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Ptuj",
       "countryCode": "SI",
-      "stateCode": "096"
+      "stateCode": "096",
+      "locales": [
+         {
+            "AR": "بتوج"
+         }
+      ]
    }
 ]

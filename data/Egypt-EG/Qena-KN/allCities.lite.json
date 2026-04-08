@@ -2,31 +2,61 @@
    {
       "name": "Dishnā",
       "countryCode": "EG",
-      "stateCode": "KN"
+      "stateCode": "KN",
+      "locales": [
+         {
+            "AR": "دشنا"
+         }
+      ]
    },
    {
       "name": "Farshūţ",
       "countryCode": "EG",
-      "stateCode": "KN"
+      "stateCode": "KN",
+      "locales": [
+         {
+            "AR": "فرشوط"
+         }
+      ]
    },
    {
       "name": "Isnā",
       "countryCode": "EG",
-      "stateCode": "KN"
+      "stateCode": "KN",
+      "locales": [
+         {
+            "AR": "إسنا"
+         }
+      ]
    },
    {
       "name": "Kousa",
       "countryCode": "EG",
-      "stateCode": "KN"
+      "stateCode": "KN",
+      "locales": [
+         {
+            "AR": "كوسا"
+         }
+      ]
    },
    {
       "name": "Naja' Ḥammādī",
       "countryCode": "EG",
-      "stateCode": "KN"
+      "stateCode": "KN",
+      "locales": [
+         {
+            "AR": "نجا حمادي"
+         }
+      ]
    },
    {
       "name": "Qinā",
       "countryCode": "EG",
-      "stateCode": "KN"
+      "stateCode": "KN",
+      "locales": [
+         {
+            "AR": "قنا"
+         }
+      ]
    }
 ]

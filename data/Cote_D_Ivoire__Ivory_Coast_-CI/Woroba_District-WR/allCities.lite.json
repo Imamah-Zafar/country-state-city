@@ -2,31 +2,61 @@
    {
       "name": "Bafing",
       "countryCode": "CI",
-      "stateCode": "WR"
+      "stateCode": "WR",
+      "locales": [
+         {
+            "AR": "بافينج"
+         }
+      ]
    },
    {
       "name": "Béré",
       "countryCode": "CI",
-      "stateCode": "WR"
+      "stateCode": "WR",
+      "locales": [
+         {
+            "AR": "بيري"
+         }
+      ]
    },
    {
       "name": "Mankono",
       "countryCode": "CI",
-      "stateCode": "WR"
+      "stateCode": "WR",
+      "locales": [
+         {
+            "AR": "مانكونو"
+         }
+      ]
    },
    {
       "name": "Séguéla",
       "countryCode": "CI",
-      "stateCode": "WR"
+      "stateCode": "WR",
+      "locales": [
+         {
+            "AR": "سيغيلا"
+         }
+      ]
    },
    {
       "name": "Touba",
       "countryCode": "CI",
-      "stateCode": "WR"
+      "stateCode": "WR",
+      "locales": [
+         {
+            "AR": "توبا"
+         }
+      ]
    },
    {
       "name": "Worodougou",
       "countryCode": "CI",
-      "stateCode": "WR"
+      "stateCode": "WR",
+      "locales": [
+         {
+            "AR": "وورودوغو"
+         }
+      ]
    }
 ]

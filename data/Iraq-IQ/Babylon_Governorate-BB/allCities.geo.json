@@ -4,27 +4,47 @@
       "countryCode": "IQ",
       "stateCode": "BB",
       "latitude": "32.77872000",
-      "longitude": "44.29005000"
+      "longitude": "44.29005000",
+      "locales": [
+         {
+            "AR": "المسيب"
+         }
+      ]
    },
    {
       "name": "Al Ḩillah",
       "countryCode": "IQ",
       "stateCode": "BB",
       "latitude": "32.46367000",
-      "longitude": "44.41963000"
+      "longitude": "44.41963000",
+      "locales": [
+         {
+            "AR": "الحلة"
+         }
+      ]
    },
    {
       "name": "Imam Qasim",
       "countryCode": "IQ",
       "stateCode": "BB",
       "latitude": "32.29799000",
-      "longitude": "44.68282000"
+      "longitude": "44.68282000",
+      "locales": [
+         {
+            "AR": "امام قاسم"
+         }
+      ]
    },
    {
       "name": "Nāḩīyat Saddat al Hindīyah",
       "countryCode": "IQ",
       "stateCode": "BB",
       "latitude": "32.71557000",
-      "longitude": "44.27857000"
+      "longitude": "44.27857000",
+      "locales": [
+         {
+            "AR": "ناحية السادات الهندية"
+         }
+      ]
    }
 ]

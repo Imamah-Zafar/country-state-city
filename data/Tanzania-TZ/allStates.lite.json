@@ -2,156 +2,311 @@
    {
       "name": "Arusha",
       "isoCode": "01",
-      "countryCode": "TZ"
+      "countryCode": "TZ",
+      "locales": [
+         {
+            "AR": "أروشا"
+         }
+      ]
    },
    {
       "name": "Dar es Salaam",
       "isoCode": "02",
-      "countryCode": "TZ"
+      "countryCode": "TZ",
+      "locales": [
+         {
+            "AR": "دار السلام"
+         }
+      ]
    },
    {
       "name": "Dodoma",
       "isoCode": "03",
-      "countryCode": "TZ"
+      "countryCode": "TZ",
+      "locales": [
+         {
+            "AR": "دودوما"
+         }
+      ]
    },
    {
       "name": "Iringa",
       "isoCode": "04",
-      "countryCode": "TZ"
+      "countryCode": "TZ",
+      "locales": [
+         {
+            "AR": "إيرينجا"
+         }
+      ]
    },
    {
       "name": "Kagera",
       "isoCode": "05",
-      "countryCode": "TZ"
+      "countryCode": "TZ",
+      "locales": [
+         {
+            "AR": "كاجيرا"
+         }
+      ]
    },
    {
       "name": "Pemba North",
       "isoCode": "06",
-      "countryCode": "TZ"
+      "countryCode": "TZ",
+      "locales": [
+         {
+            "AR": "بيمبا الشمالية"
+         }
+      ]
    },
    {
       "name": "Zanzibar North",
       "isoCode": "07",
-      "countryCode": "TZ"
+      "countryCode": "TZ",
+      "locales": [
+         {
+            "AR": "زنجبار الشمالية"
+         }
+      ]
    },
    {
       "name": "Kigoma",
       "isoCode": "08",
-      "countryCode": "TZ"
+      "countryCode": "TZ",
+      "locales": [
+         {
+            "AR": "كيغوما"
+         }
+      ]
    },
    {
       "name": "Kilimanjaro",
       "isoCode": "09",
-      "countryCode": "TZ"
+      "countryCode": "TZ",
+      "locales": [
+         {
+            "AR": "كليمنجارو"
+         }
+      ]
    },
    {
       "name": "Pemba South",
       "isoCode": "10",
-      "countryCode": "TZ"
+      "countryCode": "TZ",
+      "locales": [
+         {
+            "AR": "بيمبا الجنوبية"
+         }
+      ]
    },
    {
       "name": "Zanzibar South",
       "isoCode": "11",
-      "countryCode": "TZ"
+      "countryCode": "TZ",
+      "locales": [
+         {
+            "AR": "زنجبار الجنوبية"
+         }
+      ]
    },
    {
       "name": "Lindi",
       "isoCode": "12",
-      "countryCode": "TZ"
+      "countryCode": "TZ",
+      "locales": [
+         {
+            "AR": "ليندي"
+         }
+      ]
    },
    {
       "name": "Mara",
       "isoCode": "13",
-      "countryCode": "TZ"
+      "countryCode": "TZ",
+      "locales": [
+         {
+            "AR": "مارا"
+         }
+      ]
    },
    {
       "name": "Mbeya",
       "isoCode": "14",
-      "countryCode": "TZ"
+      "countryCode": "TZ",
+      "locales": [
+         {
+            "AR": "مبيا"
+         }
+      ]
    },
    {
       "name": "Zanzibar West",
       "isoCode": "15",
-      "countryCode": "TZ"
+      "countryCode": "TZ",
+      "locales": [
+         {
+            "AR": "زنجبار الغربية"
+         }
+      ]
    },
    {
       "name": "Morogoro",
       "isoCode": "16",
-      "countryCode": "TZ"
+      "countryCode": "TZ",
+      "locales": [
+         {
+            "AR": "موروغورو"
+         }
+      ]
    },
    {
       "name": "Mtwara",
       "isoCode": "17",
-      "countryCode": "TZ"
+      "countryCode": "TZ",
+      "locales": [
+         {
+            "AR": "متوارا"
+         }
+      ]
    },
    {
       "name": "Mwanza",
       "isoCode": "18",
-      "countryCode": "TZ"
+      "countryCode": "TZ",
+      "locales": [
+         {
+            "AR": "موانزا"
+         }
+      ]
    },
    {
       "name": "Pwani",
       "isoCode": "19",
-      "countryCode": "TZ"
+      "countryCode": "TZ",
+      "locales": [
+         {
+            "AR": "بواني"
+         }
+      ]
    },
    {
       "name": "Rukwa",
       "isoCode": "20",
-      "countryCode": "TZ"
+      "countryCode": "TZ",
+      "locales": [
+         {
+            "AR": "روكوا"
+         }
+      ]
    },
    {
       "name": "Ruvuma",
       "isoCode": "21",
-      "countryCode": "TZ"
+      "countryCode": "TZ",
+      "locales": [
+         {
+            "AR": "روفوما"
+         }
+      ]
    },
    {
       "name": "Shinyanga",
       "isoCode": "22",
-      "countryCode": "TZ"
+      "countryCode": "TZ",
+      "locales": [
+         {
+            "AR": "شينيانغا"
+         }
+      ]
    },
    {
       "name": "Singida",
       "isoCode": "23",
-      "countryCode": "TZ"
+      "countryCode": "TZ",
+      "locales": [
+         {
+            "AR": "سينجيدا"
+         }
+      ]
    },
    {
       "name": "Tabora",
       "isoCode": "24",
-      "countryCode": "TZ"
+      "countryCode": "TZ",
+      "locales": [
+         {
+            "AR": "تابورا"
+         }
+      ]
    },
    {
       "name": "Tanga",
       "isoCode": "25",
-      "countryCode": "TZ"
+      "countryCode": "TZ",
+      "locales": [
+         {
+            "AR": "طنجة"
+         }
+      ]
    },
    {
       "name": "Manyara",
       "isoCode": "26",
-      "countryCode": "TZ"
+      "countryCode": "TZ",
+      "locales": [
+         {
+            "AR": "مانيارا"
+         }
+      ]
    },
    {
       "name": "Geita",
       "isoCode": "27",
-      "countryCode": "TZ"
+      "countryCode": "TZ",
+      "locales": [
+         {
+            "AR": "جيتا"
+         }
+      ]
    },
    {
       "name": "Katavi",
       "isoCode": "28",
-      "countryCode": "TZ"
+      "countryCode": "TZ",
+      "locales": [
+         {
+            "AR": "كاتافي"
+         }
+      ]
    },
    {
       "name": "Njombe",
       "isoCode": "29",
-      "countryCode": "TZ"
+      "countryCode": "TZ",
+      "locales": [
+         {
+            "AR": "نومبي"
+         }
+      ]
    },
    {
       "name": "Simiyu",
       "isoCode": "30",
-      "countryCode": "TZ"
+      "countryCode": "TZ",
+      "locales": [
+         {
+            "AR": "سيميو"
+         }
+      ]
    },
    {
       "name": "Songwe",
       "isoCode": "31",
-      "countryCode": "TZ"
+      "countryCode": "TZ",
+      "locales": [
+         {
+            "AR": "سونغوي"
+         }
+      ]
    }
 ]

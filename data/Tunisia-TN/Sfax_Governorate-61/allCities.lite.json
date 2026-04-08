@@ -2,31 +2,61 @@
    {
       "name": "Agareb",
       "countryCode": "TN",
-      "stateCode": "61"
+      "stateCode": "61",
+      "locales": [
+         {
+            "AR": "عقارب"
+         }
+      ]
    },
    {
       "name": "Bir Ali Ben Khalifa",
       "countryCode": "TN",
-      "stateCode": "61"
+      "stateCode": "61",
+      "locales": [
+         {
+            "AR": "بئر علي بن خليفة"
+         }
+      ]
    },
    {
       "name": "Djebeniana",
       "countryCode": "TN",
-      "stateCode": "61"
+      "stateCode": "61",
+      "locales": [
+         {
+            "AR": "جيبينيانا"
+         }
+      ]
    },
    {
       "name": "Gremda",
       "countryCode": "TN",
-      "stateCode": "61"
+      "stateCode": "61",
+      "locales": [
+         {
+            "AR": "غريمادا"
+         }
+      ]
    },
    {
       "name": "Sfax",
       "countryCode": "TN",
-      "stateCode": "61"
+      "stateCode": "61",
+      "locales": [
+         {
+            "AR": "صفاقس"
+         }
+      ]
    },
    {
       "name": "Skhira",
       "countryCode": "TN",
-      "stateCode": "61"
+      "stateCode": "61",
+      "locales": [
+         {
+            "AR": "الصخيرة"
+         }
+      ]
    }
 ]

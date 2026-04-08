@@ -2,206 +2,411 @@
    {
       "name": "Agua Caliente",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "أغوا كالينتي"
+         }
+      ]
    },
    {
       "name": "Buenos Aires",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "بوينس آيرس"
+         }
+      ]
    },
    {
       "name": "Cabañas",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "كابانياس"
+         }
+      ]
    },
    {
       "name": "Chalmeca",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "تشالميكا"
+         }
+      ]
    },
    {
       "name": "Concepción",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "كونسيبسيون"
+         }
+      ]
    },
    {
       "name": "Concepción de la Barranca",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "مفهوم لا بارانكا"
+         }
+      ]
    },
    {
       "name": "Copán",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "كوبان"
+         }
+      ]
    },
    {
       "name": "Copán Ruinas",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "كوبان رويناس"
+         }
+      ]
    },
    {
       "name": "Corquín",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "كوركين"
+         }
+      ]
    },
    {
       "name": "Cucuyagua",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "كوكوياجوا"
+         }
+      ]
    },
    {
       "name": "Dolores",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "دولوريس"
+         }
+      ]
    },
    {
       "name": "Dulce Nombre",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "دولسي نومبر"
+         }
+      ]
    },
    {
       "name": "El Corpus",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "إل كوربوس"
+         }
+      ]
    },
    {
       "name": "El Ocotón",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "إل أوكوتون"
+         }
+      ]
    },
    {
       "name": "El Paraíso",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "إل بارايسو"
+         }
+      ]
    },
    {
       "name": "Florida",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "فلوريدا"
+         }
+      ]
    },
    {
       "name": "La Entrada",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "لا إنترادا"
+         }
+      ]
    },
    {
       "name": "La Jigua",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "لا جيغوا"
+         }
+      ]
    },
    {
       "name": "La Playona",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "لا بلايونا"
+         }
+      ]
    },
    {
       "name": "La Unión",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "لا يونيون"
+         }
+      ]
    },
    {
       "name": "La Zumbadora",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "لا زومبادورا"
+         }
+      ]
    },
    {
       "name": "Los Tangos",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "لوس تانجوس"
+         }
+      ]
    },
    {
       "name": "Nueva Arcadia",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "نويفا أركاديا"
+         }
+      ]
    },
    {
       "name": "Ojos de Agua",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "أوخوس دي أغوا"
+         }
+      ]
    },
    {
       "name": "Pueblo Nuevo",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "بويبلو نويفو"
+         }
+      ]
    },
    {
       "name": "Quezailica",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "كويزيليكا"
+         }
+      ]
    },
    {
       "name": "San Agustín",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "سان أجوستين"
+         }
+      ]
    },
    {
       "name": "San Antonio",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "سان أنطونيو"
+         }
+      ]
    },
    {
       "name": "San Jerónimo",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "سان جيرونيمو"
+         }
+      ]
    },
    {
       "name": "San Joaquín",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "سان خواكين"
+         }
+      ]
    },
    {
       "name": "San José",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "سان خوسيه"
+         }
+      ]
    },
    {
       "name": "San José de Copán",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "سان خوسيه دي كوبان"
+         }
+      ]
    },
    {
       "name": "San Juan de Opoa",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "سان خوان دي أوبوا"
+         }
+      ]
    },
    {
       "name": "San Juan de Planes",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "سان خوان دي بلانيس"
+         }
+      ]
    },
    {
       "name": "San Nicolás",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "سان نيكولاس"
+         }
+      ]
    },
    {
       "name": "San Pedro de Copán",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "سان بيدرو دي كوبان"
+         }
+      ]
    },
    {
       "name": "Santa Rita",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "سانتا ريتا"
+         }
+      ]
    },
    {
       "name": "Santa Rita, Copan",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "سانتا ريتا، كوبان"
+         }
+      ]
    },
    {
       "name": "Santa Rosa de Copán",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "سانتا روزا دي كوبان"
+         }
+      ]
    },
    {
       "name": "Trinidad de Copán",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "ترينيداد دي كوبان"
+         }
+      ]
    },
    {
       "name": "Veracruz",
       "countryCode": "HN",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "فيراكروز"
+         }
+      ]
    }
 ]

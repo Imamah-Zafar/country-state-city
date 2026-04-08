@@ -2,31 +2,61 @@
    {
       "name": "Boca de Yuma",
       "countryCode": "DO",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "بوكا دي يوما"
+         }
+      ]
    },
    {
       "name": "Higüey",
       "countryCode": "DO",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "هيجوي"
+         }
+      ]
    },
    {
       "name": "Otra Banda",
       "countryCode": "DO",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "أوترا باندا"
+         }
+      ]
    },
    {
       "name": "Punta Cana",
       "countryCode": "DO",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "بونتا كانا"
+         }
+      ]
    },
    {
       "name": "Salvaleón de Higüey",
       "countryCode": "DO",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "سالفاليون دي هيجوي"
+         }
+      ]
    },
    {
       "name": "San Rafael del Yuma",
       "countryCode": "DO",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "سان رافائيل ديل يوما"
+         }
+      ]
    }
 ]

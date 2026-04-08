@@ -2,266 +2,531 @@
    {
       "name": "Anta",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "أنتا"
+         }
+      ]
    },
    {
       "name": "Cahuanuyo",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "كاوانويو"
+         }
+      ]
    },
    {
       "name": "Calca",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "كالكا"
+         }
+      ]
    },
    {
       "name": "Callanca",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "كالانكا"
+         }
+      ]
    },
    {
       "name": "Ccaquiracunca",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "كاكيراكونكا"
+         }
+      ]
    },
    {
       "name": "Ccuntuma",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "كونتوما"
+         }
+      ]
    },
    {
       "name": "Checacupe",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "تشيكاكيوب"
+         }
+      ]
    },
    {
       "name": "Checca",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "تشيكا"
+         }
+      ]
    },
    {
       "name": "Chignayhua",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "تشيجنيهوا"
+         }
+      ]
    },
    {
       "name": "Chinchero",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "تشينشيرو"
+         }
+      ]
    },
    {
       "name": "Combapata",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "كومباباتا"
+         }
+      ]
    },
    {
       "name": "Conchopata",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "كونشوباتا"
+         }
+      ]
    },
    {
       "name": "Cullcuyre",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "كولكوير"
+         }
+      ]
    },
    {
       "name": "Cusco",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "كوسكو"
+         }
+      ]
    },
    {
       "name": "Huayna Alcalde",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "هواينا ألكالد"
+         }
+      ]
    },
    {
       "name": "Jayobamba",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "جايوبامبا"
+         }
+      ]
    },
    {
       "name": "Langui",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "لانجوي"
+         }
+      ]
    },
    {
       "name": "Layo",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "لايو"
+         }
+      ]
    },
    {
       "name": "Lima Pampa",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "ليما بامبا"
+         }
+      ]
    },
    {
       "name": "Maranganí",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "مارانجاني"
+         }
+      ]
    },
    {
       "name": "Maras",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "ماراس"
+         }
+      ]
    },
    {
       "name": "Mosoc Cancha",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "موسوك كانشا"
+         }
+      ]
    },
    {
       "name": "Mosoc Llacta",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "موسوك لاكتا"
+         }
+      ]
    },
    {
       "name": "Ollantaytambo",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "أولانتايتامبو"
+         }
+      ]
    },
    {
       "name": "Oropesa",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "أوروبيسا"
+         }
+      ]
    },
    {
       "name": "Pampamarca",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "بامباماركا"
+         }
+      ]
    },
    {
       "name": "Pangoa",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "بانغوا"
+         }
+      ]
    },
    {
       "name": "Paucartambo",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "بوكارتامبو"
+         }
+      ]
    },
    {
       "name": "Pisac",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "بيساك"
+         }
+      ]
    },
    {
       "name": "Provincia de Acomayo",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "مقاطعة دي أكوميو"
+         }
+      ]
    },
    {
       "name": "Provincia de Anta",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "مقاطعة دي أنتا"
+         }
+      ]
    },
    {
       "name": "Provincia de Calca",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "مقاطعة دي كالكا"
+         }
+      ]
    },
    {
       "name": "Provincia de Canas",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "مقاطعة كاناس"
+         }
+      ]
    },
    {
       "name": "Provincia de Canchis",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "مقاطعة كانشيس"
+         }
+      ]
    },
    {
       "name": "Provincia de Chumbivilcas",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "مقاطعة تشومبيفيلكاس"
+         }
+      ]
    },
    {
       "name": "Provincia de Cusco",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "مقاطعة دي كوسكو"
+         }
+      ]
    },
    {
       "name": "Provincia de Espinar",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "مقاطعة إسبينار"
+         }
+      ]
    },
    {
       "name": "Provincia de La Convención",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "مقاطعة دي لا كونفينسيون"
+         }
+      ]
    },
    {
       "name": "Provincia de Paruro",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "مقاطعة دي بارورو"
+         }
+      ]
    },
    {
       "name": "Provincia de Paucartambo",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "مقاطعة بوكارتامبو"
+         }
+      ]
    },
    {
       "name": "Provincia de Quispicanchis",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "مقاطعة كويسبيكانشيس"
+         }
+      ]
    },
    {
       "name": "Provincia de Urubamba",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "مقاطعة أوروبامبا"
+         }
+      ]
    },
    {
       "name": "Qquea",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "قكيا"
+         }
+      ]
    },
    {
       "name": "Queromarca",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "كويروماركا"
+         }
+      ]
    },
    {
       "name": "San Pablo",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "سان بابلو"
+         }
+      ]
    },
    {
       "name": "Santa Ana",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "سانتا آنا"
+         }
+      ]
    },
    {
       "name": "Santo Tomas",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "سانتو توماس"
+         }
+      ]
    },
    {
       "name": "Sicuani",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "سيكواني"
+         }
+      ]
    },
    {
       "name": "Tinta",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "تينتا"
+         }
+      ]
    },
    {
       "name": "Tungasuca",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "تونجاسوكا"
+         }
+      ]
    },
    {
       "name": "Urcos",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "أوركوس"
+         }
+      ]
    },
    {
       "name": "Urubamba",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "أوروبامبا"
+         }
+      ]
    },
    {
       "name": "Yanaoca",
       "countryCode": "PE",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "ياناوكا"
+         }
+      ]
    }
 ]

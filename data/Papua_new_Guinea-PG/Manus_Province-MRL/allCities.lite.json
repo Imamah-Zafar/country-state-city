@@ -2,11 +2,21 @@
    {
       "name": "Lorengau",
       "countryCode": "PG",
-      "stateCode": "MRL"
+      "stateCode": "MRL",
+      "locales": [
+         {
+            "AR": "لورينجاو"
+         }
+      ]
    },
    {
       "name": "Manus",
       "countryCode": "PG",
-      "stateCode": "MRL"
+      "stateCode": "MRL",
+      "locales": [
+         {
+            "AR": "يد"
+         }
+      ]
    }
 ]

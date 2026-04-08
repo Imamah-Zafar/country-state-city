@@ -2,6 +2,11 @@
    {
       "name": "Pivka",
       "countryCode": "SI",
-      "stateCode": "091"
+      "stateCode": "091",
+      "locales": [
+         {
+            "AR": "بيفكا"
+         }
+      ]
    }
 ]

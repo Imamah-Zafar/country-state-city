@@ -2,11 +2,21 @@
    {
       "name": "Kibungo",
       "countryCode": "RW",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "كيبونغو"
+         }
+      ]
    },
    {
       "name": "Rwamagana",
       "countryCode": "RW",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "رواماجانا"
+         }
+      ]
    }
 ]

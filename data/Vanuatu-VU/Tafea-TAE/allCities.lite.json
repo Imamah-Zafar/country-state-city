@@ -2,6 +2,11 @@
    {
       "name": "Isangel",
       "countryCode": "VU",
-      "stateCode": "TAE"
+      "stateCode": "TAE",
+      "locales": [
+         {
+            "AR": "إيسانجيل"
+         }
+      ]
    }
 ]

@@ -2,81 +2,161 @@
    {
       "name": "Awdal Region",
       "isoCode": "AW",
-      "countryCode": "SO"
+      "countryCode": "SO",
+      "locales": [
+         {
+            "AR": "منطقة اودال"
+         }
+      ]
    },
    {
       "name": "Bakool",
       "isoCode": "BK",
-      "countryCode": "SO"
+      "countryCode": "SO",
+      "locales": [
+         {
+            "AR": "باكول"
+         }
+      ]
    },
    {
       "name": "Banaadir",
       "isoCode": "BN",
-      "countryCode": "SO"
+      "countryCode": "SO",
+      "locales": [
+         {
+            "AR": "بنادير"
+         }
+      ]
    },
    {
       "name": "Bari",
       "isoCode": "BR",
-      "countryCode": "SO"
+      "countryCode": "SO",
+      "locales": [
+         {
+            "AR": "باري"
+         }
+      ]
    },
    {
       "name": "Bay",
       "isoCode": "BY",
-      "countryCode": "SO"
+      "countryCode": "SO",
+      "locales": [
+         {
+            "AR": "خليج"
+         }
+      ]
    },
    {
       "name": "Galguduud",
       "isoCode": "GA",
-      "countryCode": "SO"
+      "countryCode": "SO",
+      "locales": [
+         {
+            "AR": "جالجودود"
+         }
+      ]
    },
    {
       "name": "Gedo",
       "isoCode": "GE",
-      "countryCode": "SO"
+      "countryCode": "SO",
+      "locales": [
+         {
+            "AR": "جيدو"
+         }
+      ]
    },
    {
       "name": "Hiran",
       "isoCode": "HI",
-      "countryCode": "SO"
+      "countryCode": "SO",
+      "locales": [
+         {
+            "AR": "حيران"
+         }
+      ]
    },
    {
       "name": "Middle Juba",
       "isoCode": "JD",
-      "countryCode": "SO"
+      "countryCode": "SO",
+      "locales": [
+         {
+            "AR": "جوبا الوسطى"
+         }
+      ]
    },
    {
       "name": "Lower Juba",
       "isoCode": "JH",
-      "countryCode": "SO"
+      "countryCode": "SO",
+      "locales": [
+         {
+            "AR": "جوبا السفلى"
+         }
+      ]
    },
    {
       "name": "Mudug",
       "isoCode": "MU",
-      "countryCode": "SO"
+      "countryCode": "SO",
+      "locales": [
+         {
+            "AR": "مدق"
+         }
+      ]
    },
    {
       "name": "Nugal",
       "isoCode": "NU",
-      "countryCode": "SO"
+      "countryCode": "SO",
+      "locales": [
+         {
+            "AR": "نوجال"
+         }
+      ]
    },
    {
       "name": "Sanaag Region",
       "isoCode": "SA",
-      "countryCode": "SO"
+      "countryCode": "SO",
+      "locales": [
+         {
+            "AR": "منطقة سناج"
+         }
+      ]
    },
    {
       "name": "Middle Shebelle",
       "isoCode": "SD",
-      "countryCode": "SO"
+      "countryCode": "SO",
+      "locales": [
+         {
+            "AR": "شبيلي الوسطى"
+         }
+      ]
    },
    {
       "name": "Lower Shebelle",
       "isoCode": "SH",
-      "countryCode": "SO"
+      "countryCode": "SO",
+      "locales": [
+         {
+            "AR": "شبيلي السفلى"
+         }
+      ]
    },
    {
       "name": "Togdheer Region",
       "isoCode": "TO",
-      "countryCode": "SO"
+      "countryCode": "SO",
+      "locales": [
+         {
+            "AR": "منطقة تجدهير"
+         }
+      ]
    }
 ]

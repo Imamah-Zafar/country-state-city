@@ -2,11 +2,21 @@
    {
       "name": "Mayumba",
       "countryCode": "GA",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "مايومبا"
+         }
+      ]
    },
    {
       "name": "Tchibanga",
       "countryCode": "GA",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "تشيبانجا"
+         }
+      ]
    }
 ]

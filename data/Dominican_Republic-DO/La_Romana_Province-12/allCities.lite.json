@@ -2,11 +2,21 @@
    {
       "name": "Guaymate",
       "countryCode": "DO",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "غوايميت"
+         }
+      ]
    },
    {
       "name": "La Romana",
       "countryCode": "DO",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "لا رومانا"
+         }
+      ]
    }
 ]

@@ -2,16 +2,31 @@
    {
       "name": "Bungoma",
       "countryCode": "KE",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "بونجوما"
+         }
+      ]
    },
    {
       "name": "Malikisi",
       "countryCode": "KE",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "المالكي"
+         }
+      ]
    },
    {
       "name": "Webuye",
       "countryCode": "KE",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "ويبوي"
+         }
+      ]
    }
 ]

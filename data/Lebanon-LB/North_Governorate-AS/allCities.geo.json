@@ -4,20 +4,35 @@
       "countryCode": "LB",
       "stateCode": "AS",
       "latitude": "34.25528000",
-      "longitude": "35.65806000"
+      "longitude": "35.65806000",
+      "locales": [
+         {
+            "AR": "البترون"
+         }
+      ]
    },
    {
       "name": "Bcharré",
       "countryCode": "LB",
       "stateCode": "AS",
       "latitude": "34.25083000",
-      "longitude": "36.01056000"
+      "longitude": "36.01056000",
+      "locales": [
+         {
+            "AR": "بشري"
+         }
+      ]
    },
    {
       "name": "Tripoli",
       "countryCode": "LB",
       "stateCode": "AS",
       "latitude": "34.43352000",
-      "longitude": "35.84415000"
+      "longitude": "35.84415000",
+      "locales": [
+         {
+            "AR": "طرابلس"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Balzers",
       "countryCode": "LI",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "بالزرز"
+         }
+      ]
    }
 ]

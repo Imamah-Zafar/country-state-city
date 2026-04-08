@@ -4,20 +4,35 @@
       "countryCode": "CD",
       "stateCode": "NU",
       "latitude": "4.18980000",
-      "longitude": "19.88330000"
+      "longitude": "19.88330000",
+      "locales": [
+         {
+            "AR": "بوسوبولو"
+         }
+      ]
    },
    {
       "name": "Businga",
       "countryCode": "CD",
       "stateCode": "NU",
       "latitude": "3.33863000",
-      "longitude": "20.88577000"
+      "longitude": "20.88577000",
+      "locales": [
+         {
+            "AR": "بوسينغا"
+         }
+      ]
    },
    {
       "name": "Gbadolite",
       "countryCode": "CD",
       "stateCode": "NU",
       "latitude": "4.27900000",
-      "longitude": "21.00284000"
+      "longitude": "21.00284000",
+      "locales": [
+         {
+            "AR": "جبادوليت"
+         }
+      ]
    }
 ]

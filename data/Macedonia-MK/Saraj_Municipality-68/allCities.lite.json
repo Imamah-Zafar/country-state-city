@@ -2,21 +2,41 @@
    {
       "name": "Bukovik",
       "countryCode": "MK",
-      "stateCode": "68"
+      "stateCode": "68",
+      "locales": [
+         {
+            "AR": "بوكوفيك"
+         }
+      ]
    },
    {
       "name": "Grčec",
       "countryCode": "MK",
-      "stateCode": "68"
+      "stateCode": "68",
+      "locales": [
+         {
+            "AR": "اليونان"
+         }
+      ]
    },
    {
       "name": "Kondovo",
       "countryCode": "MK",
-      "stateCode": "68"
+      "stateCode": "68",
+      "locales": [
+         {
+            "AR": "كوندوفو"
+         }
+      ]
    },
    {
       "name": "Krušopek",
       "countryCode": "MK",
-      "stateCode": "68"
+      "stateCode": "68",
+      "locales": [
+         {
+            "AR": "كروسوبيك"
+         }
+      ]
    }
 ]

@@ -2,51 +2,101 @@
    {
       "name": "Hedaru",
       "countryCode": "TZ",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "هيدارو"
+         }
+      ]
    },
    {
       "name": "Kihurio",
       "countryCode": "TZ",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "كيهوريو"
+         }
+      ]
    },
    {
       "name": "Kisiwani",
       "countryCode": "TZ",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "كيسيواني"
+         }
+      ]
    },
    {
       "name": "Kwakoa",
       "countryCode": "TZ",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "كواكوا"
+         }
+      ]
    },
    {
       "name": "Lembeni",
       "countryCode": "TZ",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "ليمبيني"
+         }
+      ]
    },
    {
       "name": "Makanya",
       "countryCode": "TZ",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "مكانية"
+         }
+      ]
    },
    {
       "name": "Moshi",
       "countryCode": "TZ",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "موشي"
+         }
+      ]
    },
    {
       "name": "Mwembe",
       "countryCode": "TZ",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "مويمبي"
+         }
+      ]
    },
    {
       "name": "Ndungu",
       "countryCode": "TZ",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "ندونغو"
+         }
+      ]
    },
    {
       "name": "Same",
       "countryCode": "TZ",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "نفس"
+         }
+      ]
    }
 ]

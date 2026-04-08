@@ -2,6 +2,11 @@
    {
       "name": "Rio Claro",
       "countryCode": "TT",
-      "stateCode": "WTO"
+      "stateCode": "WTO",
+      "locales": [
+         {
+            "AR": "ريو كلارو"
+         }
+      ]
    }
 ]

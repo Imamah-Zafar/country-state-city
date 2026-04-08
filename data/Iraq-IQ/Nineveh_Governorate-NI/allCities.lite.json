@@ -2,41 +2,81 @@
    {
       "name": "Al Mawşil al Jadīdah",
       "countryCode": "IQ",
-      "stateCode": "NI"
+      "stateCode": "NI",
+      "locales": [
+         {
+            "AR": "الموصل الجديدة"
+         }
+      ]
    },
    {
       "name": "Al-Hamdaniya",
       "countryCode": "IQ",
-      "stateCode": "NI"
+      "stateCode": "NI",
+      "locales": [
+         {
+            "AR": "الحمدانية"
+         }
+      ]
    },
    {
       "name": "Ash Shaykhān",
       "countryCode": "IQ",
-      "stateCode": "NI"
+      "stateCode": "NI",
+      "locales": [
+         {
+            "AR": "آل شيخان"
+         }
+      ]
    },
    {
       "name": "Mosul",
       "countryCode": "IQ",
-      "stateCode": "NI"
+      "stateCode": "NI",
+      "locales": [
+         {
+            "AR": "الموصل"
+         }
+      ]
    },
    {
       "name": "Sinjar",
       "countryCode": "IQ",
-      "stateCode": "NI"
+      "stateCode": "NI",
+      "locales": [
+         {
+            "AR": "سنجار"
+         }
+      ]
    },
    {
       "name": "Tall ‘Afar",
       "countryCode": "IQ",
-      "stateCode": "NI"
+      "stateCode": "NI",
+      "locales": [
+         {
+            "AR": "تلعفر"
+         }
+      ]
    },
    {
       "name": "Tallkayf",
       "countryCode": "IQ",
-      "stateCode": "NI"
+      "stateCode": "NI",
+      "locales": [
+         {
+            "AR": "تلكيف"
+         }
+      ]
    },
    {
       "name": "‘Aqrah",
       "countryCode": "IQ",
-      "stateCode": "NI"
+      "stateCode": "NI",
+      "locales": [
+         {
+            "AR": "عقرة"
+         }
+      ]
    }
 ]

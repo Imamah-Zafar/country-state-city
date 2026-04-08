@@ -2,6 +2,11 @@
    {
       "name": "Phôngsali",
       "countryCode": "LA",
-      "stateCode": "PH"
+      "stateCode": "PH",
+      "locales": [
+         {
+            "AR": "فونجسالي"
+         }
+      ]
    }
 ]

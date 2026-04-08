@@ -2,411 +2,821 @@
    {
       "name": "Alamo",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "ألامو"
+         }
+      ]
    },
    {
       "name": "Battle Mountain",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "جبل المعركة"
+         }
+      ]
    },
    {
       "name": "Beatty",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "بيتي"
+         }
+      ]
    },
    {
       "name": "Boulder City",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "مدينة بولدر"
+         }
+      ]
    },
    {
       "name": "Bunkerville",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "بنكرفيل"
+         }
+      ]
    },
    {
       "name": "Caliente",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "كالينتي"
+         }
+      ]
    },
    {
       "name": "Carlin",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "كارلين"
+         }
+      ]
    },
    {
       "name": "Carson City",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "مدينة كارسون"
+         }
+      ]
    },
    {
       "name": "Churchill County",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "مقاطعة تشرشل"
+         }
+      ]
    },
    {
       "name": "Clark County",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "مقاطعة كلارك"
+         }
+      ]
    },
    {
       "name": "Cold Springs",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "كولد سبرينغز"
+         }
+      ]
    },
    {
       "name": "Dayton",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "دايتون"
+         }
+      ]
    },
    {
       "name": "Douglas County",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "مقاطعة دوغلاس"
+         }
+      ]
    },
    {
       "name": "East Valley",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "شرق الوادي"
+         }
+      ]
    },
    {
       "name": "Elko",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "إلكو"
+         }
+      ]
    },
    {
       "name": "Elko County",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "مقاطعة إلكو"
+         }
+      ]
    },
    {
       "name": "Ely",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "ايلي"
+         }
+      ]
    },
    {
       "name": "Enterprise",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "مَشرُوع"
+         }
+      ]
    },
    {
       "name": "Esmeralda County",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "مقاطعة إزميرالدا"
+         }
+      ]
    },
    {
       "name": "Eureka",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "يوريكا"
+         }
+      ]
    },
    {
       "name": "Eureka County",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "مقاطعة يوريكا"
+         }
+      ]
    },
    {
       "name": "Fallon",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "فالون"
+         }
+      ]
    },
    {
       "name": "Fernley",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "فيرنلي"
+         }
+      ]
    },
    {
       "name": "Gardnerville",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "جاردنرفيل"
+         }
+      ]
    },
    {
       "name": "Gardnerville Ranchos",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "جاردنرفيل رانشوس"
+         }
+      ]
    },
    {
       "name": "Golden Valley",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "الوادي الذهبي"
+         }
+      ]
    },
    {
       "name": "Goldfield",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "غولدفيلد"
+         }
+      ]
    },
    {
       "name": "Hawthorne",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "هوثورن"
+         }
+      ]
    },
    {
       "name": "Henderson",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "هندرسون"
+         }
+      ]
    },
    {
       "name": "Humboldt County",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "مقاطعة هومبولت"
+         }
+      ]
    },
    {
       "name": "Incline Village",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "قرية المنحدر"
+         }
+      ]
    },
    {
       "name": "Indian Hills",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "التلال الهندية"
+         }
+      ]
    },
    {
       "name": "Jackpot",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "الفوز بالجائزة الكبرى"
+         }
+      ]
    },
    {
       "name": "Johnson Lane",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "جونسون لين"
+         }
+      ]
    },
    {
       "name": "Kingsbury",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "كينجسبري"
+         }
+      ]
    },
    {
       "name": "Lander County",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "مقاطعة لاندر"
+         }
+      ]
    },
    {
       "name": "Las Vegas",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "لاس فيجاس"
+         }
+      ]
    },
    {
       "name": "Laughlin",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "لافلين"
+         }
+      ]
    },
    {
       "name": "Lemmon Valley",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "وادي ليمون"
+         }
+      ]
    },
    {
       "name": "Lincoln County",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "مقاطعة لينكولن"
+         }
+      ]
    },
    {
       "name": "Lovelock",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "لوفلوك"
+         }
+      ]
    },
    {
       "name": "Lyon County",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "مقاطعة ليون"
+         }
+      ]
    },
    {
       "name": "McGill",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "ماكجيل"
+         }
+      ]
    },
    {
       "name": "Mesquite",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "المسكيت"
+         }
+      ]
    },
    {
       "name": "Minden",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "ميندن"
+         }
+      ]
    },
    {
       "name": "Mineral County",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "مقاطعة المعدنية"
+         }
+      ]
    },
    {
       "name": "Moapa Town",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "مدينة موابا"
+         }
+      ]
    },
    {
       "name": "Moapa Valley",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "وادي موابا"
+         }
+      ]
    },
    {
       "name": "Mogul",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "موغول"
+         }
+      ]
    },
    {
       "name": "Nellis Air Force Base",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "قاعدة نيليس الجوية"
+         }
+      ]
    },
    {
       "name": "North Las Vegas",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "شمال لاس فيغاس"
+         }
+      ]
    },
    {
       "name": "Nye County",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "مقاطعة ناي"
+         }
+      ]
    },
    {
       "name": "Pahrump",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "باهرومب"
+         }
+      ]
    },
    {
       "name": "Paradise",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "جَنَّة"
+         }
+      ]
    },
    {
       "name": "Pershing County",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "مقاطعة بيرشينج"
+         }
+      ]
    },
    {
       "name": "Pioche",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "بيوش"
+         }
+      ]
    },
    {
       "name": "Reno",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "رينو"
+         }
+      ]
    },
    {
       "name": "Sandy Valley",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "وادي ساندي"
+         }
+      ]
    },
    {
       "name": "Silver Springs",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "سيلفر سبرينغز"
+         }
+      ]
    },
    {
       "name": "Smith",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "سميث"
+         }
+      ]
    },
    {
       "name": "Smith Valley",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "وادي سميث"
+         }
+      ]
    },
    {
       "name": "Spanish Springs",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "الينابيع الاسبانية"
+         }
+      ]
    },
    {
       "name": "Sparks",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "الشرر"
+         }
+      ]
    },
    {
       "name": "Spring Creek",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "سبرينج كريك"
+         }
+      ]
    },
    {
       "name": "Spring Valley",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "وادي الربيع"
+         }
+      ]
    },
    {
       "name": "Stagecoach",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "الحنطور"
+         }
+      ]
    },
    {
       "name": "Storey County",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "مقاطعة ستوري"
+         }
+      ]
    },
    {
       "name": "Summerlin South",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "سمرلين الجنوب"
+         }
+      ]
    },
    {
       "name": "Sun Valley",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "وادي الشمس"
+         }
+      ]
    },
    {
       "name": "Sunrise Manor",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "شروق الشمس مانور"
+         }
+      ]
    },
    {
       "name": "Tonopah",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "تونوباه"
+         }
+      ]
    },
    {
       "name": "Topaz Ranch Estates",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "عقارات مزرعة توباز"
+         }
+      ]
    },
    {
       "name": "Verdi",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "فيردي"
+         }
+      ]
    },
    {
       "name": "Virginia City",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "مدينة فرجينيا"
+         }
+      ]
    },
    {
       "name": "Washoe County",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "مقاطعة واشو"
+         }
+      ]
    },
    {
       "name": "Wells",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "ويلز"
+         }
+      ]
    },
    {
       "name": "West Wendover",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "غرب ويندوفر"
+         }
+      ]
    },
    {
       "name": "White Pine County",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "مقاطعة وايت باين"
+         }
+      ]
    },
    {
       "name": "Whitney",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "ويتني"
+         }
+      ]
    },
    {
       "name": "Winchester",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "وينشستر"
+         }
+      ]
    },
    {
       "name": "Winnemucca",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "وينيموكا"
+         }
+      ]
    },
    {
       "name": "Yerington",
       "countryCode": "US",
-      "stateCode": "NV"
+      "stateCode": "NV",
+      "locales": [
+         {
+            "AR": "يرينغتون"
+         }
+      ]
    }
 ]

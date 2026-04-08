@@ -4,13 +4,23 @@
       "countryCode": "AF",
       "stateCode": "FYB",
       "latitude": "36.95293000",
-      "longitude": "65.12376000"
+      "longitude": "65.12376000",
+      "locales": [
+         {
+            "AR": "اندخوي"
+         }
+      ]
    },
    {
       "name": "Maymana",
       "countryCode": "AF",
       "stateCode": "FYB",
       "latitude": "35.92139000",
-      "longitude": "64.78361000"
+      "longitude": "64.78361000",
+      "locales": [
+         {
+            "AR": "ميمنة"
+         }
+      ]
    }
 ]

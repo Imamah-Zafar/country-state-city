@@ -4,13 +4,23 @@
       "countryCode": "SI",
       "stateCode": "118",
       "latitude": "46.68333000",
-      "longitude": "15.70000000"
+      "longitude": "15.70000000",
+      "locales": [
+         {
+            "AR": "سيلنيكا أوب موري"
+         }
+      ]
    },
    {
       "name": "Šentilj v Slov. Goricah",
       "countryCode": "SI",
       "stateCode": "118",
       "latitude": "46.68167000",
-      "longitude": "15.64806000"
+      "longitude": "15.64806000",
+      "locales": [
+         {
+            "AR": "سينتيلج ضد سلوف. جوريكا"
+         }
+      ]
    }
 ]

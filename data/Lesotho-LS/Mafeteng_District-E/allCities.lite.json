@@ -2,6 +2,11 @@
    {
       "name": "Mafeteng",
       "countryCode": "LS",
-      "stateCode": "E"
+      "stateCode": "E",
+      "locales": [
+         {
+            "AR": "مافتينج"
+         }
+      ]
    }
 ]

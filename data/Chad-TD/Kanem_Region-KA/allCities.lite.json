@@ -2,6 +2,11 @@
    {
       "name": "Mao",
       "countryCode": "TD",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "ماو"
+         }
+      ]
    }
 ]

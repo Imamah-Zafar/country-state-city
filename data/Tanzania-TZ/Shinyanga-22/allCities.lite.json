@@ -2,46 +2,91 @@
    {
       "name": "Isaka",
       "countryCode": "TZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "إيساكا"
+         }
+      ]
    },
    {
       "name": "Kahama",
       "countryCode": "TZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "كاهاما"
+         }
+      ]
    },
    {
       "name": "Kishapu",
       "countryCode": "TZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "كيشابو"
+         }
+      ]
    },
    {
       "name": "Mhango",
       "countryCode": "TZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "مانجو"
+         }
+      ]
    },
    {
       "name": "Mwadui",
       "countryCode": "TZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "موادوي"
+         }
+      ]
    },
    {
       "name": "Old Shinyanga",
       "countryCode": "TZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "شينيانجا القديمة"
+         }
+      ]
    },
    {
       "name": "Shinyanga",
       "countryCode": "TZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "شينيانغا"
+         }
+      ]
    },
    {
       "name": "Songwa",
       "countryCode": "TZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "سونجوا"
+         }
+      ]
    },
    {
       "name": "Tinde",
       "countryCode": "TZ",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "تيندي"
+         }
+      ]
    }
 ]

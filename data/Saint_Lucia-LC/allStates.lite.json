@@ -2,61 +2,121 @@
    {
       "name": "Anse la Raye Quarter",
       "isoCode": "01",
-      "countryCode": "LC"
+      "countryCode": "LC",
+      "locales": [
+         {
+            "AR": "حي آنس لا راي"
+         }
+      ]
    },
    {
       "name": "Castries Quarter",
       "isoCode": "02",
-      "countryCode": "LC"
+      "countryCode": "LC",
+      "locales": [
+         {
+            "AR": "حي كاستريس"
+         }
+      ]
    },
    {
       "name": "Choiseul Quarter",
       "isoCode": "03",
-      "countryCode": "LC"
+      "countryCode": "LC",
+      "locales": [
+         {
+            "AR": "حي شويسيول"
+         }
+      ]
    },
    {
       "name": "Dauphin Quarter",
       "isoCode": "04",
-      "countryCode": "LC"
+      "countryCode": "LC",
+      "locales": [
+         {
+            "AR": "حي دوفين"
+         }
+      ]
    },
    {
       "name": "Dennery Quarter",
       "isoCode": "05",
-      "countryCode": "LC"
+      "countryCode": "LC",
+      "locales": [
+         {
+            "AR": "حي دينيري"
+         }
+      ]
    },
    {
       "name": "Gros Islet Quarter",
       "isoCode": "06",
-      "countryCode": "LC"
+      "countryCode": "LC",
+      "locales": [
+         {
+            "AR": "حي جزيرة جروس"
+         }
+      ]
    },
    {
       "name": "Laborie Quarter",
       "isoCode": "07",
-      "countryCode": "LC"
+      "countryCode": "LC",
+      "locales": [
+         {
+            "AR": "حي لابوري"
+         }
+      ]
    },
    {
       "name": "Micoud Quarter",
       "isoCode": "08",
-      "countryCode": "LC"
+      "countryCode": "LC",
+      "locales": [
+         {
+            "AR": "ربع ميكود"
+         }
+      ]
    },
    {
       "name": "Praslin Quarter",
       "isoCode": "09",
-      "countryCode": "LC"
+      "countryCode": "LC",
+      "locales": [
+         {
+            "AR": "حي براسلين"
+         }
+      ]
    },
    {
       "name": "Soufrière Quarter",
       "isoCode": "10",
-      "countryCode": "LC"
+      "countryCode": "LC",
+      "locales": [
+         {
+            "AR": "حي سوفريير"
+         }
+      ]
    },
    {
       "name": "Vieux Fort Quarter",
       "isoCode": "11",
-      "countryCode": "LC"
+      "countryCode": "LC",
+      "locales": [
+         {
+            "AR": "فيو فورت كوارتر"
+         }
+      ]
    },
    {
       "name": "Canaries",
       "isoCode": "12",
-      "countryCode": "LC"
+      "countryCode": "LC",
+      "locales": [
+         {
+            "AR": "جزر الكناري"
+         }
+      ]
    }
 ]

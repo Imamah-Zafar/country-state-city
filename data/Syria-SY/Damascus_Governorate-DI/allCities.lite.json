@@ -2,6 +2,11 @@
    {
       "name": "Damascus",
       "countryCode": "SY",
-      "stateCode": "DI"
+      "stateCode": "DI",
+      "locales": [
+         {
+            "AR": "دمشق"
+         }
+      ]
    }
 ]

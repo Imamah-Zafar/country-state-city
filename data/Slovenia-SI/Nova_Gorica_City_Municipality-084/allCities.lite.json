@@ -2,26 +2,51 @@
    {
       "name": "Kromberk",
       "countryCode": "SI",
-      "stateCode": "084"
+      "stateCode": "084",
+      "locales": [
+         {
+            "AR": "كرومبيرك"
+         }
+      ]
    },
    {
       "name": "Nova Gorica",
       "countryCode": "SI",
-      "stateCode": "084"
+      "stateCode": "084",
+      "locales": [
+         {
+            "AR": "نوفا جوريكا"
+         }
+      ]
    },
    {
       "name": "Prvačina",
       "countryCode": "SI",
-      "stateCode": "084"
+      "stateCode": "084",
+      "locales": [
+         {
+            "AR": "برفاسينا"
+         }
+      ]
    },
    {
       "name": "Solkan",
       "countryCode": "SI",
-      "stateCode": "084"
+      "stateCode": "084",
+      "locales": [
+         {
+            "AR": "سولكان"
+         }
+      ]
    },
    {
       "name": "Šempas",
       "countryCode": "SI",
-      "stateCode": "084"
+      "stateCode": "084",
+      "locales": [
+         {
+            "AR": "شيمبا"
+         }
+      ]
    }
 ]

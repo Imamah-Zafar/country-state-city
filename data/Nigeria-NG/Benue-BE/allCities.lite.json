@@ -2,56 +2,111 @@
    {
       "name": "Aliade",
       "countryCode": "NG",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "أليادي"
+         }
+      ]
    },
    {
       "name": "Boju",
       "countryCode": "NG",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "بوجو"
+         }
+      ]
    },
    {
       "name": "Gboko",
       "countryCode": "NG",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "غبوكو"
+         }
+      ]
    },
    {
       "name": "Igbor",
       "countryCode": "NG",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "إجبور"
+         }
+      ]
    },
    {
       "name": "Makurdi",
       "countryCode": "NG",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "مكوردي"
+         }
+      ]
    },
    {
       "name": "Ochobo",
       "countryCode": "NG",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "أوتشوبو"
+         }
+      ]
    },
    {
       "name": "Otukpa",
       "countryCode": "NG",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "أوتوكبا"
+         }
+      ]
    },
    {
       "name": "Takum",
       "countryCode": "NG",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "تاكوم"
+         }
+      ]
    },
    {
       "name": "Ugbokpo",
       "countryCode": "NG",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "أوغبوكبو"
+         }
+      ]
    },
    {
       "name": "Yandev",
       "countryCode": "NG",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "يانديف"
+         }
+      ]
    },
    {
       "name": "Zaki Biam",
       "countryCode": "NG",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "زكي بيام"
+         }
+      ]
    }
 ]

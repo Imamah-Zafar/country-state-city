@@ -2,131 +2,261 @@
    {
       "name": "Vinnytska oblast",
       "isoCode": "05",
-      "countryCode": "UA"
+      "countryCode": "UA",
+      "locales": [
+         {
+            "AR": "منطقة فينيتسكا"
+         }
+      ]
    },
    {
       "name": "Volynska oblast",
       "isoCode": "07",
-      "countryCode": "UA"
+      "countryCode": "UA",
+      "locales": [
+         {
+            "AR": "منطقة فولينسكا"
+         }
+      ]
    },
    {
       "name": "Luhanska oblast",
       "isoCode": "09",
-      "countryCode": "UA"
+      "countryCode": "UA",
+      "locales": [
+         {
+            "AR": "منطقة لوهانسكا"
+         }
+      ]
    },
    {
       "name": "Dnipropetrovska oblast",
       "isoCode": "12",
-      "countryCode": "UA"
+      "countryCode": "UA",
+      "locales": [
+         {
+            "AR": "منطقة دنيبروبتروفسكا"
+         }
+      ]
    },
    {
       "name": "Donetska oblast",
       "isoCode": "14",
-      "countryCode": "UA"
+      "countryCode": "UA",
+      "locales": [
+         {
+            "AR": "منطقة دونيتسكا"
+         }
+      ]
    },
    {
       "name": "Zhytomyrska oblast",
       "isoCode": "18",
-      "countryCode": "UA"
+      "countryCode": "UA",
+      "locales": [
+         {
+            "AR": "منطقة زيتوميرسكا"
+         }
+      ]
    },
    {
       "name": "Zakarpatska Oblast",
       "isoCode": "21",
-      "countryCode": "UA"
+      "countryCode": "UA",
+      "locales": [
+         {
+            "AR": "زاكارباتسكا أوبلاست"
+         }
+      ]
    },
    {
       "name": "Zaporizka oblast",
       "isoCode": "23",
-      "countryCode": "UA"
+      "countryCode": "UA",
+      "locales": [
+         {
+            "AR": "منطقة زابوريزكا"
+         }
+      ]
    },
    {
       "name": "Ivano-Frankivska oblast",
       "isoCode": "26",
-      "countryCode": "UA"
+      "countryCode": "UA",
+      "locales": [
+         {
+            "AR": "منطقة ايفانو فرانكيفسكا"
+         }
+      ]
    },
    {
       "name": "Kyiv",
       "isoCode": "30",
-      "countryCode": "UA"
+      "countryCode": "UA",
+      "locales": [
+         {
+            "AR": "كييف"
+         }
+      ]
    },
    {
       "name": "Kyivska oblast",
       "isoCode": "32",
-      "countryCode": "UA"
+      "countryCode": "UA",
+      "locales": [
+         {
+            "AR": "منطقة كييفسكا"
+         }
+      ]
    },
    {
       "name": "Kirovohradska oblast",
       "isoCode": "35",
-      "countryCode": "UA"
+      "countryCode": "UA",
+      "locales": [
+         {
+            "AR": "منطقة كيروفوهرادسكا"
+         }
+      ]
    },
    {
       "name": "Autonomous Republic of Crimea",
       "isoCode": "43",
-      "countryCode": "UA"
+      "countryCode": "UA",
+      "locales": [
+         {
+            "AR": "جمهورية القرم المتمتعة بالحكم الذاتي"
+         }
+      ]
    },
    {
       "name": "Lvivska oblast",
       "isoCode": "46",
-      "countryCode": "UA"
+      "countryCode": "UA",
+      "locales": [
+         {
+            "AR": "منطقة لفيفسكا"
+         }
+      ]
    },
    {
       "name": "Mykolaivska oblast",
       "isoCode": "48",
-      "countryCode": "UA"
+      "countryCode": "UA",
+      "locales": [
+         {
+            "AR": "منطقة ميكولايفسكا"
+         }
+      ]
    },
    {
       "name": "Odeska oblast",
       "isoCode": "51",
-      "countryCode": "UA"
+      "countryCode": "UA",
+      "locales": [
+         {
+            "AR": "منطقة أوديسكا"
+         }
+      ]
    },
    {
       "name": "Poltavska oblast",
       "isoCode": "53",
-      "countryCode": "UA"
+      "countryCode": "UA",
+      "locales": [
+         {
+            "AR": "منطقة بولتافسكا"
+         }
+      ]
    },
    {
       "name": "Rivnenska oblast",
       "isoCode": "56",
-      "countryCode": "UA"
+      "countryCode": "UA",
+      "locales": [
+         {
+            "AR": "منطقة ريفنينسكا"
+         }
+      ]
    },
    {
       "name": "Sumska oblast",
       "isoCode": "59",
-      "countryCode": "UA"
+      "countryCode": "UA",
+      "locales": [
+         {
+            "AR": "منطقة سومسكا"
+         }
+      ]
    },
    {
       "name": "Ternopilska oblast",
       "isoCode": "61",
-      "countryCode": "UA"
+      "countryCode": "UA",
+      "locales": [
+         {
+            "AR": "منطقة ترنوبيلسكا"
+         }
+      ]
    },
    {
       "name": "Kharkivska oblast",
       "isoCode": "63",
-      "countryCode": "UA"
+      "countryCode": "UA",
+      "locales": [
+         {
+            "AR": "منطقة خاركيفسكا"
+         }
+      ]
    },
    {
       "name": "Khersonska oblast",
       "isoCode": "65",
-      "countryCode": "UA"
+      "countryCode": "UA",
+      "locales": [
+         {
+            "AR": "منطقة خيرسونسكا"
+         }
+      ]
    },
    {
       "name": "Khmelnytska oblast",
       "isoCode": "68",
-      "countryCode": "UA"
+      "countryCode": "UA",
+      "locales": [
+         {
+            "AR": "منطقة خميلنيتسكا"
+         }
+      ]
    },
    {
       "name": "Cherkaska oblast",
       "isoCode": "71",
-      "countryCode": "UA"
+      "countryCode": "UA",
+      "locales": [
+         {
+            "AR": "منطقة تشيركاسكا"
+         }
+      ]
    },
    {
       "name": "Chernihivska oblast",
       "isoCode": "74",
-      "countryCode": "UA"
+      "countryCode": "UA",
+      "locales": [
+         {
+            "AR": "منطقة تشيرنيهيفسكا"
+         }
+      ]
    },
    {
       "name": "Chernivetska oblast",
       "isoCode": "77",
-      "countryCode": "UA"
+      "countryCode": "UA",
+      "locales": [
+         {
+            "AR": "منطقة تشيرنيفيتسكا"
+         }
+      ]
    }
 ]

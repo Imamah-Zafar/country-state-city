@@ -2,26 +2,51 @@
    {
       "name": "Chebika",
       "countryCode": "TN",
-      "stateCode": "72"
+      "stateCode": "72",
+      "locales": [
+         {
+            "AR": "الشبيكة"
+         }
+      ]
    },
    {
       "name": "Degache",
       "countryCode": "TN",
-      "stateCode": "72"
+      "stateCode": "72",
+      "locales": [
+         {
+            "AR": "ديغاش"
+         }
+      ]
    },
    {
       "name": "Nefta",
       "countryCode": "TN",
-      "stateCode": "72"
+      "stateCode": "72",
+      "locales": [
+         {
+            "AR": "نفطة"
+         }
+      ]
    },
    {
       "name": "Tamaghzah",
       "countryCode": "TN",
-      "stateCode": "72"
+      "stateCode": "72",
+      "locales": [
+         {
+            "AR": "تمغزة"
+         }
+      ]
    },
    {
       "name": "Tozeur",
       "countryCode": "TN",
-      "stateCode": "72"
+      "stateCode": "72",
+      "locales": [
+         {
+            "AR": "توزر"
+         }
+      ]
    }
 ]

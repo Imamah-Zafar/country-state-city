@@ -2,6 +2,11 @@
    {
       "name": "Mandera",
       "countryCode": "KE",
-      "stateCode": "24"
+      "stateCode": "24",
+      "locales": [
+         {
+            "AR": "مانديرا"
+         }
+      ]
    }
 ]

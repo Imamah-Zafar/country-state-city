@@ -2,16 +2,31 @@
    {
       "name": "Al Ajaylat",
       "countryCode": "LY",
-      "stateCode": "NQ"
+      "stateCode": "NQ",
+      "locales": [
+         {
+            "AR": "العجيلات"
+         }
+      ]
    },
    {
       "name": "Zalţan",
       "countryCode": "LY",
-      "stateCode": "NQ"
+      "stateCode": "NQ",
+      "locales": [
+         {
+            "AR": "زالتان"
+         }
+      ]
    },
    {
       "name": "Zuwārah",
       "countryCode": "LY",
-      "stateCode": "NQ"
+      "stateCode": "NQ",
+      "locales": [
+         {
+            "AR": "زوارة"
+         }
+      ]
    }
 ]

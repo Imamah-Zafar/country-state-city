@@ -2,16 +2,31 @@
    {
       "name": "Otepää vald",
       "countryCode": "EE",
-      "stateCode": "82"
+      "stateCode": "82",
+      "locales": [
+         {
+            "AR": "أوتيبا فالد"
+         }
+      ]
    },
    {
       "name": "Tõrva",
       "countryCode": "EE",
-      "stateCode": "82"
+      "stateCode": "82",
+      "locales": [
+         {
+            "AR": "تورفا"
+         }
+      ]
    },
    {
       "name": "Valga",
       "countryCode": "EE",
-      "stateCode": "82"
+      "stateCode": "82",
+      "locales": [
+         {
+            "AR": "فالجا"
+         }
+      ]
    }
 ]

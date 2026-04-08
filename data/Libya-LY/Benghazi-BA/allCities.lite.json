@@ -2,11 +2,21 @@
    {
       "name": "Benghazi",
       "countryCode": "LY",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "بنغازي"
+         }
+      ]
    },
    {
       "name": "Qaryat Sulūq",
       "countryCode": "LY",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "قرية سلوك"
+         }
+      ]
    }
 ]

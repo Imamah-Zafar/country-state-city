@@ -2,11 +2,21 @@
    {
       "name": "Ar Rumaythah",
       "countryCode": "IQ",
-      "stateCode": "MU"
+      "stateCode": "MU",
+      "locales": [
+         {
+            "AR": "الرميثة"
+         }
+      ]
    },
    {
       "name": "As Samawah",
       "countryCode": "IQ",
-      "stateCode": "MU"
+      "stateCode": "MU",
+      "locales": [
+         {
+            "AR": "كما السماوة"
+         }
+      ]
    }
 ]

@@ -4,55 +4,95 @@
       "countryCode": "ET",
       "stateCode": "TI",
       "latitude": "14.12109000",
-      "longitude": "38.72337000"
+      "longitude": "38.72337000",
+      "locales": [
+         {
+            "AR": "أكسوم"
+         }
+      ]
    },
    {
       "name": "Inda Silasē",
       "countryCode": "ET",
       "stateCode": "TI",
       "latitude": "14.10307000",
-      "longitude": "38.28289000"
+      "longitude": "38.28289000",
+      "locales": [
+         {
+            "AR": "إندا سيلاس"
+         }
+      ]
    },
    {
       "name": "Korem",
       "countryCode": "ET",
       "stateCode": "TI",
       "latitude": "12.50583000",
-      "longitude": "39.52278000"
+      "longitude": "39.52278000",
+      "locales": [
+         {
+            "AR": "كورم"
+         }
+      ]
    },
    {
       "name": "Maych’ew",
       "countryCode": "ET",
       "stateCode": "TI",
       "latitude": "12.78750000",
-      "longitude": "39.54222000"
+      "longitude": "39.54222000",
+      "locales": [
+         {
+            "AR": "مايتشيو"
+         }
+      ]
    },
    {
       "name": "Mek'ele",
       "countryCode": "ET",
       "stateCode": "TI",
       "latitude": "13.49667000",
-      "longitude": "39.47528000"
+      "longitude": "39.47528000",
+      "locales": [
+         {
+            "AR": "ميكيلي"
+         }
+      ]
    },
    {
       "name": "Southeastern Tigray Zone",
       "countryCode": "ET",
       "stateCode": "TI",
       "latitude": "13.24797000",
-      "longitude": "39.53156000"
+      "longitude": "39.53156000",
+      "locales": [
+         {
+            "AR": "منطقة جنوب شرق تيغراي"
+         }
+      ]
    },
    {
       "name": "Southern Tigray Zone",
       "countryCode": "ET",
       "stateCode": "TI",
       "latitude": "12.96033000",
-      "longitude": "39.52831000"
+      "longitude": "39.52831000",
+      "locales": [
+         {
+            "AR": "منطقة تيغراي الجنوبية"
+         }
+      ]
    },
    {
       "name": "Ādīgrat",
       "countryCode": "ET",
       "stateCode": "TI",
       "latitude": "14.27700000",
-      "longitude": "39.46200000"
+      "longitude": "39.46200000",
+      "locales": [
+         {
+            "AR": "أديغرات"
+         }
+      ]
    }
 ]

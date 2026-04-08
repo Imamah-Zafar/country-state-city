@@ -2,46 +2,91 @@
    {
       "name": "Koubia",
       "countryCode": "GN",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "كوبيا"
+         }
+      ]
    },
    {
       "name": "Labe Prefecture",
       "countryCode": "GN",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "ولاية لابي"
+         }
+      ]
    },
    {
       "name": "Labé",
       "countryCode": "GN",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "لابي"
+         }
+      ]
    },
    {
       "name": "Lelouma Prefecture",
       "countryCode": "GN",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "ولاية ليلوما"
+         }
+      ]
    },
    {
       "name": "Lélouma",
       "countryCode": "GN",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "ليلوما"
+         }
+      ]
    },
    {
       "name": "Mali",
       "countryCode": "GN",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "مالي"
+         }
+      ]
    },
    {
       "name": "Mali Prefecture",
       "countryCode": "GN",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "ولاية مالي"
+         }
+      ]
    },
    {
       "name": "Tougue Prefecture",
       "countryCode": "GN",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "ولاية توغ"
+         }
+      ]
    },
    {
       "name": "Tougué",
       "countryCode": "GN",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "توغي"
+         }
+      ]
    }
 ]

@@ -4,279 +4,479 @@
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "35.35000000",
-      "longitude": "-0.51667000"
+      "longitude": "-0.51667000",
+      "locales": [
+         {
+            "AR": "منطقة عين البرد"
+         }
+      ]
    },
    {
       "name": "Balidat Ameur",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "32.95138900",
-      "longitude": "5.98055600"
+      "longitude": "5.98055600",
+      "locales": [
+         {
+            "AR": "بلدات عامر"
+         }
+      ]
    },
    {
       "name": "Belarbi",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "35.15149480",
-      "longitude": "-0.45679090"
+      "longitude": "-0.45679090",
+      "locales": [
+         {
+            "AR": "بلعربي"
+         }
+      ]
    },
    {
       "name": "Ben Badis, Sid Bel Abbés",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "34.95277778",
-      "longitude": "-0.91444444"
+      "longitude": "-0.91444444",
+      "locales": [
+         {
+            "AR": "بن باديس، سيد بلعباس"
+         }
+      ]
    },
    {
       "name": "Djamaa",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "33.53137870",
-      "longitude": "5.99098210"
+      "longitude": "5.99098210",
+      "locales": [
+         {
+            "AR": "جامع"
+         }
+      ]
    },
    {
       "name": "El Bour",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "32.16305556",
-      "longitude": "5.34527778"
+      "longitude": "5.34527778",
+      "locales": [
+         {
+            "AR": "البور"
+         }
+      ]
    },
    {
       "name": "El Hadjira",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "32.61666667",
-      "longitude": "5.51666667"
+      "longitude": "5.51666667",
+      "locales": [
+         {
+            "AR": "الحجيرة"
+         }
+      ]
    },
    {
       "name": "Haoud El Hamra",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "31.88944444",
-      "longitude": "5.97305556"
+      "longitude": "5.97305556",
+      "locales": [
+         {
+            "AR": "حوض الحمرا"
+         }
+      ]
    },
    {
       "name": "Hassi Messaoud",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "31.70000000",
-      "longitude": "6.06666667"
+      "longitude": "6.06666667",
+      "locales": [
+         {
+            "AR": "حاسي مسعود"
+         }
+      ]
    },
    {
       "name": "Lamtar",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "35.07062700",
-      "longitude": "-0.79814000"
+      "longitude": "-0.79814000",
+      "locales": [
+         {
+            "AR": "لامتار"
+         }
+      ]
    },
    {
       "name": "Marhoum",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "34.44600420",
-      "longitude": "-0.19502440"
+      "longitude": "-0.19502440",
+      "locales": [
+         {
+            "AR": "مرحوم"
+         }
+      ]
    },
    {
       "name": "Megarine",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "33.19262320",
-      "longitude": "6.09346390"
+      "longitude": "6.09346390",
+      "locales": [
+         {
+            "AR": "ميغارين"
+         }
+      ]
    },
    {
       "name": "Merine",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "34.78074720",
-      "longitude": "-0.45104030"
+      "longitude": "-0.45104030",
+      "locales": [
+         {
+            "AR": "ميرين"
+         }
+      ]
    },
    {
       "name": "Mezaourou",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "34.81732670",
-      "longitude": "-0.62331890"
+      "longitude": "-0.62331890",
+      "locales": [
+         {
+            "AR": "ميزورو"
+         }
+      ]
    },
    {
       "name": "Moggar",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "33.26722222",
-      "longitude": "6.06777778"
+      "longitude": "6.06777778",
+      "locales": [
+         {
+            "AR": "موغار"
+         }
+      ]
    },
    {
       "name": "Moulay Slissen",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "34.81666667",
-      "longitude": "-0.76666667"
+      "longitude": "-0.76666667",
+      "locales": [
+         {
+            "AR": "مولاي سليسن"
+         }
+      ]
    },
    {
       "name": "N'Goussa",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "32.14087970",
-      "longitude": "5.30828480"
+      "longitude": "5.30828480",
+      "locales": [
+         {
+            "AR": "نجوسا"
+         }
+      ]
    },
    {
       "name": "Ouargla",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "31.95000000",
-      "longitude": "5.31666667"
+      "longitude": "5.31666667",
+      "locales": [
+         {
+            "AR": "ورقلة"
+         }
+      ]
    },
    {
       "name": "Rouissat",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "31.93657600",
-      "longitude": "5.33540730"
+      "longitude": "5.33540730",
+      "locales": [
+         {
+            "AR": "رويسات"
+         }
+      ]
    },
    {
       "name": "Sfissef",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "35.23440280",
-      "longitude": "-0.24341580"
+      "longitude": "-0.24341580",
+      "locales": [
+         {
+            "AR": "سفيسيف"
+         }
+      ]
    },
    {
       "name": "Sidi Ali Boussidi",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "35.10000000",
-      "longitude": "-0.83333333"
+      "longitude": "-0.83333333",
+      "locales": [
+         {
+            "AR": "سيدي علي بوسيدي"
+         }
+      ]
    },
    {
       "name": "Sidi Amrane",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "33.50000000",
-      "longitude": "6.01666667"
+      "longitude": "6.01666667",
+      "locales": [
+         {
+            "AR": "سيدي عمران"
+         }
+      ]
    },
    {
       "name": "Sidi Bel Abbès",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "35.20000000",
-      "longitude": "-0.63333333"
+      "longitude": "-0.63333333",
+      "locales": [
+         {
+            "AR": "سيدي بلعباس"
+         }
+      ]
    },
    {
       "name": "Sidi Brahim",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "35.26055600",
-      "longitude": "-0.56750000"
+      "longitude": "-0.56750000",
+      "locales": [
+         {
+            "AR": "سيدي ابراهيم"
+         }
+      ]
    },
    {
       "name": "Sidi Hamadouche",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "35.29916667",
-      "longitude": "-0.54888889"
+      "longitude": "-0.54888889",
+      "locales": [
+         {
+            "AR": "سيدي حمادوش"
+         }
+      ]
    },
    {
       "name": "Sidi Slimane",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "33.28861111",
-      "longitude": "6.09472222"
+      "longitude": "6.09472222",
+      "locales": [
+         {
+            "AR": "سيدي سليمان"
+         }
+      ]
    },
    {
       "name": "Sidi Yacoub",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "35.13333333",
-      "longitude": "-0.78333333"
+      "longitude": "-0.78333333",
+      "locales": [
+         {
+            "AR": "سيدي يعقوب"
+         }
+      ]
    },
    {
       "name": "Sidi Yahia",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "33.52166667",
-      "longitude": "5.94555556"
+      "longitude": "5.94555556",
+      "locales": [
+         {
+            "AR": "سيدي يحيى"
+         }
+      ]
    },
    {
       "name": "Tabia, Sid Bel Abbés",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "35.01783660",
-      "longitude": "-0.73385240"
+      "longitude": "-0.73385240",
+      "locales": [
+         {
+            "AR": "الطابية، سيد بلعباس"
+         }
+      ]
    },
    {
       "name": "Taibet",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "33.08391890",
-      "longitude": "6.39996530"
+      "longitude": "6.39996530",
+      "locales": [
+         {
+            "AR": "طيبة"
+         }
+      ]
    },
    {
       "name": "Tamellaht",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "33.01190000",
-      "longitude": "6.00972000"
+      "longitude": "6.00972000",
+      "locales": [
+         {
+            "AR": "تاملهت"
+         }
+      ]
    },
    {
       "name": "Tamerna Djedida",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "33.44640000",
-      "longitude": "5.95639000"
+      "longitude": "5.95639000",
+      "locales": [
+         {
+            "AR": "تمرنا الجديدة"
+         }
+      ]
    },
    {
       "name": "Tebesbest",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "33.12001290",
-      "longitude": "6.08007430"
+      "longitude": "6.08007430",
+      "locales": [
+         {
+            "AR": "تيبيسبيست"
+         }
+      ]
    },
    {
       "name": "Teghalimet",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "34.88283300",
-      "longitude": "-0.56000230"
+      "longitude": "-0.56000230",
+      "locales": [
+         {
+            "AR": "تيغاليميت"
+         }
+      ]
    },
    {
       "name": "Telagh",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "34.78490640",
-      "longitude": "-0.57317730"
+      "longitude": "-0.57317730",
+      "locales": [
+         {
+            "AR": "تيلاغ"
+         }
+      ]
    },
    {
       "name": "Tenezara",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "34.96341170",
-      "longitude": "-0.61446190"
+      "longitude": "-0.61446190",
+      "locales": [
+         {
+            "AR": "تينيزارا"
+         }
+      ]
    },
    {
       "name": "Tenira",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "35.01966420",
-      "longitude": "-0.53206440"
+      "longitude": "-0.53206440",
+      "locales": [
+         {
+            "AR": "تينيرا"
+         }
+      ]
    },
    {
       "name": "Tessala",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "35.24300000",
-      "longitude": "-0.77316300"
+      "longitude": "-0.77316300",
+      "locales": [
+         {
+            "AR": "تسالا"
+         }
+      ]
    },
    {
       "name": "Touggourt",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "33.10000000",
-      "longitude": "6.06666667"
+      "longitude": "6.06666667",
+      "locales": [
+         {
+            "AR": "تقرت"
+         }
+      ]
    },
    {
       "name": "Zerouala",
       "countryCode": "DZ",
       "stateCode": "22",
       "latitude": "35.24232450",
-      "longitude": "-0.52219390"
+      "longitude": "-0.52219390",
+      "locales": [
+         {
+            "AR": "زروالة"
+         }
+      ]
    }
 ]

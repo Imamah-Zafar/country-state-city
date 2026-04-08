@@ -4,13 +4,23 @@
       "countryCode": "TT",
       "stateCode": "POS",
       "latitude": "10.66253000",
-      "longitude": "-61.53697000"
+      "longitude": "-61.53697000",
+      "locales": [
+         {
+            "AR": "موكورابو"
+         }
+      ]
    },
    {
       "name": "Port of Spain",
       "countryCode": "TT",
       "stateCode": "POS",
       "latitude": "10.66668000",
-      "longitude": "-61.51889000"
+      "longitude": "-61.51889000",
+      "locales": [
+         {
+            "AR": "ميناء اسبانيا"
+         }
+      ]
    }
 ]

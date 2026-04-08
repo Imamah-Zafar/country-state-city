@@ -2,6 +2,11 @@
    {
       "name": "Sheki",
       "countryCode": "AZ",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "شيكي"
+         }
+      ]
    }
 ]

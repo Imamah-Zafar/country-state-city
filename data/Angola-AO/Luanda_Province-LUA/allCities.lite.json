@@ -2,16 +2,31 @@
    {
       "name": "Belas",
       "countryCode": "AO",
-      "stateCode": "LUA"
+      "stateCode": "LUA",
+      "locales": [
+         {
+            "AR": "بيلاس"
+         }
+      ]
    },
    {
       "name": "Icolo e Bengo",
       "countryCode": "AO",
-      "stateCode": "LUA"
+      "stateCode": "LUA",
+      "locales": [
+         {
+            "AR": "إيكولو إي بينجو"
+         }
+      ]
    },
    {
       "name": "Luanda",
       "countryCode": "AO",
-      "stateCode": "LUA"
+      "stateCode": "LUA",
+      "locales": [
+         {
+            "AR": "لواندا"
+         }
+      ]
    }
 ]

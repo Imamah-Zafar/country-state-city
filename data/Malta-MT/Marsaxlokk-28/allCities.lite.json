@@ -2,6 +2,11 @@
    {
       "name": "Marsaxlokk",
       "countryCode": "MT",
-      "stateCode": "28"
+      "stateCode": "28",
+      "locales": [
+         {
+            "AR": "مارساكسلوك"
+         }
+      ]
    }
 ]

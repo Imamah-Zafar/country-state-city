@@ -2,16 +2,31 @@
    {
       "name": "Makueni Boma",
       "countryCode": "KE",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "ماكويني بوما"
+         }
+      ]
    },
    {
       "name": "Mtito Andei",
       "countryCode": "KE",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "متيتو اندي"
+         }
+      ]
    },
    {
       "name": "Wote",
       "countryCode": "KE",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "ووت"
+         }
+      ]
    }
 ]

@@ -2,11 +2,21 @@
    {
       "name": "Imtarfa",
       "countryCode": "MT",
-      "stateCode": "24"
+      "stateCode": "24",
+      "locales": [
+         {
+            "AR": "امطرفا"
+         }
+      ]
    },
    {
       "name": "Lija",
       "countryCode": "MT",
-      "stateCode": "24"
+      "stateCode": "24",
+      "locales": [
+         {
+            "AR": "ليجا"
+         }
+      ]
    }
 ]

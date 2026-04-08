@@ -2,146 +2,291 @@
    {
       "name": "Alajuela",
       "countryCode": "CR",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "ألاخويلا"
+         }
+      ]
    },
    {
       "name": "Atenas",
       "countryCode": "CR",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "أتيناس"
+         }
+      ]
    },
    {
       "name": "Bijagua",
       "countryCode": "CR",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "بيجاجوا"
+         }
+      ]
    },
    {
       "name": "Carrillos",
       "countryCode": "CR",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "كاريلوس"
+         }
+      ]
    },
    {
       "name": "Desamparados",
       "countryCode": "CR",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "ديسامبارادوس"
+         }
+      ]
    },
    {
       "name": "Esquipulas",
       "countryCode": "CR",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "إسكيبولاس"
+         }
+      ]
    },
    {
       "name": "Grecia",
       "countryCode": "CR",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "اليونان"
+         }
+      ]
    },
    {
       "name": "Guatuso",
       "countryCode": "CR",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "غواتوسو"
+         }
+      ]
    },
    {
       "name": "La Fortuna",
       "countryCode": "CR",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "لا فورتونا"
+         }
+      ]
    },
    {
       "name": "Los Chiles",
       "countryCode": "CR",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "لوس تشيليز"
+         }
+      ]
    },
    {
       "name": "Naranjo",
       "countryCode": "CR",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "نارانجو"
+         }
+      ]
    },
    {
       "name": "Orotina",
       "countryCode": "CR",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "أوروتينا"
+         }
+      ]
    },
    {
       "name": "Palmares",
       "countryCode": "CR",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "بالماريس"
+         }
+      ]
    },
    {
       "name": "Pital",
       "countryCode": "CR",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "بيتال"
+         }
+      ]
    },
    {
       "name": "Pocosol",
       "countryCode": "CR",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "بوكوسول"
+         }
+      ]
    },
    {
       "name": "Poás",
       "countryCode": "CR",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "بواس"
+         }
+      ]
    },
    {
       "name": "Quesada",
       "countryCode": "CR",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "كيسادا"
+         }
+      ]
    },
    {
       "name": "Río Segundo",
       "countryCode": "CR",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "ريو سيجوندو"
+         }
+      ]
    },
    {
       "name": "Sabanilla",
       "countryCode": "CR",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "سابانيلا"
+         }
+      ]
    },
    {
       "name": "San Carlos",
       "countryCode": "CR",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "سان كارلوس"
+         }
+      ]
    },
    {
       "name": "San José",
       "countryCode": "CR",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "سان خوسيه"
+         }
+      ]
    },
    {
       "name": "San Juan",
       "countryCode": "CR",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "سان خوان"
+         }
+      ]
    },
    {
       "name": "San Mateo",
       "countryCode": "CR",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "سان ماتيو"
+         }
+      ]
    },
    {
       "name": "San Rafael",
       "countryCode": "CR",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "سان رافائيل"
+         }
+      ]
    },
    {
       "name": "San Ramón",
       "countryCode": "CR",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "سان رامون"
+         }
+      ]
    },
    {
       "name": "Santiago",
       "countryCode": "CR",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "سانتياغو"
+         }
+      ]
    },
    {
       "name": "Upala",
       "countryCode": "CR",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "أوبالا"
+         }
+      ]
    },
    {
       "name": "Valverde Vega",
       "countryCode": "CR",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "فالفيردي فيجا"
+         }
+      ]
    },
    {
       "name": "Zarcero",
       "countryCode": "CR",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "زارسيرو"
+         }
+      ]
    }
 ]

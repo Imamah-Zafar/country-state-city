@@ -4,146 +4,251 @@
       "countryCode": "NZ",
       "stateCode": "AUK",
       "latitude": "-36.84853000",
-      "longitude": "174.76349000"
+      "longitude": "174.76349000",
+      "locales": [
+         {
+            "AR": "أوكلاند"
+         }
+      ]
    },
    {
       "name": "Mangere",
       "countryCode": "NZ",
       "stateCode": "AUK",
       "latitude": "-36.96807000",
-      "longitude": "174.79875000"
+      "longitude": "174.79875000",
+      "locales": [
+         {
+            "AR": "مانجير"
+         }
+      ]
    },
    {
       "name": "Manukau City",
       "countryCode": "NZ",
       "stateCode": "AUK",
       "latitude": "-36.99282000",
-      "longitude": "174.87986000"
+      "longitude": "174.87986000",
+      "locales": [
+         {
+            "AR": "مدينة مانوكاو"
+         }
+      ]
    },
    {
       "name": "Muriwai Beach",
       "countryCode": "NZ",
       "stateCode": "AUK",
       "latitude": "-36.81667000",
-      "longitude": "174.45000000"
+      "longitude": "174.45000000",
+      "locales": [
+         {
+            "AR": "شاطئ موريواي"
+         }
+      ]
    },
    {
       "name": "Murrays Bay",
       "countryCode": "NZ",
       "stateCode": "AUK",
       "latitude": "-36.72819000",
-      "longitude": "174.75019000"
+      "longitude": "174.75019000",
+      "locales": [
+         {
+            "AR": "خليج مورايس"
+         }
+      ]
    },
    {
       "name": "North Shore",
       "countryCode": "NZ",
       "stateCode": "AUK",
       "latitude": "-36.80000000",
-      "longitude": "174.75000000"
+      "longitude": "174.75000000",
+      "locales": [
+         {
+            "AR": "الشاطئ الشمالي"
+         }
+      ]
    },
    {
       "name": "Pakuranga",
       "countryCode": "NZ",
       "stateCode": "AUK",
       "latitude": "-36.88333000",
-      "longitude": "174.91667000"
+      "longitude": "174.91667000",
+      "locales": [
+         {
+            "AR": "باكورانجا"
+         }
+      ]
    },
    {
       "name": "Papakura",
       "countryCode": "NZ",
       "stateCode": "AUK",
       "latitude": "-37.06573000",
-      "longitude": "174.94393000"
+      "longitude": "174.94393000",
+      "locales": [
+         {
+            "AR": "باباكورا"
+         }
+      ]
    },
    {
       "name": "Parakai",
       "countryCode": "NZ",
       "stateCode": "AUK",
       "latitude": "-36.65000000",
-      "longitude": "174.43333000"
+      "longitude": "174.43333000",
+      "locales": [
+         {
+            "AR": "باراكاي"
+         }
+      ]
    },
    {
       "name": "Pukekohe East",
       "countryCode": "NZ",
       "stateCode": "AUK",
       "latitude": "-37.20000000",
-      "longitude": "174.95000000"
+      "longitude": "174.95000000",
+      "locales": [
+         {
+            "AR": "بوكيكوهي الشرق"
+         }
+      ]
    },
    {
       "name": "Red Hill",
       "countryCode": "NZ",
       "stateCode": "AUK",
       "latitude": "-37.05820000",
-      "longitude": "174.97019000"
+      "longitude": "174.97019000",
+      "locales": [
+         {
+            "AR": "ريد هيل"
+         }
+      ]
    },
    {
       "name": "Rosebank",
       "countryCode": "NZ",
       "stateCode": "AUK",
       "latitude": "-36.87495000",
-      "longitude": "174.66991000"
+      "longitude": "174.66991000",
+      "locales": [
+         {
+            "AR": "روزبانك"
+         }
+      ]
    },
    {
       "name": "Rothesay Bay",
       "countryCode": "NZ",
       "stateCode": "AUK",
       "latitude": "-36.72602000",
-      "longitude": "174.74064000"
+      "longitude": "174.74064000",
+      "locales": [
+         {
+            "AR": "خليج روثساي"
+         }
+      ]
    },
    {
       "name": "Takanini",
       "countryCode": "NZ",
       "stateCode": "AUK",
       "latitude": "-37.04820000",
-      "longitude": "174.90019000"
+      "longitude": "174.90019000",
+      "locales": [
+         {
+            "AR": "تاكانيني"
+         }
+      ]
    },
    {
       "name": "Tamaki",
       "countryCode": "NZ",
       "stateCode": "AUK",
       "latitude": "-36.88820000",
-      "longitude": "174.86019000"
+      "longitude": "174.86019000",
+      "locales": [
+         {
+            "AR": "تاماكي"
+         }
+      ]
    },
    {
       "name": "Titirangi",
       "countryCode": "NZ",
       "stateCode": "AUK",
       "latitude": "-36.93754000",
-      "longitude": "174.65584000"
+      "longitude": "174.65584000",
+      "locales": [
+         {
+            "AR": "تيتيرانجي"
+         }
+      ]
    },
    {
       "name": "Waitakere",
       "countryCode": "NZ",
       "stateCode": "AUK",
       "latitude": "-36.91754000",
-      "longitude": "174.65773000"
+      "longitude": "174.65773000",
+      "locales": [
+         {
+            "AR": "وايتاكيري"
+         }
+      ]
    },
    {
       "name": "Waiuku",
       "countryCode": "NZ",
       "stateCode": "AUK",
       "latitude": "-37.24806000",
-      "longitude": "174.73489000"
+      "longitude": "174.73489000",
+      "locales": [
+         {
+            "AR": "وايوكو"
+         }
+      ]
    },
    {
       "name": "Warkworth",
       "countryCode": "NZ",
       "stateCode": "AUK",
       "latitude": "-36.40000000",
-      "longitude": "174.66667000"
+      "longitude": "174.66667000",
+      "locales": [
+         {
+            "AR": "واركوورث"
+         }
+      ]
    },
    {
       "name": "Wellsford",
       "countryCode": "NZ",
       "stateCode": "AUK",
       "latitude": "-36.28333000",
-      "longitude": "174.51667000"
+      "longitude": "174.51667000",
+      "locales": [
+         {
+            "AR": "ويلسفورد"
+         }
+      ]
    },
    {
       "name": "Wiri",
       "countryCode": "NZ",
       "stateCode": "AUK",
       "latitude": "-36.99820000",
-      "longitude": "174.86019000"
+      "longitude": "174.86019000",
+      "locales": [
+         {
+            "AR": "ويري"
+         }
+      ]
    }
 ]

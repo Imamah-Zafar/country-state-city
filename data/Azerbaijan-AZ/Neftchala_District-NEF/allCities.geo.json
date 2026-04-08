@@ -4,27 +4,47 @@
       "countryCode": "AZ",
       "stateCode": "NEF",
       "latitude": "39.37680000",
-      "longitude": "49.24700000"
+      "longitude": "49.24700000",
+      "locales": [
+         {
+            "AR": "نيفتسالا"
+         }
+      ]
    },
    {
       "name": "Severo-Vostotchnyi Bank",
       "countryCode": "AZ",
       "stateCode": "NEF",
       "latitude": "39.41117000",
-      "longitude": "49.24792000"
+      "longitude": "49.24792000",
+      "locales": [
+         {
+            "AR": "بنك سيفيرو فوستوتشني"
+         }
+      ]
    },
    {
       "name": "Sovetabad",
       "countryCode": "AZ",
       "stateCode": "NEF",
       "latitude": "39.33667000",
-      "longitude": "49.21414000"
+      "longitude": "49.21414000",
+      "locales": [
+         {
+            "AR": "سوفيت آباد"
+         }
+      ]
    },
    {
       "name": "Xıllı",
       "countryCode": "AZ",
       "stateCode": "NEF",
       "latitude": "39.43012000",
-      "longitude": "49.10166000"
+      "longitude": "49.10166000",
+      "locales": [
+         {
+            "AR": "شيلي"
+         }
+      ]
    }
 ]

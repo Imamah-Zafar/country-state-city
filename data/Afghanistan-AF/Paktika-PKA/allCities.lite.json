@@ -2,16 +2,31 @@
    {
       "name": "Saṟōbī",
       "countryCode": "AF",
-      "stateCode": "PKA"
+      "stateCode": "PKA",
+      "locales": [
+         {
+            "AR": "صابوبي"
+         }
+      ]
    },
    {
       "name": "Zarghūn Shahr",
       "countryCode": "AF",
-      "stateCode": "PKA"
+      "stateCode": "PKA",
+      "locales": [
+         {
+            "AR": "زرغون شهر"
+         }
+      ]
    },
    {
       "name": "Zaṟah Sharan",
       "countryCode": "AF",
-      "stateCode": "PKA"
+      "stateCode": "PKA",
+      "locales": [
+         {
+            "AR": "زاه شاران"
+         }
+      ]
    }
 ]

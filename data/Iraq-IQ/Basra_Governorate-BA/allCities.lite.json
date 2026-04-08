@@ -2,31 +2,61 @@
    {
       "name": "Al Başrah al Qadīmah",
       "countryCode": "IQ",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "البصرة القديمة"
+         }
+      ]
    },
    {
       "name": "Al Fāw",
       "countryCode": "IQ",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "الفاو"
+         }
+      ]
    },
    {
       "name": "Al Hārithah",
       "countryCode": "IQ",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "الحارثه"
+         }
+      ]
    },
    {
       "name": "Az Zubayr",
       "countryCode": "IQ",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "الزبير"
+         }
+      ]
    },
    {
       "name": "Basrah",
       "countryCode": "IQ",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "البصرة"
+         }
+      ]
    },
    {
       "name": "Umm Qaşr",
       "countryCode": "IQ",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "ام قصر"
+         }
+      ]
    }
 ]

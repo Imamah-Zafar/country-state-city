@@ -2,26 +2,51 @@
    {
       "name": "Bandar Seri Begawan",
       "countryCode": "BN",
-      "stateCode": "BM"
+      "stateCode": "BM",
+      "locales": [
+         {
+            "AR": "بندر سيري بيغاوان"
+         }
+      ]
    },
    {
       "name": "Berakas A",
       "countryCode": "BN",
-      "stateCode": "BM"
+      "stateCode": "BM",
+      "locales": [
+         {
+            "AR": "بيراكاس أ"
+         }
+      ]
    },
    {
       "name": "Kapok",
       "countryCode": "BN",
-      "stateCode": "BM"
+      "stateCode": "BM",
+      "locales": [
+         {
+            "AR": "كابوك"
+         }
+      ]
    },
    {
       "name": "Mentiri",
       "countryCode": "BN",
-      "stateCode": "BM"
+      "stateCode": "BM",
+      "locales": [
+         {
+            "AR": "منتيري"
+         }
+      ]
    },
    {
       "name": "Serasa",
       "countryCode": "BN",
-      "stateCode": "BM"
+      "stateCode": "BM",
+      "locales": [
+         {
+            "AR": "سيراسا"
+         }
+      ]
    }
 ]

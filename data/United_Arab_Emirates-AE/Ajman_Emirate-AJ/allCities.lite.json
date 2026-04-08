@@ -2,21 +2,41 @@
    {
       "name": "Ajman",
       "countryCode": "AE",
-      "stateCode": "AJ"
+      "stateCode": "AJ",
+      "locales": [
+         {
+            "AR": "عجمان"
+         }
+      ]
    },
    {
       "name": "Ajman City",
       "countryCode": "AE",
-      "stateCode": "AJ"
+      "stateCode": "AJ",
+      "locales": [
+         {
+            "AR": "مدينة عجمان"
+         }
+      ]
    },
    {
       "name": "Manama",
       "countryCode": "AE",
-      "stateCode": "AJ"
+      "stateCode": "AJ",
+      "locales": [
+         {
+            "AR": "المنامة"
+         }
+      ]
    },
    {
       "name": "Masfout",
       "countryCode": "AE",
-      "stateCode": "AJ"
+      "stateCode": "AJ",
+      "locales": [
+         {
+            "AR": "مصفوت"
+         }
+      ]
    }
 ]

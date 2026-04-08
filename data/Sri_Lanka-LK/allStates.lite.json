@@ -2,166 +2,331 @@
    {
       "name": "Western Province",
       "isoCode": "1",
-      "countryCode": "LK"
+      "countryCode": "LK",
+      "locales": [
+         {
+            "AR": "المنطقة الغربية"
+         }
+      ]
    },
    {
       "name": "Colombo District",
       "isoCode": "11",
-      "countryCode": "LK"
+      "countryCode": "LK",
+      "locales": [
+         {
+            "AR": "منطقة كولومبو"
+         }
+      ]
    },
    {
       "name": "Gampaha District",
       "isoCode": "12",
-      "countryCode": "LK"
+      "countryCode": "LK",
+      "locales": [
+         {
+            "AR": "منطقة جامباها"
+         }
+      ]
    },
    {
       "name": "Kalutara District",
       "isoCode": "13",
-      "countryCode": "LK"
+      "countryCode": "LK",
+      "locales": [
+         {
+            "AR": "منطقة كالوتارا"
+         }
+      ]
    },
    {
       "name": "Central Province",
       "isoCode": "2",
-      "countryCode": "LK"
+      "countryCode": "LK",
+      "locales": [
+         {
+            "AR": "المحافظة الوسطى"
+         }
+      ]
    },
    {
       "name": "Kandy District",
       "isoCode": "21",
-      "countryCode": "LK"
+      "countryCode": "LK",
+      "locales": [
+         {
+            "AR": "منطقة كاندي"
+         }
+      ]
    },
    {
       "name": "Matale District",
       "isoCode": "22",
-      "countryCode": "LK"
+      "countryCode": "LK",
+      "locales": [
+         {
+            "AR": "منطقة ماتالي"
+         }
+      ]
    },
    {
       "name": "Nuwara Eliya District",
       "isoCode": "23",
-      "countryCode": "LK"
+      "countryCode": "LK",
+      "locales": [
+         {
+            "AR": "منطقة نوارا إليا"
+         }
+      ]
    },
    {
       "name": "Southern Province",
       "isoCode": "3",
-      "countryCode": "LK"
+      "countryCode": "LK",
+      "locales": [
+         {
+            "AR": "المحافظة الجنوبية"
+         }
+      ]
    },
    {
       "name": "Galle District",
       "isoCode": "31",
-      "countryCode": "LK"
+      "countryCode": "LK",
+      "locales": [
+         {
+            "AR": "منطقة جالي"
+         }
+      ]
    },
    {
       "name": "Matara District",
       "isoCode": "32",
-      "countryCode": "LK"
+      "countryCode": "LK",
+      "locales": [
+         {
+            "AR": "منطقة ماتارا"
+         }
+      ]
    },
    {
       "name": "Hambantota District",
       "isoCode": "33",
-      "countryCode": "LK"
+      "countryCode": "LK",
+      "locales": [
+         {
+            "AR": "منطقة هامبانتوتا"
+         }
+      ]
    },
    {
       "name": "Northern Province",
       "isoCode": "4",
-      "countryCode": "LK"
+      "countryCode": "LK",
+      "locales": [
+         {
+            "AR": "المحافظة الشمالية"
+         }
+      ]
    },
    {
       "name": "Jaffna District",
       "isoCode": "41",
-      "countryCode": "LK"
+      "countryCode": "LK",
+      "locales": [
+         {
+            "AR": "منطقة جافنا"
+         }
+      ]
    },
    {
       "name": "Kilinochchi District",
       "isoCode": "42",
-      "countryCode": "LK"
+      "countryCode": "LK",
+      "locales": [
+         {
+            "AR": "منطقة كيلينوتشي"
+         }
+      ]
    },
    {
       "name": "Mannar District",
       "isoCode": "43",
-      "countryCode": "LK"
+      "countryCode": "LK",
+      "locales": [
+         {
+            "AR": "منطقة منار"
+         }
+      ]
    },
    {
       "name": "Vavuniya District",
       "isoCode": "44",
-      "countryCode": "LK"
+      "countryCode": "LK",
+      "locales": [
+         {
+            "AR": "منطقة فافونيا"
+         }
+      ]
    },
    {
       "name": "Mullaitivu District",
       "isoCode": "45",
-      "countryCode": "LK"
+      "countryCode": "LK",
+      "locales": [
+         {
+            "AR": "منطقة مولايتيفو"
+         }
+      ]
    },
    {
       "name": "Eastern Province",
       "isoCode": "5",
-      "countryCode": "LK"
+      "countryCode": "LK",
+      "locales": [
+         {
+            "AR": "المنطقة الشرقية"
+         }
+      ]
    },
    {
       "name": "Batticaloa District",
       "isoCode": "51",
-      "countryCode": "LK"
+      "countryCode": "LK",
+      "locales": [
+         {
+            "AR": "منطقة باتيكالوا"
+         }
+      ]
    },
    {
       "name": "Ampara District",
       "isoCode": "52",
-      "countryCode": "LK"
+      "countryCode": "LK",
+      "locales": [
+         {
+            "AR": "منطقة أمبارا"
+         }
+      ]
    },
    {
       "name": "Trincomalee District",
       "isoCode": "53",
-      "countryCode": "LK"
+      "countryCode": "LK",
+      "locales": [
+         {
+            "AR": "منطقة ترينكومالي"
+         }
+      ]
    },
    {
       "name": "North Western Province",
       "isoCode": "6",
-      "countryCode": "LK"
+      "countryCode": "LK",
+      "locales": [
+         {
+            "AR": "المحافظة الشمالية الغربية"
+         }
+      ]
    },
    {
       "name": "Puttalam District",
       "isoCode": "62",
-      "countryCode": "LK"
+      "countryCode": "LK",
+      "locales": [
+         {
+            "AR": "منطقة بوتالام"
+         }
+      ]
    },
    {
       "name": "North Central Province",
       "isoCode": "7",
-      "countryCode": "LK"
+      "countryCode": "LK",
+      "locales": [
+         {
+            "AR": "المحافظة الشمالية الوسطى"
+         }
+      ]
    },
    {
       "name": "Anuradhapura District",
       "isoCode": "71",
-      "countryCode": "LK"
+      "countryCode": "LK",
+      "locales": [
+         {
+            "AR": "منطقة أنورادهابورا"
+         }
+      ]
    },
    {
       "name": "Polonnaruwa District",
       "isoCode": "72",
-      "countryCode": "LK"
+      "countryCode": "LK",
+      "locales": [
+         {
+            "AR": "منطقة بولوناروا"
+         }
+      ]
    },
    {
       "name": "Uva Province",
       "isoCode": "8",
-      "countryCode": "LK"
+      "countryCode": "LK",
+      "locales": [
+         {
+            "AR": "مقاطعة أوفا"
+         }
+      ]
    },
    {
       "name": "Badulla District",
       "isoCode": "81",
-      "countryCode": "LK"
+      "countryCode": "LK",
+      "locales": [
+         {
+            "AR": "منطقة بادولا"
+         }
+      ]
    },
    {
       "name": "Monaragala District",
       "isoCode": "82",
-      "countryCode": "LK"
+      "countryCode": "LK",
+      "locales": [
+         {
+            "AR": "منطقة موناراجالا"
+         }
+      ]
    },
    {
       "name": "Sabaragamuwa Province",
       "isoCode": "9",
-      "countryCode": "LK"
+      "countryCode": "LK",
+      "locales": [
+         {
+            "AR": "مقاطعة ساباراجاموا"
+         }
+      ]
    },
    {
       "name": "Ratnapura district",
       "isoCode": "91",
-      "countryCode": "LK"
+      "countryCode": "LK",
+      "locales": [
+         {
+            "AR": "منطقة راتنابورا"
+         }
+      ]
    },
    {
       "name": "Kegalle District",
       "isoCode": "92",
-      "countryCode": "LK"
+      "countryCode": "LK",
+      "locales": [
+         {
+            "AR": "منطقة كيجالي"
+         }
+      ]
    }
 ]

@@ -2,46 +2,91 @@
    {
       "name": "Agbabu",
       "countryCode": "NG",
-      "stateCode": "ON"
+      "stateCode": "ON",
+      "locales": [
+         {
+            "AR": "أغبابو"
+         }
+      ]
    },
    {
       "name": "Akure",
       "countryCode": "NG",
-      "stateCode": "ON"
+      "stateCode": "ON",
+      "locales": [
+         {
+            "AR": "أكور"
+         }
+      ]
    },
    {
       "name": "Idanre",
       "countryCode": "NG",
-      "stateCode": "ON"
+      "stateCode": "ON",
+      "locales": [
+         {
+            "AR": "إيدانري"
+         }
+      ]
    },
    {
       "name": "Ifon",
       "countryCode": "NG",
-      "stateCode": "ON"
+      "stateCode": "ON",
+      "locales": [
+         {
+            "AR": "ايفون"
+         }
+      ]
    },
    {
       "name": "Ilare",
       "countryCode": "NG",
-      "stateCode": "ON"
+      "stateCode": "ON",
+      "locales": [
+         {
+            "AR": "إيلاري"
+         }
+      ]
    },
    {
       "name": "Ode",
       "countryCode": "NG",
-      "stateCode": "ON"
+      "stateCode": "ON",
+      "locales": [
+         {
+            "AR": "قصيدة"
+         }
+      ]
    },
    {
       "name": "Ondo",
       "countryCode": "NG",
-      "stateCode": "ON"
+      "stateCode": "ON",
+      "locales": [
+         {
+            "AR": "أوندو"
+         }
+      ]
    },
    {
       "name": "Ore",
       "countryCode": "NG",
-      "stateCode": "ON"
+      "stateCode": "ON",
+      "locales": [
+         {
+            "AR": "خام"
+         }
+      ]
    },
    {
       "name": "Owo",
       "countryCode": "NG",
-      "stateCode": "ON"
+      "stateCode": "ON",
+      "locales": [
+         {
+            "AR": "واو"
+         }
+      ]
    }
 ]

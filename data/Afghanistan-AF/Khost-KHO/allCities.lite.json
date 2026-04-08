@@ -2,6 +2,11 @@
    {
       "name": "Khōst",
       "countryCode": "AF",
-      "stateCode": "KHO"
+      "stateCode": "KHO",
+      "locales": [
+         {
+            "AR": "خوست"
+         }
+      ]
    }
 ]

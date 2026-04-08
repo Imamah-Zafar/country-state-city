@@ -2,6 +2,11 @@
    {
       "name": "Nova Vas",
       "countryCode": "SI",
-      "stateCode": "150"
+      "stateCode": "150",
+      "locales": [
+         {
+            "AR": "نوفا فاس"
+         }
+      ]
    }
 ]

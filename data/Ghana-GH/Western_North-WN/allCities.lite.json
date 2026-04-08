@@ -2,46 +2,91 @@
    {
       "name": "Aowin",
       "countryCode": "GH",
-      "stateCode": "WN"
+      "stateCode": "WN",
+      "locales": [
+         {
+            "AR": "أووين"
+         }
+      ]
    },
    {
       "name": "Bia East",
       "countryCode": "GH",
-      "stateCode": "WN"
+      "stateCode": "WN",
+      "locales": [
+         {
+            "AR": "بيا الشرق"
+         }
+      ]
    },
    {
       "name": "Bia West",
       "countryCode": "GH",
-      "stateCode": "WN"
+      "stateCode": "WN",
+      "locales": [
+         {
+            "AR": "بيا ويست"
+         }
+      ]
    },
    {
       "name": "Bibiani-Anhwiaso-Bekwai",
       "countryCode": "GH",
-      "stateCode": "WN"
+      "stateCode": "WN",
+      "locales": [
+         {
+            "AR": "بيبياني-أنهواسو-بيكواي"
+         }
+      ]
    },
    {
       "name": "Bodi",
       "countryCode": "GH",
-      "stateCode": "WN"
+      "stateCode": "WN",
+      "locales": [
+         {
+            "AR": "بودي"
+         }
+      ]
    },
    {
       "name": "Juaboso",
       "countryCode": "GH",
-      "stateCode": "WN"
+      "stateCode": "WN",
+      "locales": [
+         {
+            "AR": "جوابوسو"
+         }
+      ]
    },
    {
       "name": "Sefwi-Akontombra",
       "countryCode": "GH",
-      "stateCode": "WN"
+      "stateCode": "WN",
+      "locales": [
+         {
+            "AR": "سيفوي-أكونتومبرا"
+         }
+      ]
    },
    {
       "name": "Sefwi-Wiawso",
       "countryCode": "GH",
-      "stateCode": "WN"
+      "stateCode": "WN",
+      "locales": [
+         {
+            "AR": "سيفوي وياوسو"
+         }
+      ]
    },
    {
       "name": "Suaman",
       "countryCode": "GH",
-      "stateCode": "WN"
+      "stateCode": "WN",
+      "locales": [
+         {
+            "AR": "سوامان"
+         }
+      ]
    }
 ]

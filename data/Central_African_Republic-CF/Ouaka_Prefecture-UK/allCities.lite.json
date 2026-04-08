@@ -2,21 +2,41 @@
    {
       "name": "Bambari",
       "countryCode": "CF",
-      "stateCode": "UK"
+      "stateCode": "UK",
+      "locales": [
+         {
+            "AR": "بامباري"
+         }
+      ]
    },
    {
       "name": "Grimari",
       "countryCode": "CF",
-      "stateCode": "UK"
+      "stateCode": "UK",
+      "locales": [
+         {
+            "AR": "غريماري"
+         }
+      ]
    },
    {
       "name": "Ippy",
       "countryCode": "CF",
-      "stateCode": "UK"
+      "stateCode": "UK",
+      "locales": [
+         {
+            "AR": "إيبي"
+         }
+      ]
    },
    {
       "name": "Kouango",
       "countryCode": "CF",
-      "stateCode": "UK"
+      "stateCode": "UK",
+      "locales": [
+         {
+            "AR": "كوانجو"
+         }
+      ]
    }
 ]

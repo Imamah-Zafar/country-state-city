@@ -2,11 +2,21 @@
    {
       "name": "Trzin",
       "countryCode": "SI",
-      "stateCode": "186"
+      "stateCode": "186",
+      "locales": [
+         {
+            "AR": "ترزين"
+         }
+      ]
    },
    {
       "name": "Črnuče District",
       "countryCode": "SI",
-      "stateCode": "186"
+      "stateCode": "186",
+      "locales": [
+         {
+            "AR": "منطقة أورنوس"
+         }
+      ]
    }
 ]

@@ -4,13 +4,23 @@
       "countryCode": "MD",
       "stateCode": "CS",
       "latitude": "46.78296000",
-      "longitude": "29.61682000"
+      "longitude": "29.61682000",
+      "locales": [
+         {
+            "AR": "شيتشاني"
+         }
+      ]
    },
    {
       "name": "Căuşeni",
       "countryCode": "MD",
       "stateCode": "CS",
       "latitude": "46.63674000",
-      "longitude": "29.41114000"
+      "longitude": "29.41114000",
+      "locales": [
+         {
+            "AR": "المطبخ"
+         }
+      ]
    }
 ]

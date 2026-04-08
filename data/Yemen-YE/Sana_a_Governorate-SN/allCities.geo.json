@@ -4,139 +4,239 @@
       "countryCode": "YE",
       "stateCode": "SN",
       "latitude": "15.27220000",
-      "longitude": "43.83930000"
+      "longitude": "43.83930000",
+      "locales": [
+         {
+            "AR": "الحيمة الداخلية"
+         }
+      ]
    },
    {
       "name": "Al Haymah Al Kharijiyah",
       "countryCode": "YE",
       "stateCode": "SN",
       "latitude": "15.02670000",
-      "longitude": "43.85000000"
+      "longitude": "43.85000000",
+      "locales": [
+         {
+            "AR": "الحيمة الخارجية"
+         }
+      ]
    },
    {
       "name": "Al Husn",
       "countryCode": "YE",
       "stateCode": "SN",
       "latitude": "15.02060000",
-      "longitude": "44.50440000"
+      "longitude": "44.50440000",
+      "locales": [
+         {
+            "AR": "الحصن"
+         }
+      ]
    },
    {
       "name": "Al Khāniq",
       "countryCode": "YE",
       "stateCode": "SN",
       "latitude": "15.50253000",
-      "longitude": "44.18158000"
+      "longitude": "44.18158000",
+      "locales": [
+         {
+            "AR": "الخانق"
+         }
+      ]
    },
    {
       "name": "Arhab",
       "countryCode": "YE",
       "stateCode": "SN",
       "latitude": "15.79950000",
-      "longitude": "44.24660000"
+      "longitude": "44.24660000",
+      "locales": [
+         {
+            "AR": "أرحب"
+         }
+      ]
    },
    {
       "name": "Attyal",
       "countryCode": "YE",
       "stateCode": "SN",
       "latitude": "15.32931000",
-      "longitude": "44.57739000"
+      "longitude": "44.57739000",
+      "locales": [
+         {
+            "AR": "أتيال"
+         }
+      ]
    },
    {
       "name": "Bani Dhabyan",
       "countryCode": "YE",
       "stateCode": "SN",
       "latitude": "15.04810000",
-      "longitude": "44.87180000"
+      "longitude": "44.87180000",
+      "locales": [
+         {
+            "AR": "بني ضبيان"
+         }
+      ]
    },
    {
       "name": "Bani Hushaysh",
       "countryCode": "YE",
       "stateCode": "SN",
       "latitude": "15.45050000",
-      "longitude": "44.37820000"
+      "longitude": "44.37820000",
+      "locales": [
+         {
+            "AR": "بني حشيش"
+         }
+      ]
    },
    {
       "name": "Bani Matar",
       "countryCode": "YE",
       "stateCode": "SN",
       "latitude": "15.21500000",
-      "longitude": "44.04980000"
+      "longitude": "44.04980000",
+      "locales": [
+         {
+            "AR": "بني مطر"
+         }
+      ]
    },
    {
       "name": "Bilad Ar Rus",
       "countryCode": "YE",
       "stateCode": "SN",
       "latitude": "15.03510000",
-      "longitude": "44.25140000"
+      "longitude": "44.25140000",
+      "locales": [
+         {
+            "AR": "بلاد الروس"
+         }
+      ]
    },
    {
       "name": "Hamdān",
       "countryCode": "YE",
       "stateCode": "SN",
       "latitude": "15.50662000",
-      "longitude": "44.06030000"
+      "longitude": "44.06030000",
+      "locales": [
+         {
+            "AR": "همدان"
+         }
+      ]
    },
    {
       "name": "Jihanah",
       "countryCode": "YE",
       "stateCode": "SN",
       "latitude": "15.19190000",
-      "longitude": "44.51950000"
+      "longitude": "44.51950000",
+      "locales": [
+         {
+            "AR": "جيهانة"
+         }
+      ]
    },
    {
       "name": "Khwlan",
       "countryCode": "YE",
       "stateCode": "SN",
       "latitude": "15.27490000",
-      "longitude": "44.76860000"
+      "longitude": "44.76860000",
+      "locales": [
+         {
+            "AR": "خولان"
+         }
+      ]
    },
    {
       "name": "Manakhah",
       "countryCode": "YE",
       "stateCode": "SN",
       "latitude": "15.07170000",
-      "longitude": "43.68620000"
+      "longitude": "43.68620000",
+      "locales": [
+         {
+            "AR": "مناخة"
+         }
+      ]
    },
    {
       "name": "Nihm",
       "countryCode": "YE",
       "stateCode": "SN",
       "latitude": "15.75160000",
-      "longitude": "44.57460000"
+      "longitude": "44.57460000",
+      "locales": [
+         {
+            "AR": "نيم"
+         }
+      ]
    },
    {
       "name": "Sa'fan",
       "countryCode": "YE",
       "stateCode": "SN",
       "latitude": "15.07120000",
-      "longitude": "43.58270000"
+      "longitude": "43.58270000",
+      "locales": [
+         {
+            "AR": "سعفان"
+         }
+      ]
    },
    {
       "name": "Sanaa",
       "countryCode": "YE",
       "stateCode": "SN",
       "latitude": "15.35472000",
-      "longitude": "44.20667000"
+      "longitude": "44.20667000",
+      "locales": [
+         {
+            "AR": "صنعاء"
+         }
+      ]
    },
    {
       "name": "Sanhan",
       "countryCode": "YE",
       "stateCode": "SN",
       "latitude": "15.22520000",
-      "longitude": "44.30570000"
+      "longitude": "44.30570000",
+      "locales": [
+         {
+            "AR": "سنحان"
+         }
+      ]
    },
    {
       "name": "Sayyān",
       "countryCode": "YE",
       "stateCode": "SN",
       "latitude": "15.17177000",
-      "longitude": "44.32442000"
+      "longitude": "44.32442000",
+      "locales": [
+         {
+            "AR": "سيان"
+         }
+      ]
    },
    {
       "name": "Saḩar",
       "countryCode": "YE",
       "stateCode": "SN",
       "latitude": "15.31637000",
-      "longitude": "44.30880000"
+      "longitude": "44.30880000",
+      "locales": [
+         {
+            "AR": "سحر"
+         }
+      ]
    }
 ]

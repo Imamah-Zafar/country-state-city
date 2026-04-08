@@ -2,11 +2,21 @@
    {
       "name": "Qusar",
       "countryCode": "AZ",
-      "stateCode": "QUS"
+      "stateCode": "QUS",
+      "locales": [
+         {
+            "AR": "قوسار"
+         }
+      ]
    },
    {
       "name": "Samur",
       "countryCode": "AZ",
-      "stateCode": "QUS"
+      "stateCode": "QUS",
+      "locales": [
+         {
+            "AR": "سامور"
+         }
+      ]
    }
 ]

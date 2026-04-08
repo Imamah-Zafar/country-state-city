@@ -4,13 +4,23 @@
       "countryCode": "AZ",
       "stateCode": "XAC",
       "latitude": "41.46426000",
-      "longitude": "48.80565000"
+      "longitude": "48.80565000",
+      "locales": [
+         {
+            "AR": "خاشماز"
+         }
+      ]
    },
    {
       "name": "Xudat",
       "countryCode": "AZ",
       "stateCode": "XAC",
       "latitude": "41.63052000",
-      "longitude": "48.68161000"
+      "longitude": "48.68161000",
+      "locales": [
+         {
+            "AR": "زودات"
+         }
+      ]
    }
 ]

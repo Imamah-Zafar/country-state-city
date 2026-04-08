@@ -4,20 +4,35 @@
       "countryCode": "KE",
       "stateCode": "08",
       "latitude": "-0.52731000",
-      "longitude": "34.45714000"
+      "longitude": "34.45714000",
+      "locales": [
+         {
+            "AR": "خليج هوما"
+         }
+      ]
    },
    {
       "name": "Oyugis",
       "countryCode": "KE",
       "stateCode": "08",
       "latitude": "-0.50974000",
-      "longitude": "34.73067000"
+      "longitude": "34.73067000",
+      "locales": [
+         {
+            "AR": "أويوغيس"
+         }
+      ]
    },
    {
       "name": "Rachuonyo District",
       "countryCode": "KE",
       "stateCode": "08",
       "latitude": "-0.44000000",
-      "longitude": "34.73900000"
+      "longitude": "34.73900000",
+      "locales": [
+         {
+            "AR": "منطقة راتشونيو"
+         }
+      ]
    }
 ]

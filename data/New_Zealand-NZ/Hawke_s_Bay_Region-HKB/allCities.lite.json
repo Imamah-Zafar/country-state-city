@@ -2,21 +2,41 @@
    {
       "name": "Hastings",
       "countryCode": "NZ",
-      "stateCode": "HKB"
+      "stateCode": "HKB",
+      "locales": [
+         {
+            "AR": "هاستينغز"
+         }
+      ]
    },
    {
       "name": "Napier",
       "countryCode": "NZ",
-      "stateCode": "HKB"
+      "stateCode": "HKB",
+      "locales": [
+         {
+            "AR": "نابير"
+         }
+      ]
    },
    {
       "name": "Taradale",
       "countryCode": "NZ",
-      "stateCode": "HKB"
+      "stateCode": "HKB",
+      "locales": [
+         {
+            "AR": "تاراديل"
+         }
+      ]
    },
    {
       "name": "Wairoa",
       "countryCode": "NZ",
-      "stateCode": "HKB"
+      "stateCode": "HKB",
+      "locales": [
+         {
+            "AR": "وايروا"
+         }
+      ]
    }
 ]

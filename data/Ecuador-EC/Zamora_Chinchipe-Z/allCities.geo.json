@@ -4,13 +4,23 @@
       "countryCode": "EC",
       "stateCode": "Z",
       "latitude": "-3.83261000",
-      "longitude": "-78.76076000"
+      "longitude": "-78.76076000",
+      "locales": [
+         {
+            "AR": "يانتزازا"
+         }
+      ]
    },
    {
       "name": "Zamora",
       "countryCode": "EC",
       "stateCode": "Z",
       "latitude": "-4.06685000",
-      "longitude": "-78.95488000"
+      "longitude": "-78.95488000",
+      "locales": [
+         {
+            "AR": "زامورا"
+         }
+      ]
    }
 ]

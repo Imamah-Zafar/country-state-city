@@ -2,6 +2,11 @@
    {
       "name": "Berane",
       "countryCode": "ME",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "بيران"
+         }
+      ]
    }
 ]

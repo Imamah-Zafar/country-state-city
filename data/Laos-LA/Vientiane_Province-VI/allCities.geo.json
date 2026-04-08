@@ -4,13 +4,23 @@
       "countryCode": "LA",
       "stateCode": "VI",
       "latitude": "18.49530000",
-      "longitude": "102.41530000"
+      "longitude": "102.41530000",
+      "locales": [
+         {
+            "AR": "موانج فون هونغ"
+         }
+      ]
    },
    {
       "name": "Vangviang",
       "countryCode": "LA",
       "stateCode": "VI",
       "latitude": "18.92350000",
-      "longitude": "102.44784000"
+      "longitude": "102.44784000",
+      "locales": [
+         {
+            "AR": "فانجفيانج"
+         }
+      ]
    }
 ]

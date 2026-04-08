@@ -2,16 +2,31 @@
    {
       "name": "Konde",
       "countryCode": "TZ",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "كوندي"
+         }
+      ]
    },
    {
       "name": "Micheweni",
       "countryCode": "TZ",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "ميشويني"
+         }
+      ]
    },
    {
       "name": "Wete",
       "countryCode": "TZ",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "ويت"
+         }
+      ]
    }
 ]

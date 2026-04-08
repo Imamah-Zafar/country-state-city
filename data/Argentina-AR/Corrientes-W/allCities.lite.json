@@ -2,371 +2,741 @@
    {
       "name": "Alvear",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "الفير"
+         }
+      ]
    },
    {
       "name": "Berón de Astrada",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "بيرون دي استرادا"
+         }
+      ]
    },
    {
       "name": "Bonpland",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "بونبلاند"
+         }
+      ]
    },
    {
       "name": "Chavarría",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "شافاريا"
+         }
+      ]
    },
    {
       "name": "Concepción",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "كونسيبسيون"
+         }
+      ]
    },
    {
       "name": "Corrientes",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "كورينتس"
+         }
+      ]
    },
    {
       "name": "Cruz de los Milagros",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "كروز دي لوس ميلاجروس"
+         }
+      ]
    },
    {
       "name": "Curuzú Cuatiá",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "كوروزو كواتيا"
+         }
+      ]
    },
    {
       "name": "Departamento de Bella Vista",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "قسم بيلا فيستا"
+         }
+      ]
    },
    {
       "name": "Departamento de Berón de Astrada",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "قسم بيرون دي أسترادا"
+         }
+      ]
    },
    {
       "name": "Departamento de Capital",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "قسم رأس المال"
+         }
+      ]
    },
    {
       "name": "Departamento de Concepción",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "قسم كونسبسيون"
+         }
+      ]
    },
    {
       "name": "Departamento de Curuzú Cuatiá",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "Departamento de Curuzú Cuatiá"
+         }
+      ]
    },
    {
       "name": "Departamento de Empedrado",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "قسم إمبيدرادو"
+         }
+      ]
    },
    {
       "name": "Departamento de Esquina",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "قسم الإسكوينا"
+         }
+      ]
    },
    {
       "name": "Departamento de General Alvear",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "إدارة الجنرال ألفير"
+         }
+      ]
    },
    {
       "name": "Departamento de General Paz",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "Departamento de General Paz"
+         }
+      ]
    },
    {
       "name": "Departamento de Goya",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "قسم دي غويا"
+         }
+      ]
    },
    {
       "name": "Departamento de Itatí",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "قسم إيتاتي"
+         }
+      ]
    },
    {
       "name": "Departamento de Ituzaingó",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "قسم إيتوزاينغو"
+         }
+      ]
    },
    {
       "name": "Departamento de Lavalle",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "قسم دي لافال"
+         }
+      ]
    },
    {
       "name": "Departamento de Mburucuyá",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "قسم مبوروكويا"
+         }
+      ]
    },
    {
       "name": "Departamento de Mercedes",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "قسم مرسيدس"
+         }
+      ]
    },
    {
       "name": "Departamento de Monte Caseros",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "قسم مونتي كاسيروس"
+         }
+      ]
    },
    {
       "name": "Departamento de Paso de los Libres",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "Departamento de Paso de los Libres"
+         }
+      ]
    },
    {
       "name": "Departamento de Saladas",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "قسم سالاداس"
+         }
+      ]
    },
    {
       "name": "Departamento de San Cosme",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "قسم سان كوزمي"
+         }
+      ]
    },
    {
       "name": "Departamento de San Luis del Palmar",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "قسم سان لويس ديل بالمار"
+         }
+      ]
    },
    {
       "name": "Departamento de San Martín",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "ديبارتامنتو دي سان مارتن"
+         }
+      ]
    },
    {
       "name": "Departamento de San Miguel",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "قسم دي سان ميغيل"
+         }
+      ]
    },
    {
       "name": "Departamento de San Roque",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "قسم دي سان روكي"
+         }
+      ]
    },
    {
       "name": "Departamento de Santo Tomé",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "قسم دي سانتو تومي"
+         }
+      ]
    },
    {
       "name": "Departamento de Sauce",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "قسم الصلصة"
+         }
+      ]
    },
    {
       "name": "Empedrado",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "امبيدرادو"
+         }
+      ]
    },
    {
       "name": "Esquina",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "إسكينا"
+         }
+      ]
    },
    {
       "name": "Felipe Yofré",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "فيليبي يوفري"
+         }
+      ]
    },
    {
       "name": "Garruchos",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "جاروشوس"
+         }
+      ]
    },
    {
       "name": "Gobernador Juan E. Martínez",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "جوبيرنادور خوان إي مارتينيز"
+         }
+      ]
    },
    {
       "name": "Gobernador Virasora",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "جوبيرنادور فيراسورا"
+         }
+      ]
    },
    {
       "name": "Goya",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "غويا"
+         }
+      ]
    },
    {
       "name": "Herlitzka",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "هيرليتسكا"
+         }
+      ]
    },
    {
       "name": "Itatí",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "إيتاتي"
+         }
+      ]
    },
    {
       "name": "Ituzaingó",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "إيتوزينجو"
+         }
+      ]
    },
    {
       "name": "Itá Ibaté",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "إيتا إيباتي"
+         }
+      ]
    },
    {
       "name": "Juan Pujol",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "خوان بوجول"
+         }
+      ]
    },
    {
       "name": "La Cruz",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "لا كروز"
+         }
+      ]
    },
    {
       "name": "Libertad",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "ليبرتاد"
+         }
+      ]
    },
    {
       "name": "Lomas de Vallejos",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "لوماس دي فاليخوس"
+         }
+      ]
    },
    {
       "name": "Loreto",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "لوريتو"
+         }
+      ]
    },
    {
       "name": "Mariano I. Loza",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "ماريانو آي لوزا"
+         }
+      ]
    },
    {
       "name": "Mburucuyá",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "مبوروكويا"
+         }
+      ]
    },
    {
       "name": "Mercedes",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "مرسيدس"
+         }
+      ]
    },
    {
       "name": "Mocoretá",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "موكوريتا"
+         }
+      ]
    },
    {
       "name": "Monte Caseros",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "مونتي كاسيروس"
+         }
+      ]
    },
    {
       "name": "Nuestra Señora del Rosario de Caa Catí",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "نويسترا سينورا ديل روزاريو دي كا كاتي"
+         }
+      ]
    },
    {
       "name": "Nueve de Julio",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "نويفي دي خوليو"
+         }
+      ]
    },
    {
       "name": "Palmar Grande",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "بالمار غراندي"
+         }
+      ]
    },
    {
       "name": "Paso de la Patria",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "باسو دي لا باتريا"
+         }
+      ]
    },
    {
       "name": "Paso de los Libres",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "باسو دي لوس ليبريس"
+         }
+      ]
    },
    {
       "name": "Pedro R. Fernández",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "بيدرو ر. فرنانديز"
+         }
+      ]
    },
    {
       "name": "Perugorría",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "بيروغوريا"
+         }
+      ]
    },
    {
       "name": "Pueblo Libertador",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "بويبلو ليبرتادور"
+         }
+      ]
    },
    {
       "name": "Riachuelo",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "رياتشيلو"
+         }
+      ]
    },
    {
       "name": "Saladas",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "السلطات"
+         }
+      ]
    },
    {
       "name": "San Carlos",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "سان كارلوس"
+         }
+      ]
    },
    {
       "name": "San Cosme",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "سان كوزمي"
+         }
+      ]
    },
    {
       "name": "San Lorenzo",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "سان لورينزو"
+         }
+      ]
    },
    {
       "name": "San Luis del Palmar",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "سان لويس ديل بالمار"
+         }
+      ]
    },
    {
       "name": "San Miguel",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "سان ميغيل"
+         }
+      ]
    },
    {
       "name": "Santa Lucía",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "سانتا لوسيا"
+         }
+      ]
    },
    {
       "name": "Santa Rosa",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "سانتا روزا"
+         }
+      ]
    },
    {
       "name": "Santo Tomé",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "سانتو تومي"
+         }
+      ]
    },
    {
       "name": "Yapeyú",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "يابييو"
+         }
+      ]
    },
    {
       "name": "Yataity Calle",
       "countryCode": "AR",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "ياتيتي كالي"
+         }
+      ]
    }
 ]

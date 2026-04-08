@@ -4,90 +4,155 @@
       "isoCode": "01",
       "countryCode": "SA",
       "latitude": "22.75543850",
-      "longitude": "46.20915470"
+      "longitude": "46.20915470",
+      "locales": [
+         {
+            "AR": "الرياض"
+         }
+      ]
    },
    {
       "name": "Makkah",
       "isoCode": "02",
       "countryCode": "SA",
       "latitude": "21.52355840",
-      "longitude": "41.91964710"
+      "longitude": "41.91964710",
+      "locales": [
+         {
+            "AR": "مكة"
+         }
+      ]
    },
    {
       "name": "Al Madinah",
       "isoCode": "03",
       "countryCode": "SA",
       "latitude": "24.84039770",
-      "longitude": "39.32062410"
+      "longitude": "39.32062410",
+      "locales": [
+         {
+            "AR": "المدينة المنورة"
+         }
+      ]
    },
    {
       "name": "Eastern Province",
       "isoCode": "04",
       "countryCode": "SA",
       "latitude": "24.04399320",
-      "longitude": "45.65892250"
+      "longitude": "45.65892250",
+      "locales": [
+         {
+            "AR": "المنطقة الشرقية"
+         }
+      ]
    },
    {
       "name": "Al-Qassim",
       "isoCode": "05",
       "countryCode": "SA",
       "latitude": "26.20782600",
-      "longitude": "43.48373800"
+      "longitude": "43.48373800",
+      "locales": [
+         {
+            "AR": "القصيم"
+         }
+      ]
    },
    {
       "name": "Ha'il",
       "isoCode": "06",
       "countryCode": "SA",
       "latitude": "27.70761430",
-      "longitude": "41.91964710"
+      "longitude": "41.91964710",
+      "locales": [
+         {
+            "AR": "يشيد"
+         }
+      ]
    },
    {
       "name": "Tabuk",
       "isoCode": "07",
       "countryCode": "SA",
       "latitude": "28.24533350",
-      "longitude": "37.63866220"
+      "longitude": "37.63866220",
+      "locales": [
+         {
+            "AR": "تبوك"
+         }
+      ]
    },
    {
       "name": "Northern Borders",
       "isoCode": "08",
       "countryCode": "SA",
       "latitude": "30.07991620",
-      "longitude": "42.86378750"
+      "longitude": "42.86378750",
+      "locales": [
+         {
+            "AR": "الحدود الشمالية"
+         }
+      ]
    },
    {
       "name": "Jizan",
       "isoCode": "09",
       "countryCode": "SA",
       "latitude": "17.17381760",
-      "longitude": "42.70761070"
+      "longitude": "42.70761070",
+      "locales": [
+         {
+            "AR": "جازان"
+         }
+      ]
    },
    {
       "name": "Najran",
       "isoCode": "10",
       "countryCode": "SA",
       "latitude": "18.35146640",
-      "longitude": "45.60071080"
+      "longitude": "45.60071080",
+      "locales": [
+         {
+            "AR": "نجران"
+         }
+      ]
    },
    {
       "name": "Al Bahah",
       "isoCode": "11",
       "countryCode": "SA",
       "latitude": "20.27227390",
-      "longitude": "41.44125100"
+      "longitude": "41.44125100",
+      "locales": [
+         {
+            "AR": "الباحة"
+         }
+      ]
    },
    {
       "name": "Al Jawf",
       "isoCode": "12",
       "countryCode": "SA",
       "latitude": "29.88735600",
-      "longitude": "39.32062410"
+      "longitude": "39.32062410",
+      "locales": [
+         {
+            "AR": "الجوف"
+         }
+      ]
    },
    {
       "name": "'Asir",
       "isoCode": "14",
       "countryCode": "SA",
       "latitude": "19.09690620",
-      "longitude": "42.86378750"
+      "longitude": "42.86378750",
+      "locales": [
+         {
+            "AR": "عسير"
+         }
+      ]
    }
 ]

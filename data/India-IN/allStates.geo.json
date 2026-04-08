@@ -4,251 +4,431 @@
       "isoCode": "AN",
       "countryCode": "IN",
       "latitude": "11.74008670",
-      "longitude": "92.65864010"
+      "longitude": "92.65864010",
+      "locales": [
+         {
+            "AR": "جزر أندامان ونيكوبار"
+         }
+      ]
    },
    {
       "name": "Andhra Pradesh",
       "isoCode": "AP",
       "countryCode": "IN",
       "latitude": "15.91289980",
-      "longitude": "79.73998750"
+      "longitude": "79.73998750",
+      "locales": [
+         {
+            "AR": "ولاية اندرا براديش"
+         }
+      ]
    },
    {
       "name": "Arunachal Pradesh",
       "isoCode": "AR",
       "countryCode": "IN",
       "latitude": "28.21799940",
-      "longitude": "94.72775280"
+      "longitude": "94.72775280",
+      "locales": [
+         {
+            "AR": "اروناشال براديش"
+         }
+      ]
    },
    {
       "name": "Assam",
       "isoCode": "AS",
       "countryCode": "IN",
       "latitude": "26.20060430",
-      "longitude": "92.93757390"
+      "longitude": "92.93757390",
+      "locales": [
+         {
+            "AR": "اسام"
+         }
+      ]
    },
    {
       "name": "Bihar",
       "isoCode": "BR",
       "countryCode": "IN",
       "latitude": "25.09607420",
-      "longitude": "85.31311940"
+      "longitude": "85.31311940",
+      "locales": [
+         {
+            "AR": "بيهار"
+         }
+      ]
    },
    {
       "name": "Chandigarh",
       "isoCode": "CH",
       "countryCode": "IN",
       "latitude": "30.73331480",
-      "longitude": "76.77941790"
+      "longitude": "76.77941790",
+      "locales": [
+         {
+            "AR": "شانديغار"
+         }
+      ]
    },
    {
       "name": "Chhattisgarh",
       "isoCode": "CT",
       "countryCode": "IN",
       "latitude": "21.27865670",
-      "longitude": "81.86614420"
+      "longitude": "81.86614420",
+      "locales": [
+         {
+            "AR": "تشهاتيسجاره"
+         }
+      ]
    },
    {
       "name": "Dadra and Nagar Haveli and Daman and Diu",
       "isoCode": "DH",
       "countryCode": "IN",
       "latitude": "20.39737360",
-      "longitude": "72.83279910"
+      "longitude": "72.83279910",
+      "locales": [
+         {
+            "AR": "دادرا وناجار هافيلي ودامان وديو"
+         }
+      ]
    },
    {
       "name": "Delhi",
       "isoCode": "DL",
       "countryCode": "IN",
       "latitude": "28.70405920",
-      "longitude": "77.10249020"
+      "longitude": "77.10249020",
+      "locales": [
+         {
+            "AR": "دلهي"
+         }
+      ]
    },
    {
       "name": "Goa",
       "isoCode": "GA",
       "countryCode": "IN",
       "latitude": "15.29932650",
-      "longitude": "74.12399600"
+      "longitude": "74.12399600",
+      "locales": [
+         {
+            "AR": "جوا"
+         }
+      ]
    },
    {
       "name": "Gujarat",
       "isoCode": "GJ",
       "countryCode": "IN",
       "latitude": "22.25865200",
-      "longitude": "71.19238050"
+      "longitude": "71.19238050",
+      "locales": [
+         {
+            "AR": "ولاية غوجارات"
+         }
+      ]
    },
    {
       "name": "Himachal Pradesh",
       "isoCode": "HP",
       "countryCode": "IN",
       "latitude": "31.10482940",
-      "longitude": "77.17339010"
+      "longitude": "77.17339010",
+      "locales": [
+         {
+            "AR": "هيماشال براديش"
+         }
+      ]
    },
    {
       "name": "Haryana",
       "isoCode": "HR",
       "countryCode": "IN",
       "latitude": "29.05877570",
-      "longitude": "76.08560100"
+      "longitude": "76.08560100",
+      "locales": [
+         {
+            "AR": "هاريانا"
+         }
+      ]
    },
    {
       "name": "Jharkhand",
       "isoCode": "JH",
       "countryCode": "IN",
       "latitude": "23.61018080",
-      "longitude": "85.27993540"
+      "longitude": "85.27993540",
+      "locales": [
+         {
+            "AR": "جهارخاند"
+         }
+      ]
    },
    {
       "name": "Jammu and Kashmir",
       "isoCode": "JK",
       "countryCode": "IN",
       "latitude": "33.27783900",
-      "longitude": "75.34121790"
+      "longitude": "75.34121790",
+      "locales": [
+         {
+            "AR": "جامو وكشمير"
+         }
+      ]
    },
    {
       "name": "Karnataka",
       "isoCode": "KA",
       "countryCode": "IN",
       "latitude": "15.31727750",
-      "longitude": "75.71388840"
+      "longitude": "75.71388840",
+      "locales": [
+         {
+            "AR": "كارناتاكا"
+         }
+      ]
    },
    {
       "name": "Kerala",
       "isoCode": "KL",
       "countryCode": "IN",
       "latitude": "10.85051590",
-      "longitude": "76.27108330"
+      "longitude": "76.27108330",
+      "locales": [
+         {
+            "AR": "ولاية كيرالا"
+         }
+      ]
    },
    {
       "name": "Ladakh",
       "isoCode": "LA",
       "countryCode": "IN",
       "latitude": "34.22684750",
-      "longitude": "77.56194190"
+      "longitude": "77.56194190",
+      "locales": [
+         {
+            "AR": "لاداخ"
+         }
+      ]
    },
    {
       "name": "Lakshadweep",
       "isoCode": "LD",
       "countryCode": "IN",
       "latitude": "10.32802650",
-      "longitude": "72.78463360"
+      "longitude": "72.78463360",
+      "locales": [
+         {
+            "AR": "لاكشادويب"
+         }
+      ]
    },
    {
       "name": "Maharashtra",
       "isoCode": "MH",
       "countryCode": "IN",
       "latitude": "19.75147980",
-      "longitude": "75.71388840"
+      "longitude": "75.71388840",
+      "locales": [
+         {
+            "AR": "ماهاراشترا"
+         }
+      ]
    },
    {
       "name": "Meghalaya",
       "isoCode": "ML",
       "countryCode": "IN",
       "latitude": "25.46703080",
-      "longitude": "91.36621600"
+      "longitude": "91.36621600",
+      "locales": [
+         {
+            "AR": "ميغالايا"
+         }
+      ]
    },
    {
       "name": "Manipur",
       "isoCode": "MN",
       "countryCode": "IN",
       "latitude": "24.66371730",
-      "longitude": "93.90626880"
+      "longitude": "93.90626880",
+      "locales": [
+         {
+            "AR": "مانيبور"
+         }
+      ]
    },
    {
       "name": "Madhya Pradesh",
       "isoCode": "MP",
       "countryCode": "IN",
       "latitude": "22.97342290",
-      "longitude": "78.65689420"
+      "longitude": "78.65689420",
+      "locales": [
+         {
+            "AR": "ماديا براديش"
+         }
+      ]
    },
    {
       "name": "Mizoram",
       "isoCode": "MZ",
       "countryCode": "IN",
       "latitude": "23.16454300",
-      "longitude": "92.93757390"
+      "longitude": "92.93757390",
+      "locales": [
+         {
+            "AR": "ميزورام"
+         }
+      ]
    },
    {
       "name": "Nagaland",
       "isoCode": "NL",
       "countryCode": "IN",
       "latitude": "26.15843540",
-      "longitude": "94.56244260"
+      "longitude": "94.56244260",
+      "locales": [
+         {
+            "AR": "ناجالاند"
+         }
+      ]
    },
    {
       "name": "Odisha",
       "isoCode": "OR",
       "countryCode": "IN",
       "latitude": "20.95166580",
-      "longitude": "85.09852360"
+      "longitude": "85.09852360",
+      "locales": [
+         {
+            "AR": "أوديشا"
+         }
+      ]
    },
    {
       "name": "Punjab",
       "isoCode": "PB",
       "countryCode": "IN",
       "latitude": "31.14713050",
-      "longitude": "75.34121790"
+      "longitude": "75.34121790",
+      "locales": [
+         {
+            "AR": "البنجاب"
+         }
+      ]
    },
    {
       "name": "Puducherry",
       "isoCode": "PY",
       "countryCode": "IN",
       "latitude": "11.94159150",
-      "longitude": "79.80831330"
+      "longitude": "79.80831330",
+      "locales": [
+         {
+            "AR": "بودوتشيري"
+         }
+      ]
    },
    {
       "name": "Rajasthan",
       "isoCode": "RJ",
       "countryCode": "IN",
       "latitude": "27.02380360",
-      "longitude": "74.21793260"
+      "longitude": "74.21793260",
+      "locales": [
+         {
+            "AR": "راجستان"
+         }
+      ]
    },
    {
       "name": "Sikkim",
       "isoCode": "SK",
       "countryCode": "IN",
       "latitude": "27.53297180",
-      "longitude": "88.51221780"
+      "longitude": "88.51221780",
+      "locales": [
+         {
+            "AR": "سيكيم"
+         }
+      ]
    },
    {
       "name": "Telangana",
       "isoCode": "TG",
       "countryCode": "IN",
       "latitude": "18.11243720",
-      "longitude": "79.01929970"
+      "longitude": "79.01929970",
+      "locales": [
+         {
+            "AR": "تيلانجانا"
+         }
+      ]
    },
    {
       "name": "Tamil Nadu",
       "isoCode": "TN",
       "countryCode": "IN",
       "latitude": "11.12712250",
-      "longitude": "78.65689420"
+      "longitude": "78.65689420",
+      "locales": [
+         {
+            "AR": "تاميل نادو"
+         }
+      ]
    },
    {
       "name": "Tripura",
       "isoCode": "TR",
       "countryCode": "IN",
       "latitude": "23.94084820",
-      "longitude": "91.98815270"
+      "longitude": "91.98815270",
+      "locales": [
+         {
+            "AR": "تريبورا"
+         }
+      ]
    },
    {
       "name": "Uttar Pradesh",
       "isoCode": "UP",
       "countryCode": "IN",
       "latitude": "26.84670880",
-      "longitude": "80.94615920"
+      "longitude": "80.94615920",
+      "locales": [
+         {
+            "AR": "ولاية اوتار براديش"
+         }
+      ]
    },
    {
       "name": "Uttarakhand",
       "isoCode": "UT",
       "countryCode": "IN",
       "latitude": "30.06675300",
-      "longitude": "79.01929970"
+      "longitude": "79.01929970",
+      "locales": [
+         {
+            "AR": "أوتارانتشال"
+         }
+      ]
    },
    {
       "name": "West Bengal",
       "isoCode": "WB",
       "countryCode": "IN",
       "latitude": "22.98675690",
-      "longitude": "87.85497550"
+      "longitude": "87.85497550",
+      "locales": [
+         {
+            "AR": "ولاية البنغال الغربية"
+         }
+      ]
    }
 ]

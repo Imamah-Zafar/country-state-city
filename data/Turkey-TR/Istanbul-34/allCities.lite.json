@@ -2,201 +2,401 @@
    {
       "name": "Adalar",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "أدالار"
+         }
+      ]
    },
    {
       "name": "Arnavutköy",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "ارناؤوط كوي"
+         }
+      ]
    },
    {
       "name": "Ataşehir",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "أتاشهير"
+         }
+      ]
    },
    {
       "name": "Avcılar",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "أفجيلار"
+         }
+      ]
    },
    {
       "name": "Bahçelievler",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "بهجيليفلر"
+         }
+      ]
    },
    {
       "name": "Bakırköy",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "باكيركوي"
+         }
+      ]
    },
    {
       "name": "Bayrampaşa",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "بيرم باشا"
+         }
+      ]
    },
    {
       "name": "Bağcılar",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "باغجيلار"
+         }
+      ]
    },
    {
       "name": "Başakşehir",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "باشاك شهير"
+         }
+      ]
    },
    {
       "name": "Beykoz",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "بيكوز"
+         }
+      ]
    },
    {
       "name": "Beylikdüzü",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "بيليكدوزو"
+         }
+      ]
    },
    {
       "name": "Beyoğlu",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "بيوغلو"
+         }
+      ]
    },
    {
       "name": "Beşiktaş",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "بشيكتاش"
+         }
+      ]
    },
    {
       "name": "Büyükçekmece",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "بيوك شكمجة"
+         }
+      ]
    },
    {
       "name": "Eminönü",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "امينونو"
+         }
+      ]
    },
    {
       "name": "Esenler",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "إيسنلر"
+         }
+      ]
    },
    {
       "name": "Esenyurt",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "اسنيورت"
+         }
+      ]
    },
    {
       "name": "Eyüpsultan",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "ايوبسلطان"
+         }
+      ]
    },
    {
       "name": "Fatih",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "فاتح"
+         }
+      ]
    },
    {
       "name": "Gaziosmanpaşa",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "غازي عثمان باشا"
+         }
+      ]
    },
    {
       "name": "Güngören",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "جونجورين"
+         }
+      ]
    },
    {
       "name": "Kadıköy",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "كاديكوي"
+         }
+      ]
    },
    {
       "name": "Kartal",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "كارتال"
+         }
+      ]
    },
    {
       "name": "Kâğıthane",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "كاتهانة"
+         }
+      ]
    },
    {
       "name": "Küçükçekmece",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "كوتشوك شيكمجة"
+         }
+      ]
    },
    {
       "name": "Maltepe",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "مالتيبي"
+         }
+      ]
    },
    {
       "name": "Pendik",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "بنديك"
+         }
+      ]
    },
    {
       "name": "Sancaktepe",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "سانجاكتيبي"
+         }
+      ]
    },
    {
       "name": "Sarıyer",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "ساريير"
+         }
+      ]
    },
    {
       "name": "Silivri",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "سيليفري"
+         }
+      ]
    },
    {
       "name": "Sultanbeyli",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "سلطانبيلي"
+         }
+      ]
    },
    {
       "name": "Sultangazi",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "سلطان غازي"
+         }
+      ]
    },
    {
       "name": "Tuzla",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "توزلا"
+         }
+      ]
    },
    {
       "name": "Umraniye",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "عمرانية"
+         }
+      ]
    },
    {
       "name": "Zeytinburnu",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "زيتينبورنو"
+         }
+      ]
    },
    {
       "name": "Çatalca",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "كاتالكا"
+         }
+      ]
    },
    {
       "name": "Çekmeköy",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "تشيكمكوي"
+         }
+      ]
    },
    {
       "name": "Üsküdar",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "أوسكودار"
+         }
+      ]
    },
    {
       "name": "Şile",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "شيلي"
+         }
+      ]
    },
    {
       "name": "Şişli",
       "countryCode": "TR",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "شيشلي"
+         }
+      ]
    }
 ]

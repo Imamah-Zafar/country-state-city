@@ -4,90 +4,155 @@
       "countryCode": "LA",
       "stateCode": "CH",
       "latitude": "14.89204000",
-      "longitude": "105.87787000"
+      "longitude": "105.87787000",
+      "locales": [
+         {
+            "AR": "تشامباساك"
+         }
+      ]
    },
    {
       "name": "Muang Bachiangchaleunsook",
       "countryCode": "LA",
       "stateCode": "CH",
       "latitude": "15.24426000",
-      "longitude": "105.96716000"
+      "longitude": "105.96716000",
+      "locales": [
+         {
+            "AR": "موانج باتشيانجشالونسوك"
+         }
+      ]
    },
    {
       "name": "Muang Champasak",
       "countryCode": "LA",
       "stateCode": "CH",
       "latitude": "14.85704000",
-      "longitude": "105.75334000"
+      "longitude": "105.75334000",
+      "locales": [
+         {
+            "AR": "موانج تشامباساك"
+         }
+      ]
    },
    {
       "name": "Muang Không",
       "countryCode": "LA",
       "stateCode": "CH",
       "latitude": "14.14696000",
-      "longitude": "105.95938000"
+      "longitude": "105.95938000",
+      "locales": [
+         {
+            "AR": "موانج خونج"
+         }
+      ]
    },
    {
       "name": "Muang Mounlapamôk",
       "countryCode": "LA",
       "stateCode": "CH",
       "latitude": "14.28922000",
-      "longitude": "105.56832000"
+      "longitude": "105.56832000",
+      "locales": [
+         {
+            "AR": "موانج مونلاباموك"
+         }
+      ]
    },
    {
       "name": "Muang Pakxong",
       "countryCode": "LA",
       "stateCode": "CH",
       "latitude": "15.09810000",
-      "longitude": "106.43398000"
+      "longitude": "106.43398000",
+      "locales": [
+         {
+            "AR": "موانج باكسونج"
+         }
+      ]
    },
    {
       "name": "Muang Pakxé",
       "countryCode": "LA",
       "stateCode": "CH",
       "latitude": "15.13139000",
-      "longitude": "105.81612000"
+      "longitude": "105.81612000",
+      "locales": [
+         {
+            "AR": "موانج باككسي"
+         }
+      ]
    },
    {
       "name": "Muang Pathoumphon",
       "countryCode": "LA",
       "stateCode": "CH",
       "latitude": "14.68453000",
-      "longitude": "106.06357000"
+      "longitude": "106.06357000",
+      "locales": [
+         {
+            "AR": "موانج باثومفون"
+         }
+      ]
    },
    {
       "name": "Muang Phônthong",
       "countryCode": "LA",
       "stateCode": "CH",
       "latitude": "15.10669000",
-      "longitude": "105.64890000"
+      "longitude": "105.64890000",
+      "locales": [
+         {
+            "AR": "موانج فونثونج"
+         }
+      ]
    },
    {
       "name": "Muang Soukhouma",
       "countryCode": "LA",
       "stateCode": "CH",
       "latitude": "14.62560000",
-      "longitude": "105.67520000"
+      "longitude": "105.67520000",
+      "locales": [
+         {
+            "AR": "موانج سوكوما"
+         }
+      ]
    },
    {
       "name": "Muang Xanasômboun",
       "countryCode": "LA",
       "stateCode": "CH",
       "latitude": "15.34107000",
-      "longitude": "105.73703000"
+      "longitude": "105.73703000",
+      "locales": [
+         {
+            "AR": "موانج زاناسومبون"
+         }
+      ]
    },
    {
       "name": "Pakse",
       "countryCode": "LA",
       "stateCode": "CH",
       "latitude": "15.12022000",
-      "longitude": "105.79898000"
+      "longitude": "105.79898000",
+      "locales": [
+         {
+            "AR": "باكسي"
+         }
+      ]
    },
    {
       "name": "Pakxong",
       "countryCode": "LA",
       "stateCode": "CH",
       "latitude": "15.18154000",
-      "longitude": "106.23038000"
+      "longitude": "106.23038000",
+      "locales": [
+         {
+            "AR": "باككسونج"
+         }
+      ]
    }
 ]

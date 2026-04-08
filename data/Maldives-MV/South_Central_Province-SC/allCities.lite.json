@@ -2,6 +2,11 @@
    {
       "name": "Mahibadhoo",
       "countryCode": "MV",
-      "stateCode": "SC"
+      "stateCode": "SC",
+      "locales": [
+         {
+            "AR": "ماهيبادهو"
+         }
+      ]
    }
 ]

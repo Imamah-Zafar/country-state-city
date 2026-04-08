@@ -4,62 +4,107 @@
       "countryCode": "IS",
       "stateCode": "1",
       "latitude": "64.08865000",
-      "longitude": "-21.92298000"
+      "longitude": "-21.92298000",
+      "locales": [
+         {
+            "AR": "جارابير"
+         }
+      ]
    },
    {
       "name": "Hafnarfjörður",
       "countryCode": "IS",
       "stateCode": "1",
       "latitude": "64.06710000",
-      "longitude": "-21.93774000"
+      "longitude": "-21.93774000",
+      "locales": [
+         {
+            "AR": "هافنارفجورور"
+         }
+      ]
    },
    {
       "name": "Kjósarhreppur",
       "countryCode": "IS",
       "stateCode": "1",
       "latitude": "64.30644000",
-      "longitude": "-21.49919000"
+      "longitude": "-21.49919000",
+      "locales": [
+         {
+            "AR": "كجوسارهيبور"
+         }
+      ]
    },
    {
       "name": "Kópavogur",
       "countryCode": "IS",
       "stateCode": "1",
       "latitude": "64.11234000",
-      "longitude": "-21.91298000"
+      "longitude": "-21.91298000",
+      "locales": [
+         {
+            "AR": "كوبافوغور"
+         }
+      ]
    },
    {
       "name": "Mosfellsbaer",
       "countryCode": "IS",
       "stateCode": "1",
       "latitude": "64.15000000",
-      "longitude": "-21.65000000"
+      "longitude": "-21.65000000",
+      "locales": [
+         {
+            "AR": "موسفيلسبير"
+         }
+      ]
    },
    {
       "name": "Mosfellsbær",
       "countryCode": "IS",
       "stateCode": "1",
       "latitude": "64.16667000",
-      "longitude": "-21.70000000"
+      "longitude": "-21.70000000",
+      "locales": [
+         {
+            "AR": "موسفيلسبير"
+         }
+      ]
    },
    {
       "name": "Reykjavík",
       "countryCode": "IS",
       "stateCode": "1",
       "latitude": "64.13548000",
-      "longitude": "-21.89541000"
+      "longitude": "-21.89541000",
+      "locales": [
+         {
+            "AR": "ريكيافيك"
+         }
+      ]
    },
    {
       "name": "Seltjarnarnes",
       "countryCode": "IS",
       "stateCode": "1",
       "latitude": "64.15309000",
-      "longitude": "-21.99499000"
+      "longitude": "-21.99499000",
+      "locales": [
+         {
+            "AR": "سيلتجارنارنس"
+         }
+      ]
    },
    {
       "name": "Álftanes",
       "countryCode": "IS",
       "stateCode": "1",
       "latitude": "64.10000000",
-      "longitude": "-22.01667000"
+      "longitude": "-22.01667000",
+      "locales": [
+         {
+            "AR": "ألفتانيس"
+         }
+      ]
    }
 ]

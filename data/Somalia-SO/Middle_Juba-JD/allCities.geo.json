@@ -4,20 +4,35 @@
       "countryCode": "SO",
       "stateCode": "JD",
       "latitude": "1.25311000",
-      "longitude": "42.57377000"
+      "longitude": "42.57377000",
+      "locales": [
+         {
+            "AR": "دوجوما"
+         }
+      ]
    },
    {
       "name": "Jilib",
       "countryCode": "SO",
       "stateCode": "JD",
       "latitude": "0.48829000",
-      "longitude": "42.78535000"
+      "longitude": "42.78535000",
+      "locales": [
+         {
+            "AR": "جيليب"
+         }
+      ]
    },
    {
       "name": "Saacow",
       "countryCode": "SO",
       "stateCode": "JD",
       "latitude": "1.62794000",
-      "longitude": "42.44067000"
+      "longitude": "42.44067000",
+      "locales": [
+         {
+            "AR": "ساكاو"
+         }
+      ]
    }
 ]

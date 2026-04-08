@@ -2,66 +2,131 @@
    {
       "name": "Champasak",
       "countryCode": "LA",
-      "stateCode": "CH"
+      "stateCode": "CH",
+      "locales": [
+         {
+            "AR": "تشامباساك"
+         }
+      ]
    },
    {
       "name": "Muang Bachiangchaleunsook",
       "countryCode": "LA",
-      "stateCode": "CH"
+      "stateCode": "CH",
+      "locales": [
+         {
+            "AR": "موانج باتشيانجشالونسوك"
+         }
+      ]
    },
    {
       "name": "Muang Champasak",
       "countryCode": "LA",
-      "stateCode": "CH"
+      "stateCode": "CH",
+      "locales": [
+         {
+            "AR": "موانج تشامباساك"
+         }
+      ]
    },
    {
       "name": "Muang Không",
       "countryCode": "LA",
-      "stateCode": "CH"
+      "stateCode": "CH",
+      "locales": [
+         {
+            "AR": "موانج خونج"
+         }
+      ]
    },
    {
       "name": "Muang Mounlapamôk",
       "countryCode": "LA",
-      "stateCode": "CH"
+      "stateCode": "CH",
+      "locales": [
+         {
+            "AR": "موانج مونلاباموك"
+         }
+      ]
    },
    {
       "name": "Muang Pakxong",
       "countryCode": "LA",
-      "stateCode": "CH"
+      "stateCode": "CH",
+      "locales": [
+         {
+            "AR": "موانج باكسونج"
+         }
+      ]
    },
    {
       "name": "Muang Pakxé",
       "countryCode": "LA",
-      "stateCode": "CH"
+      "stateCode": "CH",
+      "locales": [
+         {
+            "AR": "موانج باككسي"
+         }
+      ]
    },
    {
       "name": "Muang Pathoumphon",
       "countryCode": "LA",
-      "stateCode": "CH"
+      "stateCode": "CH",
+      "locales": [
+         {
+            "AR": "موانج باثومفون"
+         }
+      ]
    },
    {
       "name": "Muang Phônthong",
       "countryCode": "LA",
-      "stateCode": "CH"
+      "stateCode": "CH",
+      "locales": [
+         {
+            "AR": "موانج فونثونج"
+         }
+      ]
    },
    {
       "name": "Muang Soukhouma",
       "countryCode": "LA",
-      "stateCode": "CH"
+      "stateCode": "CH",
+      "locales": [
+         {
+            "AR": "موانج سوكوما"
+         }
+      ]
    },
    {
       "name": "Muang Xanasômboun",
       "countryCode": "LA",
-      "stateCode": "CH"
+      "stateCode": "CH",
+      "locales": [
+         {
+            "AR": "موانج زاناسومبون"
+         }
+      ]
    },
    {
       "name": "Pakse",
       "countryCode": "LA",
-      "stateCode": "CH"
+      "stateCode": "CH",
+      "locales": [
+         {
+            "AR": "باكسي"
+         }
+      ]
    },
    {
       "name": "Pakxong",
       "countryCode": "LA",
-      "stateCode": "CH"
+      "stateCode": "CH",
+      "locales": [
+         {
+            "AR": "باككسونج"
+         }
+      ]
    }
 ]

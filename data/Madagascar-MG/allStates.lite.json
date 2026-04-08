@@ -2,31 +2,61 @@
    {
       "name": "Toamasina Province",
       "isoCode": "A",
-      "countryCode": "MG"
+      "countryCode": "MG",
+      "locales": [
+         {
+            "AR": "مقاطعة تواماسينا"
+         }
+      ]
    },
    {
       "name": "Antsiranana Province",
       "isoCode": "D",
-      "countryCode": "MG"
+      "countryCode": "MG",
+      "locales": [
+         {
+            "AR": "مقاطعة أنتسيرانانا"
+         }
+      ]
    },
    {
       "name": "Fianarantsoa Province",
       "isoCode": "F",
-      "countryCode": "MG"
+      "countryCode": "MG",
+      "locales": [
+         {
+            "AR": "مقاطعة فيانارانتسوا"
+         }
+      ]
    },
    {
       "name": "Mahajanga Province",
       "isoCode": "M",
-      "countryCode": "MG"
+      "countryCode": "MG",
+      "locales": [
+         {
+            "AR": "مقاطعة ماهاجانجا"
+         }
+      ]
    },
    {
       "name": "Antananarivo Province",
       "isoCode": "T",
-      "countryCode": "MG"
+      "countryCode": "MG",
+      "locales": [
+         {
+            "AR": "مقاطعة أنتاناناريفو"
+         }
+      ]
    },
    {
       "name": "Toliara Province",
       "isoCode": "U",
-      "countryCode": "MG"
+      "countryCode": "MG",
+      "locales": [
+         {
+            "AR": "مقاطعة توليارا"
+         }
+      ]
    }
 ]

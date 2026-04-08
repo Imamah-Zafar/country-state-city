@@ -4,34 +4,59 @@
       "countryCode": "LV",
       "stateCode": "RIX",
       "latitude": "57.03132000",
-      "longitude": "24.05571000"
+      "longitude": "24.05571000",
+      "locales": [
+         {
+            "AR": "بولديراجا"
+         }
+      ]
    },
    {
       "name": "Daugavgrīva",
       "countryCode": "LV",
       "stateCode": "RIX",
       "latitude": "57.04315000",
-      "longitude": "24.03613000"
+      "longitude": "24.03613000",
+      "locales": [
+         {
+            "AR": "دوجافجريفا"
+         }
+      ]
    },
    {
       "name": "Jaunciems",
       "countryCode": "LV",
       "stateCode": "RIX",
       "latitude": "57.03910000",
-      "longitude": "24.17413000"
+      "longitude": "24.17413000",
+      "locales": [
+         {
+            "AR": "اليرقات"
+         }
+      ]
    },
    {
       "name": "Mežaparks",
       "countryCode": "LV",
       "stateCode": "RIX",
       "latitude": "57.00008000",
-      "longitude": "24.15997000"
+      "longitude": "24.15997000",
+      "locales": [
+         {
+            "AR": "ميجاباركس"
+         }
+      ]
    },
    {
       "name": "Riga",
       "countryCode": "LV",
       "stateCode": "RIX",
       "latitude": "56.94600000",
-      "longitude": "24.10589000"
+      "longitude": "24.10589000",
+      "locales": [
+         {
+            "AR": "ريغا"
+         }
+      ]
    }
 ]

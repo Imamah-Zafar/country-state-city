@@ -4,160 +4,275 @@
       "countryCode": "FI",
       "stateCode": "LL",
       "latitude": "68.38573000",
-      "longitude": "23.63215000"
+      "longitude": "23.63215000",
+      "locales": [
+         {
+            "AR": "Enontekiö"
+         }
+      ]
    },
    {
       "name": "Inari",
       "countryCode": "FI",
       "stateCode": "LL",
       "latitude": "68.90596000",
-      "longitude": "27.02881000"
+      "longitude": "27.02881000",
+      "locales": [
+         {
+            "AR": "إيناري"
+         }
+      ]
    },
    {
       "name": "Ivalo",
       "countryCode": "FI",
       "stateCode": "LL",
       "latitude": "68.65986000",
-      "longitude": "27.53891000"
+      "longitude": "27.53891000",
+      "locales": [
+         {
+            "AR": "إيفالو"
+         }
+      ]
    },
    {
       "name": "Kemi",
       "countryCode": "FI",
       "stateCode": "LL",
       "latitude": "65.73641000",
-      "longitude": "24.56371000"
+      "longitude": "24.56371000",
+      "locales": [
+         {
+            "AR": "كيمي"
+         }
+      ]
    },
    {
       "name": "Kemijärvi",
       "countryCode": "FI",
       "stateCode": "LL",
       "latitude": "66.71309000",
-      "longitude": "27.43056000"
+      "longitude": "27.43056000",
+      "locales": [
+         {
+            "AR": "كيميارفي"
+         }
+      ]
    },
    {
       "name": "Keminmaa",
       "countryCode": "FI",
       "stateCode": "LL",
       "latitude": "65.80158000",
-      "longitude": "24.54483000"
+      "longitude": "24.54483000",
+      "locales": [
+         {
+            "AR": "كيمينما"
+         }
+      ]
    },
    {
       "name": "Kittilä",
       "countryCode": "FI",
       "stateCode": "LL",
       "latitude": "67.66474000",
-      "longitude": "24.89356000"
+      "longitude": "24.89356000",
+      "locales": [
+         {
+            "AR": "كيتيلا"
+         }
+      ]
    },
    {
       "name": "Kolari",
       "countryCode": "FI",
       "stateCode": "LL",
       "latitude": "67.33047000",
-      "longitude": "23.77785000"
+      "longitude": "23.77785000",
+      "locales": [
+         {
+            "AR": "كولاري"
+         }
+      ]
    },
    {
       "name": "Muonio",
       "countryCode": "FI",
       "stateCode": "LL",
       "latitude": "67.95000000",
-      "longitude": "23.70000000"
+      "longitude": "23.70000000",
+      "locales": [
+         {
+            "AR": "مونيو"
+         }
+      ]
    },
    {
       "name": "Pelkosenniemi",
       "countryCode": "FI",
       "stateCode": "LL",
       "latitude": "67.11083000",
-      "longitude": "27.51056000"
+      "longitude": "27.51056000",
+      "locales": [
+         {
+            "AR": "بيلكوسينيمي"
+         }
+      ]
    },
    {
       "name": "Pello",
       "countryCode": "FI",
       "stateCode": "LL",
       "latitude": "66.77364000",
-      "longitude": "23.96255000"
+      "longitude": "23.96255000",
+      "locales": [
+         {
+            "AR": "بيلو"
+         }
+      ]
    },
    {
       "name": "Posio",
       "countryCode": "FI",
       "stateCode": "LL",
       "latitude": "66.10856000",
-      "longitude": "28.17186000"
+      "longitude": "28.17186000",
+      "locales": [
+         {
+            "AR": "موقف"
+         }
+      ]
    },
    {
       "name": "Pyhäjärvi",
       "countryCode": "FI",
       "stateCode": "LL",
       "latitude": "67.07010000",
-      "longitude": "27.21763000"
+      "longitude": "27.21763000",
+      "locales": [
+         {
+            "AR": "بيهاجارفي"
+         }
+      ]
    },
    {
       "name": "Ranua",
       "countryCode": "FI",
       "stateCode": "LL",
       "latitude": "65.91667000",
-      "longitude": "26.53333000"
+      "longitude": "26.53333000",
+      "locales": [
+         {
+            "AR": "رانوا"
+         }
+      ]
    },
    {
       "name": "Rovaniemi",
       "countryCode": "FI",
       "stateCode": "LL",
       "latitude": "66.50000000",
-      "longitude": "25.71667000"
+      "longitude": "25.71667000",
+      "locales": [
+         {
+            "AR": "روفانيمي"
+         }
+      ]
    },
    {
       "name": "Salla",
       "countryCode": "FI",
       "stateCode": "LL",
       "latitude": "66.83333000",
-      "longitude": "28.66667000"
+      "longitude": "28.66667000",
+      "locales": [
+         {
+            "AR": "سالا"
+         }
+      ]
    },
    {
       "name": "Savukoski",
       "countryCode": "FI",
       "stateCode": "LL",
       "latitude": "67.29250000",
-      "longitude": "28.15806000"
+      "longitude": "28.15806000",
+      "locales": [
+         {
+            "AR": "سافوكوسكي"
+         }
+      ]
    },
    {
       "name": "Simo",
       "countryCode": "FI",
       "stateCode": "LL",
       "latitude": "65.66667000",
-      "longitude": "25.05000000"
+      "longitude": "25.05000000",
+      "locales": [
+         {
+            "AR": "سيمو"
+         }
+      ]
    },
    {
       "name": "Sodankylä",
       "countryCode": "FI",
       "stateCode": "LL",
       "latitude": "67.41667000",
-      "longitude": "26.60000000"
+      "longitude": "26.60000000",
+      "locales": [
+         {
+            "AR": "سودانكيلا"
+         }
+      ]
    },
    {
       "name": "Tervola",
       "countryCode": "FI",
       "stateCode": "LL",
       "latitude": "66.08333000",
-      "longitude": "24.80000000"
+      "longitude": "24.80000000",
+      "locales": [
+         {
+            "AR": "ترفولا"
+         }
+      ]
    },
    {
       "name": "Tornio",
       "countryCode": "FI",
       "stateCode": "LL",
       "latitude": "65.84811000",
-      "longitude": "24.14662000"
+      "longitude": "24.14662000",
+      "locales": [
+         {
+            "AR": "تورنيو"
+         }
+      ]
    },
    {
       "name": "Utsjoki",
       "countryCode": "FI",
       "stateCode": "LL",
       "latitude": "69.90864000",
-      "longitude": "27.02843000"
+      "longitude": "27.02843000",
+      "locales": [
+         {
+            "AR": "أوتسجوكي"
+         }
+      ]
    },
    {
       "name": "Ylitornio",
       "countryCode": "FI",
       "stateCode": "LL",
       "latitude": "66.30893000",
-      "longitude": "23.67734000"
+      "longitude": "23.67734000",
+      "locales": [
+         {
+            "AR": "يليتورنيو"
+         }
+      ]
    }
 ]

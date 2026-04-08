@@ -2,76 +2,151 @@
    {
       "name": "Canton of Capellen",
       "isoCode": "CA",
-      "countryCode": "LU"
+      "countryCode": "LU",
+      "locales": [
+         {
+            "AR": "كانتون كابيلين"
+         }
+      ]
    },
    {
       "name": "Canton of Clervaux",
       "isoCode": "CL",
-      "countryCode": "LU"
+      "countryCode": "LU",
+      "locales": [
+         {
+            "AR": "كانتون كليرفو"
+         }
+      ]
    },
    {
       "name": "Diekirch District",
       "isoCode": "D",
-      "countryCode": "LU"
+      "countryCode": "LU",
+      "locales": [
+         {
+            "AR": "منطقة ديكيرش"
+         }
+      ]
    },
    {
       "name": "Canton of Diekirch",
       "isoCode": "DI",
-      "countryCode": "LU"
+      "countryCode": "LU",
+      "locales": [
+         {
+            "AR": "كانتون ديكيرش"
+         }
+      ]
    },
    {
       "name": "Canton of Echternach",
       "isoCode": "EC",
-      "countryCode": "LU"
+      "countryCode": "LU",
+      "locales": [
+         {
+            "AR": "كانتون إيتشتيرناخ"
+         }
+      ]
    },
    {
       "name": "Canton of Esch-sur-Alzette",
       "isoCode": "ES",
-      "countryCode": "LU"
+      "countryCode": "LU",
+      "locales": [
+         {
+            "AR": "كانتون إيش سور الزيت"
+         }
+      ]
    },
    {
       "name": "Grevenmacher District",
       "isoCode": "G",
-      "countryCode": "LU"
+      "countryCode": "LU",
+      "locales": [
+         {
+            "AR": "منطقة جريفنماخر"
+         }
+      ]
    },
    {
       "name": "Canton of Grevenmacher",
       "isoCode": "GR",
-      "countryCode": "LU"
+      "countryCode": "LU",
+      "locales": [
+         {
+            "AR": "كانتون جريفنماخر"
+         }
+      ]
    },
    {
       "name": "Luxembourg District",
       "isoCode": "L",
-      "countryCode": "LU"
+      "countryCode": "LU",
+      "locales": [
+         {
+            "AR": "منطقة لوكسمبورغ"
+         }
+      ]
    },
    {
       "name": "Canton of Luxembourg",
       "isoCode": "LU",
-      "countryCode": "LU"
+      "countryCode": "LU",
+      "locales": [
+         {
+            "AR": "كانتون لوكسمبورغ"
+         }
+      ]
    },
    {
       "name": "Canton of Mersch",
       "isoCode": "ME",
-      "countryCode": "LU"
+      "countryCode": "LU",
+      "locales": [
+         {
+            "AR": "كانتون ميرش"
+         }
+      ]
    },
    {
       "name": "Canton of Redange",
       "isoCode": "RD",
-      "countryCode": "LU"
+      "countryCode": "LU",
+      "locales": [
+         {
+            "AR": "كانتون ريدانج"
+         }
+      ]
    },
    {
       "name": "Canton of Remich",
       "isoCode": "RM",
-      "countryCode": "LU"
+      "countryCode": "LU",
+      "locales": [
+         {
+            "AR": "كانتون ريميش"
+         }
+      ]
    },
    {
       "name": "Canton of Vianden",
       "isoCode": "VD",
-      "countryCode": "LU"
+      "countryCode": "LU",
+      "locales": [
+         {
+            "AR": "كانتون فياندين"
+         }
+      ]
    },
    {
       "name": "Canton of Wiltz",
       "isoCode": "WI",
-      "countryCode": "LU"
+      "countryCode": "LU",
+      "locales": [
+         {
+            "AR": "كانتون ويلتز"
+         }
+      ]
    }
 ]

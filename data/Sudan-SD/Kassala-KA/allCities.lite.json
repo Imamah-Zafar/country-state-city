@@ -2,16 +2,31 @@
    {
       "name": "Aroma",
       "countryCode": "SD",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "رائحة"
+         }
+      ]
    },
    {
       "name": "Kassala",
       "countryCode": "SD",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "كسلا"
+         }
+      ]
    },
    {
       "name": "Wagar",
       "countryCode": "SD",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "واجار"
+         }
+      ]
    }
 ]

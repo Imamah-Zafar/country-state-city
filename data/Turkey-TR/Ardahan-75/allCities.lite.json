@@ -2,31 +2,61 @@
    {
       "name": "Ardahan",
       "countryCode": "TR",
-      "stateCode": "75"
+      "stateCode": "75",
+      "locales": [
+         {
+            "AR": "أردهان"
+         }
+      ]
    },
    {
       "name": "Damal",
       "countryCode": "TR",
-      "stateCode": "75"
+      "stateCode": "75",
+      "locales": [
+         {
+            "AR": "دامال"
+         }
+      ]
    },
    {
       "name": "Göle",
       "countryCode": "TR",
-      "stateCode": "75"
+      "stateCode": "75",
+      "locales": [
+         {
+            "AR": "غول"
+         }
+      ]
    },
    {
       "name": "Hanak",
       "countryCode": "TR",
-      "stateCode": "75"
+      "stateCode": "75",
+      "locales": [
+         {
+            "AR": "هناك"
+         }
+      ]
    },
    {
       "name": "Posof",
       "countryCode": "TR",
-      "stateCode": "75"
+      "stateCode": "75",
+      "locales": [
+         {
+            "AR": "انتقائي"
+         }
+      ]
    },
    {
       "name": "Çıldır İlçesi",
       "countryCode": "TR",
-      "stateCode": "75"
+      "stateCode": "75",
+      "locales": [
+         {
+            "AR": "جيلدير إلتشيسي"
+         }
+      ]
    }
 ]

@@ -2,31 +2,61 @@
    {
       "name": "Ban Thatèng",
       "countryCode": "LA",
-      "stateCode": "XE"
+      "stateCode": "XE",
+      "locales": [
+         {
+            "AR": "بان ثاتينج"
+         }
+      ]
    },
    {
       "name": "Lamam",
       "countryCode": "LA",
-      "stateCode": "XE"
+      "stateCode": "XE",
+      "locales": [
+         {
+            "AR": "لمام"
+         }
+      ]
    },
    {
       "name": "Muang Dakchung",
       "countryCode": "LA",
-      "stateCode": "XE"
+      "stateCode": "XE",
+      "locales": [
+         {
+            "AR": "موانج داكشونج"
+         }
+      ]
    },
    {
       "name": "Muang Khaleum",
       "countryCode": "LA",
-      "stateCode": "XE"
+      "stateCode": "XE",
+      "locales": [
+         {
+            "AR": "موانج خاليوم"
+         }
+      ]
    },
    {
       "name": "Muang Laman",
       "countryCode": "LA",
-      "stateCode": "XE"
+      "stateCode": "XE",
+      "locales": [
+         {
+            "AR": "موانج لامان"
+         }
+      ]
    },
    {
       "name": "Muang Thatèng",
       "countryCode": "LA",
-      "stateCode": "XE"
+      "stateCode": "XE",
+      "locales": [
+         {
+            "AR": "موانج ثاتينج"
+         }
+      ]
    }
 ]

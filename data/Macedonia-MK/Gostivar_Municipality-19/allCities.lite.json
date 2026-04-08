@@ -2,31 +2,61 @@
    {
       "name": "Cegrane",
       "countryCode": "MK",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "سيغران"
+         }
+      ]
    },
    {
       "name": "Dolna Banjica",
       "countryCode": "MK",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "دولنا بانجيكا"
+         }
+      ]
    },
    {
       "name": "Forino",
       "countryCode": "MK",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "فورينو"
+         }
+      ]
    },
    {
       "name": "Gostivar",
       "countryCode": "MK",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "غوستيفار"
+         }
+      ]
    },
    {
       "name": "Srbinovo",
       "countryCode": "MK",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "سربينوفو"
+         }
+      ]
    },
    {
       "name": "Vrutok",
       "countryCode": "MK",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "فروتوك"
+         }
+      ]
    }
 ]

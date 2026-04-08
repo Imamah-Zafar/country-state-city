@@ -2,31 +2,61 @@
    {
       "name": "Huyện Long Hồ",
       "countryCode": "VN",
-      "stateCode": "49"
+      "stateCode": "49",
+      "locales": [
+         {
+            "AR": "هوين لونج هو"
+         }
+      ]
    },
    {
       "name": "Huyện Mang Thít",
       "countryCode": "VN",
-      "stateCode": "49"
+      "stateCode": "49",
+      "locales": [
+         {
+            "AR": "هوين مانج ثيت"
+         }
+      ]
    },
    {
       "name": "Huyện Tam Bình",
       "countryCode": "VN",
-      "stateCode": "49"
+      "stateCode": "49",
+      "locales": [
+         {
+            "AR": "هوين تام بينه"
+         }
+      ]
    },
    {
       "name": "Huyện Trà Ôn",
       "countryCode": "VN",
-      "stateCode": "49"
+      "stateCode": "49",
+      "locales": [
+         {
+            "AR": "هوين ترا أون"
+         }
+      ]
    },
    {
       "name": "Huyện Vũng Liêm",
       "countryCode": "VN",
-      "stateCode": "49"
+      "stateCode": "49",
+      "locales": [
+         {
+            "AR": "هوين فونج ليم"
+         }
+      ]
    },
    {
       "name": "Vĩnh Long",
       "countryCode": "VN",
-      "stateCode": "49"
+      "stateCode": "49",
+      "locales": [
+         {
+            "AR": "فينه لونج"
+         }
+      ]
    }
 ]

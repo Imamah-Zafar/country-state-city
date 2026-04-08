@@ -2,31 +2,61 @@
    {
       "name": "Bondoukou",
       "countryCode": "CI",
-      "stateCode": "ZZ"
+      "stateCode": "ZZ",
+      "locales": [
+         {
+            "AR": "بوندوكو"
+         }
+      ]
    },
    {
       "name": "Bouna",
       "countryCode": "CI",
-      "stateCode": "ZZ"
+      "stateCode": "ZZ",
+      "locales": [
+         {
+            "AR": "بونا"
+         }
+      ]
    },
    {
       "name": "Bounkani",
       "countryCode": "CI",
-      "stateCode": "ZZ"
+      "stateCode": "ZZ",
+      "locales": [
+         {
+            "AR": "بونكاني"
+         }
+      ]
    },
    {
       "name": "Gontougo",
       "countryCode": "CI",
-      "stateCode": "ZZ"
+      "stateCode": "ZZ",
+      "locales": [
+         {
+            "AR": "جونتوغو"
+         }
+      ]
    },
    {
       "name": "Sinfra",
       "countryCode": "CI",
-      "stateCode": "ZZ"
+      "stateCode": "ZZ",
+      "locales": [
+         {
+            "AR": "سينفرا"
+         }
+      ]
    },
    {
       "name": "Tanda",
       "countryCode": "CI",
-      "stateCode": "ZZ"
+      "stateCode": "ZZ",
+      "locales": [
+         {
+            "AR": "تاندا"
+         }
+      ]
    }
 ]

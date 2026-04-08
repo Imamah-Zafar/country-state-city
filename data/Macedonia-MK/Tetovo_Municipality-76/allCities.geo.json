@@ -4,55 +4,95 @@
       "countryCode": "MK",
       "stateCode": "76",
       "latitude": "42.10333000",
-      "longitude": "21.07778000"
+      "longitude": "21.07778000",
+      "locales": [
+         {
+            "AR": "دوبروست"
+         }
+      ]
    },
    {
       "name": "Džepčište",
       "countryCode": "MK",
       "stateCode": "76",
       "latitude": "42.03287000",
-      "longitude": "20.99817000"
+      "longitude": "20.99817000",
+      "locales": [
+         {
+            "AR": "Džepčište"
+         }
+      ]
    },
    {
       "name": "Golema Rečica",
       "countryCode": "MK",
       "stateCode": "76",
       "latitude": "41.98803000",
-      "longitude": "20.94517000"
+      "longitude": "20.94517000",
+      "locales": [
+         {
+            "AR": "جوليما ريسيكا"
+         }
+      ]
    },
    {
       "name": "Pirok",
       "countryCode": "MK",
       "stateCode": "76",
       "latitude": "41.91083000",
-      "longitude": "20.91056000"
+      "longitude": "20.91056000",
+      "locales": [
+         {
+            "AR": "بيروك"
+         }
+      ]
    },
    {
       "name": "Poroj",
       "countryCode": "MK",
       "stateCode": "76",
       "latitude": "42.02913000",
-      "longitude": "20.99266000"
+      "longitude": "20.99266000",
+      "locales": [
+         {
+            "AR": "بروج"
+         }
+      ]
    },
    {
       "name": "Selce",
       "countryCode": "MK",
       "stateCode": "76",
       "latitude": "42.03482000",
-      "longitude": "20.94035000"
+      "longitude": "20.94035000",
+      "locales": [
+         {
+            "AR": "سيلس"
+         }
+      ]
    },
    {
       "name": "Tetovo",
       "countryCode": "MK",
       "stateCode": "76",
       "latitude": "42.00973000",
-      "longitude": "20.97155000"
+      "longitude": "20.97155000",
+      "locales": [
+         {
+            "AR": "تيتوفو"
+         }
+      ]
    },
    {
       "name": "Šipkovica",
       "countryCode": "MK",
       "stateCode": "76",
       "latitude": "42.03500000",
-      "longitude": "20.91556000"
+      "longitude": "20.91556000",
+      "locales": [
+         {
+            "AR": "شيبكوفيتشا"
+         }
+      ]
    }
 ]

@@ -2,11 +2,21 @@
    {
       "name": "Imsida",
       "countryCode": "MT",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "إمسيدا"
+         }
+      ]
    },
    {
       "name": "Kirkop",
       "countryCode": "MT",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "كيركوب"
+         }
+      ]
    }
 ]

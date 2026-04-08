@@ -4,27 +4,47 @@
       "countryCode": "BF",
       "stateCode": "02",
       "latitude": "10.63333000",
-      "longitude": "-4.76667000"
+      "longitude": "-4.76667000",
+      "locales": [
+         {
+            "AR": "بانفورا"
+         }
+      ]
    },
    {
       "name": "Province de la Comoé",
       "countryCode": "BF",
       "stateCode": "02",
       "latitude": "10.33333000",
-      "longitude": "-4.41667000"
+      "longitude": "-4.41667000",
+      "locales": [
+         {
+            "AR": "مقاطعة دي لا كوموي"
+         }
+      ]
    },
    {
       "name": "Province de la Léraba",
       "countryCode": "BF",
       "stateCode": "02",
       "latitude": "10.66667000",
-      "longitude": "-5.20000000"
+      "longitude": "-5.20000000",
+      "locales": [
+         {
+            "AR": "مقاطعة دي لا ليرابا"
+         }
+      ]
    },
    {
       "name": "Sindou",
       "countryCode": "BF",
       "stateCode": "02",
       "latitude": "10.66667000",
-      "longitude": "-5.16667000"
+      "longitude": "-5.16667000",
+      "locales": [
+         {
+            "AR": "سيندو"
+         }
+      ]
    }
 ]

@@ -2,16 +2,31 @@
    {
       "name": "At-Bashi",
       "countryCode": "KG",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "الباشي"
+         }
+      ]
    },
    {
       "name": "Jumgal",
       "countryCode": "KG",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "جومجال"
+         }
+      ]
    },
    {
       "name": "Naryn",
       "countryCode": "KG",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "نارين"
+         }
+      ]
    }
 ]

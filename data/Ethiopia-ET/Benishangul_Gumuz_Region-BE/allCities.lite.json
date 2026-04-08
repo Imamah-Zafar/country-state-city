@@ -2,11 +2,21 @@
    {
       "name": "Asosa",
       "countryCode": "ET",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "أسوسا"
+         }
+      ]
    },
    {
       "name": "Metekel",
       "countryCode": "ET",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "ميتيكل"
+         }
+      ]
    }
 ]

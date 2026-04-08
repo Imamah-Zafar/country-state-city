@@ -2,11 +2,21 @@
    {
       "name": "Providencia",
       "countryCode": "CO",
-      "stateCode": "SAP"
+      "stateCode": "SAP",
+      "locales": [
+         {
+            "AR": "بروفيدنسيا"
+         }
+      ]
    },
    {
       "name": "San Andrés",
       "countryCode": "CO",
-      "stateCode": "SAP"
+      "stateCode": "SAP",
+      "locales": [
+         {
+            "AR": "سان أندريس"
+         }
+      ]
    }
 ]

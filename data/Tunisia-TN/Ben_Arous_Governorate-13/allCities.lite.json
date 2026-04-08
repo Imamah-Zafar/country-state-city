@@ -2,26 +2,51 @@
    {
       "name": "Ben Arous",
       "countryCode": "TN",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "بن عروس"
+         }
+      ]
    },
    {
       "name": "Hammam Lif",
       "countryCode": "TN",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "همام ليف"
+         }
+      ]
    },
    {
       "name": "Hammam-Lif",
       "countryCode": "TN",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "حمام الليف"
+         }
+      ]
    },
    {
       "name": "La Sebala du Mornag",
       "countryCode": "TN",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "لا سيبالا دو مورناج"
+         }
+      ]
    },
    {
       "name": "Radès",
       "countryCode": "TN",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "راديس"
+         }
+      ]
    }
 ]

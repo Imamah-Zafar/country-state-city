@@ -4,20 +4,35 @@
       "countryCode": "CF",
       "stateCode": "HS",
       "latitude": "4.31211000",
-      "longitude": "15.88948000"
+      "longitude": "15.88948000",
+      "locales": [
+         {
+            "AR": "بربراتي"
+         }
+      ]
    },
    {
       "name": "Carnot",
       "countryCode": "CF",
       "stateCode": "HS",
       "latitude": "4.94273000",
-      "longitude": "15.87735000"
+      "longitude": "15.87735000",
+      "locales": [
+         {
+            "AR": "كارنو"
+         }
+      ]
    },
    {
       "name": "Gamboula",
       "countryCode": "CF",
       "stateCode": "HS",
       "latitude": "4.11775000",
-      "longitude": "15.13926000"
+      "longitude": "15.13926000",
+      "locales": [
+         {
+            "AR": "غامبولا"
+         }
+      ]
    }
 ]

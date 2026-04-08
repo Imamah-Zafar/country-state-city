@@ -2,6 +2,11 @@
    {
       "name": "Cestos City",
       "countryCode": "LR",
-      "stateCode": "RI"
+      "stateCode": "RI",
+      "locales": [
+         {
+            "AR": "مدينة سيستوس"
+         }
+      ]
    }
 ]

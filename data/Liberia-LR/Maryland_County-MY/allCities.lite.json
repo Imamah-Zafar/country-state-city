@@ -2,6 +2,11 @@
    {
       "name": "Harper",
       "countryCode": "LR",
-      "stateCode": "MY"
+      "stateCode": "MY",
+      "locales": [
+         {
+            "AR": "هاربر"
+         }
+      ]
    }
 ]

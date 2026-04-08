@@ -2,51 +2,101 @@
    {
       "name": "Kankan",
       "countryCode": "GN",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "كانكان"
+         }
+      ]
    },
    {
       "name": "Kankan Prefecture",
       "countryCode": "GN",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "ولاية كانكان"
+         }
+      ]
    },
    {
       "name": "Kerouane Prefecture",
       "countryCode": "GN",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "ولاية كيروان"
+         }
+      ]
    },
    {
       "name": "Kouroussa",
       "countryCode": "GN",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "كوروسا"
+         }
+      ]
    },
    {
       "name": "Kérouané",
       "countryCode": "GN",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "كيرواني"
+         }
+      ]
    },
    {
       "name": "Mandiana",
       "countryCode": "GN",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "مانديانا"
+         }
+      ]
    },
    {
       "name": "Mandiana Prefecture",
       "countryCode": "GN",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "ولاية مانديانا"
+         }
+      ]
    },
    {
       "name": "Siguiri",
       "countryCode": "GN",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "سيغيري"
+         }
+      ]
    },
    {
       "name": "Siguiri Prefecture",
       "countryCode": "GN",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "محافظة سيغيري"
+         }
+      ]
    },
    {
       "name": "Tokonou",
       "countryCode": "GN",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "توكونو"
+         }
+      ]
    }
 ]

@@ -2,36 +2,71 @@
    {
       "name": "Colonia Catuete",
       "countryCode": "PY",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "كولونيا كاتويت"
+         }
+      ]
    },
    {
       "name": "Corpus Christi",
       "countryCode": "PY",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "كوربوس كريستي"
+         }
+      ]
    },
    {
       "name": "La Paloma",
       "countryCode": "PY",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "لا بالوما"
+         }
+      ]
    },
    {
       "name": "Nueva Esperanza",
       "countryCode": "PY",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "نويفا اسبيرانزا"
+         }
+      ]
    },
    {
       "name": "Salto del Guairá",
       "countryCode": "PY",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "سالتو ديل جويرا"
+         }
+      ]
    },
    {
       "name": "San Isidro de Curuguaty",
       "countryCode": "PY",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "سان إيسيدرو دي كوروغواتي"
+         }
+      ]
    },
    {
       "name": "Ygatimi",
       "countryCode": "PY",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "يغاتيمي"
+         }
+      ]
    }
 ]

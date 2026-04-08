@@ -2,161 +2,321 @@
    {
       "name": "Banda Aceh",
       "countryCode": "ID",
-      "stateCode": "AC"
+      "stateCode": "AC",
+      "locales": [
+         {
+            "AR": "باندا آتشيه"
+         }
+      ]
    },
    {
       "name": "Bireun",
       "countryCode": "ID",
-      "stateCode": "AC"
+      "stateCode": "AC",
+      "locales": [
+         {
+            "AR": "بيرون"
+         }
+      ]
    },
    {
       "name": "Kabupaten Aceh Barat",
       "countryCode": "ID",
-      "stateCode": "AC"
+      "stateCode": "AC",
+      "locales": [
+         {
+            "AR": "كابوباتن آتشيه بارات"
+         }
+      ]
    },
    {
       "name": "Kabupaten Aceh Barat Daya",
       "countryCode": "ID",
-      "stateCode": "AC"
+      "stateCode": "AC",
+      "locales": [
+         {
+            "AR": "كابوباتن آتشيه بارات دايا"
+         }
+      ]
    },
    {
       "name": "Kabupaten Aceh Besar",
       "countryCode": "ID",
-      "stateCode": "AC"
+      "stateCode": "AC",
+      "locales": [
+         {
+            "AR": "كابوباتن آتشيه بيسار"
+         }
+      ]
    },
    {
       "name": "Kabupaten Aceh Jaya",
       "countryCode": "ID",
-      "stateCode": "AC"
+      "stateCode": "AC",
+      "locales": [
+         {
+            "AR": "كابوباتن آتشيه جايا"
+         }
+      ]
    },
    {
       "name": "Kabupaten Aceh Selatan",
       "countryCode": "ID",
-      "stateCode": "AC"
+      "stateCode": "AC",
+      "locales": [
+         {
+            "AR": "كابوباتين آتشيه سيلاتان"
+         }
+      ]
    },
    {
       "name": "Kabupaten Aceh Singkil",
       "countryCode": "ID",
-      "stateCode": "AC"
+      "stateCode": "AC",
+      "locales": [
+         {
+            "AR": "كابوباتين آتشيه سينجكيل"
+         }
+      ]
    },
    {
       "name": "Kabupaten Aceh Tamiang",
       "countryCode": "ID",
-      "stateCode": "AC"
+      "stateCode": "AC",
+      "locales": [
+         {
+            "AR": "كابوباتين آتشيه تاميانج"
+         }
+      ]
    },
    {
       "name": "Kabupaten Aceh Tengah",
       "countryCode": "ID",
-      "stateCode": "AC"
+      "stateCode": "AC",
+      "locales": [
+         {
+            "AR": "كابوباتين آتشيه تينجاه"
+         }
+      ]
    },
    {
       "name": "Kabupaten Aceh Tenggara",
       "countryCode": "ID",
-      "stateCode": "AC"
+      "stateCode": "AC",
+      "locales": [
+         {
+            "AR": "كابوباتين آتشيه تينجارا"
+         }
+      ]
    },
    {
       "name": "Kabupaten Aceh Timur",
       "countryCode": "ID",
-      "stateCode": "AC"
+      "stateCode": "AC",
+      "locales": [
+         {
+            "AR": "كابوباتن آتشيه تيمور"
+         }
+      ]
    },
    {
       "name": "Kabupaten Aceh Utara",
       "countryCode": "ID",
-      "stateCode": "AC"
+      "stateCode": "AC",
+      "locales": [
+         {
+            "AR": "كابوباتن آتشيه أوتارا"
+         }
+      ]
    },
    {
       "name": "Kabupaten Bener Meriah",
       "countryCode": "ID",
-      "stateCode": "AC"
+      "stateCode": "AC",
+      "locales": [
+         {
+            "AR": "كابوباتن بينير ميرياه"
+         }
+      ]
    },
    {
       "name": "Kabupaten Bireuen",
       "countryCode": "ID",
-      "stateCode": "AC"
+      "stateCode": "AC",
+      "locales": [
+         {
+            "AR": "كابوباتين بيروين"
+         }
+      ]
    },
    {
       "name": "Kabupaten Gayo Lues",
       "countryCode": "ID",
-      "stateCode": "AC"
+      "stateCode": "AC",
+      "locales": [
+         {
+            "AR": "كابوباتين جايو لويس"
+         }
+      ]
    },
    {
       "name": "Kabupaten Nagan Raya",
       "countryCode": "ID",
-      "stateCode": "AC"
+      "stateCode": "AC",
+      "locales": [
+         {
+            "AR": "كابوباتين ناجان رايا"
+         }
+      ]
    },
    {
       "name": "Kabupaten Pidie",
       "countryCode": "ID",
-      "stateCode": "AC"
+      "stateCode": "AC",
+      "locales": [
+         {
+            "AR": "كابوباتين بيدي"
+         }
+      ]
    },
    {
       "name": "Kabupaten Simeulue",
       "countryCode": "ID",
-      "stateCode": "AC"
+      "stateCode": "AC",
+      "locales": [
+         {
+            "AR": "كابوباتن سيمولو"
+         }
+      ]
    },
    {
       "name": "Kota Banda Aceh",
       "countryCode": "ID",
-      "stateCode": "AC"
+      "stateCode": "AC",
+      "locales": [
+         {
+            "AR": "كوتا باندا آتشيه"
+         }
+      ]
    },
    {
       "name": "Kota Langsa",
       "countryCode": "ID",
-      "stateCode": "AC"
+      "stateCode": "AC",
+      "locales": [
+         {
+            "AR": "كوتا لانجسا"
+         }
+      ]
    },
    {
       "name": "Kota Lhokseumawe",
       "countryCode": "ID",
-      "stateCode": "AC"
+      "stateCode": "AC",
+      "locales": [
+         {
+            "AR": "كوتا لوكسيوماوي"
+         }
+      ]
    },
    {
       "name": "Kota Sabang",
       "countryCode": "ID",
-      "stateCode": "AC"
+      "stateCode": "AC",
+      "locales": [
+         {
+            "AR": "كوتا سابانج"
+         }
+      ]
    },
    {
       "name": "Kota Subulussalam",
       "countryCode": "ID",
-      "stateCode": "AC"
+      "stateCode": "AC",
+      "locales": [
+         {
+            "AR": "كوتا سوبولوسلام"
+         }
+      ]
    },
    {
       "name": "Langsa",
       "countryCode": "ID",
-      "stateCode": "AC"
+      "stateCode": "AC",
+      "locales": [
+         {
+            "AR": "لانجسا"
+         }
+      ]
    },
    {
       "name": "Lhokseumawe",
       "countryCode": "ID",
-      "stateCode": "AC"
+      "stateCode": "AC",
+      "locales": [
+         {
+            "AR": "لوكسيوماوي"
+         }
+      ]
    },
    {
       "name": "Meulaboh",
       "countryCode": "ID",
-      "stateCode": "AC"
+      "stateCode": "AC",
+      "locales": [
+         {
+            "AR": "مولابوه"
+         }
+      ]
    },
    {
       "name": "Reuleuet",
       "countryCode": "ID",
-      "stateCode": "AC"
+      "stateCode": "AC",
+      "locales": [
+         {
+            "AR": "ريولويت"
+         }
+      ]
    },
    {
       "name": "Sabang",
       "countryCode": "ID",
-      "stateCode": "AC"
+      "stateCode": "AC",
+      "locales": [
+         {
+            "AR": "سابانج"
+         }
+      ]
    },
    {
       "name": "Sigli",
       "countryCode": "ID",
-      "stateCode": "AC"
+      "stateCode": "AC",
+      "locales": [
+         {
+            "AR": "سيجلي"
+         }
+      ]
    },
    {
       "name": "Sinabang",
       "countryCode": "ID",
-      "stateCode": "AC"
+      "stateCode": "AC",
+      "locales": [
+         {
+            "AR": "سينابانغ"
+         }
+      ]
    },
    {
       "name": "Singkil",
       "countryCode": "ID",
-      "stateCode": "AC"
+      "stateCode": "AC",
+      "locales": [
+         {
+            "AR": "سينجكيل"
+         }
+      ]
    }
 ]

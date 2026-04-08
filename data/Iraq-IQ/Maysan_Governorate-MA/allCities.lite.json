@@ -2,16 +2,31 @@
    {
       "name": "Al ‘Amārah",
       "countryCode": "IQ",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "العمارة"
+         }
+      ]
    },
    {
       "name": "Al-Mejar Al-Kabi District",
       "countryCode": "IQ",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "حي المجر الكعبي"
+         }
+      ]
    },
    {
       "name": "‘Alī al Gharbī",
       "countryCode": "IQ",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "علي الغربي"
+         }
+      ]
    }
 ]

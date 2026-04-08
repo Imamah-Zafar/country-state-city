@@ -4,41 +4,71 @@
       "countryCode": "AZ",
       "stateCode": "TOV",
       "latitude": "40.95390000",
-      "longitude": "45.61942000"
+      "longitude": "45.61942000",
+      "locales": [
+         {
+            "AR": "دوندار كوشو"
+         }
+      ]
    },
    {
       "name": "Qaraxanlı",
       "countryCode": "AZ",
       "stateCode": "TOV",
       "latitude": "41.04358000",
-      "longitude": "45.65527000"
+      "longitude": "45.65527000",
+      "locales": [
+         {
+            "AR": "قرخانلي"
+         }
+      ]
    },
    {
       "name": "Tovuz",
       "countryCode": "AZ",
       "stateCode": "TOV",
       "latitude": "40.99249000",
-      "longitude": "45.62838000"
+      "longitude": "45.62838000",
+      "locales": [
+         {
+            "AR": "توفوز"
+         }
+      ]
    },
    {
       "name": "Yanıqlı",
       "countryCode": "AZ",
       "stateCode": "TOV",
       "latitude": "40.84320000",
-      "longitude": "45.68030000"
+      "longitude": "45.68030000",
+      "locales": [
+         {
+            "AR": "Yanıqlı"
+         }
+      ]
    },
    {
       "name": "Çatax",
       "countryCode": "AZ",
       "stateCode": "TOV",
       "latitude": "40.72622000",
-      "longitude": "45.55919000"
+      "longitude": "45.55919000",
+      "locales": [
+         {
+            "AR": "كاتاكس"
+         }
+      ]
    },
    {
       "name": "Çobansığnaq",
       "countryCode": "AZ",
       "stateCode": "TOV",
       "latitude": "40.75244000",
-      "longitude": "45.70645000"
+      "longitude": "45.70645000",
+      "locales": [
+         {
+            "AR": "كوبانسينجناك"
+         }
+      ]
    }
 ]

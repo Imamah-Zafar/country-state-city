@@ -2,26 +2,51 @@
    {
       "name": "Gharyan",
       "countryCode": "LY",
-      "stateCode": "JG"
+      "stateCode": "JG",
+      "locales": [
+         {
+            "AR": "غريان"
+         }
+      ]
    },
    {
       "name": "Giado",
       "countryCode": "LY",
-      "stateCode": "JG"
+      "stateCode": "JG",
+      "locales": [
+         {
+            "AR": "جيادو"
+         }
+      ]
    },
    {
       "name": "Mizdah",
       "countryCode": "LY",
-      "stateCode": "JG"
+      "stateCode": "JG",
+      "locales": [
+         {
+            "AR": "مزدة"
+         }
+      ]
    },
    {
       "name": "Yafran",
       "countryCode": "LY",
-      "stateCode": "JG"
+      "stateCode": "JG",
+      "locales": [
+         {
+            "AR": "يفرن"
+         }
+      ]
    },
    {
       "name": "Zintan",
       "countryCode": "LY",
-      "stateCode": "JG"
+      "stateCode": "JG",
+      "locales": [
+         {
+            "AR": "الزنتان"
+         }
+      ]
    }
 ]

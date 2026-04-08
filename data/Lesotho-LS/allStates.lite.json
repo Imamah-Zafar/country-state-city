@@ -2,51 +2,101 @@
    {
       "name": "Maseru District",
       "isoCode": "A",
-      "countryCode": "LS"
+      "countryCode": "LS",
+      "locales": [
+         {
+            "AR": "منطقة ماسيرو"
+         }
+      ]
    },
    {
       "name": "Butha-Buthe District",
       "isoCode": "B",
-      "countryCode": "LS"
+      "countryCode": "LS",
+      "locales": [
+         {
+            "AR": "منطقة بوثا-بوثي"
+         }
+      ]
    },
    {
       "name": "Leribe District",
       "isoCode": "C",
-      "countryCode": "LS"
+      "countryCode": "LS",
+      "locales": [
+         {
+            "AR": "منطقة ليريبي"
+         }
+      ]
    },
    {
       "name": "Berea District",
       "isoCode": "D",
-      "countryCode": "LS"
+      "countryCode": "LS",
+      "locales": [
+         {
+            "AR": "منطقة بيريا"
+         }
+      ]
    },
    {
       "name": "Mafeteng District",
       "isoCode": "E",
-      "countryCode": "LS"
+      "countryCode": "LS",
+      "locales": [
+         {
+            "AR": "منطقة مافتينج"
+         }
+      ]
    },
    {
       "name": "Mohale's Hoek District",
       "isoCode": "F",
-      "countryCode": "LS"
+      "countryCode": "LS",
+      "locales": [
+         {
+            "AR": "منطقة موهالي هوك"
+         }
+      ]
    },
    {
       "name": "Quthing District",
       "isoCode": "G",
-      "countryCode": "LS"
+      "countryCode": "LS",
+      "locales": [
+         {
+            "AR": "منطقة كوثينج"
+         }
+      ]
    },
    {
       "name": "Qacha's Nek District",
       "isoCode": "H",
-      "countryCode": "LS"
+      "countryCode": "LS",
+      "locales": [
+         {
+            "AR": "منطقة قاشا نيك"
+         }
+      ]
    },
    {
       "name": "Mokhotlong District",
       "isoCode": "J",
-      "countryCode": "LS"
+      "countryCode": "LS",
+      "locales": [
+         {
+            "AR": "منطقة موكوتلونج"
+         }
+      ]
    },
    {
       "name": "Thaba-Tseka District",
       "isoCode": "K",
-      "countryCode": "LS"
+      "countryCode": "LS",
+      "locales": [
+         {
+            "AR": "منطقة ثابا تسيكا"
+         }
+      ]
    }
 ]

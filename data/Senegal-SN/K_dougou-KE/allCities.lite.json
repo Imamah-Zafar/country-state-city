@@ -2,21 +2,41 @@
    {
       "name": "Département de Salémata",
       "countryCode": "SN",
-      "stateCode": "KE"
+      "stateCode": "KE",
+      "locales": [
+         {
+            "AR": "مقاطعة ساليماتا"
+         }
+      ]
    },
    {
       "name": "Kédougou",
       "countryCode": "SN",
-      "stateCode": "KE"
+      "stateCode": "KE",
+      "locales": [
+         {
+            "AR": "كيدوغو"
+         }
+      ]
    },
    {
       "name": "Kédougou Department",
       "countryCode": "SN",
-      "stateCode": "KE"
+      "stateCode": "KE",
+      "locales": [
+         {
+            "AR": "مديرية كيدوغو"
+         }
+      ]
    },
    {
       "name": "Saraya",
       "countryCode": "SN",
-      "stateCode": "KE"
+      "stateCode": "KE",
+      "locales": [
+         {
+            "AR": "سرايا"
+         }
+      ]
    }
 ]

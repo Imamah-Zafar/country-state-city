@@ -2,51 +2,101 @@
    {
       "name": "Huyện Bắc Yên",
       "countryCode": "VN",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "هوين باك ين"
+         }
+      ]
    },
    {
       "name": "Huyện Mai Sơn",
       "countryCode": "VN",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "هوين ماي سون"
+         }
+      ]
    },
    {
       "name": "Huyện Mường La",
       "countryCode": "VN",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "Huyện Mường La"
+         }
+      ]
    },
    {
       "name": "Huyện Mộc Châu",
       "countryCode": "VN",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "هوين موك تشاو"
+         }
+      ]
    },
    {
       "name": "Huyện Phù Yên",
       "countryCode": "VN",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "هوين فو ين"
+         }
+      ]
    },
    {
       "name": "Huyện Quỳnh Nhai",
       "countryCode": "VN",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "هوين كوينه نهاي"
+         }
+      ]
    },
    {
       "name": "Huyện Sông Mã",
       "countryCode": "VN",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "هوين سونغ ما"
+         }
+      ]
    },
    {
       "name": "Huyện Thuận Châu",
       "countryCode": "VN",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "هوين ثوين تشاو"
+         }
+      ]
    },
    {
       "name": "Huyện Yên Châu",
       "countryCode": "VN",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "هوين ين تشاو"
+         }
+      ]
    },
    {
       "name": "Sơn La",
       "countryCode": "VN",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "سان لا"
+         }
+      ]
    }
 ]

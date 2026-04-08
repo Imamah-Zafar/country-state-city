@@ -4,139 +4,239 @@
       "isoCode": "01",
       "countryCode": "PT",
       "latitude": "40.72090230",
-      "longitude": "-8.57210160"
+      "longitude": "-8.57210160",
+      "locales": [
+         {
+            "AR": "افيرو"
+         }
+      ]
    },
    {
       "name": "Beja",
       "isoCode": "02",
       "countryCode": "PT",
       "latitude": "37.96877860",
-      "longitude": "-7.87216000"
+      "longitude": "-7.87216000",
+      "locales": [
+         {
+            "AR": "باجة"
+         }
+      ]
    },
    {
       "name": "Braga",
       "isoCode": "03",
       "countryCode": "PT",
       "latitude": "41.55038800",
-      "longitude": "-8.42613010"
+      "longitude": "-8.42613010",
+      "locales": [
+         {
+            "AR": "براغا"
+         }
+      ]
    },
    {
       "name": "Bragança",
       "isoCode": "04",
       "countryCode": "PT",
       "latitude": "41.80616520",
-      "longitude": "-6.75674270"
+      "longitude": "-6.75674270",
+      "locales": [
+         {
+            "AR": "براغانسا"
+         }
+      ]
    },
    {
       "name": "Castelo Branco",
       "isoCode": "05",
       "countryCode": "PT",
       "latitude": "39.86313230",
-      "longitude": "-7.48141630"
+      "longitude": "-7.48141630",
+      "locales": [
+         {
+            "AR": "كاستيلو برانكو"
+         }
+      ]
    },
    {
       "name": "Coimbra",
       "isoCode": "06",
       "countryCode": "PT",
       "latitude": "40.20579940",
-      "longitude": "-8.41369000"
+      "longitude": "-8.41369000",
+      "locales": [
+         {
+            "AR": "كويمبرا"
+         }
+      ]
    },
    {
       "name": "Évora",
       "isoCode": "07",
       "countryCode": "PT",
       "latitude": "38.57444680",
-      "longitude": "-7.90765530"
+      "longitude": "-7.90765530",
+      "locales": [
+         {
+            "AR": "إيفورا"
+         }
+      ]
    },
    {
       "name": "Faro",
       "isoCode": "08",
       "countryCode": "PT",
       "latitude": "37.01935480",
-      "longitude": "-7.93043970"
+      "longitude": "-7.93043970",
+      "locales": [
+         {
+            "AR": "فارو"
+         }
+      ]
    },
    {
       "name": "Guarda",
       "isoCode": "09",
       "countryCode": "PT",
       "latitude": "40.53859720",
-      "longitude": "-7.26757720"
+      "longitude": "-7.26757720",
+      "locales": [
+         {
+            "AR": "جواردا"
+         }
+      ]
    },
    {
       "name": "Leiria",
       "isoCode": "10",
       "countryCode": "PT",
       "latitude": "39.77095320",
-      "longitude": "-8.79218360"
+      "longitude": "-8.79218360",
+      "locales": [
+         {
+            "AR": "ليريا"
+         }
+      ]
    },
    {
       "name": "Lisbon",
       "isoCode": "11",
       "countryCode": "PT",
       "latitude": "38.72232630",
-      "longitude": "-9.13927140"
+      "longitude": "-9.13927140",
+      "locales": [
+         {
+            "AR": "لشبونة"
+         }
+      ]
    },
    {
       "name": "Portalegre",
       "isoCode": "12",
       "countryCode": "PT",
       "latitude": "39.29670860",
-      "longitude": "-7.42847550"
+      "longitude": "-7.42847550",
+      "locales": [
+         {
+            "AR": "بورتاليجري"
+         }
+      ]
    },
    {
       "name": "Porto",
       "isoCode": "13",
       "countryCode": "PT",
       "latitude": "41.14766290",
-      "longitude": "-8.60789730"
+      "longitude": "-8.60789730",
+      "locales": [
+         {
+            "AR": "بورتو"
+         }
+      ]
    },
    {
       "name": "Santarém",
       "isoCode": "14",
       "countryCode": "PT",
       "latitude": "39.23666870",
-      "longitude": "-8.68599440"
+      "longitude": "-8.68599440",
+      "locales": [
+         {
+            "AR": "سانتاريم"
+         }
+      ]
    },
    {
       "name": "Setúbal",
       "isoCode": "15",
       "countryCode": "PT",
       "latitude": "38.52409330",
-      "longitude": "-8.89258760"
+      "longitude": "-8.89258760",
+      "locales": [
+         {
+            "AR": "سيتوبال"
+         }
+      ]
    },
    {
       "name": "Viana do Castelo",
       "isoCode": "16",
       "countryCode": "PT",
       "latitude": "41.69180460",
-      "longitude": "-8.83445100"
+      "longitude": "-8.83445100",
+      "locales": [
+         {
+            "AR": "فيانا دو كاستيلو"
+         }
+      ]
    },
    {
       "name": "Vila Real",
       "isoCode": "17",
       "countryCode": "PT",
       "latitude": "41.30035270",
-      "longitude": "-7.74572740"
+      "longitude": "-7.74572740",
+      "locales": [
+         {
+            "AR": "فيلا ريال"
+         }
+      ]
    },
    {
       "name": "Viseu",
       "isoCode": "18",
       "countryCode": "PT",
       "latitude": "40.65884240",
-      "longitude": "-7.91475600"
+      "longitude": "-7.91475600",
+      "locales": [
+         {
+            "AR": "فيسيو"
+         }
+      ]
    },
    {
       "name": "Açores",
       "isoCode": "20",
       "countryCode": "PT",
       "latitude": "37.74124880",
-      "longitude": "-25.67559440"
+      "longitude": "-25.67559440",
+      "locales": [
+         {
+            "AR": "Açores"
+         }
+      ]
    },
    {
       "name": "Madeira",
       "isoCode": "30",
       "countryCode": "PT",
       "latitude": "32.76070740",
-      "longitude": "-16.95947230"
+      "longitude": "-16.95947230",
+      "locales": [
+         {
+            "AR": "ماديرا"
+         }
+      ]
    }
 ]

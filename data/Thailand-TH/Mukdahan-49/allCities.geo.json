@@ -4,55 +4,95 @@
       "countryCode": "TH",
       "stateCode": "49",
       "latitude": "16.28796000",
-      "longitude": "104.82231000"
+      "longitude": "104.82231000",
+      "locales": [
+         {
+            "AR": "أمفو دون تان"
+         }
+      ]
    },
    {
       "name": "Amphoe Dong Luang",
       "countryCode": "TH",
       "stateCode": "49",
       "latitude": "16.79649000",
-      "longitude": "104.35562000"
+      "longitude": "104.35562000",
+      "locales": [
+         {
+            "AR": "أمفو دونج لوانج"
+         }
+      ]
    },
    {
       "name": "Amphoe Khamcha-i",
       "countryCode": "TH",
       "stateCode": "49",
       "latitude": "16.61452000",
-      "longitude": "104.35929000"
+      "longitude": "104.35929000",
+      "locales": [
+         {
+            "AR": "أمفو خامشا-آي"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Mukdahan",
       "countryCode": "TH",
       "stateCode": "49",
       "latitude": "16.55110000",
-      "longitude": "104.64605000"
+      "longitude": "104.64605000",
+      "locales": [
+         {
+            "AR": "أمفوي موينج موكداهان"
+         }
+      ]
    },
    {
       "name": "Amphoe Nikhom Kham Soi",
       "countryCode": "TH",
       "stateCode": "49",
       "latitude": "16.35375000",
-      "longitude": "104.55864000"
+      "longitude": "104.55864000",
+      "locales": [
+         {
+            "AR": "أمفو نيخوم خام سوي"
+         }
+      ]
    },
    {
       "name": "Amphoe Nong Sung",
       "countryCode": "TH",
       "stateCode": "49",
       "latitude": "16.44759000",
-      "longitude": "104.33649000"
+      "longitude": "104.33649000",
+      "locales": [
+         {
+            "AR": "أمفو نونج سونج"
+         }
+      ]
    },
    {
       "name": "Amphoe Wan Yai",
       "countryCode": "TH",
       "stateCode": "49",
       "latitude": "16.72030000",
-      "longitude": "104.72865000"
+      "longitude": "104.72865000",
+      "locales": [
+         {
+            "AR": "أمفوي وان ياي"
+         }
+      ]
    },
    {
       "name": "Mukdahan",
       "countryCode": "TH",
       "stateCode": "49",
       "latitude": "16.54531000",
-      "longitude": "104.72351000"
+      "longitude": "104.72351000",
+      "locales": [
+         {
+            "AR": "موكداهان"
+         }
+      ]
    }
 ]

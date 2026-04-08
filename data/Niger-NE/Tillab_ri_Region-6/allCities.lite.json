@@ -2,71 +2,141 @@
    {
       "name": "Ayorou",
       "countryCode": "NE",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "أيورو"
+         }
+      ]
    },
    {
       "name": "Balleyara",
       "countryCode": "NE",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "باليارا"
+         }
+      ]
    },
    {
       "name": "Département de Filingué",
       "countryCode": "NE",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "قسم حفظ الملفات"
+         }
+      ]
    },
    {
       "name": "Département de Ouallam",
       "countryCode": "NE",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "قسم أولام"
+         }
+      ]
    },
    {
       "name": "Département de Say",
       "countryCode": "NE",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "قسم دي ساي"
+         }
+      ]
    },
    {
       "name": "Filingué",
       "countryCode": "NE",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "إيداع"
+         }
+      ]
    },
    {
       "name": "Kollo",
       "countryCode": "NE",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "كولو"
+         }
+      ]
    },
    {
       "name": "Kollo Department",
       "countryCode": "NE",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "قسم كولو"
+         }
+      ]
    },
    {
       "name": "Ouallam",
       "countryCode": "NE",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "واللام"
+         }
+      ]
    },
    {
       "name": "Say",
       "countryCode": "NE",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "يقول"
+         }
+      ]
    },
    {
       "name": "Tera Department",
       "countryCode": "NE",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "قسم تيرا"
+         }
+      ]
    },
    {
       "name": "Tillaberi Department",
       "countryCode": "NE",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "قسم تيلابيري"
+         }
+      ]
    },
    {
       "name": "Tillabéri",
       "countryCode": "NE",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "تيلابيري"
+         }
+      ]
    },
    {
       "name": "Téra",
       "countryCode": "NE",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "تيرا"
+         }
+      ]
    }
 ]

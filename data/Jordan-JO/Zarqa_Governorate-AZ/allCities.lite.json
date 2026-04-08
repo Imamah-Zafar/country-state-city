@@ -2,16 +2,31 @@
    {
       "name": "Al Azraq ash Shamālī",
       "countryCode": "JO",
-      "stateCode": "AZ"
+      "stateCode": "AZ",
+      "locales": [
+         {
+            "AR": "الأزرق الشمالي"
+         }
+      ]
    },
    {
       "name": "Russeifa",
       "countryCode": "JO",
-      "stateCode": "AZ"
+      "stateCode": "AZ",
+      "locales": [
+         {
+            "AR": "الرصيفة"
+         }
+      ]
    },
    {
       "name": "Zarqa",
       "countryCode": "JO",
-      "stateCode": "AZ"
+      "stateCode": "AZ",
+      "locales": [
+         {
+            "AR": "الزرقاء"
+         }
+      ]
    }
 ]

@@ -2,31 +2,61 @@
    {
       "name": "Hanoi",
       "countryCode": "VN",
-      "stateCode": "HN"
+      "stateCode": "HN",
+      "locales": [
+         {
+            "AR": "هانوي"
+         }
+      ]
    },
    {
       "name": "Huyện Quốc Oai",
       "countryCode": "VN",
-      "stateCode": "HN"
+      "stateCode": "HN",
+      "locales": [
+         {
+            "AR": "هوين كويك أوي"
+         }
+      ]
    },
    {
       "name": "Hà Đông",
       "countryCode": "VN",
-      "stateCode": "HN"
+      "stateCode": "HN",
+      "locales": [
+         {
+            "AR": "ها دونغ"
+         }
+      ]
    },
    {
       "name": "Quận Ba Đình",
       "countryCode": "VN",
-      "stateCode": "HN"
+      "stateCode": "HN",
+      "locales": [
+         {
+            "AR": "كوين با أونه"
+         }
+      ]
    },
    {
       "name": "Quận Hà Đông",
       "countryCode": "VN",
-      "stateCode": "HN"
+      "stateCode": "HN",
+      "locales": [
+         {
+            "AR": "كوين ها دونج"
+         }
+      ]
    },
    {
       "name": "Sơn Tây",
       "countryCode": "VN",
-      "stateCode": "HN"
+      "stateCode": "HN",
+      "locales": [
+         {
+            "AR": "سان تاي"
+         }
+      ]
    }
 ]

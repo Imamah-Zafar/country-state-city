@@ -2,41 +2,81 @@
    {
       "name": "Daegu",
       "countryCode": "KR",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "دايجو"
+         }
+      ]
    },
    {
       "name": "Dalseo-gu",
       "countryCode": "KR",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "دالسيو غو"
+         }
+      ]
    },
    {
       "name": "Dalseong-gun",
       "countryCode": "KR",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "دالسونغ غون"
+         }
+      ]
    },
    {
       "name": "Dong-gu",
       "countryCode": "KR",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "دونغ غو"
+         }
+      ]
    },
    {
       "name": "Hwawŏn",
       "countryCode": "KR",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "هواون"
+         }
+      ]
    },
    {
       "name": "Jung-gu",
       "countryCode": "KR",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "جونغ غو"
+         }
+      ]
    },
    {
       "name": "Seo-gu",
       "countryCode": "KR",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "سيو غو"
+         }
+      ]
    },
    {
       "name": "Suseong-gu",
       "countryCode": "KR",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "سوسونغ غو"
+         }
+      ]
    }
 ]

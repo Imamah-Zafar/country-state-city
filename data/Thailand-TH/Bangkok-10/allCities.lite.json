@@ -2,256 +2,511 @@
    {
       "name": "Bang Bon",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "بانج بون"
+         }
+      ]
    },
    {
       "name": "Bang Kapi",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "بانج كابي"
+         }
+      ]
    },
    {
       "name": "Bang Khae",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "بانج خاي"
+         }
+      ]
    },
    {
       "name": "Bang Khen",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "بانج خين"
+         }
+      ]
    },
    {
       "name": "Bang Kho laen",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "بانج خو لين"
+         }
+      ]
    },
    {
       "name": "Bang Khun thain",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "بانج خون ثين"
+         }
+      ]
    },
    {
       "name": "Bang Na",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "بانج نا"
+         }
+      ]
    },
    {
       "name": "Bang Phlat",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "بانج فلات"
+         }
+      ]
    },
    {
       "name": "Bang Rak",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "بانج راك"
+         }
+      ]
    },
    {
       "name": "Bang Sue",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "بانج سو"
+         }
+      ]
    },
    {
       "name": "Bangkok",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "بانكوك"
+         }
+      ]
    },
    {
       "name": "Bangkok Noi",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "بانكوك نوي"
+         }
+      ]
    },
    {
       "name": "Bangkok Yai",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "بانكوك ياي"
+         }
+      ]
    },
    {
       "name": "Bueng Kum",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "بوينج كوم"
+         }
+      ]
    },
    {
       "name": "Chatu Chak",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "تشاتو تشاك"
+         }
+      ]
    },
    {
       "name": "Chom Thong",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "تشوم ثونغ"
+         }
+      ]
    },
    {
       "name": "Din Daeng",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "دين داينج"
+         }
+      ]
    },
    {
       "name": "Don Mueang",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "دون موينج"
+         }
+      ]
    },
    {
       "name": "Dusit",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "دوسيت"
+         }
+      ]
    },
    {
       "name": "Huai Khwang",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "هواي خوانج"
+         }
+      ]
    },
    {
       "name": "Khan Na Yao",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "خان نا ياو"
+         }
+      ]
    },
    {
       "name": "Khlong Sam Wa",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "خلونج سام وا"
+         }
+      ]
    },
    {
       "name": "Khlong San",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "خلونج سان"
+         }
+      ]
    },
    {
       "name": "Khlong Toei",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "خلونج توي"
+         }
+      ]
    },
    {
       "name": "Lak Si",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "لاك سي"
+         }
+      ]
    },
    {
       "name": "Lat Krabang",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "لات كرابانج"
+         }
+      ]
    },
    {
       "name": "Lat Phrao",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "لات فراو"
+         }
+      ]
    },
    {
       "name": "Min Buri",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "مين بوري"
+         }
+      ]
    },
    {
       "name": "Nong Chok",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "نونج تشوك"
+         }
+      ]
    },
    {
       "name": "Nong Khaem",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "نونج كايم"
+         }
+      ]
    },
    {
       "name": "Parthum Wan",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "بارثوم وان"
+         }
+      ]
    },
    {
       "name": "Phasi Charoen",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "فاسي تشارون"
+         }
+      ]
    },
    {
       "name": "Phaya Thai",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "فايا تاي"
+         }
+      ]
    },
    {
       "name": "Phra Khanong",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "فرا خانونج"
+         }
+      ]
    },
    {
       "name": "Phra Nakhon",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "فرا ناخون"
+         }
+      ]
    },
    {
       "name": "Pom Prap Sattru Phai",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "بوم براب ساترو فاي"
+         }
+      ]
    },
    {
       "name": "Pra Wet",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "برا ويت"
+         }
+      ]
    },
    {
       "name": "Rat Burana",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "فأر بورانا"
+         }
+      ]
    },
    {
       "name": "Ratchathewi",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "راتشاثيوي"
+         }
+      ]
    },
    {
       "name": "Sai Mai",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "ساي ماي"
+         }
+      ]
    },
    {
       "name": "Samphanthawong",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "سامفانثاونج"
+         }
+      ]
    },
    {
       "name": "Saphan Sung",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "سافان سونغ"
+         }
+      ]
    },
    {
       "name": "Sathon",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "ساتون"
+         }
+      ]
    },
    {
       "name": "Suanluang",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "سوانلوانغ"
+         }
+      ]
    },
    {
       "name": "Taling Chan",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "تالينج تشان"
+         }
+      ]
    },
    {
       "name": "Thawi Watthana",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "ثاوي واتانا"
+         }
+      ]
    },
    {
       "name": "Thon buri",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "ثون بوري"
+         }
+      ]
    },
    {
       "name": "Thung khru",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "ثونغ خرو"
+         }
+      ]
    },
    {
       "name": "Vadhana",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "فادانا"
+         }
+      ]
    },
    {
       "name": "Wang Thong Lang",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "وانغ ثونغ لانغ"
+         }
+      ]
    },
    {
       "name": "Yan na wa",
       "countryCode": "TH",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "يان نا وا"
+         }
+      ]
    }
 ]

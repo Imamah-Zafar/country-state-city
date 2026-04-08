@@ -4,55 +4,95 @@
       "countryCode": "EE",
       "stateCode": "86",
       "latitude": "57.82556000",
-      "longitude": "26.54056000"
+      "longitude": "26.54056000",
+      "locales": [
+         {
+            "AR": "انسلا"
+         }
+      ]
    },
    {
       "name": "Antsla vald",
       "countryCode": "EE",
       "stateCode": "86",
       "latitude": "57.77738000",
-      "longitude": "26.59520000"
+      "longitude": "26.59520000",
+      "locales": [
+         {
+            "AR": "أنسلا فالد"
+         }
+      ]
    },
    {
       "name": "Rõuge",
       "countryCode": "EE",
       "stateCode": "86",
       "latitude": "57.72778000",
-      "longitude": "26.90972000"
+      "longitude": "26.90972000",
+      "locales": [
+         {
+            "AR": "أحمر"
+         }
+      ]
    },
    {
       "name": "Rõuge vald",
       "countryCode": "EE",
       "stateCode": "86",
       "latitude": "57.72780000",
-      "longitude": "26.88033000"
+      "longitude": "26.88033000",
+      "locales": [
+         {
+            "AR": "روج فالد"
+         }
+      ]
    },
    {
       "name": "Vana-Antsla",
       "countryCode": "EE",
       "stateCode": "86",
       "latitude": "57.86611000",
-      "longitude": "26.53222000"
+      "longitude": "26.53222000",
+      "locales": [
+         {
+            "AR": "فانا أنتسلا"
+         }
+      ]
    },
    {
       "name": "Värska",
       "countryCode": "EE",
       "stateCode": "86",
       "latitude": "57.95806000",
-      "longitude": "27.63806000"
+      "longitude": "27.63806000",
+      "locales": [
+         {
+            "AR": "فارسكا"
+         }
+      ]
    },
    {
       "name": "Võru",
       "countryCode": "EE",
       "stateCode": "86",
       "latitude": "57.83389000",
-      "longitude": "27.01944000"
+      "longitude": "27.01944000",
+      "locales": [
+         {
+            "AR": "جديد"
+         }
+      ]
    },
    {
       "name": "Võru vald",
       "countryCode": "EE",
       "stateCode": "86",
       "latitude": "57.86618000",
-      "longitude": "26.97418000"
+      "longitude": "26.97418000",
+      "locales": [
+         {
+            "AR": "فيرو فالد"
+         }
+      ]
    }
 ]

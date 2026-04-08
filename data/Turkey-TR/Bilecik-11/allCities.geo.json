@@ -4,76 +4,131 @@
       "countryCode": "TR",
       "stateCode": "11",
       "latitude": "40.14192000",
-      "longitude": "29.97932000"
+      "longitude": "29.97932000",
+      "locales": [
+         {
+            "AR": "بيلجيك"
+         }
+      ]
    },
    {
       "name": "Bozüyük",
       "countryCode": "TR",
       "stateCode": "11",
       "latitude": "39.90778000",
-      "longitude": "30.03667000"
+      "longitude": "30.03667000",
+      "locales": [
+         {
+            "AR": "بوزويوك"
+         }
+      ]
    },
    {
       "name": "Dodurga",
       "countryCode": "TR",
       "stateCode": "11",
       "latitude": "39.79972000",
-      "longitude": "29.91722000"
+      "longitude": "29.91722000",
+      "locales": [
+         {
+            "AR": "دودورجا"
+         }
+      ]
    },
    {
       "name": "Gölpazarı",
       "countryCode": "TR",
       "stateCode": "11",
       "latitude": "40.28472000",
-      "longitude": "30.31722000"
+      "longitude": "30.31722000",
+      "locales": [
+         {
+            "AR": "جولبازاري"
+         }
+      ]
    },
    {
       "name": "Küplü",
       "countryCode": "TR",
       "stateCode": "11",
       "latitude": "40.09837000",
-      "longitude": "30.00010000"
+      "longitude": "30.00010000",
+      "locales": [
+         {
+            "AR": "كوبلو"
+         }
+      ]
    },
    {
       "name": "Osmaneli",
       "countryCode": "TR",
       "stateCode": "11",
       "latitude": "40.35722000",
-      "longitude": "30.01417000"
+      "longitude": "30.01417000",
+      "locales": [
+         {
+            "AR": "عثمانيلي"
+         }
+      ]
    },
    {
       "name": "Pazaryeri",
       "countryCode": "TR",
       "stateCode": "11",
       "latitude": "39.99395000",
-      "longitude": "29.90424000"
+      "longitude": "29.90424000",
+      "locales": [
+         {
+            "AR": "بازاريري"
+         }
+      ]
    },
    {
       "name": "Söğüt İlçesi",
       "countryCode": "TR",
       "stateCode": "11",
       "latitude": "40.02479000",
-      "longitude": "30.17300000"
+      "longitude": "30.17300000",
+      "locales": [
+         {
+            "AR": "سوغوت إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Vezirhan",
       "countryCode": "TR",
       "stateCode": "11",
       "latitude": "40.24472000",
-      "longitude": "30.02000000"
+      "longitude": "30.02000000",
+      "locales": [
+         {
+            "AR": "فيزرهان"
+         }
+      ]
    },
    {
       "name": "Yenipazar",
       "countryCode": "TR",
       "stateCode": "11",
       "latitude": "40.17833000",
-      "longitude": "30.52000000"
+      "longitude": "30.52000000",
+      "locales": [
+         {
+            "AR": "ينيبازار"
+         }
+      ]
    },
    {
       "name": "İnhisar",
       "countryCode": "TR",
       "stateCode": "11",
       "latitude": "40.04932000",
-      "longitude": "30.38521000"
+      "longitude": "30.38521000",
+      "locales": [
+         {
+            "AR": "انهيسار"
+         }
+      ]
    }
 ]

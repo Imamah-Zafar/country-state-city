@@ -2,46 +2,91 @@
    {
       "name": "Babaeski",
       "countryCode": "TR",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "بابايسكي"
+         }
+      ]
    },
    {
       "name": "Demirköy İlçesi",
       "countryCode": "TR",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "ديميركوي إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Kofçaz",
       "countryCode": "TR",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "كوفكاز"
+         }
+      ]
    },
    {
       "name": "Kırklareli",
       "countryCode": "TR",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "كيركلاريلي"
+         }
+      ]
    },
    {
       "name": "Lüleburgaz İlçesi",
       "countryCode": "TR",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "لوليبورجاز إلسيسي"
+         }
+      ]
    },
    {
       "name": "Pehlivanköy",
       "countryCode": "TR",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "بهليفانكوي"
+         }
+      ]
    },
    {
       "name": "Pınarhisar",
       "countryCode": "TR",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "بينارهيسار"
+         }
+      ]
    },
    {
       "name": "Vize",
       "countryCode": "TR",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "فيزي"
+         }
+      ]
    },
    {
       "name": "Üsküp",
       "countryCode": "TR",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "Üskup"
+         }
+      ]
    }
 ]

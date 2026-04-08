@@ -2,21 +2,41 @@
    {
       "name": "Kuklis",
       "countryCode": "MK",
-      "stateCode": "73"
+      "stateCode": "73",
+      "locales": [
+         {
+            "AR": "كوكليس"
+         }
+      ]
    },
    {
       "name": "Murtino",
       "countryCode": "MK",
-      "stateCode": "73"
+      "stateCode": "73",
+      "locales": [
+         {
+            "AR": "مورتينو"
+         }
+      ]
    },
    {
       "name": "Strumica",
       "countryCode": "MK",
-      "stateCode": "73"
+      "stateCode": "73",
+      "locales": [
+         {
+            "AR": "ستروميكا"
+         }
+      ]
    },
    {
       "name": "Veljusa",
       "countryCode": "MK",
-      "stateCode": "73"
+      "stateCode": "73",
+      "locales": [
+         {
+            "AR": "فيلجوسا"
+         }
+      ]
    }
 ]

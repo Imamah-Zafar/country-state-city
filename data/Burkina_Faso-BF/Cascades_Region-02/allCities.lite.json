@@ -2,21 +2,41 @@
    {
       "name": "Banfora",
       "countryCode": "BF",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "بانفورا"
+         }
+      ]
    },
    {
       "name": "Province de la Comoé",
       "countryCode": "BF",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "مقاطعة دي لا كوموي"
+         }
+      ]
    },
    {
       "name": "Province de la Léraba",
       "countryCode": "BF",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "مقاطعة دي لا ليرابا"
+         }
+      ]
    },
    {
       "name": "Sindou",
       "countryCode": "BF",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "سيندو"
+         }
+      ]
    }
 ]

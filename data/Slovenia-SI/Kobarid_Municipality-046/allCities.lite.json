@@ -2,6 +2,11 @@
    {
       "name": "Kobarid",
       "countryCode": "SI",
-      "stateCode": "046"
+      "stateCode": "046",
+      "locales": [
+         {
+            "AR": "كوباريد"
+         }
+      ]
    }
 ]

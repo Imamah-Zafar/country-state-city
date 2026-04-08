@@ -4,34 +4,59 @@
       "countryCode": "KP",
       "stateCode": "01",
       "latitude": "38.86389000",
-      "longitude": "125.80000000"
+      "longitude": "125.80000000",
+      "locales": [
+         {
+            "AR": "تشونغهوا"
+         }
+      ]
    },
    {
       "name": "Kangdong-ŭp",
       "countryCode": "KP",
       "stateCode": "01",
       "latitude": "39.14250000",
-      "longitude": "126.09611000"
+      "longitude": "126.09611000",
+      "locales": [
+         {
+            "AR": "كانغدونغ-ŭp"
+         }
+      ]
    },
    {
       "name": "Pyongyang",
       "countryCode": "KP",
       "stateCode": "01",
       "latitude": "39.03385000",
-      "longitude": "125.75432000"
+      "longitude": "125.75432000",
+      "locales": [
+         {
+            "AR": "بيونغ يانغ"
+         }
+      ]
    },
    {
       "name": "Sunan",
       "countryCode": "KP",
       "stateCode": "01",
       "latitude": "39.19833000",
-      "longitude": "125.69000000"
+      "longitude": "125.69000000",
+      "locales": [
+         {
+            "AR": "سنن"
+         }
+      ]
    },
    {
       "name": "Sŭngho 1-tong",
       "countryCode": "KP",
       "stateCode": "01",
       "latitude": "38.99139000",
-      "longitude": "125.97778000"
+      "longitude": "125.97778000",
+      "locales": [
+         {
+            "AR": "سنغو 1-تونغ"
+         }
+      ]
    }
 ]

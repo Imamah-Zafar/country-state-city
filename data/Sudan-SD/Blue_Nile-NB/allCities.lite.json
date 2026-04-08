@@ -2,16 +2,31 @@
    {
       "name": "Ad-Damazin",
       "countryCode": "SD",
-      "stateCode": "NB"
+      "stateCode": "NB",
+      "locales": [
+         {
+            "AR": "الدمازين"
+         }
+      ]
    },
    {
       "name": "Ar Ruseris",
       "countryCode": "SD",
-      "stateCode": "NB"
+      "stateCode": "NB",
+      "locales": [
+         {
+            "AR": "الرصيرص"
+         }
+      ]
    },
    {
       "name": "Kurmuk",
       "countryCode": "SD",
-      "stateCode": "NB"
+      "stateCode": "NB",
+      "locales": [
+         {
+            "AR": "الكرمك"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Matthew Town",
       "countryCode": "BS",
-      "stateCode": "IN"
+      "stateCode": "IN",
+      "locales": [
+         {
+            "AR": "ماثيو تاون"
+         }
+      ]
    }
 ]

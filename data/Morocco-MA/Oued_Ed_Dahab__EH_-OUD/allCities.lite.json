@@ -2,16 +2,31 @@
    {
       "name": "Aousserd",
       "countryCode": "MA",
-      "stateCode": "OUD"
+      "stateCode": "OUD",
+      "locales": [
+         {
+            "AR": "أوسرد"
+         }
+      ]
    },
    {
       "name": "Imlili",
       "countryCode": "MA",
-      "stateCode": "OUD"
+      "stateCode": "OUD",
+      "locales": [
+         {
+            "AR": "إمليلي"
+         }
+      ]
    },
    {
       "name": "Oued-Ed-Dahab",
       "countryCode": "MA",
-      "stateCode": "OUD"
+      "stateCode": "OUD",
+      "locales": [
+         {
+            "AR": "وادي الذهب"
+         }
+      ]
    }
 ]

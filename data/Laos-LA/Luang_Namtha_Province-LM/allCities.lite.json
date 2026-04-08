@@ -2,11 +2,21 @@
    {
       "name": "Luang Namtha",
       "countryCode": "LA",
-      "stateCode": "LM"
+      "stateCode": "LM",
+      "locales": [
+         {
+            "AR": "لوانغ نامثا"
+         }
+      ]
    },
    {
       "name": "Muang Louang Namtha",
       "countryCode": "LA",
-      "stateCode": "LM"
+      "stateCode": "LM",
+      "locales": [
+         {
+            "AR": "موانج لوانج نامثا"
+         }
+      ]
    }
 ]

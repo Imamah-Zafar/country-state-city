@@ -2,6 +2,11 @@
    {
       "name": "Vaiņode",
       "countryCode": "LV",
-      "stateCode": "100"
+      "stateCode": "100",
+      "locales": [
+         {
+            "AR": "فانود"
+         }
+      ]
    }
 ]

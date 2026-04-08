@@ -2,6 +2,11 @@
    {
       "name": "Mūrmuiža",
       "countryCode": "LV",
-      "stateCode": "017"
+      "stateCode": "017",
+      "locales": [
+         {
+            "AR": "مورمويزا"
+         }
+      ]
    }
 ]

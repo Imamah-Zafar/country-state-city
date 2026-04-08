@@ -2,56 +2,111 @@
    {
       "name": "Atebubu-Amantin",
       "countryCode": "GH",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "أتيبوبو أمانتين"
+         }
+      ]
    },
    {
       "name": "Kintampo North",
       "countryCode": "GH",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "كينتامبو نورث"
+         }
+      ]
    },
    {
       "name": "Kintampo South",
       "countryCode": "GH",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "جنوب كينتامبو"
+         }
+      ]
    },
    {
       "name": "Nkoranza North",
       "countryCode": "GH",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "نكورانزا الشمالية"
+         }
+      ]
    },
    {
       "name": "Nkoranza South",
       "countryCode": "GH",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "نكورانزا الجنوب"
+         }
+      ]
    },
    {
       "name": "Pru East",
       "countryCode": "GH",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "برو الشرق"
+         }
+      ]
    },
    {
       "name": "Pru West",
       "countryCode": "GH",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "برو ويست"
+         }
+      ]
    },
    {
       "name": "Sene East",
       "countryCode": "GH",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "سيني الشرق"
+         }
+      ]
    },
    {
       "name": "Sene West",
       "countryCode": "GH",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "سيني ويست"
+         }
+      ]
    },
    {
       "name": "Techiman",
       "countryCode": "GH",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "تيتشيمان"
+         }
+      ]
    },
    {
       "name": "Techiman North",
       "countryCode": "GH",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "تيتشمان نورث"
+         }
+      ]
    }
 ]

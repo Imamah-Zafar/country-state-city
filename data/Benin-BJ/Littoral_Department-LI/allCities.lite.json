@@ -2,6 +2,11 @@
    {
       "name": "Cotonou",
       "countryCode": "BJ",
-      "stateCode": "LI"
+      "stateCode": "LI",
+      "locales": [
+         {
+            "AR": "كوتونو"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Qacha’s Nek",
       "countryCode": "LS",
-      "stateCode": "H"
+      "stateCode": "H",
+      "locales": [
+         {
+            "AR": "قاشا نيك"
+         }
+      ]
    }
 ]

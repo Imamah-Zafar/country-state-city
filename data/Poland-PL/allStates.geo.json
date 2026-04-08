@@ -4,111 +4,191 @@
       "isoCode": "DS",
       "countryCode": "PL",
       "latitude": "51.13398610",
-      "longitude": "16.88419610"
+      "longitude": "16.88419610",
+      "locales": [
+         {
+            "AR": "محافظة سيليزيا السفلى"
+         }
+      ]
    },
    {
       "name": "Kuyavian-Pomeranian Voivodeship",
       "isoCode": "KP",
       "countryCode": "PL",
       "latitude": "53.16483630",
-      "longitude": "18.48342240"
+      "longitude": "18.48342240",
+      "locales": [
+         {
+            "AR": "محافظة كويافيان-بوميرانيا"
+         }
+      ]
    },
    {
       "name": "Lubusz Voivodeship",
       "isoCode": "LB",
       "countryCode": "PL",
       "latitude": "52.22746120",
-      "longitude": "15.25591030"
+      "longitude": "15.25591030",
+      "locales": [
+         {
+            "AR": "محافظة لوبوش"
+         }
+      ]
    },
    {
       "name": "Łódź Voivodeship",
       "isoCode": "LD",
       "countryCode": "PL",
       "latitude": "51.46347710",
-      "longitude": "19.17269740"
+      "longitude": "19.17269740",
+      "locales": [
+         {
+            "AR": "محافظة لودز"
+         }
+      ]
    },
    {
       "name": "Lublin Voivodeship",
       "isoCode": "LU",
       "countryCode": "PL",
       "latitude": "51.24935190",
-      "longitude": "23.10113920"
+      "longitude": "23.10113920",
+      "locales": [
+         {
+            "AR": "محافظة لوبلين"
+         }
+      ]
    },
    {
       "name": "Lesser Poland Voivodeship",
       "isoCode": "MA",
       "countryCode": "PL",
       "latitude": "49.72253060",
-      "longitude": "20.25033580"
+      "longitude": "20.25033580",
+      "locales": [
+         {
+            "AR": "محافظة بولندا الصغرى"
+         }
+      ]
    },
    {
       "name": "Masovian Voivodeship",
       "isoCode": "MZ",
       "countryCode": "PL",
       "latitude": "51.89271820",
-      "longitude": "21.00216790"
+      "longitude": "21.00216790",
+      "locales": [
+         {
+            "AR": "محافظة مازوفيا"
+         }
+      ]
    },
    {
       "name": "Opole Voivodeship",
       "isoCode": "OP",
       "countryCode": "PL",
       "latitude": "50.80037610",
-      "longitude": "17.93798900"
+      "longitude": "17.93798900",
+      "locales": [
+         {
+            "AR": "محافظة أوبولي"
+         }
+      ]
    },
    {
       "name": "Podlaskie Voivodeship",
       "isoCode": "PD",
       "countryCode": "PL",
       "latitude": "53.06971590",
-      "longitude": "22.96746390"
+      "longitude": "22.96746390",
+      "locales": [
+         {
+            "AR": "محافظة بودلاسكي"
+         }
+      ]
    },
    {
       "name": "Podkarpackie Voivodeship",
       "isoCode": "PK",
       "countryCode": "PL",
       "latitude": "50.05747490",
-      "longitude": "22.08956910"
+      "longitude": "22.08956910",
+      "locales": [
+         {
+            "AR": "محافظة بودكارباتسكي"
+         }
+      ]
    },
    {
       "name": "Pomeranian Voivodeship",
       "isoCode": "PM",
       "countryCode": "PL",
       "latitude": "54.29442520",
-      "longitude": "18.15311640"
+      "longitude": "18.15311640",
+      "locales": [
+         {
+            "AR": "محافظة كلب صغير طويل الشعر"
+         }
+      ]
    },
    {
       "name": "Świętokrzyskie Voivodeship",
       "isoCode": "SK",
       "countryCode": "PL",
       "latitude": "50.62610410",
-      "longitude": "20.94062790"
+      "longitude": "20.94062790",
+      "locales": [
+         {
+            "AR": "محافظة سفيتوكشيسكي"
+         }
+      ]
    },
    {
       "name": "Silesian Voivodeship",
       "isoCode": "SL",
       "countryCode": "PL",
       "latitude": "50.57165950",
-      "longitude": "19.32197680"
+      "longitude": "19.32197680",
+      "locales": [
+         {
+            "AR": "محافظة سيليزيا"
+         }
+      ]
    },
    {
       "name": "Warmian-Masurian Voivodeship",
       "isoCode": "WN",
       "countryCode": "PL",
       "latitude": "53.86711170",
-      "longitude": "20.70278610"
+      "longitude": "20.70278610",
+      "locales": [
+         {
+            "AR": "محافظة فارميان-ماسوريا"
+         }
+      ]
    },
    {
       "name": "Greater Poland Voivodeship",
       "isoCode": "WP",
       "countryCode": "PL",
       "latitude": "52.27998600",
-      "longitude": "17.35229390"
+      "longitude": "17.35229390",
+      "locales": [
+         {
+            "AR": "محافظة بولندا الكبرى"
+         }
+      ]
    },
    {
       "name": "West Pomeranian Voivodeship",
       "isoCode": "ZP",
       "countryCode": "PL",
       "latitude": "53.46578910",
-      "longitude": "15.18225810"
+      "longitude": "15.18225810",
+      "locales": [
+         {
+            "AR": "محافظة غرب كلب صغير طويل الشعر"
+         }
+      ]
    }
 ]

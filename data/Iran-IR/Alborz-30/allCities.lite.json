@@ -2,36 +2,71 @@
    {
       "name": "Fardis",
       "countryCode": "IR",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "فارديس"
+         }
+      ]
    },
    {
       "name": "Karaj",
       "countryCode": "IR",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "كرج"
+         }
+      ]
    },
    {
       "name": "Naz̧arābād",
       "countryCode": "IR",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "نزار أباد"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Eshtehārd",
       "countryCode": "IR",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "شهرستان اشتهار"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Naz̧arābād",
       "countryCode": "IR",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "شهرستان نزارآباد"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Sāvojbolāgh",
       "countryCode": "IR",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "شهرستان سافوجبولاغ"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Ţāleqān",
       "countryCode": "IR",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "شهرستان طالقان"
+         }
+      ]
    }
 ]

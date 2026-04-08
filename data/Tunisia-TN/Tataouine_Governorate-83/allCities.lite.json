@@ -2,11 +2,21 @@
    {
       "name": "Remada",
       "countryCode": "TN",
-      "stateCode": "83"
+      "stateCode": "83",
+      "locales": [
+         {
+            "AR": "رمادا"
+         }
+      ]
    },
    {
       "name": "Tataouine",
       "countryCode": "TN",
-      "stateCode": "83"
+      "stateCode": "83",
+      "locales": [
+         {
+            "AR": "تطاوين"
+         }
+      ]
    }
 ]

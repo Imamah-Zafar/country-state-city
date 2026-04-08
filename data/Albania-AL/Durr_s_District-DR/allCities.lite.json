@@ -2,51 +2,101 @@
    {
       "name": "Bashkia Durrës",
       "countryCode": "AL",
-      "stateCode": "DR"
+      "stateCode": "DR",
+      "locales": [
+         {
+            "AR": "باشكيا دوريس"
+         }
+      ]
    },
    {
       "name": "Bashkia Krujë",
       "countryCode": "AL",
-      "stateCode": "DR"
+      "stateCode": "DR",
+      "locales": [
+         {
+            "AR": "باشكيا كروجي"
+         }
+      ]
    },
    {
       "name": "Bashkia Shijak",
       "countryCode": "AL",
-      "stateCode": "DR"
+      "stateCode": "DR",
+      "locales": [
+         {
+            "AR": "باشكيا شيجاك"
+         }
+      ]
    },
    {
       "name": "Durrës",
       "countryCode": "AL",
-      "stateCode": "DR"
+      "stateCode": "DR",
+      "locales": [
+         {
+            "AR": "دوريس"
+         }
+      ]
    },
    {
       "name": "Durrës District",
       "countryCode": "AL",
-      "stateCode": "DR"
+      "stateCode": "DR",
+      "locales": [
+         {
+            "AR": "منطقة دوريس"
+         }
+      ]
    },
    {
       "name": "Fushë-Krujë",
       "countryCode": "AL",
-      "stateCode": "DR"
+      "stateCode": "DR",
+      "locales": [
+         {
+            "AR": "فوشي كروجي"
+         }
+      ]
    },
    {
       "name": "Krujë",
       "countryCode": "AL",
-      "stateCode": "DR"
+      "stateCode": "DR",
+      "locales": [
+         {
+            "AR": "كروجي"
+         }
+      ]
    },
    {
       "name": "Rrethi i Krujës",
       "countryCode": "AL",
-      "stateCode": "DR"
+      "stateCode": "DR",
+      "locales": [
+         {
+            "AR": "ريثي وكروجيس"
+         }
+      ]
    },
    {
       "name": "Shijak",
       "countryCode": "AL",
-      "stateCode": "DR"
+      "stateCode": "DR",
+      "locales": [
+         {
+            "AR": "شيجاك"
+         }
+      ]
    },
    {
       "name": "Sukth",
       "countryCode": "AL",
-      "stateCode": "DR"
+      "stateCode": "DR",
+      "locales": [
+         {
+            "AR": "سوكث"
+         }
+      ]
    }
 ]

@@ -2,36 +2,71 @@
    {
       "name": "Chibombo",
       "countryCode": "ZM",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "تشيبومبو"
+         }
+      ]
    },
    {
       "name": "Chibombo District",
       "countryCode": "ZM",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "منطقة تشيبومبو"
+         }
+      ]
    },
    {
       "name": "Kabwe",
       "countryCode": "ZM",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "كابوي"
+         }
+      ]
    },
    {
       "name": "Kapiri Mposhi",
       "countryCode": "ZM",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "كابيري مبوشي"
+         }
+      ]
    },
    {
       "name": "Mkushi",
       "countryCode": "ZM",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "مكوشي"
+         }
+      ]
    },
    {
       "name": "Mumbwa",
       "countryCode": "ZM",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "مومبوا"
+         }
+      ]
    },
    {
       "name": "Serenje",
       "countryCode": "ZM",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "سيرينجي"
+         }
+      ]
    }
 ]

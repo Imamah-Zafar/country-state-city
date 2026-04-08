@@ -2,6 +2,11 @@
    {
       "name": "Darhan",
       "countryCode": "MN",
-      "stateCode": "037"
+      "stateCode": "037",
+      "locales": [
+         {
+            "AR": "دارهان"
+         }
+      ]
    }
 ]

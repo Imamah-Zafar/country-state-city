@@ -4,27 +4,47 @@
       "countryCode": "BW",
       "stateCode": "SO",
       "latitude": "-24.96675000",
-      "longitude": "25.33273000"
+      "longitude": "25.33273000",
+      "locales": [
+         {
+            "AR": "كاني"
+         }
+      ]
    },
    {
       "name": "Khakhea",
       "countryCode": "BW",
       "stateCode": "SO",
       "latitude": "-24.68954000",
-      "longitude": "23.49403000"
+      "longitude": "23.49403000",
+      "locales": [
+         {
+            "AR": "خاخيا"
+         }
+      ]
    },
    {
       "name": "Mosopa",
       "countryCode": "BW",
       "stateCode": "SO",
       "latitude": "-24.77180000",
-      "longitude": "25.42156000"
+      "longitude": "25.42156000",
+      "locales": [
+         {
+            "AR": "موسوبا"
+         }
+      ]
    },
    {
       "name": "Sekoma",
       "countryCode": "BW",
       "stateCode": "SO",
       "latitude": "-24.40000000",
-      "longitude": "23.88333000"
+      "longitude": "23.88333000",
+      "locales": [
+         {
+            "AR": "سيكوما"
+         }
+      ]
    }
 ]

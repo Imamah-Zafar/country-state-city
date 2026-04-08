@@ -2,11 +2,21 @@
    {
       "name": "Lardjem",
       "countryCode": "DZ",
-      "stateCode": "38"
+      "stateCode": "38",
+      "locales": [
+         {
+            "AR": "لاردجيم"
+         }
+      ]
    },
    {
       "name": "Tissemsilt",
       "countryCode": "DZ",
-      "stateCode": "38"
+      "stateCode": "38",
+      "locales": [
+         {
+            "AR": "تيسمسيلت"
+         }
+      ]
    }
 ]

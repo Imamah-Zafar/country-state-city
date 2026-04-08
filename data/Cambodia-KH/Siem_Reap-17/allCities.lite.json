@@ -2,26 +2,51 @@
    {
       "name": "Siem Reap",
       "countryCode": "KH",
-      "stateCode": "17"
+      "stateCode": "17",
+      "locales": [
+         {
+            "AR": "سييم ريب"
+         }
+      ]
    },
    {
       "name": "Srŏk Prasat Bakong",
       "countryCode": "KH",
-      "stateCode": "17"
+      "stateCode": "17",
+      "locales": [
+         {
+            "AR": "سروك براسات باكونج"
+         }
+      ]
    },
    {
       "name": "Srŏk Ângkôr Thum",
       "countryCode": "KH",
-      "stateCode": "17"
+      "stateCode": "17",
+      "locales": [
+         {
+            "AR": "سروك أنجكور ثوم"
+         }
+      ]
    },
    {
       "name": "Svay Leu",
       "countryCode": "KH",
-      "stateCode": "17"
+      "stateCode": "17",
+      "locales": [
+         {
+            "AR": "سفاي ليو"
+         }
+      ]
    },
    {
       "name": "Varin",
       "countryCode": "KH",
-      "stateCode": "17"
+      "stateCode": "17",
+      "locales": [
+         {
+            "AR": "فارين"
+         }
+      ]
    }
 ]

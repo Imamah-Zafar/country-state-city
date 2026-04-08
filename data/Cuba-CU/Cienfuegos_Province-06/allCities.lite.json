@@ -2,51 +2,101 @@
    {
       "name": "Abreus",
       "countryCode": "CU",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "ابريوس"
+         }
+      ]
    },
    {
       "name": "Aguada de Pasajeros",
       "countryCode": "CU",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "أغوادا دي باسايروس"
+         }
+      ]
    },
    {
       "name": "Cienfuegos",
       "countryCode": "CU",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "سينفويغوس"
+         }
+      ]
    },
    {
       "name": "Cruces",
       "countryCode": "CU",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "كروس"
+         }
+      ]
    },
    {
       "name": "Cumanayagua",
       "countryCode": "CU",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "كوماناياغوا"
+         }
+      ]
    },
    {
       "name": "Lajas",
       "countryCode": "CU",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "لاجاس"
+         }
+      ]
    },
    {
       "name": "Municipio de Abreus",
       "countryCode": "CU",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "بلدية أبريوس"
+         }
+      ]
    },
    {
       "name": "Municipio de Cienfuegos",
       "countryCode": "CU",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "بلدية سيينفويغوس"
+         }
+      ]
    },
    {
       "name": "Palmira",
       "countryCode": "CU",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "تدمر"
+         }
+      ]
    },
    {
       "name": "Rodas",
       "countryCode": "CU",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "روداس"
+         }
+      ]
    }
 ]

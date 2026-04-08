@@ -2,16 +2,31 @@
    {
       "name": "Huyện Mưòng Tè",
       "countryCode": "VN",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "هوين مونج تي"
+         }
+      ]
    },
    {
       "name": "Huyện Tam Đường",
       "countryCode": "VN",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "هوين تام دونغ"
+         }
+      ]
    },
    {
       "name": "Huyện Than Uyên",
       "countryCode": "VN",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "هوين ثان أوين"
+         }
+      ]
    }
 ]

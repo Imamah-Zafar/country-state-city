@@ -2,6 +2,11 @@
    {
       "name": "Market Shop",
       "countryCode": "KN",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "متجر السوق"
+         }
+      ]
    }
 ]

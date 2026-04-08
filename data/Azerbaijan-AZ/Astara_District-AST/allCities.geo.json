@@ -4,13 +4,23 @@
       "countryCode": "AZ",
       "stateCode": "AST",
       "latitude": "38.45598000",
-      "longitude": "48.87498000"
+      "longitude": "48.87498000",
+      "locales": [
+         {
+            "AR": "أستارا"
+         }
+      ]
    },
    {
       "name": "Kizhaba",
       "countryCode": "AZ",
       "stateCode": "AST",
       "latitude": "38.53461000",
-      "longitude": "48.80546000"
+      "longitude": "48.80546000",
+      "locales": [
+         {
+            "AR": "كيزابا"
+         }
+      ]
    }
 ]

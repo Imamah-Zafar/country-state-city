@@ -2,16 +2,31 @@
    {
       "name": "Miches",
       "countryCode": "DO",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "ميتشيز"
+         }
+      ]
    },
    {
       "name": "Pedro Sánchez",
       "countryCode": "DO",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "بيدرو سانشيز"
+         }
+      ]
    },
    {
       "name": "Santa Cruz de El Seibo",
       "countryCode": "DO",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "سانتا كروز دي السيبو"
+         }
+      ]
    }
 ]

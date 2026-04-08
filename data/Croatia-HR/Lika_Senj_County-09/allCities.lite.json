@@ -2,51 +2,101 @@
    {
       "name": "Brinje",
       "countryCode": "HR",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "برينجي"
+         }
+      ]
    },
    {
       "name": "Gospić",
       "countryCode": "HR",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "جوسبيتش"
+         }
+      ]
    },
    {
       "name": "Karlobag",
       "countryCode": "HR",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "كارلوباج"
+         }
+      ]
    },
    {
       "name": "Lički Osik",
       "countryCode": "HR",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "ليكي أوسيك"
+         }
+      ]
    },
    {
       "name": "Novalja",
       "countryCode": "HR",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "نوفاليا"
+         }
+      ]
    },
    {
       "name": "Otočac",
       "countryCode": "HR",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "أوتوتشاك"
+         }
+      ]
    },
    {
       "name": "Perušić",
       "countryCode": "HR",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "بيروشيتش"
+         }
+      ]
    },
    {
       "name": "Plitvička Jezera",
       "countryCode": "HR",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "بليتفيتسكا جزيرة"
+         }
+      ]
    },
    {
       "name": "Popovača",
       "countryCode": "HR",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "بوبوفاتشا"
+         }
+      ]
    },
    {
       "name": "Senj",
       "countryCode": "HR",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "سينج"
+         }
+      ]
    }
 ]

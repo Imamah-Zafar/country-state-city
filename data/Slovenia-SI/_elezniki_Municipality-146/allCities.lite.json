@@ -2,6 +2,11 @@
    {
       "name": "Železniki",
       "countryCode": "SI",
-      "stateCode": "146"
+      "stateCode": "146",
+      "locales": [
+         {
+            "AR": "زيليزنيكي"
+         }
+      ]
    }
 ]

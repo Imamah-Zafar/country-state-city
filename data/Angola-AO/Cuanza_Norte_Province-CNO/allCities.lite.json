@@ -2,11 +2,21 @@
    {
       "name": "Camabatela",
       "countryCode": "AO",
-      "stateCode": "CNO"
+      "stateCode": "CNO",
+      "locales": [
+         {
+            "AR": "كامباتيلا"
+         }
+      ]
    },
    {
       "name": "N’dalatando",
       "countryCode": "AO",
-      "stateCode": "CNO"
+      "stateCode": "CNO",
+      "locales": [
+         {
+            "AR": "ندالاتاندو"
+         }
+      ]
    }
 ]

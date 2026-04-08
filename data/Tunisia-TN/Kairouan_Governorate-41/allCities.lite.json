@@ -2,16 +2,31 @@
    {
       "name": "Haffouz",
       "countryCode": "TN",
-      "stateCode": "41"
+      "stateCode": "41",
+      "locales": [
+         {
+            "AR": "حفوز"
+         }
+      ]
    },
    {
       "name": "Kairouan",
       "countryCode": "TN",
-      "stateCode": "41"
+      "stateCode": "41",
+      "locales": [
+         {
+            "AR": "القيروان"
+         }
+      ]
    },
    {
       "name": "Sbikha",
       "countryCode": "TN",
-      "stateCode": "41"
+      "stateCode": "41",
+      "locales": [
+         {
+            "AR": "السبيخة"
+         }
+      ]
    }
 ]

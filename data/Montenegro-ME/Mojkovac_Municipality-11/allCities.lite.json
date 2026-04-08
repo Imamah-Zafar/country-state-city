@@ -2,6 +2,11 @@
    {
       "name": "Mojkovac",
       "countryCode": "ME",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "مويكوفاتش"
+         }
+      ]
    }
 ]

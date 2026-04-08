@@ -2,11 +2,21 @@
    {
       "name": "Ainaro",
       "countryCode": "TL",
-      "stateCode": "AN"
+      "stateCode": "AN",
+      "locales": [
+         {
+            "AR": "أينارو"
+         }
+      ]
    },
    {
       "name": "Hato-Udo",
       "countryCode": "TL",
-      "stateCode": "AN"
+      "stateCode": "AN",
+      "locales": [
+         {
+            "AR": "هاتو أودو"
+         }
+      ]
    }
 ]

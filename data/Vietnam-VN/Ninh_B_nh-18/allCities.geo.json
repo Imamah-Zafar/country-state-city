@@ -4,41 +4,71 @@
       "countryCode": "VN",
       "stateCode": "18",
       "latitude": "20.25391000",
-      "longitude": "105.90789000"
+      "longitude": "105.90789000",
+      "locales": [
+         {
+            "AR": "هوين هوا لو"
+         }
+      ]
    },
    {
       "name": "Huyện Kim Sơn",
       "countryCode": "VN",
       "stateCode": "18",
       "latitude": "20.06034000",
-      "longitude": "106.09863000"
+      "longitude": "106.09863000",
+      "locales": [
+         {
+            "AR": "هوين كيم سون"
+         }
+      ]
    },
    {
       "name": "Huyện Nho Quan",
       "countryCode": "VN",
       "stateCode": "18",
       "latitude": "20.27606000",
-      "longitude": "105.75442000"
+      "longitude": "105.75442000",
+      "locales": [
+         {
+            "AR": "هوين نهو تشيوان"
+         }
+      ]
    },
    {
       "name": "Huyện Yên Khánh",
       "countryCode": "VN",
       "stateCode": "18",
       "latitude": "20.19017000",
-      "longitude": "106.09605000"
+      "longitude": "106.09605000",
+      "locales": [
+         {
+            "AR": "هوين ين خانه"
+         }
+      ]
    },
    {
       "name": "Huyện Yên Mô",
       "countryCode": "VN",
       "stateCode": "18",
       "latitude": "20.12984000",
-      "longitude": "106.00199000"
+      "longitude": "106.00199000",
+      "locales": [
+         {
+            "AR": "هوين ين مو"
+         }
+      ]
    },
    {
       "name": "Ninh Bình",
       "countryCode": "VN",
       "stateCode": "18",
       "latitude": "20.25809000",
-      "longitude": "105.97965000"
+      "longitude": "105.97965000",
+      "locales": [
+         {
+            "AR": "نينه بينه"
+         }
+      ]
    }
 ]

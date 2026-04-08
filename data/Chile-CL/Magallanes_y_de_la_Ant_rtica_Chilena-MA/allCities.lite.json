@@ -2,56 +2,111 @@
    {
       "name": "Antártica",
       "countryCode": "CL",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "القارة القطبية الجنوبية"
+         }
+      ]
    },
    {
       "name": "Cabo de Hornos",
       "countryCode": "CL",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "كابو دي هورنوس"
+         }
+      ]
    },
    {
       "name": "Laguna Blanca",
       "countryCode": "CL",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "لاجونا بلانكا"
+         }
+      ]
    },
    {
       "name": "Natales",
       "countryCode": "CL",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "ناتاليس"
+         }
+      ]
    },
    {
       "name": "Porvenir",
       "countryCode": "CL",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "بورفينير"
+         }
+      ]
    },
    {
       "name": "Primavera",
       "countryCode": "CL",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "بريمافيرا"
+         }
+      ]
    },
    {
       "name": "Punta Arenas",
       "countryCode": "CL",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "بونتا اريناس"
+         }
+      ]
    },
    {
       "name": "Río Verde",
       "countryCode": "CL",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "ريو فيردي"
+         }
+      ]
    },
    {
       "name": "San Gregorio",
       "countryCode": "CL",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "سان جريجوريو"
+         }
+      ]
    },
    {
       "name": "Timaukel",
       "countryCode": "CL",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "تيماوكيل"
+         }
+      ]
    },
    {
       "name": "Torres del Paine",
       "countryCode": "CL",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "توريس ديل باين"
+         }
+      ]
    }
 ]

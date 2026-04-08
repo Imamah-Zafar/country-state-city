@@ -2,6 +2,11 @@
    {
       "name": "Vingt Cinq",
       "countryCode": "MU",
-      "stateCode": "AG"
+      "stateCode": "AG",
+      "locales": [
+         {
+            "AR": "فينجت سينك"
+         }
+      ]
    }
 ]

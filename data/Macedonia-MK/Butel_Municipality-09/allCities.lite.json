@@ -2,11 +2,21 @@
    {
       "name": "Butel",
       "countryCode": "MK",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "بوتيل"
+         }
+      ]
    },
    {
       "name": "Radishani",
       "countryCode": "MK",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "راديشاني"
+         }
+      ]
    }
 ]

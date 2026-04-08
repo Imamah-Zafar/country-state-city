@@ -4,69 +4,119 @@
       "countryCode": "TZ",
       "stateCode": "09",
       "latitude": "-4.50000000",
-      "longitude": "37.90000000"
+      "longitude": "37.90000000",
+      "locales": [
+         {
+            "AR": "هيدارو"
+         }
+      ]
    },
    {
       "name": "Kihurio",
       "countryCode": "TZ",
       "stateCode": "09",
       "latitude": "-4.46667000",
-      "longitude": "38.06667000"
+      "longitude": "38.06667000",
+      "locales": [
+         {
+            "AR": "كيهوريو"
+         }
+      ]
    },
    {
       "name": "Kisiwani",
       "countryCode": "TZ",
       "stateCode": "09",
       "latitude": "-4.13333000",
-      "longitude": "37.95000000"
+      "longitude": "37.95000000",
+      "locales": [
+         {
+            "AR": "كيسيواني"
+         }
+      ]
    },
    {
       "name": "Kwakoa",
       "countryCode": "TZ",
       "stateCode": "09",
       "latitude": "-3.76667000",
-      "longitude": "37.71667000"
+      "longitude": "37.71667000",
+      "locales": [
+         {
+            "AR": "كواكوا"
+         }
+      ]
    },
    {
       "name": "Lembeni",
       "countryCode": "TZ",
       "stateCode": "09",
       "latitude": "-3.78333000",
-      "longitude": "37.61667000"
+      "longitude": "37.61667000",
+      "locales": [
+         {
+            "AR": "ليمبيني"
+         }
+      ]
    },
    {
       "name": "Makanya",
       "countryCode": "TZ",
       "stateCode": "09",
       "latitude": "-4.36667000",
-      "longitude": "37.83333000"
+      "longitude": "37.83333000",
+      "locales": [
+         {
+            "AR": "مكانية"
+         }
+      ]
    },
    {
       "name": "Moshi",
       "countryCode": "TZ",
       "stateCode": "09",
       "latitude": "-3.35000000",
-      "longitude": "37.33333000"
+      "longitude": "37.33333000",
+      "locales": [
+         {
+            "AR": "موشي"
+         }
+      ]
    },
    {
       "name": "Mwembe",
       "countryCode": "TZ",
       "stateCode": "09",
       "latitude": "-4.15000000",
-      "longitude": "37.85000000"
+      "longitude": "37.85000000",
+      "locales": [
+         {
+            "AR": "مويمبي"
+         }
+      ]
    },
    {
       "name": "Ndungu",
       "countryCode": "TZ",
       "stateCode": "09",
       "latitude": "-4.36667000",
-      "longitude": "38.05000000"
+      "longitude": "38.05000000",
+      "locales": [
+         {
+            "AR": "ندونغو"
+         }
+      ]
    },
    {
       "name": "Same",
       "countryCode": "TZ",
       "stateCode": "09",
       "latitude": "-4.22199000",
-      "longitude": "37.88278000"
+      "longitude": "37.88278000",
+      "locales": [
+         {
+            "AR": "نفس"
+         }
+      ]
    }
 ]

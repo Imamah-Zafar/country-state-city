@@ -2,6 +2,11 @@
    {
       "name": "Andorra la Vella",
       "countryCode": "AD",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "أندورا لا فيلا"
+         }
+      ]
    }
 ]

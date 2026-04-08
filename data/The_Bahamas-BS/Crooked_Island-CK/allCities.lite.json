@@ -2,6 +2,11 @@
    {
       "name": "Colonel Hill",
       "countryCode": "BS",
-      "stateCode": "CK"
+      "stateCode": "CK",
+      "locales": [
+         {
+            "AR": "العقيد هيل"
+         }
+      ]
    }
 ]

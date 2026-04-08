@@ -2,6 +2,11 @@
    {
       "name": "Asau Village",
       "countryCode": "TV",
-      "stateCode": "VAI"
+      "stateCode": "VAI",
+      "locales": [
+         {
+            "AR": "قرية أساو"
+         }
+      ]
    }
 ]

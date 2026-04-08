@@ -2,6 +2,11 @@
    {
       "name": "Punta Gorda",
       "countryCode": "BZ",
-      "stateCode": "TOL"
+      "stateCode": "TOL",
+      "locales": [
+         {
+            "AR": "بونتا جوردا"
+         }
+      ]
    }
 ]

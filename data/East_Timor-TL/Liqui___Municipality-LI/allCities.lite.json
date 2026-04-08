@@ -2,16 +2,31 @@
    {
       "name": "Bazartete",
       "countryCode": "TL",
-      "stateCode": "LI"
+      "stateCode": "LI",
+      "locales": [
+         {
+            "AR": "بازارتيت"
+         }
+      ]
    },
    {
       "name": "Likisá",
       "countryCode": "TL",
-      "stateCode": "LI"
+      "stateCode": "LI",
+      "locales": [
+         {
+            "AR": "ليكيسا"
+         }
+      ]
    },
    {
       "name": "Maubara",
       "countryCode": "TL",
-      "stateCode": "LI"
+      "stateCode": "LI",
+      "locales": [
+         {
+            "AR": "موبارا"
+         }
+      ]
    }
 ]

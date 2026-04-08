@@ -2,26 +2,51 @@
    {
       "name": "Al ‘Amādīyah",
       "countryCode": "IQ",
-      "stateCode": "DA"
+      "stateCode": "DA",
+      "locales": [
+         {
+            "AR": "العمادية"
+         }
+      ]
    },
    {
       "name": "Batifa",
       "countryCode": "IQ",
-      "stateCode": "DA"
+      "stateCode": "DA",
+      "locales": [
+         {
+            "AR": "باتيفا"
+         }
+      ]
    },
    {
       "name": "Dihok",
       "countryCode": "IQ",
-      "stateCode": "DA"
+      "stateCode": "DA",
+      "locales": [
+         {
+            "AR": "دهوك"
+         }
+      ]
    },
    {
       "name": "Sīnah",
       "countryCode": "IQ",
-      "stateCode": "DA"
+      "stateCode": "DA",
+      "locales": [
+         {
+            "AR": "سينا"
+         }
+      ]
    },
    {
       "name": "Zaxo",
       "countryCode": "IQ",
-      "stateCode": "DA"
+      "stateCode": "DA",
+      "locales": [
+         {
+            "AR": "زاكسو"
+         }
+      ]
    }
 ]

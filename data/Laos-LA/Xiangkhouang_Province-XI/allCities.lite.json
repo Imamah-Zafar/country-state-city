@@ -2,6 +2,11 @@
    {
       "name": "Muang Phônsavan",
       "countryCode": "LA",
-      "stateCode": "XI"
+      "stateCode": "XI",
+      "locales": [
+         {
+            "AR": "موانج فونسافان"
+         }
+      ]
    }
 ]

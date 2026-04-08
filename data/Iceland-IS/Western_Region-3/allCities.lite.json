@@ -2,56 +2,111 @@
    {
       "name": "Akranes",
       "countryCode": "IS",
-      "stateCode": "3"
+      "stateCode": "3",
+      "locales": [
+         {
+            "AR": "أكرانيس"
+         }
+      ]
    },
    {
       "name": "Borgarbyggð",
       "countryCode": "IS",
-      "stateCode": "3"
+      "stateCode": "3",
+      "locales": [
+         {
+            "AR": "بورغاربيغ"
+         }
+      ]
    },
    {
       "name": "Borgarnes",
       "countryCode": "IS",
-      "stateCode": "3"
+      "stateCode": "3",
+      "locales": [
+         {
+            "AR": "بورجارنيس"
+         }
+      ]
    },
    {
       "name": "Dalabyggð",
       "countryCode": "IS",
-      "stateCode": "3"
+      "stateCode": "3",
+      "locales": [
+         {
+            "AR": "دالابيج"
+         }
+      ]
    },
    {
       "name": "Eyja- og Miklaholtshreppur",
       "countryCode": "IS",
-      "stateCode": "3"
+      "stateCode": "3",
+      "locales": [
+         {
+            "AR": "إيجا- أوج ميكلاهولتشريبور"
+         }
+      ]
    },
    {
       "name": "Helgafellssveit",
       "countryCode": "IS",
-      "stateCode": "3"
+      "stateCode": "3",
+      "locales": [
+         {
+            "AR": "هيلجافلسفيت"
+         }
+      ]
    },
    {
       "name": "Hvalfjarðarsveit",
       "countryCode": "IS",
-      "stateCode": "3"
+      "stateCode": "3",
+      "locales": [
+         {
+            "AR": "هفالفجاررارسفيت"
+         }
+      ]
    },
    {
       "name": "Skorradalshreppur",
       "countryCode": "IS",
-      "stateCode": "3"
+      "stateCode": "3",
+      "locales": [
+         {
+            "AR": "سكورادالشريببور"
+         }
+      ]
    },
    {
       "name": "Snæfellsbær",
       "countryCode": "IS",
-      "stateCode": "3"
+      "stateCode": "3",
+      "locales": [
+         {
+            "AR": "سنافيلسبير"
+         }
+      ]
    },
    {
       "name": "Stykkishólmur",
       "countryCode": "IS",
-      "stateCode": "3"
+      "stateCode": "3",
+      "locales": [
+         {
+            "AR": "ستيكيشهولمور"
+         }
+      ]
    },
    {
       "name": "Ólafsvík",
       "countryCode": "IS",
-      "stateCode": "3"
+      "stateCode": "3",
+      "locales": [
+         {
+            "AR": "أولافسفيك"
+         }
+      ]
    }
 ]

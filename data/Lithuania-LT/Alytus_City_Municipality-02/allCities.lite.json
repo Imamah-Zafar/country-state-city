@@ -2,36 +2,71 @@
    {
       "name": "Alytus",
       "countryCode": "LT",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "أليتوس"
+         }
+      ]
    },
    {
       "name": "Daugai",
       "countryCode": "LT",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "دوجاي"
+         }
+      ]
    },
    {
       "name": "Druskininkai",
       "countryCode": "LT",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "دروسكينينكاي"
+         }
+      ]
    },
    {
       "name": "Lazdijai",
       "countryCode": "LT",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "لازديجاي"
+         }
+      ]
    },
    {
       "name": "Simnas",
       "countryCode": "LT",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "سيمناس"
+         }
+      ]
    },
    {
       "name": "Varėna",
       "countryCode": "LT",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "فارينا"
+         }
+      ]
    },
    {
       "name": "Veisiejai",
       "countryCode": "LT",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "فيسيجاي"
+         }
+      ]
    }
 ]

@@ -4,13 +4,23 @@
       "countryCode": "AZ",
       "stateCode": "SAT",
       "latitude": "39.93214000",
-      "longitude": "48.36892000"
+      "longitude": "48.36892000",
+      "locales": [
+         {
+            "AR": "ساتلي"
+         }
+      ]
    },
    {
       "name": "Əhmədbəyli",
       "countryCode": "AZ",
       "stateCode": "SAT",
       "latitude": "39.88074000",
-      "longitude": "48.39158000"
+      "longitude": "48.39158000",
+      "locales": [
+         {
+            "AR": "Əhmədbəyli"
+         }
+      ]
    }
 ]

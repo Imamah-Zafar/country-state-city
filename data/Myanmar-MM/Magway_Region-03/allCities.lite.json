@@ -2,41 +2,81 @@
    {
       "name": "Chauk",
       "countryCode": "MM",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "تشوك"
+         }
+      ]
    },
    {
       "name": "Magway",
       "countryCode": "MM",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "ماغواي"
+         }
+      ]
    },
    {
       "name": "Minbu",
       "countryCode": "MM",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "مينبو"
+         }
+      ]
    },
    {
       "name": "Myaydo",
       "countryCode": "MM",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "ميايدو"
+         }
+      ]
    },
    {
       "name": "Pakokku",
       "countryCode": "MM",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "باكوكو"
+         }
+      ]
    },
    {
       "name": "Taungdwingyi",
       "countryCode": "MM",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "تاونجدوينجي"
+         }
+      ]
    },
    {
       "name": "Thayetmyo",
       "countryCode": "MM",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "ثيتميو"
+         }
+      ]
    },
    {
       "name": "Yenangyaung",
       "countryCode": "MM",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "ينانجياونج"
+         }
+      ]
    }
 ]

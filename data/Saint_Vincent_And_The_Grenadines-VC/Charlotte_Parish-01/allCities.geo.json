@@ -4,20 +4,35 @@
       "countryCode": "VC",
       "stateCode": "01",
       "latitude": "13.19430000",
-      "longitude": "-61.13904000"
+      "longitude": "-61.13904000",
+      "locales": [
+         {
+            "AR": "بيابو"
+         }
+      ]
    },
    {
       "name": "Byera Village",
       "countryCode": "VC",
       "stateCode": "01",
       "latitude": "13.25636000",
-      "longitude": "-61.11954000"
+      "longitude": "-61.11954000",
+      "locales": [
+         {
+            "AR": "قرية بيرا"
+         }
+      ]
    },
    {
       "name": "Georgetown",
       "countryCode": "VC",
       "stateCode": "01",
       "latitude": "13.28054000",
-      "longitude": "-61.11850000"
+      "longitude": "-61.11850000",
+      "locales": [
+         {
+            "AR": "جورج تاون"
+         }
+      ]
    }
 ]

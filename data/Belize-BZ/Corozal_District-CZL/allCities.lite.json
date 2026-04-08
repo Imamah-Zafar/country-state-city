@@ -2,6 +2,11 @@
    {
       "name": "Corozal",
       "countryCode": "BZ",
-      "stateCode": "CZL"
+      "stateCode": "CZL",
+      "locales": [
+         {
+            "AR": "كوروزال"
+         }
+      ]
    }
 ]

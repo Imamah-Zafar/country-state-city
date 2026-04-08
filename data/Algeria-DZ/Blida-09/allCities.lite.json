@@ -2,61 +2,121 @@
    {
       "name": "Beni Mered",
       "countryCode": "DZ",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "بني مراد"
+         }
+      ]
    },
    {
       "name": "Blida",
       "countryCode": "DZ",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "البليدة"
+         }
+      ]
    },
    {
       "name": "Boufarik",
       "countryCode": "DZ",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "بوفاريك"
+         }
+      ]
    },
    {
       "name": "Bougara",
       "countryCode": "DZ",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "بوقرة"
+         }
+      ]
    },
    {
       "name": "Bouinan",
       "countryCode": "DZ",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "بوينان"
+         }
+      ]
    },
    {
       "name": "Boû Arfa",
       "countryCode": "DZ",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "بو عرفة"
+         }
+      ]
    },
    {
       "name": "Chebli",
       "countryCode": "DZ",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "شبلي"
+         }
+      ]
    },
    {
       "name": "Chiffa",
       "countryCode": "DZ",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "شيفا"
+         }
+      ]
    },
    {
       "name": "Larbaâ",
       "countryCode": "DZ",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "الأربعاء"
+         }
+      ]
    },
    {
       "name": "Meftah",
       "countryCode": "DZ",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "مفتاح"
+         }
+      ]
    },
    {
       "name": "Sidi Moussa",
       "countryCode": "DZ",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "سيدي موسى"
+         }
+      ]
    },
    {
       "name": "Souma",
       "countryCode": "DZ",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "سوما"
+         }
+      ]
    }
 ]

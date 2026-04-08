@@ -2,6 +2,11 @@
    {
       "name": "Kyurdarmir",
       "countryCode": "AZ",
-      "stateCode": "KUR"
+      "stateCode": "KUR",
+      "locales": [
+         {
+            "AR": "كيودارمير"
+         }
+      ]
    }
 ]

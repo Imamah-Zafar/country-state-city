@@ -2,16 +2,31 @@
    {
       "name": "Khovd",
       "countryCode": "MN",
-      "stateCode": "043"
+      "stateCode": "043",
+      "locales": [
+         {
+            "AR": "خوفد"
+         }
+      ]
    },
    {
       "name": "Möst",
       "countryCode": "MN",
-      "stateCode": "043"
+      "stateCode": "043",
+      "locales": [
+         {
+            "AR": "معظم"
+         }
+      ]
    },
    {
       "name": "Üyönch",
       "countryCode": "MN",
-      "stateCode": "043"
+      "stateCode": "043",
+      "locales": [
+         {
+            "AR": "يونش"
+         }
+      ]
    }
 ]

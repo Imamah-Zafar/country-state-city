@@ -2,56 +2,111 @@
    {
       "name": "Hozat",
       "countryCode": "TR",
-      "stateCode": "62"
+      "stateCode": "62",
+      "locales": [
+         {
+            "AR": "هوزات"
+         }
+      ]
    },
    {
       "name": "Mazgirt",
       "countryCode": "TR",
-      "stateCode": "62"
+      "stateCode": "62",
+      "locales": [
+         {
+            "AR": "مازجيرت"
+         }
+      ]
    },
    {
       "name": "Merkez",
       "countryCode": "TR",
-      "stateCode": "62"
+      "stateCode": "62",
+      "locales": [
+         {
+            "AR": "مركز"
+         }
+      ]
    },
    {
       "name": "Nazimiye",
       "countryCode": "TR",
-      "stateCode": "62"
+      "stateCode": "62",
+      "locales": [
+         {
+            "AR": "ناظمية"
+         }
+      ]
    },
    {
       "name": "Nazımiye İlçesi",
       "countryCode": "TR",
-      "stateCode": "62"
+      "stateCode": "62",
+      "locales": [
+         {
+            "AR": "نظمية إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Ovacık",
       "countryCode": "TR",
-      "stateCode": "62"
+      "stateCode": "62",
+      "locales": [
+         {
+            "AR": "أوفاجيك"
+         }
+      ]
    },
    {
       "name": "Pertek",
       "countryCode": "TR",
-      "stateCode": "62"
+      "stateCode": "62",
+      "locales": [
+         {
+            "AR": "بيرتيك"
+         }
+      ]
    },
    {
       "name": "Pulumer",
       "countryCode": "TR",
-      "stateCode": "62"
+      "stateCode": "62",
+      "locales": [
+         {
+            "AR": "بولومر"
+         }
+      ]
    },
    {
       "name": "Pülümür İlçesi",
       "countryCode": "TR",
-      "stateCode": "62"
+      "stateCode": "62",
+      "locales": [
+         {
+            "AR": "بولومور إلسيسي"
+         }
+      ]
    },
    {
       "name": "Tunceli",
       "countryCode": "TR",
-      "stateCode": "62"
+      "stateCode": "62",
+      "locales": [
+         {
+            "AR": "تونجلي"
+         }
+      ]
    },
    {
       "name": "Çemişgezek İlçesi",
       "countryCode": "TR",
-      "stateCode": "62"
+      "stateCode": "62",
+      "locales": [
+         {
+            "AR": "çemişgezek ılçesi"
+         }
+      ]
    }
 ]

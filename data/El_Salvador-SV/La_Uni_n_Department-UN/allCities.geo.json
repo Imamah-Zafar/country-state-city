@@ -4,55 +4,95 @@
       "countryCode": "SV",
       "stateCode": "UN",
       "latitude": "13.74056000",
-      "longitude": "-87.87361000"
+      "longitude": "-87.87361000",
+      "locales": [
+         {
+            "AR": "أناموروس"
+         }
+      ]
    },
    {
       "name": "Conchagua",
       "countryCode": "SV",
       "stateCode": "UN",
       "latitude": "13.30778000",
-      "longitude": "-87.86472000"
+      "longitude": "-87.86472000",
+      "locales": [
+         {
+            "AR": "كونتشاجوا"
+         }
+      ]
    },
    {
       "name": "Intipucá",
       "countryCode": "SV",
       "stateCode": "UN",
       "latitude": "13.19694000",
-      "longitude": "-88.05444000"
+      "longitude": "-88.05444000",
+      "locales": [
+         {
+            "AR": "انتيبوكا"
+         }
+      ]
    },
    {
       "name": "La Unión",
       "countryCode": "SV",
       "stateCode": "UN",
       "latitude": "13.33694000",
-      "longitude": "-87.84389000"
+      "longitude": "-87.84389000",
+      "locales": [
+         {
+            "AR": "لا يونيون"
+         }
+      ]
    },
    {
       "name": "Nueva Esparta",
       "countryCode": "SV",
       "stateCode": "UN",
       "latitude": "13.78361000",
-      "longitude": "-87.83861000"
+      "longitude": "-87.83861000",
+      "locales": [
+         {
+            "AR": "نويفا اسبارتا"
+         }
+      ]
    },
    {
       "name": "Pasaquina",
       "countryCode": "SV",
       "stateCode": "UN",
       "latitude": "13.58444000",
-      "longitude": "-87.84111000"
+      "longitude": "-87.84111000",
+      "locales": [
+         {
+            "AR": "باساكوينا"
+         }
+      ]
    },
    {
       "name": "San Alejo",
       "countryCode": "SV",
       "stateCode": "UN",
       "latitude": "13.43139000",
-      "longitude": "-87.96306000"
+      "longitude": "-87.96306000",
+      "locales": [
+         {
+            "AR": "سان أليخو"
+         }
+      ]
    },
    {
       "name": "Santa Rosa de Lima",
       "countryCode": "SV",
       "stateCode": "UN",
       "latitude": "13.62472000",
-      "longitude": "-87.89361000"
+      "longitude": "-87.89361000",
+      "locales": [
+         {
+            "AR": "سانتا روزا دي ليما"
+         }
+      ]
    }
 ]

@@ -4,20 +4,35 @@
       "countryCode": "SI",
       "stateCode": "071",
       "latitude": "46.14220000",
-      "longitude": "14.41114000"
+      "longitude": "14.41114000",
+      "locales": [
+         {
+            "AR": "ميدفود"
+         }
+      ]
    },
    {
       "name": "Opština [historical] Ljubljana-Šiška",
       "countryCode": "SI",
       "stateCode": "071",
       "latitude": "46.16667000",
-      "longitude": "14.43333000"
+      "longitude": "14.43333000",
+      "locales": [
+         {
+            "AR": "أوبشتينا [تاريخية] ليوبليانا-شيشكا"
+         }
+      ]
    },
    {
       "name": "Zgornje Pirniče",
       "countryCode": "SI",
       "stateCode": "071",
       "latitude": "46.14251000",
-      "longitude": "14.43158000"
+      "longitude": "14.43158000",
+      "locales": [
+         {
+            "AR": "زجورنيي بيرنيس"
+         }
+      ]
    }
 ]

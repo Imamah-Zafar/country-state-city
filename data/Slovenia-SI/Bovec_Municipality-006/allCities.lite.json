@@ -2,11 +2,21 @@
    {
       "name": "Bovec",
       "countryCode": "SI",
-      "stateCode": "006"
+      "stateCode": "006",
+      "locales": [
+         {
+            "AR": "بوفيك"
+         }
+      ]
    },
    {
       "name": "Mirna",
       "countryCode": "SI",
-      "stateCode": "006"
+      "stateCode": "006",
+      "locales": [
+         {
+            "AR": "ميرنا"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Kandahār",
       "countryCode": "AF",
-      "stateCode": "KAN"
+      "stateCode": "KAN",
+      "locales": [
+         {
+            "AR": "قندهار"
+         }
+      ]
    }
 ]

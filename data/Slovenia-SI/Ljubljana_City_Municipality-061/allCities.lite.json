@@ -2,56 +2,111 @@
    {
       "name": "Dravlje District",
       "countryCode": "SI",
-      "stateCode": "061"
+      "stateCode": "061",
+      "locales": [
+         {
+            "AR": "منطقة درافلجي"
+         }
+      ]
    },
    {
       "name": "Jarše District",
       "countryCode": "SI",
-      "stateCode": "061"
+      "stateCode": "061",
+      "locales": [
+         {
+            "AR": "منطقة جارسي"
+         }
+      ]
    },
    {
       "name": "Ljubljana",
       "countryCode": "SI",
-      "stateCode": "061"
+      "stateCode": "061",
+      "locales": [
+         {
+            "AR": "ليوبليانا"
+         }
+      ]
    },
    {
       "name": "Opčina Ljubljana-Bežigrad",
       "countryCode": "SI",
-      "stateCode": "061"
+      "stateCode": "061",
+      "locales": [
+         {
+            "AR": "Opčina Ljubljana-Bežigrad"
+         }
+      ]
    },
    {
       "name": "Opština Ljubljana-Center",
       "countryCode": "SI",
-      "stateCode": "061"
+      "stateCode": "061",
+      "locales": [
+         {
+            "AR": "مركز أوبشتينا ليوبليانا"
+         }
+      ]
    },
    {
       "name": "Opština Ljubljana-Moste-Polje",
       "countryCode": "SI",
-      "stateCode": "061"
+      "stateCode": "061",
+      "locales": [
+         {
+            "AR": "أوبشتينا ليوبليانا-موستي-بوليي"
+         }
+      ]
    },
    {
       "name": "Rožnik District",
       "countryCode": "SI",
-      "stateCode": "061"
+      "stateCode": "061",
+      "locales": [
+         {
+            "AR": "منطقة روزنيك"
+         }
+      ]
    },
    {
       "name": "Sostro District",
       "countryCode": "SI",
-      "stateCode": "061"
+      "stateCode": "061",
+      "locales": [
+         {
+            "AR": "منطقة سوسترو"
+         }
+      ]
    },
    {
       "name": "Trnovo District",
       "countryCode": "SI",
-      "stateCode": "061"
+      "stateCode": "061",
+      "locales": [
+         {
+            "AR": "منطقة ترنوفو"
+         }
+      ]
    },
    {
       "name": "Vič District",
       "countryCode": "SI",
-      "stateCode": "061"
+      "stateCode": "061",
+      "locales": [
+         {
+            "AR": "منطقة فيتش"
+         }
+      ]
    },
    {
       "name": "Šentvid District",
       "countryCode": "SI",
-      "stateCode": "061"
+      "stateCode": "061",
+      "locales": [
+         {
+            "AR": "منطقة سينتفيد"
+         }
+      ]
    }
 ]

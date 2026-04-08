@@ -2,6 +2,11 @@
    {
       "name": "Bururi",
       "countryCode": "BI",
-      "stateCode": "BR"
+      "stateCode": "BR",
+      "locales": [
+         {
+            "AR": "بوروري"
+         }
+      ]
    }
 ]

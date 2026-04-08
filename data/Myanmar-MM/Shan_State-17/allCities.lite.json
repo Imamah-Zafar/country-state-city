@@ -2,16 +2,31 @@
    {
       "name": "Lashio",
       "countryCode": "MM",
-      "stateCode": "17"
+      "stateCode": "17",
+      "locales": [
+         {
+            "AR": "لاشيو"
+         }
+      ]
    },
    {
       "name": "Tachilek",
       "countryCode": "MM",
-      "stateCode": "17"
+      "stateCode": "17",
+      "locales": [
+         {
+            "AR": "تاتشيليك"
+         }
+      ]
    },
    {
       "name": "Taunggyi",
       "countryCode": "MM",
-      "stateCode": "17"
+      "stateCode": "17",
+      "locales": [
+         {
+            "AR": "تاونجي"
+         }
+      ]
    }
 ]

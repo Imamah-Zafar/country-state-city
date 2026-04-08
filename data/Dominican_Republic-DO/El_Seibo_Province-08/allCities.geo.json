@@ -4,20 +4,35 @@
       "countryCode": "DO",
       "stateCode": "08",
       "latitude": "18.98364000",
-      "longitude": "-69.04760000"
+      "longitude": "-69.04760000",
+      "locales": [
+         {
+            "AR": "ميتشيز"
+         }
+      ]
    },
    {
       "name": "Pedro Sánchez",
       "countryCode": "DO",
       "stateCode": "08",
       "latitude": "18.86375000",
-      "longitude": "-69.10868000"
+      "longitude": "-69.10868000",
+      "locales": [
+         {
+            "AR": "بيدرو سانشيز"
+         }
+      ]
    },
    {
       "name": "Santa Cruz de El Seibo",
       "countryCode": "DO",
       "stateCode": "08",
       "latitude": "18.76559000",
-      "longitude": "-69.03886000"
+      "longitude": "-69.03886000",
+      "locales": [
+         {
+            "AR": "سانتا كروز دي السيبو"
+         }
+      ]
    }
 ]

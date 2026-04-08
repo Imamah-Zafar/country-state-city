@@ -4,13 +4,23 @@
       "countryCode": "MT",
       "stateCode": "24",
       "latitude": "35.89333000",
-      "longitude": "14.39889000"
+      "longitude": "14.39889000",
+      "locales": [
+         {
+            "AR": "امطرفا"
+         }
+      ]
    },
    {
       "name": "Lija",
       "countryCode": "MT",
       "stateCode": "24",
       "latitude": "35.90056000",
-      "longitude": "14.44639000"
+      "longitude": "14.44639000",
+      "locales": [
+         {
+            "AR": "ليجا"
+         }
+      ]
    }
 ]

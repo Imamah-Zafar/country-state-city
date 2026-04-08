@@ -2,16 +2,31 @@
    {
       "name": "Alindao",
       "countryCode": "CF",
-      "stateCode": "BK"
+      "stateCode": "BK",
+      "locales": [
+         {
+            "AR": "الينداو"
+         }
+      ]
    },
    {
       "name": "Kembé",
       "countryCode": "CF",
-      "stateCode": "BK"
+      "stateCode": "BK",
+      "locales": [
+         {
+            "AR": "كيمبي"
+         }
+      ]
    },
    {
       "name": "Mobaye",
       "countryCode": "CF",
-      "stateCode": "BK"
+      "stateCode": "BK",
+      "locales": [
+         {
+            "AR": "موباي"
+         }
+      ]
    }
 ]

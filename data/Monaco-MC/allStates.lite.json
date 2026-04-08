@@ -2,16 +2,31 @@
    {
       "name": "La Colle",
       "isoCode": "CL",
-      "countryCode": "MC"
+      "countryCode": "MC",
+      "locales": [
+         {
+            "AR": "لا كولي"
+         }
+      ]
    },
    {
       "name": "La Condamine",
       "isoCode": "CO",
-      "countryCode": "MC"
+      "countryCode": "MC",
+      "locales": [
+         {
+            "AR": "لا كوندامين"
+         }
+      ]
    },
    {
       "name": "Moneghetti",
       "isoCode": "MG",
-      "countryCode": "MC"
+      "countryCode": "MC",
+      "locales": [
+         {
+            "AR": "مونغيتي"
+         }
+      ]
    }
 ]

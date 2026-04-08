@@ -4,13 +4,23 @@
       "countryCode": "AD",
       "stateCode": "02",
       "latitude": "42.56760000",
-      "longitude": "1.59756000"
+      "longitude": "1.59756000",
+      "locales": [
+         {
+            "AR": "كانيلو"
+         }
+      ]
    },
    {
       "name": "El Tarter",
       "countryCode": "AD",
       "stateCode": "02",
       "latitude": "42.57952000",
-      "longitude": "1.65362000"
+      "longitude": "1.65362000",
+      "locales": [
+         {
+            "AR": "التارتر"
+         }
+      ]
    }
 ]

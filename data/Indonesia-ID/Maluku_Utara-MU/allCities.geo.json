@@ -4,90 +4,155 @@
       "countryCode": "ID",
       "stateCode": "MU",
       "latitude": "1.33517000",
-      "longitude": "128.48627000"
+      "longitude": "128.48627000",
+      "locales": [
+         {
+            "AR": "ريجنسي شرق هالماهيرا"
+         }
+      ]
    },
    {
       "name": "Kabupaten Halmahera Barat",
       "countryCode": "ID",
       "stateCode": "MU",
       "latitude": "1.41709000",
-      "longitude": "127.55264000"
+      "longitude": "127.55264000",
+      "locales": [
+         {
+            "AR": "كابوباتن هالماهيرا بارات"
+         }
+      ]
    },
    {
       "name": "Kabupaten Halmahera Selatan",
       "countryCode": "ID",
       "stateCode": "MU",
       "latitude": "-0.39550000",
-      "longitude": "127.90833000"
+      "longitude": "127.90833000",
+      "locales": [
+         {
+            "AR": "كابوباتن هالماهيرا سيلاتان"
+         }
+      ]
    },
    {
       "name": "Kabupaten Halmahera Tengah",
       "countryCode": "ID",
       "stateCode": "MU",
       "latitude": "0.48056000",
-      "longitude": "128.25000000"
+      "longitude": "128.25000000",
+      "locales": [
+         {
+            "AR": "كابوباتن هالماهيرا تينجاه"
+         }
+      ]
    },
    {
       "name": "Kabupaten Halmahera Utara",
       "countryCode": "ID",
       "stateCode": "MU",
       "latitude": "1.73194000",
-      "longitude": "128.00778000"
+      "longitude": "128.00778000",
+      "locales": [
+         {
+            "AR": "كابوباتن هالماهيرا أوتارا"
+         }
+      ]
    },
    {
       "name": "Kabupaten Kepulauan Sula",
       "countryCode": "ID",
       "stateCode": "MU",
       "latitude": "-1.86460000",
-      "longitude": "125.69046000"
+      "longitude": "125.69046000",
+      "locales": [
+         {
+            "AR": "كابوباتين كيبولوان سولا"
+         }
+      ]
    },
    {
       "name": "Kabupaten Pulau Morotai",
       "countryCode": "ID",
       "stateCode": "MU",
       "latitude": "2.19924000",
-      "longitude": "128.40546000"
+      "longitude": "128.40546000",
+      "locales": [
+         {
+            "AR": "كابوباتين بولاو موروتاي"
+         }
+      ]
    },
    {
       "name": "Kabupaten Pulau Taliabu",
       "countryCode": "ID",
       "stateCode": "MU",
       "latitude": "-1.84578000",
-      "longitude": "124.78992000"
+      "longitude": "124.78992000",
+      "locales": [
+         {
+            "AR": "كابوباتين بولاو تاليابو"
+         }
+      ]
    },
    {
       "name": "Kota Ternate",
       "countryCode": "ID",
       "stateCode": "MU",
       "latitude": "0.89618000",
-      "longitude": "127.31016000"
+      "longitude": "127.31016000",
+      "locales": [
+         {
+            "AR": "كوتا تيرنات"
+         }
+      ]
    },
    {
       "name": "Kota Tidore Kepulauan",
       "countryCode": "ID",
       "stateCode": "MU",
       "latitude": "0.60962000",
-      "longitude": "127.56981000"
+      "longitude": "127.56981000",
+      "locales": [
+         {
+            "AR": "كوتا تيدور كيبولوان"
+         }
+      ]
    },
    {
       "name": "Sofifi",
       "countryCode": "ID",
       "stateCode": "MU",
       "latitude": "0.73729000",
-      "longitude": "127.55880000"
+      "longitude": "127.55880000",
+      "locales": [
+         {
+            "AR": "صوفي"
+         }
+      ]
    },
    {
       "name": "Ternate",
       "countryCode": "ID",
       "stateCode": "MU",
       "latitude": "0.79065000",
-      "longitude": "127.38424000"
+      "longitude": "127.38424000",
+      "locales": [
+         {
+            "AR": "تيرنات"
+         }
+      ]
    },
    {
       "name": "Tobelo",
       "countryCode": "ID",
       "stateCode": "MU",
       "latitude": "1.72837000",
-      "longitude": "128.00948000"
+      "longitude": "128.00948000",
+      "locales": [
+         {
+            "AR": "توبيلو"
+         }
+      ]
    }
 ]

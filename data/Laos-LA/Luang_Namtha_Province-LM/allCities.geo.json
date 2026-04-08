@@ -4,13 +4,23 @@
       "countryCode": "LA",
       "stateCode": "LM",
       "latitude": "20.94860000",
-      "longitude": "101.40188000"
+      "longitude": "101.40188000",
+      "locales": [
+         {
+            "AR": "لوانغ نامثا"
+         }
+      ]
    },
    {
       "name": "Muang Louang Namtha",
       "countryCode": "LA",
       "stateCode": "LM",
       "latitude": "21.00424000",
-      "longitude": "101.44785000"
+      "longitude": "101.44785000",
+      "locales": [
+         {
+            "AR": "موانج لوانج نامثا"
+         }
+      ]
    }
 ]

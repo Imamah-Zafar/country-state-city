@@ -2,6 +2,11 @@
    {
       "name": "Greenville",
       "countryCode": "LR",
-      "stateCode": "SI"
+      "stateCode": "SI",
+      "locales": [
+         {
+            "AR": "جرينفيل"
+         }
+      ]
    }
 ]

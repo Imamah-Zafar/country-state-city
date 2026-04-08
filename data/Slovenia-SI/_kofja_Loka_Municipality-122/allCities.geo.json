@@ -4,13 +4,23 @@
       "countryCode": "SI",
       "stateCode": "122",
       "latitude": "46.18333000",
-      "longitude": "14.33333000"
+      "longitude": "14.33333000",
+      "locales": [
+         {
+            "AR": "سانت. دوه"
+         }
+      ]
    },
    {
       "name": "Škofja Loka",
       "countryCode": "SI",
       "stateCode": "122",
       "latitude": "46.16551000",
-      "longitude": "14.30626000"
+      "longitude": "14.30626000",
+      "locales": [
+         {
+            "AR": "سكوفيا لوكا"
+         }
+      ]
    }
 ]

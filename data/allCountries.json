@@ -4,1749 +4,2999 @@
       "isoCode": "AF",
       "flag": "🇦🇫",
       "phonecode": "93",
-      "currency": "AFN"
+      "currency": "AFN",
+      "locales": [
+         {
+            "AR": "أفغانستان"
+         }
+      ]
    },
    {
       "name": "Aland Islands",
       "isoCode": "AX",
       "flag": "🇦🇽",
       "phonecode": "+358-18",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "جزر ألاند"
+         }
+      ]
    },
    {
       "name": "Albania",
       "isoCode": "AL",
       "flag": "🇦🇱",
       "phonecode": "355",
-      "currency": "ALL"
+      "currency": "ALL",
+      "locales": [
+         {
+            "AR": "ألبانيا"
+         }
+      ]
    },
    {
       "name": "Algeria",
       "isoCode": "DZ",
       "flag": "🇩🇿",
       "phonecode": "213",
-      "currency": "DZD"
+      "currency": "DZD",
+      "locales": [
+         {
+            "AR": "الجزائر"
+         }
+      ]
    },
    {
       "name": "American Samoa",
       "isoCode": "AS",
       "flag": "🇦🇸",
       "phonecode": "+1-684",
-      "currency": "USD"
+      "currency": "USD",
+      "locales": [
+         {
+            "AR": "ساموا الأمريكية"
+         }
+      ]
    },
    {
       "name": "Andorra",
       "isoCode": "AD",
       "flag": "🇦🇩",
       "phonecode": "376",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "أندورا"
+         }
+      ]
    },
    {
       "name": "Angola",
       "isoCode": "AO",
       "flag": "🇦🇴",
       "phonecode": "244",
-      "currency": "AOA"
+      "currency": "AOA",
+      "locales": [
+         {
+            "AR": "أنغولا"
+         }
+      ]
    },
    {
       "name": "Anguilla",
       "isoCode": "AI",
       "flag": "🇦🇮",
       "phonecode": "+1-264",
-      "currency": "XCD"
+      "currency": "XCD",
+      "locales": [
+         {
+            "AR": "أنغيلا"
+         }
+      ]
    },
    {
       "name": "Antarctica",
       "isoCode": "AQ",
       "flag": "🇦🇶",
       "phonecode": "672",
-      "currency": "AAD"
+      "currency": "AAD",
+      "locales": [
+         {
+            "AR": "القارة القطبية الجنوبية"
+         }
+      ]
    },
    {
       "name": "Antigua And Barbuda",
       "isoCode": "AG",
       "flag": "🇦🇬",
       "phonecode": "+1-268",
-      "currency": "XCD"
+      "currency": "XCD",
+      "locales": [
+         {
+            "AR": "أنتيغوا وبربودا"
+         }
+      ]
    },
    {
       "name": "Argentina",
       "isoCode": "AR",
       "flag": "🇦🇷",
       "phonecode": "54",
-      "currency": "ARS"
+      "currency": "ARS",
+      "locales": [
+         {
+            "AR": "الأرجنتين"
+         }
+      ]
    },
    {
       "name": "Armenia",
       "isoCode": "AM",
       "flag": "🇦🇲",
       "phonecode": "374",
-      "currency": "AMD"
+      "currency": "AMD",
+      "locales": [
+         {
+            "AR": "أرمينيا"
+         }
+      ]
    },
    {
       "name": "Aruba",
       "isoCode": "AW",
       "flag": "🇦🇼",
       "phonecode": "297",
-      "currency": "AWG"
+      "currency": "AWG",
+      "locales": [
+         {
+            "AR": "أروبا"
+         }
+      ]
    },
    {
       "name": "Australia",
       "isoCode": "AU",
       "flag": "🇦🇺",
       "phonecode": "61",
-      "currency": "AUD"
+      "currency": "AUD",
+      "locales": [
+         {
+            "AR": "أستراليا"
+         }
+      ]
    },
    {
       "name": "Austria",
       "isoCode": "AT",
       "flag": "🇦🇹",
       "phonecode": "43",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "النمسا"
+         }
+      ]
    },
    {
       "name": "Azerbaijan",
       "isoCode": "AZ",
       "flag": "🇦🇿",
       "phonecode": "994",
-      "currency": "AZN"
+      "currency": "AZN",
+      "locales": [
+         {
+            "AR": "أذربيجان"
+         }
+      ]
    },
    {
       "name": "The Bahamas",
       "isoCode": "BS",
       "flag": "🇧🇸",
       "phonecode": "+1-242",
-      "currency": "BSD"
+      "currency": "BSD",
+      "locales": [
+         {
+            "AR": "جزر البهاما"
+         }
+      ]
    },
    {
       "name": "Bahrain",
       "isoCode": "BH",
       "flag": "🇧🇭",
       "phonecode": "973",
-      "currency": "BHD"
+      "currency": "BHD",
+      "locales": [
+         {
+            "AR": "البحرين"
+         }
+      ]
    },
    {
       "name": "Bangladesh",
       "isoCode": "BD",
       "flag": "🇧🇩",
       "phonecode": "880",
-      "currency": "BDT"
+      "currency": "BDT",
+      "locales": [
+         {
+            "AR": "بنغلاديش"
+         }
+      ]
    },
    {
       "name": "Barbados",
       "isoCode": "BB",
       "flag": "🇧🇧",
       "phonecode": "+1-246",
-      "currency": "BBD"
+      "currency": "BBD",
+      "locales": [
+         {
+            "AR": "بربادوس"
+         }
+      ]
    },
    {
       "name": "Belarus",
       "isoCode": "BY",
       "flag": "🇧🇾",
       "phonecode": "375",
-      "currency": "BYN"
+      "currency": "BYN",
+      "locales": [
+         {
+            "AR": "بيلاروسيا"
+         }
+      ]
    },
    {
       "name": "Belgium",
       "isoCode": "BE",
       "flag": "🇧🇪",
       "phonecode": "32",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "بلجيكا"
+         }
+      ]
    },
    {
       "name": "Belize",
       "isoCode": "BZ",
       "flag": "🇧🇿",
       "phonecode": "501",
-      "currency": "BZD"
+      "currency": "BZD",
+      "locales": [
+         {
+            "AR": "بليز"
+         }
+      ]
    },
    {
       "name": "Benin",
       "isoCode": "BJ",
       "flag": "🇧🇯",
       "phonecode": "229",
-      "currency": "XOF"
+      "currency": "XOF",
+      "locales": [
+         {
+            "AR": "بنين"
+         }
+      ]
    },
    {
       "name": "Bermuda",
       "isoCode": "BM",
       "flag": "🇧🇲",
       "phonecode": "+1-441",
-      "currency": "BMD"
+      "currency": "BMD",
+      "locales": [
+         {
+            "AR": "برمودا"
+         }
+      ]
    },
    {
       "name": "Bhutan",
       "isoCode": "BT",
       "flag": "🇧🇹",
       "phonecode": "975",
-      "currency": "BTN"
+      "currency": "BTN",
+      "locales": [
+         {
+            "AR": "بوتان"
+         }
+      ]
    },
    {
       "name": "Bolivia",
       "isoCode": "BO",
       "flag": "🇧🇴",
       "phonecode": "591",
-      "currency": "BOB"
+      "currency": "BOB",
+      "locales": [
+         {
+            "AR": "بوليفيا"
+         }
+      ]
    },
    {
       "name": "Bosnia and Herzegovina",
       "isoCode": "BA",
       "flag": "🇧🇦",
       "phonecode": "387",
-      "currency": "BAM"
+      "currency": "BAM",
+      "locales": [
+         {
+            "AR": "البوسنة والهرسك"
+         }
+      ]
    },
    {
       "name": "Botswana",
       "isoCode": "BW",
       "flag": "🇧🇼",
       "phonecode": "267",
-      "currency": "BWP"
+      "currency": "BWP",
+      "locales": [
+         {
+            "AR": "بوتسوانا"
+         }
+      ]
    },
    {
       "name": "Bouvet Island",
       "isoCode": "BV",
       "flag": "🇧🇻",
       "phonecode": "0055",
-      "currency": "NOK"
+      "currency": "NOK",
+      "locales": [
+         {
+            "AR": "جزيرة بوفيه"
+         }
+      ]
    },
    {
       "name": "Brazil",
       "isoCode": "BR",
       "flag": "🇧🇷",
       "phonecode": "55",
-      "currency": "BRL"
+      "currency": "BRL",
+      "locales": [
+         {
+            "AR": "البرازيل"
+         }
+      ]
    },
    {
       "name": "British Indian Ocean Territory",
       "isoCode": "IO",
       "flag": "🇮🇴",
       "phonecode": "246",
-      "currency": "USD"
+      "currency": "USD",
+      "locales": [
+         {
+            "AR": "إقليم المحيط الهندي البريطاني"
+         }
+      ]
    },
    {
       "name": "Brunei",
       "isoCode": "BN",
       "flag": "🇧🇳",
       "phonecode": "673",
-      "currency": "BND"
+      "currency": "BND",
+      "locales": [
+         {
+            "AR": "بروناي"
+         }
+      ]
    },
    {
       "name": "Bulgaria",
       "isoCode": "BG",
       "flag": "🇧🇬",
       "phonecode": "359",
-      "currency": "BGN"
+      "currency": "BGN",
+      "locales": [
+         {
+            "AR": "بلغاريا"
+         }
+      ]
    },
    {
       "name": "Burkina Faso",
       "isoCode": "BF",
       "flag": "🇧🇫",
       "phonecode": "226",
-      "currency": "XOF"
+      "currency": "XOF",
+      "locales": [
+         {
+            "AR": "بوركينا فاسو"
+         }
+      ]
    },
    {
       "name": "Burundi",
       "isoCode": "BI",
       "flag": "🇧🇮",
       "phonecode": "257",
-      "currency": "BIF"
+      "currency": "BIF",
+      "locales": [
+         {
+            "AR": "بوروندي"
+         }
+      ]
    },
    {
       "name": "Cambodia",
       "isoCode": "KH",
       "flag": "🇰🇭",
       "phonecode": "855",
-      "currency": "KHR"
+      "currency": "KHR",
+      "locales": [
+         {
+            "AR": "كمبوديا"
+         }
+      ]
    },
    {
       "name": "Cameroon",
       "isoCode": "CM",
       "flag": "🇨🇲",
       "phonecode": "237",
-      "currency": "XAF"
+      "currency": "XAF",
+      "locales": [
+         {
+            "AR": "الكاميرون"
+         }
+      ]
    },
    {
       "name": "Canada",
       "isoCode": "CA",
       "flag": "🇨🇦",
       "phonecode": "1",
-      "currency": "CAD"
+      "currency": "CAD",
+      "locales": [
+         {
+            "AR": "كندا"
+         }
+      ]
    },
    {
       "name": "Cape Verde",
       "isoCode": "CV",
       "flag": "🇨🇻",
       "phonecode": "238",
-      "currency": "CVE"
+      "currency": "CVE",
+      "locales": [
+         {
+            "AR": "الرأس الأخضر"
+         }
+      ]
    },
    {
       "name": "Cayman Islands",
       "isoCode": "KY",
       "flag": "🇰🇾",
       "phonecode": "+1-345",
-      "currency": "KYD"
+      "currency": "KYD",
+      "locales": [
+         {
+            "AR": "جزر كايمان"
+         }
+      ]
    },
    {
       "name": "Central African Republic",
       "isoCode": "CF",
       "flag": "🇨🇫",
       "phonecode": "236",
-      "currency": "XAF"
+      "currency": "XAF",
+      "locales": [
+         {
+            "AR": "جمهورية أفريقيا الوسطى"
+         }
+      ]
    },
    {
       "name": "Chad",
       "isoCode": "TD",
       "flag": "🇹🇩",
       "phonecode": "235",
-      "currency": "XAF"
+      "currency": "XAF",
+      "locales": [
+         {
+            "AR": "تشاد"
+         }
+      ]
    },
    {
       "name": "Chile",
       "isoCode": "CL",
       "flag": "🇨🇱",
       "phonecode": "56",
-      "currency": "CLP"
+      "currency": "CLP",
+      "locales": [
+         {
+            "AR": "شيلي"
+         }
+      ]
    },
    {
       "name": "China",
       "isoCode": "CN",
       "flag": "🇨🇳",
       "phonecode": "86",
-      "currency": "CNY"
+      "currency": "CNY",
+      "locales": [
+         {
+            "AR": "الصين"
+         }
+      ]
    },
    {
       "name": "Christmas Island",
       "isoCode": "CX",
       "flag": "🇨🇽",
       "phonecode": "61",
-      "currency": "AUD"
+      "currency": "AUD",
+      "locales": [
+         {
+            "AR": "جزيرة عيد الميلاد"
+         }
+      ]
    },
    {
       "name": "Cocos (Keeling) Islands",
       "isoCode": "CC",
       "flag": "🇨🇨",
       "phonecode": "61",
-      "currency": "AUD"
+      "currency": "AUD",
+      "locales": [
+         {
+            "AR": "جزر كوكوس (كيلينغ)."
+         }
+      ]
    },
    {
       "name": "Colombia",
       "isoCode": "CO",
       "flag": "🇨🇴",
       "phonecode": "57",
-      "currency": "COP"
+      "currency": "COP",
+      "locales": [
+         {
+            "AR": "كولومبيا"
+         }
+      ]
    },
    {
       "name": "Comoros",
       "isoCode": "KM",
       "flag": "🇰🇲",
       "phonecode": "269",
-      "currency": "KMF"
+      "currency": "KMF",
+      "locales": [
+         {
+            "AR": "جزر القمر"
+         }
+      ]
    },
    {
       "name": "Congo",
       "isoCode": "CG",
       "flag": "🇨🇬",
       "phonecode": "242",
-      "currency": "XAF"
+      "currency": "XAF",
+      "locales": [
+         {
+            "AR": "الكونغو"
+         }
+      ]
    },
    {
       "name": "Democratic Republic of the Congo",
       "isoCode": "CD",
       "flag": "🇨🇩",
       "phonecode": "243",
-      "currency": "CDF"
+      "currency": "CDF",
+      "locales": [
+         {
+            "AR": "جمهورية الكونغو الديمقراطية"
+         }
+      ]
    },
    {
       "name": "Cook Islands",
       "isoCode": "CK",
       "flag": "🇨🇰",
       "phonecode": "682",
-      "currency": "NZD"
+      "currency": "NZD",
+      "locales": [
+         {
+            "AR": "جزر كوك"
+         }
+      ]
    },
    {
       "name": "Costa Rica",
       "isoCode": "CR",
       "flag": "🇨🇷",
       "phonecode": "506",
-      "currency": "CRC"
+      "currency": "CRC",
+      "locales": [
+         {
+            "AR": "كوستاريكا"
+         }
+      ]
    },
    {
       "name": "Cote D'Ivoire (Ivory Coast)",
       "isoCode": "CI",
       "flag": "🇨🇮",
       "phonecode": "225",
-      "currency": "XOF"
+      "currency": "XOF",
+      "locales": [
+         {
+            "AR": "كوت ديفوار (ساحل العاج)"
+         }
+      ]
    },
    {
       "name": "Croatia",
       "isoCode": "HR",
       "flag": "🇭🇷",
       "phonecode": "385",
-      "currency": "HRK"
+      "currency": "HRK",
+      "locales": [
+         {
+            "AR": "كرواتيا"
+         }
+      ]
    },
    {
       "name": "Cuba",
       "isoCode": "CU",
       "flag": "🇨🇺",
       "phonecode": "53",
-      "currency": "CUP"
+      "currency": "CUP",
+      "locales": [
+         {
+            "AR": "كوبا"
+         }
+      ]
    },
    {
       "name": "Cyprus",
       "isoCode": "CY",
       "flag": "🇨🇾",
       "phonecode": "357",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "قبرص"
+         }
+      ]
    },
    {
       "name": "Czech Republic",
       "isoCode": "CZ",
       "flag": "🇨🇿",
       "phonecode": "420",
-      "currency": "CZK"
+      "currency": "CZK",
+      "locales": [
+         {
+            "AR": "الجمهورية التشيكية"
+         }
+      ]
    },
    {
       "name": "Denmark",
       "isoCode": "DK",
       "flag": "🇩🇰",
       "phonecode": "45",
-      "currency": "DKK"
+      "currency": "DKK",
+      "locales": [
+         {
+            "AR": "الدنمارك"
+         }
+      ]
    },
    {
       "name": "Djibouti",
       "isoCode": "DJ",
       "flag": "🇩🇯",
       "phonecode": "253",
-      "currency": "DJF"
+      "currency": "DJF",
+      "locales": [
+         {
+            "AR": "جيبوتي"
+         }
+      ]
    },
    {
       "name": "Dominica",
       "isoCode": "DM",
       "flag": "🇩🇲",
       "phonecode": "+1-767",
-      "currency": "XCD"
+      "currency": "XCD",
+      "locales": [
+         {
+            "AR": "دومينيكا"
+         }
+      ]
    },
    {
       "name": "Dominican Republic",
       "isoCode": "DO",
       "flag": "🇩🇴",
       "phonecode": "+1-809 and 1-829",
-      "currency": "DOP"
+      "currency": "DOP",
+      "locales": [
+         {
+            "AR": "جمهورية الدومينيكان"
+         }
+      ]
    },
    {
       "name": "East Timor",
       "isoCode": "TL",
       "flag": "🇹🇱",
       "phonecode": "670",
-      "currency": "USD"
+      "currency": "USD",
+      "locales": [
+         {
+            "AR": "تيمور الشرقية"
+         }
+      ]
    },
    {
       "name": "Ecuador",
       "isoCode": "EC",
       "flag": "🇪🇨",
       "phonecode": "593",
-      "currency": "USD"
+      "currency": "USD",
+      "locales": [
+         {
+            "AR": "الاكوادور"
+         }
+      ]
    },
    {
       "name": "Egypt",
       "isoCode": "EG",
       "flag": "🇪🇬",
       "phonecode": "20",
-      "currency": "EGP"
+      "currency": "EGP",
+      "locales": [
+         {
+            "AR": "مصر"
+         }
+      ]
    },
    {
       "name": "El Salvador",
       "isoCode": "SV",
       "flag": "🇸🇻",
       "phonecode": "503",
-      "currency": "USD"
+      "currency": "USD",
+      "locales": [
+         {
+            "AR": "السلفادور"
+         }
+      ]
    },
    {
       "name": "Equatorial Guinea",
       "isoCode": "GQ",
       "flag": "🇬🇶",
       "phonecode": "240",
-      "currency": "XAF"
+      "currency": "XAF",
+      "locales": [
+         {
+            "AR": "غينيا الاستوائية"
+         }
+      ]
    },
    {
       "name": "Eritrea",
       "isoCode": "ER",
       "flag": "🇪🇷",
       "phonecode": "291",
-      "currency": "ERN"
+      "currency": "ERN",
+      "locales": [
+         {
+            "AR": "إريتريا"
+         }
+      ]
    },
    {
       "name": "Estonia",
       "isoCode": "EE",
       "flag": "🇪🇪",
       "phonecode": "372",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "إستونيا"
+         }
+      ]
    },
    {
       "name": "Ethiopia",
       "isoCode": "ET",
       "flag": "🇪🇹",
       "phonecode": "251",
-      "currency": "ETB"
+      "currency": "ETB",
+      "locales": [
+         {
+            "AR": "أثيوبيا"
+         }
+      ]
    },
    {
       "name": "Falkland Islands",
       "isoCode": "FK",
       "flag": "🇫🇰",
       "phonecode": "500",
-      "currency": "FKP"
+      "currency": "FKP",
+      "locales": [
+         {
+            "AR": "جزر فوكلاند"
+         }
+      ]
    },
    {
       "name": "Faroe Islands",
       "isoCode": "FO",
       "flag": "🇫🇴",
       "phonecode": "298",
-      "currency": "DKK"
+      "currency": "DKK",
+      "locales": [
+         {
+            "AR": "جزر فارو"
+         }
+      ]
    },
    {
       "name": "Fiji Islands",
       "isoCode": "FJ",
       "flag": "🇫🇯",
       "phonecode": "679",
-      "currency": "FJD"
+      "currency": "FJD",
+      "locales": [
+         {
+            "AR": "جزر فيجي"
+         }
+      ]
    },
    {
       "name": "Finland",
       "isoCode": "FI",
       "flag": "🇫🇮",
       "phonecode": "358",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "فنلندا"
+         }
+      ]
    },
    {
       "name": "France",
       "isoCode": "FR",
       "flag": "🇫🇷",
       "phonecode": "33",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "فرنسا"
+         }
+      ]
    },
    {
       "name": "French Guiana",
       "isoCode": "GF",
       "flag": "🇬🇫",
       "phonecode": "594",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "غيانا الفرنسية"
+         }
+      ]
    },
    {
       "name": "French Polynesia",
       "isoCode": "PF",
       "flag": "🇵🇫",
       "phonecode": "689",
-      "currency": "XPF"
+      "currency": "XPF",
+      "locales": [
+         {
+            "AR": "بولينيزيا الفرنسية"
+         }
+      ]
    },
    {
       "name": "French Southern Territories",
       "isoCode": "TF",
       "flag": "🇹🇫",
       "phonecode": "262",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "الأراضي الجنوبية الفرنسية"
+         }
+      ]
    },
    {
       "name": "Gabon",
       "isoCode": "GA",
       "flag": "🇬🇦",
       "phonecode": "241",
-      "currency": "XAF"
+      "currency": "XAF",
+      "locales": [
+         {
+            "AR": "الجابون"
+         }
+      ]
    },
    {
       "name": "The Gambia",
       "isoCode": "GM",
       "flag": "🇬🇲",
       "phonecode": "220",
-      "currency": "GMD"
+      "currency": "GMD",
+      "locales": [
+         {
+            "AR": "غامبيا"
+         }
+      ]
    },
    {
       "name": "Georgia",
       "isoCode": "GE",
       "flag": "🇬🇪",
       "phonecode": "995",
-      "currency": "GEL"
+      "currency": "GEL",
+      "locales": [
+         {
+            "AR": "جورجيا"
+         }
+      ]
    },
    {
       "name": "Germany",
       "isoCode": "DE",
       "flag": "🇩🇪",
       "phonecode": "49",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "ألمانيا"
+         }
+      ]
    },
    {
       "name": "Ghana",
       "isoCode": "GH",
       "flag": "🇬🇭",
       "phonecode": "233",
-      "currency": "GHS"
+      "currency": "GHS",
+      "locales": [
+         {
+            "AR": "غانا"
+         }
+      ]
    },
    {
       "name": "Gibraltar",
       "isoCode": "GI",
       "flag": "🇬🇮",
       "phonecode": "350",
-      "currency": "GIP"
+      "currency": "GIP",
+      "locales": [
+         {
+            "AR": "جبل طارق"
+         }
+      ]
    },
    {
       "name": "Greece",
       "isoCode": "GR",
       "flag": "🇬🇷",
       "phonecode": "30",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "اليونان"
+         }
+      ]
    },
    {
       "name": "Greenland",
       "isoCode": "GL",
       "flag": "🇬🇱",
       "phonecode": "299",
-      "currency": "DKK"
+      "currency": "DKK",
+      "locales": [
+         {
+            "AR": "جرينلاند"
+         }
+      ]
    },
    {
       "name": "Grenada",
       "isoCode": "GD",
       "flag": "🇬🇩",
       "phonecode": "+1-473",
-      "currency": "XCD"
+      "currency": "XCD",
+      "locales": [
+         {
+            "AR": "غرينادا"
+         }
+      ]
    },
    {
       "name": "Guadeloupe",
       "isoCode": "GP",
       "flag": "🇬🇵",
       "phonecode": "590",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "جوادلوب"
+         }
+      ]
    },
    {
       "name": "Guam",
       "isoCode": "GU",
       "flag": "🇬🇺",
       "phonecode": "+1-671",
-      "currency": "USD"
+      "currency": "USD",
+      "locales": [
+         {
+            "AR": "غوام"
+         }
+      ]
    },
    {
       "name": "Guatemala",
       "isoCode": "GT",
       "flag": "🇬🇹",
       "phonecode": "502",
-      "currency": "GTQ"
+      "currency": "GTQ",
+      "locales": [
+         {
+            "AR": "غواتيمالا"
+         }
+      ]
    },
    {
       "name": "Guernsey and Alderney",
       "isoCode": "GG",
       "flag": "🇬🇬",
       "phonecode": "+44-1481",
-      "currency": "GBP"
+      "currency": "GBP",
+      "locales": [
+         {
+            "AR": "غيرنسي وألدرني"
+         }
+      ]
    },
    {
       "name": "Guinea",
       "isoCode": "GN",
       "flag": "🇬🇳",
       "phonecode": "224",
-      "currency": "GNF"
+      "currency": "GNF",
+      "locales": [
+         {
+            "AR": "غينيا"
+         }
+      ]
    },
    {
       "name": "Guinea-Bissau",
       "isoCode": "GW",
       "flag": "🇬🇼",
       "phonecode": "245",
-      "currency": "XOF"
+      "currency": "XOF",
+      "locales": [
+         {
+            "AR": "غينيا بيساو"
+         }
+      ]
    },
    {
       "name": "Guyana",
       "isoCode": "GY",
       "flag": "🇬🇾",
       "phonecode": "592",
-      "currency": "GYD"
+      "currency": "GYD",
+      "locales": [
+         {
+            "AR": "غيانا"
+         }
+      ]
    },
    {
       "name": "Haiti",
       "isoCode": "HT",
       "flag": "🇭🇹",
       "phonecode": "509",
-      "currency": "HTG"
+      "currency": "HTG",
+      "locales": [
+         {
+            "AR": "هايتي"
+         }
+      ]
    },
    {
       "name": "Heard Island and McDonald Islands",
       "isoCode": "HM",
       "flag": "🇭🇲",
       "phonecode": "672",
-      "currency": "AUD"
+      "currency": "AUD",
+      "locales": [
+         {
+            "AR": "جزيرة هيرد وجزر ماكدونالد"
+         }
+      ]
    },
    {
       "name": "Honduras",
       "isoCode": "HN",
       "flag": "🇭🇳",
       "phonecode": "504",
-      "currency": "HNL"
+      "currency": "HNL",
+      "locales": [
+         {
+            "AR": "هندوراس"
+         }
+      ]
    },
    {
       "name": "Hong Kong S.A.R.",
       "isoCode": "HK",
       "flag": "🇭🇰",
       "phonecode": "852",
-      "currency": "HKD"
+      "currency": "HKD",
+      "locales": [
+         {
+            "AR": "منطقة هونغ كونغ الإدارية الخاصة"
+         }
+      ]
    },
    {
       "name": "Hungary",
       "isoCode": "HU",
       "flag": "🇭🇺",
       "phonecode": "36",
-      "currency": "HUF"
+      "currency": "HUF",
+      "locales": [
+         {
+            "AR": "هنغاريا"
+         }
+      ]
    },
    {
       "name": "Iceland",
       "isoCode": "IS",
       "flag": "🇮🇸",
       "phonecode": "354",
-      "currency": "ISK"
+      "currency": "ISK",
+      "locales": [
+         {
+            "AR": "أيسلندا"
+         }
+      ]
    },
    {
       "name": "India",
       "isoCode": "IN",
       "flag": "🇮🇳",
       "phonecode": "91",
-      "currency": "INR"
+      "currency": "INR",
+      "locales": [
+         {
+            "AR": "الهند"
+         }
+      ]
    },
    {
       "name": "Indonesia",
       "isoCode": "ID",
       "flag": "🇮🇩",
       "phonecode": "62",
-      "currency": "IDR"
+      "currency": "IDR",
+      "locales": [
+         {
+            "AR": "أندونيسيا"
+         }
+      ]
    },
    {
       "name": "Iran",
       "isoCode": "IR",
       "flag": "🇮🇷",
       "phonecode": "98",
-      "currency": "IRR"
+      "currency": "IRR",
+      "locales": [
+         {
+            "AR": "إيران"
+         }
+      ]
    },
    {
       "name": "Iraq",
       "isoCode": "IQ",
       "flag": "🇮🇶",
       "phonecode": "964",
-      "currency": "IQD"
+      "currency": "IQD",
+      "locales": [
+         {
+            "AR": "العراق"
+         }
+      ]
    },
    {
       "name": "Ireland",
       "isoCode": "IE",
       "flag": "🇮🇪",
       "phonecode": "353",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "أيرلندا"
+         }
+      ]
    },
    {
       "name": "Israel",
       "isoCode": "IL",
       "flag": "🇮🇱",
       "phonecode": "972",
-      "currency": "ILS"
+      "currency": "ILS",
+      "locales": [
+         {
+            "AR": "إسرائيل"
+         }
+      ]
    },
    {
       "name": "Italy",
       "isoCode": "IT",
       "flag": "🇮🇹",
       "phonecode": "39",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "إيطاليا"
+         }
+      ]
    },
    {
       "name": "Jamaica",
       "isoCode": "JM",
       "flag": "🇯🇲",
       "phonecode": "+1-876",
-      "currency": "JMD"
+      "currency": "JMD",
+      "locales": [
+         {
+            "AR": "جامايكا"
+         }
+      ]
    },
    {
       "name": "Japan",
       "isoCode": "JP",
       "flag": "🇯🇵",
       "phonecode": "81",
-      "currency": "JPY"
+      "currency": "JPY",
+      "locales": [
+         {
+            "AR": "اليابان"
+         }
+      ]
    },
    {
       "name": "Jersey",
       "isoCode": "JE",
       "flag": "🇯🇪",
       "phonecode": "+44-1534",
-      "currency": "GBP"
+      "currency": "GBP",
+      "locales": [
+         {
+            "AR": "جيرسي"
+         }
+      ]
    },
    {
       "name": "Jordan",
       "isoCode": "JO",
       "flag": "🇯🇴",
       "phonecode": "962",
-      "currency": "JOD"
+      "currency": "JOD",
+      "locales": [
+         {
+            "AR": "الأردن"
+         }
+      ]
    },
    {
       "name": "Kazakhstan",
       "isoCode": "KZ",
       "flag": "🇰🇿",
       "phonecode": "7",
-      "currency": "KZT"
+      "currency": "KZT",
+      "locales": [
+         {
+            "AR": "كازاخستان"
+         }
+      ]
    },
    {
       "name": "Kenya",
       "isoCode": "KE",
       "flag": "🇰🇪",
       "phonecode": "254",
-      "currency": "KES"
+      "currency": "KES",
+      "locales": [
+         {
+            "AR": "كينيا"
+         }
+      ]
    },
    {
       "name": "Kiribati",
       "isoCode": "KI",
       "flag": "🇰🇮",
       "phonecode": "686",
-      "currency": "AUD"
+      "currency": "AUD",
+      "locales": [
+         {
+            "AR": "كيريباتي"
+         }
+      ]
    },
    {
       "name": "North Korea",
       "isoCode": "KP",
       "flag": "🇰🇵",
       "phonecode": "850",
-      "currency": "KPW"
+      "currency": "KPW",
+      "locales": [
+         {
+            "AR": "كوريا الشمالية"
+         }
+      ]
    },
    {
       "name": "South Korea",
       "isoCode": "KR",
       "flag": "🇰🇷",
       "phonecode": "82",
-      "currency": "KRW"
+      "currency": "KRW",
+      "locales": [
+         {
+            "AR": "كوريا الجنوبية"
+         }
+      ]
    },
    {
       "name": "Kuwait",
       "isoCode": "KW",
       "flag": "🇰🇼",
       "phonecode": "965",
-      "currency": "KWD"
+      "currency": "KWD",
+      "locales": [
+         {
+            "AR": "الكويت"
+         }
+      ]
    },
    {
       "name": "Kyrgyzstan",
       "isoCode": "KG",
       "flag": "🇰🇬",
       "phonecode": "996",
-      "currency": "KGS"
+      "currency": "KGS",
+      "locales": [
+         {
+            "AR": "قيرغيزستان"
+         }
+      ]
    },
    {
       "name": "Laos",
       "isoCode": "LA",
       "flag": "🇱🇦",
       "phonecode": "856",
-      "currency": "LAK"
+      "currency": "LAK",
+      "locales": [
+         {
+            "AR": "لاوس"
+         }
+      ]
    },
    {
       "name": "Latvia",
       "isoCode": "LV",
       "flag": "🇱🇻",
       "phonecode": "371",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "لاتفيا"
+         }
+      ]
    },
    {
       "name": "Lebanon",
       "isoCode": "LB",
       "flag": "🇱🇧",
       "phonecode": "961",
-      "currency": "LBP"
+      "currency": "LBP",
+      "locales": [
+         {
+            "AR": "لبنان"
+         }
+      ]
    },
    {
       "name": "Lesotho",
       "isoCode": "LS",
       "flag": "🇱🇸",
       "phonecode": "266",
-      "currency": "LSL"
+      "currency": "LSL",
+      "locales": [
+         {
+            "AR": "ليسوتو"
+         }
+      ]
    },
    {
       "name": "Liberia",
       "isoCode": "LR",
       "flag": "🇱🇷",
       "phonecode": "231",
-      "currency": "LRD"
+      "currency": "LRD",
+      "locales": [
+         {
+            "AR": "ليبيريا"
+         }
+      ]
    },
    {
       "name": "Libya",
       "isoCode": "LY",
       "flag": "🇱🇾",
       "phonecode": "218",
-      "currency": "LYD"
+      "currency": "LYD",
+      "locales": [
+         {
+            "AR": "ليبيا"
+         }
+      ]
    },
    {
       "name": "Liechtenstein",
       "isoCode": "LI",
       "flag": "🇱🇮",
       "phonecode": "423",
-      "currency": "CHF"
+      "currency": "CHF",
+      "locales": [
+         {
+            "AR": "ليختنشتاين"
+         }
+      ]
    },
    {
       "name": "Lithuania",
       "isoCode": "LT",
       "flag": "🇱🇹",
       "phonecode": "370",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "ليتوانيا"
+         }
+      ]
    },
    {
       "name": "Luxembourg",
       "isoCode": "LU",
       "flag": "🇱🇺",
       "phonecode": "352",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "لوكسمبورغ"
+         }
+      ]
    },
    {
       "name": "Macau S.A.R.",
       "isoCode": "MO",
       "flag": "🇲🇴",
       "phonecode": "853",
-      "currency": "MOP"
+      "currency": "MOP",
+      "locales": [
+         {
+            "AR": "منطقة ماكاو الإدارية الخاصة"
+         }
+      ]
    },
    {
       "name": "Macedonia",
       "isoCode": "MK",
       "flag": "🇲🇰",
       "phonecode": "389",
-      "currency": "MKD"
+      "currency": "MKD",
+      "locales": [
+         {
+            "AR": "مقدونيا"
+         }
+      ]
    },
    {
       "name": "Madagascar",
       "isoCode": "MG",
       "flag": "🇲🇬",
       "phonecode": "261",
-      "currency": "MGA"
+      "currency": "MGA",
+      "locales": [
+         {
+            "AR": "مدغشقر"
+         }
+      ]
    },
    {
       "name": "Malawi",
       "isoCode": "MW",
       "flag": "🇲🇼",
       "phonecode": "265",
-      "currency": "MWK"
+      "currency": "MWK",
+      "locales": [
+         {
+            "AR": "ملاوي"
+         }
+      ]
    },
    {
       "name": "Malaysia",
       "isoCode": "MY",
       "flag": "🇲🇾",
       "phonecode": "60",
-      "currency": "MYR"
+      "currency": "MYR",
+      "locales": [
+         {
+            "AR": "ماليزيا"
+         }
+      ]
    },
    {
       "name": "Maldives",
       "isoCode": "MV",
       "flag": "🇲🇻",
       "phonecode": "960",
-      "currency": "MVR"
+      "currency": "MVR",
+      "locales": [
+         {
+            "AR": "جزر المالديف"
+         }
+      ]
    },
    {
       "name": "Mali",
       "isoCode": "ML",
       "flag": "🇲🇱",
       "phonecode": "223",
-      "currency": "XOF"
+      "currency": "XOF",
+      "locales": [
+         {
+            "AR": "مالي"
+         }
+      ]
    },
    {
       "name": "Malta",
       "isoCode": "MT",
       "flag": "🇲🇹",
       "phonecode": "356",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "مالطا"
+         }
+      ]
    },
    {
       "name": "Man (Isle of)",
       "isoCode": "IM",
       "flag": "🇮🇲",
       "phonecode": "+44-1624",
-      "currency": "GBP"
+      "currency": "GBP",
+      "locales": [
+         {
+            "AR": "مان (جزيرة)"
+         }
+      ]
    },
    {
       "name": "Marshall Islands",
       "isoCode": "MH",
       "flag": "🇲🇭",
       "phonecode": "692",
-      "currency": "USD"
+      "currency": "USD",
+      "locales": [
+         {
+            "AR": "جزر مارشال"
+         }
+      ]
    },
    {
       "name": "Martinique",
       "isoCode": "MQ",
       "flag": "🇲🇶",
       "phonecode": "596",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "مارتينيك"
+         }
+      ]
    },
    {
       "name": "Mauritania",
       "isoCode": "MR",
       "flag": "🇲🇷",
       "phonecode": "222",
-      "currency": "MRO"
+      "currency": "MRO",
+      "locales": [
+         {
+            "AR": "موريتانيا"
+         }
+      ]
    },
    {
       "name": "Mauritius",
       "isoCode": "MU",
       "flag": "🇲🇺",
       "phonecode": "230",
-      "currency": "MUR"
+      "currency": "MUR",
+      "locales": [
+         {
+            "AR": "موريشيوس"
+         }
+      ]
    },
    {
       "name": "Mayotte",
       "isoCode": "YT",
       "flag": "🇾🇹",
       "phonecode": "262",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "مايوت"
+         }
+      ]
    },
    {
       "name": "Mexico",
       "isoCode": "MX",
       "flag": "🇲🇽",
       "phonecode": "52",
-      "currency": "MXN"
+      "currency": "MXN",
+      "locales": [
+         {
+            "AR": "المكسيك"
+         }
+      ]
    },
    {
       "name": "Micronesia",
       "isoCode": "FM",
       "flag": "🇫🇲",
       "phonecode": "691",
-      "currency": "USD"
+      "currency": "USD",
+      "locales": [
+         {
+            "AR": "ميكرونيزيا"
+         }
+      ]
    },
    {
       "name": "Moldova",
       "isoCode": "MD",
       "flag": "🇲🇩",
       "phonecode": "373",
-      "currency": "MDL"
+      "currency": "MDL",
+      "locales": [
+         {
+            "AR": "مولدوفا"
+         }
+      ]
    },
    {
       "name": "Monaco",
       "isoCode": "MC",
       "flag": "🇲🇨",
       "phonecode": "377",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "موناكو"
+         }
+      ]
    },
    {
       "name": "Mongolia",
       "isoCode": "MN",
       "flag": "🇲🇳",
       "phonecode": "976",
-      "currency": "MNT"
+      "currency": "MNT",
+      "locales": [
+         {
+            "AR": "منغوليا"
+         }
+      ]
    },
    {
       "name": "Montenegro",
       "isoCode": "ME",
       "flag": "🇲🇪",
       "phonecode": "382",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "الجبل الأسود"
+         }
+      ]
    },
    {
       "name": "Montserrat",
       "isoCode": "MS",
       "flag": "🇲🇸",
       "phonecode": "+1-664",
-      "currency": "XCD"
+      "currency": "XCD",
+      "locales": [
+         {
+            "AR": "مونتسيرات"
+         }
+      ]
    },
    {
       "name": "Morocco",
       "isoCode": "MA",
       "flag": "🇲🇦",
       "phonecode": "212",
-      "currency": "MAD"
+      "currency": "MAD",
+      "locales": [
+         {
+            "AR": "المغرب"
+         }
+      ]
    },
    {
       "name": "Mozambique",
       "isoCode": "MZ",
       "flag": "🇲🇿",
       "phonecode": "258",
-      "currency": "MZN"
+      "currency": "MZN",
+      "locales": [
+         {
+            "AR": "موزمبيق"
+         }
+      ]
    },
    {
       "name": "Myanmar",
       "isoCode": "MM",
       "flag": "🇲🇲",
       "phonecode": "95",
-      "currency": "MMK"
+      "currency": "MMK",
+      "locales": [
+         {
+            "AR": "ميانمار"
+         }
+      ]
    },
    {
       "name": "Namibia",
       "isoCode": "NA",
       "flag": "🇳🇦",
       "phonecode": "264",
-      "currency": "NAD"
+      "currency": "NAD",
+      "locales": [
+         {
+            "AR": "ناميبيا"
+         }
+      ]
    },
    {
       "name": "Nauru",
       "isoCode": "NR",
       "flag": "🇳🇷",
       "phonecode": "674",
-      "currency": "AUD"
+      "currency": "AUD",
+      "locales": [
+         {
+            "AR": "ناورو"
+         }
+      ]
    },
    {
       "name": "Nepal",
       "isoCode": "NP",
       "flag": "🇳🇵",
       "phonecode": "977",
-      "currency": "NPR"
+      "currency": "NPR",
+      "locales": [
+         {
+            "AR": "نيبال"
+         }
+      ]
    },
    {
       "name": "Bonaire, Sint Eustatius and Saba",
       "isoCode": "BQ",
       "flag": "🇧🇶",
       "phonecode": "599",
-      "currency": "USD"
+      "currency": "USD",
+      "locales": [
+         {
+            "AR": "بونير، سينت أوستاتيوس وسابا"
+         }
+      ]
    },
    {
       "name": "Netherlands",
       "isoCode": "NL",
       "flag": "🇳🇱",
       "phonecode": "31",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "هولندا"
+         }
+      ]
    },
    {
       "name": "New Caledonia",
       "isoCode": "NC",
       "flag": "🇳🇨",
       "phonecode": "687",
-      "currency": "XPF"
+      "currency": "XPF",
+      "locales": [
+         {
+            "AR": "كاليدونيا الجديدة"
+         }
+      ]
    },
    {
       "name": "New Zealand",
       "isoCode": "NZ",
       "flag": "🇳🇿",
       "phonecode": "64",
-      "currency": "NZD"
+      "currency": "NZD",
+      "locales": [
+         {
+            "AR": "نيوزيلندا"
+         }
+      ]
    },
    {
       "name": "Nicaragua",
       "isoCode": "NI",
       "flag": "🇳🇮",
       "phonecode": "505",
-      "currency": "NIO"
+      "currency": "NIO",
+      "locales": [
+         {
+            "AR": "نيكاراغوا"
+         }
+      ]
    },
    {
       "name": "Niger",
       "isoCode": "NE",
       "flag": "🇳🇪",
       "phonecode": "227",
-      "currency": "XOF"
+      "currency": "XOF",
+      "locales": [
+         {
+            "AR": "النيجر"
+         }
+      ]
    },
    {
       "name": "Nigeria",
       "isoCode": "NG",
       "flag": "🇳🇬",
       "phonecode": "234",
-      "currency": "NGN"
+      "currency": "NGN",
+      "locales": [
+         {
+            "AR": "نيجيريا"
+         }
+      ]
    },
    {
       "name": "Niue",
       "isoCode": "NU",
       "flag": "🇳🇺",
       "phonecode": "683",
-      "currency": "NZD"
+      "currency": "NZD",
+      "locales": [
+         {
+            "AR": "نيوي"
+         }
+      ]
    },
    {
       "name": "Norfolk Island",
       "isoCode": "NF",
       "flag": "🇳🇫",
       "phonecode": "672",
-      "currency": "AUD"
+      "currency": "AUD",
+      "locales": [
+         {
+            "AR": "جزيرة نورفولك"
+         }
+      ]
    },
    {
       "name": "Northern Mariana Islands",
       "isoCode": "MP",
       "flag": "🇲🇵",
       "phonecode": "+1-670",
-      "currency": "USD"
+      "currency": "USD",
+      "locales": [
+         {
+            "AR": "جزر ماريانا الشمالية"
+         }
+      ]
    },
    {
       "name": "Norway",
       "isoCode": "NO",
       "flag": "🇳🇴",
       "phonecode": "47",
-      "currency": "NOK"
+      "currency": "NOK",
+      "locales": [
+         {
+            "AR": "النرويج"
+         }
+      ]
    },
    {
       "name": "Oman",
       "isoCode": "OM",
       "flag": "🇴🇲",
       "phonecode": "968",
-      "currency": "OMR"
+      "currency": "OMR",
+      "locales": [
+         {
+            "AR": "عمان"
+         }
+      ]
    },
    {
       "name": "Pakistan",
       "isoCode": "PK",
       "flag": "🇵🇰",
       "phonecode": "92",
-      "currency": "PKR"
+      "currency": "PKR",
+      "locales": [
+         {
+            "AR": "باكستان"
+         }
+      ]
    },
    {
       "name": "Palau",
       "isoCode": "PW",
       "flag": "🇵🇼",
       "phonecode": "680",
-      "currency": "USD"
+      "currency": "USD",
+      "locales": [
+         {
+            "AR": "بالاو"
+         }
+      ]
    },
    {
       "name": "Palestinian Territory Occupied",
       "isoCode": "PS",
       "flag": "🇵🇸",
       "phonecode": "970",
-      "currency": "ILS"
+      "currency": "ILS",
+      "locales": [
+         {
+            "AR": "الأراضي الفلسطينية المحتلة"
+         }
+      ]
    },
    {
       "name": "Panama",
       "isoCode": "PA",
       "flag": "🇵🇦",
       "phonecode": "507",
-      "currency": "PAB"
+      "currency": "PAB",
+      "locales": [
+         {
+            "AR": "بنما"
+         }
+      ]
    },
    {
       "name": "Papua new Guinea",
       "isoCode": "PG",
       "flag": "🇵🇬",
       "phonecode": "675",
-      "currency": "PGK"
+      "currency": "PGK",
+      "locales": [
+         {
+            "AR": "بابوا غينيا الجديدة"
+         }
+      ]
    },
    {
       "name": "Paraguay",
       "isoCode": "PY",
       "flag": "🇵🇾",
       "phonecode": "595",
-      "currency": "PYG"
+      "currency": "PYG",
+      "locales": [
+         {
+            "AR": "باراجواي"
+         }
+      ]
    },
    {
       "name": "Peru",
       "isoCode": "PE",
       "flag": "🇵🇪",
       "phonecode": "51",
-      "currency": "PEN"
+      "currency": "PEN",
+      "locales": [
+         {
+            "AR": "بيرو"
+         }
+      ]
    },
    {
       "name": "Philippines",
       "isoCode": "PH",
       "flag": "🇵🇭",
       "phonecode": "63",
-      "currency": "PHP"
+      "currency": "PHP",
+      "locales": [
+         {
+            "AR": "فيلبيني"
+         }
+      ]
    },
    {
       "name": "Pitcairn Island",
       "isoCode": "PN",
       "flag": "🇵🇳",
       "phonecode": "870",
-      "currency": "NZD"
+      "currency": "NZD",
+      "locales": [
+         {
+            "AR": "جزيرة بيتكيرن"
+         }
+      ]
    },
    {
       "name": "Poland",
       "isoCode": "PL",
       "flag": "🇵🇱",
       "phonecode": "48",
-      "currency": "PLN"
+      "currency": "PLN",
+      "locales": [
+         {
+            "AR": "بولندا"
+         }
+      ]
    },
    {
       "name": "Portugal",
       "isoCode": "PT",
       "flag": "🇵🇹",
       "phonecode": "351",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "البرتغال"
+         }
+      ]
    },
    {
       "name": "Puerto Rico",
       "isoCode": "PR",
       "flag": "🇵🇷",
       "phonecode": "+1-787 and 1-939",
-      "currency": "USD"
+      "currency": "USD",
+      "locales": [
+         {
+            "AR": "بورتوريكو"
+         }
+      ]
    },
    {
       "name": "Qatar",
       "isoCode": "QA",
       "flag": "🇶🇦",
       "phonecode": "974",
-      "currency": "QAR"
+      "currency": "QAR",
+      "locales": [
+         {
+            "AR": "قطر"
+         }
+      ]
    },
    {
       "name": "Reunion",
       "isoCode": "RE",
       "flag": "🇷🇪",
       "phonecode": "262",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "جمع شمل"
+         }
+      ]
    },
    {
       "name": "Romania",
       "isoCode": "RO",
       "flag": "🇷🇴",
       "phonecode": "40",
-      "currency": "RON"
+      "currency": "RON",
+      "locales": [
+         {
+            "AR": "رومانيا"
+         }
+      ]
    },
    {
       "name": "Russia",
       "isoCode": "RU",
       "flag": "🇷🇺",
       "phonecode": "7",
-      "currency": "RUB"
+      "currency": "RUB",
+      "locales": [
+         {
+            "AR": "روسيا"
+         }
+      ]
    },
    {
       "name": "Rwanda",
       "isoCode": "RW",
       "flag": "🇷🇼",
       "phonecode": "250",
-      "currency": "RWF"
+      "currency": "RWF",
+      "locales": [
+         {
+            "AR": "رواندا"
+         }
+      ]
    },
    {
       "name": "Saint Helena",
       "isoCode": "SH",
       "flag": "🇸🇭",
       "phonecode": "290",
-      "currency": "SHP"
+      "currency": "SHP",
+      "locales": [
+         {
+            "AR": "سانت هيلانة"
+         }
+      ]
    },
    {
       "name": "Saint Kitts And Nevis",
       "isoCode": "KN",
       "flag": "🇰🇳",
       "phonecode": "+1-869",
-      "currency": "XCD"
+      "currency": "XCD",
+      "locales": [
+         {
+            "AR": "سانت كيتس ونيفيس"
+         }
+      ]
    },
    {
       "name": "Saint Lucia",
       "isoCode": "LC",
       "flag": "🇱🇨",
       "phonecode": "+1-758",
-      "currency": "XCD"
+      "currency": "XCD",
+      "locales": [
+         {
+            "AR": "سانت لوسيا"
+         }
+      ]
    },
    {
       "name": "Saint Pierre and Miquelon",
       "isoCode": "PM",
       "flag": "🇵🇲",
       "phonecode": "508",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "سان بيير وميكلون"
+         }
+      ]
    },
    {
       "name": "Saint Vincent And The Grenadines",
       "isoCode": "VC",
       "flag": "🇻🇨",
       "phonecode": "+1-784",
-      "currency": "XCD"
+      "currency": "XCD",
+      "locales": [
+         {
+            "AR": "سانت فنسنت وجزر غرينادين"
+         }
+      ]
    },
    {
       "name": "Saint-Barthelemy",
       "isoCode": "BL",
       "flag": "🇧🇱",
       "phonecode": "590",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "سانت بارتيليمي"
+         }
+      ]
    },
    {
       "name": "Saint-Martin (French part)",
       "isoCode": "MF",
       "flag": "🇲🇫",
       "phonecode": "590",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "سانت مارتن (الجزء الفرنسي)"
+         }
+      ]
    },
    {
       "name": "Samoa",
       "isoCode": "WS",
       "flag": "🇼🇸",
       "phonecode": "685",
-      "currency": "WST"
+      "currency": "WST",
+      "locales": [
+         {
+            "AR": "ساموا"
+         }
+      ]
    },
    {
       "name": "San Marino",
       "isoCode": "SM",
       "flag": "🇸🇲",
       "phonecode": "378",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "سان مارينو"
+         }
+      ]
    },
    {
       "name": "Sao Tome and Principe",
       "isoCode": "ST",
       "flag": "🇸🇹",
       "phonecode": "239",
-      "currency": "STD"
+      "currency": "STD",
+      "locales": [
+         {
+            "AR": "سان تومي وبرينسيبي"
+         }
+      ]
    },
    {
       "name": "Saudi Arabia",
       "isoCode": "SA",
       "flag": "🇸🇦",
       "phonecode": "966",
-      "currency": "SAR"
+      "currency": "SAR",
+      "locales": [
+         {
+            "AR": "المملكة العربية السعودية"
+         }
+      ]
    },
    {
       "name": "Senegal",
       "isoCode": "SN",
       "flag": "🇸🇳",
       "phonecode": "221",
-      "currency": "XOF"
+      "currency": "XOF",
+      "locales": [
+         {
+            "AR": "السنغال"
+         }
+      ]
    },
    {
       "name": "Serbia",
       "isoCode": "RS",
       "flag": "🇷🇸",
       "phonecode": "381",
-      "currency": "RSD"
+      "currency": "RSD",
+      "locales": [
+         {
+            "AR": "صربيا"
+         }
+      ]
    },
    {
       "name": "Seychelles",
       "isoCode": "SC",
       "flag": "🇸🇨",
       "phonecode": "248",
-      "currency": "SCR"
+      "currency": "SCR",
+      "locales": [
+         {
+            "AR": "سيشيل"
+         }
+      ]
    },
    {
       "name": "Sierra Leone",
       "isoCode": "SL",
       "flag": "🇸🇱",
       "phonecode": "232",
-      "currency": "SLL"
+      "currency": "SLL",
+      "locales": [
+         {
+            "AR": "سيراليون"
+         }
+      ]
    },
    {
       "name": "Singapore",
       "isoCode": "SG",
       "flag": "🇸🇬",
       "phonecode": "65",
-      "currency": "SGD"
+      "currency": "SGD",
+      "locales": [
+         {
+            "AR": "سنغافورة"
+         }
+      ]
    },
    {
       "name": "Slovakia",
       "isoCode": "SK",
       "flag": "🇸🇰",
       "phonecode": "421",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "سلوفاكيا"
+         }
+      ]
    },
    {
       "name": "Slovenia",
       "isoCode": "SI",
       "flag": "🇸🇮",
       "phonecode": "386",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "سلوفينيا"
+         }
+      ]
    },
    {
       "name": "Solomon Islands",
       "isoCode": "SB",
       "flag": "🇸🇧",
       "phonecode": "677",
-      "currency": "SBD"
+      "currency": "SBD",
+      "locales": [
+         {
+            "AR": "جزر سليمان"
+         }
+      ]
    },
    {
       "name": "Somalia",
       "isoCode": "SO",
       "flag": "🇸🇴",
       "phonecode": "252",
-      "currency": "SOS"
+      "currency": "SOS",
+      "locales": [
+         {
+            "AR": "الصومال"
+         }
+      ]
    },
    {
       "name": "South Africa",
       "isoCode": "ZA",
       "flag": "🇿🇦",
       "phonecode": "27",
-      "currency": "ZAR"
+      "currency": "ZAR",
+      "locales": [
+         {
+            "AR": "جنوب أفريقيا"
+         }
+      ]
    },
    {
       "name": "South Georgia",
       "isoCode": "GS",
       "flag": "🇬🇸",
       "phonecode": "500",
-      "currency": "GBP"
+      "currency": "GBP",
+      "locales": [
+         {
+            "AR": "جورجيا الجنوبية"
+         }
+      ]
    },
    {
       "name": "South Sudan",
       "isoCode": "SS",
       "flag": "🇸🇸",
       "phonecode": "211",
-      "currency": "SSP"
+      "currency": "SSP",
+      "locales": [
+         {
+            "AR": "جنوب السودان"
+         }
+      ]
    },
    {
       "name": "Spain",
       "isoCode": "ES",
       "flag": "🇪🇸",
       "phonecode": "34",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "إسبانيا"
+         }
+      ]
    },
    {
       "name": "Sri Lanka",
       "isoCode": "LK",
       "flag": "🇱🇰",
       "phonecode": "94",
-      "currency": "LKR"
+      "currency": "LKR",
+      "locales": [
+         {
+            "AR": "سريلانكا"
+         }
+      ]
    },
    {
       "name": "Sudan",
       "isoCode": "SD",
       "flag": "🇸🇩",
       "phonecode": "249",
-      "currency": "SDG"
+      "currency": "SDG",
+      "locales": [
+         {
+            "AR": "السودان"
+         }
+      ]
    },
    {
       "name": "Suriname",
       "isoCode": "SR",
       "flag": "🇸🇷",
       "phonecode": "597",
-      "currency": "SRD"
+      "currency": "SRD",
+      "locales": [
+         {
+            "AR": "سورينام"
+         }
+      ]
    },
    {
       "name": "Svalbard And Jan Mayen Islands",
       "isoCode": "SJ",
       "flag": "🇸🇯",
       "phonecode": "47",
-      "currency": "NOK"
+      "currency": "NOK",
+      "locales": [
+         {
+            "AR": "جزر سفالبارد وجان ماين"
+         }
+      ]
    },
    {
       "name": "Swaziland",
       "isoCode": "SZ",
       "flag": "🇸🇿",
       "phonecode": "268",
-      "currency": "SZL"
+      "currency": "SZL",
+      "locales": [
+         {
+            "AR": "سوازيلاند"
+         }
+      ]
    },
    {
       "name": "Sweden",
       "isoCode": "SE",
       "flag": "🇸🇪",
       "phonecode": "46",
-      "currency": "SEK"
+      "currency": "SEK",
+      "locales": [
+         {
+            "AR": "السويد"
+         }
+      ]
    },
    {
       "name": "Switzerland",
       "isoCode": "CH",
       "flag": "🇨🇭",
       "phonecode": "41",
-      "currency": "CHF"
+      "currency": "CHF",
+      "locales": [
+         {
+            "AR": "سويسرا"
+         }
+      ]
    },
    {
       "name": "Syria",
       "isoCode": "SY",
       "flag": "🇸🇾",
       "phonecode": "963",
-      "currency": "SYP"
+      "currency": "SYP",
+      "locales": [
+         {
+            "AR": "سوريا"
+         }
+      ]
    },
    {
       "name": "Taiwan",
       "isoCode": "TW",
       "flag": "🇹🇼",
       "phonecode": "886",
-      "currency": "TWD"
+      "currency": "TWD",
+      "locales": [
+         {
+            "AR": "تايوان"
+         }
+      ]
    },
    {
       "name": "Tajikistan",
       "isoCode": "TJ",
       "flag": "🇹🇯",
       "phonecode": "992",
-      "currency": "TJS"
+      "currency": "TJS",
+      "locales": [
+         {
+            "AR": "طاجيكستان"
+         }
+      ]
    },
    {
       "name": "Tanzania",
       "isoCode": "TZ",
       "flag": "🇹🇿",
       "phonecode": "255",
-      "currency": "TZS"
+      "currency": "TZS",
+      "locales": [
+         {
+            "AR": "تنزانيا"
+         }
+      ]
    },
    {
       "name": "Thailand",
       "isoCode": "TH",
       "flag": "🇹🇭",
       "phonecode": "66",
-      "currency": "THB"
+      "currency": "THB",
+      "locales": [
+         {
+            "AR": "تايلاند"
+         }
+      ]
    },
    {
       "name": "Togo",
       "isoCode": "TG",
       "flag": "🇹🇬",
       "phonecode": "228",
-      "currency": "XOF"
+      "currency": "XOF",
+      "locales": [
+         {
+            "AR": "توغو"
+         }
+      ]
    },
    {
       "name": "Tokelau",
       "isoCode": "TK",
       "flag": "🇹🇰",
       "phonecode": "690",
-      "currency": "NZD"
+      "currency": "NZD",
+      "locales": [
+         {
+            "AR": "توكيلاو"
+         }
+      ]
    },
    {
       "name": "Tonga",
       "isoCode": "TO",
       "flag": "🇹🇴",
       "phonecode": "676",
-      "currency": "TOP"
+      "currency": "TOP",
+      "locales": [
+         {
+            "AR": "تونغا"
+         }
+      ]
    },
    {
       "name": "Trinidad And Tobago",
       "isoCode": "TT",
       "flag": "🇹🇹",
       "phonecode": "+1-868",
-      "currency": "TTD"
+      "currency": "TTD",
+      "locales": [
+         {
+            "AR": "ترينيداد وتوباغو"
+         }
+      ]
    },
    {
       "name": "Tunisia",
       "isoCode": "TN",
       "flag": "🇹🇳",
       "phonecode": "216",
-      "currency": "TND"
+      "currency": "TND",
+      "locales": [
+         {
+            "AR": "تونس"
+         }
+      ]
    },
    {
       "name": "Turkey",
       "isoCode": "TR",
       "flag": "🇹🇷",
       "phonecode": "90",
-      "currency": "TRY"
+      "currency": "TRY",
+      "locales": [
+         {
+            "AR": "ديك رومى"
+         }
+      ]
    },
    {
       "name": "Turkmenistan",
       "isoCode": "TM",
       "flag": "🇹🇲",
       "phonecode": "993",
-      "currency": "TMT"
+      "currency": "TMT",
+      "locales": [
+         {
+            "AR": "تركمانستان"
+         }
+      ]
    },
    {
       "name": "Turks And Caicos Islands",
       "isoCode": "TC",
       "flag": "🇹🇨",
       "phonecode": "+1-649",
-      "currency": "USD"
+      "currency": "USD",
+      "locales": [
+         {
+            "AR": "جزر تركس وكايكوس"
+         }
+      ]
    },
    {
       "name": "Tuvalu",
       "isoCode": "TV",
       "flag": "🇹🇻",
       "phonecode": "688",
-      "currency": "AUD"
+      "currency": "AUD",
+      "locales": [
+         {
+            "AR": "توفالو"
+         }
+      ]
    },
    {
       "name": "Uganda",
       "isoCode": "UG",
       "flag": "🇺🇬",
       "phonecode": "256",
-      "currency": "UGX"
+      "currency": "UGX",
+      "locales": [
+         {
+            "AR": "أوغندا"
+         }
+      ]
    },
    {
       "name": "Ukraine",
       "isoCode": "UA",
       "flag": "🇺🇦",
       "phonecode": "380",
-      "currency": "UAH"
+      "currency": "UAH",
+      "locales": [
+         {
+            "AR": "أوكرانيا"
+         }
+      ]
    },
    {
       "name": "United Arab Emirates",
       "isoCode": "AE",
       "flag": "🇦🇪",
       "phonecode": "971",
-      "currency": "AED"
+      "currency": "AED",
+      "locales": [
+         {
+            "AR": "الإمارات العربية المتحدة"
+         }
+      ]
    },
    {
       "name": "United Kingdom",
       "isoCode": "GB",
       "flag": "🇬🇧",
       "phonecode": "44",
-      "currency": "GBP"
+      "currency": "GBP",
+      "locales": [
+         {
+            "AR": "المملكة المتحدة"
+         }
+      ]
    },
    {
       "name": "United States",
       "isoCode": "US",
       "flag": "🇺🇸",
       "phonecode": "1",
-      "currency": "USD"
+      "currency": "USD",
+      "locales": [
+         {
+            "AR": "الولايات المتحدة"
+         }
+      ]
    },
    {
       "name": "United States Minor Outlying Islands",
       "isoCode": "UM",
       "flag": "🇺🇲",
       "phonecode": "1",
-      "currency": "USD"
+      "currency": "USD",
+      "locales": [
+         {
+            "AR": "جزر الولايات المتحدة النائية الصغيرة"
+         }
+      ]
    },
    {
       "name": "Uruguay",
       "isoCode": "UY",
       "flag": "🇺🇾",
       "phonecode": "598",
-      "currency": "UYU"
+      "currency": "UYU",
+      "locales": [
+         {
+            "AR": "أوروغواي"
+         }
+      ]
    },
    {
       "name": "Uzbekistan",
       "isoCode": "UZ",
       "flag": "🇺🇿",
       "phonecode": "998",
-      "currency": "UZS"
+      "currency": "UZS",
+      "locales": [
+         {
+            "AR": "أوزبكستان"
+         }
+      ]
    },
    {
       "name": "Vanuatu",
       "isoCode": "VU",
       "flag": "🇻🇺",
       "phonecode": "678",
-      "currency": "VUV"
+      "currency": "VUV",
+      "locales": [
+         {
+            "AR": "فانواتو"
+         }
+      ]
    },
    {
       "name": "Vatican City State (Holy See)",
       "isoCode": "VA",
       "flag": "🇻🇦",
       "phonecode": "379",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "دولة مدينة الفاتيكان (الكرسي الرسولي)"
+         }
+      ]
    },
    {
       "name": "Venezuela",
       "isoCode": "VE",
       "flag": "🇻🇪",
       "phonecode": "58",
-      "currency": "VEF"
+      "currency": "VEF",
+      "locales": [
+         {
+            "AR": "فنزويلا"
+         }
+      ]
    },
    {
       "name": "Vietnam",
       "isoCode": "VN",
       "flag": "🇻🇳",
       "phonecode": "84",
-      "currency": "VND"
+      "currency": "VND",
+      "locales": [
+         {
+            "AR": "فيتنام"
+         }
+      ]
    },
    {
       "name": "Virgin Islands (British)",
       "isoCode": "VG",
       "flag": "🇻🇬",
       "phonecode": "+1-284",
-      "currency": "USD"
+      "currency": "USD",
+      "locales": [
+         {
+            "AR": "جزر فيرجن (البريطانية)"
+         }
+      ]
    },
    {
       "name": "Virgin Islands (US)",
       "isoCode": "VI",
       "flag": "🇻🇮",
       "phonecode": "+1-340",
-      "currency": "USD"
+      "currency": "USD",
+      "locales": [
+         {
+            "AR": "جزر فيرجن (الولايات المتحدة)"
+         }
+      ]
    },
    {
       "name": "Wallis And Futuna Islands",
       "isoCode": "WF",
       "flag": "🇼🇫",
       "phonecode": "681",
-      "currency": "XPF"
+      "currency": "XPF",
+      "locales": [
+         {
+            "AR": "جزر واليس وفوتونا"
+         }
+      ]
    },
    {
       "name": "Western Sahara",
       "isoCode": "EH",
       "flag": "🇪🇭",
       "phonecode": "212",
-      "currency": "MAD"
+      "currency": "MAD",
+      "locales": [
+         {
+            "AR": "الصحراء الغربية"
+         }
+      ]
    },
    {
       "name": "Yemen",
       "isoCode": "YE",
       "flag": "🇾🇪",
       "phonecode": "967",
-      "currency": "YER"
+      "currency": "YER",
+      "locales": [
+         {
+            "AR": "اليمن"
+         }
+      ]
    },
    {
       "name": "Zambia",
       "isoCode": "ZM",
       "flag": "🇿🇲",
       "phonecode": "260",
-      "currency": "ZMW"
+      "currency": "ZMW",
+      "locales": [
+         {
+            "AR": "زامبيا"
+         }
+      ]
    },
    {
       "name": "Zimbabwe",
       "isoCode": "ZW",
       "flag": "🇿🇼",
       "phonecode": "263",
-      "currency": "ZWL"
+      "currency": "ZWL",
+      "locales": [
+         {
+            "AR": "زيمبابوي"
+         }
+      ]
    },
    {
       "name": "Kosovo",
       "isoCode": "XK",
       "flag": "🇽🇰",
       "phonecode": "383",
-      "currency": "EUR"
+      "currency": "EUR",
+      "locales": [
+         {
+            "AR": "كوسوفو"
+         }
+      ]
    },
    {
       "name": "Curaçao",
       "isoCode": "CW",
       "flag": "🇨🇼",
       "phonecode": "599",
-      "currency": "ANG"
+      "currency": "ANG",
+      "locales": [
+         {
+            "AR": "كوراساو"
+         }
+      ]
    },
    {
       "name": "Sint Maarten (Dutch part)",
       "isoCode": "SX",
       "flag": "🇸🇽",
       "phonecode": "1721",
-      "currency": "ANG"
+      "currency": "ANG",
+      "locales": [
+         {
+            "AR": "سينت مارتن (الجزء الهولندي)"
+         }
+      ]
    }
 ]

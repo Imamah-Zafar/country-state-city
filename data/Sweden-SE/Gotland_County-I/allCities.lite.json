@@ -2,26 +2,51 @@
    {
       "name": "Gotland",
       "countryCode": "SE",
-      "stateCode": "I"
+      "stateCode": "I",
+      "locales": [
+         {
+            "AR": "جوتلاند"
+         }
+      ]
    },
    {
       "name": "Hemse",
       "countryCode": "SE",
-      "stateCode": "I"
+      "stateCode": "I",
+      "locales": [
+         {
+            "AR": "هيمس"
+         }
+      ]
    },
    {
       "name": "Klintehamn",
       "countryCode": "SE",
-      "stateCode": "I"
+      "stateCode": "I",
+      "locales": [
+         {
+            "AR": "كلينتيهامن"
+         }
+      ]
    },
    {
       "name": "Vibble",
       "countryCode": "SE",
-      "stateCode": "I"
+      "stateCode": "I",
+      "locales": [
+         {
+            "AR": "اهتزاز"
+         }
+      ]
    },
    {
       "name": "Visby",
       "countryCode": "SE",
-      "stateCode": "I"
+      "stateCode": "I",
+      "locales": [
+         {
+            "AR": "فيسبي"
+         }
+      ]
    }
 ]

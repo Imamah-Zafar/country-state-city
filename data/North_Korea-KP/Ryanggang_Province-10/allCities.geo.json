@@ -4,27 +4,47 @@
       "countryCode": "KP",
       "stateCode": "10",
       "latitude": "41.40167000",
-      "longitude": "128.17778000"
+      "longitude": "128.17778000",
+      "locales": [
+         {
+            "AR": "هيسان"
+         }
+      ]
    },
    {
       "name": "Hyesan-dong",
       "countryCode": "KP",
       "stateCode": "10",
       "latitude": "41.39756000",
-      "longitude": "128.17873000"
+      "longitude": "128.17873000",
+      "locales": [
+         {
+            "AR": "هيسان دونغ"
+         }
+      ]
    },
    {
       "name": "Kapsan-ŭp",
       "countryCode": "KP",
       "stateCode": "10",
       "latitude": "41.09028000",
-      "longitude": "128.29333000"
+      "longitude": "128.29333000",
+      "locales": [
+         {
+            "AR": "كابسان ŭp"
+         }
+      ]
    },
    {
       "name": "Sŭngjibaegam",
       "countryCode": "KP",
       "stateCode": "10",
       "latitude": "41.24278000",
-      "longitude": "128.79889000"
+      "longitude": "128.79889000",
+      "locales": [
+         {
+            "AR": "ŭngjibaegam"
+         }
+      ]
    }
 ]

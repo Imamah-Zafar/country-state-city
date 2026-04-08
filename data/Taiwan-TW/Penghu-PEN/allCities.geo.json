@@ -4,13 +4,23 @@
       "countryCode": "TW",
       "stateCode": "PEN",
       "latitude": "23.56540000",
-      "longitude": "119.58627000"
+      "longitude": "119.58627000",
+      "locales": [
+         {
+            "AR": "ماجونج"
+         }
+      ]
    },
    {
       "name": "Penghu County",
       "countryCode": "TW",
       "stateCode": "PEN",
       "latitude": "23.57111000",
-      "longitude": "119.61138000"
+      "longitude": "119.61138000",
+      "locales": [
+         {
+            "AR": "مقاطعة بينغو"
+         }
+      ]
    }
 ]

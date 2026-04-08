@@ -2,11 +2,21 @@
    {
       "name": "Baidoa",
       "countryCode": "SO",
-      "stateCode": "BY"
+      "stateCode": "BY",
+      "locales": [
+         {
+            "AR": "بيدوا"
+         }
+      ]
    },
    {
       "name": "Buurhakaba",
       "countryCode": "SO",
-      "stateCode": "BY"
+      "stateCode": "BY",
+      "locales": [
+         {
+            "AR": "بورهاكابا"
+         }
+      ]
    }
 ]

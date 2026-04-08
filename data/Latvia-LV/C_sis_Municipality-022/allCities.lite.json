@@ -2,6 +2,11 @@
    {
       "name": "Cēsis",
       "countryCode": "LV",
-      "stateCode": "022"
+      "stateCode": "022",
+      "locales": [
+         {
+            "AR": "سيسيس"
+         }
+      ]
    }
 ]

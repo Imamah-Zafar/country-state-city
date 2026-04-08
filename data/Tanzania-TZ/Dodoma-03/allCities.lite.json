@@ -2,36 +2,71 @@
    {
       "name": "Dodoma",
       "countryCode": "TZ",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "دودوما"
+         }
+      ]
    },
    {
       "name": "Kibakwe",
       "countryCode": "TZ",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "كيباكوي"
+         }
+      ]
    },
    {
       "name": "Kisasa",
       "countryCode": "TZ",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "كيساسا"
+         }
+      ]
    },
    {
       "name": "Kondoa",
       "countryCode": "TZ",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "كوندوا"
+         }
+      ]
    },
    {
       "name": "Kongwa",
       "countryCode": "TZ",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "كونغوا"
+         }
+      ]
    },
    {
       "name": "Mpwapwa",
       "countryCode": "TZ",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "مبابوا"
+         }
+      ]
    },
    {
       "name": "Msanga",
       "countryCode": "TZ",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "مسانغا"
+         }
+      ]
    }
 ]

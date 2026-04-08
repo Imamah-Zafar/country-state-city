@@ -4,20 +4,35 @@
       "countryCode": "KE",
       "stateCode": "36",
       "latitude": "-0.16357000",
-      "longitude": "37.01773000"
+      "longitude": "37.01773000",
+      "locales": [
+         {
+            "AR": "نارو مورو"
+         }
+      ]
    },
    {
       "name": "Nyeri",
       "countryCode": "KE",
       "stateCode": "36",
       "latitude": "-0.42013000",
-      "longitude": "36.94759000"
+      "longitude": "36.94759000",
+      "locales": [
+         {
+            "AR": "نيري"
+         }
+      ]
    },
    {
       "name": "Othaya",
       "countryCode": "KE",
       "stateCode": "36",
       "latitude": "-0.54655000",
-      "longitude": "36.93178000"
+      "longitude": "36.93178000",
+      "locales": [
+         {
+            "AR": "عثيا"
+         }
+      ]
    }
 ]

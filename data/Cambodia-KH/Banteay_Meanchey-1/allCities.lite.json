@@ -2,26 +2,51 @@
    {
       "name": "Mongkol Borei",
       "countryCode": "KH",
-      "stateCode": "1"
+      "stateCode": "1",
+      "locales": [
+         {
+            "AR": "مونجكول بوري"
+         }
+      ]
    },
    {
       "name": "Paoy Paet",
       "countryCode": "KH",
-      "stateCode": "1"
+      "stateCode": "1",
+      "locales": [
+         {
+            "AR": "باوي بايت"
+         }
+      ]
    },
    {
       "name": "Sisophon",
       "countryCode": "KH",
-      "stateCode": "1"
+      "stateCode": "1",
+      "locales": [
+         {
+            "AR": "سيسوفون"
+         }
+      ]
    },
    {
       "name": "Srŏk Malai",
       "countryCode": "KH",
-      "stateCode": "1"
+      "stateCode": "1",
+      "locales": [
+         {
+            "AR": "سروك مالاي"
+         }
+      ]
    },
    {
       "name": "Srŏk Svay Chék",
       "countryCode": "KH",
-      "stateCode": "1"
+      "stateCode": "1",
+      "locales": [
+         {
+            "AR": "سروك سفاي تشيك"
+         }
+      ]
    }
 ]

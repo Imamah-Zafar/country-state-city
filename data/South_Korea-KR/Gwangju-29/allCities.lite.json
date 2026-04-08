@@ -2,16 +2,31 @@
    {
       "name": "Gwangju",
       "countryCode": "KR",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "غوانغجو"
+         }
+      ]
    },
    {
       "name": "Gwangsan-gu",
       "countryCode": "KR",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "جوانجسان غو"
+         }
+      ]
    },
    {
       "name": "Masan",
       "countryCode": "KR",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "ماسان"
+         }
+      ]
    }
 ]

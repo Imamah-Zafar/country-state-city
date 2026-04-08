@@ -2,41 +2,81 @@
    {
       "name": "Colón",
       "countryCode": "VE",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "كولون"
+         }
+      ]
    },
    {
       "name": "La Fría",
       "countryCode": "VE",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "لا فريا"
+         }
+      ]
    },
    {
       "name": "La Grita",
       "countryCode": "VE",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "لا جريتا"
+         }
+      ]
    },
    {
       "name": "Municipio José María Vargas",
       "countryCode": "VE",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "البلدية خوسيه ماريا فارغاس"
+         }
+      ]
    },
    {
       "name": "Rubio",
       "countryCode": "VE",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "روبيو"
+         }
+      ]
    },
    {
       "name": "San Antonio del Táchira",
       "countryCode": "VE",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "سان أنطونيو ديل تاتشيرا"
+         }
+      ]
    },
    {
       "name": "San Cristóbal",
       "countryCode": "VE",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "سان كريستوبال"
+         }
+      ]
    },
    {
       "name": "Táriba",
       "countryCode": "VE",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "طريبا"
+         }
+      ]
    }
 ]

@@ -4,13 +4,23 @@
       "countryCode": "BT",
       "stateCode": "22",
       "latitude": "27.07529000",
-      "longitude": "89.87688000"
+      "longitude": "89.87688000",
+      "locales": [
+         {
+            "AR": "داجا"
+         }
+      ]
    },
    {
       "name": "Wangdue Phodrang",
       "countryCode": "BT",
       "stateCode": "22",
       "latitude": "27.48615000",
-      "longitude": "89.89915000"
+      "longitude": "89.89915000",
+      "locales": [
+         {
+            "AR": "وانغدو فودرانج"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Ujar",
       "countryCode": "AZ",
-      "stateCode": "UCA"
+      "stateCode": "UCA",
+      "locales": [
+         {
+            "AR": "أوجار"
+         }
+      ]
    }
 ]

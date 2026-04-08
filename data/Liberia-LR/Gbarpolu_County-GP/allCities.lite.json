@@ -2,6 +2,11 @@
    {
       "name": "Bopolu",
       "countryCode": "LR",
-      "stateCode": "GP"
+      "stateCode": "GP",
+      "locales": [
+         {
+            "AR": "بوبولو"
+         }
+      ]
    }
 ]

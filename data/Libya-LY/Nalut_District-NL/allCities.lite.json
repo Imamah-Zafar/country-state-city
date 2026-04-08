@@ -2,11 +2,21 @@
    {
       "name": "Ghadāmis",
       "countryCode": "LY",
-      "stateCode": "NL"
+      "stateCode": "NL",
+      "locales": [
+         {
+            "AR": "غدامس"
+         }
+      ]
    },
    {
       "name": "Nālūt",
       "countryCode": "LY",
-      "stateCode": "NL"
+      "stateCode": "NL",
+      "locales": [
+         {
+            "AR": "نالوت"
+         }
+      ]
    }
 ]

@@ -2,31 +2,61 @@
    {
       "name": "Diffa",
       "countryCode": "NE",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "ديفا"
+         }
+      ]
    },
    {
       "name": "Département de Diffa",
       "countryCode": "NE",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "مقاطعة ديفا"
+         }
+      ]
    },
    {
       "name": "Département de Maïné-Soroa",
       "countryCode": "NE",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "مقاطعة ماين سوروا"
+         }
+      ]
    },
    {
       "name": "Département de Nguigmi",
       "countryCode": "NE",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "قسم دي نغويغمي"
+         }
+      ]
    },
    {
       "name": "Maïné Soroa",
       "countryCode": "NE",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "ماين سوروا"
+         }
+      ]
    },
    {
       "name": "Nguigmi",
       "countryCode": "NE",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "نغويغمي"
+         }
+      ]
    }
 ]

@@ -4,62 +4,107 @@
       "countryCode": "MU",
       "stateCode": "BL",
       "latitude": "-20.20814000",
-      "longitude": "57.40766000"
+      "longitude": "57.40766000",
+      "locales": [
+         {
+            "AR": "ألبيون"
+         }
+      ]
    },
    {
       "name": "Bambous",
       "countryCode": "MU",
       "stateCode": "BL",
       "latitude": "-20.25667000",
-      "longitude": "57.40611000"
+      "longitude": "57.40611000",
+      "locales": [
+         {
+            "AR": "بامبوس"
+         }
+      ]
    },
    {
       "name": "Cascavelle",
       "countryCode": "MU",
       "stateCode": "BL",
       "latitude": "-20.28694000",
-      "longitude": "57.40722000"
+      "longitude": "57.40722000",
+      "locales": [
+         {
+            "AR": "كاسكافيل"
+         }
+      ]
    },
    {
       "name": "Flic en Flac",
       "countryCode": "MU",
       "stateCode": "BL",
       "latitude": "-20.27417000",
-      "longitude": "57.36306000"
+      "longitude": "57.36306000",
+      "locales": [
+         {
+            "AR": "فليك إن فلاك"
+         }
+      ]
    },
    {
       "name": "Grande Rivière Noire",
       "countryCode": "MU",
       "stateCode": "BL",
       "latitude": "-20.36028000",
-      "longitude": "57.36611000"
+      "longitude": "57.36611000",
+      "locales": [
+         {
+            "AR": "غراند ريفيير نوار"
+         }
+      ]
    },
    {
       "name": "Gros Cailloux",
       "countryCode": "MU",
       "stateCode": "BL",
       "latitude": "-20.20722000",
-      "longitude": "57.43000000"
+      "longitude": "57.43000000",
+      "locales": [
+         {
+            "AR": "جروس كايلو"
+         }
+      ]
    },
    {
       "name": "Petite Case Noyale",
       "countryCode": "MU",
       "stateCode": "BL",
       "latitude": "-20.39306000",
-      "longitude": "57.36500000"
+      "longitude": "57.36500000",
+      "locales": [
+         {
+            "AR": "قضية صغيرة نويل"
+         }
+      ]
    },
    {
       "name": "Petite Rivière",
       "countryCode": "MU",
       "stateCode": "BL",
       "latitude": "-20.19551000",
-      "longitude": "57.44592000"
+      "longitude": "57.44592000",
+      "locales": [
+         {
+            "AR": "ريفيير الصغير"
+         }
+      ]
    },
    {
       "name": "Tamarin",
       "countryCode": "MU",
       "stateCode": "BL",
       "latitude": "-20.32556000",
-      "longitude": "57.37056000"
+      "longitude": "57.37056000",
+      "locales": [
+         {
+            "AR": "تمارين"
+         }
+      ]
    }
 ]

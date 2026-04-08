@@ -4,48 +4,83 @@
       "countryCode": "SO",
       "stateCode": "BR",
       "latitude": "9.49420000",
-      "longitude": "50.81220000"
+      "longitude": "50.81220000",
+      "locales": [
+         {
+            "AR": "بندربيلا"
+         }
+      ]
    },
    {
       "name": "Bargaal",
       "countryCode": "SO",
       "stateCode": "BR",
       "latitude": "11.28636000",
-      "longitude": "51.07730000"
+      "longitude": "51.07730000",
+      "locales": [
+         {
+            "AR": "برغل"
+         }
+      ]
    },
    {
       "name": "Bereeda",
       "countryCode": "SO",
       "stateCode": "BR",
       "latitude": "11.87037000",
-      "longitude": "51.05795000"
+      "longitude": "51.05795000",
+      "locales": [
+         {
+            "AR": "بريدة"
+         }
+      ]
    },
    {
       "name": "Bosaso",
       "countryCode": "SO",
       "stateCode": "BR",
       "latitude": "11.28421000",
-      "longitude": "49.18158000"
+      "longitude": "49.18158000",
+      "locales": [
+         {
+            "AR": "بوصاصو"
+         }
+      ]
    },
    {
       "name": "Caluula",
       "countryCode": "SO",
       "stateCode": "BR",
       "latitude": "11.96611000",
-      "longitude": "50.75694000"
+      "longitude": "50.75694000",
+      "locales": [
+         {
+            "AR": "كالولا"
+         }
+      ]
    },
    {
       "name": "Iskushuban",
       "countryCode": "SO",
       "stateCode": "BR",
       "latitude": "10.28370000",
-      "longitude": "50.23000000"
+      "longitude": "50.23000000",
+      "locales": [
+         {
+            "AR": "إسكوشوبان"
+         }
+      ]
    },
    {
       "name": "Qandala",
       "countryCode": "SO",
       "stateCode": "BR",
       "latitude": "11.47197000",
-      "longitude": "49.87282000"
+      "longitude": "49.87282000",
+      "locales": [
+         {
+            "AR": "قندالا"
+         }
+      ]
    }
 ]

@@ -2,46 +2,91 @@
    {
       "name": "Arcos de Valdevez",
       "countryCode": "PT",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "أركوس دي فالديفيز"
+         }
+      ]
    },
    {
       "name": "Caminha",
       "countryCode": "PT",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "كامينها"
+         }
+      ]
    },
    {
       "name": "Melgaço",
       "countryCode": "PT",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "ميلجاكو"
+         }
+      ]
    },
    {
       "name": "Monção",
       "countryCode": "PT",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "مونكاو"
+         }
+      ]
    },
    {
       "name": "Paredes de Coura",
       "countryCode": "PT",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "باريديس دي كورا"
+         }
+      ]
    },
    {
       "name": "Ponte da Barca",
       "countryCode": "PT",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "بونتي دا برشلونة"
+         }
+      ]
    },
    {
       "name": "Ponte de Lima",
       "countryCode": "PT",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "بونتي دي ليما"
+         }
+      ]
    },
    {
       "name": "Valença",
       "countryCode": "PT",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "فالينسا"
+         }
+      ]
    },
    {
       "name": "Viana do Castelo",
       "countryCode": "PT",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "فيانا دو كاستيلو"
+         }
+      ]
    }
 ]

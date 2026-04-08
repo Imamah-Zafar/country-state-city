@@ -2,16 +2,31 @@
    {
       "name": "Bled",
       "countryCode": "SI",
-      "stateCode": "003"
+      "stateCode": "003",
+      "locales": [
+         {
+            "AR": "بليد"
+         }
+      ]
    },
    {
       "name": "Kostanjevica na Krki",
       "countryCode": "SI",
-      "stateCode": "003"
+      "stateCode": "003",
+      "locales": [
+         {
+            "AR": "كوستانجيفيكا نا كركي"
+         }
+      ]
    },
    {
       "name": "Zasip",
       "countryCode": "SI",
-      "stateCode": "003"
+      "stateCode": "003",
+      "locales": [
+         {
+            "AR": "زسيب"
+         }
+      ]
    }
 ]

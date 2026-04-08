@@ -2,46 +2,91 @@
    {
       "name": "Acoyapa",
       "countryCode": "NI",
-      "stateCode": "CO"
+      "stateCode": "CO",
+      "locales": [
+         {
+            "AR": "أكويابا"
+         }
+      ]
    },
    {
       "name": "Comalapa",
       "countryCode": "NI",
-      "stateCode": "CO"
+      "stateCode": "CO",
+      "locales": [
+         {
+            "AR": "كومالابا"
+         }
+      ]
    },
    {
       "name": "Cuapa",
       "countryCode": "NI",
-      "stateCode": "CO"
+      "stateCode": "CO",
+      "locales": [
+         {
+            "AR": "كوبا"
+         }
+      ]
    },
    {
       "name": "El Ayote",
       "countryCode": "NI",
-      "stateCode": "CO"
+      "stateCode": "CO",
+      "locales": [
+         {
+            "AR": "العيوط"
+         }
+      ]
    },
    {
       "name": "Juigalpa",
       "countryCode": "NI",
-      "stateCode": "CO"
+      "stateCode": "CO",
+      "locales": [
+         {
+            "AR": "جويغالبا"
+         }
+      ]
    },
    {
       "name": "La Libertad",
       "countryCode": "NI",
-      "stateCode": "CO"
+      "stateCode": "CO",
+      "locales": [
+         {
+            "AR": "لا ليبرتاد"
+         }
+      ]
    },
    {
       "name": "Santo Domingo",
       "countryCode": "NI",
-      "stateCode": "CO"
+      "stateCode": "CO",
+      "locales": [
+         {
+            "AR": "سانتو دومينغو"
+         }
+      ]
    },
    {
       "name": "Santo Tomás",
       "countryCode": "NI",
-      "stateCode": "CO"
+      "stateCode": "CO",
+      "locales": [
+         {
+            "AR": "سانتو توماس"
+         }
+      ]
    },
    {
       "name": "Villa Sandino",
       "countryCode": "NI",
-      "stateCode": "CO"
+      "stateCode": "CO",
+      "locales": [
+         {
+            "AR": "فيلا ساندينو"
+         }
+      ]
    }
 ]

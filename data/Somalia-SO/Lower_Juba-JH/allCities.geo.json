@@ -4,20 +4,35 @@
       "countryCode": "SO",
       "stateCode": "JH",
       "latitude": "-1.21917000",
-      "longitude": "41.83725000"
+      "longitude": "41.83725000",
+      "locales": [
+         {
+            "AR": "بور جابو"
+         }
+      ]
    },
    {
       "name": "Jamaame",
       "countryCode": "SO",
       "stateCode": "JH",
       "latitude": "0.06968000",
-      "longitude": "42.74497000"
+      "longitude": "42.74497000",
+      "locales": [
+         {
+            "AR": "جامع"
+         }
+      ]
    },
    {
       "name": "Kismayo",
       "countryCode": "SO",
       "stateCode": "JH",
       "latitude": "-0.35817000",
-      "longitude": "42.54536000"
+      "longitude": "42.54536000",
+      "locales": [
+         {
+            "AR": "كيسمايو"
+         }
+      ]
    }
 ]

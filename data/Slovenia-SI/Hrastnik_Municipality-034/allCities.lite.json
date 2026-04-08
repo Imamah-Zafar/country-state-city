@@ -2,11 +2,21 @@
    {
       "name": "Dol pri Hrastniku",
       "countryCode": "SI",
-      "stateCode": "034"
+      "stateCode": "034",
+      "locales": [
+         {
+            "AR": "دول بري هراستنيكو"
+         }
+      ]
    },
    {
       "name": "Hrastnik",
       "countryCode": "SI",
-      "stateCode": "034"
+      "stateCode": "034",
+      "locales": [
+         {
+            "AR": "هراستنيك"
+         }
+      ]
    }
 ]

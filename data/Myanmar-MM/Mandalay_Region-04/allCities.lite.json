@@ -2,41 +2,81 @@
    {
       "name": "Kyaukse",
       "countryCode": "MM",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "كيوكسي"
+         }
+      ]
    },
    {
       "name": "Mandalay",
       "countryCode": "MM",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "ماندالاي"
+         }
+      ]
    },
    {
       "name": "Meiktila",
       "countryCode": "MM",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "ميكتيلا"
+         }
+      ]
    },
    {
       "name": "Mogok",
       "countryCode": "MM",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "موجوك"
+         }
+      ]
    },
    {
       "name": "Myingyan",
       "countryCode": "MM",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "مينجيان"
+         }
+      ]
    },
    {
       "name": "Nyaungshwe",
       "countryCode": "MM",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "نياونجشوي"
+         }
+      ]
    },
    {
       "name": "Pyin Oo Lwin",
       "countryCode": "MM",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "بين أو لوين"
+         }
+      ]
    },
    {
       "name": "Yamethin",
       "countryCode": "MM",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "ياميثين"
+         }
+      ]
    }
 ]

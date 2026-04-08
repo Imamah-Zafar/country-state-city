@@ -2,11 +2,21 @@
    {
       "name": "Andkhoy",
       "countryCode": "AF",
-      "stateCode": "FYB"
+      "stateCode": "FYB",
+      "locales": [
+         {
+            "AR": "اندخوي"
+         }
+      ]
    },
    {
       "name": "Maymana",
       "countryCode": "AF",
-      "stateCode": "FYB"
+      "stateCode": "FYB",
+      "locales": [
+         {
+            "AR": "ميمنة"
+         }
+      ]
    }
 ]

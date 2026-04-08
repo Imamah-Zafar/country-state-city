@@ -2,21 +2,41 @@
    {
       "name": "Minas de Corrales",
       "countryCode": "UY",
-      "stateCode": "RV"
+      "stateCode": "RV",
+      "locales": [
+         {
+            "AR": "ميناس دي كوراليس"
+         }
+      ]
    },
    {
       "name": "Rivera",
       "countryCode": "UY",
-      "stateCode": "RV"
+      "stateCode": "RV",
+      "locales": [
+         {
+            "AR": "ريفيرا"
+         }
+      ]
    },
    {
       "name": "Tranqueras",
       "countryCode": "UY",
-      "stateCode": "RV"
+      "stateCode": "RV",
+      "locales": [
+         {
+            "AR": "ترانكويراس"
+         }
+      ]
    },
    {
       "name": "Vichadero",
       "countryCode": "UY",
-      "stateCode": "RV"
+      "stateCode": "RV",
+      "locales": [
+         {
+            "AR": "فيتشاديرو"
+         }
+      ]
    }
 ]

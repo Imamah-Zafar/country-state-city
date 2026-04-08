@@ -2,6 +2,11 @@
    {
       "name": "Naxxar",
       "countryCode": "MT",
-      "stateCode": "38"
+      "stateCode": "38",
+      "locales": [
+         {
+            "AR": "ناكسسار"
+         }
+      ]
    }
 ]

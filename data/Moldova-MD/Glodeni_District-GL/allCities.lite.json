@@ -2,6 +2,11 @@
    {
       "name": "Glodeni",
       "countryCode": "MD",
-      "stateCode": "GL"
+      "stateCode": "GL",
+      "locales": [
+         {
+            "AR": "جلوديني"
+         }
+      ]
    }
 ]

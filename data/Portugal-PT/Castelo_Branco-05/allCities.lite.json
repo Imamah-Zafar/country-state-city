@@ -2,66 +2,131 @@
    {
       "name": "Aldeia de Joanes",
       "countryCode": "PT",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "ألديا دي جوانيس"
+         }
+      ]
    },
    {
       "name": "Belmonte",
       "countryCode": "PT",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "بلمونت"
+         }
+      ]
    },
    {
       "name": "Castelo Branco",
       "countryCode": "PT",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "كاستيلو برانكو"
+         }
+      ]
    },
    {
       "name": "Covilhã",
       "countryCode": "PT",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "كوفيلها"
+         }
+      ]
    },
    {
       "name": "Fundão",
       "countryCode": "PT",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "فونداو"
+         }
+      ]
    },
    {
       "name": "Idanha-A-Nova",
       "countryCode": "PT",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "إيدانها-أ-نوفا"
+         }
+      ]
    },
    {
       "name": "Oleiros",
       "countryCode": "PT",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "أوليروس"
+         }
+      ]
    },
    {
       "name": "Penamacor",
       "countryCode": "PT",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "بيناماكور"
+         }
+      ]
    },
    {
       "name": "Proença-a-Nova",
       "countryCode": "PT",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "بروينسا آ نوفا"
+         }
+      ]
    },
    {
       "name": "Sertã",
       "countryCode": "PT",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "سيرتا"
+         }
+      ]
    },
    {
       "name": "Teixoso",
       "countryCode": "PT",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "تيكسوسو"
+         }
+      ]
    },
    {
       "name": "Vila Velha de Ródão",
       "countryCode": "PT",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "فيلا فيلها دي روداو"
+         }
+      ]
    },
    {
       "name": "Vila de Rei",
       "countryCode": "PT",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "فيلا دي ري"
+         }
+      ]
    }
 ]

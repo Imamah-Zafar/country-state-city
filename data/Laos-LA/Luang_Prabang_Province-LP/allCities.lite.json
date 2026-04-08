@@ -2,6 +2,11 @@
    {
       "name": "Luang Prabang",
       "countryCode": "LA",
-      "stateCode": "LP"
+      "stateCode": "LP",
+      "locales": [
+         {
+            "AR": "لوانغ برابانغ"
+         }
+      ]
    }
 ]

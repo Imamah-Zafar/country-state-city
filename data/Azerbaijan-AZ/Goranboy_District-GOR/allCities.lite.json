@@ -2,11 +2,21 @@
    {
       "name": "Goranboy",
       "countryCode": "AZ",
-      "stateCode": "GOR"
+      "stateCode": "GOR",
+      "locales": [
+         {
+            "AR": "جورانبوي"
+         }
+      ]
    },
    {
       "name": "Qızılhacılı",
       "countryCode": "AZ",
-      "stateCode": "GOR"
+      "stateCode": "GOR",
+      "locales": [
+         {
+            "AR": "Qızılhacılı"
+         }
+      ]
    }
 ]

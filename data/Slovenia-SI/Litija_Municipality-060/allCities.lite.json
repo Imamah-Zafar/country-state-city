@@ -2,6 +2,11 @@
    {
       "name": "Litija",
       "countryCode": "SI",
-      "stateCode": "060"
+      "stateCode": "060",
+      "locales": [
+         {
+            "AR": "ليتيجا"
+         }
+      ]
    }
 ]

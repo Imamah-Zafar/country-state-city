@@ -4,48 +4,83 @@
       "countryCode": "UY",
       "stateCode": "FD",
       "latitude": "-34.41167000",
-      "longitude": "-56.40222000"
+      "longitude": "-56.40222000",
+      "locales": [
+         {
+            "AR": "25 أغسطس"
+         }
+      ]
    },
    {
       "name": "25 de Mayo",
       "countryCode": "UY",
       "stateCode": "FD",
       "latitude": "-34.18917000",
-      "longitude": "-56.33944000"
+      "longitude": "-56.33944000",
+      "locales": [
+         {
+            "AR": "25 دي مايو"
+         }
+      ]
    },
    {
       "name": "Alejandro Gallinal",
       "countryCode": "UY",
       "stateCode": "FD",
       "latitude": "-33.86252000",
-      "longitude": "-55.54264000"
+      "longitude": "-55.54264000",
+      "locales": [
+         {
+            "AR": "أليخاندرو جالينال"
+         }
+      ]
    },
    {
       "name": "Cardal",
       "countryCode": "UY",
       "stateCode": "FD",
       "latitude": "-34.29056000",
-      "longitude": "-56.38889000"
+      "longitude": "-56.38889000",
+      "locales": [
+         {
+            "AR": "كاردال"
+         }
+      ]
    },
    {
       "name": "Casupá",
       "countryCode": "UY",
       "stateCode": "FD",
       "latitude": "-34.09994000",
-      "longitude": "-55.64811000"
+      "longitude": "-55.64811000",
+      "locales": [
+         {
+            "AR": "كاسوبا"
+         }
+      ]
    },
    {
       "name": "Florida",
       "countryCode": "UY",
       "stateCode": "FD",
       "latitude": "-34.09556000",
-      "longitude": "-56.21417000"
+      "longitude": "-56.21417000",
+      "locales": [
+         {
+            "AR": "فلوريدا"
+         }
+      ]
    },
    {
       "name": "Sarandí Grande",
       "countryCode": "UY",
       "stateCode": "FD",
       "latitude": "-33.73333000",
-      "longitude": "-56.33333000"
+      "longitude": "-56.33333000",
+      "locales": [
+         {
+            "AR": "ساراندي غراندي"
+         }
+      ]
    }
 ]

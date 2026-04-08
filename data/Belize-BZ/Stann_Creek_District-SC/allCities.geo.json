@@ -4,13 +4,23 @@
       "countryCode": "BZ",
       "stateCode": "SC",
       "latitude": "16.96970000",
-      "longitude": "-88.23313000"
+      "longitude": "-88.23313000",
+      "locales": [
+         {
+            "AR": "دانجريجا"
+         }
+      ]
    },
    {
       "name": "Placencia",
       "countryCode": "BZ",
       "stateCode": "SC",
       "latitude": "16.51419000",
-      "longitude": "-88.36647000"
+      "longitude": "-88.36647000",
+      "locales": [
+         {
+            "AR": "المشيمة"
+         }
+      ]
    }
 ]

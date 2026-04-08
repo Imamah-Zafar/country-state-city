@@ -2,46 +2,91 @@
    {
       "name": "Banlung",
       "countryCode": "KH",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "بانلونج"
+         }
+      ]
    },
    {
       "name": "Lumphat",
       "countryCode": "KH",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "لمفات"
+         }
+      ]
    },
    {
       "name": "Srŏk Ban Lŭng",
       "countryCode": "KH",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "سروك بان لونج"
+         }
+      ]
    },
    {
       "name": "Srŏk Bâ Kêv",
       "countryCode": "KH",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "سروك با كيف"
+         }
+      ]
    },
    {
       "name": "Srŏk Koun Mom",
       "countryCode": "KH",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "سروك كون أمي"
+         }
+      ]
    },
    {
       "name": "Srŏk Ou Chum",
       "countryCode": "KH",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "سروك أو تشوم"
+         }
+      ]
    },
    {
       "name": "Srŏk Ou Ya Dav",
       "countryCode": "KH",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "سروك أو يا داف"
+         }
+      ]
    },
    {
       "name": "Srŏk Ta Vêng",
       "countryCode": "KH",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "سروك تا فينج"
+         }
+      ]
    },
    {
       "name": "Srŏk Ândong Méas",
       "countryCode": "KH",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "سروك أندونغ مياس"
+         }
+      ]
    }
 ]

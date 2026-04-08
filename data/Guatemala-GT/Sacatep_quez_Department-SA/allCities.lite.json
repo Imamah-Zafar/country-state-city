@@ -2,116 +2,231 @@
    {
       "name": "Alotenango",
       "countryCode": "GT",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "ألوتنانغو"
+         }
+      ]
    },
    {
       "name": "Antigua Guatemala",
       "countryCode": "GT",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "أنتيغوا غواتيمالا"
+         }
+      ]
    },
    {
       "name": "Ciudad Vieja",
       "countryCode": "GT",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "سيوداد فيجا"
+         }
+      ]
    },
    {
       "name": "Jocotenango",
       "countryCode": "GT",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "جوكوتنانغو"
+         }
+      ]
    },
    {
       "name": "Magdalena Milpas Altas",
       "countryCode": "GT",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "ماجدالينا ميلباس ألتاس"
+         }
+      ]
    },
    {
       "name": "Municipio de Alotenango",
       "countryCode": "GT",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "بلدية ألوتينانغو"
+         }
+      ]
    },
    {
       "name": "Municipio de Antigua Guatemala",
       "countryCode": "GT",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "بلدية أنتيغوا غواتيمالا"
+         }
+      ]
    },
    {
       "name": "Municipio de Ciudad Vieja",
       "countryCode": "GT",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "بلدية سيوداد فيجا"
+         }
+      ]
    },
    {
       "name": "Municipio de Jocotenango",
       "countryCode": "GT",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "بلدية جوكوتنانغو"
+         }
+      ]
    },
    {
       "name": "Municipio de Magdalena Milpas Altas",
       "countryCode": "GT",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "بلدية ماجدالينا ميلباس ألتاس"
+         }
+      ]
    },
    {
       "name": "Municipio de Santa Lucía Milpas Altas",
       "countryCode": "GT",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "بلدية سانتا لوسيا ميلباس ألتاس"
+         }
+      ]
    },
    {
       "name": "Municipio de Santa María de Jesús",
       "countryCode": "GT",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "بلدية سانتا ماريا دي خيسوس"
+         }
+      ]
    },
    {
       "name": "Pastores",
       "countryCode": "GT",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "القساوسة"
+         }
+      ]
    },
    {
       "name": "San Antonio Aguas Calientes",
       "countryCode": "GT",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "سان أنطونيو أغواس كالينتس"
+         }
+      ]
    },
    {
       "name": "San Bartolomé Milpas Altas",
       "countryCode": "GT",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "سان بارتولومي ميلباس ألتاس"
+         }
+      ]
    },
    {
       "name": "San Lucas Sacatepéquez",
       "countryCode": "GT",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "سان لوكاس ساكاتيبيكيز"
+         }
+      ]
    },
    {
       "name": "San Miguel Dueñas",
       "countryCode": "GT",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "سان ميغيل دوينياس"
+         }
+      ]
    },
    {
       "name": "Santa Catarina Barahona",
       "countryCode": "GT",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "سانتا كاتارينا باراهونا"
+         }
+      ]
    },
    {
       "name": "Santa Lucía Milpas Altas",
       "countryCode": "GT",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "سانتا لوسيا ميلباس ألتاس"
+         }
+      ]
    },
    {
       "name": "Santa María de Jesús",
       "countryCode": "GT",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "سانتا ماريا دي خيسوس"
+         }
+      ]
    },
    {
       "name": "Santiago Sacatepéquez",
       "countryCode": "GT",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "سانتياغو ساكاتيبيكيز"
+         }
+      ]
    },
    {
       "name": "Santo Domingo Xenacoj",
       "countryCode": "GT",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "سانتو دومينغو زيناكوج"
+         }
+      ]
    },
    {
       "name": "Sumpango",
       "countryCode": "GT",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "سومبانجو"
+         }
+      ]
    }
 ]

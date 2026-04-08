@@ -4,48 +4,83 @@
       "countryCode": "VN",
       "stateCode": "58",
       "latitude": "11.64711000",
-      "longitude": "106.60586000"
+      "longitude": "106.60586000",
+      "locales": [
+         {
+            "AR": "بينه لونج"
+         }
+      ]
    },
    {
       "name": "Don Luan",
       "countryCode": "VN",
       "stateCode": "58",
       "latitude": "11.53495000",
-      "longitude": "106.88324000"
+      "longitude": "106.88324000",
+      "locales": [
+         {
+            "AR": "دون لوان"
+         }
+      ]
    },
    {
       "name": "Huyện Bù Đốp",
       "countryCode": "VN",
       "stateCode": "58",
       "latitude": "12.00374000",
-      "longitude": "106.81545000"
+      "longitude": "106.81545000",
+      "locales": [
+         {
+            "AR": "Huyện Bù Đốp"
+         }
+      ]
    },
    {
       "name": "Huyện Chơn Thành",
       "countryCode": "VN",
       "stateCode": "58",
       "latitude": "11.46283000",
-      "longitude": "106.66655000"
+      "longitude": "106.66655000",
+      "locales": [
+         {
+            "AR": "هوين تشون ثانه"
+         }
+      ]
    },
    {
       "name": "Huyện Hớn Quản",
       "countryCode": "VN",
       "stateCode": "58",
       "latitude": "11.59718000",
-      "longitude": "106.62739000"
+      "longitude": "106.62739000",
+      "locales": [
+         {
+            "AR": "هوين هون كوين"
+         }
+      ]
    },
    {
       "name": "Huyện Đồng Phú",
       "countryCode": "VN",
       "stateCode": "58",
       "latitude": "11.50071000",
-      "longitude": "107.01192000"
+      "longitude": "107.01192000",
+      "locales": [
+         {
+            "AR": "هوين دونغ فو"
+         }
+      ]
    },
    {
       "name": "Thị Xã Phước Long",
       "countryCode": "VN",
       "stateCode": "58",
       "latitude": "11.81142000",
-      "longitude": "106.99670000"
+      "longitude": "106.99670000",
+      "locales": [
+         {
+            "AR": "Thị Xà Phước Long"
+         }
+      ]
    }
 ]

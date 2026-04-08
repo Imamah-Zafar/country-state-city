@@ -2,31 +2,61 @@
    {
       "name": "Boulsa",
       "countryCode": "BF",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "بولسا"
+         }
+      ]
    },
    {
       "name": "Kaya",
       "countryCode": "BF",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "كايا"
+         }
+      ]
    },
    {
       "name": "Kongoussi",
       "countryCode": "BF",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "كونغوسي"
+         }
+      ]
    },
    {
       "name": "Province du Bam",
       "countryCode": "BF",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "مقاطعة دو بام"
+         }
+      ]
    },
    {
       "name": "Province du Namentenga",
       "countryCode": "BF",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "مقاطعة دو نامنتينجا"
+         }
+      ]
    },
    {
       "name": "Province du Sanmatenga",
       "countryCode": "BF",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "مقاطعة دو سانماتينجا"
+         }
+      ]
    }
 ]

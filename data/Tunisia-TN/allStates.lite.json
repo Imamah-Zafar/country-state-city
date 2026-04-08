@@ -2,116 +2,231 @@
    {
       "name": "Tunis Governorate",
       "isoCode": "11",
-      "countryCode": "TN"
+      "countryCode": "TN",
+      "locales": [
+         {
+            "AR": "ولاية تونس"
+         }
+      ]
    },
    {
       "name": "Ariana Governorate",
       "isoCode": "12",
-      "countryCode": "TN"
+      "countryCode": "TN",
+      "locales": [
+         {
+            "AR": "محافظة أريانة"
+         }
+      ]
    },
    {
       "name": "Ben Arous Governorate",
       "isoCode": "13",
-      "countryCode": "TN"
+      "countryCode": "TN",
+      "locales": [
+         {
+            "AR": "ولاية بن عروس"
+         }
+      ]
    },
    {
       "name": "Manouba Governorate",
       "isoCode": "14",
-      "countryCode": "TN"
+      "countryCode": "TN",
+      "locales": [
+         {
+            "AR": "ولاية منوبة"
+         }
+      ]
    },
    {
       "name": "Zaghouan Governorate",
       "isoCode": "22",
-      "countryCode": "TN"
+      "countryCode": "TN",
+      "locales": [
+         {
+            "AR": "ولاية زغوان"
+         }
+      ]
    },
    {
       "name": "Bizerte Governorate",
       "isoCode": "23",
-      "countryCode": "TN"
+      "countryCode": "TN",
+      "locales": [
+         {
+            "AR": "ولاية بنزرت"
+         }
+      ]
    },
    {
       "name": "Kassrine",
       "isoCode": "31",
-      "countryCode": "TN"
+      "countryCode": "TN",
+      "locales": [
+         {
+            "AR": "القصرين"
+         }
+      ]
    },
    {
       "name": "Jendouba Governorate",
       "isoCode": "32",
-      "countryCode": "TN"
+      "countryCode": "TN",
+      "locales": [
+         {
+            "AR": "ولاية جندوبة"
+         }
+      ]
    },
    {
       "name": "Kef Governorate",
       "isoCode": "33",
-      "countryCode": "TN"
+      "countryCode": "TN",
+      "locales": [
+         {
+            "AR": "ولاية الكاف"
+         }
+      ]
    },
    {
       "name": "Siliana Governorate",
       "isoCode": "34",
-      "countryCode": "TN"
+      "countryCode": "TN",
+      "locales": [
+         {
+            "AR": "ولاية سليانة"
+         }
+      ]
    },
    {
       "name": "Kairouan Governorate",
       "isoCode": "41",
-      "countryCode": "TN"
+      "countryCode": "TN",
+      "locales": [
+         {
+            "AR": "ولاية القيروان"
+         }
+      ]
    },
    {
       "name": "Kasserine Governorate",
       "isoCode": "42",
-      "countryCode": "TN"
+      "countryCode": "TN",
+      "locales": [
+         {
+            "AR": "ولاية القصرين"
+         }
+      ]
    },
    {
       "name": "Sidi Bouzid Governorate",
       "isoCode": "43",
-      "countryCode": "TN"
+      "countryCode": "TN",
+      "locales": [
+         {
+            "AR": "ولاية سيدي بوزيد"
+         }
+      ]
    },
    {
       "name": "Sousse Governorate",
       "isoCode": "51",
-      "countryCode": "TN"
+      "countryCode": "TN",
+      "locales": [
+         {
+            "AR": "ولاية سوسة"
+         }
+      ]
    },
    {
       "name": "Monastir Governorate",
       "isoCode": "52",
-      "countryCode": "TN"
+      "countryCode": "TN",
+      "locales": [
+         {
+            "AR": "ولاية المنستير"
+         }
+      ]
    },
    {
       "name": "Mahdia Governorate",
       "isoCode": "53",
-      "countryCode": "TN"
+      "countryCode": "TN",
+      "locales": [
+         {
+            "AR": "ولاية المهدية"
+         }
+      ]
    },
    {
       "name": "Sfax Governorate",
       "isoCode": "61",
-      "countryCode": "TN"
+      "countryCode": "TN",
+      "locales": [
+         {
+            "AR": "ولاية صفاقس"
+         }
+      ]
    },
    {
       "name": "Gafsa Governorate",
       "isoCode": "71",
-      "countryCode": "TN"
+      "countryCode": "TN",
+      "locales": [
+         {
+            "AR": "ولاية قفصة"
+         }
+      ]
    },
    {
       "name": "Tozeur Governorate",
       "isoCode": "72",
-      "countryCode": "TN"
+      "countryCode": "TN",
+      "locales": [
+         {
+            "AR": "ولاية توزر"
+         }
+      ]
    },
    {
       "name": "Kebili Governorate",
       "isoCode": "73",
-      "countryCode": "TN"
+      "countryCode": "TN",
+      "locales": [
+         {
+            "AR": "ولاية قبلي"
+         }
+      ]
    },
    {
       "name": "Gabès Governorate",
       "isoCode": "81",
-      "countryCode": "TN"
+      "countryCode": "TN",
+      "locales": [
+         {
+            "AR": "ولاية قابس"
+         }
+      ]
    },
    {
       "name": "Medenine Governorate",
       "isoCode": "82",
-      "countryCode": "TN"
+      "countryCode": "TN",
+      "locales": [
+         {
+            "AR": "ولاية مدنين"
+         }
+      ]
    },
    {
       "name": "Tataouine Governorate",
       "isoCode": "83",
-      "countryCode": "TN"
+      "countryCode": "TN",
+      "locales": [
+         {
+            "AR": "ولاية تطاوين"
+         }
+      ]
    }
 ]

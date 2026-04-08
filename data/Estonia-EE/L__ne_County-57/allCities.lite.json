@@ -2,36 +2,71 @@
    {
       "name": "Haapsalu",
       "countryCode": "EE",
-      "stateCode": "57"
+      "stateCode": "57",
+      "locales": [
+         {
+            "AR": "هابسالو"
+         }
+      ]
    },
    {
       "name": "Haapsalu linn",
       "countryCode": "EE",
-      "stateCode": "57"
+      "stateCode": "57",
+      "locales": [
+         {
+            "AR": "هابسالو لين"
+         }
+      ]
    },
    {
       "name": "Hullo",
       "countryCode": "EE",
-      "stateCode": "57"
+      "stateCode": "57",
+      "locales": [
+         {
+            "AR": "يا مرحبا"
+         }
+      ]
    },
    {
       "name": "Lääne-Nigula vald",
       "countryCode": "EE",
-      "stateCode": "57"
+      "stateCode": "57",
+      "locales": [
+         {
+            "AR": "لين-نيجولا فالد"
+         }
+      ]
    },
    {
       "name": "Taebla",
       "countryCode": "EE",
-      "stateCode": "57"
+      "stateCode": "57",
+      "locales": [
+         {
+            "AR": "طيبة"
+         }
+      ]
    },
    {
       "name": "Uuemõisa",
       "countryCode": "EE",
-      "stateCode": "57"
+      "stateCode": "57",
+      "locales": [
+         {
+            "AR": "أويمويسا"
+         }
+      ]
    },
    {
       "name": "Vormsi vald",
       "countryCode": "EE",
-      "stateCode": "57"
+      "stateCode": "57",
+      "locales": [
+         {
+            "AR": "فورمسي فالد"
+         }
+      ]
    }
 ]

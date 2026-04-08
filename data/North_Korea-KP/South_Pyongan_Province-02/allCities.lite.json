@@ -2,41 +2,81 @@
    {
       "name": "Anju",
       "countryCode": "KP",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "أنجو"
+         }
+      ]
    },
    {
       "name": "Namp’o",
       "countryCode": "KP",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "نامبو"
+         }
+      ]
    },
    {
       "name": "P’yŏngsŏng",
       "countryCode": "KP",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "بيونجسونج"
+         }
+      ]
    },
    {
       "name": "Sangsŏng-ni",
       "countryCode": "KP",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "سانجسونج ني"
+         }
+      ]
    },
    {
       "name": "Sil-li",
       "countryCode": "KP",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "سيل لي"
+         }
+      ]
    },
    {
       "name": "Sinanju",
       "countryCode": "KP",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "سينانجو"
+         }
+      ]
    },
    {
       "name": "Sunch’ŏn",
       "countryCode": "KP",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "Sun'ŏn"
+         }
+      ]
    },
    {
       "name": "Yonggang-ŭp",
       "countryCode": "KP",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "يونغقانغ-ŭp"
+         }
+      ]
    }
 ]

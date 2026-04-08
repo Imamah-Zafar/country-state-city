@@ -2,6 +2,11 @@
    {
       "name": "Pesnica pri Mariboru",
       "countryCode": "SI",
-      "stateCode": "089"
+      "stateCode": "089",
+      "locales": [
+         {
+            "AR": "Pesnica pri Mariboru"
+         }
+      ]
    }
 ]

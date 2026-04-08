@@ -2,11 +2,21 @@
    {
       "name": "Jincheng",
       "countryCode": "TW",
-      "stateCode": "KIN"
+      "stateCode": "KIN",
+      "locales": [
+         {
+            "AR": "جينتشنغ"
+         }
+      ]
    },
    {
       "name": "Kinmen County",
       "countryCode": "TW",
-      "stateCode": "KIN"
+      "stateCode": "KIN",
+      "locales": [
+         {
+            "AR": "مقاطعة كينمن"
+         }
+      ]
    }
 ]

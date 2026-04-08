@@ -2,46 +2,91 @@
    {
       "name": "Agenebode",
       "countryCode": "NG",
-      "stateCode": "ED"
+      "stateCode": "ED",
+      "locales": [
+         {
+            "AR": "اجينبود"
+         }
+      ]
    },
    {
       "name": "Auchi",
       "countryCode": "NG",
-      "stateCode": "ED"
+      "stateCode": "ED",
+      "locales": [
+         {
+            "AR": "أوتشي"
+         }
+      ]
    },
    {
       "name": "Benin City",
       "countryCode": "NG",
-      "stateCode": "ED"
+      "stateCode": "ED",
+      "locales": [
+         {
+            "AR": "مدينة بنين"
+         }
+      ]
    },
    {
       "name": "Ekpoma",
       "countryCode": "NG",
-      "stateCode": "ED"
+      "stateCode": "ED",
+      "locales": [
+         {
+            "AR": "اكبوما"
+         }
+      ]
    },
    {
       "name": "Igarra",
       "countryCode": "NG",
-      "stateCode": "ED"
+      "stateCode": "ED",
+      "locales": [
+         {
+            "AR": "إيجارا"
+         }
+      ]
    },
    {
       "name": "Illushi",
       "countryCode": "NG",
-      "stateCode": "ED"
+      "stateCode": "ED",
+      "locales": [
+         {
+            "AR": "إيلوشي"
+         }
+      ]
    },
    {
       "name": "Siluko",
       "countryCode": "NG",
-      "stateCode": "ED"
+      "stateCode": "ED",
+      "locales": [
+         {
+            "AR": "سيلوكو"
+         }
+      ]
    },
    {
       "name": "Ubiaja",
       "countryCode": "NG",
-      "stateCode": "ED"
+      "stateCode": "ED",
+      "locales": [
+         {
+            "AR": "أوبياجا"
+         }
+      ]
    },
    {
       "name": "Uromi",
       "countryCode": "NG",
-      "stateCode": "ED"
+      "stateCode": "ED",
+      "locales": [
+         {
+            "AR": "أورومي"
+         }
+      ]
    }
 ]

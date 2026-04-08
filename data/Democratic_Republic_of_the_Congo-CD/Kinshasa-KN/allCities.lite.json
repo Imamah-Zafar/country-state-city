@@ -2,11 +2,21 @@
    {
       "name": "Kinshasa",
       "countryCode": "CD",
-      "stateCode": "KN"
+      "stateCode": "KN",
+      "locales": [
+         {
+            "AR": "كينشاسا"
+         }
+      ]
    },
    {
       "name": "Masina",
       "countryCode": "CD",
-      "stateCode": "KN"
+      "stateCode": "KN",
+      "locales": [
+         {
+            "AR": "ماسينا"
+         }
+      ]
    }
 ]

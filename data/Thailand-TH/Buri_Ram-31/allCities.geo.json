@@ -4,195 +4,335 @@
       "countryCode": "TH",
       "stateCode": "31",
       "latitude": "15.12363000",
-      "longitude": "103.18937000"
+      "longitude": "103.18937000",
+      "locales": [
+         {
+            "AR": "أمفوي بان دان"
+         }
+      ]
    },
    {
       "name": "Amphoe Ban Kruat",
       "countryCode": "TH",
       "stateCode": "31",
       "latitude": "14.39205000",
-      "longitude": "103.11494000"
+      "longitude": "103.11494000",
+      "locales": [
+         {
+            "AR": "أمفوي بان كروات"
+         }
+      ]
    },
    {
       "name": "Amphoe Ban Mai Chaiyaphot",
       "countryCode": "TH",
       "stateCode": "31",
       "latitude": "15.57857000",
-      "longitude": "102.84394000"
+      "longitude": "102.84394000",
+      "locales": [
+         {
+            "AR": "أمفوي بان ماي تشايافوت"
+         }
+      ]
    },
    {
       "name": "Amphoe Chaloem Phra Kiat",
       "countryCode": "TH",
       "stateCode": "31",
       "latitude": "14.55725000",
-      "longitude": "102.89878000"
+      "longitude": "102.89878000",
+      "locales": [
+         {
+            "AR": "أمفو شالوم فرا كيات"
+         }
+      ]
    },
    {
       "name": "Amphoe Chamni",
       "countryCode": "TH",
       "stateCode": "31",
       "latitude": "14.78636000",
-      "longitude": "102.85386000"
+      "longitude": "102.85386000",
+      "locales": [
+         {
+            "AR": "أمفوي شامني"
+         }
+      ]
    },
    {
       "name": "Amphoe Huai Rat",
       "countryCode": "TH",
       "stateCode": "31",
       "latitude": "15.00896000",
-      "longitude": "103.23499000"
+      "longitude": "103.23499000",
+      "locales": [
+         {
+            "AR": "أمفو هواي رات"
+         }
+      ]
    },
    {
       "name": "Amphoe Khaen Dong",
       "countryCode": "TH",
       "stateCode": "31",
       "latitude": "15.30620000",
-      "longitude": "103.13286000"
+      "longitude": "103.13286000",
+      "locales": [
+         {
+            "AR": "أمفو خاين دونغ"
+         }
+      ]
    },
    {
       "name": "Amphoe Khu Mueang",
       "countryCode": "TH",
       "stateCode": "31",
       "latitude": "15.26844000",
-      "longitude": "103.02717000"
+      "longitude": "103.02717000",
+      "locales": [
+         {
+            "AR": "أمفوي خو موينج"
+         }
+      ]
    },
    {
       "name": "Amphoe Krasang",
       "countryCode": "TH",
       "stateCode": "31",
       "latitude": "14.94167000",
-      "longitude": "103.31898000"
+      "longitude": "103.31898000",
+      "locales": [
+         {
+            "AR": "أمفو كراسانغ"
+         }
+      ]
    },
    {
       "name": "Amphoe Lahan Sai",
       "countryCode": "TH",
       "stateCode": "31",
       "latitude": "14.32194000",
-      "longitude": "102.87994000"
+      "longitude": "102.87994000",
+      "locales": [
+         {
+            "AR": "أمفوي لاهان ساي"
+         }
+      ]
    },
    {
       "name": "Amphoe Lam Plai Mat",
       "countryCode": "TH",
       "stateCode": "31",
       "latitude": "15.01688000",
-      "longitude": "102.87479000"
+      "longitude": "102.87479000",
+      "locales": [
+         {
+            "AR": "أمفو لام بلاي مات"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Buriram",
       "countryCode": "TH",
       "stateCode": "31",
       "latitude": "14.94078000",
-      "longitude": "103.06244000"
+      "longitude": "103.06244000",
+      "locales": [
+         {
+            "AR": "أمفو موينج بوريرام"
+         }
+      ]
    },
    {
       "name": "Amphoe Na Pho",
       "countryCode": "TH",
       "stateCode": "31",
       "latitude": "15.69565000",
-      "longitude": "102.93857000"
+      "longitude": "102.93857000",
+      "locales": [
+         {
+            "AR": "أمفو نا فو"
+         }
+      ]
    },
    {
       "name": "Amphoe Nang Rong",
       "countryCode": "TH",
       "stateCode": "31",
       "latitude": "14.63333000",
-      "longitude": "102.76667000"
+      "longitude": "102.76667000",
+      "locales": [
+         {
+            "AR": "أمفوي نانغ رونغ"
+         }
+      ]
    },
    {
       "name": "Amphoe Non Din Daeng",
       "countryCode": "TH",
       "stateCode": "31",
       "latitude": "14.22010000",
-      "longitude": "102.68233000"
+      "longitude": "102.68233000",
+      "locales": [
+         {
+            "AR": "أمفو نون دين داينج"
+         }
+      ]
    },
    {
       "name": "Amphoe Non Suwan",
       "countryCode": "TH",
       "stateCode": "31",
       "latitude": "14.55511000",
-      "longitude": "102.58339000"
+      "longitude": "102.58339000",
+      "locales": [
+         {
+            "AR": "أمفو غير سوان"
+         }
+      ]
    },
    {
       "name": "Amphoe Nong Hong",
       "countryCode": "TH",
       "stateCode": "31",
       "latitude": "14.86149000",
-      "longitude": "102.67080000"
+      "longitude": "102.67080000",
+      "locales": [
+         {
+            "AR": "أمفو نونج هونج"
+         }
+      ]
    },
    {
       "name": "Amphoe Nong Ki",
       "countryCode": "TH",
       "stateCode": "31",
       "latitude": "14.72696000",
-      "longitude": "102.55798000"
+      "longitude": "102.55798000",
+      "locales": [
+         {
+            "AR": "أمفو نونج كي"
+         }
+      ]
    },
    {
       "name": "Amphoe Pa Kham",
       "countryCode": "TH",
       "stateCode": "31",
       "latitude": "14.40000000",
-      "longitude": "102.66667000"
+      "longitude": "102.66667000",
+      "locales": [
+         {
+            "AR": "أمفوي با خام"
+         }
+      ]
    },
    {
       "name": "Amphoe Phlapphla Chai",
       "countryCode": "TH",
       "stateCode": "31",
       "latitude": "14.73299000",
-      "longitude": "103.17015000"
+      "longitude": "103.17015000",
+      "locales": [
+         {
+            "AR": "أمفو فلافلا تشاي"
+         }
+      ]
    },
    {
       "name": "Amphoe Phutthaisong",
       "countryCode": "TH",
       "stateCode": "31",
       "latitude": "15.53249000",
-      "longitude": "102.98701000"
+      "longitude": "102.98701000",
+      "locales": [
+         {
+            "AR": "أمفو فوثايسونج"
+         }
+      ]
    },
    {
       "name": "Amphoe Prakhon Chai",
       "countryCode": "TH",
       "stateCode": "31",
       "latitude": "14.61041000",
-      "longitude": "103.06054000"
+      "longitude": "103.06054000",
+      "locales": [
+         {
+            "AR": "أمفوي براخون تشاي"
+         }
+      ]
    },
    {
       "name": "Amphoe Satuek",
       "countryCode": "TH",
       "stateCode": "31",
       "latitude": "15.22699000",
-      "longitude": "103.33006000"
+      "longitude": "103.33006000",
+      "locales": [
+         {
+            "AR": "أمفو ساتوك"
+         }
+      ]
    },
    {
       "name": "Buri Ram",
       "countryCode": "TH",
       "stateCode": "31",
       "latitude": "14.99433000",
-      "longitude": "103.10392000"
+      "longitude": "103.10392000",
+      "locales": [
+         {
+            "AR": "بوري رام"
+         }
+      ]
    },
    {
       "name": "Nang Rong",
       "countryCode": "TH",
       "stateCode": "31",
       "latitude": "14.63770000",
-      "longitude": "102.79138000"
+      "longitude": "102.79138000",
+      "locales": [
+         {
+            "AR": "نانغ رونغ"
+         }
+      ]
    },
    {
       "name": "Nong Ki",
       "countryCode": "TH",
       "stateCode": "31",
       "latitude": "14.68679000",
-      "longitude": "102.53800000"
+      "longitude": "102.53800000",
+      "locales": [
+         {
+            "AR": "نونج كي"
+         }
+      ]
    },
    {
       "name": "Prakhon Chai",
       "countryCode": "TH",
       "stateCode": "31",
       "latitude": "14.60592000",
-      "longitude": "103.12081000"
+      "longitude": "103.12081000",
+      "locales": [
+         {
+            "AR": "براخون تشاي"
+         }
+      ]
    },
    {
       "name": "Satuek",
       "countryCode": "TH",
       "stateCode": "31",
       "latitude": "15.29703000",
-      "longitude": "103.29192000"
+      "longitude": "103.29192000",
+      "locales": [
+         {
+            "AR": "ساتوك"
+         }
+      ]
    }
 ]

@@ -2,26 +2,51 @@
    {
       "name": "Chama",
       "countryCode": "ZM",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "شاما"
+         }
+      ]
    },
    {
       "name": "Chinsali",
       "countryCode": "ZM",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "تشينسالي"
+         }
+      ]
    },
    {
       "name": "Isoka",
       "countryCode": "ZM",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "إيسوكا"
+         }
+      ]
    },
    {
       "name": "Mpika",
       "countryCode": "ZM",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "مبيكا"
+         }
+      ]
    },
    {
       "name": "Nakonde",
       "countryCode": "ZM",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "ناكوندي"
+         }
+      ]
    }
 ]

@@ -2,11 +2,21 @@
    {
       "name": "Koror",
       "countryCode": "PW",
-      "stateCode": "150"
+      "stateCode": "150",
+      "locales": [
+         {
+            "AR": "كورور"
+         }
+      ]
    },
    {
       "name": "Koror Town",
       "countryCode": "PW",
-      "stateCode": "150"
+      "stateCode": "150",
+      "locales": [
+         {
+            "AR": "مدينة كورور"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Port Louis",
       "countryCode": "MU",
-      "stateCode": "PL"
+      "stateCode": "PL",
+      "locales": [
+         {
+            "AR": "بورت لويس"
+         }
+      ]
    }
 ]

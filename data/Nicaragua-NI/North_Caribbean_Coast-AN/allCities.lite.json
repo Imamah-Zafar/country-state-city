@@ -2,31 +2,61 @@
    {
       "name": "Bonanza",
       "countryCode": "NI",
-      "stateCode": "AN"
+      "stateCode": "AN",
+      "locales": [
+         {
+            "AR": "بونانزا"
+         }
+      ]
    },
    {
       "name": "Prinzapolka",
       "countryCode": "NI",
-      "stateCode": "AN"
+      "stateCode": "AN",
+      "locales": [
+         {
+            "AR": "برينزابولكا"
+         }
+      ]
    },
    {
       "name": "Puerto Cabezas",
       "countryCode": "NI",
-      "stateCode": "AN"
+      "stateCode": "AN",
+      "locales": [
+         {
+            "AR": "بويرتو كابيزاس"
+         }
+      ]
    },
    {
       "name": "Siuna",
       "countryCode": "NI",
-      "stateCode": "AN"
+      "stateCode": "AN",
+      "locales": [
+         {
+            "AR": "سيونا"
+         }
+      ]
    },
    {
       "name": "Waslala",
       "countryCode": "NI",
-      "stateCode": "AN"
+      "stateCode": "AN",
+      "locales": [
+         {
+            "AR": "وصلة"
+         }
+      ]
    },
    {
       "name": "Waspán",
       "countryCode": "NI",
-      "stateCode": "AN"
+      "stateCode": "AN",
+      "locales": [
+         {
+            "AR": "واسبان"
+         }
+      ]
    }
 ]

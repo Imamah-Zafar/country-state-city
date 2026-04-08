@@ -4,13 +4,23 @@
       "countryCode": "GY",
       "stateCode": "MA",
       "latitude": "6.57633000",
-      "longitude": "-57.80486000"
+      "longitude": "-57.80486000",
+      "locales": [
+         {
+            "AR": "قرية ماهايكوني"
+         }
+      ]
    },
    {
       "name": "Rosignol",
       "countryCode": "GY",
       "stateCode": "MA",
       "latitude": "6.27095000",
-      "longitude": "-57.53697000"
+      "longitude": "-57.53697000",
+      "locales": [
+         {
+            "AR": "روسينول"
+         }
+      ]
    }
 ]

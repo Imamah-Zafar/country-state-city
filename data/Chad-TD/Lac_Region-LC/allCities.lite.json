@@ -2,6 +2,11 @@
    {
       "name": "Bol",
       "countryCode": "TD",
-      "stateCode": "LC"
+      "stateCode": "LC",
+      "locales": [
+         {
+            "AR": "بول"
+         }
+      ]
    }
 ]

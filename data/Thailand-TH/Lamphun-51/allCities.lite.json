@@ -2,56 +2,111 @@
    {
       "name": "Amphoe Ban Hong",
       "countryCode": "TH",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "أمفوي بان هونغ"
+         }
+      ]
    },
    {
       "name": "Amphoe Ban Thi",
       "countryCode": "TH",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "أمفوي بان ثي"
+         }
+      ]
    },
    {
       "name": "Amphoe Li",
       "countryCode": "TH",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "أمفو لي"
+         }
+      ]
    },
    {
       "name": "Amphoe Mae Tha",
       "countryCode": "TH",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "أمفو ماي ثا"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Lamphun",
       "countryCode": "TH",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "أمفوي موينج لامفون"
+         }
+      ]
    },
    {
       "name": "Amphoe Pa Sang",
       "countryCode": "TH",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "أمفو با سانغ"
+         }
+      ]
    },
    {
       "name": "Amphoe Thung Hua Chang",
       "countryCode": "TH",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "أمفوي ثونج هوا تشانغ"
+         }
+      ]
    },
    {
       "name": "Amphoe Wiang Nong Long",
       "countryCode": "TH",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "أمفوي ويانج نونج لونج"
+         }
+      ]
    },
    {
       "name": "Lamphun",
       "countryCode": "TH",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "لامفون"
+         }
+      ]
    },
    {
       "name": "Mae Tha",
       "countryCode": "TH",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "ماي ثا"
+         }
+      ]
    },
    {
       "name": "Pa Sang",
       "countryCode": "TH",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "با سانغ"
+         }
+      ]
    }
 ]

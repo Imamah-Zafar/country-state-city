@@ -2,2671 +2,5341 @@
    {
       "name": "Abbeville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "أبفيل"
+         }
+      ]
    },
    {
       "name": "Acworth",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "اكورث"
+         }
+      ]
    },
    {
       "name": "Adairsville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "أديرسفيل"
+         }
+      ]
    },
    {
       "name": "Adel",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "عادل"
+         }
+      ]
    },
    {
       "name": "Alamo",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ألامو"
+         }
+      ]
    },
    {
       "name": "Albany",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ألباني"
+         }
+      ]
    },
    {
       "name": "Alma",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ألما"
+         }
+      ]
    },
    {
       "name": "Alpharetta",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ألفاريتا"
+         }
+      ]
    },
    {
       "name": "Alto",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ألتو"
+         }
+      ]
    },
    {
       "name": "Americus",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "أميريكوس"
+         }
+      ]
    },
    {
       "name": "Appling County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة أبلينج"
+         }
+      ]
    },
    {
       "name": "Aragon",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "أراغون"
+         }
+      ]
    },
    {
       "name": "Arcade",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "أركيد"
+         }
+      ]
    },
    {
       "name": "Arlington",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "أرلينغتون"
+         }
+      ]
    },
    {
       "name": "Ashburn",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "أشبورن"
+         }
+      ]
    },
    {
       "name": "Athens",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "أثينا"
+         }
+      ]
    },
    {
       "name": "Atkinson County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة أتكينسون"
+         }
+      ]
    },
    {
       "name": "Atlanta",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "أتلانتا"
+         }
+      ]
    },
    {
       "name": "Auburn",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "بني محمر"
+         }
+      ]
    },
    {
       "name": "Augusta",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "أوغستا"
+         }
+      ]
    },
    {
       "name": "Austell",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "أوستل"
+         }
+      ]
    },
    {
       "name": "Avondale Estates",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "عقارات أفونديل"
+         }
+      ]
    },
    {
       "name": "Bacon County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة بيكون"
+         }
+      ]
    },
    {
       "name": "Bainbridge",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "بينبريدج"
+         }
+      ]
    },
    {
       "name": "Baker County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة بيكر"
+         }
+      ]
    },
    {
       "name": "Baldwin",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "بالدوين"
+         }
+      ]
    },
    {
       "name": "Baldwin County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة بالدوين"
+         }
+      ]
    },
    {
       "name": "Ball Ground",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "أرض الكرة"
+         }
+      ]
    },
    {
       "name": "Banks County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة البنوك"
+         }
+      ]
    },
    {
       "name": "Barnesville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "بارنسفيل"
+         }
+      ]
    },
    {
       "name": "Barrow County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة بارو"
+         }
+      ]
    },
    {
       "name": "Bartow County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة بارتو"
+         }
+      ]
    },
    {
       "name": "Baxley",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "باكسلي"
+         }
+      ]
    },
    {
       "name": "Belvedere Park",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "حديقة بلفيدير"
+         }
+      ]
    },
    {
       "name": "Ben Hill County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة بن هيل"
+         }
+      ]
    },
    {
       "name": "Berkeley Lake",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "بحيرة بيركلي"
+         }
+      ]
    },
    {
       "name": "Berrien County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة بيرين"
+         }
+      ]
    },
    {
       "name": "Bibb County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة بيب"
+         }
+      ]
    },
    {
       "name": "Blackshear",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "بلاكشير"
+         }
+      ]
    },
    {
       "name": "Blairsville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "بليرسفيل"
+         }
+      ]
    },
    {
       "name": "Blakely",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "بلاكلي"
+         }
+      ]
    },
    {
       "name": "Bleckley County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة بلاكلي"
+         }
+      ]
    },
    {
       "name": "Bloomingdale",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "بلومينغديل"
+         }
+      ]
    },
    {
       "name": "Blue Ridge",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "بلو ريدج"
+         }
+      ]
    },
    {
       "name": "Bogart",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "بوجارت"
+         }
+      ]
    },
    {
       "name": "Bonanza",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "بونانزا"
+         }
+      ]
    },
    {
       "name": "Boston",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "بوسطن"
+         }
+      ]
    },
    {
       "name": "Bowdon",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "بودون"
+         }
+      ]
    },
    {
       "name": "Brantley County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة برانتلي"
+         }
+      ]
    },
    {
       "name": "Braselton",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "برازلتون"
+         }
+      ]
    },
    {
       "name": "Bremen",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "بريمن"
+         }
+      ]
    },
    {
       "name": "Brookhaven",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "بروكهافن"
+         }
+      ]
    },
    {
       "name": "Brooklet",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "بروكليت"
+         }
+      ]
    },
    {
       "name": "Brooks County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة بروكس"
+         }
+      ]
    },
    {
       "name": "Broxton",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "بروكستون"
+         }
+      ]
    },
    {
       "name": "Brunswick",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "برونزويك"
+         }
+      ]
    },
    {
       "name": "Bryan County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة بريان"
+         }
+      ]
    },
    {
       "name": "Buchanan",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "بوكانان"
+         }
+      ]
    },
    {
       "name": "Buena Vista",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "بوينا فيستا"
+         }
+      ]
    },
    {
       "name": "Buford",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "بوفورد"
+         }
+      ]
    },
    {
       "name": "Bulloch County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة بولوك"
+         }
+      ]
    },
    {
       "name": "Burke County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة بورك"
+         }
+      ]
    },
    {
       "name": "Butler",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "كبير الخدم"
+         }
+      ]
    },
    {
       "name": "Butts County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة بوتس"
+         }
+      ]
    },
    {
       "name": "Byron",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "بايرون"
+         }
+      ]
    },
    {
       "name": "Cairo",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "القاهرة"
+         }
+      ]
    },
    {
       "name": "Calhoun",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "كالهون"
+         }
+      ]
    },
    {
       "name": "Calhoun County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة كالهون"
+         }
+      ]
    },
    {
       "name": "Camden County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة كامدن"
+         }
+      ]
    },
    {
       "name": "Camilla",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "كاميلا"
+         }
+      ]
    },
    {
       "name": "Candler County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة كاندلر"
+         }
+      ]
    },
    {
       "name": "Candler-McAfee",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "كاندلر مكافي"
+         }
+      ]
    },
    {
       "name": "Canton",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "كانتون"
+         }
+      ]
    },
    {
       "name": "Carnesville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "كارنسفيل"
+         }
+      ]
    },
    {
       "name": "Carroll County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة كارول"
+         }
+      ]
    },
    {
       "name": "Carrollton",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "كارولتون"
+         }
+      ]
    },
    {
       "name": "Cartersville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "كارترزفيل"
+         }
+      ]
    },
    {
       "name": "Catoosa County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة كاتوسا"
+         }
+      ]
    },
    {
       "name": "Cave Spring",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ربيع الكهف"
+         }
+      ]
    },
    {
       "name": "Cedartown",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "سيدارتاون"
+         }
+      ]
    },
    {
       "name": "Centerville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "سنترفيل"
+         }
+      ]
    },
    {
       "name": "Chamblee",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "شامبلي"
+         }
+      ]
    },
    {
       "name": "Charlton County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة تشارلتون"
+         }
+      ]
    },
    {
       "name": "Chatham County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة تشاتام"
+         }
+      ]
    },
    {
       "name": "Chatsworth",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "تشاتسوورث"
+         }
+      ]
    },
    {
       "name": "Chattahoochee County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة تشاتاهوتشي"
+         }
+      ]
    },
    {
       "name": "Chattahoochee Hills",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "تشاتاهوتشي هيلز"
+         }
+      ]
    },
    {
       "name": "Chattanooga Valley",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "وادي تشاتانوغا"
+         }
+      ]
    },
    {
       "name": "Chattooga County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة تشاتوغا"
+         }
+      ]
    },
    {
       "name": "Cherokee County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة شيروكي"
+         }
+      ]
    },
    {
       "name": "Chester",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "تشيستر"
+         }
+      ]
    },
    {
       "name": "Chickamauga",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "تشيكاماوجا"
+         }
+      ]
    },
    {
       "name": "Clarke County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة كلارك"
+         }
+      ]
    },
    {
       "name": "Clarkesville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "كلاركسفيل"
+         }
+      ]
    },
    {
       "name": "Clarkston",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "كلاركستون"
+         }
+      ]
    },
    {
       "name": "Claxton",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "كلاكستون"
+         }
+      ]
    },
    {
       "name": "Clay County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة كلاي"
+         }
+      ]
    },
    {
       "name": "Clayton",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "كلايتون"
+         }
+      ]
    },
    {
       "name": "Clayton County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة كلايتون"
+         }
+      ]
    },
    {
       "name": "Cleveland",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "كليفلاند"
+         }
+      ]
    },
    {
       "name": "Clinch County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة كلينش"
+         }
+      ]
    },
    {
       "name": "Cobb County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة كوب"
+         }
+      ]
    },
    {
       "name": "Cochran",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "كوكران"
+         }
+      ]
    },
    {
       "name": "Coffee County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة القهوة"
+         }
+      ]
    },
    {
       "name": "College Park",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "كوليدج بارك"
+         }
+      ]
    },
    {
       "name": "Colquitt",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "كولكيت"
+         }
+      ]
    },
    {
       "name": "Colquitt County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة كولكيت"
+         }
+      ]
    },
    {
       "name": "Columbia County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة كولومبيا"
+         }
+      ]
    },
    {
       "name": "Columbus",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "كولومبوس"
+         }
+      ]
    },
    {
       "name": "Comer",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "قادم"
+         }
+      ]
    },
    {
       "name": "Commerce",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "تجارة"
+         }
+      ]
    },
    {
       "name": "Conley",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "كونلي"
+         }
+      ]
    },
    {
       "name": "Conyers",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "كونيرز"
+         }
+      ]
    },
    {
       "name": "Cook County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة كوك"
+         }
+      ]
    },
    {
       "name": "Cordele",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "كورديل"
+         }
+      ]
    },
    {
       "name": "Cornelia",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "كورنيليا"
+         }
+      ]
    },
    {
       "name": "Country Club Estates",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "عقارات النادي الريفي"
+         }
+      ]
    },
    {
       "name": "Covington",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "كوفينجتون"
+         }
+      ]
    },
    {
       "name": "Coweta County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة كويتا"
+         }
+      ]
    },
    {
       "name": "Crawford County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة كروفورد"
+         }
+      ]
    },
    {
       "name": "Crawfordville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "كروفوردفيل"
+         }
+      ]
    },
    {
       "name": "Crisp County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة كريسب"
+         }
+      ]
    },
    {
       "name": "Cumming",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "كومينغ"
+         }
+      ]
    },
    {
       "name": "Cusseta",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "كوسيتا"
+         }
+      ]
    },
    {
       "name": "Cuthbert",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "كوثبرت"
+         }
+      ]
    },
    {
       "name": "Dacula",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "داكولا"
+         }
+      ]
    },
    {
       "name": "Dade County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة داد"
+         }
+      ]
    },
    {
       "name": "Dahlonega",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "داهلونيجا"
+         }
+      ]
    },
    {
       "name": "Dallas",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "دالاس"
+         }
+      ]
    },
    {
       "name": "Dalton",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "دالتون"
+         }
+      ]
    },
    {
       "name": "Danielsville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "دانيلسفيل"
+         }
+      ]
    },
    {
       "name": "Darien",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "دارين"
+         }
+      ]
    },
    {
       "name": "Davisboro",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ديفيسبورو"
+         }
+      ]
    },
    {
       "name": "Dawson",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "داوسون"
+         }
+      ]
    },
    {
       "name": "Dawson County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة داوسون"
+         }
+      ]
    },
    {
       "name": "Dawsonville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "داوسونفيل"
+         }
+      ]
    },
    {
       "name": "DeKalb County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة ديكالب"
+         }
+      ]
    },
    {
       "name": "Decatur",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ديكاتور"
+         }
+      ]
    },
    {
       "name": "Decatur County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة ديكاتور"
+         }
+      ]
    },
    {
       "name": "Deenwood",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "دينوود"
+         }
+      ]
    },
    {
       "name": "Demorest",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ديمورست"
+         }
+      ]
    },
    {
       "name": "Dock Junction",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "دوك جانكشن"
+         }
+      ]
    },
    {
       "name": "Dodge County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة دودج"
+         }
+      ]
    },
    {
       "name": "Donalsonville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "دونالسونفيل"
+         }
+      ]
    },
    {
       "name": "Dooly County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة دولي"
+         }
+      ]
    },
    {
       "name": "Doraville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "دورافيل"
+         }
+      ]
    },
    {
       "name": "Dougherty County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة دوجيرتي"
+         }
+      ]
    },
    {
       "name": "Douglas",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "دوغلاس"
+         }
+      ]
    },
    {
       "name": "Douglas County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة دوغلاس"
+         }
+      ]
    },
    {
       "name": "Douglasville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "دوغلاسفيل"
+         }
+      ]
    },
    {
       "name": "Druid Hills",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "درويد هيلز"
+         }
+      ]
    },
    {
       "name": "Dublin",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "دبلن"
+         }
+      ]
    },
    {
       "name": "Duluth",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "دولوث"
+         }
+      ]
    },
    {
       "name": "Dunwoody",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "دنوودي"
+         }
+      ]
    },
    {
       "name": "Early County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "المقاطعة المبكرة"
+         }
+      ]
    },
    {
       "name": "East Dublin",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "شرق دبلن"
+         }
+      ]
    },
    {
       "name": "East Griffin",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "شرق غريفين"
+         }
+      ]
    },
    {
       "name": "East Newnan",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "شرق نيونان"
+         }
+      ]
    },
    {
       "name": "East Point",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "نقطة الشرق"
+         }
+      ]
    },
    {
       "name": "Eastman",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ايستمان"
+         }
+      ]
    },
    {
       "name": "Eatonton",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "إيتونتون"
+         }
+      ]
    },
    {
       "name": "Echols County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة ايكولز"
+         }
+      ]
    },
    {
       "name": "Edison",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "اديسون"
+         }
+      ]
    },
    {
       "name": "Effingham County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة إيفنغهام"
+         }
+      ]
    },
    {
       "name": "Elbert County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة إلبرت"
+         }
+      ]
    },
    {
       "name": "Elberton",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "إلبرتون"
+         }
+      ]
    },
    {
       "name": "Ellaville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "إلافيل"
+         }
+      ]
    },
    {
       "name": "Ellijay",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "إليجاي"
+         }
+      ]
    },
    {
       "name": "Emanuel County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة إيمانويل"
+         }
+      ]
    },
    {
       "name": "Emerson",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "إيمرسون"
+         }
+      ]
    },
    {
       "name": "Enigma",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "لغز"
+         }
+      ]
    },
    {
       "name": "Euharlee",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "يوهارلي"
+         }
+      ]
    },
    {
       "name": "Evans",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "إيفانز"
+         }
+      ]
    },
    {
       "name": "Evans County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة إيفانز"
+         }
+      ]
    },
    {
       "name": "Experiment",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "تجربة"
+         }
+      ]
    },
    {
       "name": "Fair Oaks",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "فير أوكس"
+         }
+      ]
    },
    {
       "name": "Fairburn",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "فيربورن"
+         }
+      ]
    },
    {
       "name": "Fairview",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "فيرفيو"
+         }
+      ]
    },
    {
       "name": "Fannin County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة فانين"
+         }
+      ]
    },
    {
       "name": "Fayette County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة فاييت"
+         }
+      ]
    },
    {
       "name": "Fayetteville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "فايتفيل"
+         }
+      ]
    },
    {
       "name": "Firing Range",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "نطاق إطلاق النار"
+         }
+      ]
    },
    {
       "name": "Fitzgerald",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "فيتزجيرالد"
+         }
+      ]
    },
    {
       "name": "Flowery Branch",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "فرع الزهرة"
+         }
+      ]
    },
    {
       "name": "Floyd County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة فلويد"
+         }
+      ]
    },
    {
       "name": "Folkston",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "فولكستون"
+         }
+      ]
    },
    {
       "name": "Forest Park",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "حديقة الغابة"
+         }
+      ]
    },
    {
       "name": "Forsyth",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "فورسيث"
+         }
+      ]
    },
    {
       "name": "Forsyth County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة فورسيث"
+         }
+      ]
    },
    {
       "name": "Fort Gaines",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "فورت جاينز"
+         }
+      ]
    },
    {
       "name": "Fort Oglethorpe",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "فورت أوجليثورب"
+         }
+      ]
    },
    {
       "name": "Fort Stewart",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "فورت ستيوارت"
+         }
+      ]
    },
    {
       "name": "Fort Valley",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "وادي فورت"
+         }
+      ]
    },
    {
       "name": "Franklin",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "فرانكلين"
+         }
+      ]
    },
    {
       "name": "Franklin County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة فرانكلين"
+         }
+      ]
    },
    {
       "name": "Franklin Springs",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "فرانكلين سبرينغز"
+         }
+      ]
    },
    {
       "name": "Fulton County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة فولتون"
+         }
+      ]
    },
    {
       "name": "Gainesville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "غينزفيل"
+         }
+      ]
    },
    {
       "name": "Garden City",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "جاردن سيتي"
+         }
+      ]
    },
    {
       "name": "Georgetown",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "جورج تاون"
+         }
+      ]
    },
    {
       "name": "Gibson",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "جيبسون"
+         }
+      ]
    },
    {
       "name": "Gilmer County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة جيلمر"
+         }
+      ]
    },
    {
       "name": "Glascock County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة جلاسكوك"
+         }
+      ]
    },
    {
       "name": "Glennville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "جلينفيل"
+         }
+      ]
    },
    {
       "name": "Glynn County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة جلين"
+         }
+      ]
    },
    {
       "name": "Gordon",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "جوردون"
+         }
+      ]
    },
    {
       "name": "Gordon County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة جوردون"
+         }
+      ]
    },
    {
       "name": "Grady County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة جرادي"
+         }
+      ]
    },
    {
       "name": "Grantville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "جرانتفيل"
+         }
+      ]
    },
    {
       "name": "Gray",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "رمادي"
+         }
+      ]
    },
    {
       "name": "Grayson",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "غرايسون"
+         }
+      ]
    },
    {
       "name": "Greene County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة جرين"
+         }
+      ]
    },
    {
       "name": "Greensboro",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "جرينسبورو"
+         }
+      ]
    },
    {
       "name": "Greenville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "جرينفيل"
+         }
+      ]
    },
    {
       "name": "Gresham Park",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "جريشام بارك"
+         }
+      ]
    },
    {
       "name": "Griffin",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "غريفين"
+         }
+      ]
    },
    {
       "name": "Grovetown",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "جروفتاون"
+         }
+      ]
    },
    {
       "name": "Gumlog",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "جوملوج"
+         }
+      ]
    },
    {
       "name": "Guyton",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "جويتون"
+         }
+      ]
    },
    {
       "name": "Gwinnett County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة جوينيت"
+         }
+      ]
    },
    {
       "name": "Habersham County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة هابرشام"
+         }
+      ]
    },
    {
       "name": "Hahira",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ههيرة"
+         }
+      ]
    },
    {
       "name": "Hall County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة هول"
+         }
+      ]
    },
    {
       "name": "Hamilton",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "هاميلتون"
+         }
+      ]
    },
    {
       "name": "Hampton",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "هامبتون"
+         }
+      ]
    },
    {
       "name": "Hancock County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة هانكوك"
+         }
+      ]
    },
    {
       "name": "Hannahs Mill",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "هانا ميل"
+         }
+      ]
    },
    {
       "name": "Hapeville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "هابفيل"
+         }
+      ]
    },
    {
       "name": "Haralson County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة هارالسون"
+         }
+      ]
    },
    {
       "name": "Hardwick",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "هاردويك"
+         }
+      ]
    },
    {
       "name": "Harlem",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "هارلم"
+         }
+      ]
    },
    {
       "name": "Harris County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة هاريس"
+         }
+      ]
    },
    {
       "name": "Hart County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة هارت"
+         }
+      ]
    },
    {
       "name": "Hartwell",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "هارتويل"
+         }
+      ]
    },
    {
       "name": "Hawkinsville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "هوكينزفيل"
+         }
+      ]
    },
    {
       "name": "Hazlehurst",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "هازلهيرست"
+         }
+      ]
    },
    {
       "name": "Heard County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة هيرد"
+         }
+      ]
    },
    {
       "name": "Helena",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "هيلينا"
+         }
+      ]
    },
    {
       "name": "Henderson",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "هندرسون"
+         }
+      ]
    },
    {
       "name": "Henry County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة هنري"
+         }
+      ]
    },
    {
       "name": "Hephzibah",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "حفصيبة"
+         }
+      ]
    },
    {
       "name": "Hiawassee",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "هيواسي"
+         }
+      ]
    },
    {
       "name": "Hinesville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "هاينزفيل"
+         }
+      ]
    },
    {
       "name": "Hiram",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "حيرام"
+         }
+      ]
    },
    {
       "name": "Hogansville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "هوجانسفيل"
+         }
+      ]
    },
    {
       "name": "Holly Springs",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "هولي سبرينغز"
+         }
+      ]
    },
    {
       "name": "Homer",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "هوميروس"
+         }
+      ]
    },
    {
       "name": "Homerville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "هوميرفيل"
+         }
+      ]
    },
    {
       "name": "Hoschton",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "هوشتون"
+         }
+      ]
    },
    {
       "name": "Houston County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة هيوستن"
+         }
+      ]
    },
    {
       "name": "Indian Springs",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "الينابيع الهندية"
+         }
+      ]
    },
    {
       "name": "Irondale",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ايرونديل"
+         }
+      ]
    },
    {
       "name": "Irwin County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة إيروين"
+         }
+      ]
    },
    {
       "name": "Irwinton",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ايروينتون"
+         }
+      ]
    },
    {
       "name": "Isle of Hope",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "جزيرة الأمل"
+         }
+      ]
    },
    {
       "name": "Jackson",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "جاكسون"
+         }
+      ]
    },
    {
       "name": "Jackson County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة جاكسون"
+         }
+      ]
    },
    {
       "name": "Jasper",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "يشب"
+         }
+      ]
    },
    {
       "name": "Jasper County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة جاسبر"
+         }
+      ]
    },
    {
       "name": "Jeff Davis County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة جيف ديفيس"
+         }
+      ]
    },
    {
       "name": "Jefferson",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "جيفرسون"
+         }
+      ]
    },
    {
       "name": "Jefferson County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة جيفرسون"
+         }
+      ]
    },
    {
       "name": "Jeffersonville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "جيفرسونفيل"
+         }
+      ]
    },
    {
       "name": "Jenkins County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة جنكينز"
+         }
+      ]
    },
    {
       "name": "Jesup",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "جيسوب"
+         }
+      ]
    },
    {
       "name": "Johns Creek",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "جونز كريك"
+         }
+      ]
    },
    {
       "name": "Johnson County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة جونسون"
+         }
+      ]
    },
    {
       "name": "Jones County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة جونز"
+         }
+      ]
    },
    {
       "name": "Jonesboro",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "جونزبورو"
+         }
+      ]
    },
    {
       "name": "Kennesaw",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "كينيساو"
+         }
+      ]
    },
    {
       "name": "Kings Bay Base",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "قاعدة خليج الملوك"
+         }
+      ]
    },
    {
       "name": "Kingsland",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "كينغزلاند"
+         }
+      ]
    },
    {
       "name": "Knoxville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "نوكسفيل"
+         }
+      ]
    },
    {
       "name": "LaFayette",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "لافاييت"
+         }
+      ]
    },
    {
       "name": "LaGrange",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "لاغرانج"
+         }
+      ]
    },
    {
       "name": "Lake City",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ليك سيتي"
+         }
+      ]
    },
    {
       "name": "Lakeland",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ليكلاند"
+         }
+      ]
    },
    {
       "name": "Lakeview",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ليكفيو"
+         }
+      ]
    },
    {
       "name": "Lakeview Estates",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "عقارات ليكفيو"
+         }
+      ]
    },
    {
       "name": "Lamar County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة لامار"
+         }
+      ]
    },
    {
       "name": "Lanier County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة لانير"
+         }
+      ]
    },
    {
       "name": "Laurens County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة لورينز"
+         }
+      ]
    },
    {
       "name": "Lavonia",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "لافونيا"
+         }
+      ]
    },
    {
       "name": "Lawrenceville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "لورنسفيل"
+         }
+      ]
    },
    {
       "name": "Lee County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة لي"
+         }
+      ]
    },
    {
       "name": "Leesburg",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ليسبورغ"
+         }
+      ]
    },
    {
       "name": "Lexington",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ليكسينغتون"
+         }
+      ]
    },
    {
       "name": "Liberty County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة الحرية"
+         }
+      ]
    },
    {
       "name": "Lilburn",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ليلبورن"
+         }
+      ]
    },
    {
       "name": "Lincoln County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة لينكولن"
+         }
+      ]
    },
    {
       "name": "Lincolnton",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "لينكولنتون"
+         }
+      ]
    },
    {
       "name": "Lindale",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "لينديل"
+         }
+      ]
    },
    {
       "name": "Lithia Springs",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ليثيا سبرينغز"
+         }
+      ]
    },
    {
       "name": "Lithonia",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ليثونيا"
+         }
+      ]
    },
    {
       "name": "Locust Grove",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "الجراد جروف"
+         }
+      ]
    },
    {
       "name": "Loganville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "لوجانفيل"
+         }
+      ]
    },
    {
       "name": "Long County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة طويلة"
+         }
+      ]
    },
    {
       "name": "Lookout Mountain",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "جبل المراقبة"
+         }
+      ]
    },
    {
       "name": "Louisville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "لويزفيل"
+         }
+      ]
    },
    {
       "name": "Lovejoy",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "لوفجوي"
+         }
+      ]
    },
    {
       "name": "Lowndes County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة لاوندز"
+         }
+      ]
    },
    {
       "name": "Ludowici",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "لودويسي"
+         }
+      ]
    },
    {
       "name": "Lula",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "لولا"
+         }
+      ]
    },
    {
       "name": "Lumber City",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مدينة الأخشاب"
+         }
+      ]
    },
    {
       "name": "Lumpkin",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "لومبكين"
+         }
+      ]
    },
    {
       "name": "Lumpkin County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة لومبكين"
+         }
+      ]
    },
    {
       "name": "Lyons",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ليونز"
+         }
+      ]
    },
    {
       "name": "Mableton",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مابلتون"
+         }
+      ]
    },
    {
       "name": "Macon",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ماكون"
+         }
+      ]
    },
    {
       "name": "Macon County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة ماكون"
+         }
+      ]
    },
    {
       "name": "Madison",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ماديسون"
+         }
+      ]
    },
    {
       "name": "Madison County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة ماديسون"
+         }
+      ]
    },
    {
       "name": "Manchester",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مانشستر"
+         }
+      ]
    },
    {
       "name": "Marietta",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ماريتا"
+         }
+      ]
    },
    {
       "name": "Marion County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة ماريون"
+         }
+      ]
    },
    {
       "name": "Marshallville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مارشالفيل"
+         }
+      ]
    },
    {
       "name": "Martinez",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مارتينيز"
+         }
+      ]
    },
    {
       "name": "Maysville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مايسفيل"
+         }
+      ]
    },
    {
       "name": "McCaysville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ماكايسفيل"
+         }
+      ]
    },
    {
       "name": "McDonough",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ماكدونو"
+         }
+      ]
    },
    {
       "name": "McDuffie County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة ماكدوفي"
+         }
+      ]
    },
    {
       "name": "McIntosh County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة ماكينتوش"
+         }
+      ]
    },
    {
       "name": "McRae",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ماكراي"
+         }
+      ]
    },
    {
       "name": "Meigs",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ميجز"
+         }
+      ]
    },
    {
       "name": "Meriwether County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة ميريويذر"
+         }
+      ]
    },
    {
       "name": "Metter",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "متر"
+         }
+      ]
    },
    {
       "name": "Midway",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "منتصف الطريق"
+         }
+      ]
    },
    {
       "name": "Milledgeville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ميلدجفيل"
+         }
+      ]
    },
    {
       "name": "Millen",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ميلين"
+         }
+      ]
    },
    {
       "name": "Miller County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة ميلر"
+         }
+      ]
    },
    {
       "name": "Milton",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ميلتون"
+         }
+      ]
    },
    {
       "name": "Mitchell County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة ميتشل"
+         }
+      ]
    },
    {
       "name": "Monroe",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مونرو"
+         }
+      ]
    },
    {
       "name": "Monroe County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة مونرو"
+         }
+      ]
    },
    {
       "name": "Montezuma",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مونتيزوما"
+         }
+      ]
    },
    {
       "name": "Montgomery",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مونتغمري"
+         }
+      ]
    },
    {
       "name": "Montgomery County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة مونتغمري"
+         }
+      ]
    },
    {
       "name": "Monticello",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مونتيسيلو"
+         }
+      ]
    },
    {
       "name": "Morgan",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مورغان"
+         }
+      ]
    },
    {
       "name": "Morgan County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة مورغان"
+         }
+      ]
    },
    {
       "name": "Morrow",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "الغد"
+         }
+      ]
    },
    {
       "name": "Moultrie",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مولتري"
+         }
+      ]
    },
    {
       "name": "Mount Airy",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "جبل إيري"
+         }
+      ]
    },
    {
       "name": "Mount Vernon",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "جبل فيرنون"
+         }
+      ]
    },
    {
       "name": "Mount Zion",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "جبل صهيون"
+         }
+      ]
    },
    {
       "name": "Mountain City",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مدينة الجبل"
+         }
+      ]
    },
    {
       "name": "Mountain Park",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ماونتن بارك"
+         }
+      ]
    },
    {
       "name": "Murray County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة موراي"
+         }
+      ]
    },
    {
       "name": "Muscogee County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة موسكوجي"
+         }
+      ]
    },
    {
       "name": "Nahunta",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ناهونتا"
+         }
+      ]
    },
    {
       "name": "Nashville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ناشفيل"
+         }
+      ]
    },
    {
       "name": "Nelson",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "نيلسون"
+         }
+      ]
    },
    {
       "name": "Newnan",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "نيونان"
+         }
+      ]
    },
    {
       "name": "Newton",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "نيوتن"
+         }
+      ]
    },
    {
       "name": "Newton County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة نيوتن"
+         }
+      ]
    },
    {
       "name": "Nicholls",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "نيكولز"
+         }
+      ]
    },
    {
       "name": "Nicholson",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "نيكولسون"
+         }
+      ]
    },
    {
       "name": "Norcross",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "نوركروس"
+         }
+      ]
    },
    {
       "name": "North Atlanta",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "شمال أتلانتا"
+         }
+      ]
    },
    {
       "name": "North Decatur",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "شمال ديكاتور"
+         }
+      ]
    },
    {
       "name": "North Druid Hills",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "شمال درويد هيلز"
+         }
+      ]
    },
    {
       "name": "Oakwood",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "اوكوود"
+         }
+      ]
    },
    {
       "name": "Ocilla",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "أوسيلا"
+         }
+      ]
    },
    {
       "name": "Oconee County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة أوكوني"
+         }
+      ]
    },
    {
       "name": "Oglethorpe",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "أوجليثورب"
+         }
+      ]
    },
    {
       "name": "Oglethorpe County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة أوجليثورب"
+         }
+      ]
    },
    {
       "name": "Omega",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "أوميغا"
+         }
+      ]
    },
    {
       "name": "Oxford",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "أكسفورد"
+         }
+      ]
    },
    {
       "name": "Palmetto",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "بالميتو"
+         }
+      ]
    },
    {
       "name": "Panthersville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "بانثرسفيل"
+         }
+      ]
    },
    {
       "name": "Paulding County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة بولدينج"
+         }
+      ]
    },
    {
       "name": "Peach County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة الخوخ"
+         }
+      ]
    },
    {
       "name": "Peachtree City",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مدينة بيتشتري"
+         }
+      ]
    },
    {
       "name": "Peachtree Corners",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "زوايا بيتشتري"
+         }
+      ]
    },
    {
       "name": "Pearson",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "بيرسون"
+         }
+      ]
    },
    {
       "name": "Pelham",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "بيلهام"
+         }
+      ]
    },
    {
       "name": "Pembroke",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "بيمبروك"
+         }
+      ]
    },
    {
       "name": "Perry",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "بيري"
+         }
+      ]
    },
    {
       "name": "Pickens County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة بيكينز"
+         }
+      ]
    },
    {
       "name": "Pierce County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة بيرس"
+         }
+      ]
    },
    {
       "name": "Pike County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة بايك"
+         }
+      ]
    },
    {
       "name": "Pine Mountain",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "جبل الصنوبر"
+         }
+      ]
    },
    {
       "name": "Polk County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة بولك"
+         }
+      ]
    },
    {
       "name": "Pooler",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "بولر"
+         }
+      ]
    },
    {
       "name": "Port Wentworth",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ميناء وينتوورث"
+         }
+      ]
    },
    {
       "name": "Porterdale",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "بورتيرديل"
+         }
+      ]
    },
    {
       "name": "Powder Springs",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مسحوق الينابيع"
+         }
+      ]
    },
    {
       "name": "Preston",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "بريستون"
+         }
+      ]
    },
    {
       "name": "Pulaski County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة بولاسكي"
+         }
+      ]
    },
    {
       "name": "Putnam County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة بوتنام"
+         }
+      ]
    },
    {
       "name": "Putney",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "بوتني"
+         }
+      ]
    },
    {
       "name": "Quitman",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "كيتمان"
+         }
+      ]
    },
    {
       "name": "Quitman County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة كويتمان"
+         }
+      ]
    },
    {
       "name": "Rabun County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة رابون"
+         }
+      ]
    },
    {
       "name": "Randolph County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة راندولف"
+         }
+      ]
    },
    {
       "name": "Raoul",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "راؤول"
+         }
+      ]
    },
    {
       "name": "Ray City",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "راي سيتي"
+         }
+      ]
    },
    {
       "name": "Redan",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ريدان"
+         }
+      ]
    },
    {
       "name": "Reed Creek",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ريد كريك"
+         }
+      ]
    },
    {
       "name": "Reidsville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ريدسفيل"
+         }
+      ]
    },
    {
       "name": "Remerton",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ريميرتون"
+         }
+      ]
    },
    {
       "name": "Reynolds",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "رينولدز"
+         }
+      ]
    },
    {
       "name": "Richland",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ريتشلاند"
+         }
+      ]
    },
    {
       "name": "Richmond County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة ريتشموند"
+         }
+      ]
    },
    {
       "name": "Richmond Hill",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ريتشموند هيل"
+         }
+      ]
    },
    {
       "name": "Rincon",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "رينكون"
+         }
+      ]
    },
    {
       "name": "Ringgold",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "رينغولد"
+         }
+      ]
    },
    {
       "name": "Riverdale",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ريفرديل"
+         }
+      ]
    },
    {
       "name": "Robins Air Force Base",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "قاعدة روبينز الجوية"
+         }
+      ]
    },
    {
       "name": "Rochelle",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "روشيل"
+         }
+      ]
    },
    {
       "name": "Rockdale County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة روكديل"
+         }
+      ]
    },
    {
       "name": "Rockmart",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "روك مارت"
+         }
+      ]
    },
    {
       "name": "Rome",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "روما"
+         }
+      ]
    },
    {
       "name": "Rossville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "روسفيل"
+         }
+      ]
    },
    {
       "name": "Roswell",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "روزويل"
+         }
+      ]
    },
    {
       "name": "Royston",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "رويستون"
+         }
+      ]
    },
    {
       "name": "Russell",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "راسل"
+         }
+      ]
    },
    {
       "name": "Rydal",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ريدال"
+         }
+      ]
    },
    {
       "name": "Saint Simon Mills",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "سانت سيمون ميلز"
+         }
+      ]
    },
    {
       "name": "Saint Simons Island",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "جزيرة سانت سيمونز"
+         }
+      ]
    },
    {
       "name": "Sandersville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ساندرزفيل"
+         }
+      ]
    },
    {
       "name": "Sandy Springs",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ساندي سبرينغز"
+         }
+      ]
    },
    {
       "name": "Sardis",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "سارديس"
+         }
+      ]
    },
    {
       "name": "Savannah",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "السافانا"
+         }
+      ]
    },
    {
       "name": "Schley County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة شلي"
+         }
+      ]
    },
    {
       "name": "Scottdale",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "سكوتديل"
+         }
+      ]
    },
    {
       "name": "Screven County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة سكرفين"
+         }
+      ]
    },
    {
       "name": "Seminole County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة سيمينول"
+         }
+      ]
    },
    {
       "name": "Senoia",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "سينويا"
+         }
+      ]
    },
    {
       "name": "Shannon",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "شانون"
+         }
+      ]
    },
    {
       "name": "Skidaway Island",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "جزيرة سكيداواي"
+         }
+      ]
    },
    {
       "name": "Smyrna",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "سميرنا"
+         }
+      ]
    },
    {
       "name": "Snellville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "سنيلفيل"
+         }
+      ]
    },
    {
       "name": "Social Circle",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "الدائرة الاجتماعية"
+         }
+      ]
    },
    {
       "name": "Soperton",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "سوبرتون"
+         }
+      ]
    },
    {
       "name": "Spalding County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة سبالدينج"
+         }
+      ]
    },
    {
       "name": "Sparks",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "الشرر"
+         }
+      ]
    },
    {
       "name": "Sparta",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "سبارتا"
+         }
+      ]
    },
    {
       "name": "Springfield",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "سبرينجفيلد"
+         }
+      ]
    },
    {
       "name": "St. Marys",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "سانت ماري"
+         }
+      ]
    },
    {
       "name": "Statenville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ستاتنفيل"
+         }
+      ]
    },
    {
       "name": "Statesboro",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ستاتسبورو"
+         }
+      ]
    },
    {
       "name": "Statham",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ستاثام"
+         }
+      ]
    },
    {
       "name": "Stephens County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة ستيفنز"
+         }
+      ]
    },
    {
       "name": "Stewart County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة ستيوارت"
+         }
+      ]
    },
    {
       "name": "Stockbridge",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ستوكبريدج"
+         }
+      ]
    },
    {
       "name": "Stone Mountain",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "جبل الحجر"
+         }
+      ]
    },
    {
       "name": "Stonecrest",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ستونكريست"
+         }
+      ]
    },
    {
       "name": "Sugar Hill",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "شوجر هيل"
+         }
+      ]
    },
    {
       "name": "Summerville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "سمرفيل"
+         }
+      ]
    },
    {
       "name": "Sumter County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة سمتر"
+         }
+      ]
    },
    {
       "name": "Sunnyside",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "سانيسايد"
+         }
+      ]
    },
    {
       "name": "Suwanee",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "سواني"
+         }
+      ]
    },
    {
       "name": "Swainsboro",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "سوينسبورو"
+         }
+      ]
    },
    {
       "name": "Sylvania",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "سيلفانيا"
+         }
+      ]
    },
    {
       "name": "Sylvester",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "سيلفستر"
+         }
+      ]
    },
    {
       "name": "Talbot County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة تالبوت"
+         }
+      ]
    },
    {
       "name": "Talbotton",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "تالبوتون"
+         }
+      ]
    },
    {
       "name": "Taliaferro County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة تاليافيرو"
+         }
+      ]
    },
    {
       "name": "Tallapoosa",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "تالابوسا"
+         }
+      ]
    },
    {
       "name": "Tattnall County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة تاتنال"
+         }
+      ]
    },
    {
       "name": "Taylor County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة تايلور"
+         }
+      ]
    },
    {
       "name": "Telfair County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة تلفير"
+         }
+      ]
    },
    {
       "name": "Temple",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "معبد"
+         }
+      ]
    },
    {
       "name": "Tennille",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "تينيل"
+         }
+      ]
    },
    {
       "name": "Terrell County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة تيريل"
+         }
+      ]
    },
    {
       "name": "Thomas County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة توماس"
+         }
+      ]
    },
    {
       "name": "Thomaston",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "توماستون"
+         }
+      ]
    },
    {
       "name": "Thomasville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "توماسفيل"
+         }
+      ]
    },
    {
       "name": "Thomson",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "طومسون"
+         }
+      ]
    },
    {
       "name": "Thunderbolt",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "صاعقة"
+         }
+      ]
    },
    {
       "name": "Tift County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة تيفت"
+         }
+      ]
    },
    {
       "name": "Tifton",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "تيفتون"
+         }
+      ]
    },
    {
       "name": "Toccoa",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "توكوا"
+         }
+      ]
    },
    {
       "name": "Toombs County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة تومبس"
+         }
+      ]
    },
    {
       "name": "Towns County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة تاونات"
+         }
+      ]
    },
    {
       "name": "Trenton",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ترينتون"
+         }
+      ]
    },
    {
       "name": "Treutlen County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة تريوتلين"
+         }
+      ]
    },
    {
       "name": "Trion",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "تريون"
+         }
+      ]
    },
    {
       "name": "Troup County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة تروب"
+         }
+      ]
    },
    {
       "name": "Tucker",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "تاكر"
+         }
+      ]
    },
    {
       "name": "Turner County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة تيرنر"
+         }
+      ]
    },
    {
       "name": "Twiggs County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة تويغز"
+         }
+      ]
    },
    {
       "name": "Twin City",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مدينة التوأم"
+         }
+      ]
    },
    {
       "name": "Tybee Island",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "جزيرة تايبي"
+         }
+      ]
    },
    {
       "name": "Tyrone",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "تيرون"
+         }
+      ]
    },
    {
       "name": "Unadilla",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "أوناديلا"
+         }
+      ]
    },
    {
       "name": "Union City",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مدينة الاتحاد"
+         }
+      ]
    },
    {
       "name": "Union County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة الاتحاد"
+         }
+      ]
    },
    {
       "name": "Union Point",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "نقطة الاتحاد"
+         }
+      ]
    },
    {
       "name": "Unionville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "يونيونفيل"
+         }
+      ]
    },
    {
       "name": "Upson County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة أبسون"
+         }
+      ]
    },
    {
       "name": "Valdosta",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "فالدوستا"
+         }
+      ]
    },
    {
       "name": "Varnell",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "فارنيل"
+         }
+      ]
    },
    {
       "name": "Vidalia",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "فيداليا"
+         }
+      ]
    },
    {
       "name": "Vienna",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "فيينا"
+         }
+      ]
    },
    {
       "name": "Villa Rica",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "فيلا ريكا"
+         }
+      ]
    },
    {
       "name": "Vinings",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "Vinings"
+         }
+      ]
    },
    {
       "name": "Wadley",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "وادلي"
+         }
+      ]
    },
    {
       "name": "Walker County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة ووكر"
+         }
+      ]
    },
    {
       "name": "Walnut Grove",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "الجوز جروف"
+         }
+      ]
    },
    {
       "name": "Walthourville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "والثورفيل"
+         }
+      ]
    },
    {
       "name": "Walton County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة والتون"
+         }
+      ]
    },
    {
       "name": "Ware County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة وير"
+         }
+      ]
    },
    {
       "name": "Warner Robins",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "وارنر روبينز"
+         }
+      ]
    },
    {
       "name": "Warren County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة وارن"
+         }
+      ]
    },
    {
       "name": "Warrenton",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "وارينتون"
+         }
+      ]
    },
    {
       "name": "Washington",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "واشنطن"
+         }
+      ]
    },
    {
       "name": "Washington County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة واشنطن"
+         }
+      ]
    },
    {
       "name": "Watkinsville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "واتكينزفيل"
+         }
+      ]
    },
    {
       "name": "Waycross",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "وايكروس"
+         }
+      ]
    },
    {
       "name": "Wayne County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة واين"
+         }
+      ]
    },
    {
       "name": "Waynesboro",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "وينسبورو"
+         }
+      ]
    },
    {
       "name": "Webster County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة ويبستر"
+         }
+      ]
    },
    {
       "name": "West Point",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ويست بوينت"
+         }
+      ]
    },
    {
       "name": "West Warrenton",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "غرب وارينتون"
+         }
+      ]
    },
    {
       "name": "Wheeler County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة ويلر"
+         }
+      ]
    },
    {
       "name": "White County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة وايت"
+         }
+      ]
    },
    {
       "name": "Whitemarsh Island",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "جزيرة وايتمارش"
+         }
+      ]
    },
    {
       "name": "Whitfield County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة ويتفيلد"
+         }
+      ]
    },
    {
       "name": "Wilcox County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة ويلكوكس"
+         }
+      ]
    },
    {
       "name": "Wilkes County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة ويلكس"
+         }
+      ]
    },
    {
       "name": "Wilkinson County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة ويلكنسون"
+         }
+      ]
    },
    {
       "name": "Willacoochee",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ويلاكوتشي"
+         }
+      ]
    },
    {
       "name": "Wilmington Island",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "جزيرة ويلمنجتون"
+         }
+      ]
    },
    {
       "name": "Winder",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "اللفاف"
+         }
+      ]
    },
    {
       "name": "Winterville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "وينترفيل"
+         }
+      ]
    },
    {
       "name": "Woodbine",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "وودباين"
+         }
+      ]
    },
    {
       "name": "Woodstock",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "وودستوك"
+         }
+      ]
    },
    {
       "name": "Worth County",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة وورث"
+         }
+      ]
    },
    {
       "name": "Wrens",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "النمنمة"
+         }
+      ]
    },
    {
       "name": "Wrightsville",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "رايتسفيل"
+         }
+      ]
    },
    {
       "name": "Young Harris",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "يونغ هاريس"
+         }
+      ]
    },
    {
       "name": "Zebulon",
       "countryCode": "US",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "زبولون"
+         }
+      ]
    }
 ]

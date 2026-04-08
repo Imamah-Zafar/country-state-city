@@ -2,6 +2,11 @@
    {
       "name": "Sejong",
       "countryCode": "KR",
-      "stateCode": "50"
+      "stateCode": "50",
+      "locales": [
+         {
+            "AR": "سيجونغ"
+         }
+      ]
    }
 ]

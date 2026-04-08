@@ -4,69 +4,119 @@
       "countryCode": "TH",
       "stateCode": "73",
       "latitude": "14.05000000",
-      "longitude": "100.18333000"
+      "longitude": "100.18333000",
+      "locales": [
+         {
+            "AR": "أمفو بانج لين"
+         }
+      ]
    },
    {
       "name": "Amphoe Don Tum",
       "countryCode": "TH",
       "stateCode": "73",
       "latitude": "13.94499000",
-      "longitude": "100.09003000"
+      "longitude": "100.09003000",
+      "locales": [
+         {
+            "AR": "أمفو دون توم"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Nakhon Pathom",
       "countryCode": "TH",
       "stateCode": "73",
       "latitude": "13.81944000",
-      "longitude": "100.02375000"
+      "longitude": "100.02375000",
+      "locales": [
+         {
+            "AR": "أمفوي موينج ناخون باثوم"
+         }
+      ]
    },
    {
       "name": "Amphoe Nakhon Chai Si",
       "countryCode": "TH",
       "stateCode": "73",
       "latitude": "13.81173000",
-      "longitude": "100.18157000"
+      "longitude": "100.18157000",
+      "locales": [
+         {
+            "AR": "أمفو ناخون تشاي سي"
+         }
+      ]
    },
    {
       "name": "Amphoe Phutthamonthon",
       "countryCode": "TH",
       "stateCode": "73",
       "latitude": "13.82559000",
-      "longitude": "100.29239000"
+      "longitude": "100.29239000",
+      "locales": [
+         {
+            "AR": "أمفو فوثامونتون"
+         }
+      ]
    },
    {
       "name": "Amphoe Sam Phran",
       "countryCode": "TH",
       "stateCode": "73",
       "latitude": "13.72035000",
-      "longitude": "100.21071000"
+      "longitude": "100.21071000",
+      "locales": [
+         {
+            "AR": "أمفو سام فران"
+         }
+      ]
    },
    {
       "name": "Bang Len",
       "countryCode": "TH",
       "stateCode": "73",
       "latitude": "14.02188000",
-      "longitude": "100.17183000"
+      "longitude": "100.17183000",
+      "locales": [
+         {
+            "AR": "بانج لين"
+         }
+      ]
    },
    {
       "name": "Kamphaeng Saen District",
       "countryCode": "TH",
       "stateCode": "73",
       "latitude": "14.02823000",
-      "longitude": "99.96152000"
+      "longitude": "99.96152000",
+      "locales": [
+         {
+            "AR": "منطقة كامفاينج ساين"
+         }
+      ]
    },
    {
       "name": "Nakhon Pathom",
       "countryCode": "TH",
       "stateCode": "73",
       "latitude": "13.81960000",
-      "longitude": "100.04427000"
+      "longitude": "100.04427000",
+      "locales": [
+         {
+            "AR": "ناخون باثوم"
+         }
+      ]
    },
    {
       "name": "Sam Phran",
       "countryCode": "TH",
       "stateCode": "73",
       "latitude": "13.72698000",
-      "longitude": "100.21526000"
+      "longitude": "100.21526000",
+      "locales": [
+         {
+            "AR": "سام فران"
+         }
+      ]
    }
 ]

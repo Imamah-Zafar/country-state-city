@@ -4,20 +4,35 @@
       "countryCode": "SI",
       "stateCode": "011",
       "latitude": "46.23092000",
-      "longitude": "15.26044000"
+      "longitude": "15.26044000",
+      "locales": [
+         {
+            "AR": "سيلجي"
+         }
+      ]
    },
    {
       "name": "Ljubečna",
       "countryCode": "SI",
       "stateCode": "011",
       "latitude": "46.25567000",
-      "longitude": "15.32430000"
+      "longitude": "15.32430000",
+      "locales": [
+         {
+            "AR": "ليوبيكنا"
+         }
+      ]
    },
    {
       "name": "Trnovlje pri Celju",
       "countryCode": "SI",
       "stateCode": "011",
       "latitude": "46.25667000",
-      "longitude": "15.29528000"
+      "longitude": "15.29528000",
+      "locales": [
+         {
+            "AR": "Trnovlje pri Celju"
+         }
+      ]
    }
 ]

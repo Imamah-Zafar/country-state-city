@@ -4,13 +4,23 @@
       "countryCode": "MK",
       "stateCode": "22",
       "latitude": "41.30278000",
-      "longitude": "20.83028000"
+      "longitude": "20.83028000",
+      "locales": [
+         {
+            "AR": "بيلشيشتا"
+         }
+      ]
    },
    {
       "name": "Mešeišta",
       "countryCode": "MK",
       "stateCode": "22",
       "latitude": "41.23814000",
-      "longitude": "20.77414000"
+      "longitude": "20.77414000",
+      "locales": [
+         {
+            "AR": "Mešišta"
+         }
+      ]
    }
 ]

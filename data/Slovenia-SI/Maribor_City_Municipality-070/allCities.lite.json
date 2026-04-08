@@ -2,31 +2,61 @@
    {
       "name": "Bresternica",
       "countryCode": "SI",
-      "stateCode": "070"
+      "stateCode": "070",
+      "locales": [
+         {
+            "AR": "بريستيرنيتسا"
+         }
+      ]
    },
    {
       "name": "Kamnica",
       "countryCode": "SI",
-      "stateCode": "070"
+      "stateCode": "070",
+      "locales": [
+         {
+            "AR": "كامنيكا"
+         }
+      ]
    },
    {
       "name": "Limbuš",
       "countryCode": "SI",
-      "stateCode": "070"
+      "stateCode": "070",
+      "locales": [
+         {
+            "AR": "ليمبوش"
+         }
+      ]
    },
    {
       "name": "Maribor",
       "countryCode": "SI",
-      "stateCode": "070"
+      "stateCode": "070",
+      "locales": [
+         {
+            "AR": "ماريبور"
+         }
+      ]
    },
    {
       "name": "Pekre",
       "countryCode": "SI",
-      "stateCode": "070"
+      "stateCode": "070",
+      "locales": [
+         {
+            "AR": "بيكري"
+         }
+      ]
    },
    {
       "name": "Razvanje",
       "countryCode": "SI",
-      "stateCode": "070"
+      "stateCode": "070",
+      "locales": [
+         {
+            "AR": "رازفانجي"
+         }
+      ]
    }
 ]

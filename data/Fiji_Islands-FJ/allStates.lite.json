@@ -2,96 +2,191 @@
    {
       "name": "Ba",
       "isoCode": "01",
-      "countryCode": "FJ"
+      "countryCode": "FJ",
+      "locales": [
+         {
+            "AR": "با"
+         }
+      ]
    },
    {
       "name": "Bua",
       "isoCode": "02",
-      "countryCode": "FJ"
+      "countryCode": "FJ",
+      "locales": [
+         {
+            "AR": "بوا"
+         }
+      ]
    },
    {
       "name": "Cakaudrove",
       "isoCode": "03",
-      "countryCode": "FJ"
+      "countryCode": "FJ",
+      "locales": [
+         {
+            "AR": "كاكاودروف"
+         }
+      ]
    },
    {
       "name": "Kadavu",
       "isoCode": "04",
-      "countryCode": "FJ"
+      "countryCode": "FJ",
+      "locales": [
+         {
+            "AR": "كادافو"
+         }
+      ]
    },
    {
       "name": "Lau",
       "isoCode": "05",
-      "countryCode": "FJ"
+      "countryCode": "FJ",
+      "locales": [
+         {
+            "AR": "لاو"
+         }
+      ]
    },
    {
       "name": "Lomaiviti",
       "isoCode": "06",
-      "countryCode": "FJ"
+      "countryCode": "FJ",
+      "locales": [
+         {
+            "AR": "لومايفيتي"
+         }
+      ]
    },
    {
       "name": "Macuata",
       "isoCode": "07",
-      "countryCode": "FJ"
+      "countryCode": "FJ",
+      "locales": [
+         {
+            "AR": "ماكواتا"
+         }
+      ]
    },
    {
       "name": "Nadroga-Navosa",
       "isoCode": "08",
-      "countryCode": "FJ"
+      "countryCode": "FJ",
+      "locales": [
+         {
+            "AR": "نادروجا نافوسا"
+         }
+      ]
    },
    {
       "name": "Naitasiri",
       "isoCode": "09",
-      "countryCode": "FJ"
+      "countryCode": "FJ",
+      "locales": [
+         {
+            "AR": "نيتاسيري"
+         }
+      ]
    },
    {
       "name": "Namosi",
       "isoCode": "10",
-      "countryCode": "FJ"
+      "countryCode": "FJ",
+      "locales": [
+         {
+            "AR": "ناموسي"
+         }
+      ]
    },
    {
       "name": "Ra",
       "isoCode": "11",
-      "countryCode": "FJ"
+      "countryCode": "FJ",
+      "locales": [
+         {
+            "AR": "رع"
+         }
+      ]
    },
    {
       "name": "Rewa",
       "isoCode": "12",
-      "countryCode": "FJ"
+      "countryCode": "FJ",
+      "locales": [
+         {
+            "AR": "ريوا"
+         }
+      ]
    },
    {
       "name": "Serua",
       "isoCode": "13",
-      "countryCode": "FJ"
+      "countryCode": "FJ",
+      "locales": [
+         {
+            "AR": "سيروا"
+         }
+      ]
    },
    {
       "name": "Tailevu",
       "isoCode": "14",
-      "countryCode": "FJ"
+      "countryCode": "FJ",
+      "locales": [
+         {
+            "AR": "Tailevu"
+         }
+      ]
    },
    {
       "name": "Central Division",
       "isoCode": "C",
-      "countryCode": "FJ"
+      "countryCode": "FJ",
+      "locales": [
+         {
+            "AR": "القسم المركزي"
+         }
+      ]
    },
    {
       "name": "Eastern Division",
       "isoCode": "E",
-      "countryCode": "FJ"
+      "countryCode": "FJ",
+      "locales": [
+         {
+            "AR": "القسم الشرقي"
+         }
+      ]
    },
    {
       "name": "Northern Division",
       "isoCode": "N",
-      "countryCode": "FJ"
+      "countryCode": "FJ",
+      "locales": [
+         {
+            "AR": "القسم الشمالي"
+         }
+      ]
    },
    {
       "name": "Rotuma",
       "isoCode": "R",
-      "countryCode": "FJ"
+      "countryCode": "FJ",
+      "locales": [
+         {
+            "AR": "روتوما"
+         }
+      ]
    },
    {
       "name": "Western Division",
       "isoCode": "W",
-      "countryCode": "FJ"
+      "countryCode": "FJ",
+      "locales": [
+         {
+            "AR": "القسم الغربي"
+         }
+      ]
    }
 ]

@@ -4,69 +4,119 @@
       "countryCode": "LK",
       "stateCode": "2",
       "latitude": "7.86000000",
-      "longitude": "80.65167000"
+      "longitude": "80.65167000",
+      "locales": [
+         {
+            "AR": "دامبولا"
+         }
+      ]
    },
    {
       "name": "Hatton",
       "countryCode": "LK",
       "stateCode": "2",
       "latitude": "6.89160000",
-      "longitude": "80.59550000"
+      "longitude": "80.59550000",
+      "locales": [
+         {
+            "AR": "هاتون"
+         }
+      ]
    },
    {
       "name": "Kandy",
       "countryCode": "LK",
       "stateCode": "2",
       "latitude": "7.29060000",
-      "longitude": "80.63360000"
+      "longitude": "80.63360000",
+      "locales": [
+         {
+            "AR": "كاندي"
+         }
+      ]
    },
    {
       "name": "Kandy District",
       "countryCode": "LK",
       "stateCode": "2",
       "latitude": "7.30440000",
-      "longitude": "80.70730000"
+      "longitude": "80.70730000",
+      "locales": [
+         {
+            "AR": "منطقة كاندي"
+         }
+      ]
    },
    {
       "name": "Matale",
       "countryCode": "LK",
       "stateCode": "2",
       "latitude": "7.46980000",
-      "longitude": "80.62170000"
+      "longitude": "80.62170000",
+      "locales": [
+         {
+            "AR": "ماتالي"
+         }
+      ]
    },
    {
       "name": "Matale District",
       "countryCode": "LK",
       "stateCode": "2",
       "latitude": "7.65980000",
-      "longitude": "80.70730000"
+      "longitude": "80.70730000",
+      "locales": [
+         {
+            "AR": "منطقة ماتالي"
+         }
+      ]
    },
    {
       "name": "Nuwara Eliya",
       "countryCode": "LK",
       "stateCode": "2",
       "latitude": "6.97078000",
-      "longitude": "80.78286000"
+      "longitude": "80.78286000",
+      "locales": [
+         {
+            "AR": "نوارا إليا"
+         }
+      ]
    },
    {
       "name": "Nuwara Eliya District",
       "countryCode": "LK",
       "stateCode": "2",
       "latitude": "6.97850000",
-      "longitude": "80.71330000"
+      "longitude": "80.71330000",
+      "locales": [
+         {
+            "AR": "منطقة نوارا إليا"
+         }
+      ]
    },
    {
       "name": "Sigiriya",
       "countryCode": "LK",
       "stateCode": "2",
       "latitude": "7.94946000",
-      "longitude": "80.75037000"
+      "longitude": "80.75037000",
+      "locales": [
+         {
+            "AR": "سيجيريا"
+         }
+      ]
    },
    {
       "name": "Talawakele",
       "countryCode": "LK",
       "stateCode": "2",
       "latitude": "6.93710000",
-      "longitude": "80.65810000"
+      "longitude": "80.65810000",
+      "locales": [
+         {
+            "AR": "تالاواكيلي"
+         }
+      ]
    }
 ]

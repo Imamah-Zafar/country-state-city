@@ -4,20 +4,35 @@
       "countryCode": "KE",
       "stateCode": "11",
       "latitude": "0.20694000",
-      "longitude": "34.49006000"
+      "longitude": "34.49006000",
+      "locales": [
+         {
+            "AR": "بوتير"
+         }
+      ]
    },
    {
       "name": "Kakamega",
       "countryCode": "KE",
       "stateCode": "11",
       "latitude": "0.28422000",
-      "longitude": "34.75229000"
+      "longitude": "34.75229000",
+      "locales": [
+         {
+            "AR": "كاكاميجا"
+         }
+      ]
    },
    {
       "name": "Mumias",
       "countryCode": "KE",
       "stateCode": "11",
       "latitude": "0.33474000",
-      "longitude": "34.48796000"
+      "longitude": "34.48796000",
+      "locales": [
+         {
+            "AR": "مومياس"
+         }
+      ]
    }
 ]

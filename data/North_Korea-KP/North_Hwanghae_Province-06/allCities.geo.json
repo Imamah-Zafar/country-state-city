@@ -4,48 +4,83 @@
       "countryCode": "KP",
       "stateCode": "06",
       "latitude": "38.51083000",
-      "longitude": "125.49417000"
+      "longitude": "125.49417000",
+      "locales": [
+         {
+            "AR": "أناك"
+         }
+      ]
    },
    {
       "name": "Hwangju-ŭp",
       "countryCode": "KP",
       "stateCode": "06",
       "latitude": "38.67028000",
-      "longitude": "125.77611000"
+      "longitude": "125.77611000",
+      "locales": [
+         {
+            "AR": "هوانججو-أوب"
+         }
+      ]
    },
    {
       "name": "Hŭkkyo-ri",
       "countryCode": "KP",
       "stateCode": "06",
       "latitude": "38.79861000",
-      "longitude": "125.79194000"
+      "longitude": "125.79194000",
+      "locales": [
+         {
+            "AR": "هوكيو-ري"
+         }
+      ]
    },
    {
       "name": "Koksan",
       "countryCode": "KP",
       "stateCode": "06",
       "latitude": "38.78194000",
-      "longitude": "126.66639000"
+      "longitude": "126.66639000",
+      "locales": [
+         {
+            "AR": "كوكسان"
+         }
+      ]
    },
    {
       "name": "Sariwŏn",
       "countryCode": "KP",
       "stateCode": "06",
       "latitude": "38.50722000",
-      "longitude": "125.75583000"
+      "longitude": "125.75583000",
+      "locales": [
+         {
+            "AR": "ساريوون"
+         }
+      ]
    },
    {
       "name": "Sinmak",
       "countryCode": "KP",
       "stateCode": "06",
       "latitude": "38.41667000",
-      "longitude": "126.23333000"
+      "longitude": "126.23333000",
+      "locales": [
+         {
+            "AR": "سينماك"
+         }
+      ]
    },
    {
       "name": "Songnim",
       "countryCode": "KP",
       "stateCode": "06",
       "latitude": "38.75417000",
-      "longitude": "125.64500000"
+      "longitude": "125.64500000",
+      "locales": [
+         {
+            "AR": "سونجنيم"
+         }
+      ]
    }
 ]

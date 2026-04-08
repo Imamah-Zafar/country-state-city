@@ -2,6 +2,11 @@
    {
       "name": "Bishkek",
       "countryCode": "KG",
-      "stateCode": "GB"
+      "stateCode": "GB",
+      "locales": [
+         {
+            "AR": "بيشكيك"
+         }
+      ]
    }
 ]

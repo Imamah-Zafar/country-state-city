@@ -2,6 +2,11 @@
    {
       "name": "Colihaut",
       "countryCode": "DM",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "كوليهوت"
+         }
+      ]
    }
 ]

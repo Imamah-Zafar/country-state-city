@@ -4,398 +4,683 @@
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.79705000",
-      "longitude": "20.00324000"
+      "longitude": "20.00324000",
+      "locales": [
+         {
+            "AR": "أبصار"
+         }
+      ]
    },
    {
       "name": "Adács",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.69210000",
-      "longitude": "19.97696000"
+      "longitude": "19.97696000",
+      "locales": [
+         {
+            "AR": "أداكس"
+         }
+      ]
    },
    {
       "name": "Andornaktálya",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.85000000",
-      "longitude": "20.41667000"
+      "longitude": "20.41667000",
+      "locales": [
+         {
+            "AR": "أندورناكتاليا"
+         }
+      ]
    },
    {
       "name": "Apc",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.79419000",
-      "longitude": "19.69429000"
+      "longitude": "19.69429000",
+      "locales": [
+         {
+            "AR": "ايه بي سي"
+         }
+      ]
    },
    {
       "name": "Besenyőtelek",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.70000000",
-      "longitude": "20.43333000"
+      "longitude": "20.43333000",
+      "locales": [
+         {
+            "AR": "Besenyőtelek"
+         }
+      ]
    },
    {
       "name": "Boldog",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.60285000",
-      "longitude": "19.68839000"
+      "longitude": "19.68839000",
+      "locales": [
+         {
+            "AR": "بولدوج"
+         }
+      ]
    },
    {
       "name": "Bélapátfalva",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "48.05000000",
-      "longitude": "20.36667000"
+      "longitude": "20.36667000",
+      "locales": [
+         {
+            "AR": "بيلاباتفالفا"
+         }
+      ]
    },
    {
       "name": "Bélapátfalvai Járás",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "48.06386000",
-      "longitude": "20.36163000"
+      "longitude": "20.36163000",
+      "locales": [
+         {
+            "AR": "بيلاباتفالفاي جاراس"
+         }
+      ]
    },
    {
       "name": "Csány",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.64829000",
-      "longitude": "19.82972000"
+      "longitude": "19.82972000",
+      "locales": [
+         {
+            "AR": "كساني"
+         }
+      ]
    },
    {
       "name": "Domoszló",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.83333000",
-      "longitude": "20.11667000"
+      "longitude": "20.11667000",
+      "locales": [
+         {
+            "AR": "دوموسزلو"
+         }
+      ]
    },
    {
       "name": "Ecséd",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.73267000",
-      "longitude": "19.76696000"
+      "longitude": "19.76696000",
+      "locales": [
+         {
+            "AR": "انتهى"
+         }
+      ]
    },
    {
       "name": "Eger",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.90265000",
-      "longitude": "20.37329000"
+      "longitude": "20.37329000",
+      "locales": [
+         {
+            "AR": "إيجر"
+         }
+      ]
    },
    {
       "name": "Egerszalók",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.86667000",
-      "longitude": "20.33333000"
+      "longitude": "20.33333000",
+      "locales": [
+         {
+            "AR": "إيغرسزالوك"
+         }
+      ]
    },
    {
       "name": "Egri Járás",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.92961000",
-      "longitude": "20.37383000"
+      "longitude": "20.37383000",
+      "locales": [
+         {
+            "AR": "إيغري جاراس"
+         }
+      ]
    },
    {
       "name": "Erdőtelek",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.68333000",
-      "longitude": "20.31667000"
+      "longitude": "20.31667000",
+      "locales": [
+         {
+            "AR": "إردوتيليك"
+         }
+      ]
    },
    {
       "name": "Felsőtárkány",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.96667000",
-      "longitude": "20.41667000"
+      "longitude": "20.41667000",
+      "locales": [
+         {
+            "AR": "فيلسوتاركاني"
+         }
+      ]
    },
    {
       "name": "Füzesabony",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.75000000",
-      "longitude": "20.41667000"
+      "longitude": "20.41667000",
+      "locales": [
+         {
+            "AR": "فوزيسابوني"
+         }
+      ]
    },
    {
       "name": "Füzesabonyi Járás",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.72671000",
-      "longitude": "20.42875000"
+      "longitude": "20.42875000",
+      "locales": [
+         {
+            "AR": "فوزيسابونيي جاراس"
+         }
+      ]
    },
    {
       "name": "Gyöngyös",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.78257000",
-      "longitude": "19.92800000"
+      "longitude": "19.92800000",
+      "locales": [
+         {
+            "AR": "جيونجيوس"
+         }
+      ]
    },
    {
       "name": "Gyöngyöshalász",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.74161000",
-      "longitude": "19.92876000"
+      "longitude": "19.92876000",
+      "locales": [
+         {
+            "AR": "جيونجيوشالاش"
+         }
+      ]
    },
    {
       "name": "Gyöngyösi Járás",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.79079000",
-      "longitude": "19.95430000"
+      "longitude": "19.95430000",
+      "locales": [
+         {
+            "AR": "جيونجيوسي جاراس"
+         }
+      ]
    },
    {
       "name": "Gyöngyöspata",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.81505000",
-      "longitude": "19.78925000"
+      "longitude": "19.78925000",
+      "locales": [
+         {
+            "AR": "جيونجيوسباتا"
+         }
+      ]
    },
    {
       "name": "Gyöngyössolymos",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.81724000",
-      "longitude": "19.93619000"
+      "longitude": "19.93619000",
+      "locales": [
+         {
+            "AR": "جيونجيوسوليموس"
+         }
+      ]
    },
    {
       "name": "Gyöngyöstarján",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.81369000",
-      "longitude": "19.86724000"
+      "longitude": "19.86724000",
+      "locales": [
+         {
+            "AR": "جيونجيوستارجان"
+         }
+      ]
    },
    {
       "name": "Hatvan",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.66667000",
-      "longitude": "19.68333000"
+      "longitude": "19.68333000",
+      "locales": [
+         {
+            "AR": "هاتفان"
+         }
+      ]
    },
    {
       "name": "Hatvani Járás",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.69468000",
-      "longitude": "19.72852000"
+      "longitude": "19.72852000",
+      "locales": [
+         {
+            "AR": "هاتفاني ياراس"
+         }
+      ]
    },
    {
       "name": "Heréd",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.70638000",
-      "longitude": "19.63314000"
+      "longitude": "19.63314000",
+      "locales": [
+         {
+            "AR": "هيريد"
+         }
+      ]
    },
    {
       "name": "Heves",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.60000000",
-      "longitude": "20.28333000"
+      "longitude": "20.28333000",
+      "locales": [
+         {
+            "AR": "هيفيز"
+         }
+      ]
    },
    {
       "name": "Hevesi Járás",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.61535000",
-      "longitude": "20.31739000"
+      "longitude": "20.31739000",
+      "locales": [
+         {
+            "AR": "هيفيسي ياراس"
+         }
+      ]
    },
    {
       "name": "Hort",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.69081000",
-      "longitude": "19.78930000"
+      "longitude": "19.78930000",
+      "locales": [
+         {
+            "AR": "هورت"
+         }
+      ]
    },
    {
       "name": "Karácsond",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.72962000",
-      "longitude": "20.03076000"
+      "longitude": "20.03076000",
+      "locales": [
+         {
+            "AR": "كاراكسوند"
+         }
+      ]
    },
    {
       "name": "Kerecsend",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.80000000",
-      "longitude": "20.35000000"
+      "longitude": "20.35000000",
+      "locales": [
+         {
+            "AR": "كيريسيند"
+         }
+      ]
    },
    {
       "name": "Kisköre",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.50000000",
-      "longitude": "20.50000000"
+      "longitude": "20.50000000",
+      "locales": [
+         {
+            "AR": "كيسكور"
+         }
+      ]
    },
    {
       "name": "Kompolt",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.73333000",
-      "longitude": "20.25000000"
+      "longitude": "20.25000000",
+      "locales": [
+         {
+            "AR": "كومبولت"
+         }
+      ]
    },
    {
       "name": "Kál",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.73333000",
-      "longitude": "20.26667000"
+      "longitude": "20.26667000",
+      "locales": [
+         {
+            "AR": "كال"
+         }
+      ]
    },
    {
       "name": "Lőrinci",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.73295000",
-      "longitude": "19.67867000"
+      "longitude": "19.67867000",
+      "locales": [
+         {
+            "AR": "لورينشي"
+         }
+      ]
    },
    {
       "name": "Maklár",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.80000000",
-      "longitude": "20.41667000"
+      "longitude": "20.41667000",
+      "locales": [
+         {
+            "AR": "ماكلار"
+         }
+      ]
    },
    {
       "name": "Mátraderecske",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.95000000",
-      "longitude": "20.08333000"
+      "longitude": "20.08333000",
+      "locales": [
+         {
+            "AR": "ماتراديريسكي"
+         }
+      ]
    },
    {
       "name": "Nagyréde",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.76543000",
-      "longitude": "19.84819000"
+      "longitude": "19.84819000",
+      "locales": [
+         {
+            "AR": "ناجيريدي"
+         }
+      ]
    },
    {
       "name": "Ostoros",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.86667000",
-      "longitude": "20.43333000"
+      "longitude": "20.43333000",
+      "locales": [
+         {
+            "AR": "أوستوروس"
+         }
+      ]
    },
    {
       "name": "Parád",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.92323000",
-      "longitude": "20.02972000"
+      "longitude": "20.02972000",
+      "locales": [
+         {
+            "AR": "باراد"
+         }
+      ]
    },
    {
       "name": "Parádsasvár",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.91260000",
-      "longitude": "19.97709000"
+      "longitude": "19.97709000",
+      "locales": [
+         {
+            "AR": "بارادساسفار"
+         }
+      ]
    },
    {
       "name": "Petőfibánya",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.76960000",
-      "longitude": "19.69988000"
+      "longitude": "19.69988000",
+      "locales": [
+         {
+            "AR": "بيتوفيبانيا"
+         }
+      ]
    },
    {
       "name": "Poroszló",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.65000000",
-      "longitude": "20.66667000"
+      "longitude": "20.66667000",
+      "locales": [
+         {
+            "AR": "بوروسزلو"
+         }
+      ]
    },
    {
       "name": "Pétervására",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "48.01667000",
-      "longitude": "20.10000000"
+      "longitude": "20.10000000",
+      "locales": [
+         {
+            "AR": "بيترفاسارا"
+         }
+      ]
    },
    {
       "name": "Pétervásárai Járás",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "48.00589000",
-      "longitude": "20.09466000"
+      "longitude": "20.09466000",
+      "locales": [
+         {
+            "AR": "بيترفاساري جاراس"
+         }
+      ]
    },
    {
       "name": "Recsk",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.93333000",
-      "longitude": "20.11667000"
+      "longitude": "20.11667000",
+      "locales": [
+         {
+            "AR": "ريكسك"
+         }
+      ]
    },
    {
       "name": "Rózsaszentmárton",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.78200000",
-      "longitude": "19.74210000"
+      "longitude": "19.74210000",
+      "locales": [
+         {
+            "AR": "روزساسنتمارتون"
+         }
+      ]
    },
    {
       "name": "Sirok",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.93333000",
-      "longitude": "20.20000000"
+      "longitude": "20.20000000",
+      "locales": [
+         {
+            "AR": "سيروك"
+         }
+      ]
    },
    {
       "name": "Szihalom",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.76667000",
-      "longitude": "20.48333000"
+      "longitude": "20.48333000",
+      "locales": [
+         {
+            "AR": "شيهالوم"
+         }
+      ]
    },
    {
       "name": "Szilvásvárad",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "48.10000000",
-      "longitude": "20.40000000"
+      "longitude": "20.40000000",
+      "locales": [
+         {
+            "AR": "زيلفاسفاراد"
+         }
+      ]
    },
    {
       "name": "Tarnalelesz",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "48.05000000",
-      "longitude": "20.18333000"
+      "longitude": "20.18333000",
+      "locales": [
+         {
+            "AR": "تارنالليز"
+         }
+      ]
    },
    {
       "name": "Tarnaörs",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.59499000",
-      "longitude": "20.05254000"
+      "longitude": "20.05254000",
+      "locales": [
+         {
+            "AR": "تارناورس"
+         }
+      ]
    },
    {
       "name": "Tiszanána",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.56667000",
-      "longitude": "20.53333000"
+      "longitude": "20.53333000",
+      "locales": [
+         {
+            "AR": "تيزانانا"
+         }
+      ]
    },
    {
       "name": "Verpelét",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.85000000",
-      "longitude": "20.23333000"
+      "longitude": "20.23333000",
+      "locales": [
+         {
+            "AR": "فيربيليت"
+         }
+      ]
    },
    {
       "name": "Vámosgyörk",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.68429000",
-      "longitude": "19.92924000"
+      "longitude": "19.92924000",
+      "locales": [
+         {
+            "AR": "فاموسجيورك"
+         }
+      ]
    },
    {
       "name": "Zagyvaszántó",
       "countryCode": "HU",
       "stateCode": "HE",
       "latitude": "47.77703000",
-      "longitude": "19.67092000"
+      "longitude": "19.67092000",
+      "locales": [
+         {
+            "AR": "زاجيفاسزانتو"
+         }
+      ]
    }
 ]

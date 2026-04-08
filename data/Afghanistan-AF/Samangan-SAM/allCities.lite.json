@@ -2,6 +2,11 @@
    {
       "name": "Aībak",
       "countryCode": "AF",
-      "stateCode": "SAM"
+      "stateCode": "SAM",
+      "locales": [
+         {
+            "AR": "ايباك"
+         }
+      ]
    }
 ]

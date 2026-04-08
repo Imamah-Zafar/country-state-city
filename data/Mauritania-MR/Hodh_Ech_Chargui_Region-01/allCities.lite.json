@@ -2,6 +2,11 @@
    {
       "name": "Néma",
       "countryCode": "MR",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "نعمة"
+         }
+      ]
    }
 ]

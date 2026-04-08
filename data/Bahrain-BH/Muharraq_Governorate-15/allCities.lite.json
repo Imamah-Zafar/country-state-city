@@ -2,11 +2,21 @@
    {
       "name": "Al Muharraq",
       "countryCode": "BH",
-      "stateCode": "15"
+      "stateCode": "15",
+      "locales": [
+         {
+            "AR": "المحرق"
+         }
+      ]
    },
    {
       "name": "Al Ḩadd",
       "countryCode": "BH",
-      "stateCode": "15"
+      "stateCode": "15",
+      "locales": [
+         {
+            "AR": "الحد"
+         }
+      ]
    }
 ]

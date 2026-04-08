@@ -2,6 +2,11 @@
    {
       "name": "Massawa",
       "countryCode": "ER",
-      "stateCode": "SK"
+      "stateCode": "SK",
+      "locales": [
+         {
+            "AR": "مصوع"
+         }
+      ]
    }
 ]

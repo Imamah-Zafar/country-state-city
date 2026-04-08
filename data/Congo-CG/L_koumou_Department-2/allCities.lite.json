@@ -2,6 +2,11 @@
    {
       "name": "Sibiti",
       "countryCode": "CG",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "سيبيتي"
+         }
+      ]
    }
 ]

@@ -2,11 +2,21 @@
    {
       "name": "Nieuw Nickerie",
       "countryCode": "SR",
-      "stateCode": "NI"
+      "stateCode": "NI",
+      "locales": [
+         {
+            "AR": "نيو نيكيري"
+         }
+      ]
    },
    {
       "name": "Wageningen",
       "countryCode": "SR",
-      "stateCode": "NI"
+      "stateCode": "NI",
+      "locales": [
+         {
+            "AR": "فاجينينجن"
+         }
+      ]
    }
 ]

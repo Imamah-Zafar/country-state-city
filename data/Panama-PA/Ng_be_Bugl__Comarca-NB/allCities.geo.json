@@ -4,209 +4,359 @@
       "countryCode": "PA",
       "stateCode": "NB",
       "latitude": "9.14176000",
-      "longitude": "-81.89425000"
+      "longitude": "-81.89425000",
+      "locales": [
+         {
+            "AR": "باهيا ازول"
+         }
+      ]
    },
    {
       "name": "Besiko",
       "countryCode": "PA",
       "stateCode": "NB",
       "latitude": "8.54863000",
-      "longitude": "-82.08980000"
+      "longitude": "-82.08980000",
+      "locales": [
+         {
+            "AR": "بيسيكو"
+         }
+      ]
    },
    {
       "name": "Bisira",
       "countryCode": "PA",
       "stateCode": "NB",
       "latitude": "8.89553000",
-      "longitude": "-81.85352000"
+      "longitude": "-81.85352000",
+      "locales": [
+         {
+            "AR": "بصيرا"
+         }
+      ]
    },
    {
       "name": "Boca de Balsa",
       "countryCode": "PA",
       "stateCode": "NB",
       "latitude": "8.52995000",
-      "longitude": "-82.03132000"
+      "longitude": "-82.03132000",
+      "locales": [
+         {
+            "AR": "بوكا دي بالسا"
+         }
+      ]
    },
    {
       "name": "Buenos Aires",
       "countryCode": "PA",
       "stateCode": "NB",
       "latitude": "8.41384000",
-      "longitude": "-81.48440000"
+      "longitude": "-81.48440000",
+      "locales": [
+         {
+            "AR": "بوينس آيرس"
+         }
+      ]
    },
    {
       "name": "Camarón Arriba",
       "countryCode": "PA",
       "stateCode": "NB",
       "latitude": "8.38324000",
-      "longitude": "-81.99345000"
+      "longitude": "-81.99345000",
+      "locales": [
+         {
+            "AR": "كامارون أريبا"
+         }
+      ]
    },
    {
       "name": "Cerro Banco",
       "countryCode": "PA",
       "stateCode": "NB",
       "latitude": "8.45797000",
-      "longitude": "-82.03081000"
+      "longitude": "-82.03081000",
+      "locales": [
+         {
+            "AR": "سيرو بانكو"
+         }
+      ]
    },
    {
       "name": "Cerro Caña",
       "countryCode": "PA",
       "stateCode": "NB",
       "latitude": "8.35174000",
-      "longitude": "-81.61050000"
+      "longitude": "-81.61050000",
+      "locales": [
+         {
+            "AR": "سيرو كانيا"
+         }
+      ]
    },
    {
       "name": "Cerro Plata",
       "countryCode": "PA",
       "stateCode": "NB",
       "latitude": "8.47733000",
-      "longitude": "-81.54585000"
+      "longitude": "-81.54585000",
+      "locales": [
+         {
+            "AR": "سيرو بلاتا"
+         }
+      ]
    },
    {
       "name": "Chichica",
       "countryCode": "PA",
       "stateCode": "NB",
       "latitude": "8.35885000",
-      "longitude": "-81.66582000"
+      "longitude": "-81.66582000",
+      "locales": [
+         {
+            "AR": "تشيتشيكا"
+         }
+      ]
    },
    {
       "name": "Guayabito",
       "countryCode": "PA",
       "stateCode": "NB",
       "latitude": "8.53949000",
-      "longitude": "-81.48225000"
+      "longitude": "-81.48225000",
+      "locales": [
+         {
+            "AR": "جوايابيتو"
+         }
+      ]
    },
    {
       "name": "Hato Chami",
       "countryCode": "PA",
       "stateCode": "NB",
       "latitude": "8.44281000",
-      "longitude": "-81.77196000"
+      "longitude": "-81.77196000",
+      "locales": [
+         {
+            "AR": "هاتو شامي"
+         }
+      ]
    },
    {
       "name": "Hato Corotú",
       "countryCode": "PA",
       "stateCode": "NB",
       "latitude": "8.33516000",
-      "longitude": "-81.97030000"
+      "longitude": "-81.97030000",
+      "locales": [
+         {
+            "AR": "هاتو كوروتو"
+         }
+      ]
    },
    {
       "name": "Kankintú",
       "countryCode": "PA",
       "stateCode": "NB",
       "latitude": "8.89503000",
-      "longitude": "-81.85750000"
+      "longitude": "-81.85750000",
+      "locales": [
+         {
+            "AR": "كانكينتو"
+         }
+      ]
    },
    {
       "name": "Kusapín",
       "countryCode": "PA",
       "stateCode": "NB",
       "latitude": "9.17119000",
-      "longitude": "-81.89621000"
+      "longitude": "-81.89621000",
+      "locales": [
+         {
+            "AR": "كوسابين"
+         }
+      ]
    },
    {
       "name": "Lajero Arriba",
       "countryCode": "PA",
       "stateCode": "NB",
       "latitude": "8.29060000",
-      "longitude": "-81.77047000"
+      "longitude": "-81.77047000",
+      "locales": [
+         {
+            "AR": "لاجيرو أريبا"
+         }
+      ]
    },
    {
       "name": "Llano Ñopo",
       "countryCode": "PA",
       "stateCode": "NB",
       "latitude": "8.41996000",
-      "longitude": "-81.61865000"
+      "longitude": "-81.61865000",
+      "locales": [
+         {
+            "AR": "لانو نوبو"
+         }
+      ]
    },
    {
       "name": "Loma Yuca",
       "countryCode": "PA",
       "stateCode": "NB",
       "latitude": "8.71817000",
-      "longitude": "-81.40492000"
+      "longitude": "-81.40492000",
+      "locales": [
+         {
+            "AR": "لوما يوكا"
+         }
+      ]
    },
    {
       "name": "Mirono",
       "countryCode": "PA",
       "stateCode": "NB",
       "latitude": "8.40469000",
-      "longitude": "-81.83064000"
+      "longitude": "-81.83064000",
+      "locales": [
+         {
+            "AR": "ميرونو"
+         }
+      ]
    },
    {
       "name": "Müna",
       "countryCode": "PA",
       "stateCode": "NB",
       "latitude": "8.35035000",
-      "longitude": "-81.67219000"
+      "longitude": "-81.67219000",
+      "locales": [
+         {
+            "AR": "منى"
+         }
+      ]
    },
    {
       "name": "Nole Düima",
       "countryCode": "PA",
       "stateCode": "NB",
       "latitude": "8.32682000",
-      "longitude": "-81.81531000"
+      "longitude": "-81.81531000",
+      "locales": [
+         {
+            "AR": "نولي دويما"
+         }
+      ]
    },
    {
       "name": "Nurun",
       "countryCode": "PA",
       "stateCode": "NB",
       "latitude": "8.47815000",
-      "longitude": "-81.47015000"
+      "longitude": "-81.47015000",
+      "locales": [
+         {
+            "AR": "نورون"
+         }
+      ]
    },
    {
       "name": "Oma",
       "countryCode": "PA",
       "stateCode": "NB",
       "latitude": "8.35019000",
-      "longitude": "-81.80177000"
+      "longitude": "-81.80177000",
+      "locales": [
+         {
+            "AR": "أوما"
+         }
+      ]
    },
    {
       "name": "Paredón Arriba",
       "countryCode": "PA",
       "stateCode": "NB",
       "latitude": "8.45977000",
-      "longitude": "-81.19592000"
+      "longitude": "-81.19592000",
+      "locales": [
+         {
+            "AR": "باريدون أريبا"
+         }
+      ]
    },
    {
       "name": "Plan de Chorcha",
       "countryCode": "PA",
       "stateCode": "NB",
       "latitude": "8.46168000",
-      "longitude": "-82.15924000"
+      "longitude": "-82.15924000",
+      "locales": [
+         {
+            "AR": "خطة دي تشورشا"
+         }
+      ]
    },
    {
       "name": "Pueblo Nuevo",
       "countryCode": "PA",
       "stateCode": "NB",
       "latitude": "8.88070000",
-      "longitude": "-82.22411000"
+      "longitude": "-82.22411000",
+      "locales": [
+         {
+            "AR": "بويبلو نويفو"
+         }
+      ]
    },
    {
       "name": "Quebrada Canoa",
       "countryCode": "PA",
       "stateCode": "NB",
       "latitude": "8.43333000",
-      "longitude": "-81.78333000"
+      "longitude": "-81.78333000",
+      "locales": [
+         {
+            "AR": "كويبرادا كانوا"
+         }
+      ]
    },
    {
       "name": "Quebrada Tula",
       "countryCode": "PA",
       "stateCode": "NB",
       "latitude": "8.84037000",
-      "longitude": "-81.99645000"
+      "longitude": "-81.99645000",
+      "locales": [
+         {
+            "AR": "كويبرادا تولا"
+         }
+      ]
    },
    {
       "name": "Sitio Prado",
       "countryCode": "PA",
       "stateCode": "NB",
       "latitude": "8.37233000",
-      "longitude": "-81.58141000"
+      "longitude": "-81.58141000",
+      "locales": [
+         {
+            "AR": "سيتيو برادو"
+         }
+      ]
    },
    {
       "name": "Tobobe",
       "countryCode": "PA",
       "stateCode": "NB",
       "latitude": "9.12111000",
-      "longitude": "-81.82471000"
+      "longitude": "-81.82471000",
+      "locales": [
+         {
+            "AR": "توبوبي"
+         }
+      ]
    }
 ]

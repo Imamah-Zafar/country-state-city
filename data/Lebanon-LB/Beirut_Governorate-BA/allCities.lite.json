@@ -2,11 +2,21 @@
    {
       "name": "Beirut",
       "countryCode": "LB",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "بيروت"
+         }
+      ]
    },
    {
       "name": "Ra’s Bayrūt",
       "countryCode": "LB",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "رأس بيروت"
+         }
+      ]
    }
 ]

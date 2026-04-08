@@ -4,13 +4,23 @@
       "countryCode": "KE",
       "stateCode": "32",
       "latitude": "0.20387000",
-      "longitude": "35.10500000"
+      "longitude": "35.10500000",
+      "locales": [
+         {
+            "AR": "كابسابت"
+         }
+      ]
    },
    {
       "name": "Nandi Hills",
       "countryCode": "KE",
       "stateCode": "32",
       "latitude": "0.10366000",
-      "longitude": "35.18426000"
+      "longitude": "35.18426000",
+      "locales": [
+         {
+            "AR": "ناندي هيلز"
+         }
+      ]
    }
 ]

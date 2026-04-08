@@ -2,51 +2,101 @@
    {
       "name": "Camp Thorel",
       "countryCode": "MU",
-      "stateCode": "MO"
+      "stateCode": "MO",
+      "locales": [
+         {
+            "AR": "معسكر ثوريل"
+         }
+      ]
    },
    {
       "name": "Dagotière",
       "countryCode": "MU",
-      "stateCode": "MO"
+      "stateCode": "MO",
+      "locales": [
+         {
+            "AR": "داغوتيير"
+         }
+      ]
    },
    {
       "name": "Dubreuil",
       "countryCode": "MU",
-      "stateCode": "MO"
+      "stateCode": "MO",
+      "locales": [
+         {
+            "AR": "دوبروييل"
+         }
+      ]
    },
    {
       "name": "Melrose",
       "countryCode": "MU",
-      "stateCode": "MO"
+      "stateCode": "MO",
+      "locales": [
+         {
+            "AR": "ميلروز"
+         }
+      ]
    },
    {
       "name": "Moka",
       "countryCode": "MU",
-      "stateCode": "MO"
+      "stateCode": "MO",
+      "locales": [
+         {
+            "AR": "موكا"
+         }
+      ]
    },
    {
       "name": "Pailles",
       "countryCode": "MU",
-      "stateCode": "MO"
+      "stateCode": "MO",
+      "locales": [
+         {
+            "AR": "بايليس"
+         }
+      ]
    },
    {
       "name": "Providence",
       "countryCode": "MU",
-      "stateCode": "MO"
+      "stateCode": "MO",
+      "locales": [
+         {
+            "AR": "العناية الإلهية"
+         }
+      ]
    },
    {
       "name": "Quartier Militaire",
       "countryCode": "MU",
-      "stateCode": "MO"
+      "stateCode": "MO",
+      "locales": [
+         {
+            "AR": "الحي العسكري"
+         }
+      ]
    },
    {
       "name": "Saint Pierre",
       "countryCode": "MU",
-      "stateCode": "MO"
+      "stateCode": "MO",
+      "locales": [
+         {
+            "AR": "سانت بيير"
+         }
+      ]
    },
    {
       "name": "Verdun",
       "countryCode": "MU",
-      "stateCode": "MO"
+      "stateCode": "MO",
+      "locales": [
+         {
+            "AR": "فردان"
+         }
+      ]
    }
 ]

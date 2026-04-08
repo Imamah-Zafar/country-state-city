@@ -2,21 +2,41 @@
    {
       "name": "Kanye",
       "countryCode": "BW",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "كاني"
+         }
+      ]
    },
    {
       "name": "Khakhea",
       "countryCode": "BW",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "خاخيا"
+         }
+      ]
    },
    {
       "name": "Mosopa",
       "countryCode": "BW",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "موسوبا"
+         }
+      ]
    },
    {
       "name": "Sekoma",
       "countryCode": "BW",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "سيكوما"
+         }
+      ]
    }
 ]

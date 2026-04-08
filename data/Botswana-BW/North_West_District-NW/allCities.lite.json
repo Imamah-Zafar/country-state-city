@@ -2,26 +2,51 @@
    {
       "name": "Maun",
       "countryCode": "BW",
-      "stateCode": "NW"
+      "stateCode": "NW",
+      "locales": [
+         {
+            "AR": "ماون"
+         }
+      ]
    },
    {
       "name": "Nokaneng",
       "countryCode": "BW",
-      "stateCode": "NW"
+      "stateCode": "NW",
+      "locales": [
+         {
+            "AR": "نوكانينج"
+         }
+      ]
    },
    {
       "name": "Pandamatenga",
       "countryCode": "BW",
-      "stateCode": "NW"
+      "stateCode": "NW",
+      "locales": [
+         {
+            "AR": "بانداماتنجا"
+         }
+      ]
    },
    {
       "name": "Sehithwa",
       "countryCode": "BW",
-      "stateCode": "NW"
+      "stateCode": "NW",
+      "locales": [
+         {
+            "AR": "سيهيثوا"
+         }
+      ]
    },
    {
       "name": "Shakawe",
       "countryCode": "BW",
-      "stateCode": "NW"
+      "stateCode": "NW",
+      "locales": [
+         {
+            "AR": "شكاوي"
+         }
+      ]
    }
 ]

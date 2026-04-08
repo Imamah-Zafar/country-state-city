@@ -2,11 +2,21 @@
    {
       "name": "Barda",
       "countryCode": "AZ",
-      "stateCode": "BAR"
+      "stateCode": "BAR",
+      "locales": [
+         {
+            "AR": "باردا"
+         }
+      ]
    },
    {
       "name": "Samuxlu",
       "countryCode": "AZ",
-      "stateCode": "BAR"
+      "stateCode": "BAR",
+      "locales": [
+         {
+            "AR": "ساموكسلو"
+         }
+      ]
    }
 ]

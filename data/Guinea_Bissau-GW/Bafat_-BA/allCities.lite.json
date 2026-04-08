@@ -2,11 +2,21 @@
    {
       "name": "Bafatá",
       "countryCode": "GW",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "بافاتا"
+         }
+      ]
    },
    {
       "name": "Contuboel Sector",
       "countryCode": "GW",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "قطاع كونتوبويل"
+         }
+      ]
    }
 ]

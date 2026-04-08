@@ -2,211 +2,421 @@
    {
       "name": "Baranya County",
       "isoCode": "BA",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "مقاطعة بارانيا"
+         }
+      ]
    },
    {
       "name": "Békéscsaba",
       "isoCode": "BC",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "بيكيشسابا"
+         }
+      ]
    },
    {
       "name": "Békés County",
       "isoCode": "BE",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "مقاطعة بيكيس"
+         }
+      ]
    },
    {
       "name": "Bács-Kiskun County",
       "isoCode": "BK",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "مقاطعة باكس-كيسكون"
+         }
+      ]
    },
    {
       "name": "Budapest",
       "isoCode": "BU",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "بودابست"
+         }
+      ]
    },
    {
       "name": "Borsod-Abaúj-Zemplén County",
       "isoCode": "BZ",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "مقاطعة بورسود-أباج-زمبلين"
+         }
+      ]
    },
    {
       "name": "Csongrád County",
       "isoCode": "CS",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "مقاطعة تشسونجراد"
+         }
+      ]
    },
    {
       "name": "Debrecen",
       "isoCode": "DE",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "ديبريسين"
+         }
+      ]
    },
    {
       "name": "Dunaújváros",
       "isoCode": "DU",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "دونايجفاروس"
+         }
+      ]
    },
    {
       "name": "Eger",
       "isoCode": "EG",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "إيجر"
+         }
+      ]
    },
    {
       "name": "Érd",
       "isoCode": "ER",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "إرد"
+         }
+      ]
    },
    {
       "name": "Fejér County",
       "isoCode": "FE",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "مقاطعة فيجير"
+         }
+      ]
    },
    {
       "name": "Győr-Moson-Sopron County",
       "isoCode": "GS",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "مقاطعة جيور موسون سوبرون"
+         }
+      ]
    },
    {
       "name": "Győr",
       "isoCode": "GY",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "جيور"
+         }
+      ]
    },
    {
       "name": "Hajdú-Bihar County",
       "isoCode": "HB",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "مقاطعة هاجدو بيهار"
+         }
+      ]
    },
    {
       "name": "Heves County",
       "isoCode": "HE",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "مقاطعة هيفيز"
+         }
+      ]
    },
    {
       "name": "Hódmezővásárhely",
       "isoCode": "HV",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "Hódmezővásárhely"
+         }
+      ]
    },
    {
       "name": "Jász-Nagykun-Szolnok County",
       "isoCode": "JN",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "(مقاطعة جاز ناجيكون زولنوك)."
+         }
+      ]
    },
    {
       "name": "Kecskemét",
       "isoCode": "KM",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "كيكسكيميت"
+         }
+      ]
    },
    {
       "name": "Kaposvár",
       "isoCode": "KV",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "كابوسفار"
+         }
+      ]
    },
    {
       "name": "Miskolc",
       "isoCode": "MI",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "ميسكولك"
+         }
+      ]
    },
    {
       "name": "Nagykanizsa",
       "isoCode": "NK",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "ناجيكانيزسا"
+         }
+      ]
    },
    {
       "name": "Nógrád County",
       "isoCode": "NO",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "مقاطعة نوغراد"
+         }
+      ]
    },
    {
       "name": "Nyíregyháza",
       "isoCode": "NY",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "نييريجيهازا"
+         }
+      ]
    },
    {
       "name": "Pest County",
       "isoCode": "PE",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "مقاطعة الآفات"
+         }
+      ]
    },
    {
       "name": "Pécs",
       "isoCode": "PS",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "بيكس"
+         }
+      ]
    },
    {
       "name": "Szeged",
       "isoCode": "SD",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "سيجد"
+         }
+      ]
    },
    {
       "name": "Székesfehérvár",
       "isoCode": "SF",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "سيكيسفيرفار"
+         }
+      ]
    },
    {
       "name": "Szombathely",
       "isoCode": "SH",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "زومباثلي"
+         }
+      ]
    },
    {
       "name": "Szolnok",
       "isoCode": "SK",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "زولنوك"
+         }
+      ]
    },
    {
       "name": "Sopron",
       "isoCode": "SN",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "سوبرون"
+         }
+      ]
    },
    {
       "name": "Somogy County",
       "isoCode": "SO",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "مقاطعة سوموجي"
+         }
+      ]
    },
    {
       "name": "Szekszárd",
       "isoCode": "SS",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "سيكسزارد"
+         }
+      ]
    },
    {
       "name": "Salgótarján",
       "isoCode": "ST",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "سالجوتارجان"
+         }
+      ]
    },
    {
       "name": "Szabolcs-Szatmár-Bereg County",
       "isoCode": "SZ",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "مقاطعة زابولكس-زاتمار-بيرج"
+         }
+      ]
    },
    {
       "name": "Tatabánya",
       "isoCode": "TB",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "تاتابانيا"
+         }
+      ]
    },
    {
       "name": "Tolna County",
       "isoCode": "TO",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "مقاطعة تولنا"
+         }
+      ]
    },
    {
       "name": "Vas County",
       "isoCode": "VA",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "مقاطعة فاس"
+         }
+      ]
    },
    {
       "name": "Veszprém County",
       "isoCode": "VE",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "مقاطعة فيزبرم"
+         }
+      ]
    },
    {
       "name": "Veszprém",
       "isoCode": "VM",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "فيزبريم"
+         }
+      ]
    },
    {
       "name": "Zala County",
       "isoCode": "ZA",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "مقاطعة زالا"
+         }
+      ]
    },
    {
       "name": "Zalaegerszeg",
       "isoCode": "ZE",
-      "countryCode": "HU"
+      "countryCode": "HU",
+      "locales": [
+         {
+            "AR": "زالاجيرسيج"
+         }
+      ]
    }
 ]

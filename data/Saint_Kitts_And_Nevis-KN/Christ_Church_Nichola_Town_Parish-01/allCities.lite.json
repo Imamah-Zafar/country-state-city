@@ -2,6 +2,11 @@
    {
       "name": "Nicola Town",
       "countryCode": "KN",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "مدينة نيكولا"
+         }
+      ]
    }
 ]

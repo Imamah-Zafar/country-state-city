@@ -4,461 +4,791 @@
       "isoCode": "AK",
       "countryCode": "US",
       "latitude": "64.20084130",
-      "longitude": "-149.49367330"
+      "longitude": "-149.49367330",
+      "locales": [
+         {
+            "AR": "ألاسكا"
+         }
+      ]
    },
    {
       "name": "Alabama",
       "isoCode": "AL",
       "countryCode": "US",
       "latitude": "32.31823140",
-      "longitude": "-86.90229800"
+      "longitude": "-86.90229800",
+      "locales": [
+         {
+            "AR": "ألاباما"
+         }
+      ]
    },
    {
       "name": "Arkansas",
       "isoCode": "AR",
       "countryCode": "US",
       "latitude": "35.20105000",
-      "longitude": "-91.83183340"
+      "longitude": "-91.83183340",
+      "locales": [
+         {
+            "AR": "أركنساس"
+         }
+      ]
    },
    {
       "name": "American Samoa",
       "isoCode": "AS",
       "countryCode": "US",
       "latitude": "-14.27097200",
-      "longitude": "-170.13221700"
+      "longitude": "-170.13221700",
+      "locales": [
+         {
+            "AR": "ساموا الأمريكية"
+         }
+      ]
    },
    {
       "name": "Arizona",
       "isoCode": "AZ",
       "countryCode": "US",
       "latitude": "34.04892810",
-      "longitude": "-111.09373110"
+      "longitude": "-111.09373110",
+      "locales": [
+         {
+            "AR": "أريزونا"
+         }
+      ]
    },
    {
       "name": "California",
       "isoCode": "CA",
       "countryCode": "US",
       "latitude": "36.77826100",
-      "longitude": "-119.41793240"
+      "longitude": "-119.41793240",
+      "locales": [
+         {
+            "AR": "كاليفورنيا"
+         }
+      ]
    },
    {
       "name": "Colorado",
       "isoCode": "CO",
       "countryCode": "US",
       "latitude": "39.55005070",
-      "longitude": "-105.78206740"
+      "longitude": "-105.78206740",
+      "locales": [
+         {
+            "AR": "كولورادو"
+         }
+      ]
    },
    {
       "name": "Connecticut",
       "isoCode": "CT",
       "countryCode": "US",
       "latitude": "41.60322070",
-      "longitude": "-73.08774900"
+      "longitude": "-73.08774900",
+      "locales": [
+         {
+            "AR": "كونيتيكت"
+         }
+      ]
    },
    {
       "name": "District of Columbia",
       "isoCode": "DC",
       "countryCode": "US",
       "latitude": "38.90719230",
-      "longitude": "-77.03687070"
+      "longitude": "-77.03687070",
+      "locales": [
+         {
+            "AR": "مقاطعة كولومبيا"
+         }
+      ]
    },
    {
       "name": "Delaware",
       "isoCode": "DE",
       "countryCode": "US",
       "latitude": "38.91083250",
-      "longitude": "-75.52766990"
+      "longitude": "-75.52766990",
+      "locales": [
+         {
+            "AR": "ديلاوير"
+         }
+      ]
    },
    {
       "name": "Florida",
       "isoCode": "FL",
       "countryCode": "US",
       "latitude": "27.66482740",
-      "longitude": "-81.51575350"
+      "longitude": "-81.51575350",
+      "locales": [
+         {
+            "AR": "فلوريدا"
+         }
+      ]
    },
    {
       "name": "Georgia",
       "isoCode": "GA",
       "countryCode": "US",
       "latitude": "32.16562210",
-      "longitude": "-82.90007510"
+      "longitude": "-82.90007510",
+      "locales": [
+         {
+            "AR": "جورجيا"
+         }
+      ]
    },
    {
       "name": "Guam",
       "isoCode": "GU",
       "countryCode": "US",
       "latitude": "13.44430400",
-      "longitude": "144.79373100"
+      "longitude": "144.79373100",
+      "locales": [
+         {
+            "AR": "غوام"
+         }
+      ]
    },
    {
       "name": "Hawaii",
       "isoCode": "HI",
       "countryCode": "US",
       "latitude": "19.89676620",
-      "longitude": "-155.58278180"
+      "longitude": "-155.58278180",
+      "locales": [
+         {
+            "AR": "هاواي"
+         }
+      ]
    },
    {
       "name": "Iowa",
       "isoCode": "IA",
       "countryCode": "US",
       "latitude": "41.87800250",
-      "longitude": "-93.09770200"
+      "longitude": "-93.09770200",
+      "locales": [
+         {
+            "AR": "ايوا"
+         }
+      ]
    },
    {
       "name": "Idaho",
       "isoCode": "ID",
       "countryCode": "US",
       "latitude": "44.06820190",
-      "longitude": "-114.74204080"
+      "longitude": "-114.74204080",
+      "locales": [
+         {
+            "AR": "ايداهو"
+         }
+      ]
    },
    {
       "name": "Illinois",
       "isoCode": "IL",
       "countryCode": "US",
       "latitude": "40.63312490",
-      "longitude": "-89.39852830"
+      "longitude": "-89.39852830",
+      "locales": [
+         {
+            "AR": "إلينوي"
+         }
+      ]
    },
    {
       "name": "Indiana",
       "isoCode": "IN",
       "countryCode": "US",
       "latitude": "40.26719410",
-      "longitude": "-86.13490190"
+      "longitude": "-86.13490190",
+      "locales": [
+         {
+            "AR": "إنديانا"
+         }
+      ]
    },
    {
       "name": "Kansas",
       "isoCode": "KS",
       "countryCode": "US",
       "latitude": "39.01190200",
-      "longitude": "-98.48424650"
+      "longitude": "-98.48424650",
+      "locales": [
+         {
+            "AR": "كانساس"
+         }
+      ]
    },
    {
       "name": "Kentucky",
       "isoCode": "KY",
       "countryCode": "US",
       "latitude": "37.83933320",
-      "longitude": "-84.27001790"
+      "longitude": "-84.27001790",
+      "locales": [
+         {
+            "AR": "كنتاكي"
+         }
+      ]
    },
    {
       "name": "Louisiana",
       "isoCode": "LA",
       "countryCode": "US",
       "latitude": "30.98429770",
-      "longitude": "-91.96233270"
+      "longitude": "-91.96233270",
+      "locales": [
+         {
+            "AR": "لويزيانا"
+         }
+      ]
    },
    {
       "name": "Massachusetts",
       "isoCode": "MA",
       "countryCode": "US",
       "latitude": "42.40721070",
-      "longitude": "-71.38243740"
+      "longitude": "-71.38243740",
+      "locales": [
+         {
+            "AR": "ماساتشوستس"
+         }
+      ]
    },
    {
       "name": "Maryland",
       "isoCode": "MD",
       "countryCode": "US",
       "latitude": "39.04575490",
-      "longitude": "-76.64127120"
+      "longitude": "-76.64127120",
+      "locales": [
+         {
+            "AR": "ميريلاند"
+         }
+      ]
    },
    {
       "name": "Maine",
       "isoCode": "ME",
       "countryCode": "US",
       "latitude": "45.25378300",
-      "longitude": "-69.44546890"
+      "longitude": "-69.44546890",
+      "locales": [
+         {
+            "AR": "مين"
+         }
+      ]
    },
    {
       "name": "Michigan",
       "isoCode": "MI",
       "countryCode": "US",
       "latitude": "44.31484430",
-      "longitude": "-85.60236430"
+      "longitude": "-85.60236430",
+      "locales": [
+         {
+            "AR": "ميشيغان"
+         }
+      ]
    },
    {
       "name": "Minnesota",
       "isoCode": "MN",
       "countryCode": "US",
       "latitude": "46.72955300",
-      "longitude": "-94.68589980"
+      "longitude": "-94.68589980",
+      "locales": [
+         {
+            "AR": "مينيسوتا"
+         }
+      ]
    },
    {
       "name": "Missouri",
       "isoCode": "MO",
       "countryCode": "US",
       "latitude": "37.96425290",
-      "longitude": "-91.83183340"
+      "longitude": "-91.83183340",
+      "locales": [
+         {
+            "AR": "ميسوري"
+         }
+      ]
    },
    {
       "name": "Northern Mariana Islands",
       "isoCode": "MP",
       "countryCode": "US",
       "latitude": "15.09790000",
-      "longitude": "145.67390000"
+      "longitude": "145.67390000",
+      "locales": [
+         {
+            "AR": "جزر ماريانا الشمالية"
+         }
+      ]
    },
    {
       "name": "Mississippi",
       "isoCode": "MS",
       "countryCode": "US",
       "latitude": "32.35466790",
-      "longitude": "-89.39852830"
+      "longitude": "-89.39852830",
+      "locales": [
+         {
+            "AR": "ميسيسيبي"
+         }
+      ]
    },
    {
       "name": "Montana",
       "isoCode": "MT",
       "countryCode": "US",
       "latitude": "46.87968220",
-      "longitude": "-110.36256580"
+      "longitude": "-110.36256580",
+      "locales": [
+         {
+            "AR": "مونتانا"
+         }
+      ]
    },
    {
       "name": "North Carolina",
       "isoCode": "NC",
       "countryCode": "US",
       "latitude": "35.75957310",
-      "longitude": "-79.01929970"
+      "longitude": "-79.01929970",
+      "locales": [
+         {
+            "AR": "ولاية كارولينا الشمالية"
+         }
+      ]
    },
    {
       "name": "North Dakota",
       "isoCode": "ND",
       "countryCode": "US",
       "latitude": "47.55149260",
-      "longitude": "-101.00201190"
+      "longitude": "-101.00201190",
+      "locales": [
+         {
+            "AR": "داكوتا الشمالية"
+         }
+      ]
    },
    {
       "name": "Nebraska",
       "isoCode": "NE",
       "countryCode": "US",
       "latitude": "41.49253740",
-      "longitude": "-99.90181310"
+      "longitude": "-99.90181310",
+      "locales": [
+         {
+            "AR": "نبراسكا"
+         }
+      ]
    },
    {
       "name": "New Hampshire",
       "isoCode": "NH",
       "countryCode": "US",
       "latitude": "43.19385160",
-      "longitude": "-71.57239530"
+      "longitude": "-71.57239530",
+      "locales": [
+         {
+            "AR": "نيو هامبشاير"
+         }
+      ]
    },
    {
       "name": "New Jersey",
       "isoCode": "NJ",
       "countryCode": "US",
       "latitude": "40.05832380",
-      "longitude": "-74.40566120"
+      "longitude": "-74.40566120",
+      "locales": [
+         {
+            "AR": "نيو جيرسي"
+         }
+      ]
    },
    {
       "name": "New Mexico",
       "isoCode": "NM",
       "countryCode": "US",
       "latitude": "34.51994020",
-      "longitude": "-105.87009010"
+      "longitude": "-105.87009010",
+      "locales": [
+         {
+            "AR": "نيو مكسيكو"
+         }
+      ]
    },
    {
       "name": "Nevada",
       "isoCode": "NV",
       "countryCode": "US",
       "latitude": "38.80260970",
-      "longitude": "-116.41938900"
+      "longitude": "-116.41938900",
+      "locales": [
+         {
+            "AR": "نيفادا"
+         }
+      ]
    },
    {
       "name": "New York",
       "isoCode": "NY",
       "countryCode": "US",
       "latitude": "40.71277530",
-      "longitude": "-74.00597280"
+      "longitude": "-74.00597280",
+      "locales": [
+         {
+            "AR": "نيويورك"
+         }
+      ]
    },
    {
       "name": "Ohio",
       "isoCode": "OH",
       "countryCode": "US",
       "latitude": "40.41728710",
-      "longitude": "-82.90712300"
+      "longitude": "-82.90712300",
+      "locales": [
+         {
+            "AR": "أوهايو"
+         }
+      ]
    },
    {
       "name": "Oklahoma",
       "isoCode": "OK",
       "countryCode": "US",
       "latitude": "35.46756020",
-      "longitude": "-97.51642760"
+      "longitude": "-97.51642760",
+      "locales": [
+         {
+            "AR": "أوكلاهوما"
+         }
+      ]
    },
    {
       "name": "Oregon",
       "isoCode": "OR",
       "countryCode": "US",
       "latitude": "43.80413340",
-      "longitude": "-120.55420120"
+      "longitude": "-120.55420120",
+      "locales": [
+         {
+            "AR": "ولاية أوريغون"
+         }
+      ]
    },
    {
       "name": "Pennsylvania",
       "isoCode": "PA",
       "countryCode": "US",
       "latitude": "41.20332160",
-      "longitude": "-77.19452470"
+      "longitude": "-77.19452470",
+      "locales": [
+         {
+            "AR": "بنسلفانيا"
+         }
+      ]
    },
    {
       "name": "Puerto Rico",
       "isoCode": "PR",
       "countryCode": "US",
       "latitude": "18.22083300",
-      "longitude": "-66.59014900"
+      "longitude": "-66.59014900",
+      "locales": [
+         {
+            "AR": "بورتوريكو"
+         }
+      ]
    },
    {
       "name": "Rhode Island",
       "isoCode": "RI",
       "countryCode": "US",
       "latitude": "41.58009450",
-      "longitude": "-71.47742910"
+      "longitude": "-71.47742910",
+      "locales": [
+         {
+            "AR": "رود آيلاند"
+         }
+      ]
    },
    {
       "name": "South Carolina",
       "isoCode": "SC",
       "countryCode": "US",
       "latitude": "33.83608100",
-      "longitude": "-81.16372450"
+      "longitude": "-81.16372450",
+      "locales": [
+         {
+            "AR": "كارولينا الجنوبية"
+         }
+      ]
    },
    {
       "name": "South Dakota",
       "isoCode": "SD",
       "countryCode": "US",
       "latitude": "43.96951480",
-      "longitude": "-99.90181310"
+      "longitude": "-99.90181310",
+      "locales": [
+         {
+            "AR": "داكوتا الجنوبية"
+         }
+      ]
    },
    {
       "name": "Tennessee",
       "isoCode": "TN",
       "countryCode": "US",
       "latitude": "35.51749130",
-      "longitude": "-86.58044730"
+      "longitude": "-86.58044730",
+      "locales": [
+         {
+            "AR": "تينيسي"
+         }
+      ]
    },
    {
       "name": "Texas",
       "isoCode": "TX",
       "countryCode": "US",
       "latitude": "31.96859880",
-      "longitude": "-99.90181310"
+      "longitude": "-99.90181310",
+      "locales": [
+         {
+            "AR": "تكساس"
+         }
+      ]
    },
    {
       "name": "United States Minor Outlying Islands",
       "isoCode": "UM",
       "countryCode": "US",
       "latitude": "19.28231920",
-      "longitude": "166.64704700"
+      "longitude": "166.64704700",
+      "locales": [
+         {
+            "AR": "جزر الولايات المتحدة النائية الصغيرة"
+         }
+      ]
    },
    {
       "name": "Johnston Atoll",
       "isoCode": "UM-67",
       "countryCode": "US",
       "latitude": "16.72950350",
-      "longitude": "-169.53364770"
+      "longitude": "-169.53364770",
+      "locales": [
+         {
+            "AR": "جونستون أتول"
+         }
+      ]
    },
    {
       "name": "Midway Atoll",
       "isoCode": "UM-71",
       "countryCode": "US",
       "latitude": "28.20721680",
-      "longitude": "-177.37349260"
+      "longitude": "-177.37349260",
+      "locales": [
+         {
+            "AR": "ميدواي أتول"
+         }
+      ]
    },
    {
       "name": "Navassa Island",
       "isoCode": "UM-76",
       "countryCode": "US",
       "latitude": "18.41006890",
-      "longitude": "-75.01146120"
+      "longitude": "-75.01146120",
+      "locales": [
+         {
+            "AR": "جزيرة نافاسا"
+         }
+      ]
    },
    {
       "name": "Wake Island",
       "isoCode": "UM-79",
       "countryCode": "US",
       "latitude": "19.27961900",
-      "longitude": "166.64993480"
+      "longitude": "166.64993480",
+      "locales": [
+         {
+            "AR": "جزيرة ويك"
+         }
+      ]
    },
    {
       "name": "Baker Island",
       "isoCode": "UM-81",
       "countryCode": "US",
       "latitude": "0.19362660",
-      "longitude": "-176.47690800"
+      "longitude": "-176.47690800",
+      "locales": [
+         {
+            "AR": "جزيرة بيكر"
+         }
+      ]
    },
    {
       "name": "Howland Island",
       "isoCode": "UM-84",
       "countryCode": "US",
       "latitude": "0.81132190",
-      "longitude": "-176.61827360"
+      "longitude": "-176.61827360",
+      "locales": [
+         {
+            "AR": "جزيرة هاولاند"
+         }
+      ]
    },
    {
       "name": "Jarvis Island",
       "isoCode": "UM-86",
       "countryCode": "US",
       "latitude": "-0.37435030",
-      "longitude": "-159.99672060"
+      "longitude": "-159.99672060",
+      "locales": [
+         {
+            "AR": "جزيرة جارفيس"
+         }
+      ]
    },
    {
       "name": "Kingman Reef",
       "isoCode": "UM-89",
       "countryCode": "US",
       "latitude": "6.38333300",
-      "longitude": "-162.41666700"
+      "longitude": "-162.41666700",
+      "locales": [
+         {
+            "AR": "كينجمان ريف"
+         }
+      ]
    },
    {
       "name": "Palmyra Atoll",
       "isoCode": "UM-95",
       "countryCode": "US",
       "latitude": "5.88850260",
-      "longitude": "-162.07866560"
+      "longitude": "-162.07866560",
+      "locales": [
+         {
+            "AR": "تدمر أتول"
+         }
+      ]
    },
    {
       "name": "Utah",
       "isoCode": "UT",
       "countryCode": "US",
       "latitude": "39.32098010",
-      "longitude": "-111.09373110"
+      "longitude": "-111.09373110",
+      "locales": [
+         {
+            "AR": "يوتا"
+         }
+      ]
    },
    {
       "name": "Virginia",
       "isoCode": "VA",
       "countryCode": "US",
       "latitude": "37.43157340",
-      "longitude": "-78.65689420"
+      "longitude": "-78.65689420",
+      "locales": [
+         {
+            "AR": "فرجينيا"
+         }
+      ]
    },
    {
       "name": "United States Virgin Islands",
       "isoCode": "VI",
       "countryCode": "US",
       "latitude": "18.33576500",
-      "longitude": "-64.89633500"
+      "longitude": "-64.89633500",
+      "locales": [
+         {
+            "AR": "جزر فيرجن الأمريكية"
+         }
+      ]
    },
    {
       "name": "Vermont",
       "isoCode": "VT",
       "countryCode": "US",
       "latitude": "44.55880280",
-      "longitude": "-72.57784150"
+      "longitude": "-72.57784150",
+      "locales": [
+         {
+            "AR": "فيرمونت"
+         }
+      ]
    },
    {
       "name": "Washington",
       "isoCode": "WA",
       "countryCode": "US",
       "latitude": "47.75107410",
-      "longitude": "-120.74013850"
+      "longitude": "-120.74013850",
+      "locales": [
+         {
+            "AR": "واشنطن"
+         }
+      ]
    },
    {
       "name": "Wisconsin",
       "isoCode": "WI",
       "countryCode": "US",
       "latitude": "43.78443970",
-      "longitude": "-88.78786780"
+      "longitude": "-88.78786780",
+      "locales": [
+         {
+            "AR": "ويسكونسن"
+         }
+      ]
    },
    {
       "name": "West Virginia",
       "isoCode": "WV",
       "countryCode": "US",
       "latitude": "38.59762620",
-      "longitude": "-80.45490260"
+      "longitude": "-80.45490260",
+      "locales": [
+         {
+            "AR": "فرجينيا الغربية"
+         }
+      ]
    },
    {
       "name": "Wyoming",
       "isoCode": "WY",
       "countryCode": "US",
       "latitude": "43.07596780",
-      "longitude": "-107.29028390"
+      "longitude": "-107.29028390",
+      "locales": [
+         {
+            "AR": "وايومنغ"
+         }
+      ]
    }
 ]

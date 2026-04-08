@@ -2,36 +2,71 @@
    {
       "name": "Bordj Bou Arreridj",
       "countryCode": "DZ",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "برج بوعريريج"
+         }
+      ]
    },
    {
       "name": "Bordj Ghdir",
       "countryCode": "DZ",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "برج غدير"
+         }
+      ]
    },
    {
       "name": "Bordj Zemoura",
       "countryCode": "DZ",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "برج زمورة"
+         }
+      ]
    },
    {
       "name": "El Achir",
       "countryCode": "DZ",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "العشير"
+         }
+      ]
    },
    {
       "name": "Mansourah",
       "countryCode": "DZ",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "المنصورة"
+         }
+      ]
    },
    {
       "name": "Melouza",
       "countryCode": "DZ",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "ميلوزا"
+         }
+      ]
    },
    {
       "name": "Râs el Oued",
       "countryCode": "DZ",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "رأس الوادي"
+         }
+      ]
    }
 ]

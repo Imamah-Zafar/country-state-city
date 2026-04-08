@@ -2,16 +2,31 @@
    {
       "name": "Béré",
       "countryCode": "TD",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "بيري"
+         }
+      ]
    },
    {
       "name": "Kelo",
       "countryCode": "TD",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "كيلو"
+         }
+      ]
    },
    {
       "name": "Laï",
       "countryCode": "TD",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "لاي"
+         }
+      ]
    }
 ]

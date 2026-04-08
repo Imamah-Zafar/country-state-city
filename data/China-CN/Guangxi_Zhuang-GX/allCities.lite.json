@@ -2,141 +2,281 @@
    {
       "name": "Babu",
       "countryCode": "CN",
-      "stateCode": "GX"
+      "stateCode": "GX",
+      "locales": [
+         {
+            "AR": "بابو"
+         }
+      ]
    },
    {
       "name": "Baihe",
       "countryCode": "CN",
-      "stateCode": "GX"
+      "stateCode": "GX",
+      "locales": [
+         {
+            "AR": "بايهي"
+         }
+      ]
    },
    {
       "name": "Baise City",
       "countryCode": "CN",
-      "stateCode": "GX"
+      "stateCode": "GX",
+      "locales": [
+         {
+            "AR": "مدينة بايس"
+         }
+      ]
    },
    {
       "name": "Baise Shi",
       "countryCode": "CN",
-      "stateCode": "GX"
+      "stateCode": "GX",
+      "locales": [
+         {
+            "AR": "بايس شي"
+         }
+      ]
    },
    {
       "name": "Beihai",
       "countryCode": "CN",
-      "stateCode": "GX"
+      "stateCode": "GX",
+      "locales": [
+         {
+            "AR": "بيهاي"
+         }
+      ]
    },
    {
       "name": "Chongzuo Shi",
       "countryCode": "CN",
-      "stateCode": "GX"
+      "stateCode": "GX",
+      "locales": [
+         {
+            "AR": "تشونغزو شي"
+         }
+      ]
    },
    {
       "name": "Dazhai",
       "countryCode": "CN",
-      "stateCode": "GX"
+      "stateCode": "GX",
+      "locales": [
+         {
+            "AR": "دازهاي"
+         }
+      ]
    },
    {
       "name": "Fangchenggang Shi",
       "countryCode": "CN",
-      "stateCode": "GX"
+      "stateCode": "GX",
+      "locales": [
+         {
+            "AR": "فانغتشنغقانغ شي"
+         }
+      ]
    },
    {
       "name": "Guigang",
       "countryCode": "CN",
-      "stateCode": "GX"
+      "stateCode": "GX",
+      "locales": [
+         {
+            "AR": "جيجانج"
+         }
+      ]
    },
    {
       "name": "Guilin",
       "countryCode": "CN",
-      "stateCode": "GX"
+      "stateCode": "GX",
+      "locales": [
+         {
+            "AR": "قويلين"
+         }
+      ]
    },
    {
       "name": "Guilin Shi",
       "countryCode": "CN",
-      "stateCode": "GX"
+      "stateCode": "GX",
+      "locales": [
+         {
+            "AR": "قويلين شي"
+         }
+      ]
    },
    {
       "name": "Guiping",
       "countryCode": "CN",
-      "stateCode": "GX"
+      "stateCode": "GX",
+      "locales": [
+         {
+            "AR": "غيبينج"
+         }
+      ]
    },
    {
       "name": "Hechi Shi",
       "countryCode": "CN",
-      "stateCode": "GX"
+      "stateCode": "GX",
+      "locales": [
+         {
+            "AR": "هيتشي شي"
+         }
+      ]
    },
    {
       "name": "Jinji",
       "countryCode": "CN",
-      "stateCode": "GX"
+      "stateCode": "GX",
+      "locales": [
+         {
+            "AR": "جينجي"
+         }
+      ]
    },
    {
       "name": "Laibin",
       "countryCode": "CN",
-      "stateCode": "GX"
+      "stateCode": "GX",
+      "locales": [
+         {
+            "AR": "لايبين"
+         }
+      ]
    },
    {
       "name": "Lianzhou",
       "countryCode": "CN",
-      "stateCode": "GX"
+      "stateCode": "GX",
+      "locales": [
+         {
+            "AR": "ليانتشو"
+         }
+      ]
    },
    {
       "name": "Lingcheng",
       "countryCode": "CN",
-      "stateCode": "GX"
+      "stateCode": "GX",
+      "locales": [
+         {
+            "AR": "لينجتشينج"
+         }
+      ]
    },
    {
       "name": "Liuzhou Shi",
       "countryCode": "CN",
-      "stateCode": "GX"
+      "stateCode": "GX",
+      "locales": [
+         {
+            "AR": "ليوتشو شي"
+         }
+      ]
    },
    {
       "name": "Luorong",
       "countryCode": "CN",
-      "stateCode": "GX"
+      "stateCode": "GX",
+      "locales": [
+         {
+            "AR": "لورونج"
+         }
+      ]
    },
    {
       "name": "Nandu",
       "countryCode": "CN",
-      "stateCode": "GX"
+      "stateCode": "GX",
+      "locales": [
+         {
+            "AR": "ناندو"
+         }
+      ]
    },
    {
       "name": "Nanning",
       "countryCode": "CN",
-      "stateCode": "GX"
+      "stateCode": "GX",
+      "locales": [
+         {
+            "AR": "ناننينغ"
+         }
+      ]
    },
    {
       "name": "Pingnan",
       "countryCode": "CN",
-      "stateCode": "GX"
+      "stateCode": "GX",
+      "locales": [
+         {
+            "AR": "بينجنان"
+         }
+      ]
    },
    {
       "name": "Pumiao",
       "countryCode": "CN",
-      "stateCode": "GX"
+      "stateCode": "GX",
+      "locales": [
+         {
+            "AR": "بومياو"
+         }
+      ]
    },
    {
       "name": "Qinzhou",
       "countryCode": "CN",
-      "stateCode": "GX"
+      "stateCode": "GX",
+      "locales": [
+         {
+            "AR": "تشينتشو"
+         }
+      ]
    },
    {
       "name": "Wuzhou",
       "countryCode": "CN",
-      "stateCode": "GX"
+      "stateCode": "GX",
+      "locales": [
+         {
+            "AR": "ووتشو"
+         }
+      ]
    },
    {
       "name": "Yangshuo",
       "countryCode": "CN",
-      "stateCode": "GX"
+      "stateCode": "GX",
+      "locales": [
+         {
+            "AR": "يانغتشو"
+         }
+      ]
    },
    {
       "name": "Yashan",
       "countryCode": "CN",
-      "stateCode": "GX"
+      "stateCode": "GX",
+      "locales": [
+         {
+            "AR": "ياشان"
+         }
+      ]
    },
    {
       "name": "Yulin",
       "countryCode": "CN",
-      "stateCode": "GX"
+      "stateCode": "GX",
+      "locales": [
+         {
+            "AR": "يولين"
+         }
+      ]
    }
 ]

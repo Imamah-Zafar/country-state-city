@@ -2,6 +2,11 @@
    {
       "name": "Novaci",
       "countryCode": "MK",
-      "stateCode": "55"
+      "stateCode": "55",
+      "locales": [
+         {
+            "AR": "نوفاتشي"
+         }
+      ]
    }
 ]

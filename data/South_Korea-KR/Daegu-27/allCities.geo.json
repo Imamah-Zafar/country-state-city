@@ -4,55 +4,95 @@
       "countryCode": "KR",
       "stateCode": "27",
       "latitude": "35.87028000",
-      "longitude": "128.59111000"
+      "longitude": "128.59111000",
+      "locales": [
+         {
+            "AR": "دايجو"
+         }
+      ]
    },
    {
       "name": "Dalseo-gu",
       "countryCode": "KR",
       "stateCode": "27",
       "latitude": "35.82569000",
-      "longitude": "128.52403000"
+      "longitude": "128.52403000",
+      "locales": [
+         {
+            "AR": "دالسيو غو"
+         }
+      ]
    },
    {
       "name": "Dalseong-gun",
       "countryCode": "KR",
       "stateCode": "27",
       "latitude": "35.77467000",
-      "longitude": "128.42955000"
+      "longitude": "128.42955000",
+      "locales": [
+         {
+            "AR": "دالسونغ غون"
+         }
+      ]
    },
    {
       "name": "Dong-gu",
       "countryCode": "KR",
       "stateCode": "27",
       "latitude": "35.88566000",
-      "longitude": "128.63296000"
+      "longitude": "128.63296000",
+      "locales": [
+         {
+            "AR": "دونغ غو"
+         }
+      ]
    },
    {
       "name": "Hwawŏn",
       "countryCode": "KR",
       "stateCode": "27",
       "latitude": "35.80167000",
-      "longitude": "128.50083000"
+      "longitude": "128.50083000",
+      "locales": [
+         {
+            "AR": "هواون"
+         }
+      ]
    },
    {
       "name": "Jung-gu",
       "countryCode": "KR",
       "stateCode": "27",
       "latitude": "35.86678000",
-      "longitude": "128.59538000"
+      "longitude": "128.59538000",
+      "locales": [
+         {
+            "AR": "جونغ غو"
+         }
+      ]
    },
    {
       "name": "Seo-gu",
       "countryCode": "KR",
       "stateCode": "27",
       "latitude": "35.87465000",
-      "longitude": "128.55109000"
+      "longitude": "128.55109000",
+      "locales": [
+         {
+            "AR": "سيو غو"
+         }
+      ]
    },
    {
       "name": "Suseong-gu",
       "countryCode": "KR",
       "stateCode": "27",
       "latitude": "35.85905000",
-      "longitude": "128.62625000"
+      "longitude": "128.62625000",
+      "locales": [
+         {
+            "AR": "سوسونغ غو"
+         }
+      ]
    }
 ]

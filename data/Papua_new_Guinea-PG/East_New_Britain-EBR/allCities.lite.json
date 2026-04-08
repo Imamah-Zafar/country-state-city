@@ -2,21 +2,41 @@
    {
       "name": "Gazelle",
       "countryCode": "PG",
-      "stateCode": "EBR"
+      "stateCode": "EBR",
+      "locales": [
+         {
+            "AR": "غزال"
+         }
+      ]
    },
    {
       "name": "Kokopo",
       "countryCode": "PG",
-      "stateCode": "EBR"
+      "stateCode": "EBR",
+      "locales": [
+         {
+            "AR": "كوكوبو"
+         }
+      ]
    },
    {
       "name": "Pomio",
       "countryCode": "PG",
-      "stateCode": "EBR"
+      "stateCode": "EBR",
+      "locales": [
+         {
+            "AR": "بوميو"
+         }
+      ]
    },
    {
       "name": "Rabaul",
       "countryCode": "PG",
-      "stateCode": "EBR"
+      "stateCode": "EBR",
+      "locales": [
+         {
+            "AR": "رابول"
+         }
+      ]
    }
 ]

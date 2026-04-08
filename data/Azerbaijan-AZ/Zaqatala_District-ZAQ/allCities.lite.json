@@ -2,26 +2,51 @@
    {
       "name": "Aliabad",
       "countryCode": "AZ",
-      "stateCode": "ZAQ"
+      "stateCode": "ZAQ",
+      "locales": [
+         {
+            "AR": "علي أباد"
+         }
+      ]
    },
    {
       "name": "Faldarlı",
       "countryCode": "AZ",
-      "stateCode": "ZAQ"
+      "stateCode": "ZAQ",
+      "locales": [
+         {
+            "AR": "فالدارلي"
+         }
+      ]
    },
    {
       "name": "Mamrux",
       "countryCode": "AZ",
-      "stateCode": "ZAQ"
+      "stateCode": "ZAQ",
+      "locales": [
+         {
+            "AR": "مامروكس"
+         }
+      ]
    },
    {
       "name": "Qandax",
       "countryCode": "AZ",
-      "stateCode": "ZAQ"
+      "stateCode": "ZAQ",
+      "locales": [
+         {
+            "AR": "قانداكس"
+         }
+      ]
    },
    {
       "name": "Zaqatala",
       "countryCode": "AZ",
-      "stateCode": "ZAQ"
+      "stateCode": "ZAQ",
+      "locales": [
+         {
+            "AR": "زقتالة"
+         }
+      ]
    }
 ]

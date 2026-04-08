@@ -4,48 +4,83 @@
       "countryCode": "PK",
       "stateCode": "JK",
       "latitude": "32.97465000",
-      "longitude": "74.07846000"
+      "longitude": "74.07846000",
+      "locales": [
+         {
+            "AR": "بهيبار"
+         }
+      ]
    },
    {
       "name": "Kotli",
       "countryCode": "PK",
       "stateCode": "JK",
       "latitude": "33.51836000",
-      "longitude": "73.90220000"
+      "longitude": "73.90220000",
+      "locales": [
+         {
+            "AR": "كوتلي"
+         }
+      ]
    },
    {
       "name": "Kotli District",
       "countryCode": "PK",
       "stateCode": "JK",
       "latitude": "33.44559000",
-      "longitude": "73.91557000"
+      "longitude": "73.91557000",
+      "locales": [
+         {
+            "AR": "منطقة كوتلي"
+         }
+      ]
    },
    {
       "name": "Mirpur District",
       "countryCode": "PK",
       "stateCode": "JK",
       "latitude": "33.21556000",
-      "longitude": "73.75144000"
+      "longitude": "73.75144000",
+      "locales": [
+         {
+            "AR": "منطقة ميربور"
+         }
+      ]
    },
    {
       "name": "Muzaffarābād",
       "countryCode": "PK",
       "stateCode": "JK",
       "latitude": "34.37002000",
-      "longitude": "73.47082000"
+      "longitude": "73.47082000",
+      "locales": [
+         {
+            "AR": "مظفر اباد"
+         }
+      ]
    },
    {
       "name": "New Mirpur",
       "countryCode": "PK",
       "stateCode": "JK",
       "latitude": "33.14782000",
-      "longitude": "73.75187000"
+      "longitude": "73.75187000",
+      "locales": [
+         {
+            "AR": "نيو ميربور"
+         }
+      ]
    },
    {
       "name": "Rawala Kot",
       "countryCode": "PK",
       "stateCode": "JK",
       "latitude": "33.85782000",
-      "longitude": "73.76043000"
+      "longitude": "73.76043000",
+      "locales": [
+         {
+            "AR": "راولا كوت"
+         }
+      ]
    }
 ]

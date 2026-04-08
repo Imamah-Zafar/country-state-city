@@ -2,31 +2,61 @@
    {
       "name": "Ajdabiya",
       "countryCode": "LY",
-      "stateCode": "WA"
+      "stateCode": "WA",
+      "locales": [
+         {
+            "AR": "اجدابيا"
+         }
+      ]
    },
    {
       "name": "Al Burayqah",
       "countryCode": "LY",
-      "stateCode": "WA"
+      "stateCode": "WA",
+      "locales": [
+         {
+            "AR": "البريقة"
+         }
+      ]
    },
    {
       "name": "Awjilah",
       "countryCode": "LY",
-      "stateCode": "WA"
+      "stateCode": "WA",
+      "locales": [
+         {
+            "AR": "اوجيلة"
+         }
+      ]
    },
    {
       "name": "Az Zuwaytīnah",
       "countryCode": "LY",
-      "stateCode": "WA"
+      "stateCode": "WA",
+      "locales": [
+         {
+            "AR": "الزويتينة"
+         }
+      ]
    },
    {
       "name": "Gialo",
       "countryCode": "LY",
-      "stateCode": "WA"
+      "stateCode": "WA",
+      "locales": [
+         {
+            "AR": "جالو"
+         }
+      ]
    },
    {
       "name": "Marādah",
       "countryCode": "LY",
-      "stateCode": "WA"
+      "stateCode": "WA",
+      "locales": [
+         {
+            "AR": "مراده"
+         }
+      ]
    }
 ]

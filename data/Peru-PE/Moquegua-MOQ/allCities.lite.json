@@ -2,36 +2,71 @@
    {
       "name": "Ilo",
       "countryCode": "PE",
-      "stateCode": "MOQ"
+      "stateCode": "MOQ",
+      "locales": [
+         {
+            "AR": "منظمة العمل الدولية"
+         }
+      ]
    },
    {
       "name": "Moquegua",
       "countryCode": "PE",
-      "stateCode": "MOQ"
+      "stateCode": "MOQ",
+      "locales": [
+         {
+            "AR": "موكيجوا"
+         }
+      ]
    },
    {
       "name": "Pacocha",
       "countryCode": "PE",
-      "stateCode": "MOQ"
+      "stateCode": "MOQ",
+      "locales": [
+         {
+            "AR": "باكوتشا"
+         }
+      ]
    },
    {
       "name": "Provincia de General Sánchez Cerro",
       "countryCode": "PE",
-      "stateCode": "MOQ"
+      "stateCode": "MOQ",
+      "locales": [
+         {
+            "AR": "مقاطعة الجنرال سانشيز سيرو"
+         }
+      ]
    },
    {
       "name": "Provincia de Ilo",
       "countryCode": "PE",
-      "stateCode": "MOQ"
+      "stateCode": "MOQ",
+      "locales": [
+         {
+            "AR": "مقاطعة دي إيلو"
+         }
+      ]
    },
    {
       "name": "Provincia de Mariscal Nieto",
       "countryCode": "PE",
-      "stateCode": "MOQ"
+      "stateCode": "MOQ",
+      "locales": [
+         {
+            "AR": "مقاطعة ماريسكال نييتو"
+         }
+      ]
    },
    {
       "name": "Torata",
       "countryCode": "PE",
-      "stateCode": "MOQ"
+      "stateCode": "MOQ",
+      "locales": [
+         {
+            "AR": "توراتا"
+         }
+      ]
    }
 ]

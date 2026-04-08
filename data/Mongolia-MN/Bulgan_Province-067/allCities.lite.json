@@ -2,6 +2,11 @@
    {
       "name": "Bulgan",
       "countryCode": "MN",
-      "stateCode": "067"
+      "stateCode": "067",
+      "locales": [
+         {
+            "AR": "بولجان"
+         }
+      ]
    }
 ]

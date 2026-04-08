@@ -2,41 +2,81 @@
    {
       "name": "Arrondissement de Cerca La Source",
       "countryCode": "HT",
-      "stateCode": "CE"
+      "stateCode": "CE",
+      "locales": [
+         {
+            "AR": "دائرة سيركا لا سورس"
+         }
+      ]
    },
    {
       "name": "Cerca la Source",
       "countryCode": "HT",
-      "stateCode": "CE"
+      "stateCode": "CE",
+      "locales": [
+         {
+            "AR": "ابحث عن المصدر"
+         }
+      ]
    },
    {
       "name": "Hinche",
       "countryCode": "HT",
-      "stateCode": "CE"
+      "stateCode": "CE",
+      "locales": [
+         {
+            "AR": "هينش"
+         }
+      ]
    },
    {
       "name": "Lascahobas",
       "countryCode": "HT",
-      "stateCode": "CE"
+      "stateCode": "CE",
+      "locales": [
+         {
+            "AR": "لاسكاهوبا"
+         }
+      ]
    },
    {
       "name": "Mayisad",
       "countryCode": "HT",
-      "stateCode": "CE"
+      "stateCode": "CE",
+      "locales": [
+         {
+            "AR": "ميسد"
+         }
+      ]
    },
    {
       "name": "Mirebalais",
       "countryCode": "HT",
-      "stateCode": "CE"
+      "stateCode": "CE",
+      "locales": [
+         {
+            "AR": "ميريباليس"
+         }
+      ]
    },
    {
       "name": "Thomassique",
       "countryCode": "HT",
-      "stateCode": "CE"
+      "stateCode": "CE",
+      "locales": [
+         {
+            "AR": "توماسيك"
+         }
+      ]
    },
    {
       "name": "Thomonde",
       "countryCode": "HT",
-      "stateCode": "CE"
+      "stateCode": "CE",
+      "locales": [
+         {
+            "AR": "توموند"
+         }
+      ]
    }
 ]

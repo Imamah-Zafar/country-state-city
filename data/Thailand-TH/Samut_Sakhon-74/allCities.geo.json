@@ -4,41 +4,71 @@
       "countryCode": "TH",
       "stateCode": "74",
       "latitude": "13.58747000",
-      "longitude": "100.11789000"
+      "longitude": "100.11789000",
+      "locales": [
+         {
+            "AR": "أمفوي بان فايو"
+         }
+      ]
    },
    {
       "name": "Amphoe Krathum Baen",
       "countryCode": "TH",
       "stateCode": "74",
       "latitude": "13.65570000",
-      "longitude": "100.27282000"
+      "longitude": "100.27282000",
+      "locales": [
+         {
+            "AR": "أمفو كراتوم باين"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Samut Sakhon",
       "countryCode": "TH",
       "stateCode": "74",
       "latitude": "13.53163000",
-      "longitude": "100.25326000"
+      "longitude": "100.25326000",
+      "locales": [
+         {
+            "AR": "أمفوي موينج ساموت ساخون"
+         }
+      ]
    },
    {
       "name": "Ban Phaeo",
       "countryCode": "TH",
       "stateCode": "74",
       "latitude": "13.59072000",
-      "longitude": "100.10748000"
+      "longitude": "100.10748000",
+      "locales": [
+         {
+            "AR": "بان فايو"
+         }
+      ]
    },
    {
       "name": "Krathum Baen",
       "countryCode": "TH",
       "stateCode": "74",
       "latitude": "13.65330000",
-      "longitude": "100.25972000"
+      "longitude": "100.25972000",
+      "locales": [
+         {
+            "AR": "كراثوم باين"
+         }
+      ]
    },
    {
       "name": "Samut Sakhon",
       "countryCode": "TH",
       "stateCode": "74",
       "latitude": "13.54753000",
-      "longitude": "100.27362000"
+      "longitude": "100.27362000",
+      "locales": [
+         {
+            "AR": "ساموت ساخون"
+         }
+      ]
    }
 ]

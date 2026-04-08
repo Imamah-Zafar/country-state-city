@@ -4,41 +4,71 @@
       "countryCode": "TZ",
       "stateCode": "04",
       "latitude": "-7.67660000",
-      "longitude": "36.03658000"
+      "longitude": "36.03658000",
+      "locales": [
+         {
+            "AR": "إيلولا"
+         }
+      ]
    },
    {
       "name": "Iringa",
       "countryCode": "TZ",
       "stateCode": "04",
       "latitude": "-7.76667000",
-      "longitude": "35.70000000"
+      "longitude": "35.70000000",
+      "locales": [
+         {
+            "AR": "إيرينجا"
+         }
+      ]
    },
    {
       "name": "Izazi",
       "countryCode": "TZ",
       "stateCode": "04",
       "latitude": "-7.20000000",
-      "longitude": "35.73333000"
+      "longitude": "35.73333000",
+      "locales": [
+         {
+            "AR": "ايزازي"
+         }
+      ]
    },
    {
       "name": "Mafinga",
       "countryCode": "TZ",
       "stateCode": "04",
       "latitude": "-7.25000000",
-      "longitude": "35.06667000"
+      "longitude": "35.06667000",
+      "locales": [
+         {
+            "AR": "مافينجا"
+         }
+      ]
    },
    {
       "name": "Makungu",
       "countryCode": "TZ",
       "stateCode": "04",
       "latitude": "-8.73333000",
-      "longitude": "35.28333000"
+      "longitude": "35.28333000",
+      "locales": [
+         {
+            "AR": "ماكونجو"
+         }
+      ]
    },
    {
       "name": "Malangali",
       "countryCode": "TZ",
       "stateCode": "04",
       "latitude": "-8.56667000",
-      "longitude": "34.85000000"
+      "longitude": "34.85000000",
+      "locales": [
+         {
+            "AR": "مالانجالي"
+         }
+      ]
    }
 ]

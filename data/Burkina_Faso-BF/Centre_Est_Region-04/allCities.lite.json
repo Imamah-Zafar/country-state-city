@@ -2,36 +2,71 @@
    {
       "name": "Garango",
       "countryCode": "BF",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "قرنجو"
+         }
+      ]
    },
    {
       "name": "Koupéla",
       "countryCode": "BF",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "كوبيلا"
+         }
+      ]
    },
    {
       "name": "Kouritenga Province",
       "countryCode": "BF",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "مقاطعة كوريتنجا"
+         }
+      ]
    },
    {
       "name": "Ouargaye",
       "countryCode": "BF",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "أورجاي"
+         }
+      ]
    },
    {
       "name": "Province du Boulgou",
       "countryCode": "BF",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "مقاطعة دو بولجو"
+         }
+      ]
    },
    {
       "name": "Province du Koulpélogo",
       "countryCode": "BF",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "مقاطعة دو كولبيلوغو"
+         }
+      ]
    },
    {
       "name": "Tenkodogo",
       "countryCode": "BF",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "تينكودوغو"
+         }
+      ]
    }
 ]

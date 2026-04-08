@@ -4,90 +4,155 @@
       "isoCode": "BRU",
       "countryCode": "BE",
       "latitude": "50.85034630",
-      "longitude": "4.35172110"
+      "longitude": "4.35172110",
+      "locales": [
+         {
+            "AR": "منطقة العاصمة بروكسل"
+         }
+      ]
    },
    {
       "name": "Antwerp",
       "isoCode": "VAN",
       "countryCode": "BE",
       "latitude": "51.21944750",
-      "longitude": "4.40246430"
+      "longitude": "4.40246430",
+      "locales": [
+         {
+            "AR": "أنتويرب"
+         }
+      ]
    },
    {
       "name": "Flemish Brabant",
       "isoCode": "VBR",
       "countryCode": "BE",
       "latitude": "50.88154340",
-      "longitude": "4.56459700"
+      "longitude": "4.56459700",
+      "locales": [
+         {
+            "AR": "الفلمنكية برابانت"
+         }
+      ]
    },
    {
       "name": "Flanders",
       "isoCode": "VLG",
       "countryCode": "BE",
       "latitude": "51.01087060",
-      "longitude": "3.72646130"
+      "longitude": "3.72646130",
+      "locales": [
+         {
+            "AR": "فلاندرز"
+         }
+      ]
    },
    {
       "name": "Limburg",
       "isoCode": "VLI",
       "countryCode": "BE",
       "latitude": null,
-      "longitude": null
+      "longitude": null,
+      "locales": [
+         {
+            "AR": "ليمبورغ"
+         }
+      ]
    },
    {
       "name": "East Flanders",
       "isoCode": "VOV",
       "countryCode": "BE",
       "latitude": "51.03621010",
-      "longitude": "3.73731240"
+      "longitude": "3.73731240",
+      "locales": [
+         {
+            "AR": "فلاندرز الشرقية"
+         }
+      ]
    },
    {
       "name": "West Flanders",
       "isoCode": "VWV",
       "countryCode": "BE",
       "latitude": "40.01793340",
-      "longitude": "-105.28067330"
+      "longitude": "-105.28067330",
+      "locales": [
+         {
+            "AR": "فلاندرز الغربية"
+         }
+      ]
    },
    {
       "name": "Wallonia",
       "isoCode": "WAL",
       "countryCode": "BE",
       "latitude": "50.41756370",
-      "longitude": "4.45100660"
+      "longitude": "4.45100660",
+      "locales": [
+         {
+            "AR": "والونيا"
+         }
+      ]
    },
    {
       "name": "Walloon Brabant",
       "isoCode": "WBR",
       "countryCode": "BE",
       "latitude": "50.63324100",
-      "longitude": "4.52431500"
+      "longitude": "4.52431500",
+      "locales": [
+         {
+            "AR": "والون برابانت"
+         }
+      ]
    },
    {
       "name": "Hainaut",
       "isoCode": "WHT",
       "countryCode": "BE",
       "latitude": "50.52570760",
-      "longitude": "4.06210170"
+      "longitude": "4.06210170",
+      "locales": [
+         {
+            "AR": "هينو"
+         }
+      ]
    },
    {
       "name": "Liège",
       "isoCode": "WLG",
       "countryCode": "BE",
       "latitude": "50.63255740",
-      "longitude": "5.57966620"
+      "longitude": "5.57966620",
+      "locales": [
+         {
+            "AR": "لييج"
+         }
+      ]
    },
    {
       "name": "Luxembourg",
       "isoCode": "WLX",
       "countryCode": "BE",
       "latitude": "49.81527300",
-      "longitude": "6.12958300"
+      "longitude": "6.12958300",
+      "locales": [
+         {
+            "AR": "لوكسمبورغ"
+         }
+      ]
    },
    {
       "name": "Namur",
       "isoCode": "WNA",
       "countryCode": "BE",
       "latitude": "50.46738830",
-      "longitude": "4.87198540"
+      "longitude": "4.87198540",
+      "locales": [
+         {
+            "AR": "نامور"
+         }
+      ]
    }
 ]

@@ -2,31 +2,61 @@
    {
       "name": "Ceyranbatan",
       "countryCode": "AZ",
-      "stateCode": "ABS"
+      "stateCode": "ABS",
+      "locales": [
+         {
+            "AR": "سيرانباتان"
+         }
+      ]
    },
    {
       "name": "Digah",
       "countryCode": "AZ",
-      "stateCode": "ABS"
+      "stateCode": "ABS",
+      "locales": [
+         {
+            "AR": "ديجاه"
+         }
+      ]
    },
    {
       "name": "Gyuzdek",
       "countryCode": "AZ",
-      "stateCode": "ABS"
+      "stateCode": "ABS",
+      "locales": [
+         {
+            "AR": "جيوزديك"
+         }
+      ]
    },
    {
       "name": "Khirdalan",
       "countryCode": "AZ",
-      "stateCode": "ABS"
+      "stateCode": "ABS",
+      "locales": [
+         {
+            "AR": "خردلان"
+         }
+      ]
    },
    {
       "name": "Qobu",
       "countryCode": "AZ",
-      "stateCode": "ABS"
+      "stateCode": "ABS",
+      "locales": [
+         {
+            "AR": "كوبو"
+         }
+      ]
    },
    {
       "name": "Saray",
       "countryCode": "AZ",
-      "stateCode": "ABS"
+      "stateCode": "ABS",
+      "locales": [
+         {
+            "AR": "سراي"
+         }
+      ]
    }
 ]

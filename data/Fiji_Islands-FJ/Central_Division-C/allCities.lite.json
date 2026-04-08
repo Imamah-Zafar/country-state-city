@@ -2,31 +2,61 @@
    {
       "name": "Naitasiri Province",
       "countryCode": "FJ",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "مقاطعة نايتاسيري"
+         }
+      ]
    },
    {
       "name": "Namosi Province",
       "countryCode": "FJ",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "مقاطعة ناموسي"
+         }
+      ]
    },
    {
       "name": "Rewa Province",
       "countryCode": "FJ",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "مقاطعة ريوا"
+         }
+      ]
    },
    {
       "name": "Serua Province",
       "countryCode": "FJ",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "مقاطعة سيروا"
+         }
+      ]
    },
    {
       "name": "Suva",
       "countryCode": "FJ",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "سوفا"
+         }
+      ]
    },
    {
       "name": "Tailevu Province",
       "countryCode": "FJ",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "مقاطعة تايليفو"
+         }
+      ]
    }
 ]

@@ -2,11 +2,21 @@
    {
       "name": "Gilgilçay",
       "countryCode": "AZ",
-      "stateCode": "SIY"
+      "stateCode": "SIY",
+      "locales": [
+         {
+            "AR": "جيلجيلكاي"
+         }
+      ]
    },
    {
       "name": "Kyzyl-Burun",
       "countryCode": "AZ",
-      "stateCode": "SIY"
+      "stateCode": "SIY",
+      "locales": [
+         {
+            "AR": "كيزيل بورون"
+         }
+      ]
    }
 ]

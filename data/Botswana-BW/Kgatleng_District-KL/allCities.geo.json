@@ -4,27 +4,47 @@
       "countryCode": "BW",
       "stateCode": "KL",
       "latitude": "-24.45000000",
-      "longitude": "26.01667000"
+      "longitude": "26.01667000",
+      "locales": [
+         {
+            "AR": "بوكا"
+         }
+      ]
    },
    {
       "name": "Mmathubudukwane",
       "countryCode": "BW",
       "stateCode": "KL",
       "latitude": "-24.60000000",
-      "longitude": "26.43333000"
+      "longitude": "26.43333000",
+      "locales": [
+         {
+            "AR": "مماثوبودوكواني"
+         }
+      ]
    },
    {
       "name": "Mochudi",
       "countryCode": "BW",
       "stateCode": "KL",
       "latitude": "-24.41667000",
-      "longitude": "26.15000000"
+      "longitude": "26.15000000",
+      "locales": [
+         {
+            "AR": "موتشودي"
+         }
+      ]
    },
    {
       "name": "Pilane",
       "countryCode": "BW",
       "stateCode": "KL",
       "latitude": "-24.45000000",
-      "longitude": "26.13333000"
+      "longitude": "26.13333000",
+      "locales": [
+         {
+            "AR": "بيلان"
+         }
+      ]
    }
 ]

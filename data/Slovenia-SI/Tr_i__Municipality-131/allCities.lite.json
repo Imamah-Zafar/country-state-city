@@ -2,11 +2,21 @@
    {
       "name": "Bistrica pri Tržiču",
       "countryCode": "SI",
-      "stateCode": "131"
+      "stateCode": "131",
+      "locales": [
+         {
+            "AR": "Bistrica بري Tržiču"
+         }
+      ]
    },
    {
       "name": "Tržič",
       "countryCode": "SI",
-      "stateCode": "131"
+      "stateCode": "131",
+      "locales": [
+         {
+            "AR": "تريتش"
+         }
+      ]
    }
 ]

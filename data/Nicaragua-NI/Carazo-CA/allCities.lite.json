@@ -2,46 +2,91 @@
    {
       "name": "Diriamba",
       "countryCode": "NI",
-      "stateCode": "CA"
+      "stateCode": "CA",
+      "locales": [
+         {
+            "AR": "ديريامبا"
+         }
+      ]
    },
    {
       "name": "Dolores",
       "countryCode": "NI",
-      "stateCode": "CA"
+      "stateCode": "CA",
+      "locales": [
+         {
+            "AR": "دولوريس"
+         }
+      ]
    },
    {
       "name": "El Rosario",
       "countryCode": "NI",
-      "stateCode": "CA"
+      "stateCode": "CA",
+      "locales": [
+         {
+            "AR": "إل روزاريو"
+         }
+      ]
    },
    {
       "name": "Jinotepe",
       "countryCode": "NI",
-      "stateCode": "CA"
+      "stateCode": "CA",
+      "locales": [
+         {
+            "AR": "جينوتيبي"
+         }
+      ]
    },
    {
       "name": "La Conquista",
       "countryCode": "NI",
-      "stateCode": "CA"
+      "stateCode": "CA",
+      "locales": [
+         {
+            "AR": "لا كونكيستا"
+         }
+      ]
    },
    {
       "name": "La Paz de Carazo",
       "countryCode": "NI",
-      "stateCode": "CA"
+      "stateCode": "CA",
+      "locales": [
+         {
+            "AR": "لاباز دي كارازو"
+         }
+      ]
    },
    {
       "name": "Municipio de San Marcos",
       "countryCode": "NI",
-      "stateCode": "CA"
+      "stateCode": "CA",
+      "locales": [
+         {
+            "AR": "بلدية سان ماركوس"
+         }
+      ]
    },
    {
       "name": "San Marcos",
       "countryCode": "NI",
-      "stateCode": "CA"
+      "stateCode": "CA",
+      "locales": [
+         {
+            "AR": "سان ماركوس"
+         }
+      ]
    },
    {
       "name": "Santa Teresa",
       "countryCode": "NI",
-      "stateCode": "CA"
+      "stateCode": "CA",
+      "locales": [
+         {
+            "AR": "سانتا تريزا"
+         }
+      ]
    }
 ]

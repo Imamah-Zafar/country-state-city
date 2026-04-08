@@ -2,6 +2,11 @@
    {
       "name": "Mongar",
       "countryCode": "BT",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "مونجار"
+         }
+      ]
    }
 ]

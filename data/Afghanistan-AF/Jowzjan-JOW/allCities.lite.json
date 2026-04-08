@@ -2,21 +2,41 @@
    {
       "name": "Darzāb",
       "countryCode": "AF",
-      "stateCode": "JOW"
+      "stateCode": "JOW",
+      "locales": [
+         {
+            "AR": "درزاب"
+         }
+      ]
    },
    {
       "name": "Qarqīn",
       "countryCode": "AF",
-      "stateCode": "JOW"
+      "stateCode": "JOW",
+      "locales": [
+         {
+            "AR": "قرقين"
+         }
+      ]
    },
    {
       "name": "Shibirghān",
       "countryCode": "AF",
-      "stateCode": "JOW"
+      "stateCode": "JOW",
+      "locales": [
+         {
+            "AR": "شيبرغان"
+         }
+      ]
    },
    {
       "name": "Āqchah",
       "countryCode": "AF",
-      "stateCode": "JOW"
+      "stateCode": "JOW",
+      "locales": [
+         {
+            "AR": "اقشاه"
+         }
+      ]
    }
 ]

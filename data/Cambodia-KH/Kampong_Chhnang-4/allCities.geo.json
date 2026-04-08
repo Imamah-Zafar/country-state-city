@@ -4,34 +4,59 @@
       "countryCode": "KH",
       "stateCode": "4",
       "latitude": "12.43000000",
-      "longitude": "104.47000000"
+      "longitude": "104.47000000",
+      "locales": [
+         {
+            "AR": "باريبور"
+         }
+      ]
    },
    {
       "name": "Kampong Chhnang",
       "countryCode": "KH",
       "stateCode": "4",
       "latitude": "12.26000000",
-      "longitude": "104.67000000"
+      "longitude": "104.67000000",
+      "locales": [
+         {
+            "AR": "كامبونج شنانج"
+         }
+      ]
    },
    {
       "name": "Rolea B'ier",
       "countryCode": "KH",
       "stateCode": "4",
       "latitude": "12.21000000",
-      "longitude": "104.61000000"
+      "longitude": "104.61000000",
+      "locales": [
+         {
+            "AR": "روليا بيير"
+         }
+      ]
    },
    {
       "name": "Srŏk Chol Kiri",
       "countryCode": "KH",
       "stateCode": "4",
       "latitude": "12.15861000",
-      "longitude": "104.82287000"
+      "longitude": "104.82287000",
+      "locales": [
+         {
+            "AR": "سروك تشول كيري"
+         }
+      ]
    },
    {
       "name": "Srŏk Sameakki Mean Chey",
       "countryCode": "KH",
       "stateCode": "4",
       "latitude": "11.86788000",
-      "longitude": "104.55549000"
+      "longitude": "104.55549000",
+      "locales": [
+         {
+            "AR": "Srŏk Sameakki يعني تشي"
+         }
+      ]
    }
 ]

@@ -4,55 +4,95 @@
       "countryCode": "MY",
       "stateCode": "11",
       "latitude": "4.25000000",
-      "longitude": "103.41667000"
+      "longitude": "103.41667000",
+      "locales": [
+         {
+            "AR": "كوكاي"
+         }
+      ]
    },
    {
       "name": "Jertih",
       "countryCode": "MY",
       "stateCode": "11",
       "latitude": "5.73360000",
-      "longitude": "102.48970000"
+      "longitude": "102.48970000",
+      "locales": [
+         {
+            "AR": "جيرتيه"
+         }
+      ]
    },
    {
       "name": "Kampung Kuala Besut",
       "countryCode": "MY",
       "stateCode": "11",
       "latitude": "5.83297000",
-      "longitude": "102.55061000"
+      "longitude": "102.55061000",
+      "locales": [
+         {
+            "AR": "كامبونج كوالا بيسوت"
+         }
+      ]
    },
    {
       "name": "Kertih",
       "countryCode": "MY",
       "stateCode": "11",
       "latitude": "4.51410000",
-      "longitude": "103.44830000"
+      "longitude": "103.44830000",
+      "locales": [
+         {
+            "AR": "كيرتيه"
+         }
+      ]
    },
    {
       "name": "Kuala Besut",
       "countryCode": "MY",
       "stateCode": "11",
       "latitude": "5.83303000",
-      "longitude": "102.55514000"
+      "longitude": "102.55514000",
+      "locales": [
+         {
+            "AR": "كوالا بيسوت"
+         }
+      ]
    },
    {
       "name": "Kuala Terengganu",
       "countryCode": "MY",
       "stateCode": "11",
       "latitude": "5.33020000",
-      "longitude": "103.14080000"
+      "longitude": "103.14080000",
+      "locales": [
+         {
+            "AR": "كوالا تيرينجانو"
+         }
+      ]
    },
    {
       "name": "Marang",
       "countryCode": "MY",
       "stateCode": "11",
       "latitude": "5.20560000",
-      "longitude": "103.20590000"
+      "longitude": "103.20590000",
+      "locales": [
+         {
+            "AR": "مارانغ"
+         }
+      ]
    },
    {
       "name": "Paka",
       "countryCode": "MY",
       "stateCode": "11",
       "latitude": "4.63740000",
-      "longitude": "103.43680000"
+      "longitude": "103.43680000",
+      "locales": [
+         {
+            "AR": "باكا"
+         }
+      ]
    }
 ]

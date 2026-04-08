@@ -2,26 +2,51 @@
    {
       "name": "Abomey-Calavi",
       "countryCode": "BJ",
-      "stateCode": "AQ"
+      "stateCode": "AQ",
+      "locales": [
+         {
+            "AR": "أبومي كالافي"
+         }
+      ]
    },
    {
       "name": "Allada",
       "countryCode": "BJ",
-      "stateCode": "AQ"
+      "stateCode": "AQ",
+      "locales": [
+         {
+            "AR": "ألادا"
+         }
+      ]
    },
    {
       "name": "Hinvi",
       "countryCode": "BJ",
-      "stateCode": "AQ"
+      "stateCode": "AQ",
+      "locales": [
+         {
+            "AR": "هينفي"
+         }
+      ]
    },
    {
       "name": "Hévié",
       "countryCode": "BJ",
-      "stateCode": "AQ"
+      "stateCode": "AQ",
+      "locales": [
+         {
+            "AR": "هيفي"
+         }
+      ]
    },
    {
       "name": "Ouidah",
       "countryCode": "BJ",
-      "stateCode": "AQ"
+      "stateCode": "AQ",
+      "locales": [
+         {
+            "AR": "عويدة"
+         }
+      ]
    }
 ]

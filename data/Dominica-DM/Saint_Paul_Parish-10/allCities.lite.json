@@ -2,11 +2,21 @@
    {
       "name": "Mahaut",
       "countryCode": "DM",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "ماهوت"
+         }
+      ]
    },
    {
       "name": "Pont Cassé",
       "countryCode": "DM",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "بونت كاسي"
+         }
+      ]
    }
 ]

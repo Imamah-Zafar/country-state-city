@@ -2,11 +2,21 @@
    {
       "name": "Gataivai",
       "countryCode": "WS",
-      "stateCode": "PA"
+      "stateCode": "PA",
+      "locales": [
+         {
+            "AR": "جاتايفاي"
+         }
+      ]
    },
    {
       "name": "Vailoa",
       "countryCode": "WS",
-      "stateCode": "PA"
+      "stateCode": "PA",
+      "locales": [
+         {
+            "AR": "فايلوا"
+         }
+      ]
    }
 ]

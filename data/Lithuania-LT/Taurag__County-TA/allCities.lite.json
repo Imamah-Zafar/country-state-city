@@ -2,26 +2,51 @@
    {
       "name": "Būgai",
       "countryCode": "LT",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "بوجاي"
+         }
+      ]
    },
    {
       "name": "Jurbarkas",
       "countryCode": "LT",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "يورباركاس"
+         }
+      ]
    },
    {
       "name": "Pagėgiai",
       "countryCode": "LT",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "باجيجياي"
+         }
+      ]
    },
    {
       "name": "Taurage",
       "countryCode": "LT",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "الثور"
+         }
+      ]
    },
    {
       "name": "Šilalė",
       "countryCode": "LT",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "سيلالي"
+         }
+      ]
    }
 ]

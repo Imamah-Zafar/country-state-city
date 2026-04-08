@@ -2,6 +2,11 @@
    {
       "name": "Dire Dawa",
       "countryCode": "ET",
-      "stateCode": "DD"
+      "stateCode": "DD",
+      "locales": [
+         {
+            "AR": "ديري داوا"
+         }
+      ]
    }
 ]

@@ -2,11 +2,21 @@
    {
       "name": "Srŏk Svay Chrŭm",
       "countryCode": "KH",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "سروك سفاي كروم"
+         }
+      ]
    },
    {
       "name": "Svay Rieng",
       "countryCode": "KH",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "سفاي رينغ"
+         }
+      ]
    }
 ]

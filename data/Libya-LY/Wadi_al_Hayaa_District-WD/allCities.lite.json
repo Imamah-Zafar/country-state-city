@@ -2,6 +2,11 @@
    {
       "name": "Ubari",
       "countryCode": "LY",
-      "stateCode": "WD"
+      "stateCode": "WD",
+      "locales": [
+         {
+            "AR": "أوباري"
+         }
+      ]
    }
 ]

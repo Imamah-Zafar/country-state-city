@@ -2,46 +2,91 @@
    {
       "name": "Amphoe Hankha",
       "countryCode": "TH",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "أمفو هانكا"
+         }
+      ]
    },
    {
       "name": "Amphoe Manorom",
       "countryCode": "TH",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "أمفو مانوروم"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Chainat",
       "countryCode": "TH",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "أمفو موينج تشينات"
+         }
+      ]
    },
    {
       "name": "Amphoe Noen Kham",
       "countryCode": "TH",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "أمفو نوين خام"
+         }
+      ]
    },
    {
       "name": "Amphoe Nong Mamong",
       "countryCode": "TH",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "أمفوي نونج مامونج"
+         }
+      ]
    },
    {
       "name": "Amphoe Sankhaburi",
       "countryCode": "TH",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "أمفو سانخابوري"
+         }
+      ]
    },
    {
       "name": "Amphoe Sapphaya",
       "countryCode": "TH",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "أمفو سافايا"
+         }
+      ]
    },
    {
       "name": "Amphoe Wat Sing",
       "countryCode": "TH",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "أمفو وات سينغ"
+         }
+      ]
    },
    {
       "name": "Chai Nat",
       "countryCode": "TH",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "تشاي نات"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Sainyabuli",
       "countryCode": "LA",
-      "stateCode": "XA"
+      "stateCode": "XA",
+      "locales": [
+         {
+            "AR": "سينيابولي"
+         }
+      ]
    }
 ]

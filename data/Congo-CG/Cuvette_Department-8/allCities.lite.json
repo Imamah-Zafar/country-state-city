@@ -2,11 +2,21 @@
    {
       "name": "Makoua",
       "countryCode": "CG",
-      "stateCode": "8"
+      "stateCode": "8",
+      "locales": [
+         {
+            "AR": "ماكوا"
+         }
+      ]
    },
    {
       "name": "Owando",
       "countryCode": "CG",
-      "stateCode": "8"
+      "stateCode": "8",
+      "locales": [
+         {
+            "AR": "أواندو"
+         }
+      ]
    }
 ]

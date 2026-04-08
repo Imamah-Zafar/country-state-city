@@ -4,678 +4,1163 @@
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.16488000",
-      "longitude": "15.82769000"
+      "longitude": "15.82769000",
+      "locales": [
+         {
+            "AR": "بابيموست"
+         }
+      ]
    },
    {
       "name": "Bledzew",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.51711000",
-      "longitude": "15.41382000"
+      "longitude": "15.41382000",
+      "locales": [
+         {
+            "AR": "بليدزيو"
+         }
+      ]
    },
    {
       "name": "Bobrowice",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.94850000",
-      "longitude": "15.09058000"
+      "longitude": "15.09058000",
+      "locales": [
+         {
+            "AR": "بوبرويس"
+         }
+      ]
    },
    {
       "name": "Bogdaniec",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.68897000",
-      "longitude": "15.07127000"
+      "longitude": "15.07127000",
+      "locales": [
+         {
+            "AR": "بوجدانيك"
+         }
+      ]
    },
    {
       "name": "Bojadła",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.95321000",
-      "longitude": "15.81036000"
+      "longitude": "15.81036000",
+      "locales": [
+         {
+            "AR": "بوجادلا"
+         }
+      ]
    },
    {
       "name": "Brody",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.79046000",
-      "longitude": "14.77335000"
+      "longitude": "14.77335000",
+      "locales": [
+         {
+            "AR": "برودي"
+         }
+      ]
    },
    {
       "name": "Brójce",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.31745000",
-      "longitude": "15.67414000"
+      "longitude": "15.67414000",
+      "locales": [
+         {
+            "AR": "برويسي"
+         }
+      ]
    },
    {
       "name": "Bytnica",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.15066000",
-      "longitude": "15.16946000"
+      "longitude": "15.16946000",
+      "locales": [
+         {
+            "AR": "بايتنيتسا"
+         }
+      ]
    },
    {
       "name": "Bytom Odrzański",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.73062000",
-      "longitude": "15.82362000"
+      "longitude": "15.82362000",
+      "locales": [
+         {
+            "AR": "بيتوم أودرزانسكي"
+         }
+      ]
    },
    {
       "name": "Cybinka",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.19446000",
-      "longitude": "14.79567000"
+      "longitude": "14.79567000",
+      "locales": [
+         {
+            "AR": "سيبينكا"
+         }
+      ]
    },
    {
       "name": "Czerwieńsk",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.01289000",
-      "longitude": "15.42317000"
+      "longitude": "15.42317000",
+      "locales": [
+         {
+            "AR": "تشيرفينسك"
+         }
+      ]
    },
    {
       "name": "Deszczno",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.66988000",
-      "longitude": "15.31975000"
+      "longitude": "15.31975000",
+      "locales": [
+         {
+            "AR": "ديسزشنو"
+         }
+      ]
    },
    {
       "name": "Dobiegniew",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.96947000",
-      "longitude": "15.75362000"
+      "longitude": "15.75362000",
+      "locales": [
+         {
+            "AR": "دوبيجنيو"
+         }
+      ]
    },
    {
       "name": "Drezdenko",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.83831000",
-      "longitude": "15.83079000"
+      "longitude": "15.83079000",
+      "locales": [
+         {
+            "AR": "دريزدينكو"
+         }
+      ]
    },
    {
       "name": "Dąbie",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.01056000",
-      "longitude": "15.15221000"
+      "longitude": "15.15221000",
+      "locales": [
+         {
+            "AR": "دابي"
+         }
+      ]
    },
    {
       "name": "Gorzów Wielkopolski",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.73679000",
-      "longitude": "15.22878000"
+      "longitude": "15.22878000",
+      "locales": [
+         {
+            "AR": "جورزو ويلكوبولسكي"
+         }
+      ]
    },
    {
       "name": "Gozdnica",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.43630000",
-      "longitude": "15.09856000"
+      "longitude": "15.09856000",
+      "locales": [
+         {
+            "AR": "جوزدنيكا"
+         }
+      ]
    },
    {
       "name": "Gubin",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.94956000",
-      "longitude": "14.72837000"
+      "longitude": "14.72837000",
+      "locales": [
+         {
+            "AR": "جوبين"
+         }
+      ]
    },
    {
       "name": "Górzyca",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.49447000",
-      "longitude": "14.65503000"
+      "longitude": "14.65503000",
+      "locales": [
+         {
+            "AR": "جورزيكا"
+         }
+      ]
    },
    {
       "name": "Iłowa",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.50060000",
-      "longitude": "15.19980000"
+      "longitude": "15.19980000",
+      "locales": [
+         {
+            "AR": "ايوا"
+         }
+      ]
    },
    {
       "name": "Jasień",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.75142000",
-      "longitude": "15.01419000"
+      "longitude": "15.01419000",
+      "locales": [
+         {
+            "AR": "جاسين"
+         }
+      ]
    },
    {
       "name": "Jenin",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.69647000",
-      "longitude": "15.09796000"
+      "longitude": "15.09796000",
+      "locales": [
+         {
+            "AR": "جنين"
+         }
+      ]
    },
    {
       "name": "Kargowa",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.07140000",
-      "longitude": "15.86138000"
+      "longitude": "15.86138000",
+      "locales": [
+         {
+            "AR": "كارجوا"
+         }
+      ]
    },
    {
       "name": "Klenica",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.99217000",
-      "longitude": "15.78392000"
+      "longitude": "15.78392000",
+      "locales": [
+         {
+            "AR": "كلينيكا"
+         }
+      ]
    },
    {
       "name": "Kolsko",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.96146000",
-      "longitude": "15.95987000"
+      "longitude": "15.95987000",
+      "locales": [
+         {
+            "AR": "كولسكو"
+         }
+      ]
    },
    {
       "name": "Konotop",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.93157000",
-      "longitude": "15.90391000"
+      "longitude": "15.90391000",
+      "locales": [
+         {
+            "AR": "كونوتوب"
+         }
+      ]
    },
    {
       "name": "Kostrzyn nad Odrą",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.58713000",
-      "longitude": "14.64953000"
+      "longitude": "14.64953000",
+      "locales": [
+         {
+            "AR": "كوسترزين ناد أودرا"
+         }
+      ]
    },
    {
       "name": "Kożuchów",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.74558000",
-      "longitude": "15.59492000"
+      "longitude": "15.59492000",
+      "locales": [
+         {
+            "AR": "كوشوفوشوف"
+         }
+      ]
    },
    {
       "name": "Krosno Odrzańskie",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.05492000",
-      "longitude": "15.09882000"
+      "longitude": "15.09882000",
+      "locales": [
+         {
+            "AR": "كروسنو أودرزانسكي"
+         }
+      ]
    },
    {
       "name": "Krzeszyce",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.58329000",
-      "longitude": "15.00707000"
+      "longitude": "15.00707000",
+      "locales": [
+         {
+            "AR": "كرزيسزيسي"
+         }
+      ]
    },
    {
       "name": "Kunice Żarskie",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.59944000",
-      "longitude": "15.16495000"
+      "longitude": "15.16495000",
+      "locales": [
+         {
+            "AR": "كونيس زارسكي"
+         }
+      ]
    },
    {
       "name": "Kłodawa",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.78595000",
-      "longitude": "15.21452000"
+      "longitude": "15.21452000",
+      "locales": [
+         {
+            "AR": "كلوداوا"
+         }
+      ]
    },
    {
       "name": "Lipinki Łużyckie",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.63954000",
-      "longitude": "14.99874000"
+      "longitude": "14.99874000",
+      "locales": [
+         {
+            "AR": "ليبينكي لوجيكي"
+         }
+      ]
    },
    {
       "name": "Lubiszyn",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.78075000",
-      "longitude": "14.94793000"
+      "longitude": "14.94793000",
+      "locales": [
+         {
+            "AR": "لوبيزين"
+         }
+      ]
    },
    {
       "name": "Lubniewice",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.51638000",
-      "longitude": "15.25005000"
+      "longitude": "15.25005000",
+      "locales": [
+         {
+            "AR": "لوبنيفيس"
+         }
+      ]
    },
    {
       "name": "Lubrza",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.30418000",
-      "longitude": "15.44317000"
+      "longitude": "15.44317000",
+      "locales": [
+         {
+            "AR": "لوبرزا"
+         }
+      ]
    },
    {
       "name": "Lubsko",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.78467000",
-      "longitude": "14.97196000"
+      "longitude": "14.97196000",
+      "locales": [
+         {
+            "AR": "لوبسكو"
+         }
+      ]
    },
    {
       "name": "Maszewo",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.06896000",
-      "longitude": "14.90553000"
+      "longitude": "14.90553000",
+      "locales": [
+         {
+            "AR": "مازوو"
+         }
+      ]
    },
    {
       "name": "Małomice",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.55597000",
-      "longitude": "15.45004000"
+      "longitude": "15.45004000",
+      "locales": [
+         {
+            "AR": "مالوميسي"
+         }
+      ]
    },
    {
       "name": "Międzylesie",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.14487000",
-      "longitude": "15.38283000"
+      "longitude": "15.38283000",
+      "locales": [
+         {
+            "AR": "ميدزيليسي"
+         }
+      ]
    },
    {
       "name": "Międzyrzecz",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.44461000",
-      "longitude": "15.57801000"
+      "longitude": "15.57801000",
+      "locales": [
+         {
+            "AR": "ميدزيرزيكز"
+         }
+      ]
    },
    {
       "name": "Nowa Sól",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.80333000",
-      "longitude": "15.71702000"
+      "longitude": "15.71702000",
+      "locales": [
+         {
+            "AR": "نوا سول"
+         }
+      ]
    },
    {
       "name": "Nowe Miasteczko",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.69097000",
-      "longitude": "15.73174000"
+      "longitude": "15.73174000",
+      "locales": [
+         {
+            "AR": "نوفي مياسيتشكو"
+         }
+      ]
    },
    {
       "name": "Nowogród Bobrzański",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.79856000",
-      "longitude": "15.23520000"
+      "longitude": "15.23520000",
+      "locales": [
+         {
+            "AR": "نوفوغرود بوبرزانسكي"
+         }
+      ]
    },
    {
       "name": "Ochla",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.87903000",
-      "longitude": "15.47132000"
+      "longitude": "15.47132000",
+      "locales": [
+         {
+            "AR": "أوشلا"
+         }
+      ]
    },
    {
       "name": "Otyń",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.84766000",
-      "longitude": "15.71105000"
+      "longitude": "15.71105000",
+      "locales": [
+         {
+            "AR": "أوتين"
+         }
+      ]
    },
    {
       "name": "Ośno Lubuskie",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.45360000",
-      "longitude": "14.87549000"
+      "longitude": "14.87549000",
+      "locales": [
+         {
+            "AR": "أوسنو لوبوسكي"
+         }
+      ]
    },
    {
       "name": "Powiat gorzowski",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.73863000",
-      "longitude": "15.08508000"
+      "longitude": "15.08508000",
+      "locales": [
+         {
+            "AR": "بويات جورزوفسكي"
+         }
+      ]
    },
    {
       "name": "Powiat krośnieński",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.00988000",
-      "longitude": "14.95209000"
+      "longitude": "14.95209000",
+      "locales": [
+         {
+            "AR": "بويات كروسنيسكي"
+         }
+      ]
    },
    {
       "name": "Powiat międzyrzecki",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.49891000",
-      "longitude": "15.58284000"
+      "longitude": "15.58284000",
+      "locales": [
+         {
+            "AR": "بويات ميدزيرزيسكي"
+         }
+      ]
    },
    {
       "name": "Powiat nowosolski",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.84218000",
-      "longitude": "15.72698000"
+      "longitude": "15.72698000",
+      "locales": [
+         {
+            "AR": "بويات نوسولسكي"
+         }
+      ]
    },
    {
       "name": "Powiat strzelecko-drezdenecki",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.91220000",
-      "longitude": "15.64061000"
+      "longitude": "15.64061000",
+      "locales": [
+         {
+            "AR": "مقاطعة سترزيليكو-دريزدينيكي"
+         }
+      ]
    },
    {
       "name": "Powiat sulęciński",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.42850000",
-      "longitude": "15.04896000"
+      "longitude": "15.04896000",
+      "locales": [
+         {
+            "AR": "بويات سوليتشينسكي"
+         }
+      ]
    },
    {
       "name": "Powiat słubicki",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.32267000",
-      "longitude": "14.78921000"
+      "longitude": "14.78921000",
+      "locales": [
+         {
+            "AR": "بويات سلوبيكي"
+         }
+      ]
    },
    {
       "name": "Powiat wschowski",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.83019000",
-      "longitude": "16.12096000"
+      "longitude": "16.12096000",
+      "locales": [
+         {
+            "AR": "بويات وشوفسكي"
+         }
+      ]
    },
    {
       "name": "Powiat zielonogórski",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.93326000",
-      "longitude": "15.44403000"
+      "longitude": "15.44403000",
+      "locales": [
+         {
+            "AR": "مقاطعة زيلونوجورسكي"
+         }
+      ]
    },
    {
       "name": "Powiat świebodziński",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.23799000",
-      "longitude": "15.48522000"
+      "longitude": "15.48522000",
+      "locales": [
+         {
+            "AR": "مقاطعة świebodziński"
+         }
+      ]
    },
    {
       "name": "Powiat żagański",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.59471000",
-      "longitude": "15.42253000"
+      "longitude": "15.42253000",
+      "locales": [
+         {
+            "AR": "مقاطعة żagański"
+         }
+      ]
    },
    {
       "name": "Powiat żarski",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.62858000",
-      "longitude": "14.96170000"
+      "longitude": "14.96170000",
+      "locales": [
+         {
+            "AR": "بويات زارسكي"
+         }
+      ]
    },
    {
       "name": "Przewóz",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.48053000",
-      "longitude": "14.95188000"
+      "longitude": "14.95188000",
+      "locales": [
+         {
+            "AR": "برزيوز"
+         }
+      ]
    },
    {
       "name": "Przyborów",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.79991000",
-      "longitude": "15.76890000"
+      "longitude": "15.76890000",
+      "locales": [
+         {
+            "AR": "برزيبوروف"
+         }
+      ]
    },
    {
       "name": "Przytoczna",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.57755000",
-      "longitude": "15.67878000"
+      "longitude": "15.67878000",
+      "locales": [
+         {
+            "AR": "برزيتوتشنا"
+         }
+      ]
    },
    {
       "name": "Pszczew",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.47724000",
-      "longitude": "15.78160000"
+      "longitude": "15.78160000",
+      "locales": [
+         {
+            "AR": "بيشتشو"
+         }
+      ]
    },
    {
       "name": "Rzepin",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.34640000",
-      "longitude": "14.83227000"
+      "longitude": "14.83227000",
+      "locales": [
+         {
+            "AR": "رزيبين"
+         }
+      ]
    },
    {
       "name": "Santok",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.73785000",
-      "longitude": "15.41021000"
+      "longitude": "15.41021000",
+      "locales": [
+         {
+            "AR": "سانتوك"
+         }
+      ]
    },
    {
       "name": "Siedlisko",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.76864000",
-      "longitude": "15.81396000"
+      "longitude": "15.81396000",
+      "locales": [
+         {
+            "AR": "سيدليسكو"
+         }
+      ]
    },
    {
       "name": "Sieniawa",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.36344000",
-      "longitude": "15.37768000"
+      "longitude": "15.37768000",
+      "locales": [
+         {
+            "AR": "سينياوا"
+         }
+      ]
    },
    {
       "name": "Sieniawa Żarska",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.64007000",
-      "longitude": "15.06045000"
+      "longitude": "15.06045000",
+      "locales": [
+         {
+            "AR": "سينياوا زارسكا"
+         }
+      ]
    },
    {
       "name": "Skwierzyna",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.59914000",
-      "longitude": "15.50652000"
+      "longitude": "15.50652000",
+      "locales": [
+         {
+            "AR": "سكويرزينا"
+         }
+      ]
    },
    {
       "name": "Skąpe",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.15292000",
-      "longitude": "15.45845000"
+      "longitude": "15.45845000",
+      "locales": [
+         {
+            "AR": "سكوبي"
+         }
+      ]
    },
    {
       "name": "Stare Kurowo",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.85669000",
-      "longitude": "15.67749000"
+      "longitude": "15.67749000",
+      "locales": [
+         {
+            "AR": "التحديق كوروو"
+         }
+      ]
    },
    {
       "name": "Strzelce Krajeńskie",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.87726000",
-      "longitude": "15.52978000"
+      "longitude": "15.52978000",
+      "locales": [
+         {
+            "AR": "سترزيلسي كراجينسكي"
+         }
+      ]
    },
    {
       "name": "Sulechów",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.08362000",
-      "longitude": "15.62513000"
+      "longitude": "15.62513000",
+      "locales": [
+         {
+            "AR": "سوليتشوف"
+         }
+      ]
    },
    {
       "name": "Szczaniec",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.26874000",
-      "longitude": "15.68170000"
+      "longitude": "15.68170000",
+      "locales": [
+         {
+            "AR": "شتشزانيك"
+         }
+      ]
    },
    {
       "name": "Szlichtyngowa",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.71222000",
-      "longitude": "16.24427000"
+      "longitude": "16.24427000",
+      "locales": [
+         {
+            "AR": "سليشتينجوا"
+         }
+      ]
    },
    {
       "name": "Szprotawa",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.56563000",
-      "longitude": "15.53664000"
+      "longitude": "15.53664000",
+      "locales": [
+         {
+            "AR": "سبروتاوا"
+         }
+      ]
    },
    {
       "name": "Sława",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.87623000",
-      "longitude": "16.07205000"
+      "longitude": "16.07205000",
+      "locales": [
+         {
+            "AR": "سواوا"
+         }
+      ]
    },
    {
       "name": "Słońsk",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.56345000",
-      "longitude": "14.80526000"
+      "longitude": "14.80526000",
+      "locales": [
+         {
+            "AR": "سلونسك"
+         }
+      ]
    },
    {
       "name": "Słubice",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.35088000",
-      "longitude": "14.56065000"
+      "longitude": "14.56065000",
+      "locales": [
+         {
+            "AR": "سلوبيس"
+         }
+      ]
    },
    {
       "name": "Torzym",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.31331000",
-      "longitude": "15.08243000"
+      "longitude": "15.08243000",
+      "locales": [
+         {
+            "AR": "تورزيم"
+         }
+      ]
    },
    {
       "name": "Trzciel",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.36504000",
-      "longitude": "15.87306000"
+      "longitude": "15.87306000",
+      "locales": [
+         {
+            "AR": "ترزسيل"
+         }
+      ]
    },
    {
       "name": "Trzebiechów",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.02113000",
-      "longitude": "15.73620000"
+      "longitude": "15.73620000",
+      "locales": [
+         {
+            "AR": "ترزيبيخوف"
+         }
+      ]
    },
    {
       "name": "Trzebiel",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.63496000",
-      "longitude": "14.81609000"
+      "longitude": "14.81609000",
+      "locales": [
+         {
+            "AR": "ترزيبيل"
+         }
+      ]
    },
    {
       "name": "Tuplice",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.67639000",
-      "longitude": "14.82914000"
+      "longitude": "14.82914000",
+      "locales": [
+         {
+            "AR": "توبليس"
+         }
+      ]
    },
    {
       "name": "Witnica",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.67318000",
-      "longitude": "14.89765000"
+      "longitude": "14.89765000",
+      "locales": [
+         {
+            "AR": "ويتنيكا"
+         }
+      ]
    },
    {
       "name": "Wschowa",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.80705000",
-      "longitude": "16.31663000"
+      "longitude": "16.31663000",
+      "locales": [
+         {
+            "AR": "وشوا"
+         }
+      ]
    },
    {
       "name": "Wymiarki",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.51109000",
-      "longitude": "15.08208000"
+      "longitude": "15.08208000",
+      "locales": [
+         {
+            "AR": "ويمياركي"
+         }
+      ]
    },
    {
       "name": "Zabór",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.95194000",
-      "longitude": "15.71676000"
+      "longitude": "15.71676000",
+      "locales": [
+         {
+            "AR": "زابور"
+         }
+      ]
    },
    {
       "name": "Zbąszynek",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.24315000",
-      "longitude": "15.81654000"
+      "longitude": "15.81654000",
+      "locales": [
+         {
+            "AR": "زباسزينك"
+         }
+      ]
    },
    {
       "name": "Zielona Góra",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.93768000",
-      "longitude": "15.51216000"
+      "longitude": "15.51216000",
+      "locales": [
+         {
+            "AR": "زيلونا جورا"
+         }
+      ]
    },
    {
       "name": "Zwierzyń",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.83212000",
-      "longitude": "15.56763000"
+      "longitude": "15.56763000",
+      "locales": [
+         {
+            "AR": "زويرزين"
+         }
+      ]
    },
    {
       "name": "Łagów",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.33429000",
-      "longitude": "15.29769000"
+      "longitude": "15.29769000",
+      "locales": [
+         {
+            "AR": "لاجو"
+         }
+      ]
    },
    {
       "name": "Łęknica",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.54148000",
-      "longitude": "14.73584000"
+      "longitude": "14.73584000",
+      "locales": [
+         {
+            "AR": "Łęknica"
+         }
+      ]
    },
    {
       "name": "Świdnica",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.88836000",
-      "longitude": "15.39013000"
+      "longitude": "15.39013000",
+      "locales": [
+         {
+            "AR": "Świdnica"
+         }
+      ]
    },
    {
       "name": "Świebodzin",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "52.24751000",
-      "longitude": "15.53355000"
+      "longitude": "15.53355000",
+      "locales": [
+         {
+            "AR": "شفيبودزين"
+         }
+      ]
    },
    {
       "name": "Żagań",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.61759000",
-      "longitude": "15.31486000"
+      "longitude": "15.31486000",
+      "locales": [
+         {
+            "AR": "جاجان"
+         }
+      ]
    },
    {
       "name": "Żary",
       "countryCode": "PL",
       "stateCode": "LB",
       "latitude": "51.64205000",
-      "longitude": "15.13727000"
+      "longitude": "15.13727000",
+      "locales": [
+         {
+            "AR": "Żary"
+         }
+      ]
    }
 ]

@@ -4,41 +4,71 @@
       "countryCode": "TN",
       "stateCode": "11",
       "latitude": "36.87818000",
-      "longitude": "10.32466000"
+      "longitude": "10.32466000",
+      "locales": [
+         {
+            "AR": "المرسى"
+         }
+      ]
    },
    {
       "name": "Carthage",
       "countryCode": "TN",
       "stateCode": "11",
       "latitude": "36.85961000",
-      "longitude": "10.32978000"
+      "longitude": "10.32978000",
+      "locales": [
+         {
+            "AR": "قرطاج"
+         }
+      ]
    },
    {
       "name": "La Goulette",
       "countryCode": "TN",
       "stateCode": "11",
       "latitude": "36.81825000",
-      "longitude": "10.30520000"
+      "longitude": "10.30520000",
+      "locales": [
+         {
+            "AR": "حلق الوادي"
+         }
+      ]
    },
    {
       "name": "La Mohammedia",
       "countryCode": "TN",
       "stateCode": "11",
       "latitude": "36.67446000",
-      "longitude": "10.15633000"
+      "longitude": "10.15633000",
+      "locales": [
+         {
+            "AR": "المحمدية"
+         }
+      ]
    },
    {
       "name": "Sidi Bou Saïd",
       "countryCode": "TN",
       "stateCode": "11",
       "latitude": "36.86870000",
-      "longitude": "10.34174000"
+      "longitude": "10.34174000",
+      "locales": [
+         {
+            "AR": "سيدي بوسعيد"
+         }
+      ]
    },
    {
       "name": "Tunis",
       "countryCode": "TN",
       "stateCode": "11",
       "latitude": "36.81897000",
-      "longitude": "10.16579000"
+      "longitude": "10.16579000",
+      "locales": [
+         {
+            "AR": "تونس"
+         }
+      ]
    }
 ]

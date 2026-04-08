@@ -2,26 +2,51 @@
    {
       "name": "Ar Rudayyif",
       "countryCode": "TN",
-      "stateCode": "71"
+      "stateCode": "71",
+      "locales": [
+         {
+            "AR": "الرديف"
+         }
+      ]
    },
    {
       "name": "As Sanad",
       "countryCode": "TN",
-      "stateCode": "71"
+      "stateCode": "71",
+      "locales": [
+         {
+            "AR": "كما سند"
+         }
+      ]
    },
    {
       "name": "Gafsa",
       "countryCode": "TN",
-      "stateCode": "71"
+      "stateCode": "71",
+      "locales": [
+         {
+            "AR": "قفصة"
+         }
+      ]
    },
    {
       "name": "Metlaoui",
       "countryCode": "TN",
-      "stateCode": "71"
+      "stateCode": "71",
+      "locales": [
+         {
+            "AR": "المتلوي"
+         }
+      ]
    },
    {
       "name": "Mu‘tamadīyat ar Rudayyif",
       "countryCode": "TN",
-      "stateCode": "71"
+      "stateCode": "71",
+      "locales": [
+         {
+            "AR": "معتمديات الرديف"
+         }
+      ]
    }
 ]

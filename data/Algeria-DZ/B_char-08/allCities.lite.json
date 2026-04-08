@@ -2,6 +2,11 @@
    {
       "name": "Béchar",
       "countryCode": "DZ",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "بشار"
+         }
+      ]
    }
 ]

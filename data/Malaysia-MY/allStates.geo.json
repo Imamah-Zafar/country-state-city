@@ -4,111 +4,191 @@
       "isoCode": "01",
       "countryCode": "MY",
       "latitude": "1.48536820",
-      "longitude": "103.76181540"
+      "longitude": "103.76181540",
+      "locales": [
+         {
+            "AR": "جوهر"
+         }
+      ]
    },
    {
       "name": "Kedah",
       "isoCode": "02",
       "countryCode": "MY",
       "latitude": "6.11839640",
-      "longitude": "100.36845950"
+      "longitude": "100.36845950",
+      "locales": [
+         {
+            "AR": "قدح"
+         }
+      ]
    },
    {
       "name": "Kelantan",
       "isoCode": "03",
       "countryCode": "MY",
       "latitude": "6.12539690",
-      "longitude": "102.23807100"
+      "longitude": "102.23807100",
+      "locales": [
+         {
+            "AR": "كيلانتان"
+         }
+      ]
    },
    {
       "name": "Malacca",
       "isoCode": "04",
       "countryCode": "MY",
       "latitude": "2.18959400",
-      "longitude": "102.25008680"
+      "longitude": "102.25008680",
+      "locales": [
+         {
+            "AR": "ملقا"
+         }
+      ]
    },
    {
       "name": "Negeri Sembilan",
       "isoCode": "05",
       "countryCode": "MY",
       "latitude": "2.72580580",
-      "longitude": "101.94237820"
+      "longitude": "101.94237820",
+      "locales": [
+         {
+            "AR": "نيجيري سمبيلان"
+         }
+      ]
    },
    {
       "name": "Pahang",
       "isoCode": "06",
       "countryCode": "MY",
       "latitude": "3.81263180",
-      "longitude": "103.32562040"
+      "longitude": "103.32562040",
+      "locales": [
+         {
+            "AR": "باهانج"
+         }
+      ]
    },
    {
       "name": "Penang",
       "isoCode": "07",
       "countryCode": "MY",
       "latitude": "5.41639350",
-      "longitude": "100.33267860"
+      "longitude": "100.33267860",
+      "locales": [
+         {
+            "AR": "بينانج"
+         }
+      ]
    },
    {
       "name": "Perak",
       "isoCode": "08",
       "countryCode": "MY",
       "latitude": "4.59211260",
-      "longitude": "101.09010900"
+      "longitude": "101.09010900",
+      "locales": [
+         {
+            "AR": "بيراك"
+         }
+      ]
    },
    {
       "name": "Perlis",
       "isoCode": "09",
       "countryCode": "MY",
       "latitude": "29.92270940",
-      "longitude": "-90.12285590"
+      "longitude": "-90.12285590",
+      "locales": [
+         {
+            "AR": "برليس"
+         }
+      ]
    },
    {
       "name": "Selangor",
       "isoCode": "10",
       "countryCode": "MY",
       "latitude": "3.07383790",
-      "longitude": "101.51834690"
+      "longitude": "101.51834690",
+      "locales": [
+         {
+            "AR": "سيلانجور"
+         }
+      ]
    },
    {
       "name": "Terengganu",
       "isoCode": "11",
       "countryCode": "MY",
       "latitude": "5.31169160",
-      "longitude": "103.13241540"
+      "longitude": "103.13241540",
+      "locales": [
+         {
+            "AR": "تيرينجانو"
+         }
+      ]
    },
    {
       "name": "Sabah",
       "isoCode": "12",
       "countryCode": "MY",
       "latitude": "5.97883980",
-      "longitude": "116.07531990"
+      "longitude": "116.07531990",
+      "locales": [
+         {
+            "AR": "صباح"
+         }
+      ]
    },
    {
       "name": "Sarawak",
       "isoCode": "13",
       "countryCode": "MY",
       "latitude": "1.55327830",
-      "longitude": "110.35921270"
+      "longitude": "110.35921270",
+      "locales": [
+         {
+            "AR": "ساراواك"
+         }
+      ]
    },
    {
       "name": "Kuala Lumpur",
       "isoCode": "14",
       "countryCode": "MY",
       "latitude": "3.13900300",
-      "longitude": "101.68685500"
+      "longitude": "101.68685500",
+      "locales": [
+         {
+            "AR": "كوالا لمبور"
+         }
+      ]
    },
    {
       "name": "Labuan",
       "isoCode": "15",
       "countryCode": "MY",
       "latitude": "5.28314560",
-      "longitude": "115.23082500"
+      "longitude": "115.23082500",
+      "locales": [
+         {
+            "AR": "لابوان"
+         }
+      ]
    },
    {
       "name": "Putrajaya",
       "isoCode": "16",
       "countryCode": "MY",
       "latitude": "2.92636100",
-      "longitude": "101.69644500"
+      "longitude": "101.69644500",
+      "locales": [
+         {
+            "AR": "بوتراجايا"
+         }
+      ]
    }
 ]

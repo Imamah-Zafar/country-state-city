@@ -2,21 +2,41 @@
    {
       "name": "Hadibu",
       "countryCode": "YE",
-      "stateCode": "SU"
+      "stateCode": "SU",
+      "locales": [
+         {
+            "AR": "حديبو"
+         }
+      ]
    },
    {
       "name": "Hidaybu",
       "countryCode": "YE",
-      "stateCode": "SU"
+      "stateCode": "SU",
+      "locales": [
+         {
+            "AR": "هيدايبو"
+         }
+      ]
    },
    {
       "name": "Qalansīyah",
       "countryCode": "YE",
-      "stateCode": "SU"
+      "stateCode": "SU",
+      "locales": [
+         {
+            "AR": "قلنسية"
+         }
+      ]
    },
    {
       "name": "Qulensya Wa Abd Al Kuri",
       "countryCode": "YE",
-      "stateCode": "SU"
+      "stateCode": "SU",
+      "locales": [
+         {
+            "AR": "قولينسيا وعبد الكوري"
+         }
+      ]
    }
 ]

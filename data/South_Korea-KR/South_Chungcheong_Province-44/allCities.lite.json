@@ -2,141 +2,281 @@
    {
       "name": "Asan",
       "countryCode": "KR",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "أسان"
+         }
+      ]
    },
    {
       "name": "Asan-si",
       "countryCode": "KR",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "اسان سي"
+         }
+      ]
    },
    {
       "name": "Boryeong",
       "countryCode": "KR",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "بوريونغ"
+         }
+      ]
    },
    {
       "name": "Boryeong-si",
       "countryCode": "KR",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "بوريونغ سي"
+         }
+      ]
    },
    {
       "name": "Buyeo",
       "countryCode": "KR",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "بويو"
+         }
+      ]
    },
    {
       "name": "Buyeo-gun",
       "countryCode": "KR",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "بويو غون"
+         }
+      ]
    },
    {
       "name": "Cheonan",
       "countryCode": "KR",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "تشيونان"
+         }
+      ]
    },
    {
       "name": "Cheonan-si",
       "countryCode": "KR",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "تشيونان سي"
+         }
+      ]
    },
    {
       "name": "Cheongyang-gun",
       "countryCode": "KR",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "تشيونغيانغ غون"
+         }
+      ]
    },
    {
       "name": "Geumsan-gun",
       "countryCode": "KR",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "جومسان غون"
+         }
+      ]
    },
    {
       "name": "Gongju",
       "countryCode": "KR",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "غونغجو"
+         }
+      ]
    },
    {
       "name": "Gongju-si",
       "countryCode": "KR",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "غونغجو سي"
+         }
+      ]
    },
    {
       "name": "Gyeryong-si",
       "countryCode": "KR",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "جيريونج سي"
+         }
+      ]
    },
    {
       "name": "Hongseong",
       "countryCode": "KR",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "هونغسونغ"
+         }
+      ]
    },
    {
       "name": "Hongseong-gun",
       "countryCode": "KR",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "هونغسونغ غون"
+         }
+      ]
    },
    {
       "name": "Kinzan",
       "countryCode": "KR",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "كنزان"
+         }
+      ]
    },
    {
       "name": "Nonsan",
       "countryCode": "KR",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "نونسان"
+         }
+      ]
    },
    {
       "name": "Nonsan-si",
       "countryCode": "KR",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "نونسان-سي"
+         }
+      ]
    },
    {
       "name": "Seocheon-gun",
       "countryCode": "KR",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "سيوتشون غون"
+         }
+      ]
    },
    {
       "name": "Seonghwan",
       "countryCode": "KR",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "سيونغهوان"
+         }
+      ]
    },
    {
       "name": "Seosan",
       "countryCode": "KR",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "سيوسان"
+         }
+      ]
    },
    {
       "name": "Seosan-si",
       "countryCode": "KR",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "سيوسان-سي"
+         }
+      ]
    },
    {
       "name": "Taean-gun",
       "countryCode": "KR",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "تايان غون"
+         }
+      ]
    },
    {
       "name": "Taesal-li",
       "countryCode": "KR",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "تيسال لي"
+         }
+      ]
    },
    {
       "name": "Tangjin",
       "countryCode": "KR",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "تانغجين"
+         }
+      ]
    },
    {
       "name": "Yesan",
       "countryCode": "KR",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "نعم"
+         }
+      ]
    },
    {
       "name": "Yesan-gun",
       "countryCode": "KR",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "يسان غون"
+         }
+      ]
    },
    {
       "name": "Yŏnmu",
       "countryCode": "KR",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "يونمو"
+         }
+      ]
    }
 ]

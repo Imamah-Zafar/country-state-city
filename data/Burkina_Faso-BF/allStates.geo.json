@@ -4,398 +4,683 @@
       "isoCode": "01",
       "countryCode": "BF",
       "latitude": "12.41660000",
-      "longitude": "-3.41955270"
+      "longitude": "-3.41955270",
+      "locales": [
+         {
+            "AR": "منطقة بوكل دو موهون"
+         }
+      ]
    },
    {
       "name": "Cascades Region",
       "isoCode": "02",
       "countryCode": "BF",
       "latitude": "10.40729920",
-      "longitude": "-4.56244260"
+      "longitude": "-4.56244260",
+      "locales": [
+         {
+            "AR": "منطقة الشلالات"
+         }
+      ]
    },
    {
       "name": "Centre",
       "isoCode": "03",
       "countryCode": "BF",
       "latitude": null,
-      "longitude": null
+      "longitude": null,
+      "locales": [
+         {
+            "AR": "مركز"
+         }
+      ]
    },
    {
       "name": "Centre-Est Region",
       "isoCode": "04",
       "countryCode": "BF",
       "latitude": "11.52476740",
-      "longitude": "-0.14949880"
+      "longitude": "-0.14949880",
+      "locales": [
+         {
+            "AR": "المنطقة الوسطى الشرقية"
+         }
+      ]
    },
    {
       "name": "Centre-Nord Region",
       "isoCode": "05",
       "countryCode": "BF",
       "latitude": "13.17244640",
-      "longitude": "-0.90566230"
+      "longitude": "-0.90566230",
+      "locales": [
+         {
+            "AR": "منطقة وسط الشمال"
+         }
+      ]
    },
    {
       "name": "Centre-Ouest Region",
       "isoCode": "06",
       "countryCode": "BF",
       "latitude": "11.87984660",
-      "longitude": "-2.30244600"
+      "longitude": "-2.30244600",
+      "locales": [
+         {
+            "AR": "المنطقة الوسطى الغربية"
+         }
+      ]
    },
    {
       "name": "Centre-Sud Region",
       "isoCode": "07",
       "countryCode": "BF",
       "latitude": "11.52289110",
-      "longitude": "-1.05861350"
+      "longitude": "-1.05861350",
+      "locales": [
+         {
+            "AR": "منطقة الجنوب الأوسط"
+         }
+      ]
    },
    {
       "name": "Est Region",
       "isoCode": "08",
       "countryCode": "BF",
       "latitude": "12.43655260",
-      "longitude": "0.90566230"
+      "longitude": "0.90566230",
+      "locales": [
+         {
+            "AR": "المنطقة الشرقية"
+         }
+      ]
    },
    {
       "name": "Hauts-Bassins Region",
       "isoCode": "09",
       "countryCode": "BF",
       "latitude": "11.49420030",
-      "longitude": "-4.23333550"
+      "longitude": "-4.23333550",
+      "locales": [
+         {
+            "AR": "منطقة أوت باسينز"
+         }
+      ]
    },
    {
       "name": "Nord Region, Burkina Faso",
       "isoCode": "10",
       "countryCode": "BF",
       "latitude": "13.71825200",
-      "longitude": "-2.30244600"
+      "longitude": "-2.30244600",
+      "locales": [
+         {
+            "AR": "منطقة الشمال، بوركينا فاسو"
+         }
+      ]
    },
    {
       "name": "Plateau-Central Region",
       "isoCode": "11",
       "countryCode": "BF",
       "latitude": "12.25376480",
-      "longitude": "-0.75328090"
+      "longitude": "-0.75328090",
+      "locales": [
+         {
+            "AR": "منطقة الهضبة الوسطى"
+         }
+      ]
    },
    {
       "name": "Sahel Region",
       "isoCode": "12",
       "countryCode": "BF",
       "latitude": "14.10008650",
-      "longitude": "-0.14949880"
+      "longitude": "-0.14949880",
+      "locales": [
+         {
+            "AR": "منطقة الساحل"
+         }
+      ]
    },
    {
       "name": "Sud-Ouest Region",
       "isoCode": "13",
       "countryCode": "BF",
       "latitude": "10.42314930",
-      "longitude": "-3.25836260"
+      "longitude": "-3.25836260",
+      "locales": [
+         {
+            "AR": "المنطقة الجنوبية الغربية"
+         }
+      ]
    },
    {
       "name": "Balé Province",
       "isoCode": "BAL",
       "countryCode": "BF",
       "latitude": "11.78206020",
-      "longitude": "-3.01757120"
+      "longitude": "-3.01757120",
+      "locales": [
+         {
+            "AR": "مقاطعة بالي"
+         }
+      ]
    },
    {
       "name": "Bam Province",
       "isoCode": "BAM",
       "countryCode": "BF",
       "latitude": "13.44613300",
-      "longitude": "-1.59839590"
+      "longitude": "-1.59839590",
+      "locales": [
+         {
+            "AR": "مقاطعة بم"
+         }
+      ]
    },
    {
       "name": "Banwa Province",
       "isoCode": "BAN",
       "countryCode": "BF",
       "latitude": "12.13230530",
-      "longitude": "-4.15137640"
+      "longitude": "-4.15137640",
+      "locales": [
+         {
+            "AR": "محافظة بنوا"
+         }
+      ]
    },
    {
       "name": "Bazèga Province",
       "isoCode": "BAZ",
       "countryCode": "BF",
       "latitude": "11.97676920",
-      "longitude": "-1.44346900"
+      "longitude": "-1.44346900",
+      "locales": [
+         {
+            "AR": "محافظة بازيجا"
+         }
+      ]
    },
    {
       "name": "Bougouriba Province",
       "isoCode": "BGR",
       "countryCode": "BF",
       "latitude": "10.87226460",
-      "longitude": "-3.33889170"
+      "longitude": "-3.33889170",
+      "locales": [
+         {
+            "AR": "ولاية بوقريبة"
+         }
+      ]
    },
    {
       "name": "Boulgou",
       "isoCode": "BLG",
       "countryCode": "BF",
       "latitude": "11.43367660",
-      "longitude": "-0.37483540"
+      "longitude": "-0.37483540",
+      "locales": [
+         {
+            "AR": "بولجو"
+         }
+      ]
    },
    {
       "name": "Comoé Province",
       "isoCode": "COM",
       "countryCode": "BF",
       "latitude": "10.40729920",
-      "longitude": "-4.56244260"
+      "longitude": "-4.56244260",
+      "locales": [
+         {
+            "AR": "مقاطعة كوموي"
+         }
+      ]
    },
    {
       "name": "Ganzourgou Province",
       "isoCode": "GAN",
       "countryCode": "BF",
       "latitude": "12.25376480",
-      "longitude": "-0.75328090"
+      "longitude": "-0.75328090",
+      "locales": [
+         {
+            "AR": "مقاطعة جانزوركو"
+         }
+      ]
    },
    {
       "name": "Gnagna Province",
       "isoCode": "GNA",
       "countryCode": "BF",
       "latitude": "12.89749920",
-      "longitude": "0.07467670"
+      "longitude": "0.07467670",
+      "locales": [
+         {
+            "AR": "مقاطعة غنانا"
+         }
+      ]
    },
    {
       "name": "Gourma Province",
       "isoCode": "GOU",
       "countryCode": "BF",
       "latitude": "12.16244730",
-      "longitude": "0.67730460"
+      "longitude": "0.67730460",
+      "locales": [
+         {
+            "AR": "مقاطعة جورما"
+         }
+      ]
    },
    {
       "name": "Houet Province",
       "isoCode": "HOU",
       "countryCode": "BF",
       "latitude": "11.13204470",
-      "longitude": "-4.23333550"
+      "longitude": "-4.23333550",
+      "locales": [
+         {
+            "AR": "مقاطعة الحوت"
+         }
+      ]
    },
    {
       "name": "Ioba Province",
       "isoCode": "IOB",
       "countryCode": "BF",
       "latitude": "11.05620340",
-      "longitude": "-3.01757120"
+      "longitude": "-3.01757120",
+      "locales": [
+         {
+            "AR": "مقاطعة إيوبا"
+         }
+      ]
    },
    {
       "name": "Kadiogo Province",
       "isoCode": "KAD",
       "countryCode": "BF",
       "latitude": "12.34258970",
-      "longitude": "-1.44346900"
+      "longitude": "-1.44346900",
+      "locales": [
+         {
+            "AR": "مقاطعة كاديوغو"
+         }
+      ]
    },
    {
       "name": "Kénédougou Province",
       "isoCode": "KEN",
       "countryCode": "BF",
       "latitude": "11.39193950",
-      "longitude": "-4.97665400"
+      "longitude": "-4.97665400",
+      "locales": [
+         {
+            "AR": "مقاطعة كينيدوغو"
+         }
+      ]
    },
    {
       "name": "Komondjari Province",
       "isoCode": "KMD",
       "countryCode": "BF",
       "latitude": "12.71265270",
-      "longitude": "0.67730460"
+      "longitude": "0.67730460",
+      "locales": [
+         {
+            "AR": "مقاطعة كومونجاري"
+         }
+      ]
    },
    {
       "name": "Kompienga Province",
       "isoCode": "KMP",
       "countryCode": "BF",
       "latitude": "11.52383620",
-      "longitude": "0.75328090"
+      "longitude": "0.75328090",
+      "locales": [
+         {
+            "AR": "مقاطعة كومبينجا"
+         }
+      ]
    },
    {
       "name": "Koulpélogo Province",
       "isoCode": "KOP",
       "countryCode": "BF",
       "latitude": "11.52476740",
-      "longitude": "0.14949880"
+      "longitude": "0.14949880",
+      "locales": [
+         {
+            "AR": "مقاطعة كولبيلوغو"
+         }
+      ]
    },
    {
       "name": "Kossi Province",
       "isoCode": "KOS",
       "countryCode": "BF",
       "latitude": "12.96045800",
-      "longitude": "-3.90626880"
+      "longitude": "-3.90626880",
+      "locales": [
+         {
+            "AR": "مقاطعة كوسي"
+         }
+      ]
    },
    {
       "name": "Kouritenga Province",
       "isoCode": "KOT",
       "countryCode": "BF",
       "latitude": "12.16318130",
-      "longitude": "-0.22446620"
+      "longitude": "-0.22446620",
+      "locales": [
+         {
+            "AR": "مقاطعة كوريتنجا"
+         }
+      ]
    },
    {
       "name": "Kourwéogo Province",
       "isoCode": "KOW",
       "countryCode": "BF",
       "latitude": "12.70774950",
-      "longitude": "-1.75388170"
+      "longitude": "-1.75388170",
+      "locales": [
+         {
+            "AR": "مقاطعة كورويوغو"
+         }
+      ]
    },
    {
       "name": "Léraba Province",
       "isoCode": "LER",
       "countryCode": "BF",
       "latitude": "10.66487850",
-      "longitude": "-5.31025050"
+      "longitude": "-5.31025050",
+      "locales": [
+         {
+            "AR": "مقاطعة ليرابا"
+         }
+      ]
    },
    {
       "name": "Loroum Province",
       "isoCode": "LOR",
       "countryCode": "BF",
       "latitude": "13.81298140",
-      "longitude": "-2.06651970"
+      "longitude": "-2.06651970",
+      "locales": [
+         {
+            "AR": "مقاطعة لوروم"
+         }
+      ]
    },
    {
       "name": "Mouhoun",
       "isoCode": "MOU",
       "countryCode": "BF",
       "latitude": "12.14323810",
-      "longitude": "-3.33889170"
+      "longitude": "-3.33889170",
+      "locales": [
+         {
+            "AR": "موهون"
+         }
+      ]
    },
    {
       "name": "Namentenga Province",
       "isoCode": "NAM",
       "countryCode": "BF",
       "latitude": "13.08125840",
-      "longitude": "-0.52578230"
+      "longitude": "-0.52578230",
+      "locales": [
+         {
+            "AR": "مقاطعة نامنتينجا"
+         }
+      ]
    },
    {
       "name": "Nahouri Province",
       "isoCode": "NAO",
       "countryCode": "BF",
       "latitude": "11.25022670",
-      "longitude": "-1.13530200"
+      "longitude": "-1.13530200",
+      "locales": [
+         {
+            "AR": "محافظة الناهوري"
+         }
+      ]
    },
    {
       "name": "Nayala Province",
       "isoCode": "NAY",
       "countryCode": "BF",
       "latitude": "12.69645580",
-      "longitude": "-3.01757120"
+      "longitude": "-3.01757120",
+      "locales": [
+         {
+            "AR": "ولاية نيالا"
+         }
+      ]
    },
    {
       "name": "Noumbiel Province",
       "isoCode": "NOU",
       "countryCode": "BF",
       "latitude": "9.84409460",
-      "longitude": "-2.97755580"
+      "longitude": "-2.97755580",
+      "locales": [
+         {
+            "AR": "مقاطعة نومبيل"
+         }
+      ]
    },
    {
       "name": "Oubritenga Province",
       "isoCode": "OUB",
       "countryCode": "BF",
       "latitude": "12.70960870",
-      "longitude": "-1.44346900"
+      "longitude": "-1.44346900",
+      "locales": [
+         {
+            "AR": "مقاطعة أوبريتنغا"
+         }
+      ]
    },
    {
       "name": "Oudalan Province",
       "isoCode": "OUD",
       "countryCode": "BF",
       "latitude": "14.47190200",
-      "longitude": "-0.45023680"
+      "longitude": "-0.45023680",
+      "locales": [
+         {
+            "AR": "ولاية أودالان"
+         }
+      ]
    },
    {
       "name": "Passoré Province",
       "isoCode": "PAS",
       "countryCode": "BF",
       "latitude": "12.88812210",
-      "longitude": "-2.22366670"
+      "longitude": "-2.22366670",
+      "locales": [
+         {
+            "AR": "مقاطعة باسوري"
+         }
+      ]
    },
    {
       "name": "Poni Province",
       "isoCode": "PON",
       "countryCode": "BF",
       "latitude": "10.33259960",
-      "longitude": "-3.33889170"
+      "longitude": "-3.33889170",
+      "locales": [
+         {
+            "AR": "مقاطعة بوني"
+         }
+      ]
    },
    {
       "name": "Séno Province",
       "isoCode": "SEN",
       "countryCode": "BF",
       "latitude": "14.00722340",
-      "longitude": "-0.07467670"
+      "longitude": "-0.07467670",
+      "locales": [
+         {
+            "AR": "مقاطعة سينو"
+         }
+      ]
    },
    {
       "name": "Sissili Province",
       "isoCode": "SIS",
       "countryCode": "BF",
       "latitude": "11.24412190",
-      "longitude": "-2.22366670"
+      "longitude": "-2.22366670",
+      "locales": [
+         {
+            "AR": "مقاطعة سيسيلي"
+         }
+      ]
    },
    {
       "name": "Sanmatenga Province",
       "isoCode": "SMT",
       "countryCode": "BF",
       "latitude": "13.35653040",
-      "longitude": "-1.05861350"
+      "longitude": "-1.05861350",
+      "locales": [
+         {
+            "AR": "مقاطعة سانماتنجا"
+         }
+      ]
    },
    {
       "name": "Sanguié Province",
       "isoCode": "SNG",
       "countryCode": "BF",
       "latitude": "12.15018610",
-      "longitude": "-2.69838680"
+      "longitude": "-2.69838680",
+      "locales": [
+         {
+            "AR": "مقاطعة سانغيي"
+         }
+      ]
    },
    {
       "name": "Soum Province",
       "isoCode": "SOM",
       "countryCode": "BF",
       "latitude": "14.09628410",
-      "longitude": "-1.36621600"
+      "longitude": "-1.36621600",
+      "locales": [
+         {
+            "AR": "محافظة سوم"
+         }
+      ]
    },
    {
       "name": "Sourou Province",
       "isoCode": "SOR",
       "countryCode": "BF",
       "latitude": "13.34180300",
-      "longitude": "-2.93757390"
+      "longitude": "-2.93757390",
+      "locales": [
+         {
+            "AR": "مقاطعة سورو"
+         }
+      ]
    },
    {
       "name": "Tapoa Province",
       "isoCode": "TAP",
       "countryCode": "BF",
       "latitude": "12.24970720",
-      "longitude": "1.67606910"
+      "longitude": "1.67606910",
+      "locales": [
+         {
+            "AR": "مقاطعة تابوا"
+         }
+      ]
    },
    {
       "name": "Tuy Province",
       "isoCode": "TUI",
       "countryCode": "BF",
       "latitude": "38.88868400",
-      "longitude": "-77.00471900"
+      "longitude": "-77.00471900",
+      "locales": [
+         {
+            "AR": "مقاطعة توي"
+         }
+      ]
    },
    {
       "name": "Yagha Province",
       "isoCode": "YAG",
       "countryCode": "BF",
       "latitude": "13.35761570",
-      "longitude": "0.75328090"
+      "longitude": "0.75328090",
+      "locales": [
+         {
+            "AR": "مقاطعة ياغا"
+         }
+      ]
    },
    {
       "name": "Yatenga Province",
       "isoCode": "YAT",
       "countryCode": "BF",
       "latitude": "13.62493440",
-      "longitude": "-2.38136210"
+      "longitude": "-2.38136210",
+      "locales": [
+         {
+            "AR": "مقاطعة ياتينجا"
+         }
+      ]
    },
    {
       "name": "Ziro Province",
       "isoCode": "ZIR",
       "countryCode": "BF",
       "latitude": "11.60949950",
-      "longitude": "-1.90992380"
+      "longitude": "-1.90992380",
+      "locales": [
+         {
+            "AR": "مقاطعة زيرو"
+         }
+      ]
    },
    {
       "name": "Zondoma Province",
       "isoCode": "ZON",
       "countryCode": "BF",
       "latitude": "13.11659260",
-      "longitude": "-2.42087130"
+      "longitude": "-2.42087130",
+      "locales": [
+         {
+            "AR": "مقاطعة زوندوما"
+         }
+      ]
    },
    {
       "name": "Zoundwéogo Province",
       "isoCode": "ZOU",
       "countryCode": "BF",
       "latitude": "11.61411740",
-      "longitude": "-0.98206680"
+      "longitude": "-0.98206680",
+      "locales": [
+         {
+            "AR": "مقاطعة زوندويوغو"
+         }
+      ]
    }
 ]

@@ -4,13 +4,23 @@
       "countryCode": "MN",
       "stateCode": "049",
       "latitude": "48.85229000",
-      "longitude": "106.45786000"
+      "longitude": "106.45786000",
+      "locales": [
+         {
+            "AR": "دزونهارا"
+         }
+      ]
    },
    {
       "name": "Sühbaatar",
       "countryCode": "MN",
       "stateCode": "049",
       "latitude": "50.23139000",
-      "longitude": "106.20778000"
+      "longitude": "106.20778000",
+      "locales": [
+         {
+            "AR": "صبحاتار"
+         }
+      ]
    }
 ]

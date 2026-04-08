@@ -4,76 +4,131 @@
       "countryCode": "TR",
       "stateCode": "62",
       "latitude": "39.10029000",
-      "longitude": "39.20816000"
+      "longitude": "39.20816000",
+      "locales": [
+         {
+            "AR": "هوزات"
+         }
+      ]
    },
    {
       "name": "Mazgirt",
       "countryCode": "TR",
       "stateCode": "62",
       "latitude": "39.01783000",
-      "longitude": "39.60064000"
+      "longitude": "39.60064000",
+      "locales": [
+         {
+            "AR": "مازجيرت"
+         }
+      ]
    },
    {
       "name": "Merkez",
       "countryCode": "TR",
       "stateCode": "62",
       "latitude": "39.17114000",
-      "longitude": "39.55570000"
+      "longitude": "39.55570000",
+      "locales": [
+         {
+            "AR": "مركز"
+         }
+      ]
    },
    {
       "name": "Nazimiye",
       "countryCode": "TR",
       "stateCode": "62",
       "latitude": "39.17986000",
-      "longitude": "39.82843000"
+      "longitude": "39.82843000",
+      "locales": [
+         {
+            "AR": "ناظمية"
+         }
+      ]
    },
    {
       "name": "Nazımiye İlçesi",
       "countryCode": "TR",
       "stateCode": "62",
       "latitude": "39.17952000",
-      "longitude": "39.82805000"
+      "longitude": "39.82805000",
+      "locales": [
+         {
+            "AR": "نظمية إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Ovacık",
       "countryCode": "TR",
       "stateCode": "62",
       "latitude": "39.35259000",
-      "longitude": "39.20890000"
+      "longitude": "39.20890000",
+      "locales": [
+         {
+            "AR": "أوفاجيك"
+         }
+      ]
    },
    {
       "name": "Pertek",
       "countryCode": "TR",
       "stateCode": "62",
       "latitude": "38.86574000",
-      "longitude": "39.32273000"
+      "longitude": "39.32273000",
+      "locales": [
+         {
+            "AR": "بيرتيك"
+         }
+      ]
    },
    {
       "name": "Pulumer",
       "countryCode": "TR",
       "stateCode": "62",
       "latitude": "39.48449000",
-      "longitude": "39.89532000"
+      "longitude": "39.89532000",
+      "locales": [
+         {
+            "AR": "بولومر"
+         }
+      ]
    },
    {
       "name": "Pülümür İlçesi",
       "countryCode": "TR",
       "stateCode": "62",
       "latitude": "39.48662000",
-      "longitude": "39.89874000"
+      "longitude": "39.89874000",
+      "locales": [
+         {
+            "AR": "بولومور إلسيسي"
+         }
+      ]
    },
    {
       "name": "Tunceli",
       "countryCode": "TR",
       "stateCode": "62",
       "latitude": "39.09921000",
-      "longitude": "39.54351000"
+      "longitude": "39.54351000",
+      "locales": [
+         {
+            "AR": "تونجلي"
+         }
+      ]
    },
    {
       "name": "Çemişgezek İlçesi",
       "countryCode": "TR",
       "stateCode": "62",
       "latitude": "39.06234000",
-      "longitude": "38.91400000"
+      "longitude": "38.91400000",
+      "locales": [
+         {
+            "AR": "çemişgezek ılçesi"
+         }
+      ]
    }
 ]

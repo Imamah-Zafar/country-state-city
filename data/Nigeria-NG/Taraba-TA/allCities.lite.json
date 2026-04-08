@@ -2,51 +2,101 @@
    {
       "name": "Baissa",
       "countryCode": "NG",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "بيسة"
+         }
+      ]
    },
    {
       "name": "Beli",
       "countryCode": "NG",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "بيلي"
+         }
+      ]
    },
    {
       "name": "Gassol",
       "countryCode": "NG",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "جاسول"
+         }
+      ]
    },
    {
       "name": "Gembu",
       "countryCode": "NG",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "جيمبو"
+         }
+      ]
    },
    {
       "name": "Ibi",
       "countryCode": "NG",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "إيبي"
+         }
+      ]
    },
    {
       "name": "Jalingo",
       "countryCode": "NG",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "جالينجو"
+         }
+      ]
    },
    {
       "name": "Lau",
       "countryCode": "NG",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "لاو"
+         }
+      ]
    },
    {
       "name": "Mutum Biyu",
       "countryCode": "NG",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "موتوم بيو"
+         }
+      ]
    },
    {
       "name": "Riti",
       "countryCode": "NG",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "ريتي"
+         }
+      ]
    },
    {
       "name": "Wukari",
       "countryCode": "NG",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "ووكاري"
+         }
+      ]
    }
 ]

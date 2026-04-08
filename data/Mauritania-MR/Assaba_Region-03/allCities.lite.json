@@ -2,11 +2,21 @@
    {
       "name": "Barkéwol",
       "countryCode": "MR",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "باركيوول"
+         }
+      ]
    },
    {
       "name": "Kiffa",
       "countryCode": "MR",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "كيفة"
+         }
+      ]
    }
 ]

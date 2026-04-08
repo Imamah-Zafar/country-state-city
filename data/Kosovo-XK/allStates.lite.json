@@ -2,36 +2,71 @@
    {
       "name": "Đakovica District (Gjakove)",
       "isoCode": "XDG",
-      "countryCode": "XK"
+      "countryCode": "XK",
+      "locales": [
+         {
+            "AR": "منطقة داكوفيتشا (جاكوف)"
+         }
+      ]
    },
    {
       "name": "Gjilan District",
       "isoCode": "XGJ",
-      "countryCode": "XK"
+      "countryCode": "XK",
+      "locales": [
+         {
+            "AR": "منطقة جيلان"
+         }
+      ]
    },
    {
       "name": "Kosovska Mitrovica District",
       "isoCode": "XKM",
-      "countryCode": "XK"
+      "countryCode": "XK",
+      "locales": [
+         {
+            "AR": "منطقة كوسوفسكا ميتروفيتشا"
+         }
+      ]
    },
    {
       "name": "Peć District",
       "isoCode": "XPE",
-      "countryCode": "XK"
+      "countryCode": "XK",
+      "locales": [
+         {
+            "AR": "منطقة بيتش"
+         }
+      ]
    },
    {
       "name": "Pristina (Priştine)",
       "isoCode": "XPI",
-      "countryCode": "XK"
+      "countryCode": "XK",
+      "locales": [
+         {
+            "AR": "بريشتينا (بريشتينا)"
+         }
+      ]
    },
    {
       "name": "Prizren District",
       "isoCode": "XPR",
-      "countryCode": "XK"
+      "countryCode": "XK",
+      "locales": [
+         {
+            "AR": "منطقة بريزرين"
+         }
+      ]
    },
    {
       "name": "Uroševac District (Ferizaj)",
       "isoCode": "XUF",
-      "countryCode": "XK"
+      "countryCode": "XK",
+      "locales": [
+         {
+            "AR": "منطقة أوروسيفاتش (فيريزاي)"
+         }
+      ]
    }
 ]

@@ -2,76 +2,151 @@
    {
       "name": "Azor",
       "countryCode": "IL",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "أزور"
+         }
+      ]
    },
    {
       "name": "Bat Yam",
       "countryCode": "IL",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "بات يام"
+         }
+      ]
    },
    {
       "name": "Bnei Brak",
       "countryCode": "IL",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "بني براك"
+         }
+      ]
    },
    {
       "name": "Giv'at Shmuel",
       "countryCode": "IL",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "جفعات شموئيل"
+         }
+      ]
    },
    {
       "name": "Givatayim",
       "countryCode": "IL",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "جفعتايم"
+         }
+      ]
    },
    {
       "name": "Herzliya",
       "countryCode": "IL",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "هرتسليا"
+         }
+      ]
    },
    {
       "name": "Herzliya Pituah",
       "countryCode": "IL",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "هرتسليا بيتواه"
+         }
+      ]
    },
    {
       "name": "H̱olon",
       "countryCode": "IL",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "هولون"
+         }
+      ]
    },
    {
       "name": "Jaffa",
       "countryCode": "IL",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "يافا"
+         }
+      ]
    },
    {
       "name": "Kefar Shemaryahu",
       "countryCode": "IL",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "كفار شمرياهو"
+         }
+      ]
    },
    {
       "name": "Or Yehuda",
       "countryCode": "IL",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "أو يهودا"
+         }
+      ]
    },
    {
       "name": "Ramat Gan",
       "countryCode": "IL",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "رمات غان"
+         }
+      ]
    },
    {
       "name": "Ramat HaSharon",
       "countryCode": "IL",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "رمات هشارون"
+         }
+      ]
    },
    {
       "name": "Tel Aviv",
       "countryCode": "IL",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "تل أبيب"
+         }
+      ]
    },
    {
       "name": "Yehud-Monosson",
       "countryCode": "IL",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "يهود مونوسون"
+         }
+      ]
    }
 ]

@@ -4,13 +4,23 @@
       "countryCode": "LV",
       "stateCode": "037",
       "latitude": "57.09867000",
-      "longitude": "24.68630000"
+      "longitude": "24.68630000",
+      "locales": [
+         {
+            "AR": "إينوكالنس"
+         }
+      ]
    },
    {
       "name": "Vangaži",
       "countryCode": "LV",
       "stateCode": "037",
       "latitude": "57.09358000",
-      "longitude": "24.54468000"
+      "longitude": "24.54468000",
+      "locales": [
+         {
+            "AR": "فانجازي"
+         }
+      ]
    }
 ]

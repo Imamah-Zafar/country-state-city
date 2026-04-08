@@ -4,69 +4,119 @@
       "countryCode": "ZW",
       "stateCode": "MV",
       "latitude": "-20.13752000",
-      "longitude": "31.93156000"
+      "longitude": "31.93156000",
+      "locales": [
+         {
+            "AR": "منطقة بيكيتا"
+         }
+      ]
    },
    {
       "name": "Chiredzi",
       "countryCode": "ZW",
       "stateCode": "MV",
       "latitude": "-21.05000000",
-      "longitude": "31.66667000"
+      "longitude": "31.66667000",
+      "locales": [
+         {
+            "AR": "شيريدزي"
+         }
+      ]
    },
    {
       "name": "Chiredzi District",
       "countryCode": "ZW",
       "stateCode": "MV",
       "latitude": "-21.28585000",
-      "longitude": "31.77039000"
+      "longitude": "31.77039000",
+      "locales": [
+         {
+            "AR": "منطقة شيريدزي"
+         }
+      ]
    },
    {
       "name": "Chivi District",
       "countryCode": "ZW",
       "stateCode": "MV",
       "latitude": "-20.50000000",
-      "longitude": "30.58333000"
+      "longitude": "30.58333000",
+      "locales": [
+         {
+            "AR": "منطقة تشيفي"
+         }
+      ]
    },
    {
       "name": "Gutu District",
       "countryCode": "ZW",
       "stateCode": "MV",
       "latitude": "-19.60884000",
-      "longitude": "31.25059000"
+      "longitude": "31.25059000",
+      "locales": [
+         {
+            "AR": "منطقة جوتو"
+         }
+      ]
    },
    {
       "name": "Mashava",
       "countryCode": "ZW",
       "stateCode": "MV",
       "latitude": "-20.03665000",
-      "longitude": "30.48225000"
+      "longitude": "30.48225000",
+      "locales": [
+         {
+            "AR": "ماشافا"
+         }
+      ]
    },
    {
       "name": "Masvingo",
       "countryCode": "ZW",
       "stateCode": "MV",
       "latitude": "-20.06373000",
-      "longitude": "30.82766000"
+      "longitude": "30.82766000",
+      "locales": [
+         {
+            "AR": "ماسفينغو"
+         }
+      ]
    },
    {
       "name": "Masvingo District",
       "countryCode": "ZW",
       "stateCode": "MV",
       "latitude": "-20.31481000",
-      "longitude": "30.90008000"
+      "longitude": "30.90008000",
+      "locales": [
+         {
+            "AR": "منطقة ماسفينغو"
+         }
+      ]
    },
    {
       "name": "Mwenezi District",
       "countryCode": "ZW",
       "stateCode": "MV",
       "latitude": "-21.35838000",
-      "longitude": "30.70668000"
+      "longitude": "30.70668000",
+      "locales": [
+         {
+            "AR": "منطقة موينيزى"
+         }
+      ]
    },
    {
       "name": "Zvishavane",
       "countryCode": "ZW",
       "stateCode": "MV",
       "latitude": "-20.32674000",
-      "longitude": "30.06648000"
+      "longitude": "30.06648000",
+      "locales": [
+         {
+            "AR": "زفيشافان"
+         }
+      ]
    }
 ]

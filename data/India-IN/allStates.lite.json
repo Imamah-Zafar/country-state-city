@@ -2,181 +2,361 @@
    {
       "name": "Andaman and Nicobar Islands",
       "isoCode": "AN",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "جزر أندامان ونيكوبار"
+         }
+      ]
    },
    {
       "name": "Andhra Pradesh",
       "isoCode": "AP",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "ولاية اندرا براديش"
+         }
+      ]
    },
    {
       "name": "Arunachal Pradesh",
       "isoCode": "AR",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "اروناشال براديش"
+         }
+      ]
    },
    {
       "name": "Assam",
       "isoCode": "AS",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "اسام"
+         }
+      ]
    },
    {
       "name": "Bihar",
       "isoCode": "BR",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "بيهار"
+         }
+      ]
    },
    {
       "name": "Chandigarh",
       "isoCode": "CH",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "شانديغار"
+         }
+      ]
    },
    {
       "name": "Chhattisgarh",
       "isoCode": "CT",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "تشهاتيسجاره"
+         }
+      ]
    },
    {
       "name": "Dadra and Nagar Haveli and Daman and Diu",
       "isoCode": "DH",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "دادرا وناجار هافيلي ودامان وديو"
+         }
+      ]
    },
    {
       "name": "Delhi",
       "isoCode": "DL",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "دلهي"
+         }
+      ]
    },
    {
       "name": "Goa",
       "isoCode": "GA",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "جوا"
+         }
+      ]
    },
    {
       "name": "Gujarat",
       "isoCode": "GJ",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "ولاية غوجارات"
+         }
+      ]
    },
    {
       "name": "Himachal Pradesh",
       "isoCode": "HP",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "هيماشال براديش"
+         }
+      ]
    },
    {
       "name": "Haryana",
       "isoCode": "HR",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "هاريانا"
+         }
+      ]
    },
    {
       "name": "Jharkhand",
       "isoCode": "JH",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "جهارخاند"
+         }
+      ]
    },
    {
       "name": "Jammu and Kashmir",
       "isoCode": "JK",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "جامو وكشمير"
+         }
+      ]
    },
    {
       "name": "Karnataka",
       "isoCode": "KA",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "كارناتاكا"
+         }
+      ]
    },
    {
       "name": "Kerala",
       "isoCode": "KL",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "ولاية كيرالا"
+         }
+      ]
    },
    {
       "name": "Ladakh",
       "isoCode": "LA",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "لاداخ"
+         }
+      ]
    },
    {
       "name": "Lakshadweep",
       "isoCode": "LD",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "لاكشادويب"
+         }
+      ]
    },
    {
       "name": "Maharashtra",
       "isoCode": "MH",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "ماهاراشترا"
+         }
+      ]
    },
    {
       "name": "Meghalaya",
       "isoCode": "ML",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "ميغالايا"
+         }
+      ]
    },
    {
       "name": "Manipur",
       "isoCode": "MN",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "مانيبور"
+         }
+      ]
    },
    {
       "name": "Madhya Pradesh",
       "isoCode": "MP",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "ماديا براديش"
+         }
+      ]
    },
    {
       "name": "Mizoram",
       "isoCode": "MZ",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "ميزورام"
+         }
+      ]
    },
    {
       "name": "Nagaland",
       "isoCode": "NL",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "ناجالاند"
+         }
+      ]
    },
    {
       "name": "Odisha",
       "isoCode": "OR",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "أوديشا"
+         }
+      ]
    },
    {
       "name": "Punjab",
       "isoCode": "PB",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "البنجاب"
+         }
+      ]
    },
    {
       "name": "Puducherry",
       "isoCode": "PY",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "بودوتشيري"
+         }
+      ]
    },
    {
       "name": "Rajasthan",
       "isoCode": "RJ",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "راجستان"
+         }
+      ]
    },
    {
       "name": "Sikkim",
       "isoCode": "SK",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "سيكيم"
+         }
+      ]
    },
    {
       "name": "Telangana",
       "isoCode": "TG",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "تيلانجانا"
+         }
+      ]
    },
    {
       "name": "Tamil Nadu",
       "isoCode": "TN",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "تاميل نادو"
+         }
+      ]
    },
    {
       "name": "Tripura",
       "isoCode": "TR",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "تريبورا"
+         }
+      ]
    },
    {
       "name": "Uttar Pradesh",
       "isoCode": "UP",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "ولاية اوتار براديش"
+         }
+      ]
    },
    {
       "name": "Uttarakhand",
       "isoCode": "UT",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "أوتارانتشال"
+         }
+      ]
    },
    {
       "name": "West Bengal",
       "isoCode": "WB",
-      "countryCode": "IN"
+      "countryCode": "IN",
+      "locales": [
+         {
+            "AR": "ولاية البنغال الغربية"
+         }
+      ]
    }
 ]

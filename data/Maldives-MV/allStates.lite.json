@@ -2,131 +2,261 @@
    {
       "name": "Alif Dhaal Atoll",
       "isoCode": "00",
-      "countryCode": "MV"
+      "countryCode": "MV",
+      "locales": [
+         {
+            "AR": "أليف دال أتول"
+         }
+      ]
    },
    {
       "name": "Addu Atoll",
       "isoCode": "01",
-      "countryCode": "MV"
+      "countryCode": "MV",
+      "locales": [
+         {
+            "AR": "أدو أتول"
+         }
+      ]
    },
    {
       "name": "Alif Alif Atoll",
       "isoCode": "02",
-      "countryCode": "MV"
+      "countryCode": "MV",
+      "locales": [
+         {
+            "AR": "أليف أليف أتول"
+         }
+      ]
    },
    {
       "name": "Lhaviyani Atoll",
       "isoCode": "03",
-      "countryCode": "MV"
+      "countryCode": "MV",
+      "locales": [
+         {
+            "AR": "لافياني أتول"
+         }
+      ]
    },
    {
       "name": "Vaavu Atoll",
       "isoCode": "04",
-      "countryCode": "MV"
+      "countryCode": "MV",
+      "locales": [
+         {
+            "AR": "فافو أتول"
+         }
+      ]
    },
    {
       "name": "Laamu Atoll",
       "isoCode": "05",
-      "countryCode": "MV"
+      "countryCode": "MV",
+      "locales": [
+         {
+            "AR": "لامو أتول"
+         }
+      ]
    },
    {
       "name": "Haa Alif Atoll",
       "isoCode": "07",
-      "countryCode": "MV"
+      "countryCode": "MV",
+      "locales": [
+         {
+            "AR": "ها أليف أتول"
+         }
+      ]
    },
    {
       "name": "Thaa Atoll",
       "isoCode": "08",
-      "countryCode": "MV"
+      "countryCode": "MV",
+      "locales": [
+         {
+            "AR": "ثا أتول"
+         }
+      ]
    },
    {
       "name": "Meemu Atoll",
       "isoCode": "12",
-      "countryCode": "MV"
+      "countryCode": "MV",
+      "locales": [
+         {
+            "AR": "ميمو أتول"
+         }
+      ]
    },
    {
       "name": "Raa Atoll",
       "isoCode": "13",
-      "countryCode": "MV"
+      "countryCode": "MV",
+      "locales": [
+         {
+            "AR": "را أتول"
+         }
+      ]
    },
    {
       "name": "Faafu Atoll",
       "isoCode": "14",
-      "countryCode": "MV"
+      "countryCode": "MV",
+      "locales": [
+         {
+            "AR": "فافو أتول"
+         }
+      ]
    },
    {
       "name": "Dhaalu Atoll",
       "isoCode": "17",
-      "countryCode": "MV"
+      "countryCode": "MV",
+      "locales": [
+         {
+            "AR": "دالو أتول"
+         }
+      ]
    },
    {
       "name": "Haa Dhaalu Atoll",
       "isoCode": "23",
-      "countryCode": "MV"
+      "countryCode": "MV",
+      "locales": [
+         {
+            "AR": "ها دالو أتول"
+         }
+      ]
    },
    {
       "name": "Shaviyani Atoll",
       "isoCode": "24",
-      "countryCode": "MV"
+      "countryCode": "MV",
+      "locales": [
+         {
+            "AR": "شافياني أتول"
+         }
+      ]
    },
    {
       "name": "Noonu Atoll",
       "isoCode": "25",
-      "countryCode": "MV"
+      "countryCode": "MV",
+      "locales": [
+         {
+            "AR": "نونو أتول"
+         }
+      ]
    },
    {
       "name": "Kaafu Atoll",
       "isoCode": "26",
-      "countryCode": "MV"
+      "countryCode": "MV",
+      "locales": [
+         {
+            "AR": "كافو أتول"
+         }
+      ]
    },
    {
       "name": "Gaafu Alif Atoll",
       "isoCode": "27",
-      "countryCode": "MV"
+      "countryCode": "MV",
+      "locales": [
+         {
+            "AR": "غافو أليف أتول"
+         }
+      ]
    },
    {
       "name": "Gaafu Dhaalu Atoll",
       "isoCode": "28",
-      "countryCode": "MV"
+      "countryCode": "MV",
+      "locales": [
+         {
+            "AR": "غافو دالو أتول"
+         }
+      ]
    },
    {
       "name": "Gnaviyani Atoll",
       "isoCode": "29",
-      "countryCode": "MV"
+      "countryCode": "MV",
+      "locales": [
+         {
+            "AR": "جنافياني أتول"
+         }
+      ]
    },
    {
       "name": "Central Province",
       "isoCode": "CE",
-      "countryCode": "MV"
+      "countryCode": "MV",
+      "locales": [
+         {
+            "AR": "المحافظة الوسطى"
+         }
+      ]
    },
    {
       "name": "Malé",
       "isoCode": "MLE",
-      "countryCode": "MV"
+      "countryCode": "MV",
+      "locales": [
+         {
+            "AR": "ذكر"
+         }
+      ]
    },
    {
       "name": "North Central Province",
       "isoCode": "NC",
-      "countryCode": "MV"
+      "countryCode": "MV",
+      "locales": [
+         {
+            "AR": "المحافظة الشمالية الوسطى"
+         }
+      ]
    },
    {
       "name": "North Province",
       "isoCode": "NO",
-      "countryCode": "MV"
+      "countryCode": "MV",
+      "locales": [
+         {
+            "AR": "محافظة الشمال"
+         }
+      ]
    },
    {
       "name": "South Central Province",
       "isoCode": "SC",
-      "countryCode": "MV"
+      "countryCode": "MV",
+      "locales": [
+         {
+            "AR": "المحافظة الجنوبية الوسطى"
+         }
+      ]
    },
    {
       "name": "South Province",
       "isoCode": "SU",
-      "countryCode": "MV"
+      "countryCode": "MV",
+      "locales": [
+         {
+            "AR": "المحافظة الجنوبية"
+         }
+      ]
    },
    {
       "name": "Upper South Province",
       "isoCode": "US",
-      "countryCode": "MV"
+      "countryCode": "MV",
+      "locales": [
+         {
+            "AR": "مقاطعة الجنوب العليا"
+         }
+      ]
    }
 ]

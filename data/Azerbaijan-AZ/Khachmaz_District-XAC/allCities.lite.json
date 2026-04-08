@@ -2,11 +2,21 @@
    {
       "name": "Xaçmaz",
       "countryCode": "AZ",
-      "stateCode": "XAC"
+      "stateCode": "XAC",
+      "locales": [
+         {
+            "AR": "خاشماز"
+         }
+      ]
    },
    {
       "name": "Xudat",
       "countryCode": "AZ",
-      "stateCode": "XAC"
+      "stateCode": "XAC",
+      "locales": [
+         {
+            "AR": "زودات"
+         }
+      ]
    }
 ]

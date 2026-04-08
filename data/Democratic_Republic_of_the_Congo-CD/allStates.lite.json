@@ -2,131 +2,261 @@
    {
       "name": "Kongo Central",
       "isoCode": "BC",
-      "countryCode": "CD"
+      "countryCode": "CD",
+      "locales": [
+         {
+            "AR": "الكونغو الوسطى"
+         }
+      ]
    },
    {
       "name": "Bas-Uélé",
       "isoCode": "BU",
-      "countryCode": "CD"
+      "countryCode": "CD",
+      "locales": [
+         {
+            "AR": "باس أويلي"
+         }
+      ]
    },
    {
       "name": "Équateur",
       "isoCode": "EQ",
-      "countryCode": "CD"
+      "countryCode": "CD",
+      "locales": [
+         {
+            "AR": "خط الاستواء"
+         }
+      ]
    },
    {
       "name": "Haut-Katanga",
       "isoCode": "HK",
-      "countryCode": "CD"
+      "countryCode": "CD",
+      "locales": [
+         {
+            "AR": "أوت كاتانغا"
+         }
+      ]
    },
    {
       "name": "Haut-Lomami",
       "isoCode": "HL",
-      "countryCode": "CD"
+      "countryCode": "CD",
+      "locales": [
+         {
+            "AR": "أوت لومامي"
+         }
+      ]
    },
    {
       "name": "Haut-Uélé",
       "isoCode": "HU",
-      "countryCode": "CD"
+      "countryCode": "CD",
+      "locales": [
+         {
+            "AR": "هوت أويلي"
+         }
+      ]
    },
    {
       "name": "Ituri",
       "isoCode": "IT",
-      "countryCode": "CD"
+      "countryCode": "CD",
+      "locales": [
+         {
+            "AR": "إيتوري"
+         }
+      ]
    },
    {
       "name": "Kasaï Central",
       "isoCode": "KC",
-      "countryCode": "CD"
+      "countryCode": "CD",
+      "locales": [
+         {
+            "AR": "كاساي سنترال"
+         }
+      ]
    },
    {
       "name": "Kasaï Oriental",
       "isoCode": "KE",
-      "countryCode": "CD"
+      "countryCode": "CD",
+      "locales": [
+         {
+            "AR": "كاساي الشرقية"
+         }
+      ]
    },
    {
       "name": "Kwango",
       "isoCode": "KG",
-      "countryCode": "CD"
+      "countryCode": "CD",
+      "locales": [
+         {
+            "AR": "كوانجو"
+         }
+      ]
    },
    {
       "name": "Kwilu",
       "isoCode": "KL",
-      "countryCode": "CD"
+      "countryCode": "CD",
+      "locales": [
+         {
+            "AR": "كويلو"
+         }
+      ]
    },
    {
       "name": "Kinshasa",
       "isoCode": "KN",
-      "countryCode": "CD"
+      "countryCode": "CD",
+      "locales": [
+         {
+            "AR": "كينشاسا"
+         }
+      ]
    },
    {
       "name": "Kasaï",
       "isoCode": "KS",
-      "countryCode": "CD"
+      "countryCode": "CD",
+      "locales": [
+         {
+            "AR": "كاساي"
+         }
+      ]
    },
    {
       "name": "Lomami",
       "isoCode": "LO",
-      "countryCode": "CD"
+      "countryCode": "CD",
+      "locales": [
+         {
+            "AR": "لومامي"
+         }
+      ]
    },
    {
       "name": "Lualaba",
       "isoCode": "LU",
-      "countryCode": "CD"
+      "countryCode": "CD",
+      "locales": [
+         {
+            "AR": "لوالابا"
+         }
+      ]
    },
    {
       "name": "Maniema",
       "isoCode": "MA",
-      "countryCode": "CD"
+      "countryCode": "CD",
+      "locales": [
+         {
+            "AR": "مانيما"
+         }
+      ]
    },
    {
       "name": "Mai-Ndombe",
       "isoCode": "MN",
-      "countryCode": "CD"
+      "countryCode": "CD",
+      "locales": [
+         {
+            "AR": "ماي ندومبي"
+         }
+      ]
    },
    {
       "name": "Mongala",
       "isoCode": "MO",
-      "countryCode": "CD"
+      "countryCode": "CD",
+      "locales": [
+         {
+            "AR": "منغالا"
+         }
+      ]
    },
    {
       "name": "Nord-Kivu",
       "isoCode": "NK",
-      "countryCode": "CD"
+      "countryCode": "CD",
+      "locales": [
+         {
+            "AR": "كيفو الشمالية"
+         }
+      ]
    },
    {
       "name": "Nord-Ubangi",
       "isoCode": "NU",
-      "countryCode": "CD"
+      "countryCode": "CD",
+      "locales": [
+         {
+            "AR": "نورد أوبانجي"
+         }
+      ]
    },
    {
       "name": "Sankuru",
       "isoCode": "SA",
-      "countryCode": "CD"
+      "countryCode": "CD",
+      "locales": [
+         {
+            "AR": "سانكورو"
+         }
+      ]
    },
    {
       "name": "Sud-Kivu",
       "isoCode": "SK",
-      "countryCode": "CD"
+      "countryCode": "CD",
+      "locales": [
+         {
+            "AR": "كيفو الجنوبية"
+         }
+      ]
    },
    {
       "name": "Sud-Ubangi",
       "isoCode": "SU",
-      "countryCode": "CD"
+      "countryCode": "CD",
+      "locales": [
+         {
+            "AR": "سود أوبانجي"
+         }
+      ]
    },
    {
       "name": "Tanganyika",
       "isoCode": "TA",
-      "countryCode": "CD"
+      "countryCode": "CD",
+      "locales": [
+         {
+            "AR": "تنجانيقا"
+         }
+      ]
    },
    {
       "name": "Tshopo",
       "isoCode": "TO",
-      "countryCode": "CD"
+      "countryCode": "CD",
+      "locales": [
+         {
+            "AR": "تشوبو"
+         }
+      ]
    },
    {
       "name": "Tshuapa",
       "isoCode": "TU",
-      "countryCode": "CD"
+      "countryCode": "CD",
+      "locales": [
+         {
+            "AR": "تشوابا"
+         }
+      ]
    }
 ]

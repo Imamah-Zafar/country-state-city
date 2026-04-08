@@ -2,36 +2,71 @@
    {
       "name": "Esmeraldas",
       "countryCode": "EC",
-      "stateCode": "E"
+      "stateCode": "E",
+      "locales": [
+         {
+            "AR": "إزميرالداس"
+         }
+      ]
    },
    {
       "name": "Muisne",
       "countryCode": "EC",
-      "stateCode": "E"
+      "stateCode": "E",
+      "locales": [
+         {
+            "AR": "مويسن"
+         }
+      ]
    },
    {
       "name": "Pampanal de Bolívar",
       "countryCode": "EC",
-      "stateCode": "E"
+      "stateCode": "E",
+      "locales": [
+         {
+            "AR": "بامبانيل دي بوليفار"
+         }
+      ]
    },
    {
       "name": "Rio Verde",
       "countryCode": "EC",
-      "stateCode": "E"
+      "stateCode": "E",
+      "locales": [
+         {
+            "AR": "ريو فيردي"
+         }
+      ]
    },
    {
       "name": "Rosa Zarate",
       "countryCode": "EC",
-      "stateCode": "E"
+      "stateCode": "E",
+      "locales": [
+         {
+            "AR": "روزا زاراتي"
+         }
+      ]
    },
    {
       "name": "San Lorenzo de Esmeraldas",
       "countryCode": "EC",
-      "stateCode": "E"
+      "stateCode": "E",
+      "locales": [
+         {
+            "AR": "سان لورينزو دي إزميرالداس"
+         }
+      ]
    },
    {
       "name": "Valdez",
       "countryCode": "EC",
-      "stateCode": "E"
+      "stateCode": "E",
+      "locales": [
+         {
+            "AR": "فالديز"
+         }
+      ]
    }
 ]

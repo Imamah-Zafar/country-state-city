@@ -2,6 +2,11 @@
    {
       "name": "Mohale’s Hoek",
       "countryCode": "LS",
-      "stateCode": "F"
+      "stateCode": "F",
+      "locales": [
+         {
+            "AR": "موهالي هوك"
+         }
+      ]
    }
 ]

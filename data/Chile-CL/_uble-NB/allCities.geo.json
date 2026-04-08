@@ -4,146 +4,251 @@
       "countryCode": "CL",
       "stateCode": "NB",
       "latitude": "-36.74232000",
-      "longitude": "-72.29854000"
+      "longitude": "-72.29854000",
+      "locales": [
+         {
+            "AR": "بولنيس"
+         }
+      ]
    },
    {
       "name": "Chillán",
       "countryCode": "CL",
       "stateCode": "NB",
       "latitude": "-36.60664000",
-      "longitude": "-72.10344000"
+      "longitude": "-72.10344000",
+      "locales": [
+         {
+            "AR": "شيلان"
+         }
+      ]
    },
    {
       "name": "Chillán Viejo",
       "countryCode": "CL",
       "stateCode": "NB",
       "latitude": "-36.62290000",
-      "longitude": "-72.13170000"
+      "longitude": "-72.13170000",
+      "locales": [
+         {
+            "AR": "شيلان فيجو"
+         }
+      ]
    },
    {
       "name": "Cobquecura",
       "countryCode": "CL",
       "stateCode": "NB",
       "latitude": "-36.13333333",
-      "longitude": "-72.78333333"
+      "longitude": "-72.78333333",
+      "locales": [
+         {
+            "AR": "كوكيكيورا"
+         }
+      ]
    },
    {
       "name": "Coelemu",
       "countryCode": "CL",
       "stateCode": "NB",
       "latitude": "-36.48333333",
-      "longitude": "-72.70000000"
+      "longitude": "-72.70000000",
+      "locales": [
+         {
+            "AR": "كويليمو"
+         }
+      ]
    },
    {
       "name": "Coihueco",
       "countryCode": "CL",
       "stateCode": "NB",
       "latitude": "-36.62785000",
-      "longitude": "-71.83068000"
+      "longitude": "-71.83068000",
+      "locales": [
+         {
+            "AR": "كويهويكو"
+         }
+      ]
    },
    {
       "name": "El Carmen",
       "countryCode": "CL",
       "stateCode": "NB",
       "latitude": "-36.90000000",
-      "longitude": "-72.03333333"
+      "longitude": "-72.03333333",
+      "locales": [
+         {
+            "AR": "الكارمن"
+         }
+      ]
    },
    {
       "name": "Ninhue",
       "countryCode": "CL",
       "stateCode": "NB",
       "latitude": "-36.40000000",
-      "longitude": "-72.40000000"
+      "longitude": "-72.40000000",
+      "locales": [
+         {
+            "AR": "نينهو"
+         }
+      ]
    },
    {
       "name": "Pemuco",
       "countryCode": "CL",
       "stateCode": "NB",
       "latitude": "-36.96666667",
-      "longitude": "-72.10000000"
+      "longitude": "-72.10000000",
+      "locales": [
+         {
+            "AR": "بيموكو"
+         }
+      ]
    },
    {
       "name": "Pinto",
       "countryCode": "CL",
       "stateCode": "NB",
       "latitude": "-36.70000000",
-      "longitude": "-71.90000000"
+      "longitude": "-71.90000000",
+      "locales": [
+         {
+            "AR": "بينتو"
+         }
+      ]
    },
    {
       "name": "Portezuelo",
       "countryCode": "CL",
       "stateCode": "NB",
       "latitude": "-36.53333333",
-      "longitude": "-72.43333333"
+      "longitude": "-72.43333333",
+      "locales": [
+         {
+            "AR": "بورتيزويلو"
+         }
+      ]
    },
    {
       "name": "Quillón",
       "countryCode": "CL",
       "stateCode": "NB",
       "latitude": "-36.73333333",
-      "longitude": "-72.46666667"
+      "longitude": "-72.46666667",
+      "locales": [
+         {
+            "AR": "كويلون"
+         }
+      ]
    },
    {
       "name": "Quirihue",
       "countryCode": "CL",
       "stateCode": "NB",
       "latitude": "-36.27998000",
-      "longitude": "-72.54118000"
+      "longitude": "-72.54118000",
+      "locales": [
+         {
+            "AR": "كيريهيو"
+         }
+      ]
    },
    {
       "name": "Ránquil",
       "countryCode": "CL",
       "stateCode": "NB",
       "latitude": "-36.65000000",
-      "longitude": "-72.55000000"
+      "longitude": "-72.55000000",
+      "locales": [
+         {
+            "AR": "رانكويل"
+         }
+      ]
    },
    {
       "name": "San Carlos",
       "countryCode": "CL",
       "stateCode": "NB",
       "latitude": "-36.42477000",
-      "longitude": "-71.95800000"
+      "longitude": "-71.95800000",
+      "locales": [
+         {
+            "AR": "سان كارلوس"
+         }
+      ]
    },
    {
       "name": "San Fabián",
       "countryCode": "CL",
       "stateCode": "NB",
       "latitude": "-36.55000000",
-      "longitude": "-71.55000000"
+      "longitude": "-71.55000000",
+      "locales": [
+         {
+            "AR": "سان فابيان"
+         }
+      ]
    },
    {
       "name": "San Ignacio",
       "countryCode": "CL",
       "stateCode": "NB",
       "latitude": "-36.79999910",
-      "longitude": "-72.04207620"
+      "longitude": "-72.04207620",
+      "locales": [
+         {
+            "AR": "سان إجناسيو"
+         }
+      ]
    },
    {
       "name": "San Nicolás",
       "countryCode": "CL",
       "stateCode": "NB",
       "latitude": "-36.50000000",
-      "longitude": "-72.21666667"
+      "longitude": "-72.21666667",
+      "locales": [
+         {
+            "AR": "سان نيكولاس"
+         }
+      ]
    },
    {
       "name": "Treguaco",
       "countryCode": "CL",
       "stateCode": "NB",
       "latitude": "-36.43333333",
-      "longitude": "-72.66666667"
+      "longitude": "-72.66666667",
+      "locales": [
+         {
+            "AR": "تريجواكو"
+         }
+      ]
    },
    {
       "name": "Yungay",
       "countryCode": "CL",
       "stateCode": "NB",
       "latitude": "-37.11666667",
-      "longitude": "-72.01666667"
+      "longitude": "-72.01666667",
+      "locales": [
+         {
+            "AR": "يونغاي"
+         }
+      ]
    },
    {
       "name": "Ñiquén",
       "countryCode": "CL",
       "stateCode": "NB",
       "latitude": "-36.30000000",
-      "longitude": "-71.90000000"
+      "longitude": "-71.90000000",
+      "locales": [
+         {
+            "AR": "نييكوين"
+         }
+      ]
    }
 ]

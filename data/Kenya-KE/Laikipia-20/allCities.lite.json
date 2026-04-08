@@ -2,16 +2,31 @@
    {
       "name": "Nanyuki",
       "countryCode": "KE",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "نانيوكي"
+         }
+      ]
    },
    {
       "name": "Nyahururu",
       "countryCode": "KE",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "نياهورورو"
+         }
+      ]
    },
    {
       "name": "Rumuruti",
       "countryCode": "KE",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "روموروتي"
+         }
+      ]
    }
 ]

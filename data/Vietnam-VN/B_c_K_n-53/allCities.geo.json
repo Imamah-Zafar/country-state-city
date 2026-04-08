@@ -4,48 +4,83 @@
       "countryCode": "VN",
       "stateCode": "53",
       "latitude": "22.14701000",
-      "longitude": "105.83481000"
+      "longitude": "105.83481000",
+      "locales": [
+         {
+            "AR": "باك كان"
+         }
+      ]
    },
    {
       "name": "Huyện Ba Bể",
       "countryCode": "VN",
       "stateCode": "53",
       "latitude": "22.41667000",
-      "longitude": "105.75000000"
+      "longitude": "105.75000000",
+      "locales": [
+         {
+            "AR": "هوين با بو"
+         }
+      ]
    },
    {
       "name": "Huyện Bạch Thông",
       "countryCode": "VN",
       "stateCode": "53",
       "latitude": "22.25758000",
-      "longitude": "105.83295000"
+      "longitude": "105.83295000",
+      "locales": [
+         {
+            "AR": "هوين باش ثونج"
+         }
+      ]
    },
    {
       "name": "Huyện Chợ Đồn",
       "countryCode": "VN",
       "stateCode": "53",
       "latitude": "22.18681000",
-      "longitude": "105.57280000"
+      "longitude": "105.57280000",
+      "locales": [
+         {
+            "AR": "Huyện Chợ Đồn"
+         }
+      ]
    },
    {
       "name": "Huyện Na Rì",
       "countryCode": "VN",
       "stateCode": "53",
       "latitude": "22.17883000",
-      "longitude": "106.11221000"
+      "longitude": "106.11221000",
+      "locales": [
+         {
+            "AR": "هوين نا ري"
+         }
+      ]
    },
    {
       "name": "Huyện Ngân Sơn",
       "countryCode": "VN",
       "stateCode": "53",
       "latitude": "22.42962000",
-      "longitude": "106.01030000"
+      "longitude": "106.01030000",
+      "locales": [
+         {
+            "AR": "هوين نجان سون"
+         }
+      ]
    },
    {
       "name": "Thị Xã Bắc Kạn",
       "countryCode": "VN",
       "stateCode": "53",
       "latitude": "22.14130000",
-      "longitude": "105.83867000"
+      "longitude": "105.83867000",
+      "locales": [
+         {
+            "AR": "Thị Xà Bắc Kạn"
+         }
+      ]
    }
 ]

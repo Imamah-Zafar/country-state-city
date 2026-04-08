@@ -2,11 +2,21 @@
    {
       "name": "Kerema",
       "countryCode": "PG",
-      "stateCode": "GPK"
+      "stateCode": "GPK",
+      "locales": [
+         {
+            "AR": "كيريما"
+         }
+      ]
    },
    {
       "name": "Kikori",
       "countryCode": "PG",
-      "stateCode": "GPK"
+      "stateCode": "GPK",
+      "locales": [
+         {
+            "AR": "كيكوري"
+         }
+      ]
    }
 ]

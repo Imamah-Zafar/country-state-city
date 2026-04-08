@@ -2,6 +2,11 @@
    {
       "name": "Putrajaya",
       "countryCode": "MY",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "بوتراجايا"
+         }
+      ]
    }
 ]

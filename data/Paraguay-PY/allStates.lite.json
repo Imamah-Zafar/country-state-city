@@ -2,86 +2,171 @@
    {
       "name": "Concepción Department",
       "isoCode": "1",
-      "countryCode": "PY"
+      "countryCode": "PY",
+      "locales": [
+         {
+            "AR": "قسم الحمل"
+         }
+      ]
    },
    {
       "name": "Alto Paraná Department",
       "isoCode": "10",
-      "countryCode": "PY"
+      "countryCode": "PY",
+      "locales": [
+         {
+            "AR": "قسم ألتو بارانا"
+         }
+      ]
    },
    {
       "name": "Central Department",
       "isoCode": "11",
-      "countryCode": "PY"
+      "countryCode": "PY",
+      "locales": [
+         {
+            "AR": "الإدارة المركزية"
+         }
+      ]
    },
    {
       "name": "Ñeembucú Department",
       "isoCode": "12",
-      "countryCode": "PY"
+      "countryCode": "PY",
+      "locales": [
+         {
+            "AR": "قسم نيمبوكو"
+         }
+      ]
    },
    {
       "name": "Amambay Department",
       "isoCode": "13",
-      "countryCode": "PY"
+      "countryCode": "PY",
+      "locales": [
+         {
+            "AR": "قسم امامباي"
+         }
+      ]
    },
    {
       "name": "Canindeyú",
       "isoCode": "14",
-      "countryCode": "PY"
+      "countryCode": "PY",
+      "locales": [
+         {
+            "AR": "كانيندييو"
+         }
+      ]
    },
    {
       "name": "Presidente Hayes Department",
       "isoCode": "15",
-      "countryCode": "PY"
+      "countryCode": "PY",
+      "locales": [
+         {
+            "AR": "قسم الرئيس هايز"
+         }
+      ]
    },
    {
       "name": "Alto Paraguay Department",
       "isoCode": "16",
-      "countryCode": "PY"
+      "countryCode": "PY",
+      "locales": [
+         {
+            "AR": "قسم ألتو باراجواي"
+         }
+      ]
    },
    {
       "name": "Boquerón Department",
       "isoCode": "19",
-      "countryCode": "PY"
+      "countryCode": "PY",
+      "locales": [
+         {
+            "AR": "قسم بوكيرون"
+         }
+      ]
    },
    {
       "name": "San Pedro Department",
       "isoCode": "2",
-      "countryCode": "PY"
+      "countryCode": "PY",
+      "locales": [
+         {
+            "AR": "قسم سان بيدرو"
+         }
+      ]
    },
    {
       "name": "Cordillera Department",
       "isoCode": "3",
-      "countryCode": "PY"
+      "countryCode": "PY",
+      "locales": [
+         {
+            "AR": "قسم كورديليرا"
+         }
+      ]
    },
    {
       "name": "Guairá Department",
       "isoCode": "4",
-      "countryCode": "PY"
+      "countryCode": "PY",
+      "locales": [
+         {
+            "AR": "قسم غويرا"
+         }
+      ]
    },
    {
       "name": "Caaguazú",
       "isoCode": "5",
-      "countryCode": "PY"
+      "countryCode": "PY",
+      "locales": [
+         {
+            "AR": "كاغوازو"
+         }
+      ]
    },
    {
       "name": "Caazapá",
       "isoCode": "6",
-      "countryCode": "PY"
+      "countryCode": "PY",
+      "locales": [
+         {
+            "AR": "كازابا"
+         }
+      ]
    },
    {
       "name": "Itapúa",
       "isoCode": "7",
-      "countryCode": "PY"
+      "countryCode": "PY",
+      "locales": [
+         {
+            "AR": "إيتابوا"
+         }
+      ]
    },
    {
       "name": "Misiones Department",
       "isoCode": "8",
-      "countryCode": "PY"
+      "countryCode": "PY",
+      "locales": [
+         {
+            "AR": "قسم البعثات"
+         }
+      ]
    },
    {
       "name": "Paraguarí Department",
       "isoCode": "9",
-      "countryCode": "PY"
+      "countryCode": "PY",
+      "locales": [
+         {
+            "AR": "قسم باراغواري"
+         }
+      ]
    }
 ]

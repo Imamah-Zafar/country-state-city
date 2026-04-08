@@ -2,56 +2,111 @@
    {
       "name": "Christ Church",
       "isoCode": "01",
-      "countryCode": "BB"
+      "countryCode": "BB",
+      "locales": [
+         {
+            "AR": "كنيسة المسيح"
+         }
+      ]
    },
    {
       "name": "Saint Andrew",
       "isoCode": "02",
-      "countryCode": "BB"
+      "countryCode": "BB",
+      "locales": [
+         {
+            "AR": "القديس أندرو"
+         }
+      ]
    },
    {
       "name": "Saint George",
       "isoCode": "03",
-      "countryCode": "BB"
+      "countryCode": "BB",
+      "locales": [
+         {
+            "AR": "القديس جورج"
+         }
+      ]
    },
    {
       "name": "Saint James",
       "isoCode": "04",
-      "countryCode": "BB"
+      "countryCode": "BB",
+      "locales": [
+         {
+            "AR": "سانت جيمس"
+         }
+      ]
    },
    {
       "name": "Saint John",
       "isoCode": "05",
-      "countryCode": "BB"
+      "countryCode": "BB",
+      "locales": [
+         {
+            "AR": "القديس يوحنا"
+         }
+      ]
    },
    {
       "name": "Saint Joseph",
       "isoCode": "06",
-      "countryCode": "BB"
+      "countryCode": "BB",
+      "locales": [
+         {
+            "AR": "القديس يوسف"
+         }
+      ]
    },
    {
       "name": "Saint Lucy",
       "isoCode": "07",
-      "countryCode": "BB"
+      "countryCode": "BB",
+      "locales": [
+         {
+            "AR": "سانت لوسي"
+         }
+      ]
    },
    {
       "name": "Saint Michael",
       "isoCode": "08",
-      "countryCode": "BB"
+      "countryCode": "BB",
+      "locales": [
+         {
+            "AR": "القديس ميخائيل"
+         }
+      ]
    },
    {
       "name": "Saint Peter",
       "isoCode": "09",
-      "countryCode": "BB"
+      "countryCode": "BB",
+      "locales": [
+         {
+            "AR": "القديس بطرس"
+         }
+      ]
    },
    {
       "name": "Saint Philip",
       "isoCode": "10",
-      "countryCode": "BB"
+      "countryCode": "BB",
+      "locales": [
+         {
+            "AR": "القديس فيليب"
+         }
+      ]
    },
    {
       "name": "Saint Thomas",
       "isoCode": "11",
-      "countryCode": "BB"
+      "countryCode": "BB",
+      "locales": [
+         {
+            "AR": "سانت توماس"
+         }
+      ]
    }
 ]

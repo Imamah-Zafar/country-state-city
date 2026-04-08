@@ -2,11 +2,21 @@
    {
       "name": "Briceni",
       "countryCode": "MD",
-      "stateCode": "DO"
+      "stateCode": "DO",
+      "locales": [
+         {
+            "AR": "بريسيني"
+         }
+      ]
    },
    {
       "name": "Donduşeni",
       "countryCode": "MD",
-      "stateCode": "DO"
+      "stateCode": "DO",
+      "locales": [
+         {
+            "AR": "دوندوسيني"
+         }
+      ]
    }
 ]

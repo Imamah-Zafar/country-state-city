@@ -2,26 +2,51 @@
    {
       "name": "Kawambwa",
       "countryCode": "ZM",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "كاوامبوا"
+         }
+      ]
    },
    {
       "name": "Mansa",
       "countryCode": "ZM",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "مانسا"
+         }
+      ]
    },
    {
       "name": "Mwense",
       "countryCode": "ZM",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "موينسي"
+         }
+      ]
    },
    {
       "name": "Nchelenge",
       "countryCode": "ZM",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "نشيلينج"
+         }
+      ]
    },
    {
       "name": "Samfya",
       "countryCode": "ZM",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "سامفيا"
+         }
+      ]
    }
 ]

@@ -2,171 +2,341 @@
    {
       "name": "Aceh",
       "isoCode": "AC",
-      "countryCode": "ID"
+      "countryCode": "ID",
+      "locales": [
+         {
+            "AR": "آتشيه"
+         }
+      ]
    },
    {
       "name": "Bali",
       "isoCode": "BA",
-      "countryCode": "ID"
+      "countryCode": "ID",
+      "locales": [
+         {
+            "AR": "بالي"
+         }
+      ]
    },
    {
       "name": "Kepulauan Bangka Belitung",
       "isoCode": "BB",
-      "countryCode": "ID"
+      "countryCode": "ID",
+      "locales": [
+         {
+            "AR": "كيبولوان بانجكا بيليتونج"
+         }
+      ]
    },
    {
       "name": "Bengkulu",
       "isoCode": "BE",
-      "countryCode": "ID"
+      "countryCode": "ID",
+      "locales": [
+         {
+            "AR": "بنجكولو"
+         }
+      ]
    },
    {
       "name": "Banten",
       "isoCode": "BT",
-      "countryCode": "ID"
+      "countryCode": "ID",
+      "locales": [
+         {
+            "AR": "بانتن"
+         }
+      ]
    },
    {
       "name": "Gorontalo",
       "isoCode": "GO",
-      "countryCode": "ID"
+      "countryCode": "ID",
+      "locales": [
+         {
+            "AR": "جورونتالو"
+         }
+      ]
    },
    {
       "name": "Jambi",
       "isoCode": "JA",
-      "countryCode": "ID"
+      "countryCode": "ID",
+      "locales": [
+         {
+            "AR": "جامبي"
+         }
+      ]
    },
    {
       "name": "Jawa Barat",
       "isoCode": "JB",
-      "countryCode": "ID"
+      "countryCode": "ID",
+      "locales": [
+         {
+            "AR": "جاوا بارات"
+         }
+      ]
    },
    {
       "name": "Jawa Timur",
       "isoCode": "JI",
-      "countryCode": "ID"
+      "countryCode": "ID",
+      "locales": [
+         {
+            "AR": "جاوا تيمور"
+         }
+      ]
    },
    {
       "name": "DKI Jakarta",
       "isoCode": "JK",
-      "countryCode": "ID"
+      "countryCode": "ID",
+      "locales": [
+         {
+            "AR": "دكي جاكرتا"
+         }
+      ]
    },
    {
       "name": "Jawa Tengah",
       "isoCode": "JT",
-      "countryCode": "ID"
+      "countryCode": "ID",
+      "locales": [
+         {
+            "AR": "جاوا تنجاه"
+         }
+      ]
    },
    {
       "name": "Kalimantan Barat",
       "isoCode": "KA",
-      "countryCode": "ID"
+      "countryCode": "ID",
+      "locales": [
+         {
+            "AR": "كاليمانتان بارات"
+         }
+      ]
    },
    {
       "name": "Kalimantan Timur",
       "isoCode": "KI",
-      "countryCode": "ID"
+      "countryCode": "ID",
+      "locales": [
+         {
+            "AR": "كاليمانتان تيمور"
+         }
+      ]
    },
    {
       "name": "Kepulauan Riau",
       "isoCode": "KR",
-      "countryCode": "ID"
+      "countryCode": "ID",
+      "locales": [
+         {
+            "AR": "كيبولوان رياو"
+         }
+      ]
    },
    {
       "name": "Kalimantan Selatan",
       "isoCode": "KS",
-      "countryCode": "ID"
+      "countryCode": "ID",
+      "locales": [
+         {
+            "AR": "كاليمانتان سيلاتان"
+         }
+      ]
    },
    {
       "name": "Kalimantan Tengah",
       "isoCode": "KT",
-      "countryCode": "ID"
+      "countryCode": "ID",
+      "locales": [
+         {
+            "AR": "كاليمانتان تينجاه"
+         }
+      ]
    },
    {
       "name": "Kalimantan Utara",
       "isoCode": "KU",
-      "countryCode": "ID"
+      "countryCode": "ID",
+      "locales": [
+         {
+            "AR": "كاليمانتان أوتارا"
+         }
+      ]
    },
    {
       "name": "Lampung",
       "isoCode": "LA",
-      "countryCode": "ID"
+      "countryCode": "ID",
+      "locales": [
+         {
+            "AR": "لامبونج"
+         }
+      ]
    },
    {
       "name": "Maluku",
       "isoCode": "MA",
-      "countryCode": "ID"
+      "countryCode": "ID",
+      "locales": [
+         {
+            "AR": "مالوكو"
+         }
+      ]
    },
    {
       "name": "Maluku Utara",
       "isoCode": "MU",
-      "countryCode": "ID"
+      "countryCode": "ID",
+      "locales": [
+         {
+            "AR": "مالوكو أوتارا"
+         }
+      ]
    },
    {
       "name": "Nusa Tenggara Barat",
       "isoCode": "NB",
-      "countryCode": "ID"
+      "countryCode": "ID",
+      "locales": [
+         {
+            "AR": "نوسا تينجارا بارات"
+         }
+      ]
    },
    {
       "name": "Nusa Tenggara Timur",
       "isoCode": "NT",
-      "countryCode": "ID"
+      "countryCode": "ID",
+      "locales": [
+         {
+            "AR": "نوسا تينجارا تيمور"
+         }
+      ]
    },
    {
       "name": "Papua",
       "isoCode": "PA",
-      "countryCode": "ID"
+      "countryCode": "ID",
+      "locales": [
+         {
+            "AR": "بابوا"
+         }
+      ]
    },
    {
       "name": "Papua Barat",
       "isoCode": "PB",
-      "countryCode": "ID"
+      "countryCode": "ID",
+      "locales": [
+         {
+            "AR": "بابوا بارات"
+         }
+      ]
    },
    {
       "name": "Riau",
       "isoCode": "RI",
-      "countryCode": "ID"
+      "countryCode": "ID",
+      "locales": [
+         {
+            "AR": "رياو"
+         }
+      ]
    },
    {
       "name": "Sulawesi Utara",
       "isoCode": "SA",
-      "countryCode": "ID"
+      "countryCode": "ID",
+      "locales": [
+         {
+            "AR": "سولاويسي أوتارا"
+         }
+      ]
    },
    {
       "name": "Sumatera Barat",
       "isoCode": "SB",
-      "countryCode": "ID"
+      "countryCode": "ID",
+      "locales": [
+         {
+            "AR": "سومطرة بارات"
+         }
+      ]
    },
    {
       "name": "Sulawesi Tenggara",
       "isoCode": "SG",
-      "countryCode": "ID"
+      "countryCode": "ID",
+      "locales": [
+         {
+            "AR": "سولاويسي تينجارا"
+         }
+      ]
    },
    {
       "name": "Sulawesi Selatan",
       "isoCode": "SN",
-      "countryCode": "ID"
+      "countryCode": "ID",
+      "locales": [
+         {
+            "AR": "سولاويسي سيلاتان"
+         }
+      ]
    },
    {
       "name": "Sulawesi Barat",
       "isoCode": "SR",
-      "countryCode": "ID"
+      "countryCode": "ID",
+      "locales": [
+         {
+            "AR": "سولاويسي بارات"
+         }
+      ]
    },
    {
       "name": "Sumatera Selatan",
       "isoCode": "SS",
-      "countryCode": "ID"
+      "countryCode": "ID",
+      "locales": [
+         {
+            "AR": "سومطرة سيلاتان"
+         }
+      ]
    },
    {
       "name": "Sulawesi Tengah",
       "isoCode": "ST",
-      "countryCode": "ID"
+      "countryCode": "ID",
+      "locales": [
+         {
+            "AR": "سولاويزي تينجاه"
+         }
+      ]
    },
    {
       "name": "Sumatera Utara",
       "isoCode": "SU",
-      "countryCode": "ID"
+      "countryCode": "ID",
+      "locales": [
+         {
+            "AR": "سومطرة أوتارا"
+         }
+      ]
    },
    {
       "name": "DI Yogyakarta",
       "isoCode": "YO",
-      "countryCode": "ID"
+      "countryCode": "ID",
+      "locales": [
+         {
+            "AR": "دي يوجياكارتا"
+         }
+      ]
    }
 ]

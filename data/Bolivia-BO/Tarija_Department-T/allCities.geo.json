@@ -4,76 +4,131 @@
       "countryCode": "BO",
       "stateCode": "T",
       "latitude": "-22.73206000",
-      "longitude": "-64.33724000"
+      "longitude": "-64.33724000",
+      "locales": [
+         {
+            "AR": "بيرميجو"
+         }
+      ]
    },
    {
       "name": "Entre Ríos",
       "countryCode": "BO",
       "stateCode": "T",
       "latitude": "-21.52661000",
-      "longitude": "-64.17299000"
+      "longitude": "-64.17299000",
+      "locales": [
+         {
+            "AR": "انتري ريوس"
+         }
+      ]
    },
    {
       "name": "Provincia Arce",
       "countryCode": "BO",
       "stateCode": "T",
       "latitude": "-22.16667000",
-      "longitude": "-64.33333000"
+      "longitude": "-64.33333000",
+      "locales": [
+         {
+            "AR": "مقاطعة آرسي"
+         }
+      ]
    },
    {
       "name": "Provincia Avilez",
       "countryCode": "BO",
       "stateCode": "T",
       "latitude": "-21.66667000",
-      "longitude": "-65.00000000"
+      "longitude": "-65.00000000",
+      "locales": [
+         {
+            "AR": "مقاطعة أفيليز"
+         }
+      ]
    },
    {
       "name": "Provincia Cercado",
       "countryCode": "BO",
       "stateCode": "T",
       "latitude": "-21.58333000",
-      "longitude": "-64.58333000"
+      "longitude": "-64.58333000",
+      "locales": [
+         {
+            "AR": "مقاطعة سيركادو"
+         }
+      ]
    },
    {
       "name": "Provincia Gran Chaco",
       "countryCode": "BO",
       "stateCode": "T",
       "latitude": "-21.66667000",
-      "longitude": "-63.00000000"
+      "longitude": "-63.00000000",
+      "locales": [
+         {
+            "AR": "مقاطعة جران تشاكو"
+         }
+      ]
    },
    {
       "name": "Provincia Méndez",
       "countryCode": "BO",
       "stateCode": "T",
       "latitude": "-21.16667000",
-      "longitude": "-64.91667000"
+      "longitude": "-64.91667000",
+      "locales": [
+         {
+            "AR": "مقاطعة مينديز"
+         }
+      ]
    },
    {
       "name": "Provincia O’Connor",
       "countryCode": "BO",
       "stateCode": "T",
       "latitude": "-21.58333000",
-      "longitude": "-64.16667000"
+      "longitude": "-64.16667000",
+      "locales": [
+         {
+            "AR": "مقاطعة أوكونور"
+         }
+      ]
    },
    {
       "name": "Tarija",
       "countryCode": "BO",
       "stateCode": "T",
       "latitude": "-21.53549000",
-      "longitude": "-64.72956000"
+      "longitude": "-64.72956000",
+      "locales": [
+         {
+            "AR": "تاريخا"
+         }
+      ]
    },
    {
       "name": "Villamontes",
       "countryCode": "BO",
       "stateCode": "T",
       "latitude": "-21.26235000",
-      "longitude": "-63.46903000"
+      "longitude": "-63.46903000",
+      "locales": [
+         {
+            "AR": "فيلامونتس"
+         }
+      ]
    },
    {
       "name": "Yacuiba",
       "countryCode": "BO",
       "stateCode": "T",
       "latitude": "-22.01643000",
-      "longitude": "-63.67753000"
+      "longitude": "-63.67753000",
+      "locales": [
+         {
+            "AR": "ياكويبا"
+         }
+      ]
    }
 ]

@@ -2,46 +2,91 @@
    {
       "name": "Aksaray",
       "countryCode": "TR",
-      "stateCode": "68"
+      "stateCode": "68",
+      "locales": [
+         {
+            "AR": "أكساراي"
+         }
+      ]
    },
    {
       "name": "Ağaçören",
       "countryCode": "TR",
-      "stateCode": "68"
+      "stateCode": "68",
+      "locales": [
+         {
+            "AR": "أغاكورين"
+         }
+      ]
    },
    {
       "name": "Eskil İlçesi",
       "countryCode": "TR",
-      "stateCode": "68"
+      "stateCode": "68",
+      "locales": [
+         {
+            "AR": "اسكيل إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Gülağaç İlçesi",
       "countryCode": "TR",
-      "stateCode": "68"
+      "stateCode": "68",
+      "locales": [
+         {
+            "AR": "جولاغاتش إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Güzelyurt",
       "countryCode": "TR",
-      "stateCode": "68"
+      "stateCode": "68",
+      "locales": [
+         {
+            "AR": "جوزيليورت"
+         }
+      ]
    },
    {
       "name": "Merkez",
       "countryCode": "TR",
-      "stateCode": "68"
+      "stateCode": "68",
+      "locales": [
+         {
+            "AR": "مركز"
+         }
+      ]
    },
    {
       "name": "Ortaköy",
       "countryCode": "TR",
-      "stateCode": "68"
+      "stateCode": "68",
+      "locales": [
+         {
+            "AR": "أورتاكوي"
+         }
+      ]
    },
    {
       "name": "Sarıyahşi",
       "countryCode": "TR",
-      "stateCode": "68"
+      "stateCode": "68",
+      "locales": [
+         {
+            "AR": "سارياهيشي"
+         }
+      ]
    },
    {
       "name": "Sultanhanı",
       "countryCode": "TR",
-      "stateCode": "68"
+      "stateCode": "68",
+      "locales": [
+         {
+            "AR": "سلطاناني"
+         }
+      ]
    }
 ]

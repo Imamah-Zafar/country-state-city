@@ -2,6 +2,11 @@
    {
       "name": "Scarborough",
       "countryCode": "TT",
-      "stateCode": "ETO"
+      "stateCode": "ETO",
+      "locales": [
+         {
+            "AR": "سكاربورو"
+         }
+      ]
    }
 ]

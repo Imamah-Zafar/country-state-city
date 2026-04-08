@@ -4,167 +4,287 @@
       "countryCode": "BG",
       "stateCode": "15",
       "latitude": "43.64594000",
-      "longitude": "25.12627000"
+      "longitude": "25.12627000",
+      "locales": [
+         {
+            "AR": "بيلين"
+         }
+      ]
    },
    {
       "name": "Cherven Bryag",
       "countryCode": "BG",
       "stateCode": "15",
       "latitude": "43.26667000",
-      "longitude": "24.10000000"
+      "longitude": "24.10000000",
+      "locales": [
+         {
+            "AR": "شيرفين برياج"
+         }
+      ]
    },
    {
       "name": "Dolna Mitropolia",
       "countryCode": "BG",
       "stateCode": "15",
       "latitude": "43.46667000",
-      "longitude": "24.53333000"
+      "longitude": "24.53333000",
+      "locales": [
+         {
+            "AR": "دولنا ميتروبوليا"
+         }
+      ]
    },
    {
       "name": "Dolni Dabnik",
       "countryCode": "BG",
       "stateCode": "15",
       "latitude": "43.40000000",
-      "longitude": "24.43333000"
+      "longitude": "24.43333000",
+      "locales": [
+         {
+            "AR": "دولني دابنيك"
+         }
+      ]
    },
    {
       "name": "Gulyantsi",
       "countryCode": "BG",
       "stateCode": "15",
       "latitude": "43.64109000",
-      "longitude": "24.69368000"
+      "longitude": "24.69368000",
+      "locales": [
+         {
+            "AR": "جوليانتسي"
+         }
+      ]
    },
    {
       "name": "Iskar",
       "countryCode": "BG",
       "stateCode": "15",
       "latitude": "43.45000000",
-      "longitude": "24.26667000"
+      "longitude": "24.26667000",
+      "locales": [
+         {
+            "AR": "عسكر"
+         }
+      ]
    },
    {
       "name": "Knezha",
       "countryCode": "BG",
       "stateCode": "15",
       "latitude": "43.50000000",
-      "longitude": "24.08333000"
+      "longitude": "24.08333000",
+      "locales": [
+         {
+            "AR": "كنيزها"
+         }
+      ]
    },
    {
       "name": "Koynare",
       "countryCode": "BG",
       "stateCode": "15",
       "latitude": "43.35000000",
-      "longitude": "24.13333000"
+      "longitude": "24.13333000",
+      "locales": [
+         {
+            "AR": "كويناري"
+         }
+      ]
    },
    {
       "name": "Levski",
       "countryCode": "BG",
       "stateCode": "15",
       "latitude": "43.36667000",
-      "longitude": "25.13333000"
+      "longitude": "25.13333000",
+      "locales": [
+         {
+            "AR": "ليفسكي"
+         }
+      ]
    },
    {
       "name": "Nikopol",
       "countryCode": "BG",
       "stateCode": "15",
       "latitude": "43.70528000",
-      "longitude": "24.89521000"
+      "longitude": "24.89521000",
+      "locales": [
+         {
+            "AR": "نيكوبول"
+         }
+      ]
    },
    {
       "name": "Obshtina Belene",
       "countryCode": "BG",
       "stateCode": "15",
       "latitude": "43.63333000",
-      "longitude": "25.13333000"
+      "longitude": "25.13333000",
+      "locales": [
+         {
+            "AR": "اوبشتينا بيلين"
+         }
+      ]
    },
    {
       "name": "Obshtina Cherven Bryag",
       "countryCode": "BG",
       "stateCode": "15",
       "latitude": "43.33333000",
-      "longitude": "24.13333000"
+      "longitude": "24.13333000",
+      "locales": [
+         {
+            "AR": "أوبشتينا تشيرفين برياج"
+         }
+      ]
    },
    {
       "name": "Obshtina Dolna Mitropolia",
       "countryCode": "BG",
       "stateCode": "15",
       "latitude": "43.58333000",
-      "longitude": "24.41667000"
+      "longitude": "24.41667000",
+      "locales": [
+         {
+            "AR": "أوبشتينا دولنا ميتروبوليا"
+         }
+      ]
    },
    {
       "name": "Obshtina Dolni Dabnik",
       "countryCode": "BG",
       "stateCode": "15",
       "latitude": "43.36667000",
-      "longitude": "24.41667000"
+      "longitude": "24.41667000",
+      "locales": [
+         {
+            "AR": "أوبشتينا دولني دابنيك"
+         }
+      ]
    },
    {
       "name": "Obshtina Gulyantsi",
       "countryCode": "BG",
       "stateCode": "15",
       "latitude": "43.68333000",
-      "longitude": "24.65000000"
+      "longitude": "24.65000000",
+      "locales": [
+         {
+            "AR": "أوبشتينا جوليانتسي"
+         }
+      ]
    },
    {
       "name": "Obshtina Iskar",
       "countryCode": "BG",
       "stateCode": "15",
       "latitude": "43.50000000",
-      "longitude": "24.28333000"
+      "longitude": "24.28333000",
+      "locales": [
+         {
+            "AR": "أوبشتينا إسكار"
+         }
+      ]
    },
    {
       "name": "Obshtina Knezha",
       "countryCode": "BG",
       "stateCode": "15",
       "latitude": "43.50000000",
-      "longitude": "24.11667000"
+      "longitude": "24.11667000",
+      "locales": [
+         {
+            "AR": "اوبشتينا كنيزها"
+         }
+      ]
    },
    {
       "name": "Obshtina Levski",
       "countryCode": "BG",
       "stateCode": "15",
       "latitude": "43.43333000",
-      "longitude": "25.10000000"
+      "longitude": "25.10000000",
+      "locales": [
+         {
+            "AR": "اوبشتينا ليفسكي"
+         }
+      ]
    },
    {
       "name": "Obshtina Nikopol",
       "countryCode": "BG",
       "stateCode": "15",
       "latitude": "43.60000000",
-      "longitude": "24.93333000"
+      "longitude": "24.93333000",
+      "locales": [
+         {
+            "AR": "أوبشتينا نيكوبول"
+         }
+      ]
    },
    {
       "name": "Obshtina Pleven",
       "countryCode": "BG",
       "stateCode": "15",
       "latitude": "43.40000000",
-      "longitude": "24.70000000"
+      "longitude": "24.70000000",
+      "locales": [
+         {
+            "AR": "أوبشتينا بليفين"
+         }
+      ]
    },
    {
       "name": "Obshtina Pordim",
       "countryCode": "BG",
       "stateCode": "15",
       "latitude": "43.38333000",
-      "longitude": "24.90000000"
+      "longitude": "24.90000000",
+      "locales": [
+         {
+            "AR": "أوبشتينا بورديم"
+         }
+      ]
    },
    {
       "name": "Pleven",
       "countryCode": "BG",
       "stateCode": "15",
       "latitude": "43.41667000",
-      "longitude": "24.61667000"
+      "longitude": "24.61667000",
+      "locales": [
+         {
+            "AR": "بليفن"
+         }
+      ]
    },
    {
       "name": "Pordim",
       "countryCode": "BG",
       "stateCode": "15",
       "latitude": "43.38333000",
-      "longitude": "24.85000000"
+      "longitude": "24.85000000",
+      "locales": [
+         {
+            "AR": "بورديم"
+         }
+      ]
    },
    {
       "name": "Slavyanovo",
       "countryCode": "BG",
       "stateCode": "15",
       "latitude": "43.46667000",
-      "longitude": "24.86667000"
+      "longitude": "24.86667000",
+      "locales": [
+         {
+            "AR": "سلافيانوفو"
+         }
+      ]
    }
 ]

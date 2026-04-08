@@ -4,34 +4,59 @@
       "countryCode": "GH",
       "stateCode": "NP",
       "latitude": "8.46885000",
-      "longitude": "-0.01127000"
+      "longitude": "-0.01127000",
+      "locales": [
+         {
+            "AR": "كبانداي"
+         }
+      ]
    },
    {
       "name": "Salaga",
       "countryCode": "GH",
       "stateCode": "NP",
       "latitude": "8.55083000",
-      "longitude": "-0.51875000"
+      "longitude": "-0.51875000",
+      "locales": [
+         {
+            "AR": "سالاجا"
+         }
+      ]
    },
    {
       "name": "Savelugu",
       "countryCode": "GH",
       "stateCode": "NP",
       "latitude": "9.62441000",
-      "longitude": "-0.82530000"
+      "longitude": "-0.82530000",
+      "locales": [
+         {
+            "AR": "سافيلجو"
+         }
+      ]
    },
    {
       "name": "Tamale",
       "countryCode": "GH",
       "stateCode": "NP",
       "latitude": "9.40079000",
-      "longitude": "-0.83930000"
+      "longitude": "-0.83930000",
+      "locales": [
+         {
+            "AR": "تامالي"
+         }
+      ]
    },
    {
       "name": "Yendi",
       "countryCode": "GH",
       "stateCode": "NP",
       "latitude": "9.44272000",
-      "longitude": "-0.00991000"
+      "longitude": "-0.00991000",
+      "locales": [
+         {
+            "AR": "يندي"
+         }
+      ]
    }
 ]

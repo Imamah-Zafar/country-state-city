@@ -2,11 +2,21 @@
    {
       "name": "Mincivan",
       "countryCode": "AZ",
-      "stateCode": "ZAN"
+      "stateCode": "ZAN",
+      "locales": [
+         {
+            "AR": "مينسيفان"
+         }
+      ]
    },
    {
       "name": "Zangilan",
       "countryCode": "AZ",
-      "stateCode": "ZAN"
+      "stateCode": "ZAN",
+      "locales": [
+         {
+            "AR": "زنجيلان"
+         }
+      ]
    }
 ]

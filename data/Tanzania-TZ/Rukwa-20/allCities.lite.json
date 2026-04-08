@@ -2,36 +2,71 @@
    {
       "name": "Chala",
       "countryCode": "TZ",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "تشالا"
+         }
+      ]
    },
    {
       "name": "Kirando",
       "countryCode": "TZ",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "كيراندو"
+         }
+      ]
    },
    {
       "name": "Laela",
       "countryCode": "TZ",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "ليلى"
+         }
+      ]
    },
    {
       "name": "Matai",
       "countryCode": "TZ",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "ماتاي"
+         }
+      ]
    },
    {
       "name": "Namanyere",
       "countryCode": "TZ",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "نامانيير"
+         }
+      ]
    },
    {
       "name": "Nkove",
       "countryCode": "TZ",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "نكوف"
+         }
+      ]
    },
    {
       "name": "Sumbawanga",
       "countryCode": "TZ",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "سومباوانجا"
+         }
+      ]
    }
 ]

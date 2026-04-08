@@ -2,36 +2,71 @@
    {
       "name": "Bucharest",
       "countryCode": "RO",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "بوخارست"
+         }
+      ]
    },
    {
       "name": "Sector 1",
       "countryCode": "RO",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "القطاع 1"
+         }
+      ]
    },
    {
       "name": "Sector 2",
       "countryCode": "RO",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "القطاع 2"
+         }
+      ]
    },
    {
       "name": "Sector 3",
       "countryCode": "RO",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "القطاع 3"
+         }
+      ]
    },
    {
       "name": "Sector 4",
       "countryCode": "RO",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "القطاع 4"
+         }
+      ]
    },
    {
       "name": "Sector 5",
       "countryCode": "RO",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "القطاع 5"
+         }
+      ]
    },
    {
       "name": "Sector 6",
       "countryCode": "RO",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "القطاع 6"
+         }
+      ]
    }
 ]

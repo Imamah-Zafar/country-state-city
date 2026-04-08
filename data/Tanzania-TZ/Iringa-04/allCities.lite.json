@@ -2,31 +2,61 @@
    {
       "name": "Ilula",
       "countryCode": "TZ",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "إيلولا"
+         }
+      ]
    },
    {
       "name": "Iringa",
       "countryCode": "TZ",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "إيرينجا"
+         }
+      ]
    },
    {
       "name": "Izazi",
       "countryCode": "TZ",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "ايزازي"
+         }
+      ]
    },
    {
       "name": "Mafinga",
       "countryCode": "TZ",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "مافينجا"
+         }
+      ]
    },
    {
       "name": "Makungu",
       "countryCode": "TZ",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "ماكونجو"
+         }
+      ]
    },
    {
       "name": "Malangali",
       "countryCode": "TZ",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "مالانجالي"
+         }
+      ]
    }
 ]

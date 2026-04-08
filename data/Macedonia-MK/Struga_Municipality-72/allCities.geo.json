@@ -4,55 +4,95 @@
       "countryCode": "MK",
       "stateCode": "72",
       "latitude": "41.25728000",
-      "longitude": "20.72180000"
+      "longitude": "20.72180000",
+      "locales": [
+         {
+            "AR": "ديلوجوجدا"
+         }
+      ]
    },
    {
       "name": "Labunista",
       "countryCode": "MK",
       "stateCode": "72",
       "latitude": "41.26861000",
-      "longitude": "20.59611000"
+      "longitude": "20.59611000",
+      "locales": [
+         {
+            "AR": "لابونيستا"
+         }
+      ]
    },
    {
       "name": "Lukovo",
       "countryCode": "MK",
       "stateCode": "72",
       "latitude": "41.35339000",
-      "longitude": "20.60637000"
+      "longitude": "20.60637000",
+      "locales": [
+         {
+            "AR": "لوكوفو"
+         }
+      ]
    },
    {
       "name": "Mislesevo",
       "countryCode": "MK",
       "stateCode": "72",
       "latitude": "41.18500000",
-      "longitude": "20.70861000"
+      "longitude": "20.70861000",
+      "locales": [
+         {
+            "AR": "ميسيليسيفو"
+         }
+      ]
    },
    {
       "name": "Oktisi",
       "countryCode": "MK",
       "stateCode": "72",
       "latitude": "41.23250000",
-      "longitude": "20.60722000"
+      "longitude": "20.60722000",
+      "locales": [
+         {
+            "AR": "اوكتيسي"
+         }
+      ]
    },
    {
       "name": "Radolista",
       "countryCode": "MK",
       "stateCode": "72",
       "latitude": "41.16417000",
-      "longitude": "20.62333000"
+      "longitude": "20.62333000",
+      "locales": [
+         {
+            "AR": "رادولستا"
+         }
+      ]
    },
    {
       "name": "Struga",
       "countryCode": "MK",
       "stateCode": "72",
       "latitude": "41.17799000",
-      "longitude": "20.67784000"
+      "longitude": "20.67784000",
+      "locales": [
+         {
+            "AR": "ستروجا"
+         }
+      ]
    },
    {
       "name": "Velesta",
       "countryCode": "MK",
       "stateCode": "72",
       "latitude": "41.24083000",
-      "longitude": "20.64389000"
+      "longitude": "20.64389000",
+      "locales": [
+         {
+            "AR": "فيليستا"
+         }
+      ]
    }
 ]

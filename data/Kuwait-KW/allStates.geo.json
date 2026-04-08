@@ -4,41 +4,71 @@
       "isoCode": "AH",
       "countryCode": "KW",
       "latitude": "28.57451250",
-      "longitude": "48.10247430"
+      "longitude": "48.10247430",
+      "locales": [
+         {
+            "AR": "محافظة الأحمدي"
+         }
+      ]
    },
    {
       "name": "Al Farwaniyah Governorate",
       "isoCode": "FA",
       "countryCode": "KW",
       "latitude": "29.27335700",
-      "longitude": "47.94001540"
+      "longitude": "47.94001540",
+      "locales": [
+         {
+            "AR": "محافظة الفروانية"
+         }
+      ]
    },
    {
       "name": "Hawalli Governorate",
       "isoCode": "HA",
       "countryCode": "KW",
       "latitude": "29.30567160",
-      "longitude": "48.03076130"
+      "longitude": "48.03076130",
+      "locales": [
+         {
+            "AR": "محافظة حولي"
+         }
+      ]
    },
    {
       "name": "Al Jahra Governorate",
       "isoCode": "JA",
       "countryCode": "KW",
       "latitude": "29.99318310",
-      "longitude": "47.76347310"
+      "longitude": "47.76347310",
+      "locales": [
+         {
+            "AR": "محافظة الجهراء"
+         }
+      ]
    },
    {
       "name": "Capital Governorate",
       "isoCode": "KU",
       "countryCode": "KW",
       "latitude": "26.22851610",
-      "longitude": "50.58604970"
+      "longitude": "50.58604970",
+      "locales": [
+         {
+            "AR": "محافظة العاصمة"
+         }
+      ]
    },
    {
       "name": "Mubarak Al-Kabeer Governorate",
       "isoCode": "MU",
       "countryCode": "KW",
       "latitude": "29.21224000",
-      "longitude": "48.06051080"
+      "longitude": "48.06051080",
+      "locales": [
+         {
+            "AR": "محافظة مبارك الكبير"
+         }
+      ]
    }
 ]

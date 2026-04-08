@@ -2,16 +2,31 @@
    {
       "name": "Ak’ordat",
       "countryCode": "ER",
-      "stateCode": "GB"
+      "stateCode": "GB",
+      "locales": [
+         {
+            "AR": "أكوردات"
+         }
+      ]
    },
    {
       "name": "Barentu",
       "countryCode": "ER",
-      "stateCode": "GB"
+      "stateCode": "GB",
+      "locales": [
+         {
+            "AR": "بارنتو"
+         }
+      ]
    },
    {
       "name": "Teseney",
       "countryCode": "ER",
-      "stateCode": "GB"
+      "stateCode": "GB",
+      "locales": [
+         {
+            "AR": "تيسيني"
+         }
+      ]
    }
 ]

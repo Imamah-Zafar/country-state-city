@@ -2,16 +2,31 @@
    {
       "name": "Berovo",
       "countryCode": "MK",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "بيروفو"
+         }
+      ]
    },
    {
       "name": "Rusinovo",
       "countryCode": "MK",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "روسينوفو"
+         }
+      ]
    },
    {
       "name": "Vladimirovo",
       "countryCode": "MK",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "فلاديميروفو"
+         }
+      ]
    }
 ]

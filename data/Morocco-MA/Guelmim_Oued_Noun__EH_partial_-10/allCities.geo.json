@@ -4,27 +4,47 @@
       "countryCode": "MA",
       "stateCode": "10",
       "latitude": "28.16667000",
-      "longitude": "-9.41667000"
+      "longitude": "-9.41667000",
+      "locales": [
+         {
+            "AR": "آسا الزاك"
+         }
+      ]
    },
    {
       "name": "Guelmim",
       "countryCode": "MA",
       "stateCode": "10",
       "latitude": "28.75000000",
-      "longitude": "-10.00000000"
+      "longitude": "-10.00000000",
+      "locales": [
+         {
+            "AR": "كلميم"
+         }
+      ]
    },
    {
       "name": "Sidi Ifni",
       "countryCode": "MA",
       "stateCode": "10",
       "latitude": "29.37719000",
-      "longitude": "-10.17111000"
+      "longitude": "-10.17111000",
+      "locales": [
+         {
+            "AR": "سيدي افني"
+         }
+      ]
    },
    {
       "name": "Tan-Tan",
       "countryCode": "MA",
       "stateCode": "10",
       "latitude": "28.08333000",
-      "longitude": "-11.08333000"
+      "longitude": "-11.08333000",
+      "locales": [
+         {
+            "AR": "طانطان"
+         }
+      ]
    }
 ]

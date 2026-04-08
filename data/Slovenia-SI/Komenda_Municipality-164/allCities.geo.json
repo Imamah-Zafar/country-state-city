@@ -4,13 +4,23 @@
       "countryCode": "SI",
       "stateCode": "164",
       "latitude": "46.20484000",
-      "longitude": "14.53839000"
+      "longitude": "14.53839000",
+      "locales": [
+         {
+            "AR": "كوميندا"
+         }
+      ]
    },
    {
       "name": "Moste",
       "countryCode": "SI",
       "stateCode": "164",
       "latitude": "46.19500000",
-      "longitude": "14.55139000"
+      "longitude": "14.55139000",
+      "locales": [
+         {
+            "AR": "موستي"
+         }
+      ]
    }
 ]

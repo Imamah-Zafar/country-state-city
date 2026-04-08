@@ -2,41 +2,81 @@
    {
       "name": "Dakar",
       "countryCode": "SN",
-      "stateCode": "DK"
+      "stateCode": "DK",
+      "locales": [
+         {
+            "AR": "داكار"
+         }
+      ]
    },
    {
       "name": "Dakar Department",
       "countryCode": "SN",
-      "stateCode": "DK"
+      "stateCode": "DK",
+      "locales": [
+         {
+            "AR": "قسم داكار"
+         }
+      ]
    },
    {
       "name": "Guédiawaye Department",
       "countryCode": "SN",
-      "stateCode": "DK"
+      "stateCode": "DK",
+      "locales": [
+         {
+            "AR": "قسم جويدياواي"
+         }
+      ]
    },
    {
       "name": "Mermoz Boabab",
       "countryCode": "SN",
-      "stateCode": "DK"
+      "stateCode": "DK",
+      "locales": [
+         {
+            "AR": "مرموز بوباب"
+         }
+      ]
    },
    {
       "name": "N’diareme limamoulaye",
       "countryCode": "SN",
-      "stateCode": "DK"
+      "stateCode": "DK",
+      "locales": [
+         {
+            "AR": "ندياريمي ليمامولاي"
+         }
+      ]
    },
    {
       "name": "Pikine",
       "countryCode": "SN",
-      "stateCode": "DK"
+      "stateCode": "DK",
+      "locales": [
+         {
+            "AR": "بيكين"
+         }
+      ]
    },
    {
       "name": "Pikine Department",
       "countryCode": "SN",
-      "stateCode": "DK"
+      "stateCode": "DK",
+      "locales": [
+         {
+            "AR": "قسم بيكين"
+         }
+      ]
    },
    {
       "name": "Rufisque Department",
       "countryCode": "SN",
-      "stateCode": "DK"
+      "stateCode": "DK",
+      "locales": [
+         {
+            "AR": "قسم روفيسك"
+         }
+      ]
    }
 ]

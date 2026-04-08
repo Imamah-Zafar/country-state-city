@@ -2,11 +2,21 @@
    {
       "name": "National Capital District",
       "countryCode": "PG",
-      "stateCode": "NCD"
+      "stateCode": "NCD",
+      "locales": [
+         {
+            "AR": "منطقة العاصمة الوطنية"
+         }
+      ]
    },
    {
       "name": "Port Moresby",
       "countryCode": "PG",
-      "stateCode": "NCD"
+      "stateCode": "NCD",
+      "locales": [
+         {
+            "AR": "بورت مورسبي"
+         }
+      ]
    }
 ]

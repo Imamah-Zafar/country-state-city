@@ -4,20 +4,35 @@
       "countryCode": "MD",
       "stateCode": "CT",
       "latitude": "46.27743000",
-      "longitude": "28.20270000"
+      "longitude": "28.20270000",
+      "locales": [
+         {
+            "AR": "كانتيمير"
+         }
+      ]
    },
    {
       "name": "Iargara",
       "countryCode": "MD",
       "stateCode": "CT",
       "latitude": "46.42520000",
-      "longitude": "28.42676000"
+      "longitude": "28.42676000",
+      "locales": [
+         {
+            "AR": "يارجارا"
+         }
+      ]
    },
    {
       "name": "Vişniovca",
       "countryCode": "MD",
       "stateCode": "CT",
       "latitude": "46.33260000",
-      "longitude": "28.44797000"
+      "longitude": "28.44797000",
+      "locales": [
+         {
+            "AR": "فيشنيوفكا"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Vittoriosa",
       "countryCode": "MT",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "فيتوريوسا"
+         }
+      ]
    }
 ]

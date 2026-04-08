@@ -2,21 +2,41 @@
    {
       "name": "Atauro Island",
       "countryCode": "TL",
-      "stateCode": "DI"
+      "stateCode": "DI",
+      "locales": [
+         {
+            "AR": "جزيرة أتورو"
+         }
+      ]
    },
    {
       "name": "Cristo Rei",
       "countryCode": "TL",
-      "stateCode": "DI"
+      "stateCode": "DI",
+      "locales": [
+         {
+            "AR": "كريستو ري"
+         }
+      ]
    },
    {
       "name": "Dili",
       "countryCode": "TL",
-      "stateCode": "DI"
+      "stateCode": "DI",
+      "locales": [
+         {
+            "AR": "ديلي"
+         }
+      ]
    },
    {
       "name": "Metinaro",
       "countryCode": "TL",
-      "stateCode": "DI"
+      "stateCode": "DI",
+      "locales": [
+         {
+            "AR": "ميتينارو"
+         }
+      ]
    }
 ]

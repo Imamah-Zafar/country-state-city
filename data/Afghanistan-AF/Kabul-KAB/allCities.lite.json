@@ -2,16 +2,31 @@
    {
       "name": "Kabul",
       "countryCode": "AF",
-      "stateCode": "KAB"
+      "stateCode": "KAB",
+      "locales": [
+         {
+            "AR": "كابول"
+         }
+      ]
    },
    {
       "name": "Mīr Bachah Kōṯ",
       "countryCode": "AF",
-      "stateCode": "KAB"
+      "stateCode": "KAB",
+      "locales": [
+         {
+            "AR": "مير باشا كو"
+         }
+      ]
    },
    {
       "name": "Paghmān",
       "countryCode": "AF",
-      "stateCode": "KAB"
+      "stateCode": "KAB",
+      "locales": [
+         {
+            "AR": "باغمان"
+         }
+      ]
    }
 ]

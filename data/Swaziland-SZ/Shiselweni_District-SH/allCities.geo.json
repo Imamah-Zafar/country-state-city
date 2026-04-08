@@ -4,69 +4,119 @@
       "countryCode": "SZ",
       "stateCode": "SH",
       "latitude": "-26.97917000",
-      "longitude": "31.32444000"
+      "longitude": "31.32444000",
+      "locales": [
+         {
+            "AR": "هلاتيكولو"
+         }
+      ]
    },
    {
       "name": "Hluti",
       "countryCode": "SZ",
       "stateCode": "SH",
       "latitude": "-27.21667000",
-      "longitude": "31.61667000"
+      "longitude": "31.61667000",
+      "locales": [
+         {
+            "AR": "هلوتي"
+         }
+      ]
    },
    {
       "name": "Kubuta",
       "countryCode": "SZ",
       "stateCode": "SH",
       "latitude": "-26.88333000",
-      "longitude": "31.48333000"
+      "longitude": "31.48333000",
+      "locales": [
+         {
+            "AR": "كوبوتا"
+         }
+      ]
    },
    {
       "name": "Lavumisa",
       "countryCode": "SZ",
       "stateCode": "SH",
       "latitude": "-27.31005000",
-      "longitude": "31.89198000"
+      "longitude": "31.89198000",
+      "locales": [
+         {
+            "AR": "لافوميسا"
+         }
+      ]
    },
    {
       "name": "Matsanjeni",
       "countryCode": "SZ",
       "stateCode": "SH",
       "latitude": "-27.21585000",
-      "longitude": "31.72309000"
+      "longitude": "31.72309000",
+      "locales": [
+         {
+            "AR": "ماتسانجيني"
+         }
+      ]
    },
    {
       "name": "Ngudzeni",
       "countryCode": "SZ",
       "stateCode": "SH",
       "latitude": "-27.03583000",
-      "longitude": "31.55111000"
+      "longitude": "31.55111000",
+      "locales": [
+         {
+            "AR": "نجودزيني"
+         }
+      ]
    },
    {
       "name": "Nhlangano",
       "countryCode": "SZ",
       "stateCode": "SH",
       "latitude": "-27.11222000",
-      "longitude": "31.19833000"
+      "longitude": "31.19833000",
+      "locales": [
+         {
+            "AR": "نهلانجانو"
+         }
+      ]
    },
    {
       "name": "Nkwene",
       "countryCode": "SZ",
       "stateCode": "SH",
       "latitude": "-26.89778000",
-      "longitude": "31.24972000"
+      "longitude": "31.24972000",
+      "locales": [
+         {
+            "AR": "نكويني"
+         }
+      ]
    },
    {
       "name": "Sigwe Inkhundla",
       "countryCode": "SZ",
       "stateCode": "SH",
       "latitude": "-27.05821000",
-      "longitude": "31.64543000"
+      "longitude": "31.64543000",
+      "locales": [
+         {
+            "AR": "سيجوي إنخوندلا"
+         }
+      ]
    },
    {
       "name": "Zombodze Ikhundla",
       "countryCode": "SZ",
       "stateCode": "SH",
       "latitude": "-27.22746000",
-      "longitude": "31.33799000"
+      "longitude": "31.33799000",
+      "locales": [
+         {
+            "AR": "زومبودزي إيخوندلا"
+         }
+      ]
    }
 ]

@@ -4,160 +4,275 @@
       "countryCode": "ZA",
       "stateCode": "LP",
       "latitude": "-23.28609000",
-      "longitude": "29.13964000"
+      "longitude": "29.13964000",
+      "locales": [
+         {
+            "AR": "بوخوم"
+         }
+      ]
    },
    {
       "name": "Capricorn District Municipality",
       "countryCode": "ZA",
       "stateCode": "LP",
       "latitude": "-23.48163000",
-      "longitude": "29.18350000"
+      "longitude": "29.18350000",
+      "locales": [
+         {
+            "AR": "بلدية منطقة الجدي"
+         }
+      ]
    },
    {
       "name": "Duiwelskloof",
       "countryCode": "ZA",
       "stateCode": "LP",
       "latitude": "-23.69339000",
-      "longitude": "30.14002000"
+      "longitude": "30.14002000",
+      "locales": [
+         {
+            "AR": "دويويلسكلوف"
+         }
+      ]
    },
    {
       "name": "Ga-Kgapane",
       "countryCode": "ZA",
       "stateCode": "LP",
       "latitude": "-23.64378000",
-      "longitude": "30.22324000"
+      "longitude": "30.22324000",
+      "locales": [
+         {
+            "AR": "جا كجابان"
+         }
+      ]
    },
    {
       "name": "Giyani",
       "countryCode": "ZA",
       "stateCode": "LP",
       "latitude": "-23.30246000",
-      "longitude": "30.71868000"
+      "longitude": "30.71868000",
+      "locales": [
+         {
+            "AR": "جياني"
+         }
+      ]
    },
    {
       "name": "Lebowakgomo",
       "countryCode": "ZA",
       "stateCode": "LP",
       "latitude": "-24.20000000",
-      "longitude": "29.50000000"
+      "longitude": "29.50000000",
+      "locales": [
+         {
+            "AR": "ليبوواكجومو"
+         }
+      ]
    },
    {
       "name": "Louis Trichardt",
       "countryCode": "ZA",
       "stateCode": "LP",
       "latitude": "-23.04385000",
-      "longitude": "29.90319000"
+      "longitude": "29.90319000",
+      "locales": [
+         {
+            "AR": "لويس تريشارد"
+         }
+      ]
    },
    {
       "name": "Mankoeng",
       "countryCode": "ZA",
       "stateCode": "LP",
       "latitude": "-23.90000000",
-      "longitude": "29.81667000"
+      "longitude": "29.81667000",
+      "locales": [
+         {
+            "AR": "مانكوينج"
+         }
+      ]
    },
    {
       "name": "Modimolle",
       "countryCode": "ZA",
       "stateCode": "LP",
       "latitude": "-24.70000000",
-      "longitude": "28.40000000"
+      "longitude": "28.40000000",
+      "locales": [
+         {
+            "AR": "موديمول"
+         }
+      ]
    },
    {
       "name": "Mokopane",
       "countryCode": "ZA",
       "stateCode": "LP",
       "latitude": "-24.19436000",
-      "longitude": "29.00974000"
+      "longitude": "29.00974000",
+      "locales": [
+         {
+            "AR": "موكوباني"
+         }
+      ]
    },
    {
       "name": "Mopani District Municipality",
       "countryCode": "ZA",
       "stateCode": "LP",
       "latitude": "-23.76661000",
-      "longitude": "30.83600000"
+      "longitude": "30.83600000",
+      "locales": [
+         {
+            "AR": "بلدية منطقة موباني"
+         }
+      ]
    },
    {
       "name": "Musina",
       "countryCode": "ZA",
       "stateCode": "LP",
       "latitude": "-22.34881000",
-      "longitude": "30.04074000"
+      "longitude": "30.04074000",
+      "locales": [
+         {
+            "AR": "موسينا"
+         }
+      ]
    },
    {
       "name": "Nkowakowa",
       "countryCode": "ZA",
       "stateCode": "LP",
       "latitude": "-23.88782000",
-      "longitude": "30.28708000"
+      "longitude": "30.28708000",
+      "locales": [
+         {
+            "AR": "نكوواكوا"
+         }
+      ]
    },
    {
       "name": "Phalaborwa",
       "countryCode": "ZA",
       "stateCode": "LP",
       "latitude": "-23.94299000",
-      "longitude": "31.14107000"
+      "longitude": "31.14107000",
+      "locales": [
+         {
+            "AR": "فالابوروا"
+         }
+      ]
    },
    {
       "name": "Polokwane",
       "countryCode": "ZA",
       "stateCode": "LP",
       "latitude": "-23.90449000",
-      "longitude": "29.46885000"
+      "longitude": "29.46885000",
+      "locales": [
+         {
+            "AR": "بولوكواني"
+         }
+      ]
    },
    {
       "name": "Sekhukhune District Municipality",
       "countryCode": "ZA",
       "stateCode": "LP",
       "latitude": "-24.82806000",
-      "longitude": "29.83803000"
+      "longitude": "29.83803000",
+      "locales": [
+         {
+            "AR": "بلدية منطقة سيخوخوني"
+         }
+      ]
    },
    {
       "name": "Thabazimbi",
       "countryCode": "ZA",
       "stateCode": "LP",
       "latitude": "-24.59165000",
-      "longitude": "27.41155000"
+      "longitude": "27.41155000",
+      "locales": [
+         {
+            "AR": "ثابازيمبي"
+         }
+      ]
    },
    {
       "name": "Thohoyandou",
       "countryCode": "ZA",
       "stateCode": "LP",
       "latitude": "-22.94564000",
-      "longitude": "30.48497000"
+      "longitude": "30.48497000",
+      "locales": [
+         {
+            "AR": "ثوهوياندو"
+         }
+      ]
    },
    {
       "name": "Thulamahashi",
       "countryCode": "ZA",
       "stateCode": "LP",
       "latitude": "-24.72459000",
-      "longitude": "31.19939000"
+      "longitude": "31.19939000",
+      "locales": [
+         {
+            "AR": "ثولاماهاشي"
+         }
+      ]
    },
    {
       "name": "Tzaneen",
       "countryCode": "ZA",
       "stateCode": "LP",
       "latitude": "-23.83322000",
-      "longitude": "30.16351000"
+      "longitude": "30.16351000",
+      "locales": [
+         {
+            "AR": "تزانين"
+         }
+      ]
    },
    {
       "name": "Vhembe District Municipality",
       "countryCode": "ZA",
       "stateCode": "LP",
       "latitude": "-22.75467000",
-      "longitude": "30.19360000"
+      "longitude": "30.19360000",
+      "locales": [
+         {
+            "AR": "بلدية منطقة فيمبي"
+         }
+      ]
    },
    {
       "name": "Warmbaths",
       "countryCode": "ZA",
       "stateCode": "LP",
       "latitude": "-24.88333000",
-      "longitude": "28.28333000"
+      "longitude": "28.28333000",
+      "locales": [
+         {
+            "AR": "حمامات دافئة"
+         }
+      ]
    },
    {
       "name": "Waterberg District Municipality",
       "countryCode": "ZA",
       "stateCode": "LP",
       "latitude": "-24.20514000",
-      "longitude": "27.97870000"
+      "longitude": "27.97870000",
+      "locales": [
+         {
+            "AR": "بلدية منطقة واتربيرج"
+         }
+      ]
    }
 ]

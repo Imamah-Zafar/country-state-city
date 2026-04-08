@@ -2,6 +2,11 @@
    {
       "name": "Port Nelson",
       "countryCode": "BS",
-      "stateCode": "RC"
+      "stateCode": "RC",
+      "locales": [
+         {
+            "AR": "بورت نيلسون"
+         }
+      ]
    }
 ]

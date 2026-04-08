@@ -2,31 +2,61 @@
    {
       "name": "Brightwater",
       "countryCode": "NZ",
-      "stateCode": "TAS"
+      "stateCode": "TAS",
+      "locales": [
+         {
+            "AR": "برايت ووتر"
+         }
+      ]
    },
    {
       "name": "Mapua",
       "countryCode": "NZ",
-      "stateCode": "TAS"
+      "stateCode": "TAS",
+      "locales": [
+         {
+            "AR": "مابوا"
+         }
+      ]
    },
    {
       "name": "Motueka",
       "countryCode": "NZ",
-      "stateCode": "TAS"
+      "stateCode": "TAS",
+      "locales": [
+         {
+            "AR": "موتويكا"
+         }
+      ]
    },
    {
       "name": "Richmond",
       "countryCode": "NZ",
-      "stateCode": "TAS"
+      "stateCode": "TAS",
+      "locales": [
+         {
+            "AR": "ريتشموند"
+         }
+      ]
    },
    {
       "name": "Takaka",
       "countryCode": "NZ",
-      "stateCode": "TAS"
+      "stateCode": "TAS",
+      "locales": [
+         {
+            "AR": "تاكاكا"
+         }
+      ]
    },
    {
       "name": "Wakefield",
       "countryCode": "NZ",
-      "stateCode": "TAS"
+      "stateCode": "TAS",
+      "locales": [
+         {
+            "AR": "ويكفيلد"
+         }
+      ]
    }
 ]

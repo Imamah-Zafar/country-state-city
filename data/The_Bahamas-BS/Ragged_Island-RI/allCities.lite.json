@@ -2,6 +2,11 @@
    {
       "name": "Duncan Town",
       "countryCode": "BS",
-      "stateCode": "RI"
+      "stateCode": "RI",
+      "locales": [
+         {
+            "AR": "مدينة دنكان"
+         }
+      ]
    }
 ]

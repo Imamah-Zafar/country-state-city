@@ -2,31 +2,61 @@
    {
       "name": "Al Jabin",
       "countryCode": "YE",
-      "stateCode": "RA"
+      "stateCode": "RA",
+      "locales": [
+         {
+            "AR": "الجبين"
+         }
+      ]
    },
    {
       "name": "Al Jafariyah",
       "countryCode": "YE",
-      "stateCode": "RA"
+      "stateCode": "RA",
+      "locales": [
+         {
+            "AR": "الجعفرية"
+         }
+      ]
    },
    {
       "name": "As Salafiyah",
       "countryCode": "YE",
-      "stateCode": "RA"
+      "stateCode": "RA",
+      "locales": [
+         {
+            "AR": "كالسلفية"
+         }
+      ]
    },
    {
       "name": "Bilad At Ta'am",
       "countryCode": "YE",
-      "stateCode": "RA"
+      "stateCode": "RA",
+      "locales": [
+         {
+            "AR": "بلاد الطعام"
+         }
+      ]
    },
    {
       "name": "Kusmah",
       "countryCode": "YE",
-      "stateCode": "RA"
+      "stateCode": "RA",
+      "locales": [
+         {
+            "AR": "كوسما"
+         }
+      ]
    },
    {
       "name": "Mazhar",
       "countryCode": "YE",
-      "stateCode": "RA"
+      "stateCode": "RA",
+      "locales": [
+         {
+            "AR": "مظهر"
+         }
+      ]
    }
 ]

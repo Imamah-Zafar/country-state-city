@@ -4,41 +4,71 @@
       "countryCode": "TR",
       "stateCode": "51",
       "latitude": "37.99159000",
-      "longitude": "34.37334000"
+      "longitude": "34.37334000",
+      "locales": [
+         {
+            "AR": "التونحصار"
+         }
+      ]
    },
    {
       "name": "Bor",
       "countryCode": "TR",
       "stateCode": "51",
       "latitude": "37.89056000",
-      "longitude": "34.55889000"
+      "longitude": "34.55889000",
+      "locales": [
+         {
+            "AR": "بور"
+         }
+      ]
    },
    {
       "name": "Niğde",
       "countryCode": "TR",
       "stateCode": "51",
       "latitude": "37.96583000",
-      "longitude": "34.67935000"
+      "longitude": "34.67935000",
+      "locales": [
+         {
+            "AR": "نيغدة"
+         }
+      ]
    },
    {
       "name": "Ulukisla",
       "countryCode": "TR",
       "stateCode": "51",
       "latitude": "37.54592000",
-      "longitude": "34.58737000"
+      "longitude": "34.58737000",
+      "locales": [
+         {
+            "AR": "أولوكيسلا"
+         }
+      ]
    },
    {
       "name": "Çamardı İlçesi",
       "countryCode": "TR",
       "stateCode": "51",
       "latitude": "37.84157000",
-      "longitude": "34.99005000"
+      "longitude": "34.99005000",
+      "locales": [
+         {
+            "AR": "كاماردي إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Çiftlik",
       "countryCode": "TR",
       "stateCode": "51",
       "latitude": "38.17580000",
-      "longitude": "34.48535000"
+      "longitude": "34.48535000",
+      "locales": [
+         {
+            "AR": "شيفتليك"
+         }
+      ]
    }
 ]

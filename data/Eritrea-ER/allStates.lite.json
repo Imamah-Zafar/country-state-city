@@ -2,31 +2,61 @@
    {
       "name": "Anseba Region",
       "isoCode": "AN",
-      "countryCode": "ER"
+      "countryCode": "ER",
+      "locales": [
+         {
+            "AR": "منطقة أنسبا"
+         }
+      ]
    },
    {
       "name": "Southern Red Sea Region",
       "isoCode": "DK",
-      "countryCode": "ER"
+      "countryCode": "ER",
+      "locales": [
+         {
+            "AR": "منطقة جنوب البحر الأحمر"
+         }
+      ]
    },
    {
       "name": "Debub Region",
       "isoCode": "DU",
-      "countryCode": "ER"
+      "countryCode": "ER",
+      "locales": [
+         {
+            "AR": "منطقة ديبوب"
+         }
+      ]
    },
    {
       "name": "Gash-Barka Region",
       "isoCode": "GB",
-      "countryCode": "ER"
+      "countryCode": "ER",
+      "locales": [
+         {
+            "AR": "منطقة القاش بركة"
+         }
+      ]
    },
    {
       "name": "Maekel Region",
       "isoCode": "MA",
-      "countryCode": "ER"
+      "countryCode": "ER",
+      "locales": [
+         {
+            "AR": "منطقة ماكيل"
+         }
+      ]
    },
    {
       "name": "Northern Red Sea Region",
       "isoCode": "SK",
-      "countryCode": "ER"
+      "countryCode": "ER",
+      "locales": [
+         {
+            "AR": "منطقة شمال البحر الأحمر"
+         }
+      ]
    }
 ]

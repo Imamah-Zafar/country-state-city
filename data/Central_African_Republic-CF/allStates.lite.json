@@ -2,86 +2,171 @@
    {
       "name": "Ouham Prefecture",
       "isoCode": "AC",
-      "countryCode": "CF"
+      "countryCode": "CF",
+      "locales": [
+         {
+            "AR": "ولاية أوهام"
+         }
+      ]
    },
    {
       "name": "Bamingui-Bangoran Prefecture",
       "isoCode": "BB",
-      "countryCode": "CF"
+      "countryCode": "CF",
+      "locales": [
+         {
+            "AR": "(محافظة بامينجوي-بانجوران)."
+         }
+      ]
    },
    {
       "name": "Bangui",
       "isoCode": "BGF",
-      "countryCode": "CF"
+      "countryCode": "CF",
+      "locales": [
+         {
+            "AR": "بانغي"
+         }
+      ]
    },
    {
       "name": "Basse-Kotto Prefecture",
       "isoCode": "BK",
-      "countryCode": "CF"
+      "countryCode": "CF",
+      "locales": [
+         {
+            "AR": "(محافظة باس كوتو)."
+         }
+      ]
    },
    {
       "name": "Haute-Kotto Prefecture",
       "isoCode": "HK",
-      "countryCode": "CF"
+      "countryCode": "CF",
+      "locales": [
+         {
+            "AR": "محافظة هوت كوتو"
+         }
+      ]
    },
    {
       "name": "Haut-Mbomou Prefecture",
       "isoCode": "HM",
-      "countryCode": "CF"
+      "countryCode": "CF",
+      "locales": [
+         {
+            "AR": "(محافظة هوت مبومو)."
+         }
+      ]
    },
    {
       "name": "Mambéré-Kadéï",
       "isoCode": "HS",
-      "countryCode": "CF"
+      "countryCode": "CF",
+      "locales": [
+         {
+            "AR": "مامبيري كادي"
+         }
+      ]
    },
    {
       "name": "Nana-Grébizi Economic Prefecture",
       "isoCode": "KB",
-      "countryCode": "CF"
+      "countryCode": "CF",
+      "locales": [
+         {
+            "AR": "محافظة نانا غريبيزي الاقتصادية"
+         }
+      ]
    },
    {
       "name": "Kémo Prefecture",
       "isoCode": "KG",
-      "countryCode": "CF"
+      "countryCode": "CF",
+      "locales": [
+         {
+            "AR": "ولاية كيمو"
+         }
+      ]
    },
    {
       "name": "Lobaye Prefecture",
       "isoCode": "LB",
-      "countryCode": "CF"
+      "countryCode": "CF",
+      "locales": [
+         {
+            "AR": "محافظة لوباي"
+         }
+      ]
    },
    {
       "name": "Mbomou Prefecture",
       "isoCode": "MB",
-      "countryCode": "CF"
+      "countryCode": "CF",
+      "locales": [
+         {
+            "AR": "ولاية مبومو"
+         }
+      ]
    },
    {
       "name": "Ombella-M'Poko Prefecture",
       "isoCode": "MP",
-      "countryCode": "CF"
+      "countryCode": "CF",
+      "locales": [
+         {
+            "AR": "(محافظة أومبيلا مبوكو)."
+         }
+      ]
    },
    {
       "name": "Nana-Mambéré Prefecture",
       "isoCode": "NM",
-      "countryCode": "CF"
+      "countryCode": "CF",
+      "locales": [
+         {
+            "AR": "(محافظة نانا مامبيري)."
+         }
+      ]
    },
    {
       "name": "Ouham-Pendé Prefecture",
       "isoCode": "OP",
-      "countryCode": "CF"
+      "countryCode": "CF",
+      "locales": [
+         {
+            "AR": "(محافظة أوهام بيندي)."
+         }
+      ]
    },
    {
       "name": "Sangha-Mbaéré",
       "isoCode": "SE",
-      "countryCode": "CF"
+      "countryCode": "CF",
+      "locales": [
+         {
+            "AR": "سانغا مبايري"
+         }
+      ]
    },
    {
       "name": "Ouaka Prefecture",
       "isoCode": "UK",
-      "countryCode": "CF"
+      "countryCode": "CF",
+      "locales": [
+         {
+            "AR": "ولاية أواكا"
+         }
+      ]
    },
    {
       "name": "Vakaga Prefecture",
       "isoCode": "VK",
-      "countryCode": "CF"
+      "countryCode": "CF",
+      "locales": [
+         {
+            "AR": "(محافظة فاكاجا)."
+         }
+      ]
    }
 ]

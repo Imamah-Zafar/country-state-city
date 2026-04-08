@@ -2,6 +2,11 @@
    {
       "name": "El Daein",
       "countryCode": "SD",
-      "stateCode": "DE"
+      "stateCode": "DE",
+      "locales": [
+         {
+            "AR": "الضعين"
+         }
+      ]
    }
 ]

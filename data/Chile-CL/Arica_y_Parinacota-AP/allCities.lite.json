@@ -2,21 +2,41 @@
    {
       "name": "Arica",
       "countryCode": "CL",
-      "stateCode": "AP"
+      "stateCode": "AP",
+      "locales": [
+         {
+            "AR": "أريكا"
+         }
+      ]
    },
    {
       "name": "Camarones",
       "countryCode": "CL",
-      "stateCode": "AP"
+      "stateCode": "AP",
+      "locales": [
+         {
+            "AR": "كامارونيس"
+         }
+      ]
    },
    {
       "name": "General Lagos",
       "countryCode": "CL",
-      "stateCode": "AP"
+      "stateCode": "AP",
+      "locales": [
+         {
+            "AR": "لاغوس العامة"
+         }
+      ]
    },
    {
       "name": "Putre",
       "countryCode": "CL",
-      "stateCode": "AP"
+      "stateCode": "AP",
+      "locales": [
+         {
+            "AR": "بوتر"
+         }
+      ]
    }
 ]

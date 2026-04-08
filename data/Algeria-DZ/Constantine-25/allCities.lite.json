@@ -2,31 +2,61 @@
    {
       "name": "Aïn Smara",
       "countryCode": "DZ",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "عين السمارة"
+         }
+      ]
    },
    {
       "name": "Constantine",
       "countryCode": "DZ",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "قسنطينة"
+         }
+      ]
    },
    {
       "name": "Didouche Mourad",
       "countryCode": "DZ",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "ديدوش مراد"
+         }
+      ]
    },
    {
       "name": "El Khroub",
       "countryCode": "DZ",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "الخروب"
+         }
+      ]
    },
    {
       "name": "Hamma Bouziane",
       "countryCode": "DZ",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "حمة بوزيان"
+         }
+      ]
    },
    {
       "name": "’Aïn Abid",
       "countryCode": "DZ",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "عين عبيد"
+         }
+      ]
    }
 ]

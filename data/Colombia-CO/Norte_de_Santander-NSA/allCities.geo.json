@@ -4,279 +4,479 @@
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "8.00000000",
-      "longitude": "-73.20000000"
+      "longitude": "-73.20000000",
+      "locales": [
+         {
+            "AR": "أبريجو"
+         }
+      ]
    },
    {
       "name": "Arboledas",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "7.63494000",
-      "longitude": "-72.86050000"
+      "longitude": "-72.86050000",
+      "locales": [
+         {
+            "AR": "أربوليداس"
+         }
+      ]
    },
    {
       "name": "Bochalema",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "7.60217000",
-      "longitude": "-72.68839000"
+      "longitude": "-72.68839000",
+      "locales": [
+         {
+            "AR": "بوشاليما"
+         }
+      ]
    },
    {
       "name": "Bucarasica",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "8.04096000",
-      "longitude": "-72.86538000"
+      "longitude": "-72.86538000",
+      "locales": [
+         {
+            "AR": "بوكاراسيكا"
+         }
+      ]
    },
    {
       "name": "Cachirá",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "7.75000000",
-      "longitude": "-73.16667000"
+      "longitude": "-73.16667000",
+      "locales": [
+         {
+            "AR": "كاتشيرا"
+         }
+      ]
    },
    {
       "name": "Chinácota",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "7.60731000",
-      "longitude": "-72.60108000"
+      "longitude": "-72.60108000",
+      "locales": [
+         {
+            "AR": "تشيناكوتا"
+         }
+      ]
    },
    {
       "name": "Chitagá",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "7.13781000",
-      "longitude": "-72.66456000"
+      "longitude": "-72.66456000",
+      "locales": [
+         {
+            "AR": "شيتاجا"
+         }
+      ]
    },
    {
       "name": "Convención",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "8.82242000",
-      "longitude": "-73.22850000"
+      "longitude": "-73.22850000",
+      "locales": [
+         {
+            "AR": "اتفاقية"
+         }
+      ]
    },
    {
       "name": "Cucutilla",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "7.53941000",
-      "longitude": "-72.77238000"
+      "longitude": "-72.77238000",
+      "locales": [
+         {
+            "AR": "كوكوتيلا"
+         }
+      ]
    },
    {
       "name": "Cácota",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "7.26787000",
-      "longitude": "-72.64197000"
+      "longitude": "-72.64197000",
+      "locales": [
+         {
+            "AR": "كاكوتا"
+         }
+      ]
    },
    {
       "name": "Cúcuta",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "7.89391000",
-      "longitude": "-72.50782000"
+      "longitude": "-72.50782000",
+      "locales": [
+         {
+            "AR": "كوكوتا"
+         }
+      ]
    },
    {
       "name": "Durania",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "7.71307000",
-      "longitude": "-72.65759000"
+      "longitude": "-72.65759000",
+      "locales": [
+         {
+            "AR": "دورانيا"
+         }
+      ]
    },
    {
       "name": "El Carmen",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "8.51064000",
-      "longitude": "-73.44776000"
+      "longitude": "-73.44776000",
+      "locales": [
+         {
+            "AR": "الكارمن"
+         }
+      ]
    },
    {
       "name": "El Tarra",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "8.57562000",
-      "longitude": "-73.09489000"
+      "longitude": "-73.09489000",
+      "locales": [
+         {
+            "AR": "الطارة"
+         }
+      ]
    },
    {
       "name": "El Zulia",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "7.93248000",
-      "longitude": "-72.60125000"
+      "longitude": "-72.60125000",
+      "locales": [
+         {
+            "AR": "الزولية"
+         }
+      ]
    },
    {
       "name": "Gramalote",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "7.88752000",
-      "longitude": "-72.79749000"
+      "longitude": "-72.79749000",
+      "locales": [
+         {
+            "AR": "جرامالوت"
+         }
+      ]
    },
    {
       "name": "Hacarí",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "8.32333000",
-      "longitude": "-73.14889000"
+      "longitude": "-73.14889000",
+      "locales": [
+         {
+            "AR": "هكاري"
+         }
+      ]
    },
    {
       "name": "Herrán",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "7.50611000",
-      "longitude": "-72.48332000"
+      "longitude": "-72.48332000",
+      "locales": [
+         {
+            "AR": "هيران"
+         }
+      ]
    },
    {
       "name": "La Esperanza",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "8.21043000",
-      "longitude": "-72.46399000"
+      "longitude": "-72.46399000",
+      "locales": [
+         {
+            "AR": "لا إسبيرانزا"
+         }
+      ]
    },
    {
       "name": "La Playa",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "8.25833000",
-      "longitude": "-73.19222000"
+      "longitude": "-73.19222000",
+      "locales": [
+         {
+            "AR": "لا بلايا"
+         }
+      ]
    },
    {
       "name": "Labateca",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "7.24558000",
-      "longitude": "-72.55286000"
+      "longitude": "-72.55286000",
+      "locales": [
+         {
+            "AR": "لاباتيكا"
+         }
+      ]
    },
    {
       "name": "Los Patios",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "7.83793000",
-      "longitude": "-72.50370000"
+      "longitude": "-72.50370000",
+      "locales": [
+         {
+            "AR": "لوس الباحات"
+         }
+      ]
    },
    {
       "name": "Lourdes",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "7.96774000",
-      "longitude": "-72.84519000"
+      "longitude": "-72.84519000",
+      "locales": [
+         {
+            "AR": "لورد"
+         }
+      ]
    },
    {
       "name": "Mutiscua",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "7.29810000",
-      "longitude": "-72.79879000"
+      "longitude": "-72.79879000",
+      "locales": [
+         {
+            "AR": "موتيسكوا"
+         }
+      ]
    },
    {
       "name": "Ocaña",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "8.23773000",
-      "longitude": "-73.35604000"
+      "longitude": "-73.35604000",
+      "locales": [
+         {
+            "AR": "أوكانيا"
+         }
+      ]
    },
    {
       "name": "Pamplona",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "7.37565000",
-      "longitude": "-72.64795000"
+      "longitude": "-72.64795000",
+      "locales": [
+         {
+            "AR": "بامبلونا"
+         }
+      ]
    },
    {
       "name": "Pamplonita",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "7.45814000",
-      "longitude": "-72.65965000"
+      "longitude": "-72.65965000",
+      "locales": [
+         {
+            "AR": "بامبلونيتا"
+         }
+      ]
    },
    {
       "name": "Puerto Santander",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "8.36361000",
-      "longitude": "-72.40630000"
+      "longitude": "-72.40630000",
+      "locales": [
+         {
+            "AR": "بويرتو سانتاندير"
+         }
+      ]
    },
    {
       "name": "Ragonvalia",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "7.57749000",
-      "longitude": "-72.47574000"
+      "longitude": "-72.47574000",
+      "locales": [
+         {
+            "AR": "راغونفاليا"
+         }
+      ]
    },
    {
       "name": "Salazar",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "7.78249000",
-      "longitude": "-72.85741000"
+      "longitude": "-72.85741000",
+      "locales": [
+         {
+            "AR": "سالازار"
+         }
+      ]
    },
    {
       "name": "San Calixto",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "8.40210000",
-      "longitude": "-73.20737000"
+      "longitude": "-73.20737000",
+      "locales": [
+         {
+            "AR": "سان كاليكستو"
+         }
+      ]
    },
    {
       "name": "San Cayetano",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "7.84771000",
-      "longitude": "-72.61014000"
+      "longitude": "-72.61014000",
+      "locales": [
+         {
+            "AR": "سان كايتانو"
+         }
+      ]
    },
    {
       "name": "Santiago",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "7.86930000",
-      "longitude": "-72.73753000"
+      "longitude": "-72.73753000",
+      "locales": [
+         {
+            "AR": "سانتياغو"
+         }
+      ]
    },
    {
       "name": "Sardinata",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "8.08289000",
-      "longitude": "-72.80071000"
+      "longitude": "-72.80071000",
+      "locales": [
+         {
+            "AR": "سرديناتا"
+         }
+      ]
    },
    {
       "name": "Silos",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "7.20524000",
-      "longitude": "-72.75639000"
+      "longitude": "-72.75639000",
+      "locales": [
+         {
+            "AR": "صوامع"
+         }
+      ]
    },
    {
       "name": "Teorama",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "8.43527888",
-      "longitude": "-73.28638999"
+      "longitude": "-73.28638999",
+      "locales": [
+         {
+            "AR": "تيوراما"
+         }
+      ]
    },
    {
       "name": "Tibú",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "8.63895000",
-      "longitude": "-72.73583000"
+      "longitude": "-72.73583000",
+      "locales": [
+         {
+            "AR": "تيبو"
+         }
+      ]
    },
    {
       "name": "Toledo",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "7.30984000",
-      "longitude": "-72.48295000"
+      "longitude": "-72.48295000",
+      "locales": [
+         {
+            "AR": "توليدو"
+         }
+      ]
    },
    {
       "name": "Villa Caro",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "7.91472222",
-      "longitude": "-72.97194444"
+      "longitude": "-72.97194444",
+      "locales": [
+         {
+            "AR": "فيلا كارو"
+         }
+      ]
    },
    {
       "name": "Villa del Rosario",
       "countryCode": "CO",
       "stateCode": "NSA",
       "latitude": "7.75816000",
-      "longitude": "-72.48182000"
+      "longitude": "-72.48182000",
+      "locales": [
+         {
+            "AR": "فيلا ديل روزاريو"
+         }
+      ]
    }
 ]

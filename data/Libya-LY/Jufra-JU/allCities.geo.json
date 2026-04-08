@@ -4,13 +4,23 @@
       "countryCode": "LY",
       "stateCode": "JU",
       "latitude": "29.12684000",
-      "longitude": "15.94772000"
+      "longitude": "15.94772000",
+      "locales": [
+         {
+            "AR": "هون"
+         }
+      ]
    },
    {
       "name": "Waddān",
       "countryCode": "LY",
       "stateCode": "JU",
       "latitude": "29.16140000",
-      "longitude": "16.13904000"
+      "longitude": "16.13904000",
+      "locales": [
+         {
+            "AR": "ودان"
+         }
+      ]
    }
 ]

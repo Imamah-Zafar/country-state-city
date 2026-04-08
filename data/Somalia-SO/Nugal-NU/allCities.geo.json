@@ -4,13 +4,23 @@
       "countryCode": "SO",
       "stateCode": "NU",
       "latitude": "7.98030000",
-      "longitude": "49.81640000"
+      "longitude": "49.81640000",
+      "locales": [
+         {
+            "AR": "إيل"
+         }
+      ]
    },
    {
       "name": "Garoowe",
       "countryCode": "SO",
       "stateCode": "NU",
       "latitude": "8.40207000",
-      "longitude": "48.48284000"
+      "longitude": "48.48284000",
+      "locales": [
+         {
+            "AR": "جاروي"
+         }
+      ]
    }
 ]

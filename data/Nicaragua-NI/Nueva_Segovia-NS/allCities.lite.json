@@ -2,61 +2,121 @@
    {
       "name": "Ciudad Antigua",
       "countryCode": "NI",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "سيوداد أنتيغوا"
+         }
+      ]
    },
    {
       "name": "Dipilto",
       "countryCode": "NI",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "ديبيلتو"
+         }
+      ]
    },
    {
       "name": "El Jícaro",
       "countryCode": "NI",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "إل جيكارو"
+         }
+      ]
    },
    {
       "name": "Jalapa",
       "countryCode": "NI",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "جالابا"
+         }
+      ]
    },
    {
       "name": "Macuelizo",
       "countryCode": "NI",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "ماكويليزو"
+         }
+      ]
    },
    {
       "name": "Mozonte",
       "countryCode": "NI",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "موزونتي"
+         }
+      ]
    },
    {
       "name": "Murra",
       "countryCode": "NI",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "مرة"
+         }
+      ]
    },
    {
       "name": "Ocotal",
       "countryCode": "NI",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "اوكوتال"
+         }
+      ]
    },
    {
       "name": "Quilalí",
       "countryCode": "NI",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "كويلالي"
+         }
+      ]
    },
    {
       "name": "San Fernando",
       "countryCode": "NI",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "سان فرناندو"
+         }
+      ]
    },
    {
       "name": "Santa María",
       "countryCode": "NI",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "سانتا ماريا"
+         }
+      ]
    },
    {
       "name": "Wiwilí",
       "countryCode": "NI",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "ويويلي"
+         }
+      ]
    }
 ]

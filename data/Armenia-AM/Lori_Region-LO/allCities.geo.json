@@ -4,251 +4,431 @@
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "41.01072000",
-      "longitude": "44.46845000"
+      "longitude": "44.46845000",
+      "locales": [
+         {
+            "AR": "أجاراك"
+         }
+      ]
    },
    {
       "name": "Akht’ala",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "41.16838000",
-      "longitude": "44.75811000"
+      "longitude": "44.75811000",
+      "locales": [
+         {
+            "AR": "أختالة"
+         }
+      ]
    },
    {
       "name": "Alaverdi",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "41.09766000",
-      "longitude": "44.67316000"
+      "longitude": "44.67316000",
+      "locales": [
+         {
+            "AR": "ألافيردي"
+         }
+      ]
    },
    {
       "name": "Arevashogh",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "40.86039000",
-      "longitude": "44.27438000"
+      "longitude": "44.27438000",
+      "locales": [
+         {
+            "AR": "أريفاشوغ"
+         }
+      ]
    },
    {
       "name": "Bazum",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "40.86763000",
-      "longitude": "44.43978000"
+      "longitude": "44.43978000",
+      "locales": [
+         {
+            "AR": "بازوم"
+         }
+      ]
    },
    {
       "name": "Chochkan",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "41.18118000",
-      "longitude": "44.83217000"
+      "longitude": "44.83217000",
+      "locales": [
+         {
+            "AR": "تشوشكان"
+         }
+      ]
    },
    {
       "name": "Darpas",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "40.83674000",
-      "longitude": "44.42494000"
+      "longitude": "44.42494000",
+      "locales": [
+         {
+            "AR": "دارباس"
+         }
+      ]
    },
    {
       "name": "Dsegh",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "40.96170000",
-      "longitude": "44.65003000"
+      "longitude": "44.65003000",
+      "locales": [
+         {
+            "AR": "دسيج"
+         }
+      ]
    },
    {
       "name": "Fioletovo",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "40.72241000",
-      "longitude": "44.71769000"
+      "longitude": "44.71769000",
+      "locales": [
+         {
+            "AR": "فيوليتوفو"
+         }
+      ]
    },
    {
       "name": "Gogaran",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "40.89255000",
-      "longitude": "44.19915000"
+      "longitude": "44.19915000",
+      "locales": [
+         {
+            "AR": "جوجاران"
+         }
+      ]
    },
    {
       "name": "Gugark’",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "40.80460000",
-      "longitude": "44.54025000"
+      "longitude": "44.54025000",
+      "locales": [
+         {
+            "AR": "جوجارك"
+         }
+      ]
    },
    {
       "name": "Gyulagarak",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "40.96715000",
-      "longitude": "44.47144000"
+      "longitude": "44.47144000",
+      "locales": [
+         {
+            "AR": "جيولاجاراك"
+         }
+      ]
    },
    {
       "name": "Jrashen",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "40.79028000",
-      "longitude": "44.18664000"
+      "longitude": "44.18664000",
+      "locales": [
+         {
+            "AR": "جراشين"
+         }
+      ]
    },
    {
       "name": "Lerrnants’k’",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "40.79532000",
-      "longitude": "44.27435000"
+      "longitude": "44.27435000",
+      "locales": [
+         {
+            "AR": "ليرننتسك"
+         }
+      ]
    },
    {
       "name": "Lerrnapat",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "40.81538000",
-      "longitude": "44.39344000"
+      "longitude": "44.39344000",
+      "locales": [
+         {
+            "AR": "ليرنابات"
+         }
+      ]
    },
    {
       "name": "Lerrnavan",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "40.78820000",
-      "longitude": "44.16024000"
+      "longitude": "44.16024000",
+      "locales": [
+         {
+            "AR": "ليرنافان"
+         }
+      ]
    },
    {
       "name": "Lorut",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "40.93717000",
-      "longitude": "44.77142000"
+      "longitude": "44.77142000",
+      "locales": [
+         {
+            "AR": "لوروت"
+         }
+      ]
    },
    {
       "name": "Margahovit",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "40.73381000",
-      "longitude": "44.68474000"
+      "longitude": "44.68474000",
+      "locales": [
+         {
+            "AR": "مارغاهوفيت"
+         }
+      ]
    },
    {
       "name": "Mets Parni",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "40.83472000",
-      "longitude": "44.11108000"
+      "longitude": "44.11108000",
+      "locales": [
+         {
+            "AR": "ميتس بارني"
+         }
+      ]
    },
    {
       "name": "Metsavan",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "41.20156000",
-      "longitude": "44.22877000"
+      "longitude": "44.22877000",
+      "locales": [
+         {
+            "AR": "ميتسافان"
+         }
+      ]
    },
    {
       "name": "Norashen",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "41.18886000",
-      "longitude": "44.33336000"
+      "longitude": "44.33336000",
+      "locales": [
+         {
+            "AR": "نوراشن"
+         }
+      ]
    },
    {
       "name": "Odzun",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "41.05321000",
-      "longitude": "44.61341000"
+      "longitude": "44.61341000",
+      "locales": [
+         {
+            "AR": "أودزون"
+         }
+      ]
    },
    {
       "name": "Sarahart’",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "40.87043000",
-      "longitude": "44.21407000"
+      "longitude": "44.21407000",
+      "locales": [
+         {
+            "AR": "سارارت"
+         }
+      ]
    },
    {
       "name": "Saramej",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "40.77487000",
-      "longitude": "44.22220000"
+      "longitude": "44.22220000",
+      "locales": [
+         {
+            "AR": "سارامج"
+         }
+      ]
    },
    {
       "name": "Shahumyan",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "40.77482000",
-      "longitude": "44.54596000"
+      "longitude": "44.54596000",
+      "locales": [
+         {
+            "AR": "شاهوميان"
+         }
+      ]
    },
    {
       "name": "Shirakamut",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "40.86056000",
-      "longitude": "44.15278000"
+      "longitude": "44.15278000",
+      "locales": [
+         {
+            "AR": "شيراكاموت"
+         }
+      ]
    },
    {
       "name": "Shnogh",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "41.14693000",
-      "longitude": "44.84043000"
+      "longitude": "44.84043000",
+      "locales": [
+         {
+            "AR": "شنوج"
+         }
+      ]
    },
    {
       "name": "Spitak",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "40.83221000",
-      "longitude": "44.26731000"
+      "longitude": "44.26731000",
+      "locales": [
+         {
+            "AR": "سبيتاك"
+         }
+      ]
    },
    {
       "name": "Step’anavan",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "41.00995000",
-      "longitude": "44.38531000"
+      "longitude": "44.38531000",
+      "locales": [
+         {
+            "AR": "ستيبانفان"
+         }
+      ]
    },
    {
       "name": "Tashir",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "41.12072000",
-      "longitude": "44.28462000"
+      "longitude": "44.28462000",
+      "locales": [
+         {
+            "AR": "تاشير"
+         }
+      ]
    },
    {
       "name": "Tsaghkaber",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "40.79849000",
-      "longitude": "44.10144000"
+      "longitude": "44.10144000",
+      "locales": [
+         {
+            "AR": "تسغكبير"
+         }
+      ]
    },
    {
       "name": "Urrut",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "41.06778000",
-      "longitude": "44.39628000"
+      "longitude": "44.39628000",
+      "locales": [
+         {
+            "AR": "أوروت"
+         }
+      ]
    },
    {
       "name": "Vahagni",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "40.90698000",
-      "longitude": "44.60873000"
+      "longitude": "44.60873000",
+      "locales": [
+         {
+            "AR": "فاهاجني"
+         }
+      ]
    },
    {
       "name": "Vanadzor",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "40.80456000",
-      "longitude": "44.49390000"
+      "longitude": "44.49390000",
+      "locales": [
+         {
+            "AR": "فانادزور"
+         }
+      ]
    },
    {
       "name": "Vardablur",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "40.97083000",
-      "longitude": "44.50889000"
+      "longitude": "44.50889000",
+      "locales": [
+         {
+            "AR": "فاردابلور"
+         }
+      ]
    },
    {
       "name": "Yeghegnut",
       "countryCode": "AM",
       "stateCode": "LO",
       "latitude": "40.90302000",
-      "longitude": "44.63155000"
+      "longitude": "44.63155000",
+      "locales": [
+         {
+            "AR": "الجوز"
+         }
+      ]
    }
 ]

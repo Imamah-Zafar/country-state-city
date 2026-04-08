@@ -4,41 +4,71 @@
       "countryCode": "TN",
       "stateCode": "34",
       "latitude": "36.35251000",
-      "longitude": "9.62175000"
+      "longitude": "9.62175000",
+      "locales": [
+         {
+            "AR": "بو عرادة"
+         }
+      ]
    },
    {
       "name": "Gafour",
       "countryCode": "TN",
       "stateCode": "34",
       "latitude": "36.32045000",
-      "longitude": "9.32424000"
+      "longitude": "9.32424000",
+      "locales": [
+         {
+            "AR": "غفور"
+         }
+      ]
    },
    {
       "name": "Kesra",
       "countryCode": "TN",
       "stateCode": "34",
       "latitude": "35.81363000",
-      "longitude": "9.36434000"
+      "longitude": "9.36434000",
+      "locales": [
+         {
+            "AR": "كسرى"
+         }
+      ]
    },
    {
       "name": "Le Krib",
       "countryCode": "TN",
       "stateCode": "34",
       "latitude": "36.32802000",
-      "longitude": "9.13613000"
+      "longitude": "9.13613000",
+      "locales": [
+         {
+            "AR": "لو كريب"
+         }
+      ]
    },
    {
       "name": "Maktar",
       "countryCode": "TN",
       "stateCode": "34",
       "latitude": "35.85798000",
-      "longitude": "9.20072000"
+      "longitude": "9.20072000",
+      "locales": [
+         {
+            "AR": "مختار"
+         }
+      ]
    },
    {
       "name": "Siliana",
       "countryCode": "TN",
       "stateCode": "34",
       "latitude": "36.08497000",
-      "longitude": "9.37082000"
+      "longitude": "9.37082000",
+      "locales": [
+         {
+            "AR": "سليانة"
+         }
+      ]
    }
 ]

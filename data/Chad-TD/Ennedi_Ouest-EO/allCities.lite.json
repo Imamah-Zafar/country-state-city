@@ -2,6 +2,11 @@
    {
       "name": "Fada",
       "countryCode": "TD",
-      "stateCode": "EO"
+      "stateCode": "EO",
+      "locales": [
+         {
+            "AR": "فادا"
+         }
+      ]
    }
 ]

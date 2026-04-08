@@ -2,106 +2,211 @@
    {
       "name": "Orkhon Province",
       "isoCode": "035",
-      "countryCode": "MN"
+      "countryCode": "MN",
+      "locales": [
+         {
+            "AR": "مقاطعة أورخون"
+         }
+      ]
    },
    {
       "name": "Darkhan-Uul Province",
       "isoCode": "037",
-      "countryCode": "MN"
+      "countryCode": "MN",
+      "locales": [
+         {
+            "AR": "مقاطعة درخان-أول"
+         }
+      ]
    },
    {
       "name": "Khentii Province",
       "isoCode": "039",
-      "countryCode": "MN"
+      "countryCode": "MN",
+      "locales": [
+         {
+            "AR": "مقاطعة خينتي"
+         }
+      ]
    },
    {
       "name": "Khövsgöl Province",
       "isoCode": "041",
-      "countryCode": "MN"
+      "countryCode": "MN",
+      "locales": [
+         {
+            "AR": "مقاطعة خوفسغول"
+         }
+      ]
    },
    {
       "name": "Khovd Province",
       "isoCode": "043",
-      "countryCode": "MN"
+      "countryCode": "MN",
+      "locales": [
+         {
+            "AR": "محافظة خوفد"
+         }
+      ]
    },
    {
       "name": "Uvs Province",
       "isoCode": "046",
-      "countryCode": "MN"
+      "countryCode": "MN",
+      "locales": [
+         {
+            "AR": "مقاطعة يو في إس"
+         }
+      ]
    },
    {
       "name": "Töv Province",
       "isoCode": "047",
-      "countryCode": "MN"
+      "countryCode": "MN",
+      "locales": [
+         {
+            "AR": "مقاطعة طوف"
+         }
+      ]
    },
    {
       "name": "Selenge Province",
       "isoCode": "049",
-      "countryCode": "MN"
+      "countryCode": "MN",
+      "locales": [
+         {
+            "AR": "مقاطعة سيلينجي"
+         }
+      ]
    },
    {
       "name": "Sükhbaatar Province",
       "isoCode": "051",
-      "countryCode": "MN"
+      "countryCode": "MN",
+      "locales": [
+         {
+            "AR": "مقاطعة سخباتار"
+         }
+      ]
    },
    {
       "name": "Ömnögovi Province",
       "isoCode": "053",
-      "countryCode": "MN"
+      "countryCode": "MN",
+      "locales": [
+         {
+            "AR": "مقاطعة أومنوغوفي"
+         }
+      ]
    },
    {
       "name": "Övörkhangai Province",
       "isoCode": "055",
-      "countryCode": "MN"
+      "countryCode": "MN",
+      "locales": [
+         {
+            "AR": "مقاطعة أوفورخانغاي"
+         }
+      ]
    },
    {
       "name": "Zavkhan Province",
       "isoCode": "057",
-      "countryCode": "MN"
+      "countryCode": "MN",
+      "locales": [
+         {
+            "AR": "مقاطعة زافخان"
+         }
+      ]
    },
    {
       "name": "Dundgovi Province",
       "isoCode": "059",
-      "countryCode": "MN"
+      "countryCode": "MN",
+      "locales": [
+         {
+            "AR": "مقاطعة دوندجوفي"
+         }
+      ]
    },
    {
       "name": "Dornod Province",
       "isoCode": "061",
-      "countryCode": "MN"
+      "countryCode": "MN",
+      "locales": [
+         {
+            "AR": "مقاطعة دورنود"
+         }
+      ]
    },
    {
       "name": "Dornogovi Province",
       "isoCode": "063",
-      "countryCode": "MN"
+      "countryCode": "MN",
+      "locales": [
+         {
+            "AR": "مقاطعة دورنوغوفي"
+         }
+      ]
    },
    {
       "name": "Govisümber Province",
       "isoCode": "064",
-      "countryCode": "MN"
+      "countryCode": "MN",
+      "locales": [
+         {
+            "AR": "مقاطعة غوفيزومبر"
+         }
+      ]
    },
    {
       "name": "Govi-Altai Province",
       "isoCode": "065",
-      "countryCode": "MN"
+      "countryCode": "MN",
+      "locales": [
+         {
+            "AR": "مقاطعة جوفي ألتاي"
+         }
+      ]
    },
    {
       "name": "Bulgan Province",
       "isoCode": "067",
-      "countryCode": "MN"
+      "countryCode": "MN",
+      "locales": [
+         {
+            "AR": "مقاطعة بولجان"
+         }
+      ]
    },
    {
       "name": "Bayankhongor Province",
       "isoCode": "069",
-      "countryCode": "MN"
+      "countryCode": "MN",
+      "locales": [
+         {
+            "AR": "مقاطعة بايانخونجور"
+         }
+      ]
    },
    {
       "name": "Bayan-Ölgii Province",
       "isoCode": "071",
-      "countryCode": "MN"
+      "countryCode": "MN",
+      "locales": [
+         {
+            "AR": "مقاطعة بيان أولجي"
+         }
+      ]
    },
    {
       "name": "Arkhangai Province",
       "isoCode": "073",
-      "countryCode": "MN"
+      "countryCode": "MN",
+      "locales": [
+         {
+            "AR": "مقاطعة أرخانغاي"
+         }
+      ]
    }
 ]

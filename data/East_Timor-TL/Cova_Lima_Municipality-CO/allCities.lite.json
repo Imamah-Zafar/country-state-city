@@ -2,26 +2,51 @@
    {
       "name": "Fatumean",
       "countryCode": "TL",
-      "stateCode": "CO"
+      "stateCode": "CO",
+      "locales": [
+         {
+            "AR": "فاتوميان"
+         }
+      ]
    },
    {
       "name": "Fohorem",
       "countryCode": "TL",
-      "stateCode": "CO"
+      "stateCode": "CO",
+      "locales": [
+         {
+            "AR": "فوهريم"
+         }
+      ]
    },
    {
       "name": "Maucatar",
       "countryCode": "TL",
-      "stateCode": "CO"
+      "stateCode": "CO",
+      "locales": [
+         {
+            "AR": "موكاتار"
+         }
+      ]
    },
    {
       "name": "Suai",
       "countryCode": "TL",
-      "stateCode": "CO"
+      "stateCode": "CO",
+      "locales": [
+         {
+            "AR": "سواي"
+         }
+      ]
    },
    {
       "name": "Tilomar",
       "countryCode": "TL",
-      "stateCode": "CO"
+      "stateCode": "CO",
+      "locales": [
+         {
+            "AR": "تيلومار"
+         }
+      ]
    }
 ]

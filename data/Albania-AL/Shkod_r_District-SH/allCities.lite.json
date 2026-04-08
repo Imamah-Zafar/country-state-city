@@ -2,56 +2,111 @@
    {
       "name": "Bashkia Malësi e Madhe",
       "countryCode": "AL",
-      "stateCode": "SH"
+      "stateCode": "SH",
+      "locales": [
+         {
+            "AR": "باشكيا ماليسي إي مادهي"
+         }
+      ]
    },
    {
       "name": "Bashkia Pukë",
       "countryCode": "AL",
-      "stateCode": "SH"
+      "stateCode": "SH",
+      "locales": [
+         {
+            "AR": "باشكيا بوكي"
+         }
+      ]
    },
    {
       "name": "Bashkia Vau i Dejës",
       "countryCode": "AL",
-      "stateCode": "SH"
+      "stateCode": "SH",
+      "locales": [
+         {
+            "AR": "باشكيا فاو إي ديجيس"
+         }
+      ]
    },
    {
       "name": "Fushë-Arrëz",
       "countryCode": "AL",
-      "stateCode": "SH"
+      "stateCode": "SH",
+      "locales": [
+         {
+            "AR": "فوشي أريز"
+         }
+      ]
    },
    {
       "name": "Koplik",
       "countryCode": "AL",
-      "stateCode": "SH"
+      "stateCode": "SH",
+      "locales": [
+         {
+            "AR": "كوبليك"
+         }
+      ]
    },
    {
       "name": "Pukë",
       "countryCode": "AL",
-      "stateCode": "SH"
+      "stateCode": "SH",
+      "locales": [
+         {
+            "AR": "تقيؤ"
+         }
+      ]
    },
    {
       "name": "Rrethi i Malësia e Madhe",
       "countryCode": "AL",
-      "stateCode": "SH"
+      "stateCode": "SH",
+      "locales": [
+         {
+            "AR": "Rrethi i Malësia e Madhe"
+         }
+      ]
    },
    {
       "name": "Rrethi i Shkodrës",
       "countryCode": "AL",
-      "stateCode": "SH"
+      "stateCode": "SH",
+      "locales": [
+         {
+            "AR": "ريثي وشكودريس"
+         }
+      ]
    },
    {
       "name": "Shkodër",
       "countryCode": "AL",
-      "stateCode": "SH"
+      "stateCode": "SH",
+      "locales": [
+         {
+            "AR": "شكودر"
+         }
+      ]
    },
    {
       "name": "Vau i Dejës",
       "countryCode": "AL",
-      "stateCode": "SH"
+      "stateCode": "SH",
+      "locales": [
+         {
+            "AR": "فاو و ديجيس"
+         }
+      ]
    },
    {
       "name": "Vukatanë",
       "countryCode": "AL",
-      "stateCode": "SH"
+      "stateCode": "SH",
+      "locales": [
+         {
+            "AR": "فوكاتاني"
+         }
+      ]
    }
 ]

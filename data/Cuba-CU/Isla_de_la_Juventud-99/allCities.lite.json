@@ -2,6 +2,11 @@
    {
       "name": "Nueva Gerona",
       "countryCode": "CU",
-      "stateCode": "99"
+      "stateCode": "99",
+      "locales": [
+         {
+            "AR": "نويفا جيرونا"
+         }
+      ]
    }
 ]

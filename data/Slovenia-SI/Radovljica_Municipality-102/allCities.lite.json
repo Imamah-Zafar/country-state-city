@@ -2,11 +2,21 @@
    {
       "name": "Lesce",
       "countryCode": "SI",
-      "stateCode": "102"
+      "stateCode": "102",
+      "locales": [
+         {
+            "AR": "ليسي"
+         }
+      ]
    },
    {
       "name": "Radovljica",
       "countryCode": "SI",
-      "stateCode": "102"
+      "stateCode": "102",
+      "locales": [
+         {
+            "AR": "رادوفلجيكا"
+         }
+      ]
    }
 ]

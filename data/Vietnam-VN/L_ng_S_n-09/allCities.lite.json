@@ -2,41 +2,81 @@
    {
       "name": "Huyện Bình Gia",
       "countryCode": "VN",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "هوين بينه جيا"
+         }
+      ]
    },
    {
       "name": "Huyện Bắc Sơn",
       "countryCode": "VN",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "هوين بيك سون"
+         }
+      ]
    },
    {
       "name": "Huyện Cao Lộc",
       "countryCode": "VN",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "هوين كاو ليك"
+         }
+      ]
    },
    {
       "name": "Huyện Chi Lăng",
       "countryCode": "VN",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "هوين تشي لانج"
+         }
+      ]
    },
    {
       "name": "Huyện Hũu Lũng",
       "countryCode": "VN",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "هوين هوو لونج"
+         }
+      ]
    },
    {
       "name": "Huyện Vặn Quan",
       "countryCode": "VN",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "هوين فان تشيوان"
+         }
+      ]
    },
    {
       "name": "Huyện Đình Lập",
       "countryCode": "VN",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "هوين دنه لوب"
+         }
+      ]
    },
    {
       "name": "Lạng Sơn",
       "countryCode": "VN",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "لانج سون"
+         }
+      ]
    }
 ]

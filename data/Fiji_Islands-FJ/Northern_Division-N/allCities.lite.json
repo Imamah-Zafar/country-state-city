@@ -2,21 +2,41 @@
    {
       "name": "Bua Province",
       "countryCode": "FJ",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "مقاطعة بوا"
+         }
+      ]
    },
    {
       "name": "Cakaudrove Province",
       "countryCode": "FJ",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "مقاطعة كاكاودروف"
+         }
+      ]
    },
    {
       "name": "Labasa",
       "countryCode": "FJ",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "لاباسا"
+         }
+      ]
    },
    {
       "name": "Macuata Province",
       "countryCode": "FJ",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "مقاطعة ماكواتا"
+         }
+      ]
    }
 ]

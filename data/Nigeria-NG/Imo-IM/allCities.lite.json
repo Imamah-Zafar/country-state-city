@@ -2,31 +2,61 @@
    {
       "name": "Iho",
       "countryCode": "NG",
-      "stateCode": "IM"
+      "stateCode": "IM",
+      "locales": [
+         {
+            "AR": "ايهو"
+         }
+      ]
    },
    {
       "name": "Oguta",
       "countryCode": "NG",
-      "stateCode": "IM"
+      "stateCode": "IM",
+      "locales": [
+         {
+            "AR": "أوجوتا"
+         }
+      ]
    },
    {
       "name": "Okigwe",
       "countryCode": "NG",
-      "stateCode": "IM"
+      "stateCode": "IM",
+      "locales": [
+         {
+            "AR": "أوكيغوي"
+         }
+      ]
    },
    {
       "name": "Orlu",
       "countryCode": "NG",
-      "stateCode": "IM"
+      "stateCode": "IM",
+      "locales": [
+         {
+            "AR": "أورلو"
+         }
+      ]
    },
    {
       "name": "Orodo",
       "countryCode": "NG",
-      "stateCode": "IM"
+      "stateCode": "IM",
+      "locales": [
+         {
+            "AR": "أورودو"
+         }
+      ]
    },
    {
       "name": "Owerri",
       "countryCode": "NG",
-      "stateCode": "IM"
+      "stateCode": "IM",
+      "locales": [
+         {
+            "AR": "أويري"
+         }
+      ]
    }
 ]

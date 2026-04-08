@@ -2,16 +2,31 @@
    {
       "name": "Al Karāmah",
       "countryCode": "JO",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "الكرامة"
+         }
+      ]
    },
    {
       "name": "As Salţ",
       "countryCode": "JO",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "كما سالت"
+         }
+      ]
    },
    {
       "name": "Yarqā",
       "countryCode": "JO",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "يرقا"
+         }
+      ]
    }
 ]

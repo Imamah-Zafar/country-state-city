@@ -2,6 +2,11 @@
    {
       "name": "Gobabis",
       "countryCode": "NA",
-      "stateCode": "OH"
+      "stateCode": "OH",
+      "locales": [
+         {
+            "AR": "جوبابيس"
+         }
+      ]
    }
 ]

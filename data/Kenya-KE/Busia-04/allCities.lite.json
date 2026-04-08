@@ -2,31 +2,61 @@
    {
       "name": "Busia",
       "countryCode": "KE",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "بوسيا"
+         }
+      ]
    },
    {
       "name": "Luanda",
       "countryCode": "KE",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "لواندا"
+         }
+      ]
    },
    {
       "name": "Lugulu",
       "countryCode": "KE",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "لوجولو"
+         }
+      ]
    },
    {
       "name": "Malaba",
       "countryCode": "KE",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "مالابا"
+         }
+      ]
    },
    {
       "name": "Nambare",
       "countryCode": "KE",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "نامباري"
+         }
+      ]
    },
    {
       "name": "Port Victoria",
       "countryCode": "KE",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "بورت فيكتوريا"
+         }
+      ]
    }
 ]

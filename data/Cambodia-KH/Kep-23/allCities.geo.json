@@ -4,13 +4,23 @@
       "countryCode": "KH",
       "stateCode": "23",
       "latitude": "10.48291000",
-      "longitude": "104.31672000"
+      "longitude": "104.31672000",
+      "locales": [
+         {
+            "AR": "كرونج كيب"
+         }
+      ]
    },
    {
       "name": "Srŏk Dâmnăk Châng’aeur",
       "countryCode": "KH",
       "stateCode": "23",
       "latitude": "10.53394000",
-      "longitude": "104.34855000"
+      "longitude": "104.34855000",
+      "locales": [
+         {
+            "AR": "سروك دامناك تشانجيور"
+         }
+      ]
    }
 ]

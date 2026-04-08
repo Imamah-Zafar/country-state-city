@@ -2,6 +2,11 @@
    {
       "name": "Labuan",
       "countryCode": "MY",
-      "stateCode": "15"
+      "stateCode": "15",
+      "locales": [
+         {
+            "AR": "لابوان"
+         }
+      ]
    }
 ]

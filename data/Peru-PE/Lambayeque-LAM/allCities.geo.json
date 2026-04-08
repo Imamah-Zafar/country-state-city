@@ -4,160 +4,275 @@
       "countryCode": "PE",
       "stateCode": "LAM",
       "latitude": "-6.77137000",
-      "longitude": "-79.84088000"
+      "longitude": "-79.84088000",
+      "locales": [
+         {
+            "AR": "تشيكلايو"
+         }
+      ]
    },
    {
       "name": "Chongoyape",
       "countryCode": "PE",
       "stateCode": "LAM",
       "latitude": "-6.64056000",
-      "longitude": "-79.38917000"
+      "longitude": "-79.38917000",
+      "locales": [
+         {
+            "AR": "تشونغويابي"
+         }
+      ]
    },
    {
       "name": "Eten",
       "countryCode": "PE",
       "stateCode": "LAM",
       "latitude": "-6.90806000",
-      "longitude": "-79.86417000"
+      "longitude": "-79.86417000",
+      "locales": [
+         {
+            "AR": "إيتن"
+         }
+      ]
    },
    {
       "name": "Ferreñafe",
       "countryCode": "PE",
       "stateCode": "LAM",
       "latitude": "-6.63889000",
-      "longitude": "-79.78889000"
+      "longitude": "-79.78889000",
+      "locales": [
+         {
+            "AR": "فيرينافي"
+         }
+      ]
    },
    {
       "name": "Jayanca",
       "countryCode": "PE",
       "stateCode": "LAM",
       "latitude": "-6.39083000",
-      "longitude": "-79.82194000"
+      "longitude": "-79.82194000",
+      "locales": [
+         {
+            "AR": "جايانكا"
+         }
+      ]
    },
    {
       "name": "Lambayeque",
       "countryCode": "PE",
       "stateCode": "LAM",
       "latitude": "-6.70111000",
-      "longitude": "-79.90611000"
+      "longitude": "-79.90611000",
+      "locales": [
+         {
+            "AR": "لامبايك"
+         }
+      ]
    },
    {
       "name": "Mochumí",
       "countryCode": "PE",
       "stateCode": "LAM",
       "latitude": "-6.54364000",
-      "longitude": "-79.86217000"
+      "longitude": "-79.86217000",
+      "locales": [
+         {
+            "AR": "موتشومي"
+         }
+      ]
    },
    {
       "name": "Monsefú",
       "countryCode": "PE",
       "stateCode": "LAM",
       "latitude": "-6.87431000",
-      "longitude": "-79.86871000"
+      "longitude": "-79.86871000",
+      "locales": [
+         {
+            "AR": "مونسيفو"
+         }
+      ]
    },
    {
       "name": "Motupe",
       "countryCode": "PE",
       "stateCode": "LAM",
       "latitude": "-6.15194000",
-      "longitude": "-79.71417000"
+      "longitude": "-79.71417000",
+      "locales": [
+         {
+            "AR": "موتوب"
+         }
+      ]
    },
    {
       "name": "Mórrope",
       "countryCode": "PE",
       "stateCode": "LAM",
       "latitude": "-6.53536000",
-      "longitude": "-80.01104000"
+      "longitude": "-80.01104000",
+      "locales": [
+         {
+            "AR": "موروب"
+         }
+      ]
    },
    {
       "name": "Olmos",
       "countryCode": "PE",
       "stateCode": "LAM",
       "latitude": "-5.98472000",
-      "longitude": "-79.74528000"
+      "longitude": "-79.74528000",
+      "locales": [
+         {
+            "AR": "أولموس"
+         }
+      ]
    },
    {
       "name": "Oyotún",
       "countryCode": "PE",
       "stateCode": "LAM",
       "latitude": "-6.84438000",
-      "longitude": "-79.30093000"
+      "longitude": "-79.30093000",
+      "locales": [
+         {
+            "AR": "أويتون"
+         }
+      ]
    },
    {
       "name": "Picsi",
       "countryCode": "PE",
       "stateCode": "LAM",
       "latitude": "-6.71778000",
-      "longitude": "-79.76972000"
+      "longitude": "-79.76972000",
+      "locales": [
+         {
+            "AR": "بيكسي"
+         }
+      ]
    },
    {
       "name": "Pimentel",
       "countryCode": "PE",
       "stateCode": "LAM",
       "latitude": "-6.83667000",
-      "longitude": "-79.93417000"
+      "longitude": "-79.93417000",
+      "locales": [
+         {
+            "AR": "بيمنتل"
+         }
+      ]
    },
    {
       "name": "Provincia de Chiclayo",
       "countryCode": "PE",
       "stateCode": "LAM",
       "latitude": "-6.76667000",
-      "longitude": "-79.85000000"
+      "longitude": "-79.85000000",
+      "locales": [
+         {
+            "AR": "مقاطعة تشيكلايو"
+         }
+      ]
    },
    {
       "name": "Provincia de Ferreñafe",
       "countryCode": "PE",
       "stateCode": "LAM",
       "latitude": "-6.33333000",
-      "longitude": "-79.50000000"
+      "longitude": "-79.50000000",
+      "locales": [
+         {
+            "AR": "مقاطعة دي فيرينافي"
+         }
+      ]
    },
    {
       "name": "Provincia de Lambayeque",
       "countryCode": "PE",
       "stateCode": "LAM",
       "latitude": "-6.08333000",
-      "longitude": "-80.08333000"
+      "longitude": "-80.08333000",
+      "locales": [
+         {
+            "AR": "مقاطعة لامبايك"
+         }
+      ]
    },
    {
       "name": "Pueblo Nuevo",
       "countryCode": "PE",
       "stateCode": "LAM",
       "latitude": "-5.71667000",
-      "longitude": "-79.88333000"
+      "longitude": "-79.88333000",
+      "locales": [
+         {
+            "AR": "بويبلو نويفو"
+         }
+      ]
    },
    {
       "name": "Reque",
       "countryCode": "PE",
       "stateCode": "LAM",
       "latitude": "-6.86556000",
-      "longitude": "-79.81778000"
+      "longitude": "-79.81778000",
+      "locales": [
+         {
+            "AR": "طلب"
+         }
+      ]
    },
    {
       "name": "San José",
       "countryCode": "PE",
       "stateCode": "LAM",
       "latitude": "-6.73813000",
-      "longitude": "-79.82750000"
+      "longitude": "-79.82750000",
+      "locales": [
+         {
+            "AR": "سان خوسيه"
+         }
+      ]
    },
    {
       "name": "Santa Rosa",
       "countryCode": "PE",
       "stateCode": "LAM",
       "latitude": "-6.75772000",
-      "longitude": "-79.82747000"
+      "longitude": "-79.82747000",
+      "locales": [
+         {
+            "AR": "سانتا روزا"
+         }
+      ]
    },
    {
       "name": "Saña",
       "countryCode": "PE",
       "stateCode": "LAM",
       "latitude": "-6.91888000",
-      "longitude": "-79.58200000"
+      "longitude": "-79.58200000",
+      "locales": [
+         {
+            "AR": "سانيا"
+         }
+      ]
    },
    {
       "name": "Túcume",
       "countryCode": "PE",
       "stateCode": "LAM",
       "latitude": "-6.50637000",
-      "longitude": "-79.85725000"
+      "longitude": "-79.85725000",
+      "locales": [
+         {
+            "AR": "توكوم"
+         }
+      ]
    }
 ]

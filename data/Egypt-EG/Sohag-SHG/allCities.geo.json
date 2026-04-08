@@ -4,62 +4,107 @@
       "countryCode": "EG",
       "stateCode": "SHG",
       "latitude": "26.56217000",
-      "longitude": "31.74503000"
+      "longitude": "31.74503000",
+      "locales": [
+         {
+            "AR": "اخميم"
+         }
+      ]
    },
    {
       "name": "Al Balyanā",
       "countryCode": "EG",
       "stateCode": "SHG",
       "latitude": "26.23568000",
-      "longitude": "32.00347000"
+      "longitude": "32.00347000",
+      "locales": [
+         {
+            "AR": "البلينا"
+         }
+      ]
    },
    {
       "name": "Al Manshāh",
       "countryCode": "EG",
       "stateCode": "SHG",
       "latitude": "26.47686000",
-      "longitude": "31.80350000"
+      "longitude": "31.80350000",
+      "locales": [
+         {
+            "AR": "المنشاه"
+         }
+      ]
    },
    {
       "name": "Jirjā",
       "countryCode": "EG",
       "stateCode": "SHG",
       "latitude": "26.33826000",
-      "longitude": "31.89161000"
+      "longitude": "31.89161000",
+      "locales": [
+         {
+            "AR": "جرجا"
+         }
+      ]
    },
    {
       "name": "Juhaynah",
       "countryCode": "EG",
       "stateCode": "SHG",
       "latitude": "26.67319000",
-      "longitude": "31.49760000"
+      "longitude": "31.49760000",
+      "locales": [
+         {
+            "AR": "جهينة"
+         }
+      ]
    },
    {
       "name": "Markaz Jirjā",
       "countryCode": "EG",
       "stateCode": "SHG",
       "latitude": "26.30683000",
-      "longitude": "31.84574000"
+      "longitude": "31.84574000",
+      "locales": [
+         {
+            "AR": "مركز جرجا"
+         }
+      ]
    },
    {
       "name": "Markaz Sūhāj",
       "countryCode": "EG",
       "stateCode": "SHG",
       "latitude": "26.53948000",
-      "longitude": "31.67524000"
+      "longitude": "31.67524000",
+      "locales": [
+         {
+            "AR": "مركز سوهاج"
+         }
+      ]
    },
    {
       "name": "Sohag",
       "countryCode": "EG",
       "stateCode": "SHG",
       "latitude": "26.55695000",
-      "longitude": "31.69478000"
+      "longitude": "31.69478000",
+      "locales": [
+         {
+            "AR": "سوهاج"
+         }
+      ]
    },
    {
       "name": "Ţahţā",
       "countryCode": "EG",
       "stateCode": "SHG",
       "latitude": "26.76930000",
-      "longitude": "31.50214000"
+      "longitude": "31.50214000",
+      "locales": [
+         {
+            "AR": "طهطا"
+         }
+      ]
    }
 ]

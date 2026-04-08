@@ -2,11 +2,21 @@
    {
       "name": "Huyện Châu Thành A",
       "countryCode": "VN",
-      "stateCode": "73"
+      "stateCode": "73",
+      "locales": [
+         {
+            "AR": "هوين تشاو ثانه أ"
+         }
+      ]
    },
    {
       "name": "Vị Thanh",
       "countryCode": "VN",
-      "stateCode": "73"
+      "stateCode": "73",
+      "locales": [
+         {
+            "AR": "في ثانه"
+         }
+      ]
    }
 ]

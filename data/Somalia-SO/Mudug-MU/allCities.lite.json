@@ -2,16 +2,31 @@
    {
       "name": "Gaalkacyo",
       "countryCode": "SO",
-      "stateCode": "MU"
+      "stateCode": "MU",
+      "locales": [
+         {
+            "AR": "جالكاكيو"
+         }
+      ]
    },
    {
       "name": "Hobyo",
       "countryCode": "SO",
-      "stateCode": "MU"
+      "stateCode": "MU",
+      "locales": [
+         {
+            "AR": "هوبيو"
+         }
+      ]
    },
    {
       "name": "Xarardheere",
       "countryCode": "SO",
-      "stateCode": "MU"
+      "stateCode": "MU",
+      "locales": [
+         {
+            "AR": "زارارديري"
+         }
+      ]
    }
 ]

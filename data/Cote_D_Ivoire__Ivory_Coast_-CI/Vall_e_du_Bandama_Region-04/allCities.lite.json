@@ -2,41 +2,81 @@
    {
       "name": "Botro",
       "countryCode": "CI",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "بوترو"
+         }
+      ]
    },
    {
       "name": "Bouaké",
       "countryCode": "CI",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "بواكي"
+         }
+      ]
    },
    {
       "name": "Béoumi",
       "countryCode": "CI",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "بيومي"
+         }
+      ]
    },
    {
       "name": "Dabakala",
       "countryCode": "CI",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "داباكالا"
+         }
+      ]
    },
    {
       "name": "Gbêkê",
       "countryCode": "CI",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "غبيكي"
+         }
+      ]
    },
    {
       "name": "Hambol",
       "countryCode": "CI",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "هامبول"
+         }
+      ]
    },
    {
       "name": "Katiola",
       "countryCode": "CI",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "كاتيولا"
+         }
+      ]
    },
    {
       "name": "Sakassou",
       "countryCode": "CI",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "ساكاسو"
+         }
+      ]
    }
 ]

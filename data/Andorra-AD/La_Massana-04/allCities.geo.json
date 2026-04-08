@@ -4,13 +4,23 @@
       "countryCode": "AD",
       "stateCode": "04",
       "latitude": "42.57205000",
-      "longitude": "1.48453000"
+      "longitude": "1.48453000",
+      "locales": [
+         {
+            "AR": "أرينسال"
+         }
+      ]
    },
    {
       "name": "la Massana",
       "countryCode": "AD",
       "stateCode": "04",
       "latitude": "42.54499000",
-      "longitude": "1.51483000"
+      "longitude": "1.51483000",
+      "locales": [
+         {
+            "AR": "لا ماسانا"
+         }
+      ]
    }
 ]

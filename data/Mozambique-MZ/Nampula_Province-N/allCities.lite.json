@@ -2,26 +2,51 @@
    {
       "name": "António Enes",
       "countryCode": "MZ",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "أنطونيو أنيس"
+         }
+      ]
    },
    {
       "name": "Ilha de Moçambique",
       "countryCode": "MZ",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "إيلها دي موزمبيق"
+         }
+      ]
    },
    {
       "name": "Mutuáli",
       "countryCode": "MZ",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "المتبادلة"
+         }
+      ]
    },
    {
       "name": "Nacala",
       "countryCode": "MZ",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "ناكالا"
+         }
+      ]
    },
    {
       "name": "Nampula",
       "countryCode": "MZ",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "نامبولا"
+         }
+      ]
    }
 ]

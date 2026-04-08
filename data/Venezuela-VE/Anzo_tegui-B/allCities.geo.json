@@ -4,69 +4,119 @@
       "countryCode": "VE",
       "stateCode": "B",
       "latitude": "9.42958000",
-      "longitude": "-64.46428000"
+      "longitude": "-64.46428000",
+      "locales": [
+         {
+            "AR": "أناكو"
+         }
+      ]
    },
    {
       "name": "Aragua de Barcelona",
       "countryCode": "VE",
       "stateCode": "B",
       "latitude": "9.45588000",
-      "longitude": "-64.82928000"
+      "longitude": "-64.82928000",
+      "locales": [
+         {
+            "AR": "أراغوا دي برشلونة"
+         }
+      ]
    },
    {
       "name": "Barcelona",
       "countryCode": "VE",
       "stateCode": "B",
       "latitude": "10.13625000",
-      "longitude": "-64.68618000"
+      "longitude": "-64.68618000",
+      "locales": [
+         {
+            "AR": "برشلونة"
+         }
+      ]
    },
    {
       "name": "Cantaura",
       "countryCode": "VE",
       "stateCode": "B",
       "latitude": "9.30571000",
-      "longitude": "-64.35841000"
+      "longitude": "-64.35841000",
+      "locales": [
+         {
+            "AR": "كانتورا"
+         }
+      ]
    },
    {
       "name": "El Tigre",
       "countryCode": "VE",
       "stateCode": "B",
       "latitude": "8.88902000",
-      "longitude": "-64.25270000"
+      "longitude": "-64.25270000",
+      "locales": [
+         {
+            "AR": "إل تيجري"
+         }
+      ]
    },
    {
       "name": "Municipio José Gregorio Monagas",
       "countryCode": "VE",
       "stateCode": "B",
       "latitude": "7.73874000",
-      "longitude": "-64.71876000"
+      "longitude": "-64.71876000",
+      "locales": [
+         {
+            "AR": "بلدية خوسيه جريجوريو موناجاس"
+         }
+      ]
    },
    {
       "name": "Onoto",
       "countryCode": "VE",
       "stateCode": "B",
       "latitude": "9.59714000",
-      "longitude": "-65.19350000"
+      "longitude": "-65.19350000",
+      "locales": [
+         {
+            "AR": "أونوتو"
+         }
+      ]
    },
    {
       "name": "Puerto La Cruz",
       "countryCode": "VE",
       "stateCode": "B",
       "latitude": "10.21382000",
-      "longitude": "-64.63280000"
+      "longitude": "-64.63280000",
+      "locales": [
+         {
+            "AR": "بويرتو لا كروز"
+         }
+      ]
    },
    {
       "name": "Puerto Píritu",
       "countryCode": "VE",
       "stateCode": "B",
       "latitude": "10.05896000",
-      "longitude": "-65.03698000"
+      "longitude": "-65.03698000",
+      "locales": [
+         {
+            "AR": "بويرتو بيريتو"
+         }
+      ]
    },
    {
       "name": "San José de Guanipa",
       "countryCode": "VE",
       "stateCode": "B",
       "latitude": "8.88724000",
-      "longitude": "-64.16512000"
+      "longitude": "-64.16512000",
+      "locales": [
+         {
+            "AR": "سان خوسيه دي جوانيبا"
+         }
+      ]
    }
 ]

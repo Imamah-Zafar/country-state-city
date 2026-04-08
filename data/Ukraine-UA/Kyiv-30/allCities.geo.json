@@ -4,83 +4,143 @@
       "countryCode": "UA",
       "stateCode": "30",
       "latitude": "50.41333000",
-      "longitude": "30.69305000"
+      "longitude": "30.69305000",
+      "locales": [
+         {
+            "AR": "دارنيتسيا رايون"
+         }
+      ]
    },
    {
       "name": "Desnyans’kyy Rayon",
       "countryCode": "UA",
       "stateCode": "30",
       "latitude": "50.53550000",
-      "longitude": "30.60875000"
+      "longitude": "30.60875000",
+      "locales": [
+         {
+            "AR": "ديسنيانسكي رايون"
+         }
+      ]
    },
    {
       "name": "Dnipro Raion",
       "countryCode": "UA",
       "stateCode": "30",
       "latitude": "50.46756000",
-      "longitude": "30.63194000"
+      "longitude": "30.63194000",
+      "locales": [
+         {
+            "AR": "دنيبرو رايون"
+         }
+      ]
    },
    {
       "name": "Holosiiv Raion",
       "countryCode": "UA",
       "stateCode": "30",
       "latitude": "50.32749000",
-      "longitude": "30.56740000"
+      "longitude": "30.56740000",
+      "locales": [
+         {
+            "AR": "هولوسييف رايون"
+         }
+      ]
    },
    {
       "name": "Kotsyubyns’ke",
       "countryCode": "UA",
       "stateCode": "30",
       "latitude": "50.48836000",
-      "longitude": "30.32957000"
+      "longitude": "30.32957000",
+      "locales": [
+         {
+            "AR": "كوتسيوبينسكي"
+         }
+      ]
    },
    {
       "name": "Kyiv",
       "countryCode": "UA",
       "stateCode": "30",
       "latitude": "50.45466000",
-      "longitude": "30.52380000"
+      "longitude": "30.52380000",
+      "locales": [
+         {
+            "AR": "كييف"
+         }
+      ]
    },
    {
       "name": "Pechersk Raion",
       "countryCode": "UA",
       "stateCode": "30",
       "latitude": "50.41902000",
-      "longitude": "30.56602000"
+      "longitude": "30.56602000",
+      "locales": [
+         {
+            "AR": "بيشيرسك رايون"
+         }
+      ]
    },
    {
       "name": "Podil’s’kyy Rayon",
       "countryCode": "UA",
       "stateCode": "30",
       "latitude": "50.45000000",
-      "longitude": "30.53333000"
+      "longitude": "30.53333000",
+      "locales": [
+         {
+            "AR": "بوديل'كي رايون"
+         }
+      ]
    },
    {
       "name": "Prolisky",
       "countryCode": "UA",
       "stateCode": "30",
       "latitude": "50.39118000",
-      "longitude": "30.78000000"
+      "longitude": "30.78000000",
+      "locales": [
+         {
+            "AR": "بروليسكي"
+         }
+      ]
    },
    {
       "name": "Shevchenkivs’kyy Rayon",
       "countryCode": "UA",
       "stateCode": "30",
       "latitude": "50.43333000",
-      "longitude": "30.51667000"
+      "longitude": "30.51667000",
+      "locales": [
+         {
+            "AR": "شيفشينكيفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Solomianka Rayon",
       "countryCode": "UA",
       "stateCode": "30",
       "latitude": "50.42886000",
-      "longitude": "30.45135000"
+      "longitude": "30.45135000",
+      "locales": [
+         {
+            "AR": "سولوميانكا رايون"
+         }
+      ]
    },
    {
       "name": "Svyatoshyns’kyy Rayon",
       "countryCode": "UA",
       "stateCode": "30",
       "latitude": "50.48533000",
-      "longitude": "30.38050000"
+      "longitude": "30.38050000",
+      "locales": [
+         {
+            "AR": "سفياتوشينسكي رايون"
+         }
+      ]
    }
 ]

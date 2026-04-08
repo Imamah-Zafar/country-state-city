@@ -4,97 +4,167 @@
       "countryCode": "AL",
       "stateCode": "GJ",
       "latitude": "39.98584000",
-      "longitude": "20.30529000"
+      "longitude": "20.30529000",
+      "locales": [
+         {
+            "AR": "باشكيا دروبول"
+         }
+      ]
    },
    {
       "name": "Bashkia Kelcyrë",
       "countryCode": "AL",
       "stateCode": "GJ",
       "latitude": "40.36196000",
-      "longitude": "20.16476000"
+      "longitude": "20.16476000",
+      "locales": [
+         {
+            "AR": "باشكيا كيلسيري"
+         }
+      ]
    },
    {
       "name": "Bashkia Libohovë",
       "countryCode": "AL",
       "stateCode": "GJ",
       "latitude": "40.10754000",
-      "longitude": "20.25753000"
+      "longitude": "20.25753000",
+      "locales": [
+         {
+            "AR": "باشكيا ليبوهوفي"
+         }
+      ]
    },
    {
       "name": "Bashkia Memaliaj",
       "countryCode": "AL",
       "stateCode": "GJ",
       "latitude": "40.41524000",
-      "longitude": "19.96911000"
+      "longitude": "19.96911000",
+      "locales": [
+         {
+            "AR": "باشكيا ميمالياج"
+         }
+      ]
    },
    {
       "name": "Bashkia Përmet",
       "countryCode": "AL",
       "stateCode": "GJ",
       "latitude": "40.23246000",
-      "longitude": "20.41091000"
+      "longitude": "20.41091000",
+      "locales": [
+         {
+            "AR": "باشكيا بيرميت"
+         }
+      ]
    },
    {
       "name": "Bashkia Tepelenë",
       "countryCode": "AL",
       "stateCode": "GJ",
       "latitude": "40.26736000",
-      "longitude": "19.97003000"
+      "longitude": "19.97003000",
+      "locales": [
+         {
+            "AR": "باشكيا تيبيليني"
+         }
+      ]
    },
    {
       "name": "Gjinkar",
       "countryCode": "AL",
       "stateCode": "GJ",
       "latitude": "40.19944000",
-      "longitude": "20.40611000"
+      "longitude": "20.40611000",
+      "locales": [
+         {
+            "AR": "جينكار"
+         }
+      ]
    },
    {
       "name": "Gjirokastër",
       "countryCode": "AL",
       "stateCode": "GJ",
       "latitude": "40.07583000",
-      "longitude": "20.13889000"
+      "longitude": "20.13889000",
+      "locales": [
+         {
+            "AR": "جيروكاستر"
+         }
+      ]
    },
    {
       "name": "Këlcyrë",
       "countryCode": "AL",
       "stateCode": "GJ",
       "latitude": "40.31306000",
-      "longitude": "20.18944000"
+      "longitude": "20.18944000",
+      "locales": [
+         {
+            "AR": "كيلسيري"
+         }
+      ]
    },
    {
       "name": "Lazarat",
       "countryCode": "AL",
       "stateCode": "GJ",
       "latitude": "40.04667000",
-      "longitude": "20.14750000"
+      "longitude": "20.14750000",
+      "locales": [
+         {
+            "AR": "لازارات"
+         }
+      ]
    },
    {
       "name": "Libohovë",
       "countryCode": "AL",
       "stateCode": "GJ",
       "latitude": "40.03111000",
-      "longitude": "20.26306000"
+      "longitude": "20.26306000",
+      "locales": [
+         {
+            "AR": "ليبوهوفي"
+         }
+      ]
    },
    {
       "name": "Memaliaj",
       "countryCode": "AL",
       "stateCode": "GJ",
       "latitude": "40.35167000",
-      "longitude": "19.98028000"
+      "longitude": "19.98028000",
+      "locales": [
+         {
+            "AR": "ميمالياج"
+         }
+      ]
    },
    {
       "name": "Përmet",
       "countryCode": "AL",
       "stateCode": "GJ",
       "latitude": "40.23361000",
-      "longitude": "20.35167000"
+      "longitude": "20.35167000",
+      "locales": [
+         {
+            "AR": "بيرميت"
+         }
+      ]
    },
    {
       "name": "Tepelenë",
       "countryCode": "AL",
       "stateCode": "GJ",
       "latitude": "40.29583000",
-      "longitude": "20.01917000"
+      "longitude": "20.01917000",
+      "locales": [
+         {
+            "AR": "تيبيليني"
+         }
+      ]
    }
 ]

@@ -4,76 +4,131 @@
       "countryCode": "FI",
       "stateCode": "09",
       "latitude": "60.68333000",
-      "longitude": "26.83333000"
+      "longitude": "26.83333000",
+      "locales": [
+         {
+            "AR": "أنجالا"
+         }
+      ]
    },
    {
       "name": "Elimäki",
       "countryCode": "FI",
       "stateCode": "09",
       "latitude": "60.71667000",
-      "longitude": "26.46667000"
+      "longitude": "26.46667000",
+      "locales": [
+         {
+            "AR": "إليماكي"
+         }
+      ]
    },
    {
       "name": "Hamina",
       "countryCode": "FI",
       "stateCode": "09",
       "latitude": "60.56974000",
-      "longitude": "27.19794000"
+      "longitude": "27.19794000",
+      "locales": [
+         {
+            "AR": "هامينا"
+         }
+      ]
    },
    {
       "name": "Iitti",
       "countryCode": "FI",
       "stateCode": "09",
       "latitude": "60.89488000",
-      "longitude": "26.33869000"
+      "longitude": "26.33869000",
+      "locales": [
+         {
+            "AR": "إيتي"
+         }
+      ]
    },
    {
       "name": "Jaala",
       "countryCode": "FI",
       "stateCode": "09",
       "latitude": "61.05251000",
-      "longitude": "26.48117000"
+      "longitude": "26.48117000",
+      "locales": [
+         {
+            "AR": "جالا"
+         }
+      ]
    },
    {
       "name": "Karhula",
       "countryCode": "FI",
       "stateCode": "09",
       "latitude": "60.52156000",
-      "longitude": "26.93125000"
+      "longitude": "26.93125000",
+      "locales": [
+         {
+            "AR": "كارهولا"
+         }
+      ]
    },
    {
       "name": "Kotka",
       "countryCode": "FI",
       "stateCode": "09",
       "latitude": "60.46640000",
-      "longitude": "26.94582000"
+      "longitude": "26.94582000",
+      "locales": [
+         {
+            "AR": "كوتكا"
+         }
+      ]
    },
    {
       "name": "Kouvola",
       "countryCode": "FI",
       "stateCode": "09",
       "latitude": "60.86667000",
-      "longitude": "26.70000000"
+      "longitude": "26.70000000",
+      "locales": [
+         {
+            "AR": "كوفولا"
+         }
+      ]
    },
    {
       "name": "Miehikkälä",
       "countryCode": "FI",
       "stateCode": "09",
       "latitude": "60.66667000",
-      "longitude": "27.70000000"
+      "longitude": "27.70000000",
+      "locales": [
+         {
+            "AR": "ميهيكالا"
+         }
+      ]
    },
    {
       "name": "Pyhtää",
       "countryCode": "FI",
       "stateCode": "09",
       "latitude": "60.49349000",
-      "longitude": "26.54346000"
+      "longitude": "26.54346000",
+      "locales": [
+         {
+            "AR": "بيتا"
+         }
+      ]
    },
    {
       "name": "Virojoki",
       "countryCode": "FI",
       "stateCode": "09",
       "latitude": "60.57940000",
-      "longitude": "27.70354000"
+      "longitude": "27.70354000",
+      "locales": [
+         {
+            "AR": "فيروجوكي"
+         }
+      ]
    }
 ]

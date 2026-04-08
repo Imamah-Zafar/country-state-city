@@ -2,46 +2,91 @@
    {
       "name": "Estuaire Province",
       "isoCode": "1",
-      "countryCode": "GA"
+      "countryCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة إستوير"
+         }
+      ]
    },
    {
       "name": "Haut-Ogooué Province",
       "isoCode": "2",
-      "countryCode": "GA"
+      "countryCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة أوت أوجوي"
+         }
+      ]
    },
    {
       "name": "Moyen-Ogooué Province",
       "isoCode": "3",
-      "countryCode": "GA"
+      "countryCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة موين-أوغوي"
+         }
+      ]
    },
    {
       "name": "Ngounié Province",
       "isoCode": "4",
-      "countryCode": "GA"
+      "countryCode": "GA",
+      "locales": [
+         {
+            "AR": "إقليم نغونييه"
+         }
+      ]
    },
    {
       "name": "Nyanga Province",
       "isoCode": "5",
-      "countryCode": "GA"
+      "countryCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة نيانجا"
+         }
+      ]
    },
    {
       "name": "Ogooué-Ivindo Province",
       "isoCode": "6",
-      "countryCode": "GA"
+      "countryCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة أوغوي إيفيندو"
+         }
+      ]
    },
    {
       "name": "Ogooué-Lolo Province",
       "isoCode": "7",
-      "countryCode": "GA"
+      "countryCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة أوجوي لولو"
+         }
+      ]
    },
    {
       "name": "Ogooué-Maritime Province",
       "isoCode": "8",
-      "countryCode": "GA"
+      "countryCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة أوغوي البحرية"
+         }
+      ]
    },
    {
       "name": "Woleu-Ntem Province",
       "isoCode": "9",
-      "countryCode": "GA"
+      "countryCode": "GA",
+      "locales": [
+         {
+            "AR": "مقاطعة وولو-نتيم"
+         }
+      ]
    }
 ]

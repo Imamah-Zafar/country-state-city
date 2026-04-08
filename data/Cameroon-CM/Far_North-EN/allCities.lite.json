@@ -2,61 +2,121 @@
    {
       "name": "Bogo",
       "countryCode": "CM",
-      "stateCode": "EN"
+      "stateCode": "EN",
+      "locales": [
+         {
+            "AR": "بوجو"
+         }
+      ]
    },
    {
       "name": "Kaélé",
       "countryCode": "CM",
-      "stateCode": "EN"
+      "stateCode": "EN",
+      "locales": [
+         {
+            "AR": "كايلي"
+         }
+      ]
    },
    {
       "name": "Kousséri",
       "countryCode": "CM",
-      "stateCode": "EN"
+      "stateCode": "EN",
+      "locales": [
+         {
+            "AR": "كوسيري"
+         }
+      ]
    },
    {
       "name": "Koza",
       "countryCode": "CM",
-      "stateCode": "EN"
+      "stateCode": "EN",
+      "locales": [
+         {
+            "AR": "كوزا"
+         }
+      ]
    },
    {
       "name": "Makary",
       "countryCode": "CM",
-      "stateCode": "EN"
+      "stateCode": "EN",
+      "locales": [
+         {
+            "AR": "مكاري"
+         }
+      ]
    },
    {
       "name": "Maroua",
       "countryCode": "CM",
-      "stateCode": "EN"
+      "stateCode": "EN",
+      "locales": [
+         {
+            "AR": "مروة"
+         }
+      ]
    },
    {
       "name": "Mayo-Sava",
       "countryCode": "CM",
-      "stateCode": "EN"
+      "stateCode": "EN",
+      "locales": [
+         {
+            "AR": "مايو سافا"
+         }
+      ]
    },
    {
       "name": "Mayo-Tsanaga",
       "countryCode": "CM",
-      "stateCode": "EN"
+      "stateCode": "EN",
+      "locales": [
+         {
+            "AR": "مايو تساناجا"
+         }
+      ]
    },
    {
       "name": "Mindif",
       "countryCode": "CM",
-      "stateCode": "EN"
+      "stateCode": "EN",
+      "locales": [
+         {
+            "AR": "مينديف"
+         }
+      ]
    },
    {
       "name": "Mokolo",
       "countryCode": "CM",
-      "stateCode": "EN"
+      "stateCode": "EN",
+      "locales": [
+         {
+            "AR": "موكولو"
+         }
+      ]
    },
    {
       "name": "Mora",
       "countryCode": "CM",
-      "stateCode": "EN"
+      "stateCode": "EN",
+      "locales": [
+         {
+            "AR": "مورا"
+         }
+      ]
    },
    {
       "name": "Yagoua",
       "countryCode": "CM",
-      "stateCode": "EN"
+      "stateCode": "EN",
+      "locales": [
+         {
+            "AR": "ياغوا"
+         }
+      ]
    }
 ]

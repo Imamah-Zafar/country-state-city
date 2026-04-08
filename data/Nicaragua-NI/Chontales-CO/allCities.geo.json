@@ -4,62 +4,107 @@
       "countryCode": "NI",
       "stateCode": "CO",
       "latitude": "11.97028000",
-      "longitude": "-85.17113000"
+      "longitude": "-85.17113000",
+      "locales": [
+         {
+            "AR": "أكويابا"
+         }
+      ]
    },
    {
       "name": "Comalapa",
       "countryCode": "NI",
       "stateCode": "CO",
       "latitude": "12.28345000",
-      "longitude": "-85.51081000"
+      "longitude": "-85.51081000",
+      "locales": [
+         {
+            "AR": "كومالابا"
+         }
+      ]
    },
    {
       "name": "Cuapa",
       "countryCode": "NI",
       "stateCode": "CO",
       "latitude": "12.26875000",
-      "longitude": "-85.38205000"
+      "longitude": "-85.38205000",
+      "locales": [
+         {
+            "AR": "كوبا"
+         }
+      ]
    },
    {
       "name": "El Ayote",
       "countryCode": "NI",
       "stateCode": "CO",
       "latitude": "12.19046000",
-      "longitude": "-85.28737000"
+      "longitude": "-85.28737000",
+      "locales": [
+         {
+            "AR": "العيوط"
+         }
+      ]
    },
    {
       "name": "Juigalpa",
       "countryCode": "NI",
       "stateCode": "CO",
       "latitude": "12.10629000",
-      "longitude": "-85.36452000"
+      "longitude": "-85.36452000",
+      "locales": [
+         {
+            "AR": "جويغالبا"
+         }
+      ]
    },
    {
       "name": "La Libertad",
       "countryCode": "NI",
       "stateCode": "CO",
       "latitude": "12.21635000",
-      "longitude": "-85.16595000"
+      "longitude": "-85.16595000",
+      "locales": [
+         {
+            "AR": "لا ليبرتاد"
+         }
+      ]
    },
    {
       "name": "Santo Domingo",
       "countryCode": "NI",
       "stateCode": "CO",
       "latitude": "12.26438000",
-      "longitude": "-85.08235000"
+      "longitude": "-85.08235000",
+      "locales": [
+         {
+            "AR": "سانتو دومينغو"
+         }
+      ]
    },
    {
       "name": "Santo Tomás",
       "countryCode": "NI",
       "stateCode": "CO",
       "latitude": "12.06938000",
-      "longitude": "-85.09059000"
+      "longitude": "-85.09059000",
+      "locales": [
+         {
+            "AR": "سانتو توماس"
+         }
+      ]
    },
    {
       "name": "Villa Sandino",
       "countryCode": "NI",
       "stateCode": "CO",
       "latitude": "12.04830000",
-      "longitude": "-84.99362000"
+      "longitude": "-84.99362000",
+      "locales": [
+         {
+            "AR": "فيلا ساندينو"
+         }
+      ]
    }
 ]

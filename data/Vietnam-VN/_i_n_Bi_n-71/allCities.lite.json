@@ -2,31 +2,61 @@
    {
       "name": "Dien Bien Phu",
       "countryCode": "VN",
-      "stateCode": "71"
+      "stateCode": "71",
+      "locales": [
+         {
+            "AR": "ديان بيان فو"
+         }
+      ]
    },
    {
       "name": "Huyện Mường Nhé",
       "countryCode": "VN",
-      "stateCode": "71"
+      "stateCode": "71",
+      "locales": [
+         {
+            "AR": "Huyện Mường Nhé"
+         }
+      ]
    },
    {
       "name": "Huyện Tuần Giáo",
       "countryCode": "VN",
-      "stateCode": "71"
+      "stateCode": "71",
+      "locales": [
+         {
+            "AR": "هوين تون جياو"
+         }
+      ]
    },
    {
       "name": "Huyện Tủa Chùa",
       "countryCode": "VN",
-      "stateCode": "71"
+      "stateCode": "71",
+      "locales": [
+         {
+            "AR": "هوين تو تشوا"
+         }
+      ]
    },
    {
       "name": "Huyện Điện Biên Đông",
       "countryCode": "VN",
-      "stateCode": "71"
+      "stateCode": "71",
+      "locales": [
+         {
+            "AR": "Huyện Điện Biên Đông"
+         }
+      ]
    },
    {
       "name": "Thị Xã Mưòng Lay",
       "countryCode": "VN",
-      "stateCode": "71"
+      "stateCode": "71",
+      "locales": [
+         {
+            "AR": "Thị Xão Mưòng Lay"
+         }
+      ]
    }
 ]

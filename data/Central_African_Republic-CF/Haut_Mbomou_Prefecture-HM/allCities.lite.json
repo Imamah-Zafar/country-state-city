@@ -2,11 +2,21 @@
    {
       "name": "Obo",
       "countryCode": "CF",
-      "stateCode": "HM"
+      "stateCode": "HM",
+      "locales": [
+         {
+            "AR": "أوبو"
+         }
+      ]
    },
    {
       "name": "Zemio",
       "countryCode": "CF",
-      "stateCode": "HM"
+      "stateCode": "HM",
+      "locales": [
+         {
+            "AR": "زيميو"
+         }
+      ]
    }
 ]

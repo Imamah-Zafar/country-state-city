@@ -4,20 +4,35 @@
       "countryCode": "SO",
       "stateCode": "GA",
       "latitude": "4.68501000",
-      "longitude": "46.61760000"
+      "longitude": "46.61760000",
+      "locales": [
+         {
+            "AR": "سيلبور"
+         }
+      ]
    },
    {
       "name": "Ceeldheer",
       "countryCode": "SO",
       "stateCode": "GA",
       "latitude": "3.84878000",
-      "longitude": "47.18064000"
+      "longitude": "47.18064000",
+      "locales": [
+         {
+            "AR": "سيلدير"
+         }
+      ]
    },
    {
       "name": "Dhuusamarreeb",
       "countryCode": "SO",
       "stateCode": "GA",
       "latitude": "5.53597000",
-      "longitude": "46.38666000"
+      "longitude": "46.38666000",
+      "locales": [
+         {
+            "AR": "ذوسمريب"
+         }
+      ]
    }
 ]

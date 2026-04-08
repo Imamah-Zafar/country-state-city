@@ -2,16 +2,31 @@
    {
       "name": "Kétou",
       "countryCode": "BJ",
-      "stateCode": "PL"
+      "stateCode": "PL",
+      "locales": [
+         {
+            "AR": "كيتو"
+         }
+      ]
    },
    {
       "name": "Pobé",
       "countryCode": "BJ",
-      "stateCode": "PL"
+      "stateCode": "PL",
+      "locales": [
+         {
+            "AR": "بوبي"
+         }
+      ]
    },
    {
       "name": "Sakété",
       "countryCode": "BJ",
-      "stateCode": "PL"
+      "stateCode": "PL",
+      "locales": [
+         {
+            "AR": "ساكيت"
+         }
+      ]
    }
 ]

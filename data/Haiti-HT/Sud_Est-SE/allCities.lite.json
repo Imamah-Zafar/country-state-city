@@ -2,46 +2,91 @@
    {
       "name": "Anse-à-Pitre",
       "countryCode": "HT",
-      "stateCode": "SE"
+      "stateCode": "SE",
+      "locales": [
+         {
+            "AR": "آنس-آ-بيتر"
+         }
+      ]
    },
    {
       "name": "Arrondissement de Bainet",
       "countryCode": "HT",
-      "stateCode": "SE"
+      "stateCode": "SE",
+      "locales": [
+         {
+            "AR": "دائرة بينيت"
+         }
+      ]
    },
    {
       "name": "Arrondissement de Jacmel",
       "countryCode": "HT",
-      "stateCode": "SE"
+      "stateCode": "SE",
+      "locales": [
+         {
+            "AR": "دائرة جاكميل"
+         }
+      ]
    },
    {
       "name": "Belle-Anse",
       "countryCode": "HT",
-      "stateCode": "SE"
+      "stateCode": "SE",
+      "locales": [
+         {
+            "AR": "بيل آنس"
+         }
+      ]
    },
    {
       "name": "Cayes-Jacmel",
       "countryCode": "HT",
-      "stateCode": "SE"
+      "stateCode": "SE",
+      "locales": [
+         {
+            "AR": "كايس جاكميل"
+         }
+      ]
    },
    {
       "name": "Jacmel",
       "countryCode": "HT",
-      "stateCode": "SE"
+      "stateCode": "SE",
+      "locales": [
+         {
+            "AR": "جاكميل"
+         }
+      ]
    },
    {
       "name": "Kotdefè",
       "countryCode": "HT",
-      "stateCode": "SE"
+      "stateCode": "SE",
+      "locales": [
+         {
+            "AR": "كوتديف"
+         }
+      ]
    },
    {
       "name": "Marigot",
       "countryCode": "HT",
-      "stateCode": "SE"
+      "stateCode": "SE",
+      "locales": [
+         {
+            "AR": "ماريجوت"
+         }
+      ]
    },
    {
       "name": "Thiotte",
       "countryCode": "HT",
-      "stateCode": "SE"
+      "stateCode": "SE",
+      "locales": [
+         {
+            "AR": "ثيوت"
+         }
+      ]
    }
 ]

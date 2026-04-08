@@ -4,55 +4,95 @@
       "countryCode": "LU",
       "stateCode": "EC",
       "latitude": "49.83583000",
-      "longitude": "6.29167000"
+      "longitude": "6.29167000",
+      "locales": [
+         {
+            "AR": "بوفورت"
+         }
+      ]
    },
    {
       "name": "Bech",
       "countryCode": "LU",
       "stateCode": "EC",
       "latitude": "49.75260000",
-      "longitude": "6.36379000"
+      "longitude": "6.36379000",
+      "locales": [
+         {
+            "AR": "بيك"
+         }
+      ]
    },
    {
       "name": "Berdorf",
       "countryCode": "LU",
       "stateCode": "EC",
       "latitude": "49.82051000",
-      "longitude": "6.34945000"
+      "longitude": "6.34945000",
+      "locales": [
+         {
+            "AR": "بيردورف"
+         }
+      ]
    },
    {
       "name": "Consdorf",
       "countryCode": "LU",
       "stateCode": "EC",
       "latitude": "49.78018000",
-      "longitude": "6.33950000"
+      "longitude": "6.33950000",
+      "locales": [
+         {
+            "AR": "كونسدورف"
+         }
+      ]
    },
    {
       "name": "Echternach",
       "countryCode": "LU",
       "stateCode": "EC",
       "latitude": "49.81212000",
-      "longitude": "6.41846000"
+      "longitude": "6.41846000",
+      "locales": [
+         {
+            "AR": "إيتشتيرناخ"
+         }
+      ]
    },
    {
       "name": "Mompach",
       "countryCode": "LU",
       "stateCode": "EC",
       "latitude": "49.74611000",
-      "longitude": "6.46500000"
+      "longitude": "6.46500000",
+      "locales": [
+         {
+            "AR": "مومباتش"
+         }
+      ]
    },
    {
       "name": "Rosport",
       "countryCode": "LU",
       "stateCode": "EC",
       "latitude": "49.80470000",
-      "longitude": "6.50532000"
+      "longitude": "6.50532000",
+      "locales": [
+         {
+            "AR": "روسبورت"
+         }
+      ]
    },
    {
       "name": "Waldbillig",
       "countryCode": "LU",
       "stateCode": "EC",
       "latitude": "49.79636000",
-      "longitude": "6.28431000"
+      "longitude": "6.28431000",
+      "locales": [
+         {
+            "AR": "والدبيليج"
+         }
+      ]
    }
 ]

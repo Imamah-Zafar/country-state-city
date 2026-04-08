@@ -2,6 +2,11 @@
    {
       "name": "Illizi",
       "countryCode": "DZ",
-      "stateCode": "33"
+      "stateCode": "33",
+      "locales": [
+         {
+            "AR": "إليزي"
+         }
+      ]
    }
 ]

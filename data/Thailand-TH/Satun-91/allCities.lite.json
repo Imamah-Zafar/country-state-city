@@ -2,41 +2,81 @@
    {
       "name": "Amphoe Khuan Don",
       "countryCode": "TH",
-      "stateCode": "91"
+      "stateCode": "91",
+      "locales": [
+         {
+            "AR": "أمفو خوان دون"
+         }
+      ]
    },
    {
       "name": "Amphoe Khuan Kalong",
       "countryCode": "TH",
-      "stateCode": "91"
+      "stateCode": "91",
+      "locales": [
+         {
+            "AR": "أمفوي خوان كالونج"
+         }
+      ]
    },
    {
       "name": "Amphoe La-Ngu",
       "countryCode": "TH",
-      "stateCode": "91"
+      "stateCode": "91",
+      "locales": [
+         {
+            "AR": "أمفوي لا نغو"
+         }
+      ]
    },
    {
       "name": "Amphoe Manang",
       "countryCode": "TH",
-      "stateCode": "91"
+      "stateCode": "91",
+      "locales": [
+         {
+            "AR": "أمفو مانانج"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Satun",
       "countryCode": "TH",
-      "stateCode": "91"
+      "stateCode": "91",
+      "locales": [
+         {
+            "AR": "أمفوي موينج ساتون"
+         }
+      ]
    },
    {
       "name": "Amphoe Tha Phae",
       "countryCode": "TH",
-      "stateCode": "91"
+      "stateCode": "91",
+      "locales": [
+         {
+            "AR": "أمفو ثا فاي"
+         }
+      ]
    },
    {
       "name": "Amphoe Thung Wa",
       "countryCode": "TH",
-      "stateCode": "91"
+      "stateCode": "91",
+      "locales": [
+         {
+            "AR": "أمفو ثونج وا"
+         }
+      ]
    },
    {
       "name": "Satun",
       "countryCode": "TH",
-      "stateCode": "91"
+      "stateCode": "91",
+      "locales": [
+         {
+            "AR": "ساتون"
+         }
+      ]
    }
 ]

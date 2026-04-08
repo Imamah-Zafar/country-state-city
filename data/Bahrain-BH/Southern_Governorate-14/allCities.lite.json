@@ -2,16 +2,31 @@
    {
       "name": "Ar Rifā‘",
       "countryCode": "BH",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "الرفاع"
+         }
+      ]
    },
    {
       "name": "Dār Kulayb",
       "countryCode": "BH",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "دار كليب"
+         }
+      ]
    },
    {
       "name": "Madīnat ‘Īsá",
       "countryCode": "BH",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "مدينة عيسى"
+         }
+      ]
    }
 ]

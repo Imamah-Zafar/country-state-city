@@ -4,83 +4,143 @@
       "countryCode": "AE",
       "stateCode": "AZ",
       "latitude": "24.45110000",
-      "longitude": "54.39690000"
+      "longitude": "54.39690000",
+      "locales": [
+         {
+            "AR": "جزيرة أبوظبي ومدينة الجزر الداخلية"
+         }
+      ]
    },
    {
       "name": "Abu Dhabi Municipality",
       "countryCode": "AE",
       "stateCode": "AZ",
       "latitude": "24.41361000",
-      "longitude": "54.43295000"
+      "longitude": "54.43295000",
+      "locales": [
+         {
+            "AR": "بلدية أبوظبي"
+         }
+      ]
    },
    {
       "name": "Al Ain City",
       "countryCode": "AE",
       "stateCode": "AZ",
       "latitude": "24.19167000",
-      "longitude": "55.76056000"
+      "longitude": "55.76056000",
+      "locales": [
+         {
+            "AR": "مدينة العين"
+         }
+      ]
    },
    {
       "name": "Al Ain Municipality",
       "countryCode": "AE",
       "stateCode": "AZ",
       "latitude": "24.15223000",
-      "longitude": "55.82040000"
+      "longitude": "55.82040000",
+      "locales": [
+         {
+            "AR": "بلدية العين"
+         }
+      ]
    },
    {
       "name": "Al Dhafra",
       "countryCode": "AE",
       "stateCode": "AZ",
       "latitude": "23.65745000",
-      "longitude": "53.72225000"
+      "longitude": "53.72225000",
+      "locales": [
+         {
+            "AR": "الظفرة"
+         }
+      ]
    },
    {
       "name": "Al Shamkhah City",
       "countryCode": "AE",
       "stateCode": "AZ",
       "latitude": "24.39268000",
-      "longitude": "54.70779000"
+      "longitude": "54.70779000",
+      "locales": [
+         {
+            "AR": "مدينة الشامخة"
+         }
+      ]
    },
    {
       "name": "Ar Ruways",
       "countryCode": "AE",
       "stateCode": "AZ",
       "latitude": "24.11028000",
-      "longitude": "52.73056000"
+      "longitude": "52.73056000",
+      "locales": [
+         {
+            "AR": "الرويس"
+         }
+      ]
    },
    {
       "name": "Bani Yas City",
       "countryCode": "AE",
       "stateCode": "AZ",
       "latitude": "24.30978000",
-      "longitude": "54.62944000"
+      "longitude": "54.62944000",
+      "locales": [
+         {
+            "AR": "مدينة بني ياس"
+         }
+      ]
    },
    {
       "name": "Khalifah A City",
       "countryCode": "AE",
       "stateCode": "AZ",
       "latitude": "24.42588000",
-      "longitude": "54.60500000"
+      "longitude": "54.60500000",
+      "locales": [
+         {
+            "AR": "مدينة خليفة أ"
+         }
+      ]
    },
    {
       "name": "Musaffah",
       "countryCode": "AE",
       "stateCode": "AZ",
       "latitude": "24.35893000",
-      "longitude": "54.48267000"
+      "longitude": "54.48267000",
+      "locales": [
+         {
+            "AR": "مصفح"
+         }
+      ]
    },
    {
       "name": "Muzayri‘",
       "countryCode": "AE",
       "stateCode": "AZ",
       "latitude": "23.14355000",
-      "longitude": "53.78810000"
+      "longitude": "53.78810000",
+      "locales": [
+         {
+            "AR": "المزيرعي"
+         }
+      ]
    },
    {
       "name": "Zayed City",
       "countryCode": "AE",
       "stateCode": "AZ",
       "latitude": "23.65416000",
-      "longitude": "53.70522000"
+      "longitude": "53.70522000",
+      "locales": [
+         {
+            "AR": "مدينة زايد"
+         }
+      ]
    }
 ]

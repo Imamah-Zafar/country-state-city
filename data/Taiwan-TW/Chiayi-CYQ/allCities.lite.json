@@ -2,6 +2,11 @@
    {
       "name": "Chiayi County",
       "countryCode": "TW",
-      "stateCode": "CYQ"
+      "stateCode": "CYQ",
+      "locales": [
+         {
+            "AR": "مقاطعة تشيايي"
+         }
+      ]
    }
 ]

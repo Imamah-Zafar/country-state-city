@@ -4,48 +4,83 @@
       "countryCode": "DZ",
       "stateCode": "02",
       "latitude": "36.41657000",
-      "longitude": "1.19616000"
+      "longitude": "1.19616000",
+      "locales": [
+         {
+            "AR": "ابو الحسن"
+         }
+      ]
    },
    {
       "name": "Boukadir",
       "countryCode": "DZ",
       "stateCode": "02",
       "latitude": "36.06629000",
-      "longitude": "1.12602000"
+      "longitude": "1.12602000",
+      "locales": [
+         {
+            "AR": "بوكادير"
+         }
+      ]
    },
    {
       "name": "Chlef",
       "countryCode": "DZ",
       "stateCode": "02",
       "latitude": "36.16525000",
-      "longitude": "1.33452000"
+      "longitude": "1.33452000",
+      "locales": [
+         {
+            "AR": "الشلف"
+         }
+      ]
    },
    {
       "name": "Ech Chettia",
       "countryCode": "DZ",
       "stateCode": "02",
       "latitude": "36.19591000",
-      "longitude": "1.25537000"
+      "longitude": "1.25537000",
+      "locales": [
+         {
+            "AR": "إتش تشيتيا"
+         }
+      ]
    },
    {
       "name": "Oued Fodda",
       "countryCode": "DZ",
       "stateCode": "02",
       "latitude": "36.18503000",
-      "longitude": "1.53299000"
+      "longitude": "1.53299000",
+      "locales": [
+         {
+            "AR": "واد فودة"
+         }
+      ]
    },
    {
       "name": "Oued Sly",
       "countryCode": "DZ",
       "stateCode": "02",
       "latitude": "36.10124000",
-      "longitude": "1.19949000"
+      "longitude": "1.19949000",
+      "locales": [
+         {
+            "AR": "واد سلي"
+         }
+      ]
    },
    {
       "name": "Sidi Akkacha",
       "countryCode": "DZ",
       "stateCode": "02",
       "latitude": "36.46472000",
-      "longitude": "1.30258000"
+      "longitude": "1.30258000",
+      "locales": [
+         {
+            "AR": "سيدي عكاشة"
+         }
+      ]
    }
 ]

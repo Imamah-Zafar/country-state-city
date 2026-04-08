@@ -4,223 +4,383 @@
       "countryCode": "CL",
       "stateCode": "AR",
       "latitude": "-37.79519000",
-      "longitude": "-72.71636000"
+      "longitude": "-72.71636000",
+      "locales": [
+         {
+            "AR": "أنغول"
+         }
+      ]
    },
    {
       "name": "Carahue",
       "countryCode": "CL",
       "stateCode": "AR",
       "latitude": "-38.71122000",
-      "longitude": "-73.16101000"
+      "longitude": "-73.16101000",
+      "locales": [
+         {
+            "AR": "كاراهو"
+         }
+      ]
    },
    {
       "name": "Cholchol",
       "countryCode": "CL",
       "stateCode": "AR",
       "latitude": "-38.60000000",
-      "longitude": "-72.85000000"
+      "longitude": "-72.85000000",
+      "locales": [
+         {
+            "AR": "تشوشول"
+         }
+      ]
    },
    {
       "name": "Collipulli",
       "countryCode": "CL",
       "stateCode": "AR",
       "latitude": "-37.95453000",
-      "longitude": "-72.43438000"
+      "longitude": "-72.43438000",
+      "locales": [
+         {
+            "AR": "كوليبولي"
+         }
+      ]
    },
    {
       "name": "Cunco",
       "countryCode": "CL",
       "stateCode": "AR",
       "latitude": "-38.91666667",
-      "longitude": "-72.03333333"
+      "longitude": "-72.03333333",
+      "locales": [
+         {
+            "AR": "كونكو"
+         }
+      ]
    },
    {
       "name": "Curacautín",
       "countryCode": "CL",
       "stateCode": "AR",
       "latitude": "-38.44049210",
-      "longitude": "-71.90539600"
+      "longitude": "-71.90539600",
+      "locales": [
+         {
+            "AR": "كوراكوتين"
+         }
+      ]
    },
    {
       "name": "Curarrehue",
       "countryCode": "CL",
       "stateCode": "AR",
       "latitude": "-39.35000000",
-      "longitude": "-71.58333333"
+      "longitude": "-71.58333333",
+      "locales": [
+         {
+            "AR": "كوراريهو"
+         }
+      ]
    },
    {
       "name": "Ercilla",
       "countryCode": "CL",
       "stateCode": "AR",
       "latitude": "-38.05000000",
-      "longitude": "-72.38333333"
+      "longitude": "-72.38333333",
+      "locales": [
+         {
+            "AR": "إرسيلا"
+         }
+      ]
    },
    {
       "name": "Freire",
       "countryCode": "CL",
       "stateCode": "AR",
       "latitude": "-38.95252000",
-      "longitude": "-72.62653000"
+      "longitude": "-72.62653000",
+      "locales": [
+         {
+            "AR": "فريري"
+         }
+      ]
    },
    {
       "name": "Galvarino",
       "countryCode": "CL",
       "stateCode": "AR",
       "latitude": "-38.40000000",
-      "longitude": "-72.78333333"
+      "longitude": "-72.78333333",
+      "locales": [
+         {
+            "AR": "جالفارينو"
+         }
+      ]
    },
    {
       "name": "Gorbea",
       "countryCode": "CL",
       "stateCode": "AR",
       "latitude": "-39.10000000",
-      "longitude": "-72.68333333"
+      "longitude": "-72.68333333",
+      "locales": [
+         {
+            "AR": "جوربيا"
+         }
+      ]
    },
    {
       "name": "Lautaro",
       "countryCode": "CL",
       "stateCode": "AR",
       "latitude": "-38.53066000",
-      "longitude": "-72.43652000"
+      "longitude": "-72.43652000",
+      "locales": [
+         {
+            "AR": "لاوتارو"
+         }
+      ]
    },
    {
       "name": "Loncoche",
       "countryCode": "CL",
       "stateCode": "AR",
       "latitude": "-39.36708000",
-      "longitude": "-72.63087000"
+      "longitude": "-72.63087000",
+      "locales": [
+         {
+            "AR": "لونكوشي"
+         }
+      ]
    },
    {
       "name": "Lonquimay",
       "countryCode": "CL",
       "stateCode": "AR",
       "latitude": "-38.43333333",
-      "longitude": "-71.23333333"
+      "longitude": "-71.23333333",
+      "locales": [
+         {
+            "AR": "لونكيماي"
+         }
+      ]
    },
    {
       "name": "Los Sauces",
       "countryCode": "CL",
       "stateCode": "AR",
       "latitude": "-37.96666667",
-      "longitude": "-72.83333333"
+      "longitude": "-72.83333333",
+      "locales": [
+         {
+            "AR": "لوس صلصات"
+         }
+      ]
    },
    {
       "name": "Lumaco",
       "countryCode": "CL",
       "stateCode": "AR",
       "latitude": "-38.15000000",
-      "longitude": "-72.91666667"
+      "longitude": "-72.91666667",
+      "locales": [
+         {
+            "AR": "لوماكو"
+         }
+      ]
    },
    {
       "name": "Melipeuco",
       "countryCode": "CL",
       "stateCode": "AR",
       "latitude": "-38.85000000",
-      "longitude": "-71.70000000"
+      "longitude": "-71.70000000",
+      "locales": [
+         {
+            "AR": "ميليبوكو"
+         }
+      ]
    },
    {
       "name": "Nueva Imperial",
       "countryCode": "CL",
       "stateCode": "AR",
       "latitude": "-38.74451000",
-      "longitude": "-72.95025000"
+      "longitude": "-72.95025000",
+      "locales": [
+         {
+            "AR": "نويفا الإمبراطورية"
+         }
+      ]
    },
    {
       "name": "Padre Las Casas",
       "countryCode": "CL",
       "stateCode": "AR",
       "latitude": "-38.76666667",
-      "longitude": "-72.60000000"
+      "longitude": "-72.60000000",
+      "locales": [
+         {
+            "AR": "بادري لاس كاساس"
+         }
+      ]
    },
    {
       "name": "Perquenco",
       "countryCode": "CL",
       "stateCode": "AR",
       "latitude": "-38.41666667",
-      "longitude": "-72.38333333"
+      "longitude": "-72.38333333",
+      "locales": [
+         {
+            "AR": "بيركوينكو"
+         }
+      ]
    },
    {
       "name": "Pitrufquén",
       "countryCode": "CL",
       "stateCode": "AR",
       "latitude": "-38.98635000",
-      "longitude": "-72.63721000"
+      "longitude": "-72.63721000",
+      "locales": [
+         {
+            "AR": "بيتروفكوين"
+         }
+      ]
    },
    {
       "name": "Pucón",
       "countryCode": "CL",
       "stateCode": "AR",
       "latitude": "-39.28223000",
-      "longitude": "-71.95427000"
+      "longitude": "-71.95427000",
+      "locales": [
+         {
+            "AR": "بوكون"
+         }
+      ]
    },
    {
       "name": "Purén",
       "countryCode": "CL",
       "stateCode": "AR",
       "latitude": "-38.01666667",
-      "longitude": "-73.08333333"
+      "longitude": "-73.08333333",
+      "locales": [
+         {
+            "AR": "بورين"
+         }
+      ]
    },
    {
       "name": "Renaico",
       "countryCode": "CL",
       "stateCode": "AR",
       "latitude": "-37.71779000",
-      "longitude": "-72.57570000"
+      "longitude": "-72.57570000",
+      "locales": [
+         {
+            "AR": "رينايكو"
+         }
+      ]
    },
    {
       "name": "Saavedra",
       "countryCode": "CL",
       "stateCode": "AR",
       "latitude": "-38.78333333",
-      "longitude": "-73.40000000"
+      "longitude": "-73.40000000",
+      "locales": [
+         {
+            "AR": "سافيدرا"
+         }
+      ]
    },
    {
       "name": "Temuco",
       "countryCode": "CL",
       "stateCode": "AR",
       "latitude": "-38.73965000",
-      "longitude": "-72.59842000"
+      "longitude": "-72.59842000",
+      "locales": [
+         {
+            "AR": "تيموكو"
+         }
+      ]
    },
    {
       "name": "Teodoro Schmidt",
       "countryCode": "CL",
       "stateCode": "AR",
       "latitude": "-38.96666667",
-      "longitude": "-73.05000000"
+      "longitude": "-73.05000000",
+      "locales": [
+         {
+            "AR": "تيودورو شميدت"
+         }
+      ]
    },
    {
       "name": "Toltén",
       "countryCode": "CL",
       "stateCode": "AR",
       "latitude": "-39.17852000",
-      "longitude": "-73.16448000"
+      "longitude": "-73.16448000",
+      "locales": [
+         {
+            "AR": "تولتين"
+         }
+      ]
    },
    {
       "name": "Traiguén",
       "countryCode": "CL",
       "stateCode": "AR",
       "latitude": "-38.24960000",
-      "longitude": "-72.67027000"
+      "longitude": "-72.67027000",
+      "locales": [
+         {
+            "AR": "ترايجوين"
+         }
+      ]
    },
    {
       "name": "Victoria",
       "countryCode": "CL",
       "stateCode": "AR",
       "latitude": "-38.23291000",
-      "longitude": "-72.33292000"
+      "longitude": "-72.33292000",
+      "locales": [
+         {
+            "AR": "فيكتوريا"
+         }
+      ]
    },
    {
       "name": "Vilcún",
       "countryCode": "CL",
       "stateCode": "AR",
       "latitude": "-38.66875000",
-      "longitude": "-72.22565000"
+      "longitude": "-72.22565000",
+      "locales": [
+         {
+            "AR": "فيلكون"
+         }
+      ]
    },
    {
       "name": "Villarrica",
       "countryCode": "CL",
       "stateCode": "AR",
       "latitude": "-39.28569000",
-      "longitude": "-72.22790000"
+      "longitude": "-72.22790000",
+      "locales": [
+         {
+            "AR": "فيلاريكا"
+         }
+      ]
    }
 ]

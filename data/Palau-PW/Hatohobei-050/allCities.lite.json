@@ -2,6 +2,11 @@
    {
       "name": "Tobi Village",
       "countryCode": "PW",
-      "stateCode": "050"
+      "stateCode": "050",
+      "locales": [
+         {
+            "AR": "قرية توبي"
+         }
+      ]
    }
 ]

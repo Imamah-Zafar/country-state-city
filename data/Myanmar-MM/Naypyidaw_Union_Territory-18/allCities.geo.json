@@ -4,13 +4,23 @@
       "countryCode": "MM",
       "stateCode": "18",
       "latitude": "19.74500000",
-      "longitude": "96.12972000"
+      "longitude": "96.12972000",
+      "locales": [
+         {
+            "AR": "ناي بي تاو"
+         }
+      ]
    },
    {
       "name": "Pyinmana",
       "countryCode": "MM",
       "stateCode": "18",
       "latitude": "19.73810000",
-      "longitude": "96.20742000"
+      "longitude": "96.20742000",
+      "locales": [
+         {
+            "AR": "بينمانا"
+         }
+      ]
    }
 ]

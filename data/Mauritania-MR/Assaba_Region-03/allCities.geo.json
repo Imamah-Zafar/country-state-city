@@ -4,13 +4,23 @@
       "countryCode": "MR",
       "stateCode": "03",
       "latitude": "16.64039000",
-      "longitude": "-12.49849000"
+      "longitude": "-12.49849000",
+      "locales": [
+         {
+            "AR": "باركيوول"
+         }
+      ]
    },
    {
       "name": "Kiffa",
       "countryCode": "MR",
       "stateCode": "03",
       "latitude": "16.62073000",
-      "longitude": "-11.40208000"
+      "longitude": "-11.40208000",
+      "locales": [
+         {
+            "AR": "كيفة"
+         }
+      ]
    }
 ]

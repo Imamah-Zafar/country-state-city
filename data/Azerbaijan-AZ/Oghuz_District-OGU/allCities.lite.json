@@ -2,6 +2,11 @@
    {
       "name": "Oğuz",
       "countryCode": "AZ",
-      "stateCode": "OGU"
+      "stateCode": "OGU",
+      "locales": [
+         {
+            "AR": "أوغوز"
+         }
+      ]
    }
 ]

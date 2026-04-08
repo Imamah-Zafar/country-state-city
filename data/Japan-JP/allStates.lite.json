@@ -2,236 +2,471 @@
    {
       "name": "Hokkaidō Prefecture",
       "isoCode": "01",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "محافظة هوكايدو"
+         }
+      ]
    },
    {
       "name": "Aomori Prefecture",
       "isoCode": "02",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "ولاية أوموري"
+         }
+      ]
    },
    {
       "name": "Iwate Prefecture",
       "isoCode": "03",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "ولاية ايواتي"
+         }
+      ]
    },
    {
       "name": "Miyagi Prefecture",
       "isoCode": "04",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "ولاية مياجي"
+         }
+      ]
    },
    {
       "name": "Akita Prefecture",
       "isoCode": "05",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "محافظة اكيتا"
+         }
+      ]
    },
    {
       "name": "Yamagata Prefecture",
       "isoCode": "06",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "محافظة ياماغاتا"
+         }
+      ]
    },
    {
       "name": "Fukushima Prefecture",
       "isoCode": "07",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "ولاية فوكوشيما"
+         }
+      ]
    },
    {
       "name": "Ibaraki Prefecture",
       "isoCode": "08",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "محافظة إيباراكي"
+         }
+      ]
    },
    {
       "name": "Tochigi Prefecture",
       "isoCode": "09",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "محافظة توتشيغي"
+         }
+      ]
    },
    {
       "name": "Gunma Prefecture",
       "isoCode": "10",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "محافظة غونما"
+         }
+      ]
    },
    {
       "name": "Saitama Prefecture",
       "isoCode": "11",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "محافظة سايتاما"
+         }
+      ]
    },
    {
       "name": "Chiba Prefecture",
       "isoCode": "12",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "محافظة تشيبا"
+         }
+      ]
    },
    {
       "name": "Tokyo",
       "isoCode": "13",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "طوكيو"
+         }
+      ]
    },
    {
       "name": "Kanagawa Prefecture",
       "isoCode": "14",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "محافظة كاناغاوا"
+         }
+      ]
    },
    {
       "name": "Niigata Prefecture",
       "isoCode": "15",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "محافظة نيغاتا"
+         }
+      ]
    },
    {
       "name": "Toyama Prefecture",
       "isoCode": "16",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "محافظة توياما"
+         }
+      ]
    },
    {
       "name": "Ishikawa Prefecture",
       "isoCode": "17",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "محافظة إيشيكاوا"
+         }
+      ]
    },
    {
       "name": "Fukui Prefecture",
       "isoCode": "18",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "محافظة فوكوي"
+         }
+      ]
    },
    {
       "name": "Yamanashi Prefecture",
       "isoCode": "19",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "محافظة ياماناشي"
+         }
+      ]
    },
    {
       "name": "Nagano Prefecture",
       "isoCode": "20",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "محافظة ناغانو"
+         }
+      ]
    },
    {
       "name": "Gifu Prefecture",
       "isoCode": "21",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "محافظة جيفو"
+         }
+      ]
    },
    {
       "name": "Shizuoka Prefecture",
       "isoCode": "22",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "ولاية شيزوكا"
+         }
+      ]
    },
    {
       "name": "Aichi Prefecture",
       "isoCode": "23",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "محافظة آيتشي"
+         }
+      ]
    },
    {
       "name": "Mie Prefecture",
       "isoCode": "24",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "محافظة مي"
+         }
+      ]
    },
    {
       "name": "Shiga Prefecture",
       "isoCode": "25",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "ولاية شيجا"
+         }
+      ]
    },
    {
       "name": "Kyōto Prefecture",
       "isoCode": "26",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "ولاية كيوتو"
+         }
+      ]
    },
    {
       "name": "Ōsaka Prefecture",
       "isoCode": "27",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "ولاية أوساكا"
+         }
+      ]
    },
    {
       "name": "Hyōgo Prefecture",
       "isoCode": "28",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "محافظة هيوغو"
+         }
+      ]
    },
    {
       "name": "Nara Prefecture",
       "isoCode": "29",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "محافظة نارا"
+         }
+      ]
    },
    {
       "name": "Wakayama Prefecture",
       "isoCode": "30",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "(محافظة واكاياما)."
+         }
+      ]
    },
    {
       "name": "Tottori Prefecture",
       "isoCode": "31",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "ولاية توتوري"
+         }
+      ]
    },
    {
       "name": "Shimane Prefecture",
       "isoCode": "32",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "محافظة شيماني"
+         }
+      ]
    },
    {
       "name": "Okayama Prefecture",
       "isoCode": "33",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "محافظة أوكاياما"
+         }
+      ]
    },
    {
       "name": "Hiroshima Prefecture",
       "isoCode": "34",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "ولاية هيروشيما"
+         }
+      ]
    },
    {
       "name": "Yamaguchi Prefecture",
       "isoCode": "35",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "محافظة ياماغوتشي"
+         }
+      ]
    },
    {
       "name": "Tokushima Prefecture",
       "isoCode": "36",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "محافظة توكوشيما"
+         }
+      ]
    },
    {
       "name": "Kagawa Prefecture",
       "isoCode": "37",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "محافظة كاجاوا"
+         }
+      ]
    },
    {
       "name": "Ehime Prefecture",
       "isoCode": "38",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "محافظة إهيمه"
+         }
+      ]
    },
    {
       "name": "Kōchi Prefecture",
       "isoCode": "39",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "ولاية كوتشي"
+         }
+      ]
    },
    {
       "name": "Fukuoka Prefecture",
       "isoCode": "40",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "محافظة فوكوكا"
+         }
+      ]
    },
    {
       "name": "Saga Prefecture",
       "isoCode": "41",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "محافظة ساجا"
+         }
+      ]
    },
    {
       "name": "Nagasaki Prefecture",
       "isoCode": "42",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "ولاية ناغازاكي"
+         }
+      ]
    },
    {
       "name": "Kumamoto Prefecture",
       "isoCode": "43",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "محافظة كوماموتو"
+         }
+      ]
    },
    {
       "name": "Ōita Prefecture",
       "isoCode": "44",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "محافظة أويتا"
+         }
+      ]
    },
    {
       "name": "Miyazaki Prefecture",
       "isoCode": "45",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "ولاية ميازاكي"
+         }
+      ]
    },
    {
       "name": "Kagoshima Prefecture",
       "isoCode": "46",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "محافظة كاجوشيما"
+         }
+      ]
    },
    {
       "name": "Okinawa Prefecture",
       "isoCode": "47",
-      "countryCode": "JP"
+      "countryCode": "JP",
+      "locales": [
+         {
+            "AR": "محافظة أوكيناوا"
+         }
+      ]
    }
 ]

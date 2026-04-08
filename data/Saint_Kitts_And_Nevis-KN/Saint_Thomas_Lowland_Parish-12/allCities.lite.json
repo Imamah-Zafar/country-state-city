@@ -2,6 +2,11 @@
    {
       "name": "Cotton Ground",
       "countryCode": "KN",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "أرض القطن"
+         }
+      ]
    }
 ]

@@ -2,21 +2,41 @@
    {
       "name": "Aydıntepe",
       "countryCode": "TR",
-      "stateCode": "69"
+      "stateCode": "69",
+      "locales": [
+         {
+            "AR": "ايدينتيبي"
+         }
+      ]
    },
    {
       "name": "Bayburt",
       "countryCode": "TR",
-      "stateCode": "69"
+      "stateCode": "69",
+      "locales": [
+         {
+            "AR": "بايبورت"
+         }
+      ]
    },
    {
       "name": "Demirözü İlçesi",
       "countryCode": "TR",
-      "stateCode": "69"
+      "stateCode": "69",
+      "locales": [
+         {
+            "AR": "ديميروزو إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Pulur",
       "countryCode": "TR",
-      "stateCode": "69"
+      "stateCode": "69",
+      "locales": [
+         {
+            "AR": "بولور"
+         }
+      ]
    }
 ]

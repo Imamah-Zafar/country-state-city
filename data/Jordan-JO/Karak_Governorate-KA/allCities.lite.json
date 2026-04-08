@@ -2,46 +2,91 @@
    {
       "name": "Adir",
       "countryCode": "JO",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "أدير"
+         }
+      ]
    },
    {
       "name": "Al Khinzīrah",
       "countryCode": "JO",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "الخنزيرة"
+         }
+      ]
    },
    {
       "name": "Al Mazār al Janūbī",
       "countryCode": "JO",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "المزار الجنوبي"
+         }
+      ]
    },
    {
       "name": "Al Qaşr",
       "countryCode": "JO",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "القصر"
+         }
+      ]
    },
    {
       "name": "Ar Rabbah",
       "countryCode": "JO",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "الرباح"
+         }
+      ]
    },
    {
       "name": "Karak City",
       "countryCode": "JO",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "مدينة الكرك"
+         }
+      ]
    },
    {
       "name": "Safi",
       "countryCode": "JO",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "آسفي"
+         }
+      ]
    },
    {
       "name": "‘Ayy",
       "countryCode": "JO",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "'آيي"
+         }
+      ]
    },
    {
       "name": "‘Izrā",
       "countryCode": "JO",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "عزرا"
+         }
+      ]
    }
 ]

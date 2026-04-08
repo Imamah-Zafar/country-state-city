@@ -2,16 +2,31 @@
    {
       "name": "Dawei",
       "countryCode": "MM",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "داوي"
+         }
+      ]
    },
    {
       "name": "Kawthoung",
       "countryCode": "MM",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "كاوثونج"
+         }
+      ]
    },
    {
       "name": "Myeik",
       "countryCode": "MM",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "مييك"
+         }
+      ]
    }
 ]

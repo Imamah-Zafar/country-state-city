@@ -2,21 +2,41 @@
    {
       "name": "Chibuto",
       "countryCode": "MZ",
-      "stateCode": "G"
+      "stateCode": "G",
+      "locales": [
+         {
+            "AR": "تشيبوتو"
+         }
+      ]
    },
    {
       "name": "Chokwé",
       "countryCode": "MZ",
-      "stateCode": "G"
+      "stateCode": "G",
+      "locales": [
+         {
+            "AR": "تشوكوي"
+         }
+      ]
    },
    {
       "name": "Macia",
       "countryCode": "MZ",
-      "stateCode": "G"
+      "stateCode": "G",
+      "locales": [
+         {
+            "AR": "ماسيا"
+         }
+      ]
    },
    {
       "name": "Xai-Xai",
       "countryCode": "MZ",
-      "stateCode": "G"
+      "stateCode": "G",
+      "locales": [
+         {
+            "AR": "خاي خاي"
+         }
+      ]
    }
 ]

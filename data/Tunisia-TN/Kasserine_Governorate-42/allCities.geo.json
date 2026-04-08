@@ -4,27 +4,47 @@
       "countryCode": "TN",
       "stateCode": "42",
       "latitude": "35.16758000",
-      "longitude": "8.83651000"
+      "longitude": "8.83651000",
+      "locales": [
+         {
+            "AR": "القصرين"
+         }
+      ]
    },
    {
       "name": "Rohia",
       "countryCode": "TN",
       "stateCode": "42",
       "latitude": "35.65129000",
-      "longitude": "9.05306000"
+      "longitude": "9.05306000",
+      "locales": [
+         {
+            "AR": "روحيا"
+         }
+      ]
    },
    {
       "name": "Sbiba",
       "countryCode": "TN",
       "stateCode": "42",
       "latitude": "35.54332000",
-      "longitude": "9.07370000"
+      "longitude": "9.07370000",
+      "locales": [
+         {
+            "AR": "سبيبة"
+         }
+      ]
    },
    {
       "name": "Thala",
       "countryCode": "TN",
       "stateCode": "42",
       "latitude": "35.57244000",
-      "longitude": "8.67031000"
+      "longitude": "8.67031000",
+      "locales": [
+         {
+            "AR": "ثالا"
+         }
+      ]
    }
 ]

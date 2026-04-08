@@ -2,41 +2,81 @@
    {
       "name": "Acajutla",
       "countryCode": "SV",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "اكاجوتلا"
+         }
+      ]
    },
    {
       "name": "Armenia",
       "countryCode": "SV",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "أرمينيا"
+         }
+      ]
    },
    {
       "name": "Izalco",
       "countryCode": "SV",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "إيزالكو"
+         }
+      ]
    },
    {
       "name": "Juayúa",
       "countryCode": "SV",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "خوايوا"
+         }
+      ]
    },
    {
       "name": "Nahuizalco",
       "countryCode": "SV",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "ناهويزالكو"
+         }
+      ]
    },
    {
       "name": "San Antonio del Monte",
       "countryCode": "SV",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "سان أنطونيو ديل مونتي"
+         }
+      ]
    },
    {
       "name": "Sonsonate",
       "countryCode": "SV",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "سونسوناتي"
+         }
+      ]
    },
    {
       "name": "Sonzacate",
       "countryCode": "SV",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "سونزاكات"
+         }
+      ]
    }
 ]

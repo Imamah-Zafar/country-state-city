@@ -4,216 +4,371 @@
       "isoCode": "01",
       "countryCode": "TZ",
       "latitude": "-3.38692540",
-      "longitude": "36.68299270"
+      "longitude": "36.68299270",
+      "locales": [
+         {
+            "AR": "أروشا"
+         }
+      ]
    },
    {
       "name": "Dar es Salaam",
       "isoCode": "02",
       "countryCode": "TZ",
       "latitude": "-6.79235400",
-      "longitude": "39.20832840"
+      "longitude": "39.20832840",
+      "locales": [
+         {
+            "AR": "دار السلام"
+         }
+      ]
    },
    {
       "name": "Dodoma",
       "isoCode": "03",
       "countryCode": "TZ",
       "latitude": "-6.57382280",
-      "longitude": "36.26308460"
+      "longitude": "36.26308460",
+      "locales": [
+         {
+            "AR": "دودوما"
+         }
+      ]
    },
    {
       "name": "Iringa",
       "isoCode": "04",
       "countryCode": "TZ",
       "latitude": "-7.78874420",
-      "longitude": "35.56578620"
+      "longitude": "35.56578620",
+      "locales": [
+         {
+            "AR": "إيرينجا"
+         }
+      ]
    },
    {
       "name": "Kagera",
       "isoCode": "05",
       "countryCode": "TZ",
       "latitude": "-1.30011150",
-      "longitude": "31.26263660"
+      "longitude": "31.26263660",
+      "locales": [
+         {
+            "AR": "كاجيرا"
+         }
+      ]
    },
    {
       "name": "Pemba North",
       "isoCode": "06",
       "countryCode": "TZ",
       "latitude": "-5.03193520",
-      "longitude": "39.77555710"
+      "longitude": "39.77555710",
+      "locales": [
+         {
+            "AR": "بيمبا الشمالية"
+         }
+      ]
    },
    {
       "name": "Zanzibar North",
       "isoCode": "07",
       "countryCode": "TZ",
       "latitude": "-5.93950930",
-      "longitude": "39.27910110"
+      "longitude": "39.27910110",
+      "locales": [
+         {
+            "AR": "زنجبار الشمالية"
+         }
+      ]
    },
    {
       "name": "Kigoma",
       "isoCode": "08",
       "countryCode": "TZ",
       "latitude": "-4.88240920",
-      "longitude": "29.66150550"
+      "longitude": "29.66150550",
+      "locales": [
+         {
+            "AR": "كيغوما"
+         }
+      ]
    },
    {
       "name": "Kilimanjaro",
       "isoCode": "09",
       "countryCode": "TZ",
       "latitude": "-4.13369270",
-      "longitude": "37.80876930"
+      "longitude": "37.80876930",
+      "locales": [
+         {
+            "AR": "كليمنجارو"
+         }
+      ]
    },
    {
       "name": "Pemba South",
       "isoCode": "10",
       "countryCode": "TZ",
       "latitude": "-5.31469610",
-      "longitude": "39.75495110"
+      "longitude": "39.75495110",
+      "locales": [
+         {
+            "AR": "بيمبا الجنوبية"
+         }
+      ]
    },
    {
       "name": "Zanzibar South",
       "isoCode": "11",
       "countryCode": "TZ",
       "latitude": "-6.26428510",
-      "longitude": "39.44502810"
+      "longitude": "39.44502810",
+      "locales": [
+         {
+            "AR": "زنجبار الجنوبية"
+         }
+      ]
    },
    {
       "name": "Lindi",
       "isoCode": "12",
       "countryCode": "TZ",
       "latitude": "-9.23433940",
-      "longitude": "38.31657250"
+      "longitude": "38.31657250",
+      "locales": [
+         {
+            "AR": "ليندي"
+         }
+      ]
    },
    {
       "name": "Mara",
       "isoCode": "13",
       "countryCode": "TZ",
       "latitude": "-1.77535380",
-      "longitude": "34.15319470"
+      "longitude": "34.15319470",
+      "locales": [
+         {
+            "AR": "مارا"
+         }
+      ]
    },
    {
       "name": "Mbeya",
       "isoCode": "14",
       "countryCode": "TZ",
       "latitude": "-8.28661120",
-      "longitude": "32.81325370"
+      "longitude": "32.81325370",
+      "locales": [
+         {
+            "AR": "مبيا"
+         }
+      ]
    },
    {
       "name": "Zanzibar West",
       "isoCode": "15",
       "countryCode": "TZ",
       "latitude": "-6.22981360",
-      "longitude": "39.25832930"
+      "longitude": "39.25832930",
+      "locales": [
+         {
+            "AR": "زنجبار الغربية"
+         }
+      ]
    },
    {
       "name": "Morogoro",
       "isoCode": "16",
       "countryCode": "TZ",
       "latitude": "-8.81371730",
-      "longitude": "36.95410700"
+      "longitude": "36.95410700",
+      "locales": [
+         {
+            "AR": "موروغورو"
+         }
+      ]
    },
    {
       "name": "Mtwara",
       "isoCode": "17",
       "countryCode": "TZ",
       "latitude": "-10.33984550",
-      "longitude": "40.16574660"
+      "longitude": "40.16574660",
+      "locales": [
+         {
+            "AR": "متوارا"
+         }
+      ]
    },
    {
       "name": "Mwanza",
       "isoCode": "18",
       "countryCode": "TZ",
       "latitude": "-2.46711970",
-      "longitude": "32.89868120"
+      "longitude": "32.89868120",
+      "locales": [
+         {
+            "AR": "موانزا"
+         }
+      ]
    },
    {
       "name": "Pwani",
       "isoCode": "19",
       "countryCode": "TZ",
       "latitude": "-7.32377140",
-      "longitude": "38.82054540"
+      "longitude": "38.82054540",
+      "locales": [
+         {
+            "AR": "بواني"
+         }
+      ]
    },
    {
       "name": "Rukwa",
       "isoCode": "20",
       "countryCode": "TZ",
       "latitude": "-8.01094440",
-      "longitude": "31.44561790"
+      "longitude": "31.44561790",
+      "locales": [
+         {
+            "AR": "روكوا"
+         }
+      ]
    },
    {
       "name": "Ruvuma",
       "isoCode": "21",
       "countryCode": "TZ",
       "latitude": "-10.68787170",
-      "longitude": "36.26308460"
+      "longitude": "36.26308460",
+      "locales": [
+         {
+            "AR": "روفوما"
+         }
+      ]
    },
    {
       "name": "Shinyanga",
       "isoCode": "22",
       "countryCode": "TZ",
       "latitude": "-3.68099610",
-      "longitude": "33.42714030"
+      "longitude": "33.42714030",
+      "locales": [
+         {
+            "AR": "شينيانغا"
+         }
+      ]
    },
    {
       "name": "Singida",
       "isoCode": "23",
       "countryCode": "TZ",
       "latitude": "-6.74533520",
-      "longitude": "34.15319470"
+      "longitude": "34.15319470",
+      "locales": [
+         {
+            "AR": "سينجيدا"
+         }
+      ]
    },
    {
       "name": "Tabora",
       "isoCode": "24",
       "countryCode": "TZ",
       "latitude": "-5.03421380",
-      "longitude": "32.80844960"
+      "longitude": "32.80844960",
+      "locales": [
+         {
+            "AR": "تابورا"
+         }
+      ]
    },
    {
       "name": "Tanga",
       "isoCode": "25",
       "countryCode": "TZ",
       "latitude": "-5.30497890",
-      "longitude": "38.31657250"
+      "longitude": "38.31657250",
+      "locales": [
+         {
+            "AR": "طنجة"
+         }
+      ]
    },
    {
       "name": "Manyara",
       "isoCode": "26",
       "countryCode": "TZ",
       "latitude": "-4.31500580",
-      "longitude": "36.95410700"
+      "longitude": "36.95410700",
+      "locales": [
+         {
+            "AR": "مانيارا"
+         }
+      ]
    },
    {
       "name": "Geita",
       "isoCode": "27",
       "countryCode": "TZ",
       "latitude": "-2.82422570",
-      "longitude": "32.26538870"
+      "longitude": "32.26538870",
+      "locales": [
+         {
+            "AR": "جيتا"
+         }
+      ]
    },
    {
       "name": "Katavi",
       "isoCode": "28",
       "countryCode": "TZ",
       "latitude": "-6.36771250",
-      "longitude": "31.26263660"
+      "longitude": "31.26263660",
+      "locales": [
+         {
+            "AR": "كاتافي"
+         }
+      ]
    },
    {
       "name": "Njombe",
       "isoCode": "29",
       "countryCode": "TZ",
       "latitude": "-9.24226320",
-      "longitude": "35.12687810"
+      "longitude": "35.12687810",
+      "locales": [
+         {
+            "AR": "نومبي"
+         }
+      ]
    },
    {
       "name": "Simiyu",
       "isoCode": "30",
       "countryCode": "TZ",
       "latitude": "-2.83087380",
-      "longitude": "34.15319470"
+      "longitude": "34.15319470",
+      "locales": [
+         {
+            "AR": "سيميو"
+         }
+      ]
    },
    {
       "name": "Songwe",
       "isoCode": "31",
       "countryCode": "TZ",
       "latitude": "-8.27261200",
-      "longitude": "31.71131740"
+      "longitude": "31.71131740",
+      "locales": [
+         {
+            "AR": "سونغوي"
+         }
+      ]
    }
 ]

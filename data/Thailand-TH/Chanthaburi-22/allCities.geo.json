@@ -4,104 +4,179 @@
       "countryCode": "TH",
       "stateCode": "22",
       "latitude": "13.09690000",
-      "longitude": "101.88543000"
+      "longitude": "101.88543000",
+      "locales": [
+         {
+            "AR": "أمفو كاينج هانج مايو"
+         }
+      ]
    },
    {
       "name": "Amphoe Khao Khitchakut",
       "countryCode": "TH",
       "stateCode": "22",
       "latitude": "12.93726000",
-      "longitude": "102.09762000"
+      "longitude": "102.09762000",
+      "locales": [
+         {
+            "AR": "أمفوي خاو خيتشاكوت"
+         }
+      ]
    },
    {
       "name": "Amphoe Khlung",
       "countryCode": "TH",
       "stateCode": "22",
       "latitude": "12.57246000",
-      "longitude": "102.30783000"
+      "longitude": "102.30783000",
+      "locales": [
+         {
+            "AR": "أمفوي خلونج"
+         }
+      ]
    },
    {
       "name": "Amphoe Laem Sing",
       "countryCode": "TH",
       "stateCode": "22",
       "latitude": "12.45689000",
-      "longitude": "102.14262000"
+      "longitude": "102.14262000",
+      "locales": [
+         {
+            "AR": "أمفو لايم سينغ"
+         }
+      ]
    },
    {
       "name": "Amphoe Makham",
       "countryCode": "TH",
       "stateCode": "22",
       "latitude": "12.73333000",
-      "longitude": "102.21667000"
+      "longitude": "102.21667000",
+      "locales": [
+         {
+            "AR": "أمفو ماخام"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Chanthaburi",
       "countryCode": "TH",
       "stateCode": "22",
       "latitude": "12.59542000",
-      "longitude": "102.12263000"
+      "longitude": "102.12263000",
+      "locales": [
+         {
+            "AR": "أمفو موينج تشانثابوري"
+         }
+      ]
    },
    {
       "name": "Amphoe Na Yai Am",
       "countryCode": "TH",
       "stateCode": "22",
       "latitude": "12.73833000",
-      "longitude": "101.87502000"
+      "longitude": "101.87502000",
+      "locales": [
+         {
+            "AR": "أمفو نا ياي آم"
+         }
+      ]
    },
    {
       "name": "Amphoe Pong Nam Ron",
       "countryCode": "TH",
       "stateCode": "22",
       "latitude": "12.93467000",
-      "longitude": "102.37189000"
+      "longitude": "102.37189000",
+      "locales": [
+         {
+            "AR": "أمفوي بونج نام رون"
+         }
+      ]
    },
    {
       "name": "Amphoe Soi Dao",
       "countryCode": "TH",
       "stateCode": "22",
       "latitude": "13.17034000",
-      "longitude": "102.22796000"
+      "longitude": "102.22796000",
+      "locales": [
+         {
+            "AR": "أمفوي سوي داو"
+         }
+      ]
    },
    {
       "name": "Amphoe Tha Mai",
       "countryCode": "TH",
       "stateCode": "22",
       "latitude": "12.73848000",
-      "longitude": "101.97696000"
+      "longitude": "101.97696000",
+      "locales": [
+         {
+            "AR": "أمفو ثا ماي"
+         }
+      ]
    },
    {
       "name": "Chanthaburi",
       "countryCode": "TH",
       "stateCode": "22",
       "latitude": "12.60961000",
-      "longitude": "102.10447000"
+      "longitude": "102.10447000",
+      "locales": [
+         {
+            "AR": "تشانثابوري"
+         }
+      ]
    },
    {
       "name": "Khlung",
       "countryCode": "TH",
       "stateCode": "22",
       "latitude": "12.45467000",
-      "longitude": "102.22142000"
+      "longitude": "102.22142000",
+      "locales": [
+         {
+            "AR": "خلونج"
+         }
+      ]
    },
    {
       "name": "Laem Sing",
       "countryCode": "TH",
       "stateCode": "22",
       "latitude": "12.48164000",
-      "longitude": "102.07375000"
+      "longitude": "102.07375000",
+      "locales": [
+         {
+            "AR": "لايم سينغ"
+         }
+      ]
    },
    {
       "name": "Pong Nam Ron",
       "countryCode": "TH",
       "stateCode": "22",
       "latitude": "12.90575000",
-      "longitude": "102.26225000"
+      "longitude": "102.26225000",
+      "locales": [
+         {
+            "AR": "بونج نام رون"
+         }
+      ]
    },
    {
       "name": "Tha Mai",
       "countryCode": "TH",
       "stateCode": "22",
       "latitude": "12.62137000",
-      "longitude": "102.00481000"
+      "longitude": "102.00481000",
+      "locales": [
+         {
+            "AR": "ثا ماي"
+         }
+      ]
    }
 ]

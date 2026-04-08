@@ -2,16 +2,31 @@
    {
       "name": "Basoko",
       "countryCode": "CD",
-      "stateCode": "TO"
+      "stateCode": "TO",
+      "locales": [
+         {
+            "AR": "باسوكو"
+         }
+      ]
    },
    {
       "name": "Kisangani",
       "countryCode": "CD",
-      "stateCode": "TO"
+      "stateCode": "TO",
+      "locales": [
+         {
+            "AR": "كيسنغاني"
+         }
+      ]
    },
    {
       "name": "Yangambi",
       "countryCode": "CD",
-      "stateCode": "TO"
+      "stateCode": "TO",
+      "locales": [
+         {
+            "AR": "يانغامبي"
+         }
+      ]
    }
 ]

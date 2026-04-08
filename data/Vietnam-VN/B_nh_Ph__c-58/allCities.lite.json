@@ -2,36 +2,71 @@
    {
       "name": "Bình Long",
       "countryCode": "VN",
-      "stateCode": "58"
+      "stateCode": "58",
+      "locales": [
+         {
+            "AR": "بينه لونج"
+         }
+      ]
    },
    {
       "name": "Don Luan",
       "countryCode": "VN",
-      "stateCode": "58"
+      "stateCode": "58",
+      "locales": [
+         {
+            "AR": "دون لوان"
+         }
+      ]
    },
    {
       "name": "Huyện Bù Đốp",
       "countryCode": "VN",
-      "stateCode": "58"
+      "stateCode": "58",
+      "locales": [
+         {
+            "AR": "Huyện Bù Đốp"
+         }
+      ]
    },
    {
       "name": "Huyện Chơn Thành",
       "countryCode": "VN",
-      "stateCode": "58"
+      "stateCode": "58",
+      "locales": [
+         {
+            "AR": "هوين تشون ثانه"
+         }
+      ]
    },
    {
       "name": "Huyện Hớn Quản",
       "countryCode": "VN",
-      "stateCode": "58"
+      "stateCode": "58",
+      "locales": [
+         {
+            "AR": "هوين هون كوين"
+         }
+      ]
    },
    {
       "name": "Huyện Đồng Phú",
       "countryCode": "VN",
-      "stateCode": "58"
+      "stateCode": "58",
+      "locales": [
+         {
+            "AR": "هوين دونغ فو"
+         }
+      ]
    },
    {
       "name": "Thị Xã Phước Long",
       "countryCode": "VN",
-      "stateCode": "58"
+      "stateCode": "58",
+      "locales": [
+         {
+            "AR": "Thị Xà Phước Long"
+         }
+      ]
    }
 ]

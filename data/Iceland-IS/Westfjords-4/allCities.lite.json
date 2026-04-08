@@ -2,26 +2,51 @@
    {
       "name": "Reykhólahreppur",
       "countryCode": "IS",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "ريخولاريببور"
+         }
+      ]
    },
    {
       "name": "Strandabyggð",
       "countryCode": "IS",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "ستراندابيغ"
+         }
+      ]
    },
    {
       "name": "Tálknafjarðarhreppur",
       "countryCode": "IS",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "تالكنافجارارهربور"
+         }
+      ]
    },
    {
       "name": "Ísafjarðarbær",
       "countryCode": "IS",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "سافجاراربير"
+         }
+      ]
    },
    {
       "name": "Ísafjörður",
       "countryCode": "IS",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "سافجورور"
+         }
+      ]
    }
 ]

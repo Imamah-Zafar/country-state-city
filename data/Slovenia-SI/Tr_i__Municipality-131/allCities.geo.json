@@ -4,13 +4,23 @@
       "countryCode": "SI",
       "stateCode": "131",
       "latitude": "46.35472000",
-      "longitude": "14.29167000"
+      "longitude": "14.29167000",
+      "locales": [
+         {
+            "AR": "Bistrica بري Tržiču"
+         }
+      ]
    },
    {
       "name": "Tržič",
       "countryCode": "SI",
       "stateCode": "131",
       "latitude": "46.36357000",
-      "longitude": "14.31046000"
+      "longitude": "14.31046000",
+      "locales": [
+         {
+            "AR": "تريتش"
+         }
+      ]
    }
 ]

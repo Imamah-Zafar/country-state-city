@@ -2,291 +2,581 @@
    {
       "name": "Arkhara",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "ارخارا"
+         }
+      ]
    },
    {
       "name": "Arkharinskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "أرخارينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Belogorsk",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "بيلوجورسك"
+         }
+      ]
    },
    {
       "name": "Belogorskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "بيلوجورسكي رايون"
+         }
+      ]
    },
    {
       "name": "Blagoveshchensk",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "بلاغوفيشتشينسك"
+         }
+      ]
    },
    {
       "name": "Blagoveshchenskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "بلاغوفيشتشينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Bureya",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "بورية"
+         }
+      ]
    },
    {
       "name": "Bureyskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "بوريسكي رايون"
+         }
+      ]
    },
    {
       "name": "Ekimchan",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "إكيمشان"
+         }
+      ]
    },
    {
       "name": "Gorod Blagoveshchensk",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "جورود بلاغوفيشتشينسك"
+         }
+      ]
    },
    {
       "name": "Gorod Raychikhinsk",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "جورود رايتشيخينسك"
+         }
+      ]
    },
    {
       "name": "Ivanovskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "إيفانوفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Konstantinovka",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "كونستانتينوفكا"
+         }
+      ]
    },
    {
       "name": "Konstantinovskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "كونستانتينوفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Magdagachi",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "ماجداجاشي"
+         }
+      ]
    },
    {
       "name": "Magdagachinskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "ماجداجاتشينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Mazanovskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "مازانوفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Mikhaylovskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "ميخائيلوفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Never",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "أبداً"
+         }
+      ]
    },
    {
       "name": "Novobureyskiy",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "نوفوبوريسكي"
+         }
+      ]
    },
    {
       "name": "Novoraychikhinsk",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "نوفورايتشيخينسك"
+         }
+      ]
    },
    {
       "name": "Oktyabr’skiy Rayon",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "أوكتيابرسكي رايون"
+         }
+      ]
    },
    {
       "name": "Ovsyanka",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "أوفسيانكا"
+         }
+      ]
    },
    {
       "name": "Poyarkovo",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "بوياركوفو"
+         }
+      ]
    },
    {
       "name": "Raychikhinsk",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "رايتشيخينسك"
+         }
+      ]
    },
    {
       "name": "Romnenskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "رومينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Romny",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "رومني"
+         }
+      ]
    },
    {
       "name": "Selemdzhinskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "سيلمجينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Seryshevo",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "سيريشيفو"
+         }
+      ]
    },
    {
       "name": "Seryshevskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "سيريشيفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Shimanovsk",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "شيمانوفسك"
+         }
+      ]
    },
    {
       "name": "Shimanovskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "شيمانوفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Shirokiy",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "شيروكي"
+         }
+      ]
    },
    {
       "name": "Sivaki",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "سيفاكي"
+         }
+      ]
    },
    {
       "name": "Skovorodino",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "سكوفورودينو"
+         }
+      ]
    },
    {
       "name": "Skovorodinskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "سكوفورودينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Solovjevsk",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "سولوفييفسك"
+         }
+      ]
    },
    {
       "name": "Srednebelaya",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "سريدنيبيلايا"
+         }
+      ]
    },
    {
       "name": "Svobodnenskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "سفوبودنينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Svobodnyy",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "سفوبودني"
+         }
+      ]
    },
    {
       "name": "Takhtamygda",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "تختاميجدا"
+         }
+      ]
    },
    {
       "name": "Talakan",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "تالاكان"
+         }
+      ]
    },
    {
       "name": "Taldan",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "تالدان"
+         }
+      ]
    },
    {
       "name": "Tambovka",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "تامبوفكا"
+         }
+      ]
    },
    {
       "name": "Tambovskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "تامبوفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Tokur",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "توكور"
+         }
+      ]
    },
    {
       "name": "Tsiolkovskiy",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "تسيولكوفسكي"
+         }
+      ]
    },
    {
       "name": "Tygda",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "تيجدا"
+         }
+      ]
    },
    {
       "name": "Tynda",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "تيندا"
+         }
+      ]
    },
    {
       "name": "Tyndinskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "تيندينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Urusha",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "أوروشا"
+         }
+      ]
    },
    {
       "name": "Ushumun",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "أوشومون"
+         }
+      ]
    },
    {
       "name": "Yekaterinoslavka",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "يكاترينوسلافكا"
+         }
+      ]
    },
    {
       "name": "Yerofey Pavlovich",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "يروفي بافلوفيتش"
+         }
+      ]
    },
    {
       "name": "Zavitinsk",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "زافيتينسك"
+         }
+      ]
    },
    {
       "name": "Zavitinskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "زافيتنسكي رايون"
+         }
+      ]
    },
    {
       "name": "Zeya",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "زيا"
+         }
+      ]
    },
    {
       "name": "Zeyskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "AMU"
+      "stateCode": "AMU",
+      "locales": [
+         {
+            "AR": "زيسكي رايون"
+         }
+      ]
    }
 ]

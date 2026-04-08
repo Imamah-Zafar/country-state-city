@@ -2,6 +2,11 @@
    {
       "name": "Makedonska Kamenica",
       "countryCode": "MK",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "ماكدونسكا كامينيكا"
+         }
+      ]
    }
 ]

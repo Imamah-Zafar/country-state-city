@@ -4,27 +4,47 @@
       "countryCode": "GE",
       "stateCode": "GU",
       "latitude": "42.09027000",
-      "longitude": "42.03239000"
+      "longitude": "42.03239000",
+      "locales": [
+         {
+            "AR": "لانتشخوتي"
+         }
+      ]
    },
    {
       "name": "Naruja",
       "countryCode": "GE",
       "stateCode": "GU",
       "latitude": "41.90694000",
-      "longitude": "41.95417000"
+      "longitude": "41.95417000",
+      "locales": [
+         {
+            "AR": "ناروجا"
+         }
+      ]
    },
    {
       "name": "Ozurgeti",
       "countryCode": "GE",
       "stateCode": "GU",
       "latitude": "41.92442000",
-      "longitude": "42.00682000"
+      "longitude": "42.00682000",
+      "locales": [
+         {
+            "AR": "أوزورجيتي"
+         }
+      ]
    },
    {
       "name": "Urek’i",
       "countryCode": "GE",
       "stateCode": "GU",
       "latitude": "41.99556000",
-      "longitude": "41.77861000"
+      "longitude": "41.77861000",
+      "locales": [
+         {
+            "AR": "أوريكي"
+         }
+      ]
    }
 ]

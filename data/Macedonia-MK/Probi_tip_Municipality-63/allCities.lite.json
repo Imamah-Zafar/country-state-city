@@ -2,11 +2,21 @@
    {
       "name": "Probishtip",
       "countryCode": "MK",
-      "stateCode": "63"
+      "stateCode": "63",
+      "locales": [
+         {
+            "AR": "بروبيشتيب"
+         }
+      ]
    },
    {
       "name": "Zletovo",
       "countryCode": "MK",
-      "stateCode": "63"
+      "stateCode": "63",
+      "locales": [
+         {
+            "AR": "زليتوفو"
+         }
+      ]
    }
 ]

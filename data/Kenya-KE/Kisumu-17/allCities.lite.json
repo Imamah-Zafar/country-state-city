@@ -2,16 +2,31 @@
    {
       "name": "Ahero",
       "countryCode": "KE",
-      "stateCode": "17"
+      "stateCode": "17",
+      "locales": [
+         {
+            "AR": "أهيرو"
+         }
+      ]
    },
    {
       "name": "Kisumu",
       "countryCode": "KE",
-      "stateCode": "17"
+      "stateCode": "17",
+      "locales": [
+         {
+            "AR": "كيسومو"
+         }
+      ]
    },
    {
       "name": "Muhoroni",
       "countryCode": "KE",
-      "stateCode": "17"
+      "stateCode": "17",
+      "locales": [
+         {
+            "AR": "موهوروني"
+         }
+      ]
    }
 ]

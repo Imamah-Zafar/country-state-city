@@ -2,31 +2,61 @@
    {
       "name": "Al-Thawrah District",
       "countryCode": "SY",
-      "stateCode": "RA"
+      "stateCode": "RA",
+      "locales": [
+         {
+            "AR": "حي الثورة"
+         }
+      ]
    },
    {
       "name": "Ar Raqqah",
       "countryCode": "SY",
-      "stateCode": "RA"
+      "stateCode": "RA",
+      "locales": [
+         {
+            "AR": "الرقة"
+         }
+      ]
    },
    {
       "name": "Ar-Raqqah District",
       "countryCode": "SY",
-      "stateCode": "RA"
+      "stateCode": "RA",
+      "locales": [
+         {
+            "AR": "منطقة الرقة"
+         }
+      ]
    },
    {
       "name": "Ath Thawrah",
       "countryCode": "SY",
-      "stateCode": "RA"
+      "stateCode": "RA",
+      "locales": [
+         {
+            "AR": "الثورة"
+         }
+      ]
    },
    {
       "name": "Tall Abyaḑ",
       "countryCode": "SY",
-      "stateCode": "RA"
+      "stateCode": "RA",
+      "locales": [
+         {
+            "AR": "تل ابيض"
+         }
+      ]
    },
    {
       "name": "Tell Abyad District",
       "countryCode": "SY",
-      "stateCode": "RA"
+      "stateCode": "RA",
+      "locales": [
+         {
+            "AR": "منطقة تل أبيض"
+         }
+      ]
    }
 ]

@@ -4,13 +4,23 @@
       "countryCode": "BT",
       "stateCode": "21",
       "latitude": "27.50260000",
-      "longitude": "90.50716000"
+      "longitude": "90.50716000",
+      "locales": [
+         {
+            "AR": "ترونجسا"
+         }
+      ]
    },
    {
       "name": "Tsirang",
       "countryCode": "BT",
       "stateCode": "21",
       "latitude": "27.02190000",
-      "longitude": "90.12291000"
+      "longitude": "90.12291000",
+      "locales": [
+         {
+            "AR": "تسيرانج"
+         }
+      ]
    }
 ]

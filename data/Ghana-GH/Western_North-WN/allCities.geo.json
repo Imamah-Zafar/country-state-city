@@ -4,62 +4,107 @@
       "countryCode": "GH",
       "stateCode": "WN",
       "latitude": "5.75309280",
-      "longitude": "-3.07518870"
+      "longitude": "-3.07518870",
+      "locales": [
+         {
+            "AR": "أووين"
+         }
+      ]
    },
    {
       "name": "Bia East",
       "countryCode": "GH",
       "stateCode": "WN",
       "latitude": "6.76860400",
-      "longitude": "-3.33302410"
+      "longitude": "-3.33302410",
+      "locales": [
+         {
+            "AR": "بيا الشرق"
+         }
+      ]
    },
    {
       "name": "Bia West",
       "countryCode": "GH",
       "stateCode": "WN",
       "latitude": "6.76860400",
-      "longitude": "-3.33302410"
+      "longitude": "-3.33302410",
+      "locales": [
+         {
+            "AR": "بيا ويست"
+         }
+      ]
    },
    {
       "name": "Bibiani-Anhwiaso-Bekwai",
       "countryCode": "GH",
       "stateCode": "WN",
       "latitude": "6.30210040",
-      "longitude": "-2.35675070"
+      "longitude": "-2.35675070",
+      "locales": [
+         {
+            "AR": "بيبياني-أنهواسو-بيكواي"
+         }
+      ]
    },
    {
       "name": "Bodi",
       "countryCode": "GH",
       "stateCode": "WN",
       "latitude": "6.22240910",
-      "longitude": "-2.76615150"
+      "longitude": "-2.76615150",
+      "locales": [
+         {
+            "AR": "بودي"
+         }
+      ]
    },
    {
       "name": "Juaboso",
       "countryCode": "GH",
       "stateCode": "WN",
       "latitude": "6.33331570",
-      "longitude": "-2.84206140"
+      "longitude": "-2.84206140",
+      "locales": [
+         {
+            "AR": "جوابوسو"
+         }
+      ]
    },
    {
       "name": "Sefwi-Akontombra",
       "countryCode": "GH",
       "stateCode": "WN",
       "latitude": "6.04285480",
-      "longitude": "-2.88133620"
+      "longitude": "-2.88133620",
+      "locales": [
+         {
+            "AR": "سيفوي-أكونتومبرا"
+         }
+      ]
    },
    {
       "name": "Sefwi-Wiawso",
       "countryCode": "GH",
       "stateCode": "WN",
       "latitude": "6.21965670",
-      "longitude": "-2.50059150"
+      "longitude": "-2.50059150",
+      "locales": [
+         {
+            "AR": "سيفوي وياوسو"
+         }
+      ]
    },
    {
       "name": "Suaman",
       "countryCode": "GH",
       "stateCode": "WN",
       "latitude": "5.75309280",
-      "longitude": "-3.07518870"
+      "longitude": "-3.07518870",
+      "locales": [
+         {
+            "AR": "سوامان"
+         }
+      ]
    }
 ]

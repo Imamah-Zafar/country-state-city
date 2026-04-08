@@ -2,6 +2,11 @@
    {
       "name": "Zardob",
       "countryCode": "AZ",
-      "stateCode": "ZAR"
+      "stateCode": "ZAR",
+      "locales": [
+         {
+            "AR": "زردوب"
+         }
+      ]
    }
 ]

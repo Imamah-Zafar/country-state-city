@@ -2,11 +2,21 @@
    {
       "name": "Aţ Ţafīlah",
       "countryCode": "JO",
-      "stateCode": "AT"
+      "stateCode": "AT",
+      "locales": [
+         {
+            "AR": "الطفيلة"
+         }
+      ]
    },
    {
       "name": "Buşayrā",
       "countryCode": "JO",
-      "stateCode": "AT"
+      "stateCode": "AT",
+      "locales": [
+         {
+            "AR": "بشايرا"
+         }
+      ]
    }
 ]

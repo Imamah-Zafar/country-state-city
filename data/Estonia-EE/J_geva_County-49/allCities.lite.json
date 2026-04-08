@@ -2,26 +2,51 @@
    {
       "name": "Jõgeva",
       "countryCode": "EE",
-      "stateCode": "49"
+      "stateCode": "49",
+      "locales": [
+         {
+            "AR": "يوجيفا"
+         }
+      ]
    },
    {
       "name": "Jõgeva vald",
       "countryCode": "EE",
-      "stateCode": "49"
+      "stateCode": "49",
+      "locales": [
+         {
+            "AR": "يوجيفا فالد"
+         }
+      ]
    },
    {
       "name": "Mustvee",
       "countryCode": "EE",
-      "stateCode": "49"
+      "stateCode": "49",
+      "locales": [
+         {
+            "AR": "موستيفي"
+         }
+      ]
    },
    {
       "name": "Põltsamaa",
       "countryCode": "EE",
-      "stateCode": "49"
+      "stateCode": "49",
+      "locales": [
+         {
+            "AR": "بولتساما"
+         }
+      ]
    },
    {
       "name": "Põltsamaa vald",
       "countryCode": "EE",
-      "stateCode": "49"
+      "stateCode": "49",
+      "locales": [
+         {
+            "AR": "بولتساما فالد"
+         }
+      ]
    }
 ]

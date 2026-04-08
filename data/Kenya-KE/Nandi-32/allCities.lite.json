@@ -2,11 +2,21 @@
    {
       "name": "Kapsabet",
       "countryCode": "KE",
-      "stateCode": "32"
+      "stateCode": "32",
+      "locales": [
+         {
+            "AR": "كابسابت"
+         }
+      ]
    },
    {
       "name": "Nandi Hills",
       "countryCode": "KE",
-      "stateCode": "32"
+      "stateCode": "32",
+      "locales": [
+         {
+            "AR": "ناندي هيلز"
+         }
+      ]
    }
 ]

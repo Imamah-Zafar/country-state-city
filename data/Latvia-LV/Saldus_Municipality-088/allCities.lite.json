@@ -2,6 +2,11 @@
    {
       "name": "Saldus",
       "countryCode": "LV",
-      "stateCode": "088"
+      "stateCode": "088",
+      "locales": [
+         {
+            "AR": "سالدوس"
+         }
+      ]
    }
 ]

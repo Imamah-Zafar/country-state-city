@@ -4,62 +4,107 @@
       "countryCode": "JO",
       "stateCode": "KA",
       "latitude": "31.20217000",
-      "longitude": "35.76155000"
+      "longitude": "35.76155000",
+      "locales": [
+         {
+            "AR": "أدير"
+         }
+      ]
    },
    {
       "name": "Al Khinzīrah",
       "countryCode": "JO",
       "stateCode": "KA",
       "latitude": "31.05056000",
-      "longitude": "35.60606000"
+      "longitude": "35.60606000",
+      "locales": [
+         {
+            "AR": "الخنزيرة"
+         }
+      ]
    },
    {
       "name": "Al Mazār al Janūbī",
       "countryCode": "JO",
       "stateCode": "KA",
       "latitude": "31.06722000",
-      "longitude": "35.69486000"
+      "longitude": "35.69486000",
+      "locales": [
+         {
+            "AR": "المزار الجنوبي"
+         }
+      ]
    },
    {
       "name": "Al Qaşr",
       "countryCode": "JO",
       "stateCode": "KA",
       "latitude": "31.31407000",
-      "longitude": "35.74393000"
+      "longitude": "35.74393000",
+      "locales": [
+         {
+            "AR": "القصر"
+         }
+      ]
    },
    {
       "name": "Ar Rabbah",
       "countryCode": "JO",
       "stateCode": "KA",
       "latitude": "31.26923000",
-      "longitude": "35.73829000"
+      "longitude": "35.73829000",
+      "locales": [
+         {
+            "AR": "الرباح"
+         }
+      ]
    },
    {
       "name": "Karak City",
       "countryCode": "JO",
       "stateCode": "KA",
       "latitude": "31.16368000",
-      "longitude": "35.76204000"
+      "longitude": "35.76204000",
+      "locales": [
+         {
+            "AR": "مدينة الكرك"
+         }
+      ]
    },
    {
       "name": "Safi",
       "countryCode": "JO",
       "stateCode": "KA",
       "latitude": "31.03608000",
-      "longitude": "35.46544000"
+      "longitude": "35.46544000",
+      "locales": [
+         {
+            "AR": "آسفي"
+         }
+      ]
    },
    {
       "name": "‘Ayy",
       "countryCode": "JO",
       "stateCode": "KA",
       "latitude": "31.13371000",
-      "longitude": "35.64375000"
+      "longitude": "35.64375000",
+      "locales": [
+         {
+            "AR": "'آيي"
+         }
+      ]
    },
    {
       "name": "‘Izrā",
       "countryCode": "JO",
       "stateCode": "KA",
       "latitude": "31.15889000",
-      "longitude": "35.69278000"
+      "longitude": "35.69278000",
+      "locales": [
+         {
+            "AR": "عزرا"
+         }
+      ]
    }
 ]

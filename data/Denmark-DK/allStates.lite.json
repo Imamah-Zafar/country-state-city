@@ -2,26 +2,51 @@
    {
       "name": "North Denmark Region",
       "isoCode": "81",
-      "countryCode": "DK"
+      "countryCode": "DK",
+      "locales": [
+         {
+            "AR": "منطقة شمال الدنمارك"
+         }
+      ]
    },
    {
       "name": "Central Denmark Region",
       "isoCode": "82",
-      "countryCode": "DK"
+      "countryCode": "DK",
+      "locales": [
+         {
+            "AR": "منطقة وسط الدنمارك"
+         }
+      ]
    },
    {
       "name": "Region of Southern Denmark",
       "isoCode": "83",
-      "countryCode": "DK"
+      "countryCode": "DK",
+      "locales": [
+         {
+            "AR": "منطقة جنوب الدنمارك"
+         }
+      ]
    },
    {
       "name": "Capital Region of Denmark",
       "isoCode": "84",
-      "countryCode": "DK"
+      "countryCode": "DK",
+      "locales": [
+         {
+            "AR": "منطقة عاصمة الدنمارك"
+         }
+      ]
    },
    {
       "name": "Region Zealand",
       "isoCode": "85",
-      "countryCode": "DK"
+      "countryCode": "DK",
+      "locales": [
+         {
+            "AR": "منطقة نيوزيلندا"
+         }
+      ]
    }
 ]

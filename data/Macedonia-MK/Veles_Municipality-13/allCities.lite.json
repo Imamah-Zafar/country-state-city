@@ -2,16 +2,31 @@
    {
       "name": "Gorno Orizari",
       "countryCode": "MK",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "جورنو أوريزاري"
+         }
+      ]
    },
    {
       "name": "Ivankovci",
       "countryCode": "MK",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "ايفانكوفيتشي"
+         }
+      ]
    },
    {
       "name": "Veles",
       "countryCode": "MK",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "فيليس"
+         }
+      ]
    }
 ]

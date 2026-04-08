@@ -4,48 +4,83 @@
       "countryCode": "CI",
       "stateCode": "GD",
       "latitude": "5.83739000",
-      "longitude": "-5.35723000"
+      "longitude": "-5.35723000",
+      "locales": [
+         {
+            "AR": "ديفو"
+         }
+      ]
    },
    {
       "name": "Gagnoa",
       "countryCode": "CI",
       "stateCode": "GD",
       "latitude": "6.13193000",
-      "longitude": "-5.95060000"
+      "longitude": "-5.95060000",
+      "locales": [
+         {
+            "AR": "جاجنوا"
+         }
+      ]
    },
    {
       "name": "Guibéroua",
       "countryCode": "CI",
       "stateCode": "GD",
       "latitude": "6.23869000",
-      "longitude": "-6.17147000"
+      "longitude": "-6.17147000",
+      "locales": [
+         {
+            "AR": "جيبيروا"
+         }
+      ]
    },
    {
       "name": "Gôh",
       "countryCode": "CI",
       "stateCode": "GD",
       "latitude": "6.14459000",
-      "longitude": "-5.92644000"
+      "longitude": "-5.92644000",
+      "locales": [
+         {
+            "AR": "جوه"
+         }
+      ]
    },
    {
       "name": "Lakota",
       "countryCode": "CI",
       "stateCode": "GD",
       "latitude": "5.84752000",
-      "longitude": "-5.68200000"
+      "longitude": "-5.68200000",
+      "locales": [
+         {
+            "AR": "لاكوتا"
+         }
+      ]
    },
    {
       "name": "Lôh-Djiboua",
       "countryCode": "CI",
       "stateCode": "GD",
       "latitude": "5.82483000",
-      "longitude": "-5.47668000"
+      "longitude": "-5.47668000",
+      "locales": [
+         {
+            "AR": "لوه-جيبوا"
+         }
+      ]
    },
    {
       "name": "Oumé",
       "countryCode": "CI",
       "stateCode": "GD",
       "latitude": "6.38309000",
-      "longitude": "-5.41759000"
+      "longitude": "-5.41759000",
+      "locales": [
+         {
+            "AR": "أومي"
+         }
+      ]
    }
 ]

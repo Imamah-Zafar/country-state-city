@@ -2,6 +2,11 @@
    {
       "name": "Vaduz",
       "countryCode": "LI",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "فادوز"
+         }
+      ]
    }
 ]

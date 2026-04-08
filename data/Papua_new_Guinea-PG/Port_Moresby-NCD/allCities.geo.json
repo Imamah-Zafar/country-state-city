@@ -4,13 +4,23 @@
       "countryCode": "PG",
       "stateCode": "NCD",
       "latitude": "-9.42257000",
-      "longitude": "147.16641000"
+      "longitude": "147.16641000",
+      "locales": [
+         {
+            "AR": "منطقة العاصمة الوطنية"
+         }
+      ]
    },
    {
       "name": "Port Moresby",
       "countryCode": "PG",
       "stateCode": "NCD",
       "latitude": "-9.47723000",
-      "longitude": "147.15089000"
+      "longitude": "147.15089000",
+      "locales": [
+         {
+            "AR": "بورت مورسبي"
+         }
+      ]
    }
 ]

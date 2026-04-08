@@ -2,6 +2,11 @@
    {
       "name": "Marsa",
       "countryCode": "MT",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "مرسى"
+         }
+      ]
    }
 ]

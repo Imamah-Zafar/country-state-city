@@ -2,16 +2,31 @@
    {
       "name": "La Libertad",
       "countryCode": "EC",
-      "stateCode": "SE"
+      "stateCode": "SE",
+      "locales": [
+         {
+            "AR": "لا ليبرتاد"
+         }
+      ]
    },
    {
       "name": "Salinas",
       "countryCode": "EC",
-      "stateCode": "SE"
+      "stateCode": "SE",
+      "locales": [
+         {
+            "AR": "ساليناس"
+         }
+      ]
    },
    {
       "name": "Santa Elena",
       "countryCode": "EC",
-      "stateCode": "SE"
+      "stateCode": "SE",
+      "locales": [
+         {
+            "AR": "سانتا ايلينا"
+         }
+      ]
    }
 ]

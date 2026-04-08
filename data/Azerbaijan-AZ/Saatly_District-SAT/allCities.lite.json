@@ -2,11 +2,21 @@
    {
       "name": "Saatlı",
       "countryCode": "AZ",
-      "stateCode": "SAT"
+      "stateCode": "SAT",
+      "locales": [
+         {
+            "AR": "ساتلي"
+         }
+      ]
    },
    {
       "name": "Əhmədbəyli",
       "countryCode": "AZ",
-      "stateCode": "SAT"
+      "stateCode": "SAT",
+      "locales": [
+         {
+            "AR": "Əhmədbəyli"
+         }
+      ]
    }
 ]

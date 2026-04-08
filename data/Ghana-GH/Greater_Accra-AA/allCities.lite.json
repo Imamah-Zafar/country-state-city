@@ -2,41 +2,81 @@
    {
       "name": "Accra",
       "countryCode": "GH",
-      "stateCode": "AA"
+      "stateCode": "AA",
+      "locales": [
+         {
+            "AR": "أكرا"
+         }
+      ]
    },
    {
       "name": "Atsiaman",
       "countryCode": "GH",
-      "stateCode": "AA"
+      "stateCode": "AA",
+      "locales": [
+         {
+            "AR": "اتسيامان"
+         }
+      ]
    },
    {
       "name": "Dome",
       "countryCode": "GH",
-      "stateCode": "AA"
+      "stateCode": "AA",
+      "locales": [
+         {
+            "AR": "قبة"
+         }
+      ]
    },
    {
       "name": "Gbawe",
       "countryCode": "GH",
-      "stateCode": "AA"
+      "stateCode": "AA",
+      "locales": [
+         {
+            "AR": "غباوي"
+         }
+      ]
    },
    {
       "name": "Medina Estates",
       "countryCode": "GH",
-      "stateCode": "AA"
+      "stateCode": "AA",
+      "locales": [
+         {
+            "AR": "عقارات المدينة المنورة"
+         }
+      ]
    },
    {
       "name": "Nungua",
       "countryCode": "GH",
-      "stateCode": "AA"
+      "stateCode": "AA",
+      "locales": [
+         {
+            "AR": "نونجوا"
+         }
+      ]
    },
    {
       "name": "Tema",
       "countryCode": "GH",
-      "stateCode": "AA"
+      "stateCode": "AA",
+      "locales": [
+         {
+            "AR": "تيما"
+         }
+      ]
    },
    {
       "name": "Teshi Old Town",
       "countryCode": "GH",
-      "stateCode": "AA"
+      "stateCode": "AA",
+      "locales": [
+         {
+            "AR": "مدينة تيشي القديمة"
+         }
+      ]
    }
 ]

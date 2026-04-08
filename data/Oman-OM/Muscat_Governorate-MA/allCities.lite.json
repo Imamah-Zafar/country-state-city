@@ -2,16 +2,31 @@
    {
       "name": "Bawshar",
       "countryCode": "OM",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "بوشر"
+         }
+      ]
    },
    {
       "name": "Muscat",
       "countryCode": "OM",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "المسكات عنب طيب الشذا"
+         }
+      ]
    },
    {
       "name": "Seeb",
       "countryCode": "OM",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "السيب"
+         }
+      ]
    }
 ]

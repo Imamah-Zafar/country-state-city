@@ -2,31 +2,61 @@
    {
       "name": "Bulembu",
       "countryCode": "SZ",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "بوليمبو"
+         }
+      ]
    },
    {
       "name": "Hhukwini",
       "countryCode": "SZ",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "هوكويني"
+         }
+      ]
    },
    {
       "name": "Lobamba",
       "countryCode": "SZ",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "لوبامبا"
+         }
+      ]
    },
    {
       "name": "Mbabane",
       "countryCode": "SZ",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "مبابان"
+         }
+      ]
    },
    {
       "name": "Nkhaba",
       "countryCode": "SZ",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "نخبا"
+         }
+      ]
    },
    {
       "name": "Piggs Peak",
       "countryCode": "SZ",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "ذروة الخنازير"
+         }
+      ]
    }
 ]

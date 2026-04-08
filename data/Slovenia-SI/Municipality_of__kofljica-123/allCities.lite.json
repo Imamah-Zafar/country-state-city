@@ -2,11 +2,21 @@
    {
       "name": "Lavrica",
       "countryCode": "SI",
-      "stateCode": "123"
+      "stateCode": "123",
+      "locales": [
+         {
+            "AR": "لافريكا"
+         }
+      ]
    },
    {
       "name": "Škofljica",
       "countryCode": "SI",
-      "stateCode": "123"
+      "stateCode": "123",
+      "locales": [
+         {
+            "AR": "سكوفلجيكا"
+         }
+      ]
    }
 ]

@@ -4,41 +4,71 @@
       "isoCode": "AN",
       "countryCode": "ER",
       "latitude": "16.47455310",
-      "longitude": "37.80876930"
+      "longitude": "37.80876930",
+      "locales": [
+         {
+            "AR": "منطقة أنسبا"
+         }
+      ]
    },
    {
       "name": "Southern Red Sea Region",
       "isoCode": "DK",
       "countryCode": "ER",
       "latitude": "13.51371030",
-      "longitude": "41.76064720"
+      "longitude": "41.76064720",
+      "locales": [
+         {
+            "AR": "منطقة جنوب البحر الأحمر"
+         }
+      ]
    },
    {
       "name": "Debub Region",
       "isoCode": "DU",
       "countryCode": "ER",
       "latitude": "14.94786920",
-      "longitude": "39.15436770"
+      "longitude": "39.15436770",
+      "locales": [
+         {
+            "AR": "منطقة ديبوب"
+         }
+      ]
    },
    {
       "name": "Gash-Barka Region",
       "isoCode": "GB",
       "countryCode": "ER",
       "latitude": "15.40688250",
-      "longitude": "37.63866220"
+      "longitude": "37.63866220",
+      "locales": [
+         {
+            "AR": "منطقة القاش بركة"
+         }
+      ]
    },
    {
       "name": "Maekel Region",
       "isoCode": "MA",
       "countryCode": "ER",
       "latitude": "15.35514090",
-      "longitude": "38.86236830"
+      "longitude": "38.86236830",
+      "locales": [
+         {
+            "AR": "منطقة ماكيل"
+         }
+      ]
    },
    {
       "name": "Northern Red Sea Region",
       "isoCode": "SK",
       "countryCode": "ER",
       "latitude": "16.25839970",
-      "longitude": "38.82054540"
+      "longitude": "38.82054540",
+      "locales": [
+         {
+            "AR": "منطقة شمال البحر الأحمر"
+         }
+      ]
    }
 ]

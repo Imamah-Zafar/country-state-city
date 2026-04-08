@@ -2,51 +2,101 @@
    {
       "name": "Central Province",
       "isoCode": "CE",
-      "countryCode": "SB"
+      "countryCode": "SB",
+      "locales": [
+         {
+            "AR": "المحافظة الوسطى"
+         }
+      ]
    },
    {
       "name": "Choiseul Province",
       "isoCode": "CH",
-      "countryCode": "SB"
+      "countryCode": "SB",
+      "locales": [
+         {
+            "AR": "مقاطعة تشويسيول"
+         }
+      ]
    },
    {
       "name": "Honiara",
       "isoCode": "CT",
-      "countryCode": "SB"
+      "countryCode": "SB",
+      "locales": [
+         {
+            "AR": "هونيارا"
+         }
+      ]
    },
    {
       "name": "Guadalcanal Province",
       "isoCode": "GU",
-      "countryCode": "SB"
+      "countryCode": "SB",
+      "locales": [
+         {
+            "AR": "مقاطعة غوادالكانال"
+         }
+      ]
    },
    {
       "name": "Isabel Province",
       "isoCode": "IS",
-      "countryCode": "SB"
+      "countryCode": "SB",
+      "locales": [
+         {
+            "AR": "مقاطعة إيزابيل"
+         }
+      ]
    },
    {
       "name": "Makira-Ulawa Province",
       "isoCode": "MK",
-      "countryCode": "SB"
+      "countryCode": "SB",
+      "locales": [
+         {
+            "AR": "(مقاطعة ماكيرا-أولوا)."
+         }
+      ]
    },
    {
       "name": "Malaita Province",
       "isoCode": "ML",
-      "countryCode": "SB"
+      "countryCode": "SB",
+      "locales": [
+         {
+            "AR": "مقاطعة مليتا"
+         }
+      ]
    },
    {
       "name": "Rennell and Bellona Province",
       "isoCode": "RB",
-      "countryCode": "SB"
+      "countryCode": "SB",
+      "locales": [
+         {
+            "AR": "(مقاطعة رينيل وبيلونا)."
+         }
+      ]
    },
    {
       "name": "Temotu Province",
       "isoCode": "TE",
-      "countryCode": "SB"
+      "countryCode": "SB",
+      "locales": [
+         {
+            "AR": "مقاطعة تيموتو"
+         }
+      ]
    },
    {
       "name": "Western Province",
       "isoCode": "WE",
-      "countryCode": "SB"
+      "countryCode": "SB",
+      "locales": [
+         {
+            "AR": "المنطقة الغربية"
+         }
+      ]
    }
 ]

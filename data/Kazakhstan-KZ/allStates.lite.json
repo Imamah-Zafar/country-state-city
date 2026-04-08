@@ -2,86 +2,171 @@
    {
       "name": "Akmola Region",
       "isoCode": "AKM",
-      "countryCode": "KZ"
+      "countryCode": "KZ",
+      "locales": [
+         {
+            "AR": "منطقة أكمولا"
+         }
+      ]
    },
    {
       "name": "Aktobe Region",
       "isoCode": "AKT",
-      "countryCode": "KZ"
+      "countryCode": "KZ",
+      "locales": [
+         {
+            "AR": "منطقة أكتوبي"
+         }
+      ]
    },
    {
       "name": "Almaty",
       "isoCode": "ALA",
-      "countryCode": "KZ"
+      "countryCode": "KZ",
+      "locales": [
+         {
+            "AR": "ألماتي"
+         }
+      ]
    },
    {
       "name": "Almaty Region",
       "isoCode": "ALM",
-      "countryCode": "KZ"
+      "countryCode": "KZ",
+      "locales": [
+         {
+            "AR": "منطقة ألماتي"
+         }
+      ]
    },
    {
       "name": "Nur-Sultan",
       "isoCode": "AST",
-      "countryCode": "KZ"
+      "countryCode": "KZ",
+      "locales": [
+         {
+            "AR": "نور سلطان"
+         }
+      ]
    },
    {
       "name": "Atyrau Region",
       "isoCode": "ATY",
-      "countryCode": "KZ"
+      "countryCode": "KZ",
+      "locales": [
+         {
+            "AR": "منطقة أتيراو"
+         }
+      ]
    },
    {
       "name": "Baikonur",
       "isoCode": "BAY",
-      "countryCode": "KZ"
+      "countryCode": "KZ",
+      "locales": [
+         {
+            "AR": "بايكونور"
+         }
+      ]
    },
    {
       "name": "Karaganda Region",
       "isoCode": "KAR",
-      "countryCode": "KZ"
+      "countryCode": "KZ",
+      "locales": [
+         {
+            "AR": "منطقة كاراجاندا"
+         }
+      ]
    },
    {
       "name": "Kostanay Region",
       "isoCode": "KUS",
-      "countryCode": "KZ"
+      "countryCode": "KZ",
+      "locales": [
+         {
+            "AR": "منطقة كوستاناي"
+         }
+      ]
    },
    {
       "name": "Kyzylorda Region",
       "isoCode": "KZY",
-      "countryCode": "KZ"
+      "countryCode": "KZ",
+      "locales": [
+         {
+            "AR": "منطقة كيزيلوردا"
+         }
+      ]
    },
    {
       "name": "Mangystau Region",
       "isoCode": "MAN",
-      "countryCode": "KZ"
+      "countryCode": "KZ",
+      "locales": [
+         {
+            "AR": "منطقة مانجيستاو"
+         }
+      ]
    },
    {
       "name": "Pavlodar Region",
       "isoCode": "PAV",
-      "countryCode": "KZ"
+      "countryCode": "KZ",
+      "locales": [
+         {
+            "AR": "منطقة بافلودار"
+         }
+      ]
    },
    {
       "name": "North Kazakhstan Region",
       "isoCode": "SEV",
-      "countryCode": "KZ"
+      "countryCode": "KZ",
+      "locales": [
+         {
+            "AR": "منطقة شمال كازاخستان"
+         }
+      ]
    },
    {
       "name": "East Kazakhstan Region",
       "isoCode": "VOS",
-      "countryCode": "KZ"
+      "countryCode": "KZ",
+      "locales": [
+         {
+            "AR": "منطقة شرق كازاخستان"
+         }
+      ]
    },
    {
       "name": "Turkestan Region",
       "isoCode": "YUZ",
-      "countryCode": "KZ"
+      "countryCode": "KZ",
+      "locales": [
+         {
+            "AR": "منطقة تركستان"
+         }
+      ]
    },
    {
       "name": "West Kazakhstan Province",
       "isoCode": "ZAP",
-      "countryCode": "KZ"
+      "countryCode": "KZ",
+      "locales": [
+         {
+            "AR": "مقاطعة غرب كازاخستان"
+         }
+      ]
    },
    {
       "name": "Jambyl Region",
       "isoCode": "ZHA",
-      "countryCode": "KZ"
+      "countryCode": "KZ",
+      "locales": [
+         {
+            "AR": "منطقة جمبيل"
+         }
+      ]
    }
 ]

@@ -2,16 +2,31 @@
    {
       "name": "Altay",
       "countryCode": "MN",
-      "stateCode": "071"
+      "stateCode": "071",
+      "locales": [
+         {
+            "AR": "ألتاي"
+         }
+      ]
    },
    {
       "name": "Tsengel",
       "countryCode": "MN",
-      "stateCode": "071"
+      "stateCode": "071",
+      "locales": [
+         {
+            "AR": "تسينجل"
+         }
+      ]
    },
    {
       "name": "Ölgii",
       "countryCode": "MN",
-      "stateCode": "071"
+      "stateCode": "071",
+      "locales": [
+         {
+            "AR": "أولجي"
+         }
+      ]
    }
 ]

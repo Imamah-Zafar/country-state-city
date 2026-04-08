@@ -2,11 +2,21 @@
    {
       "name": "Martakert",
       "countryCode": "AZ",
-      "stateCode": "TAR"
+      "stateCode": "TAR",
+      "locales": [
+         {
+            "AR": "مارتاكيرت"
+         }
+      ]
    },
    {
       "name": "Terter",
       "countryCode": "AZ",
-      "stateCode": "TAR"
+      "stateCode": "TAR",
+      "locales": [
+         {
+            "AR": "ترتر"
+         }
+      ]
    }
 ]

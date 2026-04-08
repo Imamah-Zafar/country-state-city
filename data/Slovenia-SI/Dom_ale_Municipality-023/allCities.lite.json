@@ -2,21 +2,41 @@
    {
       "name": "Dob",
       "countryCode": "SI",
-      "stateCode": "023"
+      "stateCode": "023",
+      "locales": [
+         {
+            "AR": "دوب"
+         }
+      ]
    },
    {
       "name": "Domžale",
       "countryCode": "SI",
-      "stateCode": "023"
+      "stateCode": "023",
+      "locales": [
+         {
+            "AR": "دومزالي"
+         }
+      ]
    },
    {
       "name": "Radomlje",
       "countryCode": "SI",
-      "stateCode": "023"
+      "stateCode": "023",
+      "locales": [
+         {
+            "AR": "رادوملي"
+         }
+      ]
    },
    {
       "name": "Vir",
       "countryCode": "SI",
-      "stateCode": "023"
+      "stateCode": "023",
+      "locales": [
+         {
+            "AR": "فير"
+         }
+      ]
    }
 ]

@@ -2,11 +2,21 @@
    {
       "name": "Tambacounda",
       "countryCode": "SN",
-      "stateCode": "TC"
+      "stateCode": "TC",
+      "locales": [
+         {
+            "AR": "تامباكوندا"
+         }
+      ]
    },
    {
       "name": "Tambacounda Department",
       "countryCode": "SN",
-      "stateCode": "TC"
+      "stateCode": "TC",
+      "locales": [
+         {
+            "AR": "قسم تامباكوندا"
+         }
+      ]
    }
 ]

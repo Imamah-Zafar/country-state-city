@@ -4,27 +4,47 @@
       "countryCode": "PG",
       "stateCode": "EBR",
       "latitude": "-4.48333000",
-      "longitude": "151.86667000"
+      "longitude": "151.86667000",
+      "locales": [
+         {
+            "AR": "غزال"
+         }
+      ]
    },
    {
       "name": "Kokopo",
       "countryCode": "PG",
       "stateCode": "EBR",
       "latitude": "-4.40000000",
-      "longitude": "152.28333000"
+      "longitude": "152.28333000",
+      "locales": [
+         {
+            "AR": "كوكوبو"
+         }
+      ]
    },
    {
       "name": "Pomio",
       "countryCode": "PG",
       "stateCode": "EBR",
       "latitude": "-5.50000000",
-      "longitude": "151.33333000"
+      "longitude": "151.33333000",
+      "locales": [
+         {
+            "AR": "بوميو"
+         }
+      ]
    },
    {
       "name": "Rabaul",
       "countryCode": "PG",
       "stateCode": "EBR",
       "latitude": "-4.18333000",
-      "longitude": "152.16667000"
+      "longitude": "152.16667000",
+      "locales": [
+         {
+            "AR": "رابول"
+         }
+      ]
    }
 ]

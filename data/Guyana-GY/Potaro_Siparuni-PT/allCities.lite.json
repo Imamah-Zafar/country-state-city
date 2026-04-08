@@ -2,6 +2,11 @@
    {
       "name": "Mahdia",
       "countryCode": "GY",
-      "stateCode": "PT"
+      "stateCode": "PT",
+      "locales": [
+         {
+            "AR": "المهدية"
+         }
+      ]
    }
 ]

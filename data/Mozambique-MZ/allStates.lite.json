@@ -2,56 +2,111 @@
    {
       "name": "Niassa Province",
       "isoCode": "A",
-      "countryCode": "MZ"
+      "countryCode": "MZ",
+      "locales": [
+         {
+            "AR": "مقاطعة نياسا"
+         }
+      ]
    },
    {
       "name": "Manica Province",
       "isoCode": "B",
-      "countryCode": "MZ"
+      "countryCode": "MZ",
+      "locales": [
+         {
+            "AR": "مقاطعة مانيكا"
+         }
+      ]
    },
    {
       "name": "Gaza Province",
       "isoCode": "G",
-      "countryCode": "MZ"
+      "countryCode": "MZ",
+      "locales": [
+         {
+            "AR": "محافظة غزة"
+         }
+      ]
    },
    {
       "name": "Inhambane Province",
       "isoCode": "I",
-      "countryCode": "MZ"
+      "countryCode": "MZ",
+      "locales": [
+         {
+            "AR": "مقاطعة إنهامبان"
+         }
+      ]
    },
    {
       "name": "Maputo Province",
       "isoCode": "L",
-      "countryCode": "MZ"
+      "countryCode": "MZ",
+      "locales": [
+         {
+            "AR": "مقاطعة مابوتو"
+         }
+      ]
    },
    {
       "name": "Maputo",
       "isoCode": "MPM",
-      "countryCode": "MZ"
+      "countryCode": "MZ",
+      "locales": [
+         {
+            "AR": "مابوتو"
+         }
+      ]
    },
    {
       "name": "Nampula Province",
       "isoCode": "N",
-      "countryCode": "MZ"
+      "countryCode": "MZ",
+      "locales": [
+         {
+            "AR": "مقاطعة نامبولا"
+         }
+      ]
    },
    {
       "name": "Cabo Delgado Province",
       "isoCode": "P",
-      "countryCode": "MZ"
+      "countryCode": "MZ",
+      "locales": [
+         {
+            "AR": "مقاطعة كابو ديلجادو"
+         }
+      ]
    },
    {
       "name": "Zambezia Province",
       "isoCode": "Q",
-      "countryCode": "MZ"
+      "countryCode": "MZ",
+      "locales": [
+         {
+            "AR": "مقاطعة زامبيزيا"
+         }
+      ]
    },
    {
       "name": "Sofala Province",
       "isoCode": "S",
-      "countryCode": "MZ"
+      "countryCode": "MZ",
+      "locales": [
+         {
+            "AR": "مقاطعة سوفالا"
+         }
+      ]
    },
    {
       "name": "Tete Province",
       "isoCode": "T",
-      "countryCode": "MZ"
+      "countryCode": "MZ",
+      "locales": [
+         {
+            "AR": "مقاطعة تيتي"
+         }
+      ]
    }
 ]

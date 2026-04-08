@@ -2,16 +2,31 @@
    {
       "name": "Ceelbuur",
       "countryCode": "SO",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "سيلبور"
+         }
+      ]
    },
    {
       "name": "Ceeldheer",
       "countryCode": "SO",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "سيلدير"
+         }
+      ]
    },
    {
       "name": "Dhuusamarreeb",
       "countryCode": "SO",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ذوسمريب"
+         }
+      ]
    }
 ]

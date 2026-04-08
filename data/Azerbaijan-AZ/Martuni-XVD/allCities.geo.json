@@ -4,20 +4,35 @@
       "countryCode": "AZ",
       "stateCode": "XVD",
       "latitude": "39.52003000",
-      "longitude": "47.03190000"
+      "longitude": "47.03190000",
+      "locales": [
+         {
+            "AR": "حدروت"
+         }
+      ]
    },
    {
       "name": "Novyy Karanlug",
       "countryCode": "AZ",
       "stateCode": "XVD",
       "latitude": "39.79496000",
-      "longitude": "47.11170000"
+      "longitude": "47.11170000",
+      "locales": [
+         {
+            "AR": "نوفي كارانلوج"
+         }
+      ]
    },
    {
       "name": "Qırmızı Bazar",
       "countryCode": "AZ",
       "stateCode": "XVD",
       "latitude": "39.67669000",
-      "longitude": "46.95123000"
+      "longitude": "46.95123000",
+      "locales": [
+         {
+            "AR": "قرمزي بازار"
+         }
+      ]
    }
 ]

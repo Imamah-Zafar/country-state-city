@@ -2,361 +2,721 @@
    {
       "name": "Ami",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "عامي"
+         }
+      ]
    },
    {
       "name": "Bandō",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "باندو"
+         }
+      ]
    },
    {
       "name": "Bandō-shi",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "باندو شي"
+         }
+      ]
    },
    {
       "name": "Chikusei",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "تشيكوسي"
+         }
+      ]
    },
    {
       "name": "Chikusei-shi",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "تشيكوسي شي"
+         }
+      ]
    },
    {
       "name": "Daigo",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "دايجو"
+         }
+      ]
    },
    {
       "name": "Edosaki",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "إيدوساكي"
+         }
+      ]
    },
    {
       "name": "Fujishiro",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "فوجيشيرو"
+         }
+      ]
    },
    {
       "name": "Funaishikawa",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "فونيشيكاوا"
+         }
+      ]
    },
    {
       "name": "Hitachi",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "هيتاشي"
+         }
+      ]
    },
    {
       "name": "Hitachi-Naka",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "هيتاشي ناكا"
+         }
+      ]
    },
    {
       "name": "Hitachi-ota",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "هيتاشي أوتا"
+         }
+      ]
    },
    {
       "name": "Hitachi-shi",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "هيتاشي شي"
+         }
+      ]
    },
    {
       "name": "Hitachinaka-shi",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "هيتاشيناكا شي"
+         }
+      ]
    },
    {
       "name": "Hitachiōmiya-shi",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "هيتاشيومييا-شي"
+         }
+      ]
    },
    {
       "name": "Hitachiōta-shi",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "هيتاتشيوتا شي"
+         }
+      ]
    },
    {
       "name": "Hokota-shi",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "هوكوتا شي"
+         }
+      ]
    },
    {
       "name": "Inashiki",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "إيناشيكي"
+         }
+      ]
    },
    {
       "name": "Inashiki-shi",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "إيناشيكي-شي"
+         }
+      ]
    },
    {
       "name": "Ishige",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "إيشيجي"
+         }
+      ]
    },
    {
       "name": "Ishioka",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "إيشيوكا"
+         }
+      ]
    },
    {
       "name": "Ishioka-shi",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "إيشيوكا شي"
+         }
+      ]
    },
    {
       "name": "Itako",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "إيتاكو"
+         }
+      ]
    },
    {
       "name": "Itako-shi",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "إيتاكو شي"
+         }
+      ]
    },
    {
       "name": "Iwai",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "إيواي"
+         }
+      ]
    },
    {
       "name": "Iwase",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "Iwase"
+         }
+      ]
    },
    {
       "name": "Jōsō-shi",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "جوسو شي"
+         }
+      ]
    },
    {
       "name": "Kamisu-shi",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "كاميسو شي"
+         }
+      ]
    },
    {
       "name": "Kasama",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "قسامة"
+         }
+      ]
    },
    {
       "name": "Kasama-shi",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "كاساما شي"
+         }
+      ]
    },
    {
       "name": "Kashima-shi",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "كاشيما شي"
+         }
+      ]
    },
    {
       "name": "Kasumigaura",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "كاسوميجاورا"
+         }
+      ]
    },
    {
       "name": "Kasumigaura-shi",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "كاسوميجورا شي"
+         }
+      ]
    },
    {
       "name": "Katsuta",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "كاتسوتا"
+         }
+      ]
    },
    {
       "name": "Kitaibaraki",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "كيتايباراكي"
+         }
+      ]
    },
    {
       "name": "Kitaibaraki-shi",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "كيتايباراكي شي"
+         }
+      ]
    },
    {
       "name": "Koga",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "كوجا"
+         }
+      ]
    },
    {
       "name": "Koga-shi",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "كوجا شي"
+         }
+      ]
    },
    {
       "name": "Makabe",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "ماكابي"
+         }
+      ]
    },
    {
       "name": "Mito",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "ميتو"
+         }
+      ]
    },
    {
       "name": "Mito-shi",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "ميتو شي"
+         }
+      ]
    },
    {
       "name": "Mitsukaidō",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "ميتسوكايدو"
+         }
+      ]
    },
    {
       "name": "Moriya",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "موريا"
+         }
+      ]
    },
    {
       "name": "Moriya-shi",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "موريا شي"
+         }
+      ]
    },
    {
       "name": "Naka",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "ناكا"
+         }
+      ]
    },
    {
       "name": "Naka-gun",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "ناكا غون"
+         }
+      ]
    },
    {
       "name": "Namegata",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "ناميجاتا"
+         }
+      ]
    },
    {
       "name": "Namegata-shi",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "ناميجاتا-شي"
+         }
+      ]
    },
    {
       "name": "Okunoya",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "أوكونويا"
+         }
+      ]
    },
    {
       "name": "Omitama-shi",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "أوميتاما شي"
+         }
+      ]
    },
    {
       "name": "Ryūgasaki",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "ريوغاساكي"
+         }
+      ]
    },
    {
       "name": "Ryūgasaki-shi",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "ريوغاساكي-شي"
+         }
+      ]
    },
    {
       "name": "Sakai",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "ساكاي"
+         }
+      ]
    },
    {
       "name": "Sakuragawa",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "ساكوراجاوا"
+         }
+      ]
    },
    {
       "name": "Sakuragawa-shi",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "ساكوراجاوا شي"
+         }
+      ]
    },
    {
       "name": "Shimodate",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "شيمودات"
+         }
+      ]
    },
    {
       "name": "Shimotsuma-shi",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "شيموتسوما شي"
+         }
+      ]
    },
    {
       "name": "Takahagi",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "تاكاهاجي"
+         }
+      ]
    },
    {
       "name": "Tomobe",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "توموبي"
+         }
+      ]
    },
    {
       "name": "Toride",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "توريد"
+         }
+      ]
    },
    {
       "name": "Toride-shi",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "توريد شي"
+         }
+      ]
    },
    {
       "name": "Tsuchiura-shi",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "تسوتشيورا-شي"
+         }
+      ]
    },
    {
       "name": "Tsukuba",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "تسوكوبا"
+         }
+      ]
    },
    {
       "name": "Tsukuba-shi",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "تسوكوبا شي"
+         }
+      ]
    },
    {
       "name": "Tsukubamirai",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "تسوكوباميراي"
+         }
+      ]
    },
    {
       "name": "Tsukubamirai-shi",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "تسوكوباميراي-شي"
+         }
+      ]
    },
    {
       "name": "Ushiku",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "أوشيكو"
+         }
+      ]
    },
    {
       "name": "Ushiku-shi",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "أوشيكو شي"
+         }
+      ]
    },
    {
       "name": "Yūki",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "يوكي"
+         }
+      ]
    },
    {
       "name": "Yūki-shi",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "يوكي شي"
+         }
+      ]
    },
    {
       "name": "Ōarai",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "Ōarai"
+         }
+      ]
    },
    {
       "name": "Ōmiya",
       "countryCode": "JP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "أومية"
+         }
+      ]
    }
 ]

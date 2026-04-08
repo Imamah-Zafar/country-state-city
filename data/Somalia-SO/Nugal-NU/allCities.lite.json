@@ -2,11 +2,21 @@
    {
       "name": "Eyl",
       "countryCode": "SO",
-      "stateCode": "NU"
+      "stateCode": "NU",
+      "locales": [
+         {
+            "AR": "إيل"
+         }
+      ]
    },
    {
       "name": "Garoowe",
       "countryCode": "SO",
-      "stateCode": "NU"
+      "stateCode": "NU",
+      "locales": [
+         {
+            "AR": "جاروي"
+         }
+      ]
    }
 ]

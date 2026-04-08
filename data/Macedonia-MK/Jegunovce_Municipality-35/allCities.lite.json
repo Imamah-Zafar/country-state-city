@@ -2,11 +2,21 @@
    {
       "name": "Jegunovce",
       "countryCode": "MK",
-      "stateCode": "35"
+      "stateCode": "35",
+      "locales": [
+         {
+            "AR": "جيغونوفسي"
+         }
+      ]
    },
    {
       "name": "Vratnica",
       "countryCode": "MK",
-      "stateCode": "35"
+      "stateCode": "35",
+      "locales": [
+         {
+            "AR": "فراتنيتسا"
+         }
+      ]
    }
 ]

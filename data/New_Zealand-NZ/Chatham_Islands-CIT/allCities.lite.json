@@ -2,6 +2,11 @@
    {
       "name": "Waitangi",
       "countryCode": "NZ",
-      "stateCode": "CIT"
+      "stateCode": "CIT",
+      "locales": [
+         {
+            "AR": "وايتانجي"
+         }
+      ]
    }
 ]

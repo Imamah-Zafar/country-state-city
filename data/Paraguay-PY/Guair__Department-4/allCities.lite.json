@@ -2,41 +2,81 @@
    {
       "name": "Colonia Mauricio José Troche",
       "countryCode": "PY",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "كولونيا موريسيو خوسيه تروش"
+         }
+      ]
    },
    {
       "name": "Coronel Martínez",
       "countryCode": "PY",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "كورونيل مارتينيز"
+         }
+      ]
    },
    {
       "name": "Independencia",
       "countryCode": "PY",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "الاستقلال"
+         }
+      ]
    },
    {
       "name": "Itapé",
       "countryCode": "PY",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "إيتابي"
+         }
+      ]
    },
    {
       "name": "Iturbe",
       "countryCode": "PY",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "إيتوربي"
+         }
+      ]
    },
    {
       "name": "Mbocayaty",
       "countryCode": "PY",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "مبوكياتي"
+         }
+      ]
    },
    {
       "name": "Natalicio Talavera",
       "countryCode": "PY",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "ناتاليسيو تالافيرا"
+         }
+      ]
    },
    {
       "name": "Villarrica",
       "countryCode": "PY",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "فيلاريكا"
+         }
+      ]
    }
 ]

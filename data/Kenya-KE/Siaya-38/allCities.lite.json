@@ -2,16 +2,31 @@
    {
       "name": "Bondo",
       "countryCode": "KE",
-      "stateCode": "38"
+      "stateCode": "38",
+      "locales": [
+         {
+            "AR": "بوندو"
+         }
+      ]
    },
    {
       "name": "Siaya",
       "countryCode": "KE",
-      "stateCode": "38"
+      "stateCode": "38",
+      "locales": [
+         {
+            "AR": "سيايا"
+         }
+      ]
    },
    {
       "name": "Yala",
       "countryCode": "KE",
-      "stateCode": "38"
+      "stateCode": "38",
+      "locales": [
+         {
+            "AR": "يالا"
+         }
+      ]
    }
 ]

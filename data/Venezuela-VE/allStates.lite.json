@@ -2,126 +2,251 @@
    {
       "name": "Distrito Capital",
       "isoCode": "A",
-      "countryCode": "VE"
+      "countryCode": "VE",
+      "locales": [
+         {
+            "AR": "منطقة العاصمة"
+         }
+      ]
    },
    {
       "name": "Anzoátegui",
       "isoCode": "B",
-      "countryCode": "VE"
+      "countryCode": "VE",
+      "locales": [
+         {
+            "AR": "أنزواتيغي"
+         }
+      ]
    },
    {
       "name": "Apure",
       "isoCode": "C",
-      "countryCode": "VE"
+      "countryCode": "VE",
+      "locales": [
+         {
+            "AR": "بيور"
+         }
+      ]
    },
    {
       "name": "Aragua",
       "isoCode": "D",
-      "countryCode": "VE"
+      "countryCode": "VE",
+      "locales": [
+         {
+            "AR": "أراغوا"
+         }
+      ]
    },
    {
       "name": "Barinas",
       "isoCode": "E",
-      "countryCode": "VE"
+      "countryCode": "VE",
+      "locales": [
+         {
+            "AR": "باريناس"
+         }
+      ]
    },
    {
       "name": "Bolívar",
       "isoCode": "F",
-      "countryCode": "VE"
+      "countryCode": "VE",
+      "locales": [
+         {
+            "AR": "بوليفار"
+         }
+      ]
    },
    {
       "name": "Carabobo",
       "isoCode": "G",
-      "countryCode": "VE"
+      "countryCode": "VE",
+      "locales": [
+         {
+            "AR": "كارابوبو"
+         }
+      ]
    },
    {
       "name": "Cojedes",
       "isoCode": "H",
-      "countryCode": "VE"
+      "countryCode": "VE",
+      "locales": [
+         {
+            "AR": "كوجيديس"
+         }
+      ]
    },
    {
       "name": "Falcón",
       "isoCode": "I",
-      "countryCode": "VE"
+      "countryCode": "VE",
+      "locales": [
+         {
+            "AR": "فالكون"
+         }
+      ]
    },
    {
       "name": "Guárico",
       "isoCode": "J",
-      "countryCode": "VE"
+      "countryCode": "VE",
+      "locales": [
+         {
+            "AR": "جواريكو"
+         }
+      ]
    },
    {
       "name": "Lara",
       "isoCode": "K",
-      "countryCode": "VE"
+      "countryCode": "VE",
+      "locales": [
+         {
+            "AR": "لارا"
+         }
+      ]
    },
    {
       "name": "Mérida",
       "isoCode": "L",
-      "countryCode": "VE"
+      "countryCode": "VE",
+      "locales": [
+         {
+            "AR": "ميريدا"
+         }
+      ]
    },
    {
       "name": "Miranda",
       "isoCode": "M",
-      "countryCode": "VE"
+      "countryCode": "VE",
+      "locales": [
+         {
+            "AR": "ميراندا"
+         }
+      ]
    },
    {
       "name": "Monagas",
       "isoCode": "N",
-      "countryCode": "VE"
+      "countryCode": "VE",
+      "locales": [
+         {
+            "AR": "موناجاس"
+         }
+      ]
    },
    {
       "name": "Nueva Esparta",
       "isoCode": "O",
-      "countryCode": "VE"
+      "countryCode": "VE",
+      "locales": [
+         {
+            "AR": "نويفا اسبارتا"
+         }
+      ]
    },
    {
       "name": "Portuguesa",
       "isoCode": "P",
-      "countryCode": "VE"
+      "countryCode": "VE",
+      "locales": [
+         {
+            "AR": "البرتغالية"
+         }
+      ]
    },
    {
       "name": "Sucre",
       "isoCode": "R",
-      "countryCode": "VE"
+      "countryCode": "VE",
+      "locales": [
+         {
+            "AR": "سوكري"
+         }
+      ]
    },
    {
       "name": "Táchira",
       "isoCode": "S",
-      "countryCode": "VE"
+      "countryCode": "VE",
+      "locales": [
+         {
+            "AR": "تاتشيرا"
+         }
+      ]
    },
    {
       "name": "Trujillo",
       "isoCode": "T",
-      "countryCode": "VE"
+      "countryCode": "VE",
+      "locales": [
+         {
+            "AR": "تروخيو"
+         }
+      ]
    },
    {
       "name": "Yaracuy",
       "isoCode": "U",
-      "countryCode": "VE"
+      "countryCode": "VE",
+      "locales": [
+         {
+            "AR": "ياراكوي"
+         }
+      ]
    },
    {
       "name": "Zulia",
       "isoCode": "V",
-      "countryCode": "VE"
+      "countryCode": "VE",
+      "locales": [
+         {
+            "AR": "زوليا"
+         }
+      ]
    },
    {
       "name": "Federal Dependencies of Venezuela",
       "isoCode": "W",
-      "countryCode": "VE"
+      "countryCode": "VE",
+      "locales": [
+         {
+            "AR": "التبعيات الفيدرالية لفنزويلا"
+         }
+      ]
    },
    {
       "name": "La Guaira",
       "isoCode": "X",
-      "countryCode": "VE"
+      "countryCode": "VE",
+      "locales": [
+         {
+            "AR": "لا جويرا"
+         }
+      ]
    },
    {
       "name": "Delta Amacuro",
       "isoCode": "Y",
-      "countryCode": "VE"
+      "countryCode": "VE",
+      "locales": [
+         {
+            "AR": "دلتا أماكورو"
+         }
+      ]
    },
    {
       "name": "Amazonas",
       "isoCode": "Z",
-      "countryCode": "VE"
+      "countryCode": "VE",
+      "locales": [
+         {
+            "AR": "أمازوناس"
+         }
+      ]
    }
 ]

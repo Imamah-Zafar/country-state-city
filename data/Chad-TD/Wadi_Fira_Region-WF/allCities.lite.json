@@ -2,11 +2,21 @@
    {
       "name": "Biltine",
       "countryCode": "TD",
-      "stateCode": "WF"
+      "stateCode": "WF",
+      "locales": [
+         {
+            "AR": "بيلتين"
+         }
+      ]
    },
    {
       "name": "Iriba",
       "countryCode": "TD",
-      "stateCode": "WF"
+      "stateCode": "WF",
+      "locales": [
+         {
+            "AR": "إيريبا"
+         }
+      ]
    }
 ]

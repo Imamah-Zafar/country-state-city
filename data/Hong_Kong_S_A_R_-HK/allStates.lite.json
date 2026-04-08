@@ -2,86 +2,171 @@
    {
       "name": "Central and Western District",
       "isoCode": "HCW",
-      "countryCode": "HK"
+      "countryCode": "HK",
+      "locales": [
+         {
+            "AR": "المنطقة الوسطى والغربية"
+         }
+      ]
    },
    {
       "name": "Eastern",
       "isoCode": "HEA",
-      "countryCode": "HK"
+      "countryCode": "HK",
+      "locales": [
+         {
+            "AR": "الشرقية"
+         }
+      ]
    },
    {
       "name": "Southern",
       "isoCode": "HSO",
-      "countryCode": "HK"
+      "countryCode": "HK",
+      "locales": [
+         {
+            "AR": "جنوبي"
+         }
+      ]
    },
    {
       "name": "Wan Chai",
       "isoCode": "HWC",
-      "countryCode": "HK"
+      "countryCode": "HK",
+      "locales": [
+         {
+            "AR": "وان تشاي"
+         }
+      ]
    },
    {
       "name": "Kowloon City",
       "isoCode": "KKC",
-      "countryCode": "HK"
+      "countryCode": "HK",
+      "locales": [
+         {
+            "AR": "مدينة كولون"
+         }
+      ]
    },
    {
       "name": "Kwun Tong",
       "isoCode": "KKT",
-      "countryCode": "HK"
+      "countryCode": "HK",
+      "locales": [
+         {
+            "AR": "كوون تونغ"
+         }
+      ]
    },
    {
       "name": "Sham Shui Po",
       "isoCode": "KSS",
-      "countryCode": "HK"
+      "countryCode": "HK",
+      "locales": [
+         {
+            "AR": "شام شوي بو"
+         }
+      ]
    },
    {
       "name": "Wong Tai Sin",
       "isoCode": "KWT",
-      "countryCode": "HK"
+      "countryCode": "HK",
+      "locales": [
+         {
+            "AR": "وونغ تاي سين"
+         }
+      ]
    },
    {
       "name": "Yau Tsim Mong",
       "isoCode": "KYT",
-      "countryCode": "HK"
+      "countryCode": "HK",
+      "locales": [
+         {
+            "AR": "ياو تسيم مونج"
+         }
+      ]
    },
    {
       "name": "Islands District",
       "isoCode": "NIS",
-      "countryCode": "HK"
+      "countryCode": "HK",
+      "locales": [
+         {
+            "AR": "منطقة الجزر"
+         }
+      ]
    },
    {
       "name": "Kwai Tsing",
       "isoCode": "NKT",
-      "countryCode": "HK"
+      "countryCode": "HK",
+      "locales": [
+         {
+            "AR": "كواي تسينج"
+         }
+      ]
    },
    {
       "name": "North",
       "isoCode": "NNO",
-      "countryCode": "HK"
+      "countryCode": "HK",
+      "locales": [
+         {
+            "AR": "شمال"
+         }
+      ]
    },
    {
       "name": "Sai Kung District",
       "isoCode": "NSK",
-      "countryCode": "HK"
+      "countryCode": "HK",
+      "locales": [
+         {
+            "AR": "منطقة ساي كونغ"
+         }
+      ]
    },
    {
       "name": "Sha Tin",
       "isoCode": "NST",
-      "countryCode": "HK"
+      "countryCode": "HK",
+      "locales": [
+         {
+            "AR": "شا تين"
+         }
+      ]
    },
    {
       "name": "Tuen Mun",
       "isoCode": "NTM",
-      "countryCode": "HK"
+      "countryCode": "HK",
+      "locales": [
+         {
+            "AR": "توين مون"
+         }
+      ]
    },
    {
       "name": "Tsuen Wan District",
       "isoCode": "NTW",
-      "countryCode": "HK"
+      "countryCode": "HK",
+      "locales": [
+         {
+            "AR": "منطقة تسوين وان"
+         }
+      ]
    },
    {
       "name": "Yuen Long District",
       "isoCode": "NYL",
-      "countryCode": "HK"
+      "countryCode": "HK",
+      "locales": [
+         {
+            "AR": "منطقة يوين لونغ"
+         }
+      ]
    }
 ]

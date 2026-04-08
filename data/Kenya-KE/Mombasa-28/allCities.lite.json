@@ -2,6 +2,11 @@
    {
       "name": "Mombasa",
       "countryCode": "KE",
-      "stateCode": "28"
+      "stateCode": "28",
+      "locales": [
+         {
+            "AR": "مومباسا"
+         }
+      ]
    }
 ]

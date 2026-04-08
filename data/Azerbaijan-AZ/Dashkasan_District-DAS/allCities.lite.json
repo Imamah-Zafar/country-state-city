@@ -2,11 +2,21 @@
    {
       "name": "Verkhniy Dashkesan",
       "countryCode": "AZ",
-      "stateCode": "DAS"
+      "stateCode": "DAS",
+      "locales": [
+         {
+            "AR": "فيرخني داشكيسان"
+         }
+      ]
    },
    {
       "name": "Yukhary-Dashkesan",
       "countryCode": "AZ",
-      "stateCode": "DAS"
+      "stateCode": "DAS",
+      "locales": [
+         {
+            "AR": "يوخاري داشكيسان"
+         }
+      ]
    }
 ]

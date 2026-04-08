@@ -2,11 +2,21 @@
    {
       "name": "Kadiogo Province",
       "countryCode": "BF",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "مقاطعة كاديوغو"
+         }
+      ]
    },
    {
       "name": "Ouagadougou",
       "countryCode": "BF",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "واغادوغو"
+         }
+      ]
    }
 ]

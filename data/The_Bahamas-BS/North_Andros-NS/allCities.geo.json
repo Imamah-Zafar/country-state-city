@@ -4,13 +4,23 @@
       "countryCode": "BS",
       "stateCode": "NS",
       "latitude": "24.70502000",
-      "longitude": "-77.76912000"
+      "longitude": "-77.76912000",
+      "locales": [
+         {
+            "AR": "مدينة أندروس"
+         }
+      ]
    },
    {
       "name": "San Andros",
       "countryCode": "BS",
       "stateCode": "NS",
       "latitude": "25.06667000",
-      "longitude": "-78.05000000"
+      "longitude": "-78.05000000",
+      "locales": [
+         {
+            "AR": "سان أندروس"
+         }
+      ]
    }
 ]

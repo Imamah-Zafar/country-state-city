@@ -2,6 +2,11 @@
    {
       "name": "Lelydorp",
       "countryCode": "SR",
-      "stateCode": "WA"
+      "stateCode": "WA",
+      "locales": [
+         {
+            "AR": "ليليدورب"
+         }
+      ]
    }
 ]

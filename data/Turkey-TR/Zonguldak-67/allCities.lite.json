@@ -2,41 +2,81 @@
    {
       "name": "Alaplı",
       "countryCode": "TR",
-      "stateCode": "67"
+      "stateCode": "67",
+      "locales": [
+         {
+            "AR": "الآن"
+         }
+      ]
    },
    {
       "name": "Devrek",
       "countryCode": "TR",
-      "stateCode": "67"
+      "stateCode": "67",
+      "locales": [
+         {
+            "AR": "ديفريك"
+         }
+      ]
    },
    {
       "name": "Ereğli",
       "countryCode": "TR",
-      "stateCode": "67"
+      "stateCode": "67",
+      "locales": [
+         {
+            "AR": "إيريلي"
+         }
+      ]
    },
    {
       "name": "Gökçebey İlçesi",
       "countryCode": "TR",
-      "stateCode": "67"
+      "stateCode": "67",
+      "locales": [
+         {
+            "AR": "غوكجيبي إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Kilimli",
       "countryCode": "TR",
-      "stateCode": "67"
+      "stateCode": "67",
+      "locales": [
+         {
+            "AR": "الكليملي"
+         }
+      ]
    },
    {
       "name": "Kozlu",
       "countryCode": "TR",
-      "stateCode": "67"
+      "stateCode": "67",
+      "locales": [
+         {
+            "AR": "كوزلو"
+         }
+      ]
    },
    {
       "name": "Zonguldak",
       "countryCode": "TR",
-      "stateCode": "67"
+      "stateCode": "67",
+      "locales": [
+         {
+            "AR": "زونجولداك"
+         }
+      ]
    },
    {
       "name": "Çaycuma",
       "countryCode": "TR",
-      "stateCode": "67"
+      "stateCode": "67",
+      "locales": [
+         {
+            "AR": "تشايكوما"
+         }
+      ]
    }
 ]

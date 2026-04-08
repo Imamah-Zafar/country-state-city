@@ -2,11 +2,21 @@
    {
       "name": "Dangriga",
       "countryCode": "BZ",
-      "stateCode": "SC"
+      "stateCode": "SC",
+      "locales": [
+         {
+            "AR": "دانجريجا"
+         }
+      ]
    },
    {
       "name": "Placencia",
       "countryCode": "BZ",
-      "stateCode": "SC"
+      "stateCode": "SC",
+      "locales": [
+         {
+            "AR": "المشيمة"
+         }
+      ]
    }
 ]

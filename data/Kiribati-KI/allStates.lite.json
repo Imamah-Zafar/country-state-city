@@ -2,16 +2,31 @@
    {
       "name": "Gilbert Islands",
       "isoCode": "G",
-      "countryCode": "KI"
+      "countryCode": "KI",
+      "locales": [
+         {
+            "AR": "جزر جيلبرت"
+         }
+      ]
    },
    {
       "name": "Line Islands",
       "isoCode": "L",
-      "countryCode": "KI"
+      "countryCode": "KI",
+      "locales": [
+         {
+            "AR": "جزر الخط"
+         }
+      ]
    },
    {
       "name": "Phoenix Islands",
       "isoCode": "P",
-      "countryCode": "KI"
+      "countryCode": "KI",
+      "locales": [
+         {
+            "AR": "جزر فينيكس"
+         }
+      ]
    }
 ]

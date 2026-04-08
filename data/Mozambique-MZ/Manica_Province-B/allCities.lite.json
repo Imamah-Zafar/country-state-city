@@ -2,6 +2,11 @@
    {
       "name": "Chimoio",
       "countryCode": "MZ",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "شيمويو"
+         }
+      ]
    }
 ]

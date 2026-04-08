@@ -2,26 +2,51 @@
    {
       "name": "Gbôklé",
       "countryCode": "CI",
-      "stateCode": "BS"
+      "stateCode": "BS",
+      "locales": [
+         {
+            "AR": "غبوكلي"
+         }
+      ]
    },
    {
       "name": "Nawa",
       "countryCode": "CI",
-      "stateCode": "BS"
+      "stateCode": "BS",
+      "locales": [
+         {
+            "AR": "نوى"
+         }
+      ]
    },
    {
       "name": "San-Pédro",
       "countryCode": "CI",
-      "stateCode": "BS"
+      "stateCode": "BS",
+      "locales": [
+         {
+            "AR": "سان بيدرو"
+         }
+      ]
    },
    {
       "name": "Sassandra",
       "countryCode": "CI",
-      "stateCode": "BS"
+      "stateCode": "BS",
+      "locales": [
+         {
+            "AR": "ساساندرا"
+         }
+      ]
    },
    {
       "name": "Tabou",
       "countryCode": "CI",
-      "stateCode": "BS"
+      "stateCode": "BS",
+      "locales": [
+         {
+            "AR": "الطابو"
+         }
+      ]
    }
 ]

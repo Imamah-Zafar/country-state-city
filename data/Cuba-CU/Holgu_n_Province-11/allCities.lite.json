@@ -2,56 +2,111 @@
    {
       "name": "Banes",
       "countryCode": "CU",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "آفة"
+         }
+      ]
    },
    {
       "name": "Cacocum",
       "countryCode": "CU",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "كاكوكوم"
+         }
+      ]
    },
    {
       "name": "Cueto",
       "countryCode": "CU",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "كويتو"
+         }
+      ]
    },
    {
       "name": "Gibara",
       "countryCode": "CU",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "جبارة"
+         }
+      ]
    },
    {
       "name": "Holguín",
       "countryCode": "CU",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "هولغوين"
+         }
+      ]
    },
    {
       "name": "Jobabo",
       "countryCode": "CU",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "جوبابو"
+         }
+      ]
    },
    {
       "name": "Moa",
       "countryCode": "CU",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "موا"
+         }
+      ]
    },
    {
       "name": "Municipio de Banes",
       "countryCode": "CU",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "مونيسيبيو دي بانيس"
+         }
+      ]
    },
    {
       "name": "Municipio de Holguín",
       "countryCode": "CU",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "بلدية هولغوين"
+         }
+      ]
    },
    {
       "name": "Sagua de Tánamo",
       "countryCode": "CU",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "ساغوا دي تانامو"
+         }
+      ]
    },
    {
       "name": "San Germán",
       "countryCode": "CU",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "سان جيرمان"
+         }
+      ]
    }
 ]

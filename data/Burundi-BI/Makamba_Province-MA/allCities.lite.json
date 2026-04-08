@@ -2,6 +2,11 @@
    {
       "name": "Makamba",
       "countryCode": "BI",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "ماكامبا"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Bangar",
       "countryCode": "BN",
-      "stateCode": "TE"
+      "stateCode": "TE",
+      "locales": [
+         {
+            "AR": "بانجار"
+         }
+      ]
    }
 ]

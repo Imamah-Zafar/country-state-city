@@ -2,36 +2,71 @@
    {
       "name": "Banana Village",
       "countryCode": "KI",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "قرية الموز"
+         }
+      ]
    },
    {
       "name": "Kiritimati",
       "countryCode": "KI",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "كيريتيماتي"
+         }
+      ]
    },
    {
       "name": "London Village",
       "countryCode": "KI",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "قرية لندن"
+         }
+      ]
    },
    {
       "name": "Napari Village",
       "countryCode": "KI",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "قرية الناباري"
+         }
+      ]
    },
    {
       "name": "Tabuaeran",
       "countryCode": "KI",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "تابوايران"
+         }
+      ]
    },
    {
       "name": "Tabwakea Village",
       "countryCode": "KI",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "قرية تابواكيا"
+         }
+      ]
    },
    {
       "name": "Teraina",
       "countryCode": "KI",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "تيرينا"
+         }
+      ]
    }
 ]

@@ -2,66 +2,131 @@
    {
       "name": "Calana",
       "countryCode": "PE",
-      "stateCode": "TAC"
+      "stateCode": "TAC",
+      "locales": [
+         {
+            "AR": "كالانا"
+         }
+      ]
    },
    {
       "name": "Candarave",
       "countryCode": "PE",
-      "stateCode": "TAC"
+      "stateCode": "TAC",
+      "locales": [
+         {
+            "AR": "كانداريف"
+         }
+      ]
    },
    {
       "name": "Chipispaya",
       "countryCode": "PE",
-      "stateCode": "TAC"
+      "stateCode": "TAC",
+      "locales": [
+         {
+            "AR": "تشيبيسبايا"
+         }
+      ]
    },
    {
       "name": "Chuquitira",
       "countryCode": "PE",
-      "stateCode": "TAC"
+      "stateCode": "TAC",
+      "locales": [
+         {
+            "AR": "تشوكيتيرا"
+         }
+      ]
    },
    {
       "name": "Ilabaya",
       "countryCode": "PE",
-      "stateCode": "TAC"
+      "stateCode": "TAC",
+      "locales": [
+         {
+            "AR": "إليابايا"
+         }
+      ]
    },
    {
       "name": "Jorge Basadre",
       "countryCode": "PE",
-      "stateCode": "TAC"
+      "stateCode": "TAC",
+      "locales": [
+         {
+            "AR": "خورخي باسادري"
+         }
+      ]
    },
    {
       "name": "Provincia de Tacna",
       "countryCode": "PE",
-      "stateCode": "TAC"
+      "stateCode": "TAC",
+      "locales": [
+         {
+            "AR": "مقاطعة تاكنا"
+         }
+      ]
    },
    {
       "name": "Provincia de Tarata",
       "countryCode": "PE",
-      "stateCode": "TAC"
+      "stateCode": "TAC",
+      "locales": [
+         {
+            "AR": "مقاطعة تاراتا"
+         }
+      ]
    },
    {
       "name": "Pujocucho",
       "countryCode": "PE",
-      "stateCode": "TAC"
+      "stateCode": "TAC",
+      "locales": [
+         {
+            "AR": "بوجوكوتشو"
+         }
+      ]
    },
    {
       "name": "Quilahuani",
       "countryCode": "PE",
-      "stateCode": "TAC"
+      "stateCode": "TAC",
+      "locales": [
+         {
+            "AR": "كويلاهواني"
+         }
+      ]
    },
    {
       "name": "Tacna",
       "countryCode": "PE",
-      "stateCode": "TAC"
+      "stateCode": "TAC",
+      "locales": [
+         {
+            "AR": "تاكنا"
+         }
+      ]
    },
    {
       "name": "Tarata",
       "countryCode": "PE",
-      "stateCode": "TAC"
+      "stateCode": "TAC",
+      "locales": [
+         {
+            "AR": "تاراتا"
+         }
+      ]
    },
    {
       "name": "Totoral",
       "countryCode": "PE",
-      "stateCode": "TAC"
+      "stateCode": "TAC",
+      "locales": [
+         {
+            "AR": "إجمالي"
+         }
+      ]
    }
 ]

@@ -4,146 +4,251 @@
       "countryCode": "MA",
       "stateCode": "KEN",
       "latitude": "34.90239000",
-      "longitude": "-5.94871000"
+      "longitude": "-5.94871000",
+      "locales": [
+         {
+            "AR": "أرباوا"
+         }
+      ]
    },
    {
       "name": "Had Kourt",
       "countryCode": "MA",
       "stateCode": "KEN",
       "latitude": "34.61588000",
-      "longitude": "-5.74040000"
+      "longitude": "-5.74040000",
+      "locales": [
+         {
+            "AR": "كان كورت"
+         }
+      ]
    },
    {
       "name": "Kenitra",
       "countryCode": "MA",
       "stateCode": "KEN",
       "latitude": "34.26101000",
-      "longitude": "-6.58020000"
+      "longitude": "-6.58020000",
+      "locales": [
+         {
+            "AR": "القنيطرة"
+         }
+      ]
    },
    {
       "name": "Kenitra Province",
       "countryCode": "MA",
       "stateCode": "KEN",
       "latitude": "34.58333000",
-      "longitude": "-6.33333000"
+      "longitude": "-6.33333000",
+      "locales": [
+         {
+            "AR": "ولاية القنيطرة"
+         }
+      ]
    },
    {
       "name": "Khemisset",
       "countryCode": "MA",
       "stateCode": "KEN",
       "latitude": "33.66667000",
-      "longitude": "-6.25000000"
+      "longitude": "-6.25000000",
+      "locales": [
+         {
+            "AR": "الخميسات"
+         }
+      ]
    },
    {
       "name": "Mechraa Bel Ksiri",
       "countryCode": "MA",
       "stateCode": "KEN",
       "latitude": "34.57373000",
-      "longitude": "-5.95585000"
+      "longitude": "-5.95585000",
+      "locales": [
+         {
+            "AR": "مشرع بل القصيري"
+         }
+      ]
    },
    {
       "name": "Oulmes",
       "countryCode": "MA",
       "stateCode": "KEN",
       "latitude": "33.42585000",
-      "longitude": "-6.00137000"
+      "longitude": "-6.00137000",
+      "locales": [
+         {
+            "AR": "أولمس"
+         }
+      ]
    },
    {
       "name": "Rabat",
       "countryCode": "MA",
       "stateCode": "KEN",
       "latitude": "34.01325000",
-      "longitude": "-6.83255000"
+      "longitude": "-6.83255000",
+      "locales": [
+         {
+            "AR": "الرباط"
+         }
+      ]
    },
    {
       "name": "Sale",
       "countryCode": "MA",
       "stateCode": "KEN",
       "latitude": "34.05310000",
-      "longitude": "-6.79846000"
+      "longitude": "-6.79846000",
+      "locales": [
+         {
+            "AR": "أُوكَازيُون"
+         }
+      ]
    },
    {
       "name": "Sidi Bousber",
       "countryCode": "MA",
       "stateCode": "KEN",
       "latitude": "34.56283000",
-      "longitude": "-5.36208000"
+      "longitude": "-5.36208000",
+      "locales": [
+         {
+            "AR": "سيدي بوصبر"
+         }
+      ]
    },
    {
       "name": "Sidi Qacem",
       "countryCode": "MA",
       "stateCode": "KEN",
       "latitude": "34.22149000",
-      "longitude": "-5.70775000"
+      "longitude": "-5.70775000",
+      "locales": [
+         {
+            "AR": "سيدي قاسم"
+         }
+      ]
    },
    {
       "name": "Sidi Redouane",
       "countryCode": "MA",
       "stateCode": "KEN",
       "latitude": "34.68692000",
-      "longitude": "-5.44538000"
+      "longitude": "-5.44538000",
+      "locales": [
+         {
+            "AR": "سيدي رضوان"
+         }
+      ]
    },
    {
       "name": "Sidi Slimane",
       "countryCode": "MA",
       "stateCode": "KEN",
       "latitude": "34.26479000",
-      "longitude": "-5.92598000"
+      "longitude": "-5.92598000",
+      "locales": [
+         {
+            "AR": "سيدي سليمان"
+         }
+      ]
    },
    {
       "name": "Sidi Yahia El Gharb",
       "countryCode": "MA",
       "stateCode": "KEN",
       "latitude": "34.30494000",
-      "longitude": "-6.30404000"
+      "longitude": "-6.30404000",
+      "locales": [
+         {
+            "AR": "سيدي يحيى الغرب"
+         }
+      ]
    },
    {
       "name": "Sidi-Kacem",
       "countryCode": "MA",
       "stateCode": "KEN",
       "latitude": "34.58333000",
-      "longitude": "-5.75000000"
+      "longitude": "-5.75000000",
+      "locales": [
+         {
+            "AR": "سيدي قاسم"
+         }
+      ]
    },
    {
       "name": "Skhirate",
       "countryCode": "MA",
       "stateCode": "KEN",
       "latitude": "33.85270000",
-      "longitude": "-7.03171000"
+      "longitude": "-7.03171000",
+      "locales": [
+         {
+            "AR": "الصخيرات"
+         }
+      ]
    },
    {
       "name": "Skhirate-Temara",
       "countryCode": "MA",
       "stateCode": "KEN",
       "latitude": "33.77000000",
-      "longitude": "-6.87000000"
+      "longitude": "-6.87000000",
+      "locales": [
+         {
+            "AR": "الصخيرات - تمارة"
+         }
+      ]
    },
    {
       "name": "Souq Larb’a al Gharb",
       "countryCode": "MA",
       "stateCode": "KEN",
       "latitude": "34.68664000",
-      "longitude": "-6.00272000"
+      "longitude": "-6.00272000",
+      "locales": [
+         {
+            "AR": "سوق الرابعة الغرب"
+         }
+      ]
    },
    {
       "name": "Temara",
       "countryCode": "MA",
       "stateCode": "KEN",
       "latitude": "33.92866000",
-      "longitude": "-6.90656000"
+      "longitude": "-6.90656000",
+      "locales": [
+         {
+            "AR": "تمارة"
+         }
+      ]
    },
    {
       "name": "Teroual",
       "countryCode": "MA",
       "stateCode": "KEN",
       "latitude": "34.67452000",
-      "longitude": "-5.27331000"
+      "longitude": "-5.27331000",
+      "locales": [
+         {
+            "AR": "تيروال"
+         }
+      ]
    },
    {
       "name": "Tiflet",
       "countryCode": "MA",
       "stateCode": "KEN",
       "latitude": "33.89469000",
-      "longitude": "-6.30649000"
+      "longitude": "-6.30649000",
+      "locales": [
+         {
+            "AR": "تيفلت"
+         }
+      ]
    }
 ]

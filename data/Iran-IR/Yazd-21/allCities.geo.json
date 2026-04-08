@@ -4,111 +4,191 @@
       "countryCode": "IR",
       "stateCode": "21",
       "latitude": "32.31001000",
-      "longitude": "54.01747000"
+      "longitude": "54.01747000",
+      "locales": [
+         {
+            "AR": "أردكان"
+         }
+      ]
    },
    {
       "name": "Bāfq",
       "countryCode": "IR",
       "stateCode": "21",
       "latitude": "31.60350000",
-      "longitude": "55.40249000"
+      "longitude": "55.40249000",
+      "locales": [
+         {
+            "AR": "بافق"
+         }
+      ]
    },
    {
       "name": "Khavāş Kūh",
       "countryCode": "IR",
       "stateCode": "21",
       "latitude": "32.30611000",
-      "longitude": "53.67444000"
+      "longitude": "53.67444000",
+      "locales": [
+         {
+            "AR": "خافاش كوه"
+         }
+      ]
    },
    {
       "name": "Mahrīz",
       "countryCode": "IR",
       "stateCode": "21",
       "latitude": "31.58428000",
-      "longitude": "54.44280000"
+      "longitude": "54.44280000",
+      "locales": [
+         {
+            "AR": "محرز"
+         }
+      ]
    },
    {
       "name": "Meybod",
       "countryCode": "IR",
       "stateCode": "21",
       "latitude": "32.18333000",
-      "longitude": "53.93333000"
+      "longitude": "53.93333000",
+      "locales": [
+         {
+            "AR": "ميبود"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Abarkūh",
       "countryCode": "IR",
       "stateCode": "21",
       "latitude": "31.00000000",
-      "longitude": "53.41667000"
+      "longitude": "53.41667000",
+      "locales": [
+         {
+            "AR": "شهرستان اباركوه"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Ardakān",
       "countryCode": "IR",
       "stateCode": "21",
       "latitude": "32.65000000",
-      "longitude": "54.65000000"
+      "longitude": "54.65000000",
+      "locales": [
+         {
+            "AR": "شهرستان أردكان"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Ashkez̄ar",
       "countryCode": "IR",
       "stateCode": "21",
       "latitude": "32.00000000",
-      "longitude": "53.66667000"
+      "longitude": "53.66667000",
+      "locales": [
+         {
+            "AR": "شهرستان اشكيزار"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Behābād",
       "countryCode": "IR",
       "stateCode": "21",
       "latitude": "32.01667000",
-      "longitude": "56.15000000"
+      "longitude": "56.15000000",
+      "locales": [
+         {
+            "AR": "شهرستان بهاباد"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Bāfq",
       "countryCode": "IR",
       "stateCode": "21",
       "latitude": "31.66667000",
-      "longitude": "55.41667000"
+      "longitude": "55.41667000",
+      "locales": [
+         {
+            "AR": "شهرستان بافق"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Khātam",
       "countryCode": "IR",
       "stateCode": "21",
       "latitude": "30.38333000",
-      "longitude": "54.20000000"
+      "longitude": "54.20000000",
+      "locales": [
+         {
+            "AR": "شهرستان خاتم"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Mehrīz",
       "countryCode": "IR",
       "stateCode": "21",
       "latitude": "31.41667000",
-      "longitude": "54.61667000"
+      "longitude": "54.61667000",
+      "locales": [
+         {
+            "AR": "شهرستان محرز"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Yazd",
       "countryCode": "IR",
       "stateCode": "21",
       "latitude": "31.88980000",
-      "longitude": "54.36069000"
+      "longitude": "54.36069000",
+      "locales": [
+         {
+            "AR": "شهرستان يزد"
+         }
+      ]
    },
    {
       "name": "Tabas",
       "countryCode": "IR",
       "stateCode": "21",
       "latitude": "33.59586000",
-      "longitude": "56.92437000"
+      "longitude": "56.92437000",
+      "locales": [
+         {
+            "AR": "تاباس"
+         }
+      ]
    },
    {
       "name": "Taft",
       "countryCode": "IR",
       "stateCode": "21",
       "latitude": "31.74384000",
-      "longitude": "54.20278000"
+      "longitude": "54.20278000",
+      "locales": [
+         {
+            "AR": "تافت"
+         }
+      ]
    },
    {
       "name": "Yazd",
       "countryCode": "IR",
       "stateCode": "21",
       "latitude": "31.89722000",
-      "longitude": "54.36750000"
+      "longitude": "54.36750000",
+      "locales": [
+         {
+            "AR": "يزد"
+         }
+      ]
    }
 ]

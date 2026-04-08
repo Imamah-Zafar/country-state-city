@@ -2,41 +2,81 @@
    {
       "name": "Diawara",
       "countryCode": "SN",
-      "stateCode": "MT"
+      "stateCode": "MT",
+      "locales": [
+         {
+            "AR": "دياوارا"
+         }
+      ]
    },
    {
       "name": "Kanel",
       "countryCode": "SN",
-      "stateCode": "MT"
+      "stateCode": "MT",
+      "locales": [
+         {
+            "AR": "كانيل"
+         }
+      ]
    },
    {
       "name": "Matam",
       "countryCode": "SN",
-      "stateCode": "MT"
+      "stateCode": "MT",
+      "locales": [
+         {
+            "AR": "ماتام"
+         }
+      ]
    },
    {
       "name": "Matam Department",
       "countryCode": "SN",
-      "stateCode": "MT"
+      "stateCode": "MT",
+      "locales": [
+         {
+            "AR": "قسم المأتم"
+         }
+      ]
    },
    {
       "name": "Ouro Sogui",
       "countryCode": "SN",
-      "stateCode": "MT"
+      "stateCode": "MT",
+      "locales": [
+         {
+            "AR": "أورو سوغي"
+         }
+      ]
    },
    {
       "name": "Ranérou",
       "countryCode": "SN",
-      "stateCode": "MT"
+      "stateCode": "MT",
+      "locales": [
+         {
+            "AR": "رانيرو"
+         }
+      ]
    },
    {
       "name": "Sémé",
       "countryCode": "SN",
-      "stateCode": "MT"
+      "stateCode": "MT",
+      "locales": [
+         {
+            "AR": "فقط"
+         }
+      ]
    },
    {
       "name": "Waoundé",
       "countryCode": "SN",
-      "stateCode": "MT"
+      "stateCode": "MT",
+      "locales": [
+         {
+            "AR": "واوندي"
+         }
+      ]
    }
 ]

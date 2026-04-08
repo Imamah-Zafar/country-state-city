@@ -2,291 +2,581 @@
    {
       "name": "Adrar",
       "isoCode": "01",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "أدرار"
+         }
+      ]
    },
    {
       "name": "Chlef",
       "isoCode": "02",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "الشلف"
+         }
+      ]
    },
    {
       "name": "Laghouat",
       "isoCode": "03",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "الأغواط"
+         }
+      ]
    },
    {
       "name": "Oum El Bouaghi",
       "isoCode": "04",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "ام البواقي"
+         }
+      ]
    },
    {
       "name": "Batna",
       "isoCode": "05",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "باتنة"
+         }
+      ]
    },
    {
       "name": "Béjaïa",
       "isoCode": "06",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "بجاية"
+         }
+      ]
    },
    {
       "name": "Biskra",
       "isoCode": "07",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "بسكرة"
+         }
+      ]
    },
    {
       "name": "Béchar",
       "isoCode": "08",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "بشار"
+         }
+      ]
    },
    {
       "name": "Blida",
       "isoCode": "09",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "البليدة"
+         }
+      ]
    },
    {
       "name": "Bouïra",
       "isoCode": "10",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "البويرة"
+         }
+      ]
    },
    {
       "name": "Tamanghasset",
       "isoCode": "11",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "تمنغاست"
+         }
+      ]
    },
    {
       "name": "Tébessa",
       "isoCode": "12",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "تبسة"
+         }
+      ]
    },
    {
       "name": "Tlemcen",
       "isoCode": "13",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "تلمسان"
+         }
+      ]
    },
    {
       "name": "Tiaret",
       "isoCode": "14",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "تيارت"
+         }
+      ]
    },
    {
       "name": "Tizi Ouzou",
       "isoCode": "15",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "تيزي وزو"
+         }
+      ]
    },
    {
       "name": "Algiers",
       "isoCode": "16",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "الجزائر العاصمة"
+         }
+      ]
    },
    {
       "name": "Djelfa",
       "isoCode": "17",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "الجلفة"
+         }
+      ]
    },
    {
       "name": "Jijel",
       "isoCode": "18",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "جيجل"
+         }
+      ]
    },
    {
       "name": "Sétif",
       "isoCode": "19",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "سطيف"
+         }
+      ]
    },
    {
       "name": "Saïda",
       "isoCode": "20",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "صيدا"
+         }
+      ]
    },
    {
       "name": "Skikda",
       "isoCode": "21",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "سكيكدة"
+         }
+      ]
    },
    {
       "name": "Sidi Bel Abbès",
       "isoCode": "22",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "سيدي بلعباس"
+         }
+      ]
    },
    {
       "name": "Annaba",
       "isoCode": "23",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "عنابة"
+         }
+      ]
    },
    {
       "name": "Guelma",
       "isoCode": "24",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "قالمة"
+         }
+      ]
    },
    {
       "name": "Constantine",
       "isoCode": "25",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "قسنطينة"
+         }
+      ]
    },
    {
       "name": "Médéa",
       "isoCode": "26",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "المدية"
+         }
+      ]
    },
    {
       "name": "Mostaganem",
       "isoCode": "27",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "مستغانم"
+         }
+      ]
    },
    {
       "name": "M'Sila",
       "isoCode": "28",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "المسيلة"
+         }
+      ]
    },
    {
       "name": "Mascara",
       "isoCode": "29",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "ماسكارا"
+         }
+      ]
    },
    {
       "name": "Ouargla",
       "isoCode": "30",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "ورقلة"
+         }
+      ]
    },
    {
       "name": "Oran",
       "isoCode": "31",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "وهران"
+         }
+      ]
    },
    {
       "name": "El Bayadh",
       "isoCode": "32",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "البياض"
+         }
+      ]
    },
    {
       "name": "Illizi",
       "isoCode": "33",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "إليزي"
+         }
+      ]
    },
    {
       "name": "Bordj Bou Arréridj",
       "isoCode": "34",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "برج بوعريريج"
+         }
+      ]
    },
    {
       "name": "Boumerdès",
       "isoCode": "35",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "بومرداس"
+         }
+      ]
    },
    {
       "name": "El Tarf",
       "isoCode": "36",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "الطارف"
+         }
+      ]
    },
    {
       "name": "Tindouf",
       "isoCode": "37",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "تندوف"
+         }
+      ]
    },
    {
       "name": "Tissemsilt",
       "isoCode": "38",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "تيسمسيلت"
+         }
+      ]
    },
    {
       "name": "El Oued",
       "isoCode": "39",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "الواد"
+         }
+      ]
    },
    {
       "name": "Khenchela",
       "isoCode": "40",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "خنشلة"
+         }
+      ]
    },
    {
       "name": "Souk Ahras",
       "isoCode": "41",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "سوق أهراس"
+         }
+      ]
    },
    {
       "name": "Tipasa",
       "isoCode": "42",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "تيبازة"
+         }
+      ]
    },
    {
       "name": "Mila",
       "isoCode": "43",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "ميلة"
+         }
+      ]
    },
    {
       "name": "Aïn Defla",
       "isoCode": "44",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "عين الدفلى"
+         }
+      ]
    },
    {
       "name": "Naama",
       "isoCode": "45",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "نعمة"
+         }
+      ]
    },
    {
       "name": "Aïn Témouchent",
       "isoCode": "46",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "عين تموشنت"
+         }
+      ]
    },
    {
       "name": "Ghardaïa",
       "isoCode": "47",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "غرداية"
+         }
+      ]
    },
    {
       "name": "Relizane",
       "isoCode": "48",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "غليزان"
+         }
+      ]
    },
    {
       "name": "El M'ghair",
       "isoCode": "49",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "المغير"
+         }
+      ]
    },
    {
       "name": "El Menia",
       "isoCode": "50",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "المنيا"
+         }
+      ]
    },
    {
       "name": "Ouled Djellal",
       "isoCode": "51",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "أولاد جلال"
+         }
+      ]
    },
    {
       "name": "Bordj Baji Mokhtar",
       "isoCode": "52",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "برج باجي مختار"
+         }
+      ]
    },
    {
       "name": "Béni Abbès",
       "isoCode": "53",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "بني عباس"
+         }
+      ]
    },
    {
       "name": "Timimoun",
       "isoCode": "54",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "تيميمون"
+         }
+      ]
    },
    {
       "name": "Touggourt",
       "isoCode": "55",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "تقرت"
+         }
+      ]
    },
    {
       "name": "Djanet",
       "isoCode": "56",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "جانيت"
+         }
+      ]
    },
    {
       "name": "In Salah",
       "isoCode": "57",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "في صلاح"
+         }
+      ]
    },
    {
       "name": "In Guezzam",
       "isoCode": "58",
-      "countryCode": "DZ"
+      "countryCode": "DZ",
+      "locales": [
+         {
+            "AR": "في قزام"
+         }
+      ]
    }
 ]

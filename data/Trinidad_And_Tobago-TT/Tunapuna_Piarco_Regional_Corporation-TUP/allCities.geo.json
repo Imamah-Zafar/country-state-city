@@ -4,20 +4,35 @@
       "countryCode": "TT",
       "stateCode": "TUP",
       "latitude": "10.62877000",
-      "longitude": "-61.33487000"
+      "longitude": "-61.33487000",
+      "locales": [
+         {
+            "AR": "اروكا"
+         }
+      ]
    },
    {
       "name": "Paradise",
       "countryCode": "TT",
       "stateCode": "TUP",
       "latitude": "10.65298000",
-      "longitude": "-61.36298000"
+      "longitude": "-61.36298000",
+      "locales": [
+         {
+            "AR": "جَنَّة"
+         }
+      ]
    },
    {
       "name": "Tunapuna",
       "countryCode": "TT",
       "stateCode": "TUP",
       "latitude": "10.65245000",
-      "longitude": "-61.38878000"
+      "longitude": "-61.38878000",
+      "locales": [
+         {
+            "AR": "تونابونا"
+         }
+      ]
    }
 ]

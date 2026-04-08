@@ -4,20 +4,35 @@
       "countryCode": "CF",
       "stateCode": "OP",
       "latitude": "6.76546000",
-      "longitude": "15.77873000"
+      "longitude": "15.77873000",
+      "locales": [
+         {
+            "AR": "بوكارانجا"
+         }
+      ]
    },
    {
       "name": "Bozoum",
       "countryCode": "CF",
       "stateCode": "OP",
       "latitude": "6.31933000",
-      "longitude": "16.37992000"
+      "longitude": "16.37992000",
+      "locales": [
+         {
+            "AR": "بوزوم"
+         }
+      ]
    },
    {
       "name": "Paoua",
       "countryCode": "CF",
       "stateCode": "OP",
       "latitude": "7.24269000",
-      "longitude": "16.44059000"
+      "longitude": "16.44059000",
+      "locales": [
+         {
+            "AR": "باوا"
+         }
+      ]
    }
 ]

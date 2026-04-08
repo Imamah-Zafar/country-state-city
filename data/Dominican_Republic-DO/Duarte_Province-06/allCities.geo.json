@@ -4,55 +4,95 @@
       "countryCode": "DO",
       "stateCode": "06",
       "latitude": "19.15072000",
-      "longitude": "-69.80069000"
+      "longitude": "-69.80069000",
+      "locales": [
+         {
+            "AR": "أغوا سانتا ديل يونا"
+         }
+      ]
    },
    {
       "name": "Arenoso",
       "countryCode": "DO",
       "stateCode": "06",
       "latitude": "19.18732000",
-      "longitude": "-69.85917000"
+      "longitude": "-69.85917000",
+      "locales": [
+         {
+            "AR": "أرينوسو"
+         }
+      ]
    },
    {
       "name": "Castillo",
       "countryCode": "DO",
       "stateCode": "06",
       "latitude": "19.25000000",
-      "longitude": "-70.00000000"
+      "longitude": "-70.00000000",
+      "locales": [
+         {
+            "AR": "كاستيلو"
+         }
+      ]
    },
    {
       "name": "Hostos",
       "countryCode": "DO",
       "stateCode": "06",
       "latitude": "19.18043000",
-      "longitude": "-70.02046000"
+      "longitude": "-70.02046000",
+      "locales": [
+         {
+            "AR": "هوستوس"
+         }
+      ]
    },
    {
       "name": "Las Guáranas",
       "countryCode": "DO",
       "stateCode": "06",
       "latitude": "19.19310000",
-      "longitude": "-70.20835000"
+      "longitude": "-70.20835000",
+      "locales": [
+         {
+            "AR": "لاس جواراناس"
+         }
+      ]
    },
    {
       "name": "Pimentel",
       "countryCode": "DO",
       "stateCode": "06",
       "latitude": "19.21667000",
-      "longitude": "-70.16667000"
+      "longitude": "-70.16667000",
+      "locales": [
+         {
+            "AR": "بيمنتل"
+         }
+      ]
    },
    {
       "name": "San Francisco de Macorís",
       "countryCode": "DO",
       "stateCode": "06",
       "latitude": "19.30099000",
-      "longitude": "-70.25259000"
+      "longitude": "-70.25259000",
+      "locales": [
+         {
+            "AR": "سان فرانسيسكو دي ماكوريس"
+         }
+      ]
    },
    {
       "name": "Villa Riva",
       "countryCode": "DO",
       "stateCode": "06",
       "latitude": "19.15051000",
-      "longitude": "-69.88370000"
+      "longitude": "-69.88370000",
+      "locales": [
+         {
+            "AR": "فيلا ريفا"
+         }
+      ]
    }
 ]

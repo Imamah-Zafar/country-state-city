@@ -2,221 +2,441 @@
    {
       "name": "Bezhanitsy",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "بيزانيتسي"
+         }
+      ]
    },
    {
       "name": "Dedovichi",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "ديدوفيتشي"
+         }
+      ]
    },
    {
       "name": "Dno",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "لا"
+         }
+      ]
    },
    {
       "name": "Gdov",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "جدوف"
+         }
+      ]
    },
    {
       "name": "Gdovskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "غدوفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Idritsa",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "إدريتسا"
+         }
+      ]
    },
    {
       "name": "Izborsk",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "إزبورسك"
+         }
+      ]
    },
    {
       "name": "Krasnogorodsk",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "كراسنوجورودسك"
+         }
+      ]
    },
    {
       "name": "Krasnyy Luch",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "كراسني لوش"
+         }
+      ]
    },
    {
       "name": "Kun’inskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "كونينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Loknya",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "لوكنيا"
+         }
+      ]
    },
    {
       "name": "Nevel’",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "نيفيل"
+         }
+      ]
    },
    {
       "name": "Novorzhev",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "نوفورزيف"
+         }
+      ]
    },
    {
       "name": "Novorzhevskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "نوفورزيفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Novosokol’nicheskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "نوفوسوكولنيتشسكي رايون"
+         }
+      ]
    },
    {
       "name": "Novosokol’niki",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "نوفوسوكولنيكي"
+         }
+      ]
    },
    {
       "name": "Novyy Izborsk",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "نوفي إيزبورسك"
+         }
+      ]
    },
    {
       "name": "Opochka",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "أوبوتشكا"
+         }
+      ]
    },
    {
       "name": "Ostrov",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "أوستروف"
+         }
+      ]
    },
    {
       "name": "Ostrovskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "أوستروفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Palkino",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "بالكينو"
+         }
+      ]
    },
    {
       "name": "Palkinskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "بالكينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Pechorskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "بيشورسكي رايون"
+         }
+      ]
    },
    {
       "name": "Pechory",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "بيتشوري"
+         }
+      ]
    },
    {
       "name": "Plyussa",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "بليوسا"
+         }
+      ]
    },
    {
       "name": "Porkhov",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "بورخوف"
+         }
+      ]
    },
    {
       "name": "Porkhovskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "بوركوفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Pskov",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "بسكوف"
+         }
+      ]
    },
    {
       "name": "Pskovskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "بسكوفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Pushkino-Gorskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "بوشكينو جورسكي رايون"
+         }
+      ]
    },
    {
       "name": "Pushkinskiye Gory",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "بوشكينسكي جوري"
+         }
+      ]
    },
    {
       "name": "Pustoshka",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "بوستوشكا"
+         }
+      ]
    },
    {
       "name": "Pustoshkinskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "بوستوشكينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Pytalovo",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "بيتالوفو"
+         }
+      ]
    },
    {
       "name": "Pytalovskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "بيتالوفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Sebezh",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "سيبيج"
+         }
+      ]
    },
    {
       "name": "Sebezhskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "سيبيجسكي رايون"
+         }
+      ]
    },
    {
       "name": "Serëdka",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "سيريدكا"
+         }
+      ]
    },
    {
       "name": "Strugi-Krasnyye",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "ستروجي كراسني"
+         }
+      ]
    },
    {
       "name": "Strugo-Krasnenskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "ستروجو كراسنينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Usvyaty",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "أوسفياتي"
+         }
+      ]
    },
    {
       "name": "Velikiye Luki",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "فيليكيي لوكي"
+         }
+      ]
    },
    {
       "name": "Velikolukskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "فيليكولوكسكي رايون"
+         }
+      ]
    },
    {
       "name": "Vybor",
       "countryCode": "RU",
-      "stateCode": "PSK"
+      "stateCode": "PSK",
+      "locales": [
+         {
+            "AR": "فيبور"
+         }
+      ]
    }
 ]

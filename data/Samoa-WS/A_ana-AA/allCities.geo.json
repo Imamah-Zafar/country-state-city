@@ -4,27 +4,47 @@
       "countryCode": "WS",
       "stateCode": "AA",
       "latitude": "-13.81163000",
-      "longitude": "-171.94063000"
+      "longitude": "-171.94063000",
+      "locales": [
+         {
+            "AR": "فاسيتووتا"
+         }
+      ]
    },
    {
       "name": "Leulumoega",
       "countryCode": "WS",
       "stateCode": "AA",
       "latitude": "-13.82297000",
-      "longitude": "-171.96127000"
+      "longitude": "-171.96127000",
+      "locales": [
+         {
+            "AR": "لولومويجا"
+         }
+      ]
    },
    {
       "name": "Nofoali‘i",
       "countryCode": "WS",
       "stateCode": "AA",
       "latitude": "-13.82170000",
-      "longitude": "-171.95873000"
+      "longitude": "-171.95873000",
+      "locales": [
+         {
+            "AR": "نوفوالي"
+         }
+      ]
    },
    {
       "name": "Satapuala",
       "countryCode": "WS",
       "stateCode": "AA",
       "latitude": "-13.83535000",
-      "longitude": "-171.97963000"
+      "longitude": "-171.97963000",
+      "locales": [
+         {
+            "AR": "ساتابوالا"
+         }
+      ]
    }
 ]

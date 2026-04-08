@@ -4,76 +4,131 @@
       "countryCode": "ZW",
       "stateCode": "ME",
       "latitude": "-18.25283000",
-      "longitude": "30.84730000"
+      "longitude": "30.84730000",
+      "locales": [
+         {
+            "AR": "بياتريس"
+         }
+      ]
    },
    {
       "name": "Chivhu",
       "countryCode": "ZW",
       "stateCode": "ME",
       "latitude": "-19.02112000",
-      "longitude": "30.89218000"
+      "longitude": "30.89218000",
+      "locales": [
+         {
+            "AR": "تشيفو"
+         }
+      ]
    },
    {
       "name": "Goromonzi District",
       "countryCode": "ZW",
       "stateCode": "ME",
       "latitude": "-17.80695000",
-      "longitude": "31.36372000"
+      "longitude": "31.36372000",
+      "locales": [
+         {
+            "AR": "منطقة جورومونزي"
+         }
+      ]
    },
    {
       "name": "Macheke",
       "countryCode": "ZW",
       "stateCode": "ME",
       "latitude": "-18.13901000",
-      "longitude": "31.84933000"
+      "longitude": "31.84933000",
+      "locales": [
+         {
+            "AR": "ماشيكي"
+         }
+      ]
    },
    {
       "name": "Marondera",
       "countryCode": "ZW",
       "stateCode": "ME",
       "latitude": "-18.18527000",
-      "longitude": "31.55193000"
+      "longitude": "31.55193000",
+      "locales": [
+         {
+            "AR": "مارونديرا"
+         }
+      ]
    },
    {
       "name": "Marondera District",
       "countryCode": "ZW",
       "stateCode": "ME",
       "latitude": "-18.29214000",
-      "longitude": "31.51252000"
+      "longitude": "31.51252000",
+      "locales": [
+         {
+            "AR": "منطقة مارونديرا"
+         }
+      ]
    },
    {
       "name": "Mudzi District",
       "countryCode": "ZW",
       "stateCode": "ME",
       "latitude": "-17.04711000",
-      "longitude": "32.65279000"
+      "longitude": "32.65279000",
+      "locales": [
+         {
+            "AR": "منطقة مودزي"
+         }
+      ]
    },
    {
       "name": "Murehwa",
       "countryCode": "ZW",
       "stateCode": "ME",
       "latitude": "-17.64322000",
-      "longitude": "31.78400000"
+      "longitude": "31.78400000",
+      "locales": [
+         {
+            "AR": "موريهوا"
+         }
+      ]
    },
    {
       "name": "Murehwa District",
       "countryCode": "ZW",
       "stateCode": "ME",
       "latitude": "-17.80057000",
-      "longitude": "31.83083000"
+      "longitude": "31.83083000",
+      "locales": [
+         {
+            "AR": "منطقة موريهوا"
+         }
+      ]
    },
    {
       "name": "Mutoko",
       "countryCode": "ZW",
       "stateCode": "ME",
       "latitude": "-17.39699000",
-      "longitude": "32.22677000"
+      "longitude": "32.22677000",
+      "locales": [
+         {
+            "AR": "موتوكو"
+         }
+      ]
    },
    {
       "name": "Ruwa",
       "countryCode": "ZW",
       "stateCode": "ME",
       "latitude": "-17.88972000",
-      "longitude": "31.24472000"
+      "longitude": "31.24472000",
+      "locales": [
+         {
+            "AR": "روا"
+         }
+      ]
    }
 ]

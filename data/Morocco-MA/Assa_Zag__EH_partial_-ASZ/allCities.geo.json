@@ -4,181 +4,311 @@
       "countryCode": "MA",
       "stateCode": "ASZ",
       "latitude": "30.42018000",
-      "longitude": "-9.59815000"
+      "longitude": "-9.59815000",
+      "locales": [
+         {
+            "AR": "أغادير"
+         }
+      ]
    },
    {
       "name": "Agadir Melloul",
       "countryCode": "MA",
       "stateCode": "ASZ",
       "latitude": "30.22492000",
-      "longitude": "-7.79601000"
+      "longitude": "-7.79601000",
+      "locales": [
+         {
+            "AR": "أكادير ملول"
+         }
+      ]
    },
    {
       "name": "Agadir-Ida-ou-Tnan",
       "countryCode": "MA",
       "stateCode": "ASZ",
       "latitude": "30.58333000",
-      "longitude": "-9.50000000"
+      "longitude": "-9.50000000",
+      "locales": [
+         {
+            "AR": "أكادير إيدا أو طنان"
+         }
+      ]
    },
    {
       "name": "Aoulouz",
       "countryCode": "MA",
       "stateCode": "ASZ",
       "latitude": "30.67307000",
-      "longitude": "-8.18087000"
+      "longitude": "-8.18087000",
+      "locales": [
+         {
+            "AR": "أولوز"
+         }
+      ]
    },
    {
       "name": "Aourir",
       "countryCode": "MA",
       "stateCode": "ASZ",
       "latitude": "30.49238000",
-      "longitude": "-9.63550000"
+      "longitude": "-9.63550000",
+      "locales": [
+         {
+            "AR": "أورير"
+         }
+      ]
    },
    {
       "name": "Arazane",
       "countryCode": "MA",
       "stateCode": "ASZ",
       "latitude": "30.50346000",
-      "longitude": "-8.60637000"
+      "longitude": "-8.60637000",
+      "locales": [
+         {
+            "AR": "أرزان"
+         }
+      ]
    },
    {
       "name": "Argana",
       "countryCode": "MA",
       "stateCode": "ASZ",
       "latitude": "30.78250000",
-      "longitude": "-9.11968000"
+      "longitude": "-9.11968000",
+      "locales": [
+         {
+            "AR": "أرجانا"
+         }
+      ]
    },
    {
       "name": "Bigoudine",
       "countryCode": "MA",
       "stateCode": "ASZ",
       "latitude": "30.72376000",
-      "longitude": "-9.21097000"
+      "longitude": "-9.21097000",
+      "locales": [
+         {
+            "AR": "بيجودين"
+         }
+      ]
    },
    {
       "name": "Chtouka-Ait-Baha",
       "countryCode": "MA",
       "stateCode": "ASZ",
       "latitude": "30.02948000",
-      "longitude": "-9.30909000"
+      "longitude": "-9.30909000",
+      "locales": [
+         {
+            "AR": "شتوكة-ايت-باها"
+         }
+      ]
    },
    {
       "name": "Inezgane",
       "countryCode": "MA",
       "stateCode": "ASZ",
       "latitude": "30.35535000",
-      "longitude": "-9.53639000"
+      "longitude": "-9.53639000",
+      "locales": [
+         {
+            "AR": "إنزكان"
+         }
+      ]
    },
    {
       "name": "Inezgane-Ait Melloul",
       "countryCode": "MA",
       "stateCode": "ASZ",
       "latitude": "30.10000000",
-      "longitude": "-9.03333000"
+      "longitude": "-9.03333000",
+      "locales": [
+         {
+            "AR": "إنزكان - آيت ملول"
+         }
+      ]
    },
    {
       "name": "Ouijjane",
       "countryCode": "MA",
       "stateCode": "ASZ",
       "latitude": "29.62777000",
-      "longitude": "-9.53959000"
+      "longitude": "-9.53959000",
+      "locales": [
+         {
+            "AR": "ويجان"
+         }
+      ]
    },
    {
       "name": "Oulad Teïma",
       "countryCode": "MA",
       "stateCode": "ASZ",
       "latitude": "30.39467000",
-      "longitude": "-9.20897000"
+      "longitude": "-9.20897000",
+      "locales": [
+         {
+            "AR": "أولاد تيما"
+         }
+      ]
    },
    {
       "name": "Reggada",
       "countryCode": "MA",
       "stateCode": "ASZ",
       "latitude": "29.58016000",
-      "longitude": "-9.70086000"
+      "longitude": "-9.70086000",
+      "locales": [
+         {
+            "AR": "ريجادا"
+         }
+      ]
    },
    {
       "name": "Sidi Ifni",
       "countryCode": "MA",
       "stateCode": "ASZ",
       "latitude": "29.37975000",
-      "longitude": "-10.17299000"
+      "longitude": "-10.17299000",
+      "locales": [
+         {
+            "AR": "سيدي افني"
+         }
+      ]
    },
    {
       "name": "Tadrart",
       "countryCode": "MA",
       "stateCode": "ASZ",
       "latitude": "30.77477000",
-      "longitude": "-9.45951000"
+      "longitude": "-9.45951000",
+      "locales": [
+         {
+            "AR": "تادرارت"
+         }
+      ]
    },
    {
       "name": "Tafraout",
       "countryCode": "MA",
       "stateCode": "ASZ",
       "latitude": "29.72449000",
-      "longitude": "-8.97470000"
+      "longitude": "-8.97470000",
+      "locales": [
+         {
+            "AR": "تافراوت"
+         }
+      ]
    },
    {
       "name": "Taghazout",
       "countryCode": "MA",
       "stateCode": "ASZ",
       "latitude": "30.54259000",
-      "longitude": "-9.71115000"
+      "longitude": "-9.71115000",
+      "locales": [
+         {
+            "AR": "تغازوت"
+         }
+      ]
    },
    {
       "name": "Taliouine",
       "countryCode": "MA",
       "stateCode": "ASZ",
       "latitude": "30.52917000",
-      "longitude": "-7.91262000"
+      "longitude": "-7.91262000",
+      "locales": [
+         {
+            "AR": "تالوين"
+         }
+      ]
    },
    {
       "name": "Tamri",
       "countryCode": "MA",
       "stateCode": "ASZ",
       "latitude": "30.69602000",
-      "longitude": "-9.82972000"
+      "longitude": "-9.82972000",
+      "locales": [
+         {
+            "AR": "تامري"
+         }
+      ]
    },
    {
       "name": "Tanalt",
       "countryCode": "MA",
       "stateCode": "ASZ",
       "latitude": "29.77548000",
-      "longitude": "-9.16796000"
+      "longitude": "-9.16796000",
+      "locales": [
+         {
+            "AR": "تانالت"
+         }
+      ]
    },
    {
       "name": "Taroudannt",
       "countryCode": "MA",
       "stateCode": "ASZ",
       "latitude": "30.50000000",
-      "longitude": "-8.41667000"
+      "longitude": "-8.41667000",
+      "locales": [
+         {
+            "AR": "تارودانت"
+         }
+      ]
    },
    {
       "name": "Taroudant",
       "countryCode": "MA",
       "stateCode": "ASZ",
       "latitude": "30.47028000",
-      "longitude": "-8.87695000"
+      "longitude": "-8.87695000",
+      "locales": [
+         {
+            "AR": "تارودانت"
+         }
+      ]
    },
    {
       "name": "Tarsouat",
       "countryCode": "MA",
       "stateCode": "ASZ",
       "latitude": "29.58153000",
-      "longitude": "-9.02664000"
+      "longitude": "-9.02664000",
+      "locales": [
+         {
+            "AR": "ترسوات"
+         }
+      ]
    },
    {
       "name": "Tata",
       "countryCode": "MA",
       "stateCode": "ASZ",
       "latitude": "29.66667000",
-      "longitude": "-7.83333000"
+      "longitude": "-7.83333000",
+      "locales": [
+         {
+            "AR": "تاتا"
+         }
+      ]
    },
    {
       "name": "Tiznit",
       "countryCode": "MA",
       "stateCode": "ASZ",
       "latitude": "29.58333000",
-      "longitude": "-9.50000000"
+      "longitude": "-9.50000000",
+      "locales": [
+         {
+            "AR": "تزنيت"
+         }
+      ]
    }
 ]

@@ -4,41 +4,71 @@
       "countryCode": "TH",
       "stateCode": "85",
       "latitude": "9.53028000",
-      "longitude": "98.62369000"
+      "longitude": "98.62369000",
+      "locales": [
+         {
+            "AR": "أمفو كابوي"
+         }
+      ]
    },
    {
       "name": "Amphoe Kra Buri",
       "countryCode": "TH",
       "stateCode": "85",
       "latitude": "10.45895000",
-      "longitude": "98.84373000"
+      "longitude": "98.84373000",
+      "locales": [
+         {
+            "AR": "أمفو كرا بوري"
+         }
+      ]
    },
    {
       "name": "Amphoe La-un",
       "countryCode": "TH",
       "stateCode": "85",
       "latitude": "10.09691000",
-      "longitude": "98.78498000"
+      "longitude": "98.78498000",
+      "locales": [
+         {
+            "AR": "أمفو لا أون"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Ranong",
       "countryCode": "TH",
       "stateCode": "85",
       "latitude": "9.86238000",
-      "longitude": "98.62229000"
+      "longitude": "98.62229000",
+      "locales": [
+         {
+            "AR": "أمفوي موينج رانونج"
+         }
+      ]
    },
    {
       "name": "Amphoe Suk Samran",
       "countryCode": "TH",
       "stateCode": "85",
       "latitude": "9.41570000",
-      "longitude": "98.49117000"
+      "longitude": "98.49117000",
+      "locales": [
+         {
+            "AR": "أمفو سوك سمران"
+         }
+      ]
    },
    {
       "name": "Ranong",
       "countryCode": "TH",
       "stateCode": "85",
       "latitude": "9.96583000",
-      "longitude": "98.63476000"
+      "longitude": "98.63476000",
+      "locales": [
+         {
+            "AR": "رانونج"
+         }
+      ]
    }
 ]

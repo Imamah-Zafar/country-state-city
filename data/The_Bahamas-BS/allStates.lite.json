@@ -2,211 +2,421 @@
    {
       "name": "Acklins and Crooked Islands",
       "isoCode": "AC",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "أكلينز والجزر الملتوية"
+         }
+      ]
    },
    {
       "name": "Acklins",
       "isoCode": "AK",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "أكلينز"
+         }
+      ]
    },
    {
       "name": "Bimini",
       "isoCode": "BI",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "بيميني"
+         }
+      ]
    },
    {
       "name": "Black Point",
       "isoCode": "BP",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "بلاك بوينت"
+         }
+      ]
    },
    {
       "name": "Berry Islands",
       "isoCode": "BY",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "جزر بيري"
+         }
+      ]
    },
    {
       "name": "Central Eleuthera",
       "isoCode": "CE",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "إليوثيرا الوسطى"
+         }
+      ]
    },
    {
       "name": "Cat Island",
       "isoCode": "CI",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "جزيرة القطط"
+         }
+      ]
    },
    {
       "name": "Crooked Island",
       "isoCode": "CK",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "جزيرة ملتوية"
+         }
+      ]
    },
    {
       "name": "Central Abaco",
       "isoCode": "CO",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "وسط أباكو"
+         }
+      ]
    },
    {
       "name": "Central Andros",
       "isoCode": "CS",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "سنترال أندروس"
+         }
+      ]
    },
    {
       "name": "East Grand Bahama",
       "isoCode": "EG",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "شرق جراند باهاما"
+         }
+      ]
    },
    {
       "name": "Exuma",
       "isoCode": "EX",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "اكسوما"
+         }
+      ]
    },
    {
       "name": "Fresh Creek",
       "isoCode": "FC",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "فريش كريك"
+         }
+      ]
    },
    {
       "name": "Freeport",
       "isoCode": "FP",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "فريبورت"
+         }
+      ]
    },
    {
       "name": "Grand Cay",
       "isoCode": "GC",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "جراند كاي"
+         }
+      ]
    },
    {
       "name": "Governor's Harbour",
       "isoCode": "GH",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "ميناء الحاكم"
+         }
+      ]
    },
    {
       "name": "Green Turtle Cay",
       "isoCode": "GT",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "جرين ترتل كاي"
+         }
+      ]
    },
    {
       "name": "Harbour Island",
       "isoCode": "HI",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "جزيرة هاربور"
+         }
+      ]
    },
    {
       "name": "High Rock",
       "isoCode": "HR",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "هاي روك"
+         }
+      ]
    },
    {
       "name": "Hope Town",
       "isoCode": "HT",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "مدينة الأمل"
+         }
+      ]
    },
    {
       "name": "Inagua",
       "isoCode": "IN",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "إيناغوا"
+         }
+      ]
    },
    {
       "name": "Kemps Bay",
       "isoCode": "KB",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "خليج كيمبس"
+         }
+      ]
    },
    {
       "name": "Long Island",
       "isoCode": "LI",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "لونغ آيلاند"
+         }
+      ]
    },
    {
       "name": "Mangrove Cay",
       "isoCode": "MC",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "مانجروف كاي"
+         }
+      ]
    },
    {
       "name": "Mayaguana District",
       "isoCode": "MG",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "منطقة ماياجوانا"
+         }
+      ]
    },
    {
       "name": "Marsh Harbour",
       "isoCode": "MH",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "ميناء مارش"
+         }
+      ]
    },
    {
       "name": "Nichollstown and Berry Islands",
       "isoCode": "NB",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "(جزر نيكولستاون وبيري)."
+         }
+      ]
    },
    {
       "name": "North Eleuthera",
       "isoCode": "NE",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "شمال إليوثيرا"
+         }
+      ]
    },
    {
       "name": "North Abaco",
       "isoCode": "NO",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "شمال أباكو"
+         }
+      ]
    },
    {
       "name": "New Providence",
       "isoCode": "NP",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "بروفيدانس الجديدة"
+         }
+      ]
    },
    {
       "name": "North Andros",
       "isoCode": "NS",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "شمال أندروس"
+         }
+      ]
    },
    {
       "name": "Rum Cay District",
       "isoCode": "RC",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "منطقة رم كاي"
+         }
+      ]
    },
    {
       "name": "Ragged Island",
       "isoCode": "RI",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "جزيرة خشنة"
+         }
+      ]
    },
    {
       "name": "Rock Sound",
       "isoCode": "RS",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "صوت الروك"
+         }
+      ]
    },
    {
       "name": "South Andros",
       "isoCode": "SA",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "جنوب أندروس"
+         }
+      ]
    },
    {
       "name": "South Eleuthera",
       "isoCode": "SE",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "جنوب إليوثيرا"
+         }
+      ]
    },
    {
       "name": "South Abaco",
       "isoCode": "SO",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "جنوب أباكو"
+         }
+      ]
    },
    {
       "name": "Sandy Point",
       "isoCode": "SP",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "ساندي بوينت"
+         }
+      ]
    },
    {
       "name": "San Salvador and Rum Cay",
       "isoCode": "SR",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "سان سلفادور وروم كاي"
+         }
+      ]
    },
    {
       "name": "San Salvador Island",
       "isoCode": "SS",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "جزيرة سان سلفادور"
+         }
+      ]
    },
    {
       "name": "Spanish Wells",
       "isoCode": "SW",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "إسبانية ويلز"
+         }
+      ]
    },
    {
       "name": "West Grand Bahama",
       "isoCode": "WG",
-      "countryCode": "BS"
+      "countryCode": "BS",
+      "locales": [
+         {
+            "AR": "غرب جراند باهاما"
+         }
+      ]
    }
 ]

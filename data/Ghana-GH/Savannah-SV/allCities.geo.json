@@ -4,48 +4,83 @@
       "countryCode": "GH",
       "stateCode": "SV",
       "latitude": "9.02996640",
-      "longitude": "-2.50694300"
+      "longitude": "-2.50694300",
+      "locales": [
+         {
+            "AR": "بولي"
+         }
+      ]
    },
    {
       "name": "Central Gonja",
       "countryCode": "GH",
       "stateCode": "SV",
       "latitude": "8.92784320",
-      "longitude": "-1.95369720"
+      "longitude": "-1.95369720",
+      "locales": [
+         {
+            "AR": "وسط جونجا"
+         }
+      ]
    },
    {
       "name": "East Gonja",
       "countryCode": "GH",
       "stateCode": "SV",
       "latitude": "8.72568400",
-      "longitude": "-1.07135790"
+      "longitude": "-1.07135790",
+      "locales": [
+         {
+            "AR": "شرق غونجا"
+         }
+      ]
    },
    {
       "name": "North East Gonja",
       "countryCode": "GH",
       "stateCode": "SV",
       "latitude": "9.11746690",
-      "longitude": "-0.55579360"
+      "longitude": "-0.55579360",
+      "locales": [
+         {
+            "AR": "شمال شرق غونجا"
+         }
+      ]
    },
    {
       "name": "North Gonja",
       "countryCode": "GH",
       "stateCode": "SV",
       "latitude": "9.54130850",
-      "longitude": "-1.39766920"
+      "longitude": "-1.39766920",
+      "locales": [
+         {
+            "AR": "شمال جونجا"
+         }
+      ]
    },
    {
       "name": "Sawla-Tuna-Kalba",
       "countryCode": "GH",
       "stateCode": "SV",
       "latitude": "9.39114570",
-      "longitude": "-2.70611660"
+      "longitude": "-2.70611660",
+      "locales": [
+         {
+            "AR": "صاولة-تونا-كلباء"
+         }
+      ]
    },
    {
       "name": "West Gonja",
       "countryCode": "GH",
       "stateCode": "SV",
       "latitude": "9.57513170",
-      "longitude": "-2.26440410"
+      "longitude": "-2.26440410",
+      "locales": [
+         {
+            "AR": "غرب جونجا"
+         }
+      ]
    }
 ]

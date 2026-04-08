@@ -2,206 +2,411 @@
    {
       "name": "Avdiyivka",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "أفدييفكا"
+         }
+      ]
    },
    {
       "name": "Bakhmach",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "باخماش"
+         }
+      ]
    },
    {
       "name": "Baturyn",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "باتورين"
+         }
+      ]
    },
    {
       "name": "Berezna",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "بيريزنا"
+         }
+      ]
    },
    {
       "name": "Bobrovytsya",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "بوبروفيتسيا"
+         }
+      ]
    },
    {
       "name": "Borzna",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "بورزنا"
+         }
+      ]
    },
    {
       "name": "Chernihiv",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "تشيرنيهيف"
+         }
+      ]
    },
    {
       "name": "Chernihiv Raion",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "تشيرنيهيف رايون"
+         }
+      ]
    },
    {
       "name": "Chernihivs’ka Mis’krada",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "تشيرنيهيفسكا ميسكرادا"
+         }
+      ]
    },
    {
       "name": "Desna",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "ديسنا"
+         }
+      ]
    },
    {
       "name": "Dihtyari",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "ديهتياري"
+         }
+      ]
    },
    {
       "name": "Dobryanka",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "دوبريانكا"
+         }
+      ]
    },
    {
       "name": "Horodnya",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "هورودنيا"
+         }
+      ]
    },
    {
       "name": "Ichnya",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "إشنيا"
+         }
+      ]
    },
    {
       "name": "Kholmy",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "خلمي"
+         }
+      ]
    },
    {
       "name": "Kobyzhcha",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "كوبيجشا"
+         }
+      ]
    },
    {
       "name": "Korop",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "كوروب"
+         }
+      ]
    },
    {
       "name": "Koryukivka",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "كوريوكيفكا"
+         }
+      ]
    },
    {
       "name": "Kozelets’",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "كوزيليتس"
+         }
+      ]
    },
    {
       "name": "Kruty",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "كروتي"
+         }
+      ]
    },
    {
       "name": "Kulykivka",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "كوليكيفكا"
+         }
+      ]
    },
    {
       "name": "Ladan",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "لادان"
+         }
+      ]
    },
    {
       "name": "Lisovi Sorochyntsi",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "ليزوفي سوروتشينتسي"
+         }
+      ]
    },
    {
       "name": "Lyubech",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "ليوبيك"
+         }
+      ]
    },
    {
       "name": "Mena",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "مينا"
+         }
+      ]
    },
    {
       "name": "Mens’kyy Rayon",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "منسكي رايون"
+         }
+      ]
    },
    {
       "name": "Nizhyn",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "نيجين"
+         }
+      ]
    },
    {
       "name": "Nosivka",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "نوسيفكا"
+         }
+      ]
    },
    {
       "name": "Novhorod-Sivers’kyy",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "نوفهورود-سيفيرسكي"
+         }
+      ]
    },
    {
       "name": "Olyshivka",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "أوليشيفكا"
+         }
+      ]
    },
    {
       "name": "Oster",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "أوستر"
+         }
+      ]
    },
    {
       "name": "Pryluky",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "بريلوكي"
+         }
+      ]
    },
    {
       "name": "Ripky",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "ريبكي"
+         }
+      ]
    },
    {
       "name": "Sedniv",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "سيدنيف"
+         }
+      ]
    },
    {
       "name": "Semenivka",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "سيمينيفكا"
+         }
+      ]
    },
    {
       "name": "Shchors",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "شكورز"
+         }
+      ]
    },
    {
       "name": "Snovs'kyy Rayon",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "سنوفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Sosnytsya",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "سوسنيتسيا"
+         }
+      ]
    },
    {
       "name": "Sribne",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "سريبني"
+         }
+      ]
    },
    {
       "name": "Varva",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "فارفا"
+         }
+      ]
    },
    {
       "name": "Zhuravka",
       "countryCode": "UA",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "زورافكا"
+         }
+      ]
    }
 ]

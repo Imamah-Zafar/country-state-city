@@ -2,6 +2,11 @@
    {
       "name": "Bauska",
       "countryCode": "LV",
-      "stateCode": "016"
+      "stateCode": "016",
+      "locales": [
+         {
+            "AR": "باوسكا"
+         }
+      ]
    }
 ]

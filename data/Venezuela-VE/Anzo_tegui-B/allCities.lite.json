@@ -2,51 +2,101 @@
    {
       "name": "Anaco",
       "countryCode": "VE",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "أناكو"
+         }
+      ]
    },
    {
       "name": "Aragua de Barcelona",
       "countryCode": "VE",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "أراغوا دي برشلونة"
+         }
+      ]
    },
    {
       "name": "Barcelona",
       "countryCode": "VE",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "برشلونة"
+         }
+      ]
    },
    {
       "name": "Cantaura",
       "countryCode": "VE",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "كانتورا"
+         }
+      ]
    },
    {
       "name": "El Tigre",
       "countryCode": "VE",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "إل تيجري"
+         }
+      ]
    },
    {
       "name": "Municipio José Gregorio Monagas",
       "countryCode": "VE",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "بلدية خوسيه جريجوريو موناجاس"
+         }
+      ]
    },
    {
       "name": "Onoto",
       "countryCode": "VE",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "أونوتو"
+         }
+      ]
    },
    {
       "name": "Puerto La Cruz",
       "countryCode": "VE",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "بويرتو لا كروز"
+         }
+      ]
    },
    {
       "name": "Puerto Píritu",
       "countryCode": "VE",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "بويرتو بيريتو"
+         }
+      ]
    },
    {
       "name": "San José de Guanipa",
       "countryCode": "VE",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "سان خوسيه دي جوانيبا"
+         }
+      ]
    }
 ]

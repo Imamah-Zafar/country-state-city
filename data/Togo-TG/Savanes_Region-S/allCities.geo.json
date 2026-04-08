@@ -4,13 +4,23 @@
       "countryCode": "TG",
       "stateCode": "S",
       "latitude": "10.86225000",
-      "longitude": "0.20762000"
+      "longitude": "0.20762000",
+      "locales": [
+         {
+            "AR": "داباونج"
+         }
+      ]
    },
    {
       "name": "Sansanné-Mango",
       "countryCode": "TG",
       "stateCode": "S",
       "latitude": "10.35917000",
-      "longitude": "0.47083000"
+      "longitude": "0.47083000",
+      "locales": [
+         {
+            "AR": "سانساني مانجو"
+         }
+      ]
    }
 ]

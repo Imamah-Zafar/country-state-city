@@ -2,11 +2,21 @@
    {
       "name": "Aqaba",
       "countryCode": "JO",
-      "stateCode": "AQ"
+      "stateCode": "AQ",
+      "locales": [
+         {
+            "AR": "العقبة"
+         }
+      ]
    },
    {
       "name": "Tala Bay",
       "countryCode": "JO",
-      "stateCode": "AQ"
+      "stateCode": "AQ",
+      "locales": [
+         {
+            "AR": "تالا باي"
+         }
+      ]
    }
 ]

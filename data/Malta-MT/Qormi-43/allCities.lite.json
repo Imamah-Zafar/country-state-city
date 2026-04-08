@@ -2,6 +2,11 @@
    {
       "name": "Qormi",
       "countryCode": "MT",
-      "stateCode": "43"
+      "stateCode": "43",
+      "locales": [
+         {
+            "AR": "قورمي"
+         }
+      ]
    }
 ]

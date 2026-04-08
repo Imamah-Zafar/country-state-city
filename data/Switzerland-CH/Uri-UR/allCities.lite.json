@@ -2,51 +2,101 @@
    {
       "name": "Altdorf",
       "countryCode": "CH",
-      "stateCode": "UR"
+      "stateCode": "UR",
+      "locales": [
+         {
+            "AR": "التدورف"
+         }
+      ]
    },
    {
       "name": "Andermatt",
       "countryCode": "CH",
-      "stateCode": "UR"
+      "stateCode": "UR",
+      "locales": [
+         {
+            "AR": "أندرمات"
+         }
+      ]
    },
    {
       "name": "Attinghausen",
       "countryCode": "CH",
-      "stateCode": "UR"
+      "stateCode": "UR",
+      "locales": [
+         {
+            "AR": "أتينجهاوزن"
+         }
+      ]
    },
    {
       "name": "Bauen",
       "countryCode": "CH",
-      "stateCode": "UR"
+      "stateCode": "UR",
+      "locales": [
+         {
+            "AR": "باوين"
+         }
+      ]
    },
    {
       "name": "Bürglen",
       "countryCode": "CH",
-      "stateCode": "UR"
+      "stateCode": "UR",
+      "locales": [
+         {
+            "AR": "بورغلين"
+         }
+      ]
    },
    {
       "name": "Erstfeld",
       "countryCode": "CH",
-      "stateCode": "UR"
+      "stateCode": "UR",
+      "locales": [
+         {
+            "AR": "إرستفيلد"
+         }
+      ]
    },
    {
       "name": "Flüelen",
       "countryCode": "CH",
-      "stateCode": "UR"
+      "stateCode": "UR",
+      "locales": [
+         {
+            "AR": "فلولين"
+         }
+      ]
    },
    {
       "name": "Schattdorf",
       "countryCode": "CH",
-      "stateCode": "UR"
+      "stateCode": "UR",
+      "locales": [
+         {
+            "AR": "شاتدورف"
+         }
+      ]
    },
    {
       "name": "Seedorf",
       "countryCode": "CH",
-      "stateCode": "UR"
+      "stateCode": "UR",
+      "locales": [
+         {
+            "AR": "سيدورف"
+         }
+      ]
    },
    {
       "name": "Silenen",
       "countryCode": "CH",
-      "stateCode": "UR"
+      "stateCode": "UR",
+      "locales": [
+         {
+            "AR": "سيلينين"
+         }
+      ]
    }
 ]

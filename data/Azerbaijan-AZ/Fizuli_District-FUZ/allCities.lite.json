@@ -2,11 +2,21 @@
    {
       "name": "Fizuli",
       "countryCode": "AZ",
-      "stateCode": "FUZ"
+      "stateCode": "FUZ",
+      "locales": [
+         {
+            "AR": "فيزولي"
+         }
+      ]
    },
    {
       "name": "Horadiz",
       "countryCode": "AZ",
-      "stateCode": "FUZ"
+      "stateCode": "FUZ",
+      "locales": [
+         {
+            "AR": "هوراديز"
+         }
+      ]
    }
 ]

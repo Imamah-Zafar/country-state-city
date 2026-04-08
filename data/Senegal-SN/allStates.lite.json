@@ -2,71 +2,141 @@
    {
       "name": "Diourbel Region",
       "isoCode": "DB",
-      "countryCode": "SN"
+      "countryCode": "SN",
+      "locales": [
+         {
+            "AR": "منطقة ديوربيل"
+         }
+      ]
    },
    {
       "name": "Dakar",
       "isoCode": "DK",
-      "countryCode": "SN"
+      "countryCode": "SN",
+      "locales": [
+         {
+            "AR": "داكار"
+         }
+      ]
    },
    {
       "name": "Fatick",
       "isoCode": "FK",
-      "countryCode": "SN"
+      "countryCode": "SN",
+      "locales": [
+         {
+            "AR": "فاتيك"
+         }
+      ]
    },
    {
       "name": "Kaffrine",
       "isoCode": "KA",
-      "countryCode": "SN"
+      "countryCode": "SN",
+      "locales": [
+         {
+            "AR": "كافرين"
+         }
+      ]
    },
    {
       "name": "Kolda",
       "isoCode": "KD",
-      "countryCode": "SN"
+      "countryCode": "SN",
+      "locales": [
+         {
+            "AR": "كولدا"
+         }
+      ]
    },
    {
       "name": "Kédougou",
       "isoCode": "KE",
-      "countryCode": "SN"
+      "countryCode": "SN",
+      "locales": [
+         {
+            "AR": "كيدوغو"
+         }
+      ]
    },
    {
       "name": "Kaolack",
       "isoCode": "KL",
-      "countryCode": "SN"
+      "countryCode": "SN",
+      "locales": [
+         {
+            "AR": "كاولاك"
+         }
+      ]
    },
    {
       "name": "Louga",
       "isoCode": "LG",
-      "countryCode": "SN"
+      "countryCode": "SN",
+      "locales": [
+         {
+            "AR": "لوغا"
+         }
+      ]
    },
    {
       "name": "Matam",
       "isoCode": "MT",
-      "countryCode": "SN"
+      "countryCode": "SN",
+      "locales": [
+         {
+            "AR": "ماتام"
+         }
+      ]
    },
    {
       "name": "Sédhiou",
       "isoCode": "SE",
-      "countryCode": "SN"
+      "countryCode": "SN",
+      "locales": [
+         {
+            "AR": "سيديو"
+         }
+      ]
    },
    {
       "name": "Saint-Louis",
       "isoCode": "SL",
-      "countryCode": "SN"
+      "countryCode": "SN",
+      "locales": [
+         {
+            "AR": "سانت لويس"
+         }
+      ]
    },
    {
       "name": "Tambacounda Region",
       "isoCode": "TC",
-      "countryCode": "SN"
+      "countryCode": "SN",
+      "locales": [
+         {
+            "AR": "منطقة تامباكوندا"
+         }
+      ]
    },
    {
       "name": "Thiès Region",
       "isoCode": "TH",
-      "countryCode": "SN"
+      "countryCode": "SN",
+      "locales": [
+         {
+            "AR": "منطقة تييس"
+         }
+      ]
    },
    {
       "name": "Ziguinchor",
       "isoCode": "ZG",
-      "countryCode": "SN"
+      "countryCode": "SN",
+      "locales": [
+         {
+            "AR": "زيغينشور"
+         }
+      ]
    }
 ]

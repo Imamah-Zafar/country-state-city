@@ -4,90 +4,155 @@
       "countryCode": "ZW",
       "stateCode": "MI",
       "latitude": "-18.20476000",
-      "longitude": "28.93490000"
+      "longitude": "28.93490000",
+      "locales": [
+         {
+            "AR": "جوكوي"
+         }
+      ]
    },
    {
       "name": "Gweru",
       "countryCode": "ZW",
       "stateCode": "MI",
       "latitude": "-19.45000000",
-      "longitude": "29.81667000"
+      "longitude": "29.81667000",
+      "locales": [
+         {
+            "AR": "جويرو"
+         }
+      ]
    },
    {
       "name": "Gweru District",
       "countryCode": "ZW",
       "stateCode": "MI",
       "latitude": "-19.45665000",
-      "longitude": "29.64495000"
+      "longitude": "29.64495000",
+      "locales": [
+         {
+            "AR": "منطقة جويرو"
+         }
+      ]
    },
    {
       "name": "Kwekwe",
       "countryCode": "ZW",
       "stateCode": "MI",
       "latitude": "-18.92809000",
-      "longitude": "29.81486000"
+      "longitude": "29.81486000",
+      "locales": [
+         {
+            "AR": "كويكوي"
+         }
+      ]
    },
    {
       "name": "Kwekwe District",
       "countryCode": "ZW",
       "stateCode": "MI",
       "latitude": "-18.75000000",
-      "longitude": "29.50000000"
+      "longitude": "29.50000000",
+      "locales": [
+         {
+            "AR": "منطقة كويكوي"
+         }
+      ]
    },
    {
       "name": "Lalapanzi",
       "countryCode": "ZW",
       "stateCode": "MI",
       "latitude": "-19.33225000",
-      "longitude": "30.17768000"
+      "longitude": "30.17768000",
+      "locales": [
+         {
+            "AR": "لالابانزي"
+         }
+      ]
    },
    {
       "name": "Mberengwa District",
       "countryCode": "ZW",
       "stateCode": "MI",
       "latitude": "-20.72579000",
-      "longitude": "30.00962000"
+      "longitude": "30.00962000",
+      "locales": [
+         {
+            "AR": "منطقة مبرينجوا"
+         }
+      ]
    },
    {
       "name": "Mvuma",
       "countryCode": "ZW",
       "stateCode": "MI",
       "latitude": "-19.27924000",
-      "longitude": "30.52828000"
+      "longitude": "30.52828000",
+      "locales": [
+         {
+            "AR": "مفوما"
+         }
+      ]
    },
    {
       "name": "Redcliff",
       "countryCode": "ZW",
       "stateCode": "MI",
       "latitude": "-19.03333000",
-      "longitude": "29.78333000"
+      "longitude": "29.78333000",
+      "locales": [
+         {
+            "AR": "ريدكليف"
+         }
+      ]
    },
    {
       "name": "Shangani",
       "countryCode": "ZW",
       "stateCode": "MI",
       "latitude": "-19.78333000",
-      "longitude": "29.36667000"
+      "longitude": "29.36667000",
+      "locales": [
+         {
+            "AR": "شانجاني"
+         }
+      ]
    },
    {
       "name": "Shurugwi",
       "countryCode": "ZW",
       "stateCode": "MI",
       "latitude": "-19.67016000",
-      "longitude": "30.00589000"
+      "longitude": "30.00589000",
+      "locales": [
+         {
+            "AR": "شوروجوي"
+         }
+      ]
    },
    {
       "name": "Shurugwi District",
       "countryCode": "ZW",
       "stateCode": "MI",
       "latitude": "-19.75000000",
-      "longitude": "30.16667000"
+      "longitude": "30.16667000",
+      "locales": [
+         {
+            "AR": "منطقة شوروجوي"
+         }
+      ]
    },
    {
       "name": "Zvishavane District",
       "countryCode": "ZW",
       "stateCode": "MI",
       "latitude": "-20.30345000",
-      "longitude": "30.07514000"
+      "longitude": "30.07514000",
+      "locales": [
+         {
+            "AR": "منطقة زفيشافان"
+         }
+      ]
    }
 ]

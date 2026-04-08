@@ -2,66 +2,131 @@
    {
       "name": "Al Matlīn",
       "countryCode": "TN",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "الماتلين"
+         }
+      ]
    },
    {
       "name": "Bizerte",
       "countryCode": "TN",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "بنزرت"
+         }
+      ]
    },
    {
       "name": "Bizerte Sud",
       "countryCode": "TN",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "بنزرت الجنوب"
+         }
+      ]
    },
    {
       "name": "Douar Tindja",
       "countryCode": "TN",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "دوار تينجا"
+         }
+      ]
    },
    {
       "name": "El Alia",
       "countryCode": "TN",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "العالية"
+         }
+      ]
    },
    {
       "name": "Mateur",
       "countryCode": "TN",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "ماتور"
+         }
+      ]
    },
    {
       "name": "Menzel Abderhaman",
       "countryCode": "TN",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "منزل عبد الرحمن"
+         }
+      ]
    },
    {
       "name": "Menzel Bourguiba",
       "countryCode": "TN",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "منزل بورقيبة"
+         }
+      ]
    },
    {
       "name": "Menzel Jemil",
       "countryCode": "TN",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "منزل جميل"
+         }
+      ]
    },
    {
       "name": "Rafrāf",
       "countryCode": "TN",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "رفراف"
+         }
+      ]
    },
    {
       "name": "Rhar el Melah",
       "countryCode": "TN",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "رهار الملح"
+         }
+      ]
    },
    {
       "name": "Sejenane",
       "countryCode": "TN",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "سجنان"
+         }
+      ]
    },
    {
       "name": "Zahānah",
       "countryCode": "TN",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "زهانة"
+         }
+      ]
    }
 ]

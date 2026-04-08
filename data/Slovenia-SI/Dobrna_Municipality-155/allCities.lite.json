@@ -2,6 +2,11 @@
    {
       "name": "Dobrna",
       "countryCode": "SI",
-      "stateCode": "155"
+      "stateCode": "155",
+      "locales": [
+         {
+            "AR": "دوبرنا"
+         }
+      ]
    }
 ]

@@ -4,97 +4,167 @@
       "countryCode": "NG",
       "stateCode": "KT",
       "latitude": "11.37710000",
-      "longitude": "7.56097000"
+      "longitude": "7.56097000",
+      "locales": [
+         {
+            "AR": "دانجا"
+         }
+      ]
    },
    {
       "name": "Dankama",
       "countryCode": "NG",
       "stateCode": "KT",
       "latitude": "13.29782000",
-      "longitude": "7.79492000"
+      "longitude": "7.79492000",
+      "locales": [
+         {
+            "AR": "دانكاما"
+         }
+      ]
    },
    {
       "name": "Daura",
       "countryCode": "NG",
       "stateCode": "KT",
       "latitude": "13.03299000",
-      "longitude": "8.32351000"
+      "longitude": "8.32351000",
+      "locales": [
+         {
+            "AR": "الدورة"
+         }
+      ]
    },
    {
       "name": "Dutsin-Ma",
       "countryCode": "NG",
       "stateCode": "KT",
       "latitude": "12.45392000",
-      "longitude": "7.49723000"
+      "longitude": "7.49723000",
+      "locales": [
+         {
+            "AR": "دوتسين ما"
+         }
+      ]
    },
    {
       "name": "Funtua",
       "countryCode": "NG",
       "stateCode": "KT",
       "latitude": "11.47196000",
-      "longitude": "7.30699000"
+      "longitude": "7.30699000",
+      "locales": [
+         {
+            "AR": "فونتوا"
+         }
+      ]
    },
    {
       "name": "Gora",
       "countryCode": "NG",
       "stateCode": "KT",
       "latitude": "11.91294000",
-      "longitude": "7.66531000"
+      "longitude": "7.66531000",
+      "locales": [
+         {
+            "AR": "جورا"
+         }
+      ]
    },
    {
       "name": "Jibia",
       "countryCode": "NG",
       "stateCode": "KT",
       "latitude": "13.09378000",
-      "longitude": "7.22624000"
+      "longitude": "7.22624000",
+      "locales": [
+         {
+            "AR": "جيبيا"
+         }
+      ]
    },
    {
       "name": "Jikamshi",
       "countryCode": "NG",
       "stateCode": "KT",
       "latitude": "12.17328000",
-      "longitude": "7.77424000"
+      "longitude": "7.77424000",
+      "locales": [
+         {
+            "AR": "جيكامشي"
+         }
+      ]
    },
    {
       "name": "Kankara",
       "countryCode": "NG",
       "stateCode": "KT",
       "latitude": "11.93114000",
-      "longitude": "7.41115000"
+      "longitude": "7.41115000",
+      "locales": [
+         {
+            "AR": "كانكارا"
+         }
+      ]
    },
    {
       "name": "Katsina",
       "countryCode": "NG",
       "stateCode": "KT",
       "latitude": "12.99082000",
-      "longitude": "7.60177000"
+      "longitude": "7.60177000",
+      "locales": [
+         {
+            "AR": "كاتسينا"
+         }
+      ]
    },
    {
       "name": "Mashi",
       "countryCode": "NG",
       "stateCode": "KT",
       "latitude": "12.98044000",
-      "longitude": "7.94703000"
+      "longitude": "7.94703000",
+      "locales": [
+         {
+            "AR": "ماشي"
+         }
+      ]
    },
    {
       "name": "Ruma",
       "countryCode": "NG",
       "stateCode": "KT",
       "latitude": "12.86260000",
-      "longitude": "7.23469000"
+      "longitude": "7.23469000",
+      "locales": [
+         {
+            "AR": "روما"
+         }
+      ]
    },
    {
       "name": "Runka",
       "countryCode": "NG",
       "stateCode": "KT",
       "latitude": "12.44788000",
-      "longitude": "7.30918000"
+      "longitude": "7.30918000",
+      "locales": [
+         {
+            "AR": "رونكا"
+         }
+      ]
    },
    {
       "name": "Wagini",
       "countryCode": "NG",
       "stateCode": "KT",
       "latitude": "12.68781000",
-      "longitude": "7.19579000"
+      "longitude": "7.19579000",
+      "locales": [
+         {
+            "AR": "واجيني"
+         }
+      ]
    }
 ]

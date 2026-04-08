@@ -2,6 +2,11 @@
    {
       "name": "Negotino",
       "countryCode": "MK",
-      "stateCode": "54"
+      "stateCode": "54",
+      "locales": [
+         {
+            "AR": "نيجوتينو"
+         }
+      ]
    }
 ]

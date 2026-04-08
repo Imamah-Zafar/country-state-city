@@ -2,11 +2,21 @@
    {
       "name": "Ceerigaabo",
       "countryCode": "SO",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "سيريجابو"
+         }
+      ]
    },
    {
       "name": "Las Khorey",
       "countryCode": "SO",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "لاس خوري"
+         }
+      ]
    }
 ]

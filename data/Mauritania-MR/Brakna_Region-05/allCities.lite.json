@@ -2,11 +2,21 @@
    {
       "name": "Aleg",
       "countryCode": "MR",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "أليغ"
+         }
+      ]
    },
    {
       "name": "’Elb el Jmel",
       "countryCode": "MR",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "إلب الجميل"
+         }
+      ]
    }
 ]

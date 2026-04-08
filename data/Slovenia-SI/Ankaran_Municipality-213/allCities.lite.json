@@ -2,6 +2,11 @@
    {
       "name": "Ankaran",
       "countryCode": "SI",
-      "stateCode": "213"
+      "stateCode": "213",
+      "locales": [
+         {
+            "AR": "أنقرة"
+         }
+      ]
    }
 ]

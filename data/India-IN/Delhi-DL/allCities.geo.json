@@ -4,132 +4,227 @@
       "countryCode": "IN",
       "stateCode": "DL",
       "latitude": "28.79862000",
-      "longitude": "77.13314000"
+      "longitude": "77.13314000",
+      "locales": [
+         {
+            "AR": "أليبور"
+         }
+      ]
    },
    {
       "name": "Bawana",
       "countryCode": "IN",
       "stateCode": "DL",
       "latitude": "28.79820000",
-      "longitude": "77.03431000"
+      "longitude": "77.03431000",
+      "locales": [
+         {
+            "AR": "باوانا"
+         }
+      ]
    },
    {
       "name": "Central Delhi",
       "countryCode": "IN",
       "stateCode": "DL",
       "latitude": "28.64857000",
-      "longitude": "77.21895000"
+      "longitude": "77.21895000",
+      "locales": [
+         {
+            "AR": "وسط دلهي"
+         }
+      ]
    },
    {
       "name": "Delhi",
       "countryCode": "IN",
       "stateCode": "DL",
       "latitude": "28.65195000",
-      "longitude": "77.23149000"
+      "longitude": "77.23149000",
+      "locales": [
+         {
+            "AR": "دلهي"
+         }
+      ]
    },
    {
       "name": "Deoli",
       "countryCode": "IN",
       "stateCode": "DL",
       "latitude": "28.50254000",
-      "longitude": "77.23117000"
+      "longitude": "77.23117000",
+      "locales": [
+         {
+            "AR": "ديولي"
+         }
+      ]
    },
    {
       "name": "East Delhi",
       "countryCode": "IN",
       "stateCode": "DL",
       "latitude": "28.66242000",
-      "longitude": "77.29122000"
+      "longitude": "77.29122000",
+      "locales": [
+         {
+            "AR": "شرق دلهي"
+         }
+      ]
    },
    {
       "name": "Karol Bagh",
       "countryCode": "IN",
       "stateCode": "DL",
       "latitude": "28.65136000",
-      "longitude": "77.19072000"
+      "longitude": "77.19072000",
+      "locales": [
+         {
+            "AR": "كارول باغ"
+         }
+      ]
    },
    {
       "name": "Najafgarh",
       "countryCode": "IN",
       "stateCode": "DL",
       "latitude": "28.60922000",
-      "longitude": "76.97982000"
+      "longitude": "76.97982000",
+      "locales": [
+         {
+            "AR": "نجفجاره"
+         }
+      ]
    },
    {
       "name": "Nangloi Jat",
       "countryCode": "IN",
       "stateCode": "DL",
       "latitude": "28.67957000",
-      "longitude": "77.06799000"
+      "longitude": "77.06799000",
+      "locales": [
+         {
+            "AR": "نانغلوي جات"
+         }
+      ]
    },
    {
       "name": "Narela",
       "countryCode": "IN",
       "stateCode": "DL",
       "latitude": "28.85267000",
-      "longitude": "77.09288000"
+      "longitude": "77.09288000",
+      "locales": [
+         {
+            "AR": "ناريلا"
+         }
+      ]
    },
    {
       "name": "New Delhi",
       "countryCode": "IN",
       "stateCode": "DL",
       "latitude": "28.63576000",
-      "longitude": "77.22445000"
+      "longitude": "77.22445000",
+      "locales": [
+         {
+            "AR": "نيودلهي"
+         }
+      ]
    },
    {
       "name": "North Delhi",
       "countryCode": "IN",
       "stateCode": "DL",
       "latitude": "28.66920000",
-      "longitude": "77.22273000"
+      "longitude": "77.22273000",
+      "locales": [
+         {
+            "AR": "شمال دلهي"
+         }
+      ]
    },
    {
       "name": "North East Delhi",
       "countryCode": "IN",
       "stateCode": "DL",
       "latitude": "28.68690000",
-      "longitude": "77.30195000"
+      "longitude": "77.30195000",
+      "locales": [
+         {
+            "AR": "شمال شرق دلهي"
+         }
+      ]
    },
    {
       "name": "North West Delhi",
       "countryCode": "IN",
       "stateCode": "DL",
       "latitude": "28.70113000",
-      "longitude": "77.10154000"
+      "longitude": "77.10154000",
+      "locales": [
+         {
+            "AR": "شمال غرب دلهي"
+         }
+      ]
    },
    {
       "name": "Pitampura",
       "countryCode": "IN",
       "stateCode": "DL",
       "latitude": "28.68964000",
-      "longitude": "77.13126000"
+      "longitude": "77.13126000",
+      "locales": [
+         {
+            "AR": "بيتامبورا"
+         }
+      ]
    },
    {
       "name": "Rohini",
       "countryCode": "IN",
       "stateCode": "DL",
       "latitude": "28.74322000",
-      "longitude": "77.06778000"
+      "longitude": "77.06778000",
+      "locales": [
+         {
+            "AR": "روهيني"
+         }
+      ]
    },
    {
       "name": "South Delhi",
       "countryCode": "IN",
       "stateCode": "DL",
       "latitude": "28.53009000",
-      "longitude": "77.25174000"
+      "longitude": "77.25174000",
+      "locales": [
+         {
+            "AR": "جنوب دلهي"
+         }
+      ]
    },
    {
       "name": "South West Delhi",
       "countryCode": "IN",
       "stateCode": "DL",
       "latitude": "28.58060000",
-      "longitude": "77.06720000"
+      "longitude": "77.06720000",
+      "locales": [
+         {
+            "AR": "جنوب غرب دلهي"
+         }
+      ]
    },
    {
       "name": "West Delhi",
       "countryCode": "IN",
       "stateCode": "DL",
       "latitude": "28.65655000",
-      "longitude": "77.10068000"
+      "longitude": "77.10068000",
+      "locales": [
+         {
+            "AR": "غرب دلهي"
+         }
+      ]
    }
 ]

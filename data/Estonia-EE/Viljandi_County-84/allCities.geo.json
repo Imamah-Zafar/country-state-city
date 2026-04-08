@@ -4,55 +4,95 @@
       "countryCode": "EE",
       "stateCode": "84",
       "latitude": "58.12528000",
-      "longitude": "25.34972000"
+      "longitude": "25.34972000",
+      "locales": [
+         {
+            "AR": "أبجا بالوجا"
+         }
+      ]
    },
    {
       "name": "Karksi-Nuia",
       "countryCode": "EE",
       "stateCode": "84",
       "latitude": "58.10333000",
-      "longitude": "25.56278000"
+      "longitude": "25.56278000",
+      "locales": [
+         {
+            "AR": "كاركسي-نويا"
+         }
+      ]
    },
    {
       "name": "Mõisaküla",
       "countryCode": "EE",
       "stateCode": "84",
       "latitude": "58.09222000",
-      "longitude": "25.18639000"
+      "longitude": "25.18639000",
+      "locales": [
+         {
+            "AR": "مويساكولا"
+         }
+      ]
    },
    {
       "name": "Suure-Jaani",
       "countryCode": "EE",
       "stateCode": "84",
       "latitude": "58.53611000",
-      "longitude": "25.47056000"
+      "longitude": "25.47056000",
+      "locales": [
+         {
+            "AR": "سوري جاني"
+         }
+      ]
    },
    {
       "name": "Viiratsi",
       "countryCode": "EE",
       "stateCode": "84",
       "latitude": "58.36000000",
-      "longitude": "25.63722000"
+      "longitude": "25.63722000",
+      "locales": [
+         {
+            "AR": "فييراتسي"
+         }
+      ]
    },
    {
       "name": "Viljandi",
       "countryCode": "EE",
       "stateCode": "84",
       "latitude": "58.36389000",
-      "longitude": "25.59000000"
+      "longitude": "25.59000000",
+      "locales": [
+         {
+            "AR": "فيلجاندي"
+         }
+      ]
    },
    {
       "name": "Viljandi vald",
       "countryCode": "EE",
       "stateCode": "84",
       "latitude": "58.36392000",
-      "longitude": "25.49103000"
+      "longitude": "25.49103000",
+      "locales": [
+         {
+            "AR": "فيلجاندي فالد"
+         }
+      ]
    },
    {
       "name": "Võhma",
       "countryCode": "EE",
       "stateCode": "84",
       "latitude": "58.62833000",
-      "longitude": "25.54833000"
+      "longitude": "25.54833000",
+      "locales": [
+         {
+            "AR": "فوهما"
+         }
+      ]
    }
 ]

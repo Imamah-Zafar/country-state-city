@@ -2,11 +2,21 @@
    {
       "name": "Dancu",
       "countryCode": "MD",
-      "stateCode": "HI"
+      "stateCode": "HI",
+      "locales": [
+         {
+            "AR": "دانكو"
+         }
+      ]
    },
    {
       "name": "Hînceşti",
       "countryCode": "MD",
-      "stateCode": "HI"
+      "stateCode": "HI",
+      "locales": [
+         {
+            "AR": "هنا"
+         }
+      ]
    }
 ]

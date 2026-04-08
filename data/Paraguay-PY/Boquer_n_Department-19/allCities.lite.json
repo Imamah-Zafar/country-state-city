@@ -2,16 +2,31 @@
    {
       "name": "Colonia Menno",
       "countryCode": "PY",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "كولونيا مينو"
+         }
+      ]
    },
    {
       "name": "Colonia Neuland",
       "countryCode": "PY",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "كولونيا نيولاند"
+         }
+      ]
    },
    {
       "name": "Filadelfia",
       "countryCode": "PY",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "فيلادلفيا"
+         }
+      ]
    }
 ]

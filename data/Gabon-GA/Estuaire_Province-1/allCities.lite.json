@@ -2,16 +2,31 @@
    {
       "name": "Cocobeach",
       "countryCode": "GA",
-      "stateCode": "1"
+      "stateCode": "1",
+      "locales": [
+         {
+            "AR": "كوكوبيتش"
+         }
+      ]
    },
    {
       "name": "Libreville",
       "countryCode": "GA",
-      "stateCode": "1"
+      "stateCode": "1",
+      "locales": [
+         {
+            "AR": "ليبرفيل"
+         }
+      ]
    },
    {
       "name": "Ntoum",
       "countryCode": "GA",
-      "stateCode": "1"
+      "stateCode": "1",
+      "locales": [
+         {
+            "AR": "نتوم"
+         }
+      ]
    }
 ]

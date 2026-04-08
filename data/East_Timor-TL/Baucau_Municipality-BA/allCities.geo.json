@@ -4,48 +4,83 @@
       "countryCode": "TL",
       "stateCode": "BA",
       "latitude": "-8.62787000",
-      "longitude": "126.65743000"
+      "longitude": "126.65743000",
+      "locales": [
+         {
+            "AR": "باجويا"
+         }
+      ]
    },
    {
       "name": "Baucau",
       "countryCode": "TL",
       "stateCode": "BA",
       "latitude": "-8.46667000",
-      "longitude": "126.45000000"
+      "longitude": "126.45000000",
+      "locales": [
+         {
+            "AR": "باوكاو"
+         }
+      ]
    },
    {
       "name": "Baukau",
       "countryCode": "TL",
       "stateCode": "BA",
       "latitude": "-8.47572000",
-      "longitude": "126.45633000"
+      "longitude": "126.45633000",
+      "locales": [
+         {
+            "AR": "باوكاو"
+         }
+      ]
    },
    {
       "name": "Laga",
       "countryCode": "TL",
       "stateCode": "BA",
       "latitude": "-8.47411000",
-      "longitude": "126.59228000"
+      "longitude": "126.59228000",
+      "locales": [
+         {
+            "AR": "لاجا"
+         }
+      ]
    },
    {
       "name": "Quelicai",
       "countryCode": "TL",
       "stateCode": "BA",
       "latitude": "-8.60135000",
-      "longitude": "126.55904000"
+      "longitude": "126.55904000",
+      "locales": [
+         {
+            "AR": "كويليكاي"
+         }
+      ]
    },
    {
       "name": "Vemasse",
       "countryCode": "TL",
       "stateCode": "BA",
       "latitude": "-8.51036000",
-      "longitude": "126.20823000"
+      "longitude": "126.20823000",
+      "locales": [
+         {
+            "AR": "فيماسي"
+         }
+      ]
    },
    {
       "name": "Venilale",
       "countryCode": "TL",
       "stateCode": "BA",
       "latitude": "-8.64306000",
-      "longitude": "126.37833000"
+      "longitude": "126.37833000",
+      "locales": [
+         {
+            "AR": "فينيلال"
+         }
+      ]
    }
 ]

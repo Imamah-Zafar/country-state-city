@@ -2,31 +2,61 @@
    {
       "name": "Atamyrat",
       "countryCode": "TM",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "أتاميرات"
+         }
+      ]
    },
    {
       "name": "Farap",
       "countryCode": "TM",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "فاراب"
+         }
+      ]
    },
    {
       "name": "Gazojak",
       "countryCode": "TM",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "غازوجاك"
+         }
+      ]
    },
    {
       "name": "Gowurdak",
       "countryCode": "TM",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "جوورداك"
+         }
+      ]
    },
    {
       "name": "Saýat",
       "countryCode": "TM",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "ساعات"
+         }
+      ]
    },
    {
       "name": "Türkmenabat",
       "countryCode": "TM",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "تركمان أباد"
+         }
+      ]
    }
 ]

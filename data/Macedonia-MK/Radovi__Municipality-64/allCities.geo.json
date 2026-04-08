@@ -4,20 +4,35 @@
       "countryCode": "MK",
       "stateCode": "64",
       "latitude": "41.62583000",
-      "longitude": "22.51333000"
+      "longitude": "22.51333000",
+      "locales": [
+         {
+            "AR": "أورافيكا"
+         }
+      ]
    },
    {
       "name": "Podareš",
       "countryCode": "MK",
       "stateCode": "64",
       "latitude": "41.61389000",
-      "longitude": "22.54222000"
+      "longitude": "22.54222000",
+      "locales": [
+         {
+            "AR": "بوداريش"
+         }
+      ]
    },
    {
       "name": "Radovis",
       "countryCode": "MK",
       "stateCode": "64",
       "latitude": "41.63833000",
-      "longitude": "22.46472000"
+      "longitude": "22.46472000",
+      "locales": [
+         {
+            "AR": "رادوفيس"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Vila do Maio",
       "countryCode": "CV",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "فيلا دو مايو"
+         }
+      ]
    }
 ]

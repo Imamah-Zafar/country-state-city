@@ -2,41 +2,81 @@
    {
       "name": "Banská Bystrica Region",
       "isoCode": "BC",
-      "countryCode": "SK"
+      "countryCode": "SK",
+      "locales": [
+         {
+            "AR": "منطقة بانسكا بيستريتسا"
+         }
+      ]
    },
    {
       "name": "Bratislava Region",
       "isoCode": "BL",
-      "countryCode": "SK"
+      "countryCode": "SK",
+      "locales": [
+         {
+            "AR": "منطقة براتيسلافا"
+         }
+      ]
    },
    {
       "name": "Košice Region",
       "isoCode": "KI",
-      "countryCode": "SK"
+      "countryCode": "SK",
+      "locales": [
+         {
+            "AR": "منطقة كوشيتسه"
+         }
+      ]
    },
    {
       "name": "Nitra Region",
       "isoCode": "NI",
-      "countryCode": "SK"
+      "countryCode": "SK",
+      "locales": [
+         {
+            "AR": "منطقة نيترا"
+         }
+      ]
    },
    {
       "name": "Prešov Region",
       "isoCode": "PV",
-      "countryCode": "SK"
+      "countryCode": "SK",
+      "locales": [
+         {
+            "AR": "منطقة بريشوف"
+         }
+      ]
    },
    {
       "name": "Trnava Region",
       "isoCode": "TA",
-      "countryCode": "SK"
+      "countryCode": "SK",
+      "locales": [
+         {
+            "AR": "منطقة ترنافا"
+         }
+      ]
    },
    {
       "name": "Trenčín Region",
       "isoCode": "TC",
-      "countryCode": "SK"
+      "countryCode": "SK",
+      "locales": [
+         {
+            "AR": "منطقة ترينسين"
+         }
+      ]
    },
    {
       "name": "Žilina Region",
       "isoCode": "ZI",
-      "countryCode": "SK"
+      "countryCode": "SK",
+      "locales": [
+         {
+            "AR": "منطقة زيلينا"
+         }
+      ]
    }
 ]

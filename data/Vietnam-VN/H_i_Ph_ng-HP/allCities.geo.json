@@ -4,13 +4,23 @@
       "countryCode": "VN",
       "stateCode": "HP",
       "latitude": "20.72779000",
-      "longitude": "107.04819000"
+      "longitude": "107.04819000",
+      "locales": [
+         {
+            "AR": "كات با"
+         }
+      ]
    },
    {
       "name": "Haiphong",
       "countryCode": "VN",
       "stateCode": "HP",
       "latitude": "20.86481000",
-      "longitude": "106.68345000"
+      "longitude": "106.68345000",
+      "locales": [
+         {
+            "AR": "هايفونج"
+         }
+      ]
    }
 ]

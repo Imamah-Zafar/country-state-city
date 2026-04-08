@@ -2,26 +2,51 @@
    {
       "name": "Bolderaja",
       "countryCode": "LV",
-      "stateCode": "RIX"
+      "stateCode": "RIX",
+      "locales": [
+         {
+            "AR": "بولديراجا"
+         }
+      ]
    },
    {
       "name": "Daugavgrīva",
       "countryCode": "LV",
-      "stateCode": "RIX"
+      "stateCode": "RIX",
+      "locales": [
+         {
+            "AR": "دوجافجريفا"
+         }
+      ]
    },
    {
       "name": "Jaunciems",
       "countryCode": "LV",
-      "stateCode": "RIX"
+      "stateCode": "RIX",
+      "locales": [
+         {
+            "AR": "اليرقات"
+         }
+      ]
    },
    {
       "name": "Mežaparks",
       "countryCode": "LV",
-      "stateCode": "RIX"
+      "stateCode": "RIX",
+      "locales": [
+         {
+            "AR": "ميجاباركس"
+         }
+      ]
    },
    {
       "name": "Riga",
       "countryCode": "LV",
-      "stateCode": "RIX"
+      "stateCode": "RIX",
+      "locales": [
+         {
+            "AR": "ريغا"
+         }
+      ]
    }
 ]

@@ -2,616 +2,1231 @@
    {
       "name": "Ain",
       "isoCode": "01",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "عين"
+         }
+      ]
    },
    {
       "name": "Aisne",
       "isoCode": "02",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "أيسن"
+         }
+      ]
    },
    {
       "name": "Allier",
       "isoCode": "03",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "ألير"
+         }
+      ]
    },
    {
       "name": "Alpes-de-Haute-Provence",
       "isoCode": "04",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "ألب دو هوت بروفانس"
+         }
+      ]
    },
    {
       "name": "Hautes-Alpes",
       "isoCode": "05",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "هوت ألب"
+         }
+      ]
    },
    {
       "name": "Alpes-Maritimes",
       "isoCode": "06",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "جبال الألب البحرية"
+         }
+      ]
    },
    {
       "name": "Ardèche",
       "isoCode": "07",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "أرديش"
+         }
+      ]
    },
    {
       "name": "Ardennes",
       "isoCode": "08",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "آردن"
+         }
+      ]
    },
    {
       "name": "Ariège",
       "isoCode": "09",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "أريج"
+         }
+      ]
    },
    {
       "name": "Aube",
       "isoCode": "10",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "أوب"
+         }
+      ]
    },
    {
       "name": "Aude",
       "isoCode": "11",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "أودي"
+         }
+      ]
    },
    {
       "name": "Aveyron",
       "isoCode": "12",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "أفيرون"
+         }
+      ]
    },
    {
       "name": "Bouches-du-Rhône",
       "isoCode": "13",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "بوش دو رون"
+         }
+      ]
    },
    {
       "name": "Calvados",
       "isoCode": "14",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "كالفادوس"
+         }
+      ]
    },
    {
       "name": "Cantal",
       "isoCode": "15",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "كانتال"
+         }
+      ]
    },
    {
       "name": "Charente",
       "isoCode": "16",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "شارينت"
+         }
+      ]
    },
    {
       "name": "Charente-Maritime",
       "isoCode": "17",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "شارينت البحرية"
+         }
+      ]
    },
    {
       "name": "Cher",
       "isoCode": "18",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "شير"
+         }
+      ]
    },
    {
       "name": "Corrèze",
       "isoCode": "19",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "كوريز"
+         }
+      ]
    },
    {
       "name": "Corse",
       "isoCode": "20R",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "كورس"
+         }
+      ]
    },
    {
       "name": "Côte-d'Or",
       "isoCode": "21",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "كوت دور"
+         }
+      ]
    },
    {
       "name": "Côtes-d'Armor",
       "isoCode": "22",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "كوت دارمور"
+         }
+      ]
    },
    {
       "name": "Creuse",
       "isoCode": "23",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "كروز"
+         }
+      ]
    },
    {
       "name": "Dordogne",
       "isoCode": "24",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "دوردوني"
+         }
+      ]
    },
    {
       "name": "Doubs",
       "isoCode": "25",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "دوبس"
+         }
+      ]
    },
    {
       "name": "Drôme",
       "isoCode": "26",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "دروم"
+         }
+      ]
    },
    {
       "name": "Eure",
       "isoCode": "27",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "أور"
+         }
+      ]
    },
    {
       "name": "Eure-et-Loir",
       "isoCode": "28",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "أور-إي-لوير"
+         }
+      ]
    },
    {
       "name": "Finistère",
       "isoCode": "29",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "فينيستير"
+         }
+      ]
    },
    {
       "name": "Corse-du-Sud",
       "isoCode": "2A",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "كورس دو سود"
+         }
+      ]
    },
    {
       "name": "Haute-Corse",
       "isoCode": "2B",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "هوت كورس"
+         }
+      ]
    },
    {
       "name": "Gard",
       "isoCode": "30",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "جارد"
+         }
+      ]
    },
    {
       "name": "Haute-Garonne",
       "isoCode": "31",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "هوت جارون"
+         }
+      ]
    },
    {
       "name": "Gers",
       "isoCode": "32",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "جيرس"
+         }
+      ]
    },
    {
       "name": "Gironde",
       "isoCode": "33",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "جيروند"
+         }
+      ]
    },
    {
       "name": "Hérault",
       "isoCode": "34",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "هيرولت"
+         }
+      ]
    },
    {
       "name": "Ille-et-Vilaine",
       "isoCode": "35",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "إيل وفيلان"
+         }
+      ]
    },
    {
       "name": "Indre",
       "isoCode": "36",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "إندري"
+         }
+      ]
    },
    {
       "name": "Indre-et-Loire",
       "isoCode": "37",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "إندر ولوار"
+         }
+      ]
    },
    {
       "name": "Isère",
       "isoCode": "38",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "إيزير"
+         }
+      ]
    },
    {
       "name": "Jura",
       "isoCode": "39",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "جورا"
+         }
+      ]
    },
    {
       "name": "Landes",
       "isoCode": "40",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "لاندس"
+         }
+      ]
    },
    {
       "name": "Loir-et-Cher",
       "isoCode": "41",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "لوار وشير"
+         }
+      ]
    },
    {
       "name": "Loire",
       "isoCode": "42",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "لوار"
+         }
+      ]
    },
    {
       "name": "Haute-Loire",
       "isoCode": "43",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "هوت لوار"
+         }
+      ]
    },
    {
       "name": "Loire-Atlantique",
       "isoCode": "44",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "لوار أتلانتيك"
+         }
+      ]
    },
    {
       "name": "Loiret",
       "isoCode": "45",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "لوريت"
+         }
+      ]
    },
    {
       "name": "Lot",
       "isoCode": "46",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "كثير"
+         }
+      ]
    },
    {
       "name": "Lot-et-Garonne",
       "isoCode": "47",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "لوت وغارون"
+         }
+      ]
    },
    {
       "name": "Lozère",
       "isoCode": "48",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "لوزير"
+         }
+      ]
    },
    {
       "name": "Maine-et-Loire",
       "isoCode": "49",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "مين ولوار"
+         }
+      ]
    },
    {
       "name": "Manche",
       "isoCode": "50",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "مانش"
+         }
+      ]
    },
    {
       "name": "Marne",
       "isoCode": "51",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "مارن"
+         }
+      ]
    },
    {
       "name": "Haute-Marne",
       "isoCode": "52",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "هوت مارن"
+         }
+      ]
    },
    {
       "name": "Mayenne",
       "isoCode": "53",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "مايين"
+         }
+      ]
    },
    {
       "name": "Meurthe-et-Moselle",
       "isoCode": "54",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "ميرث إي موزيل"
+         }
+      ]
    },
    {
       "name": "Meuse",
       "isoCode": "55",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "ميوز"
+         }
+      ]
    },
    {
       "name": "Morbihan",
       "isoCode": "56",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "موربيهان"
+         }
+      ]
    },
    {
       "name": "Moselle",
       "isoCode": "57",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "موسيل"
+         }
+      ]
    },
    {
       "name": "Nièvre",
       "isoCode": "58",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "نيفر"
+         }
+      ]
    },
    {
       "name": "Nord",
       "isoCode": "59",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "نورد"
+         }
+      ]
    },
    {
       "name": "Oise",
       "isoCode": "60",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "واز"
+         }
+      ]
    },
    {
       "name": "Orne",
       "isoCode": "61",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "أورني"
+         }
+      ]
    },
    {
       "name": "Pas-de-Calais",
       "isoCode": "62",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "با دو كاليه"
+         }
+      ]
    },
    {
       "name": "Puy-de-Dôme",
       "isoCode": "63",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "بوي دو دوم"
+         }
+      ]
    },
    {
       "name": "Pyrénées-Atlantiques",
       "isoCode": "64",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "جبال البرانس الأطلسية"
+         }
+      ]
    },
    {
       "name": "Hautes-Pyrénées",
       "isoCode": "65",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "هوت بيرينيه"
+         }
+      ]
    },
    {
       "name": "Pyrénées-Orientales",
       "isoCode": "66",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "جبال البرانس الشرقية"
+         }
+      ]
    },
    {
       "name": "Bas-Rhin",
       "isoCode": "67",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "باس رين"
+         }
+      ]
    },
    {
       "name": "Haut-Rhin",
       "isoCode": "68",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "أوت رين"
+         }
+      ]
    },
    {
       "name": "Rhône",
       "isoCode": "69",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "رون"
+         }
+      ]
    },
    {
       "name": "Métropole de Lyon",
       "isoCode": "69M",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "متروبول دي ليون"
+         }
+      ]
    },
    {
       "name": "Alsace",
       "isoCode": "6AE",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "الألزاس"
+         }
+      ]
    },
    {
       "name": "Haute-Saône",
       "isoCode": "70",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "هوت ساون"
+         }
+      ]
    },
    {
       "name": "Saône-et-Loire",
       "isoCode": "71",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "ساون ولوار"
+         }
+      ]
    },
    {
       "name": "Sarthe",
       "isoCode": "72",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "سارث"
+         }
+      ]
    },
    {
       "name": "Savoie",
       "isoCode": "73",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "سافوا"
+         }
+      ]
    },
    {
       "name": "Haute-Savoie",
       "isoCode": "74",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "هوت سافوا"
+         }
+      ]
    },
    {
       "name": "Paris",
       "isoCode": "75C",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "باريس"
+         }
+      ]
    },
    {
       "name": "Seine-Maritime",
       "isoCode": "76",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "السين البحرية"
+         }
+      ]
    },
    {
       "name": "Seine-et-Marne",
       "isoCode": "77",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "سيين إت مارن"
+         }
+      ]
    },
    {
       "name": "Yvelines",
       "isoCode": "78",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "إيفلين"
+         }
+      ]
    },
    {
       "name": "Deux-Sèvres",
       "isoCode": "79",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "دوكس سيفر"
+         }
+      ]
    },
    {
       "name": "Somme",
       "isoCode": "80",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "السوم"
+         }
+      ]
    },
    {
       "name": "Tarn",
       "isoCode": "81",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "تارن"
+         }
+      ]
    },
    {
       "name": "Tarn-et-Garonne",
       "isoCode": "82",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "تارن وغارون"
+         }
+      ]
    },
    {
       "name": "Var",
       "isoCode": "83",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "فار"
+         }
+      ]
    },
    {
       "name": "Vaucluse",
       "isoCode": "84",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "فوكلوز"
+         }
+      ]
    },
    {
       "name": "Vendée",
       "isoCode": "85",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "فيندي"
+         }
+      ]
    },
    {
       "name": "Vienne",
       "isoCode": "86",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "فيين"
+         }
+      ]
    },
    {
       "name": "Haute-Vienne",
       "isoCode": "87",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "هوت فيين"
+         }
+      ]
    },
    {
       "name": "Vosges",
       "isoCode": "88",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "فوج"
+         }
+      ]
    },
    {
       "name": "Yonne",
       "isoCode": "89",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "يون"
+         }
+      ]
    },
    {
       "name": "Territoire de Belfort",
       "isoCode": "90",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "إقليم بلفور"
+         }
+      ]
    },
    {
       "name": "Essonne",
       "isoCode": "91",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "إيسون"
+         }
+      ]
    },
    {
       "name": "Hauts-de-Seine",
       "isoCode": "92",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "أوت دو سين"
+         }
+      ]
    },
    {
       "name": "Seine-Saint-Denis",
       "isoCode": "93",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "سين سان دوني"
+         }
+      ]
    },
    {
       "name": "Val-de-Marne",
       "isoCode": "94",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "فال دي مارن"
+         }
+      ]
    },
    {
       "name": "Val-d'Oise",
       "isoCode": "95",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "فال دواز"
+         }
+      ]
    },
    {
       "name": "Guadeloupe",
       "isoCode": "971",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "جوادلوب"
+         }
+      ]
    },
    {
       "name": "Martinique",
       "isoCode": "972",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "مارتينيك"
+         }
+      ]
    },
    {
       "name": "French Guiana",
       "isoCode": "973",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "غيانا الفرنسية"
+         }
+      ]
    },
    {
       "name": "La Réunion",
       "isoCode": "974",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "لا ريونيون"
+         }
+      ]
    },
    {
       "name": "Mayotte",
       "isoCode": "976",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "مايوت"
+         }
+      ]
    },
    {
       "name": "Auvergne-Rhône-Alpes",
       "isoCode": "ARA",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "أوفيرني-رون-ألب"
+         }
+      ]
    },
    {
       "name": "Bourgogne-Franche-Comté",
       "isoCode": "BFC",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "بورغون-فرانش-كومتيه"
+         }
+      ]
    },
    {
       "name": "Saint-Barthélemy",
       "isoCode": "BL",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "سان بارتيليمي"
+         }
+      ]
    },
    {
       "name": "Bretagne",
       "isoCode": "BRE",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "بريتاني"
+         }
+      ]
    },
    {
       "name": "Clipperton",
       "isoCode": "CP",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "كليبرتون"
+         }
+      ]
    },
    {
       "name": "Centre-Val de Loire",
       "isoCode": "CVL",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "سنتر فال دي لوار"
+         }
+      ]
    },
    {
       "name": "Grand-Est",
       "isoCode": "GES",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "جراند إست"
+         }
+      ]
    },
    {
       "name": "Hauts-de-France",
       "isoCode": "HDF",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "أوت دو فرانس"
+         }
+      ]
    },
    {
       "name": "Île-de-France",
       "isoCode": "IDF",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "إيل دو فرانس"
+         }
+      ]
    },
    {
       "name": "Saint-Martin",
       "isoCode": "MF",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "سانت مارتن"
+         }
+      ]
    },
    {
       "name": "Nouvelle-Aquitaine",
       "isoCode": "NAQ",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "نوفيل آكيتاين"
+         }
+      ]
    },
    {
       "name": "Normandie",
       "isoCode": "NOR",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "نورماندي"
+         }
+      ]
    },
    {
       "name": "Occitanie",
       "isoCode": "OCC",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "أوكسيتاني"
+         }
+      ]
    },
    {
       "name": "Provence-Alpes-Côte-d’Azur",
       "isoCode": "PAC",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "بروفانس ألب كوت دازور"
+         }
+      ]
    },
    {
       "name": "Pays-de-la-Loire",
       "isoCode": "PDL",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "باي دو لا لوار"
+         }
+      ]
    },
    {
       "name": "French Polynesia",
       "isoCode": "PF",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "بولينيزيا الفرنسية"
+         }
+      ]
    },
    {
       "name": "Saint Pierre and Miquelon",
       "isoCode": "PM",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "سان بيير وميكلون"
+         }
+      ]
    },
    {
       "name": "French Southern and Antarctic Lands",
       "isoCode": "TF",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "الأراضي الفرنسية الجنوبية والقطبية الجنوبية"
+         }
+      ]
    },
    {
       "name": "Wallis and Futuna",
       "isoCode": "WF",
-      "countryCode": "FR"
+      "countryCode": "FR",
+      "locales": [
+         {
+            "AR": "واليس وفوتونا"
+         }
+      ]
    }
 ]

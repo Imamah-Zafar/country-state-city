@@ -2,41 +2,81 @@
    {
       "name": "Funafuti",
       "isoCode": "FUN",
-      "countryCode": "TV"
+      "countryCode": "TV",
+      "locales": [
+         {
+            "AR": "فونافوتي"
+         }
+      ]
    },
    {
       "name": "Niutao Island Council",
       "isoCode": "NIT",
-      "countryCode": "TV"
+      "countryCode": "TV",
+      "locales": [
+         {
+            "AR": "مجلس جزيرة نيوتاو"
+         }
+      ]
    },
    {
       "name": "Nukufetau",
       "isoCode": "NKF",
-      "countryCode": "TV"
+      "countryCode": "TV",
+      "locales": [
+         {
+            "AR": "نوكوفيتاو"
+         }
+      ]
    },
    {
       "name": "Nukulaelae",
       "isoCode": "NKL",
-      "countryCode": "TV"
+      "countryCode": "TV",
+      "locales": [
+         {
+            "AR": "نوكوليلاي"
+         }
+      ]
    },
    {
       "name": "Nanumea",
       "isoCode": "NMA",
-      "countryCode": "TV"
+      "countryCode": "TV",
+      "locales": [
+         {
+            "AR": "نانوميا"
+         }
+      ]
    },
    {
       "name": "Nanumanga",
       "isoCode": "NMG",
-      "countryCode": "TV"
+      "countryCode": "TV",
+      "locales": [
+         {
+            "AR": "نانومانغا"
+         }
+      ]
    },
    {
       "name": "Nui",
       "isoCode": "NUI",
-      "countryCode": "TV"
+      "countryCode": "TV",
+      "locales": [
+         {
+            "AR": "نوي"
+         }
+      ]
    },
    {
       "name": "Vaitupu",
       "isoCode": "VAI",
-      "countryCode": "TV"
+      "countryCode": "TV",
+      "locales": [
+         {
+            "AR": "فايتوبو"
+         }
+      ]
    }
 ]

@@ -2,31 +2,61 @@
    {
       "name": "Al Khābūrah",
       "countryCode": "OM",
-      "stateCode": "BS"
+      "stateCode": "BS",
+      "locales": [
+         {
+            "AR": "الخابورة"
+         }
+      ]
    },
    {
       "name": "As Suwayq",
       "countryCode": "OM",
-      "stateCode": "BS"
+      "stateCode": "BS",
+      "locales": [
+         {
+            "AR": "كما السويق"
+         }
+      ]
    },
    {
       "name": "Liwá",
       "countryCode": "OM",
-      "stateCode": "BS"
+      "stateCode": "BS",
+      "locales": [
+         {
+            "AR": "ليوا"
+         }
+      ]
    },
    {
       "name": "Shināş",
       "countryCode": "OM",
-      "stateCode": "BS"
+      "stateCode": "BS",
+      "locales": [
+         {
+            "AR": "شناص"
+         }
+      ]
    },
    {
       "name": "Sohar",
       "countryCode": "OM",
-      "stateCode": "BS"
+      "stateCode": "BS",
+      "locales": [
+         {
+            "AR": "صحار"
+         }
+      ]
    },
    {
       "name": "Şaḩam",
       "countryCode": "OM",
-      "stateCode": "BS"
+      "stateCode": "BS",
+      "locales": [
+         {
+            "AR": "سحام"
+         }
+      ]
    }
 ]

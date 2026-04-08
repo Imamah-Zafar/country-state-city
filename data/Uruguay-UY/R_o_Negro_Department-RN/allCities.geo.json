@@ -4,27 +4,47 @@
       "countryCode": "UY",
       "stateCode": "RN",
       "latitude": "-33.11651000",
-      "longitude": "-58.31067000"
+      "longitude": "-58.31067000",
+      "locales": [
+         {
+            "AR": "فراي بينتوس"
+         }
+      ]
    },
    {
       "name": "Nuevo Berlín",
       "countryCode": "UY",
       "stateCode": "RN",
       "latitude": "-32.97974000",
-      "longitude": "-58.05858000"
+      "longitude": "-58.05858000",
+      "locales": [
+         {
+            "AR": "نويفو برلين"
+         }
+      ]
    },
    {
       "name": "San Javier",
       "countryCode": "UY",
       "stateCode": "RN",
       "latitude": "-32.66523000",
-      "longitude": "-58.13320000"
+      "longitude": "-58.13320000",
+      "locales": [
+         {
+            "AR": "سان خافيير"
+         }
+      ]
    },
    {
       "name": "Young",
       "countryCode": "UY",
       "stateCode": "RN",
       "latitude": "-32.69844000",
-      "longitude": "-57.62693000"
+      "longitude": "-57.62693000",
+      "locales": [
+         {
+            "AR": "شاب"
+         }
+      ]
    }
 ]

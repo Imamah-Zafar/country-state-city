@@ -4,41 +4,71 @@
       "countryCode": "SN",
       "stateCode": "SL",
       "latitude": "16.25575000",
-      "longitude": "-14.10165000"
+      "longitude": "-14.10165000",
+      "locales": [
+         {
+            "AR": "جوليري"
+         }
+      ]
    },
    {
       "name": "Ndioum",
       "countryCode": "SN",
       "stateCode": "SL",
       "latitude": "16.51293000",
-      "longitude": "-14.64706000"
+      "longitude": "-14.64706000",
+      "locales": [
+         {
+            "AR": "نديوم"
+         }
+      ]
    },
    {
       "name": "Polel Diaoubé",
       "countryCode": "SN",
       "stateCode": "SL",
       "latitude": "15.26667000",
-      "longitude": "-13.00000000"
+      "longitude": "-13.00000000",
+      "locales": [
+         {
+            "AR": "بوليل ديوبي"
+         }
+      ]
    },
    {
       "name": "Richard-Toll",
       "countryCode": "SN",
       "stateCode": "SL",
       "latitude": "16.46250000",
-      "longitude": "-15.70083000"
+      "longitude": "-15.70083000",
+      "locales": [
+         {
+            "AR": "ريتشارد تول"
+         }
+      ]
    },
    {
       "name": "Rosso",
       "countryCode": "SN",
       "stateCode": "SL",
       "latitude": "16.42028000",
-      "longitude": "-15.79834000"
+      "longitude": "-15.79834000",
+      "locales": [
+         {
+            "AR": "روسو"
+         }
+      ]
    },
    {
       "name": "Saint-Louis",
       "countryCode": "SN",
       "stateCode": "SL",
       "latitude": "16.01793000",
-      "longitude": "-16.48962000"
+      "longitude": "-16.48962000",
+      "locales": [
+         {
+            "AR": "سانت لويس"
+         }
+      ]
    }
 ]

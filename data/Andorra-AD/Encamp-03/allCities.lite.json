@@ -2,11 +2,21 @@
    {
       "name": "Encamp",
       "countryCode": "AD",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "انكامب"
+         }
+      ]
    },
    {
       "name": "Pas de la Casa",
       "countryCode": "AD",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "باس دي لا كاسا"
+         }
+      ]
    }
 ]

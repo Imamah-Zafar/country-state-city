@@ -2,6 +2,11 @@
    {
       "name": "Menongue",
       "countryCode": "AO",
-      "stateCode": "CCU"
+      "stateCode": "CCU",
+      "locales": [
+         {
+            "AR": "مينونج"
+         }
+      ]
    }
 ]

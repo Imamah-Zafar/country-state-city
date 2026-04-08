@@ -2,11 +2,21 @@
    {
       "name": "Taitung",
       "countryCode": "TW",
-      "stateCode": "TTT"
+      "stateCode": "TTT",
+      "locales": [
+         {
+            "AR": "تايتونج"
+         }
+      ]
    },
    {
       "name": "Taitung City",
       "countryCode": "TW",
-      "stateCode": "TTT"
+      "stateCode": "TTT",
+      "locales": [
+         {
+            "AR": "مدينة تايتونج"
+         }
+      ]
    }
 ]

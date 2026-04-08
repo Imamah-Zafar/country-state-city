@@ -2,6 +2,11 @@
    {
       "name": "Imishli",
       "countryCode": "AZ",
-      "stateCode": "IMI"
+      "stateCode": "IMI",
+      "locales": [
+         {
+            "AR": "إميشلي"
+         }
+      ]
    }
 ]

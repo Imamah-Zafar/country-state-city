@@ -2,26 +2,51 @@
    {
       "name": "Bir el Hafey",
       "countryCode": "TN",
-      "stateCode": "43"
+      "stateCode": "43",
+      "locales": [
+         {
+            "AR": "بئر الحفي"
+         }
+      ]
    },
    {
       "name": "Er Regueb",
       "countryCode": "TN",
-      "stateCode": "43"
+      "stateCode": "43",
+      "locales": [
+         {
+            "AR": "إر الرقاب"
+         }
+      ]
    },
    {
       "name": "Jilma",
       "countryCode": "TN",
-      "stateCode": "43"
+      "stateCode": "43",
+      "locales": [
+         {
+            "AR": "جيلما"
+         }
+      ]
    },
    {
       "name": "Mezzouna",
       "countryCode": "TN",
-      "stateCode": "43"
+      "stateCode": "43",
+      "locales": [
+         {
+            "AR": "مزونة"
+         }
+      ]
    },
    {
       "name": "Sidi Bouzid",
       "countryCode": "TN",
-      "stateCode": "43"
+      "stateCode": "43",
+      "locales": [
+         {
+            "AR": "سيدي بوزيد"
+         }
+      ]
    }
 ]

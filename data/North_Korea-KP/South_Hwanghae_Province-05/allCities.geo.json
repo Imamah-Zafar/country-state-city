@@ -4,55 +4,95 @@
       "countryCode": "KP",
       "stateCode": "05",
       "latitude": "38.24306000",
-      "longitude": "125.78000000"
+      "longitude": "125.78000000",
+      "locales": [
+         {
+            "AR": "أيانج ني"
+         }
+      ]
    },
    {
       "name": "Chaeryŏng-ŭp",
       "countryCode": "KP",
       "stateCode": "05",
       "latitude": "38.39917000",
-      "longitude": "125.61556000"
+      "longitude": "125.61556000",
+      "locales": [
+         {
+            "AR": "Chaeryŏng-ŭp"
+         }
+      ]
    },
    {
       "name": "Changyŏn",
       "countryCode": "KP",
       "stateCode": "05",
       "latitude": "38.25083000",
-      "longitude": "125.09611000"
+      "longitude": "125.09611000",
+      "locales": [
+         {
+            "AR": "تشانغين"
+         }
+      ]
    },
    {
       "name": "Haeju",
       "countryCode": "KP",
       "stateCode": "05",
       "latitude": "38.04056000",
-      "longitude": "125.71472000"
+      "longitude": "125.71472000",
+      "locales": [
+         {
+            "AR": "هايجو"
+         }
+      ]
    },
    {
       "name": "Kaesŏng",
       "countryCode": "KP",
       "stateCode": "05",
       "latitude": "37.97083000",
-      "longitude": "126.55444000"
+      "longitude": "126.55444000",
+      "locales": [
+         {
+            "AR": "كايسونج"
+         }
+      ]
    },
    {
       "name": "Ongjin",
       "countryCode": "KP",
       "stateCode": "05",
       "latitude": "37.93472000",
-      "longitude": "125.36194000"
+      "longitude": "125.36194000",
+      "locales": [
+         {
+            "AR": "أونججين"
+         }
+      ]
    },
    {
       "name": "Pyŏksŏng-ŭp",
       "countryCode": "KP",
       "stateCode": "05",
       "latitude": "38.04750000",
-      "longitude": "125.55667000"
+      "longitude": "125.55667000",
+      "locales": [
+         {
+            "AR": "بيوكسونج-ŭp"
+         }
+      ]
    },
    {
       "name": "Yŏnan-ŭp",
       "countryCode": "KP",
       "stateCode": "05",
       "latitude": "37.90889000",
-      "longitude": "126.16111000"
+      "longitude": "126.16111000",
+      "locales": [
+         {
+            "AR": "يونان-يب"
+         }
+      ]
    }
 ]

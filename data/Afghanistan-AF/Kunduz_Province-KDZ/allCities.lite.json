@@ -2,26 +2,51 @@
    {
       "name": "Dasht-e Archī",
       "countryCode": "AF",
-      "stateCode": "KDZ"
+      "stateCode": "KDZ",
+      "locales": [
+         {
+            "AR": "دشت آرتشي"
+         }
+      ]
    },
    {
       "name": "Imām Şāḩib",
       "countryCode": "AF",
-      "stateCode": "KDZ"
+      "stateCode": "KDZ",
+      "locales": [
+         {
+            "AR": "امام صهيب"
+         }
+      ]
    },
    {
       "name": "Khanabad",
       "countryCode": "AF",
-      "stateCode": "KDZ"
+      "stateCode": "KDZ",
+      "locales": [
+         {
+            "AR": "خان أباد"
+         }
+      ]
    },
    {
       "name": "Kunduz",
       "countryCode": "AF",
-      "stateCode": "KDZ"
+      "stateCode": "KDZ",
+      "locales": [
+         {
+            "AR": "قندوز"
+         }
+      ]
    },
    {
       "name": "Qarāwul",
       "countryCode": "AF",
-      "stateCode": "KDZ"
+      "stateCode": "KDZ",
+      "locales": [
+         {
+            "AR": "قراول"
+         }
+      ]
    }
 ]

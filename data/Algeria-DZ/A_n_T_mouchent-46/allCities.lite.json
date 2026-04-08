@@ -2,26 +2,51 @@
    {
       "name": "Aïn Temouchent",
       "countryCode": "DZ",
-      "stateCode": "46"
+      "stateCode": "46",
+      "locales": [
+         {
+            "AR": "عين تموشنت"
+         }
+      ]
    },
    {
       "name": "Beni Saf",
       "countryCode": "DZ",
-      "stateCode": "46"
+      "stateCode": "46",
+      "locales": [
+         {
+            "AR": "بني صاف"
+         }
+      ]
    },
    {
       "name": "El Amria",
       "countryCode": "DZ",
-      "stateCode": "46"
+      "stateCode": "46",
+      "locales": [
+         {
+            "AR": "العامرية"
+         }
+      ]
    },
    {
       "name": "El Malah",
       "countryCode": "DZ",
-      "stateCode": "46"
+      "stateCode": "46",
+      "locales": [
+         {
+            "AR": "الملاح"
+         }
+      ]
    },
    {
       "name": "Hammam Bou Hadjar",
       "countryCode": "DZ",
-      "stateCode": "46"
+      "stateCode": "46",
+      "locales": [
+         {
+            "AR": "همام بو حجار"
+         }
+      ]
    }
 ]

@@ -4,41 +4,71 @@
       "countryCode": "DZ",
       "stateCode": "04",
       "latitude": "35.79639000",
-      "longitude": "7.39278000"
+      "longitude": "7.39278000",
+      "locales": [
+         {
+            "AR": "عين البيضاء"
+         }
+      ]
    },
    {
       "name": "Aïn Fakroun",
       "countryCode": "DZ",
       "stateCode": "04",
       "latitude": "35.97108000",
-      "longitude": "6.87374000"
+      "longitude": "6.87374000",
+      "locales": [
+         {
+            "AR": "عين فكرون"
+         }
+      ]
    },
    {
       "name": "Aïn Kercha",
       "countryCode": "DZ",
       "stateCode": "04",
       "latitude": "35.92472000",
-      "longitude": "6.69528000"
+      "longitude": "6.69528000",
+      "locales": [
+         {
+            "AR": "عين قرشة"
+         }
+      ]
    },
    {
       "name": "El Aouinet",
       "countryCode": "DZ",
       "stateCode": "04",
       "latitude": "35.86691000",
-      "longitude": "7.88673000"
+      "longitude": "7.88673000",
+      "locales": [
+         {
+            "AR": "العوينات"
+         }
+      ]
    },
    {
       "name": "Meskiana",
       "countryCode": "DZ",
       "stateCode": "04",
       "latitude": "35.63058000",
-      "longitude": "7.66606000"
+      "longitude": "7.66606000",
+      "locales": [
+         {
+            "AR": "مسكيانا"
+         }
+      ]
    },
    {
       "name": "Oum el Bouaghi",
       "countryCode": "DZ",
       "stateCode": "04",
       "latitude": "35.87541000",
-      "longitude": "7.11353000"
+      "longitude": "7.11353000",
+      "locales": [
+         {
+            "AR": "ام البواقي"
+         }
+      ]
    }
 ]

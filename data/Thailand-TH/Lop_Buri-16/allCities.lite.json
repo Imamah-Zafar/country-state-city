@@ -2,66 +2,131 @@
    {
       "name": "Amphoe Ban Mi",
       "countryCode": "TH",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "أمفوي بان مي"
+         }
+      ]
    },
    {
       "name": "Amphoe Chai Badan",
       "countryCode": "TH",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "أمفوي تشاي بادان"
+         }
+      ]
    },
    {
       "name": "Amphoe Khok Charoen",
       "countryCode": "TH",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "أمفوي خوك تشارون"
+         }
+      ]
    },
    {
       "name": "Amphoe Khok Samrong",
       "countryCode": "TH",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "أمفوي خوك سامرونج"
+         }
+      ]
    },
    {
       "name": "Amphoe Lam Sonthi",
       "countryCode": "TH",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "أمفوي لام سونثي"
+         }
+      ]
    },
    {
       "name": "Amphoe Nong Muang",
       "countryCode": "TH",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "أمفو نونج موانج"
+         }
+      ]
    },
    {
       "name": "Amphoe Phatthana Nikhom",
       "countryCode": "TH",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "أمفو فاتانا نيخوم"
+         }
+      ]
    },
    {
       "name": "Amphoe Sa Bot",
       "countryCode": "TH",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "أمفو سا بوت"
+         }
+      ]
    },
    {
       "name": "Amphoe Tha Luang",
       "countryCode": "TH",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "أمفوي ثا لوانغ"
+         }
+      ]
    },
    {
       "name": "Amphoe Tha Wung",
       "countryCode": "TH",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "أمفو ثا وونغ"
+         }
+      ]
    },
    {
       "name": "Chai Badan",
       "countryCode": "TH",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "تشاي بادان"
+         }
+      ]
    },
    {
       "name": "Lop Buri",
       "countryCode": "TH",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "لوب بوري"
+         }
+      ]
    },
    {
       "name": "Muang Lop Buri District",
       "countryCode": "TH",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "منطقة موانج لوب بوري"
+         }
+      ]
    }
 ]

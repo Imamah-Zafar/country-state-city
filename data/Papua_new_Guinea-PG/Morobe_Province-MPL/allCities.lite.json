@@ -2,51 +2,101 @@
    {
       "name": "Bulolo",
       "countryCode": "PG",
-      "stateCode": "MPL"
+      "stateCode": "MPL",
+      "locales": [
+         {
+            "AR": "بولولو"
+         }
+      ]
    },
    {
       "name": "Finschhafen",
       "countryCode": "PG",
-      "stateCode": "MPL"
+      "stateCode": "MPL",
+      "locales": [
+         {
+            "AR": "فينشهافن"
+         }
+      ]
    },
    {
       "name": "Huon Gulf",
       "countryCode": "PG",
-      "stateCode": "MPL"
+      "stateCode": "MPL",
+      "locales": [
+         {
+            "AR": "خليج هون"
+         }
+      ]
    },
    {
       "name": "Kabwum",
       "countryCode": "PG",
-      "stateCode": "MPL"
+      "stateCode": "MPL",
+      "locales": [
+         {
+            "AR": "كابوم"
+         }
+      ]
    },
    {
       "name": "Lae",
       "countryCode": "PG",
-      "stateCode": "MPL"
+      "stateCode": "MPL",
+      "locales": [
+         {
+            "AR": "لاي"
+         }
+      ]
    },
    {
       "name": "Markham",
       "countryCode": "PG",
-      "stateCode": "MPL"
+      "stateCode": "MPL",
+      "locales": [
+         {
+            "AR": "ماركهام"
+         }
+      ]
    },
    {
       "name": "Menyamya",
       "countryCode": "PG",
-      "stateCode": "MPL"
+      "stateCode": "MPL",
+      "locales": [
+         {
+            "AR": "منياميا"
+         }
+      ]
    },
    {
       "name": "Nawae",
       "countryCode": "PG",
-      "stateCode": "MPL"
+      "stateCode": "MPL",
+      "locales": [
+         {
+            "AR": "نواي"
+         }
+      ]
    },
    {
       "name": "Tewai Siassi",
       "countryCode": "PG",
-      "stateCode": "MPL"
+      "stateCode": "MPL",
+      "locales": [
+         {
+            "AR": "تيواي سياسي"
+         }
+      ]
    },
    {
       "name": "Wau",
       "countryCode": "PG",
-      "stateCode": "MPL"
+      "stateCode": "MPL",
+      "locales": [
+         {
+            "AR": "واو"
+         }
+      ]
    }
 ]

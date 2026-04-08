@@ -2,26 +2,51 @@
    {
       "name": "Dara",
       "countryCode": "SN",
-      "stateCode": "LG"
+      "stateCode": "LG",
+      "locales": [
+         {
+            "AR": "دارا"
+         }
+      ]
    },
    {
       "name": "Guéoul",
       "countryCode": "SN",
-      "stateCode": "LG"
+      "stateCode": "LG",
+      "locales": [
+         {
+            "AR": "جيول"
+         }
+      ]
    },
    {
       "name": "Linguere Department",
       "countryCode": "SN",
-      "stateCode": "LG"
+      "stateCode": "LG",
+      "locales": [
+         {
+            "AR": "قسم اللغات"
+         }
+      ]
    },
    {
       "name": "Louga",
       "countryCode": "SN",
-      "stateCode": "LG"
+      "stateCode": "LG",
+      "locales": [
+         {
+            "AR": "لوغا"
+         }
+      ]
    },
    {
       "name": "Ndibène Dahra",
       "countryCode": "SN",
-      "stateCode": "LG"
+      "stateCode": "LG",
+      "locales": [
+         {
+            "AR": "نديبين ضهرة"
+         }
+      ]
    }
 ]

@@ -2,41 +2,81 @@
    {
       "name": "Akom II",
       "countryCode": "CM",
-      "stateCode": "SU"
+      "stateCode": "SU",
+      "locales": [
+         {
+            "AR": "أكوم الثاني"
+         }
+      ]
    },
    {
       "name": "Ambam",
       "countryCode": "CM",
-      "stateCode": "SU"
+      "stateCode": "SU",
+      "locales": [
+         {
+            "AR": "امبام"
+         }
+      ]
    },
    {
       "name": "Kribi",
       "countryCode": "CM",
-      "stateCode": "SU"
+      "stateCode": "SU",
+      "locales": [
+         {
+            "AR": "كريبي"
+         }
+      ]
    },
    {
       "name": "Lolodorf",
       "countryCode": "CM",
-      "stateCode": "SU"
+      "stateCode": "SU",
+      "locales": [
+         {
+            "AR": "لولودورف"
+         }
+      ]
    },
    {
       "name": "Mvangué",
       "countryCode": "CM",
-      "stateCode": "SU"
+      "stateCode": "SU",
+      "locales": [
+         {
+            "AR": "مفانجوي"
+         }
+      ]
    },
    {
       "name": "Mvila",
       "countryCode": "CM",
-      "stateCode": "SU"
+      "stateCode": "SU",
+      "locales": [
+         {
+            "AR": "مفيلا"
+         }
+      ]
    },
    {
       "name": "Sangmélima",
       "countryCode": "CM",
-      "stateCode": "SU"
+      "stateCode": "SU",
+      "locales": [
+         {
+            "AR": "سانغميليما"
+         }
+      ]
    },
    {
       "name": "Ébolowa",
       "countryCode": "CM",
-      "stateCode": "SU"
+      "stateCode": "SU",
+      "locales": [
+         {
+            "AR": "إيبولوا"
+         }
+      ]
    }
 ]

@@ -2,36 +2,71 @@
    {
       "name": "Lindi",
       "countryCode": "TZ",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "ليندي"
+         }
+      ]
    },
    {
       "name": "Mbekenyera",
       "countryCode": "TZ",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "مبكينيرا"
+         }
+      ]
    },
    {
       "name": "Mingoyo",
       "countryCode": "TZ",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "مينجويو"
+         }
+      ]
    },
    {
       "name": "Mtama",
       "countryCode": "TZ",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "مطما"
+         }
+      ]
    },
    {
       "name": "Nachingwea",
       "countryCode": "TZ",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "ناتينجويا"
+         }
+      ]
    },
    {
       "name": "Nyangao",
       "countryCode": "TZ",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "نيانجاو"
+         }
+      ]
    },
    {
       "name": "Ruangwa",
       "countryCode": "TZ",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "روانجوا"
+         }
+      ]
    }
 ]

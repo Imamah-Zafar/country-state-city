@@ -2,51 +2,101 @@
    {
       "name": "Amper",
       "countryCode": "NG",
-      "stateCode": "PL"
+      "stateCode": "PL",
+      "locales": [
+         {
+            "AR": "أمبير"
+         }
+      ]
    },
    {
       "name": "Bukuru",
       "countryCode": "NG",
-      "stateCode": "PL"
+      "stateCode": "PL",
+      "locales": [
+         {
+            "AR": "بوكورو"
+         }
+      ]
    },
    {
       "name": "Dengi",
       "countryCode": "NG",
-      "stateCode": "PL"
+      "stateCode": "PL",
+      "locales": [
+         {
+            "AR": "دينجي"
+         }
+      ]
    },
    {
       "name": "Jos",
       "countryCode": "NG",
-      "stateCode": "PL"
+      "stateCode": "PL",
+      "locales": [
+         {
+            "AR": "جوس"
+         }
+      ]
    },
    {
       "name": "Kwolla",
       "countryCode": "NG",
-      "stateCode": "PL"
+      "stateCode": "PL",
+      "locales": [
+         {
+            "AR": "كوولا"
+         }
+      ]
    },
    {
       "name": "Langtang",
       "countryCode": "NG",
-      "stateCode": "PL"
+      "stateCode": "PL",
+      "locales": [
+         {
+            "AR": "لانغتانغ"
+         }
+      ]
    },
    {
       "name": "Pankshin",
       "countryCode": "NG",
-      "stateCode": "PL"
+      "stateCode": "PL",
+      "locales": [
+         {
+            "AR": "بانكشين"
+         }
+      ]
    },
    {
       "name": "Panyam",
       "countryCode": "NG",
-      "stateCode": "PL"
+      "stateCode": "PL",
+      "locales": [
+         {
+            "AR": "بانيام"
+         }
+      ]
    },
    {
       "name": "Vom",
       "countryCode": "NG",
-      "stateCode": "PL"
+      "stateCode": "PL",
+      "locales": [
+         {
+            "AR": "فوم"
+         }
+      ]
    },
    {
       "name": "Yelwa",
       "countryCode": "NG",
-      "stateCode": "PL"
+      "stateCode": "PL",
+      "locales": [
+         {
+            "AR": "يلوا"
+         }
+      ]
    }
 ]

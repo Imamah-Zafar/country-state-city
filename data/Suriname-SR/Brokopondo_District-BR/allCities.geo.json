@@ -4,13 +4,23 @@
       "countryCode": "SR",
       "stateCode": "BR",
       "latitude": "5.05594000",
-      "longitude": "-54.98043000"
+      "longitude": "-54.98043000",
+      "locales": [
+         {
+            "AR": "بروكوبوندو"
+         }
+      ]
    },
    {
       "name": "Brownsweg",
       "countryCode": "SR",
       "stateCode": "BR",
       "latitude": "5.00435000",
-      "longitude": "-55.15333000"
+      "longitude": "-55.15333000",
+      "locales": [
+         {
+            "AR": "براونزفيغ"
+         }
+      ]
    }
 ]

@@ -2,16 +2,31 @@
    {
       "name": "Amassoma",
       "countryCode": "NG",
-      "stateCode": "BY"
+      "stateCode": "BY",
+      "locales": [
+         {
+            "AR": "أماسوما"
+         }
+      ]
    },
    {
       "name": "Twon-Brass",
       "countryCode": "NG",
-      "stateCode": "BY"
+      "stateCode": "BY",
+      "locales": [
+         {
+            "AR": "توون براس"
+         }
+      ]
    },
    {
       "name": "Yenagoa",
       "countryCode": "NG",
-      "stateCode": "BY"
+      "stateCode": "BY",
+      "locales": [
+         {
+            "AR": "يناجوا"
+         }
+      ]
    }
 ]

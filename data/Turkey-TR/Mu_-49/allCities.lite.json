@@ -2,36 +2,71 @@
    {
       "name": "Bulanık",
       "countryCode": "TR",
-      "stateCode": "49"
+      "stateCode": "49",
+      "locales": [
+         {
+            "AR": "بولانيك"
+         }
+      ]
    },
    {
       "name": "Hasköy",
       "countryCode": "TR",
-      "stateCode": "49"
+      "stateCode": "49",
+      "locales": [
+         {
+            "AR": "هاسكوي"
+         }
+      ]
    },
    {
       "name": "Korkut",
       "countryCode": "TR",
-      "stateCode": "49"
+      "stateCode": "49",
+      "locales": [
+         {
+            "AR": "كوركوت"
+         }
+      ]
    },
    {
       "name": "Malazgirt",
       "countryCode": "TR",
-      "stateCode": "49"
+      "stateCode": "49",
+      "locales": [
+         {
+            "AR": "ملازغرد"
+         }
+      ]
    },
    {
       "name": "Merkez",
       "countryCode": "TR",
-      "stateCode": "49"
+      "stateCode": "49",
+      "locales": [
+         {
+            "AR": "مركز"
+         }
+      ]
    },
    {
       "name": "Muş",
       "countryCode": "TR",
-      "stateCode": "49"
+      "stateCode": "49",
+      "locales": [
+         {
+            "AR": "كثير"
+         }
+      ]
    },
    {
       "name": "Varto",
       "countryCode": "TR",
-      "stateCode": "49"
+      "stateCode": "49",
+      "locales": [
+         {
+            "AR": "فارتو"
+         }
+      ]
    }
 ]

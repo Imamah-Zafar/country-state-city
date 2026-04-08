@@ -4,230 +4,395 @@
       "countryCode": "MX",
       "stateCode": "COL",
       "latitude": "19.36433000",
-      "longitude": "-103.57676000"
+      "longitude": "-103.57676000",
+      "locales": [
+         {
+            "AR": "الكاراسيس"
+         }
+      ]
    },
    {
       "name": "Armería",
       "countryCode": "MX",
       "stateCode": "COL",
       "latitude": "18.95554000",
-      "longitude": "-103.98357000"
+      "longitude": "-103.98357000",
+      "locales": [
+         {
+            "AR": "أرميريا"
+         }
+      ]
    },
    {
       "name": "Augusto Gómez Villanueva",
       "countryCode": "MX",
       "stateCode": "COL",
       "latitude": "19.02154000",
-      "longitude": "-104.00156000"
+      "longitude": "-104.00156000",
+      "locales": [
+         {
+            "AR": "أوغوستو جوميز فيلانويفا"
+         }
+      ]
    },
    {
       "name": "Caleras",
       "countryCode": "MX",
       "stateCode": "COL",
       "latitude": "18.99687000",
-      "longitude": "-103.87898000"
+      "longitude": "-103.87898000",
+      "locales": [
+         {
+            "AR": "كاليراس"
+         }
+      ]
    },
    {
       "name": "Camotlán de Miraflores",
       "countryCode": "MX",
       "stateCode": "COL",
       "latitude": "19.22033000",
-      "longitude": "-104.23491000"
+      "longitude": "-104.23491000",
+      "locales": [
+         {
+            "AR": "كاموتلان دي ميرافلوريس"
+         }
+      ]
    },
    {
       "name": "Cerro de Ortega",
       "countryCode": "MX",
       "stateCode": "COL",
       "latitude": "18.75080000",
-      "longitude": "-103.72155000"
+      "longitude": "-103.72155000",
+      "locales": [
+         {
+            "AR": "سيرو دي أورتيجا"
+         }
+      ]
    },
    {
       "name": "Ciudad de Armería",
       "countryCode": "MX",
       "stateCode": "COL",
       "latitude": "18.93780000",
-      "longitude": "-103.96417000"
+      "longitude": "-103.96417000",
+      "locales": [
+         {
+            "AR": "مدينة أرميريا"
+         }
+      ]
    },
    {
       "name": "Ciudad de Villa de Álvarez",
       "countryCode": "MX",
       "stateCode": "COL",
       "latitude": "19.26722000",
-      "longitude": "-103.73778000"
+      "longitude": "-103.73778000",
+      "locales": [
+         {
+            "AR": "مدينة فيلا دي ألفاريز"
+         }
+      ]
    },
    {
       "name": "Cofradía",
       "countryCode": "MX",
       "stateCode": "COL",
       "latitude": "19.43333000",
-      "longitude": "-103.55000000"
+      "longitude": "-103.55000000",
+      "locales": [
+         {
+            "AR": "كوفراديا"
+         }
+      ]
    },
    {
       "name": "Cofradía de Juárez",
       "countryCode": "MX",
       "stateCode": "COL",
       "latitude": "18.96261000",
-      "longitude": "-103.95549000"
+      "longitude": "-103.95549000",
+      "locales": [
+         {
+            "AR": "كوفراديا دي خواريز"
+         }
+      ]
    },
    {
       "name": "Cofradía de Morelos",
       "countryCode": "MX",
       "stateCode": "COL",
       "latitude": "18.86785000",
-      "longitude": "-103.83668000"
+      "longitude": "-103.83668000",
+      "locales": [
+         {
+            "AR": "كوفراديا دي موريلوس"
+         }
+      ]
    },
    {
       "name": "Cofradía de Suchitlán",
       "countryCode": "MX",
       "stateCode": "COL",
       "latitude": "19.40954000",
-      "longitude": "-103.70043000"
+      "longitude": "-103.70043000",
+      "locales": [
+         {
+            "AR": "كوفراديا دي سوشيتلان"
+         }
+      ]
    },
    {
       "name": "Comala",
       "countryCode": "MX",
       "stateCode": "COL",
       "latitude": "19.32717000",
-      "longitude": "-103.75926000"
+      "longitude": "-103.75926000",
+      "locales": [
+         {
+            "AR": "كومالا"
+         }
+      ]
    },
    {
       "name": "Coquimatlán",
       "countryCode": "MX",
       "stateCode": "COL",
       "latitude": "19.20625000",
-      "longitude": "-103.80952000"
+      "longitude": "-103.80952000",
+      "locales": [
+         {
+            "AR": "كوكيماتلان"
+         }
+      ]
    },
    {
       "name": "Cuauhtémoc",
       "countryCode": "MX",
       "stateCode": "COL",
       "latitude": "19.32861000",
-      "longitude": "-103.60284000"
+      "longitude": "-103.60284000",
+      "locales": [
+         {
+            "AR": "كواوتيموك"
+         }
+      ]
    },
    {
       "name": "Cuyutlán",
       "countryCode": "MX",
       "stateCode": "COL",
       "latitude": "18.91937000",
-      "longitude": "-104.06873000"
+      "longitude": "-104.06873000",
+      "locales": [
+         {
+            "AR": "كويوتلان"
+         }
+      ]
    },
    {
       "name": "El Colomo",
       "countryCode": "MX",
       "stateCode": "COL",
       "latitude": "19.06101000",
-      "longitude": "-104.25853000"
+      "longitude": "-104.25853000",
+      "locales": [
+         {
+            "AR": "الكولومو"
+         }
+      ]
    },
    {
       "name": "El Naranjo",
       "countryCode": "MX",
       "stateCode": "COL",
       "latitude": "19.13016000",
-      "longitude": "-104.41821000"
+      "longitude": "-104.41821000",
+      "locales": [
+         {
+            "AR": "النارانجو"
+         }
+      ]
    },
    {
       "name": "El Trapiche",
       "countryCode": "MX",
       "stateCode": "COL",
       "latitude": "19.27787000",
-      "longitude": "-103.66090000"
+      "longitude": "-103.66090000",
+      "locales": [
+         {
+            "AR": "الطرابيش"
+         }
+      ]
    },
    {
       "name": "Ixtlahuacán",
       "countryCode": "MX",
       "stateCode": "COL",
       "latitude": "19.00119000",
-      "longitude": "-103.73638000"
+      "longitude": "-103.73638000",
+      "locales": [
+         {
+            "AR": "اكستلاهواكان"
+         }
+      ]
    },
    {
       "name": "Jalipa",
       "countryCode": "MX",
       "stateCode": "COL",
       "latitude": "19.12275000",
-      "longitude": "-104.26737000"
+      "longitude": "-104.26737000",
+      "locales": [
+         {
+            "AR": "جاليبا"
+         }
+      ]
    },
    {
       "name": "La Central",
       "countryCode": "MX",
       "stateCode": "COL",
       "latitude": "19.14276000",
-      "longitude": "-104.43819000"
+      "longitude": "-104.43819000",
+      "locales": [
+         {
+            "AR": "لا سنترال"
+         }
+      ]
    },
    {
       "name": "Los Tepames",
       "countryCode": "MX",
       "stateCode": "COL",
       "latitude": "19.09389000",
-      "longitude": "-103.62250000"
+      "longitude": "-103.62250000",
+      "locales": [
+         {
+            "AR": "لوس تيباميس"
+         }
+      ]
    },
    {
       "name": "Madrid",
       "countryCode": "MX",
       "stateCode": "COL",
       "latitude": "19.08459000",
-      "longitude": "-103.87123000"
+      "longitude": "-103.87123000",
+      "locales": [
+         {
+            "AR": "مدريد"
+         }
+      ]
    },
    {
       "name": "Minatitlán",
       "countryCode": "MX",
       "stateCode": "COL",
       "latitude": "19.36667000",
-      "longitude": "-104.06667000"
+      "longitude": "-104.06667000",
+      "locales": [
+         {
+            "AR": "ميناتيتلان"
+         }
+      ]
    },
    {
       "name": "Piscila",
       "countryCode": "MX",
       "stateCode": "COL",
       "latitude": "19.15889000",
-      "longitude": "-103.70105000"
+      "longitude": "-103.70105000",
+      "locales": [
+         {
+            "AR": "بيسكيلا"
+         }
+      ]
    },
    {
       "name": "Pueblo Juárez (La Magdalena)",
       "countryCode": "MX",
       "stateCode": "COL",
       "latitude": "19.16722000",
-      "longitude": "-103.93111000"
+      "longitude": "-103.93111000",
+      "locales": [
+         {
+            "AR": "بويبلو خواريز (لا ماجدالينا)"
+         }
+      ]
    },
    {
       "name": "Quesería",
       "countryCode": "MX",
       "stateCode": "COL",
       "latitude": "19.38708000",
-      "longitude": "-103.57243000"
+      "longitude": "-103.57243000",
+      "locales": [
+         {
+            "AR": "كويسيريا"
+         }
+      ]
    },
    {
       "name": "Rincón de López",
       "countryCode": "MX",
       "stateCode": "COL",
       "latitude": "19.05308000",
-      "longitude": "-103.93241000"
+      "longitude": "-103.93241000",
+      "locales": [
+         {
+            "AR": "رينكون دي لوبيز"
+         }
+      ]
    },
    {
       "name": "Suchitlán",
       "countryCode": "MX",
       "stateCode": "COL",
       "latitude": "19.37541000",
-      "longitude": "-103.71141000"
+      "longitude": "-103.71141000",
+      "locales": [
+         {
+            "AR": "سوشيتلان"
+         }
+      ]
    },
    {
       "name": "Tecomán",
       "countryCode": "MX",
       "stateCode": "COL",
       "latitude": "18.89473000",
-      "longitude": "-103.87345000"
+      "longitude": "-103.87345000",
+      "locales": [
+         {
+            "AR": "تيكومان"
+         }
+      ]
    },
    {
       "name": "Venustiano Carranza",
       "countryCode": "MX",
       "stateCode": "COL",
       "latitude": "19.01112000",
-      "longitude": "-104.11033000"
+      "longitude": "-104.11033000",
+      "locales": [
+         {
+            "AR": "فينوستيانو كارانزا"
+         }
+      ]
    },
    {
       "name": "Zacualpan",
       "countryCode": "MX",
       "stateCode": "COL",
       "latitude": "19.36318000",
-      "longitude": "-103.82433000"
+      "longitude": "-103.82433000",
+      "locales": [
+         {
+            "AR": "زاكوالبان"
+         }
+      ]
    }
 ]

@@ -4,55 +4,95 @@
       "countryCode": "CN",
       "stateCode": "QH",
       "latitude": "37.37600000",
-      "longitude": "97.37457000"
+      "longitude": "97.37457000",
+      "locales": [
+         {
+            "AR": "دلينجا"
+         }
+      ]
    },
    {
       "name": "Golmud",
       "countryCode": "CN",
       "stateCode": "QH",
       "latitude": "36.40672000",
-      "longitude": "94.90061000"
+      "longitude": "94.90061000",
+      "locales": [
+         {
+            "AR": "جولمود"
+         }
+      ]
    },
    {
       "name": "Golog Tibetan Autonomous Prefecture",
       "countryCode": "CN",
       "stateCode": "QH",
       "latitude": "34.08595000",
-      "longitude": "99.55181000"
+      "longitude": "99.55181000",
+      "locales": [
+         {
+            "AR": "ولاية غولوغ التبتية ذاتية الحكم"
+         }
+      ]
    },
    {
       "name": "Haibei Tibetan Autonomous Prefecture",
       "countryCode": "CN",
       "stateCode": "QH",
       "latitude": "37.71919000",
-      "longitude": "100.45656000"
+      "longitude": "100.45656000",
+      "locales": [
+         {
+            "AR": "ولاية هايبي التبتية ذاتية الحكم"
+         }
+      ]
    },
    {
       "name": "Huangnan Zangzu Zizhizhou",
       "countryCode": "CN",
       "stateCode": "QH",
       "latitude": "35.06316000",
-      "longitude": "101.65149000"
+      "longitude": "101.65149000",
+      "locales": [
+         {
+            "AR": "هوانغنان Zangzu Zizhizhou"
+         }
+      ]
    },
    {
       "name": "Xining",
       "countryCode": "CN",
       "stateCode": "QH",
       "latitude": "36.62554000",
-      "longitude": "101.75739000"
+      "longitude": "101.75739000",
+      "locales": [
+         {
+            "AR": "شينينغ"
+         }
+      ]
    },
    {
       "name": "Xireg",
       "countryCode": "CN",
       "stateCode": "QH",
       "latitude": "36.91866000",
-      "longitude": "98.44463000"
+      "longitude": "98.44463000",
+      "locales": [
+         {
+            "AR": "شيريج"
+         }
+      ]
    },
    {
       "name": "Yushu Zangzu Zizhizhou",
       "countryCode": "CN",
       "stateCode": "QH",
       "latitude": "34.39802000",
-      "longitude": "94.19021000"
+      "longitude": "94.19021000",
+      "locales": [
+         {
+            "AR": "يوشو زانزو زيزهيتشو"
+         }
+      ]
    }
 ]

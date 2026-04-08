@@ -2,6 +2,11 @@
    {
       "name": "Alexandria",
       "countryCode": "EG",
-      "stateCode": "ALX"
+      "stateCode": "ALX",
+      "locales": [
+         {
+            "AR": "الإسكندرية"
+         }
+      ]
    }
 ]

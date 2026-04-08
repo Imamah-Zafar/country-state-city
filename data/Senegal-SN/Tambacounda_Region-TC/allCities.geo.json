@@ -4,13 +4,23 @@
       "countryCode": "SN",
       "stateCode": "TC",
       "latitude": "13.77073000",
-      "longitude": "-13.66734000"
+      "longitude": "-13.66734000",
+      "locales": [
+         {
+            "AR": "تامباكوندا"
+         }
+      ]
    },
    {
       "name": "Tambacounda Department",
       "countryCode": "SN",
       "stateCode": "TC",
       "latitude": "13.60500000",
-      "longitude": "-13.64700000"
+      "longitude": "-13.64700000",
+      "locales": [
+         {
+            "AR": "قسم تامباكوندا"
+         }
+      ]
    }
 ]

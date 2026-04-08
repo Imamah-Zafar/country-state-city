@@ -4,27 +4,47 @@
       "countryCode": "DE",
       "stateCode": "HB",
       "latitude": "53.07516000",
-      "longitude": "8.80777000"
+      "longitude": "8.80777000",
+      "locales": [
+         {
+            "AR": "بريمن"
+         }
+      ]
    },
    {
       "name": "Bremerhaven",
       "countryCode": "DE",
       "stateCode": "HB",
       "latitude": "53.55021000",
-      "longitude": "8.57673000"
+      "longitude": "8.57673000",
+      "locales": [
+         {
+            "AR": "بريمرهافن"
+         }
+      ]
    },
    {
       "name": "Burglesum",
       "countryCode": "DE",
       "stateCode": "HB",
       "latitude": "53.16532000",
-      "longitude": "8.68873000"
+      "longitude": "8.68873000",
+      "locales": [
+         {
+            "AR": "بورجليسوم"
+         }
+      ]
    },
    {
       "name": "Vegesack",
       "countryCode": "DE",
       "stateCode": "HB",
       "latitude": "53.16667000",
-      "longitude": "8.61667000"
+      "longitude": "8.61667000",
+      "locales": [
+         {
+            "AR": "كيس نباتي"
+         }
+      ]
    }
 ]

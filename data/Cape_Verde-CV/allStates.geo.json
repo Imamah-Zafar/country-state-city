@@ -4,160 +4,275 @@
       "isoCode": "B",
       "countryCode": "CV",
       "latitude": "16.82368450",
-      "longitude": "-23.99348810"
+      "longitude": "-23.99348810",
+      "locales": [
+         {
+            "AR": "جزر بارلافينتو"
+         }
+      ]
    },
    {
       "name": "Brava",
       "isoCode": "BR",
       "countryCode": "CV",
       "latitude": "40.98977780",
-      "longitude": "-73.68357150"
+      "longitude": "-73.68357150",
+      "locales": [
+         {
+            "AR": "برافا"
+         }
+      ]
    },
    {
       "name": "Boa Vista",
       "isoCode": "BV",
       "countryCode": "CV",
       "latitude": "38.74346600",
-      "longitude": "-120.73042970"
+      "longitude": "-120.73042970",
+      "locales": [
+         {
+            "AR": "بوا فيستا"
+         }
+      ]
    },
    {
       "name": "Santa Catarina",
       "isoCode": "CA",
       "countryCode": "CV",
       "latitude": "-27.24233920",
-      "longitude": "-50.21885560"
+      "longitude": "-50.21885560",
+      "locales": [
+         {
+            "AR": "سانتا كاتارينا"
+         }
+      ]
    },
    {
       "name": "Santa Catarina do Fogo",
       "isoCode": "CF",
       "countryCode": "CV",
       "latitude": "14.93091040",
-      "longitude": "-24.32225770"
+      "longitude": "-24.32225770",
+      "locales": [
+         {
+            "AR": "سانتا كاتارينا دو فوجو"
+         }
+      ]
    },
    {
       "name": "Santa Cruz",
       "isoCode": "CR",
       "countryCode": "CV",
       "latitude": "36.97411710",
-      "longitude": "-122.03079630"
+      "longitude": "-122.03079630",
+      "locales": [
+         {
+            "AR": "سانتا كروز"
+         }
+      ]
    },
    {
       "name": "Maio Municipality",
       "isoCode": "MA",
       "countryCode": "CV",
       "latitude": "15.20030980",
-      "longitude": "-23.16797930"
+      "longitude": "-23.16797930",
+      "locales": [
+         {
+            "AR": "بلدية مايو"
+         }
+      ]
    },
    {
       "name": "Mosteiros",
       "isoCode": "MO",
       "countryCode": "CV",
       "latitude": "37.89043480",
-      "longitude": "-25.82075560"
+      "longitude": "-25.82075560",
+      "locales": [
+         {
+            "AR": "موستيروس"
+         }
+      ]
    },
    {
       "name": "Paul",
       "isoCode": "PA",
       "countryCode": "CV",
       "latitude": "37.06250000",
-      "longitude": "-95.67706800"
+      "longitude": "-95.67706800",
+      "locales": [
+         {
+            "AR": "بول"
+         }
+      ]
    },
    {
       "name": "Porto Novo",
       "isoCode": "PN",
       "countryCode": "CV",
       "latitude": "6.49685740",
-      "longitude": "2.62885230"
+      "longitude": "2.62885230",
+      "locales": [
+         {
+            "AR": "بورتو نوفو"
+         }
+      ]
    },
    {
       "name": "Praia",
       "isoCode": "PR",
       "countryCode": "CV",
       "latitude": "14.93305000",
-      "longitude": "-23.51332670"
+      "longitude": "-23.51332670",
+      "locales": [
+         {
+            "AR": "برايا"
+         }
+      ]
    },
    {
       "name": "Ribeira Brava Municipality",
       "isoCode": "RB",
       "countryCode": "CV",
       "latitude": "16.60707390",
-      "longitude": "-24.20338430"
+      "longitude": "-24.20338430",
+      "locales": [
+         {
+            "AR": "بلدية ريبيرا برافا"
+         }
+      ]
    },
    {
       "name": "Ribeira Grande",
       "isoCode": "RG",
       "countryCode": "CV",
       "latitude": "37.82103690",
-      "longitude": "-25.51481370"
+      "longitude": "-25.51481370",
+      "locales": [
+         {
+            "AR": "ريبيرا غراندي"
+         }
+      ]
    },
    {
       "name": "Ribeira Grande de Santiago",
       "isoCode": "RS",
       "countryCode": "CV",
       "latitude": "14.98302980",
-      "longitude": "-23.65617250"
+      "longitude": "-23.65617250",
+      "locales": [
+         {
+            "AR": "ريبيرا غراندي دي سانتياغو"
+         }
+      ]
    },
    {
       "name": "Sotavento Islands",
       "isoCode": "S",
       "countryCode": "CV",
       "latitude": "15.00000000",
-      "longitude": "-24.00000000"
+      "longitude": "-24.00000000",
+      "locales": [
+         {
+            "AR": "جزر سوتافينتو"
+         }
+      ]
    },
    {
       "name": "São Domingos",
       "isoCode": "SD",
       "countryCode": "CV",
       "latitude": "15.02861650",
-      "longitude": "-23.56392200"
+      "longitude": "-23.56392200",
+      "locales": [
+         {
+            "AR": "ساو دومينغوس"
+         }
+      ]
    },
    {
       "name": "São Filipe",
       "isoCode": "SF",
       "countryCode": "CV",
       "latitude": "14.89516790",
-      "longitude": "-24.49456360"
+      "longitude": "-24.49456360",
+      "locales": [
+         {
+            "AR": "ساو فيليبي"
+         }
+      ]
    },
    {
       "name": "Sal",
       "isoCode": "SL",
       "countryCode": "CV",
       "latitude": "26.59581220",
-      "longitude": "-80.20450830"
+      "longitude": "-80.20450830",
+      "locales": [
+         {
+            "AR": "سال"
+         }
+      ]
    },
    {
       "name": "São Miguel",
       "isoCode": "SM",
       "countryCode": "CV",
       "latitude": "37.78041100",
-      "longitude": "-25.49704660"
+      "longitude": "-25.49704660",
+      "locales": [
+         {
+            "AR": "ساو ميغيل"
+         }
+      ]
    },
    {
       "name": "São Lourenço dos Órgãos",
       "isoCode": "SO",
       "countryCode": "CV",
       "latitude": "15.05378410",
-      "longitude": "-23.60856120"
+      "longitude": "-23.60856120",
+      "locales": [
+         {
+            "AR": "ساو لورنسو دوس أرجووس"
+         }
+      ]
    },
    {
       "name": "São Vicente",
       "isoCode": "SV",
       "countryCode": "CV",
       "latitude": "-23.96071570",
-      "longitude": "-46.39620220"
+      "longitude": "-46.39620220",
+      "locales": [
+         {
+            "AR": "ساو فيسنتي"
+         }
+      ]
    },
    {
       "name": "Tarrafal",
       "isoCode": "TA",
       "countryCode": "CV",
       "latitude": "15.27605780",
-      "longitude": "-23.74840770"
+      "longitude": "-23.74840770",
+      "locales": [
+         {
+            "AR": "ترافال"
+         }
+      ]
    },
    {
       "name": "Tarrafal de São Nicolau",
       "isoCode": "TS",
       "countryCode": "CV",
       "latitude": "16.56364980",
-      "longitude": "-24.35494200"
+      "longitude": "-24.35494200",
+      "locales": [
+         {
+            "AR": "ترافال دي ساو نيكولاو"
+         }
+      ]
    }
 ]

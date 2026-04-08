@@ -4,13 +4,23 @@
       "countryCode": "SO",
       "stateCode": "BY",
       "latitude": "3.11383000",
-      "longitude": "43.64980000"
+      "longitude": "43.64980000",
+      "locales": [
+         {
+            "AR": "بيدوا"
+         }
+      ]
    },
    {
       "name": "Buurhakaba",
       "countryCode": "SO",
       "stateCode": "BY",
       "latitude": "2.80257000",
-      "longitude": "44.07805000"
+      "longitude": "44.07805000",
+      "locales": [
+         {
+            "AR": "بورهاكابا"
+         }
+      ]
    }
 ]

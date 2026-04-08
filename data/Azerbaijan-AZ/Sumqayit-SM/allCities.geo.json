@@ -4,20 +4,35 @@
       "countryCode": "AZ",
       "stateCode": "SM",
       "latitude": "40.57176000",
-      "longitude": "49.70509000"
+      "longitude": "49.70509000",
+      "locales": [
+         {
+            "AR": "كورات"
+         }
+      ]
    },
    {
       "name": "Hacı Zeynalabdin",
       "countryCode": "AZ",
       "stateCode": "SM",
       "latitude": "40.62333000",
-      "longitude": "49.55861000"
+      "longitude": "49.55861000",
+      "locales": [
+         {
+            "AR": "الحاج زين العابدين"
+         }
+      ]
    },
    {
       "name": "Sumqayıt",
       "countryCode": "AZ",
       "stateCode": "SM",
       "latitude": "40.58972000",
-      "longitude": "49.66861000"
+      "longitude": "49.66861000",
+      "locales": [
+         {
+            "AR": "سومقاييت"
+         }
+      ]
    }
 ]

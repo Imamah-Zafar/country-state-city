@@ -4,41 +4,71 @@
       "countryCode": "PG",
       "stateCode": "SAN",
       "latitude": "-3.13697000",
-      "longitude": "142.34913000"
+      "longitude": "142.34913000",
+      "locales": [
+         {
+            "AR": "أيتاب"
+         }
+      ]
    },
    {
       "name": "Aitape Lumi",
       "countryCode": "PG",
       "stateCode": "SAN",
       "latitude": "-3.25000000",
-      "longitude": "142.08333000"
+      "longitude": "142.08333000",
+      "locales": [
+         {
+            "AR": "أيتاب لومي"
+         }
+      ]
    },
    {
       "name": "Nuku",
       "countryCode": "PG",
       "stateCode": "SAN",
       "latitude": "-3.66667000",
-      "longitude": "142.41667000"
+      "longitude": "142.41667000",
+      "locales": [
+         {
+            "AR": "نوكو"
+         }
+      ]
    },
    {
       "name": "Telefomin",
       "countryCode": "PG",
       "stateCode": "SAN",
       "latitude": "-4.91667000",
-      "longitude": "141.66667000"
+      "longitude": "141.66667000",
+      "locales": [
+         {
+            "AR": "تيليفومين"
+         }
+      ]
    },
    {
       "name": "Vanimo",
       "countryCode": "PG",
       "stateCode": "SAN",
       "latitude": "-2.68372000",
-      "longitude": "141.30195000"
+      "longitude": "141.30195000",
+      "locales": [
+         {
+            "AR": "فانيمو"
+         }
+      ]
    },
    {
       "name": "Vanimo Green",
       "countryCode": "PG",
       "stateCode": "SAN",
       "latitude": "-3.36667000",
-      "longitude": "141.35000000"
+      "longitude": "141.35000000",
+      "locales": [
+         {
+            "AR": "فانيمو جرين"
+         }
+      ]
    }
 ]

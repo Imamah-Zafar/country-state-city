@@ -2,21 +2,41 @@
    {
       "name": "Bandundu",
       "countryCode": "CD",
-      "stateCode": "KL"
+      "stateCode": "KL",
+      "locales": [
+         {
+            "AR": "باندوندو"
+         }
+      ]
    },
    {
       "name": "Bulungu",
       "countryCode": "CD",
-      "stateCode": "KL"
+      "stateCode": "KL",
+      "locales": [
+         {
+            "AR": "بولونجو"
+         }
+      ]
    },
    {
       "name": "Kikwit",
       "countryCode": "CD",
-      "stateCode": "KL"
+      "stateCode": "KL",
+      "locales": [
+         {
+            "AR": "كيكويت"
+         }
+      ]
    },
    {
       "name": "Mangai",
       "countryCode": "CD",
-      "stateCode": "KL"
+      "stateCode": "KL",
+      "locales": [
+         {
+            "AR": "مانجاي"
+         }
+      ]
    }
 ]

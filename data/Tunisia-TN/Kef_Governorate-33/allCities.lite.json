@@ -2,36 +2,71 @@
    {
       "name": "As Sars",
       "countryCode": "TN",
-      "stateCode": "33"
+      "stateCode": "33",
+      "locales": [
+         {
+            "AR": "كما سارس"
+         }
+      ]
    },
    {
       "name": "El Kef",
       "countryCode": "TN",
-      "stateCode": "33"
+      "stateCode": "33",
+      "locales": [
+         {
+            "AR": "الكاف"
+         }
+      ]
    },
    {
       "name": "El Ksour",
       "countryCode": "TN",
-      "stateCode": "33"
+      "stateCode": "33",
+      "locales": [
+         {
+            "AR": "القصور"
+         }
+      ]
    },
    {
       "name": "Menzel Salem",
       "countryCode": "TN",
-      "stateCode": "33"
+      "stateCode": "33",
+      "locales": [
+         {
+            "AR": "منزل سالم"
+         }
+      ]
    },
    {
       "name": "Nibbar",
       "countryCode": "TN",
-      "stateCode": "33"
+      "stateCode": "33",
+      "locales": [
+         {
+            "AR": "نيبار"
+         }
+      ]
    },
    {
       "name": "Sakiet Sidi Youssef",
       "countryCode": "TN",
-      "stateCode": "33"
+      "stateCode": "33",
+      "locales": [
+         {
+            "AR": "ساقية سيدي يوسف"
+         }
+      ]
    },
    {
       "name": "Tajerouine",
       "countryCode": "TN",
-      "stateCode": "33"
+      "stateCode": "33",
+      "locales": [
+         {
+            "AR": "تاجروين"
+         }
+      ]
    }
 ]

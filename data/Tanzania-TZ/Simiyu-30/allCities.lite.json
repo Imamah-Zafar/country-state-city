@@ -2,46 +2,91 @@
    {
       "name": "Bariadi",
       "countryCode": "TZ",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "باريادي"
+         }
+      ]
    },
    {
       "name": "Kisesa",
       "countryCode": "TZ",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "كيسيسا"
+         }
+      ]
    },
    {
       "name": "Lalago",
       "countryCode": "TZ",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "لالاجو"
+         }
+      ]
    },
    {
       "name": "Malampaka",
       "countryCode": "TZ",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "مالامباكا"
+         }
+      ]
    },
    {
       "name": "Maswa",
       "countryCode": "TZ",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "مسوا"
+         }
+      ]
    },
    {
       "name": "Matonga",
       "countryCode": "TZ",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "ماتونجا"
+         }
+      ]
    },
    {
       "name": "Nyakabindi",
       "countryCode": "TZ",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "نياكابندي"
+         }
+      ]
    },
    {
       "name": "Nyalikungu",
       "countryCode": "TZ",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "نياليكونجو"
+         }
+      ]
    },
    {
       "name": "Somanda",
       "countryCode": "TZ",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "سوماندا"
+         }
+      ]
    }
 ]

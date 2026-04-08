@@ -4,20 +4,35 @@
       "countryCode": "MT",
       "stateCode": "51",
       "latitude": "35.90917000",
-      "longitude": "14.42556000"
+      "longitude": "14.42556000",
+      "locales": [
+         {
+            "AR": "موستا"
+         }
+      ]
    },
    {
       "name": "Saint Lucia",
       "countryCode": "MT",
       "stateCode": "51",
       "latitude": "36.04306000",
-      "longitude": "14.21722000"
+      "longitude": "14.21722000",
+      "locales": [
+         {
+            "AR": "سانت لوسيا"
+         }
+      ]
    },
    {
       "name": "Santa Luċija",
       "countryCode": "MT",
       "stateCode": "51",
       "latitude": "35.86278000",
-      "longitude": "14.50750000"
+      "longitude": "14.50750000",
+      "locales": [
+         {
+            "AR": "سانتا لويجا"
+         }
+      ]
    }
 ]

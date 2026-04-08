@@ -4,83 +4,143 @@
       "countryCode": "SN",
       "stateCode": "TH",
       "latitude": "14.16667000",
-      "longitude": "-16.83333000"
+      "longitude": "-16.83333000",
+      "locales": [
+         {
+            "AR": "جوال فاديوت"
+         }
+      ]
    },
    {
       "name": "Kayar",
       "countryCode": "SN",
       "stateCode": "TH",
       "latitude": "14.91893000",
-      "longitude": "-17.11978000"
+      "longitude": "-17.11978000",
+      "locales": [
+         {
+            "AR": "كايار"
+         }
+      ]
    },
    {
       "name": "Khombole",
       "countryCode": "SN",
       "stateCode": "TH",
       "latitude": "14.76667000",
-      "longitude": "-16.70000000"
+      "longitude": "-16.70000000",
+      "locales": [
+         {
+            "AR": "خومبولي"
+         }
+      ]
    },
    {
       "name": "Mbour",
       "countryCode": "SN",
       "stateCode": "TH",
       "latitude": "14.40569000",
-      "longitude": "-16.85559000"
+      "longitude": "-16.85559000",
+      "locales": [
+         {
+            "AR": "مبور"
+         }
+      ]
    },
    {
       "name": "Mékhé",
       "countryCode": "SN",
       "stateCode": "TH",
       "latitude": "15.10970000",
-      "longitude": "-16.62180000"
+      "longitude": "-16.62180000",
+      "locales": [
+         {
+            "AR": "ميكي"
+         }
+      ]
    },
    {
       "name": "Nguékhokh",
       "countryCode": "SN",
       "stateCode": "TH",
       "latitude": "14.51255000",
-      "longitude": "-17.00447000"
+      "longitude": "-17.00447000",
+      "locales": [
+         {
+            "AR": "نغويخوخ"
+         }
+      ]
    },
    {
       "name": "Pout",
       "countryCode": "SN",
       "stateCode": "TH",
       "latitude": "14.77099000",
-      "longitude": "-17.06107000"
+      "longitude": "-17.06107000",
+      "locales": [
+         {
+            "AR": "العبوس"
+         }
+      ]
    },
    {
       "name": "Thiès",
       "countryCode": "SN",
       "stateCode": "TH",
       "latitude": "14.73004000",
-      "longitude": "-16.86974000"
+      "longitude": "-16.86974000",
+      "locales": [
+         {
+            "AR": "ثيس"
+         }
+      ]
    },
    {
       "name": "Thiès Nones",
       "countryCode": "SN",
       "stateCode": "TH",
       "latitude": "14.78333000",
-      "longitude": "-16.96667000"
+      "longitude": "-16.96667000",
+      "locales": [
+         {
+            "AR": "هذا لا شيء"
+         }
+      ]
    },
    {
       "name": "Tiadiaye",
       "countryCode": "SN",
       "stateCode": "TH",
       "latitude": "14.41667000",
-      "longitude": "-16.70000000"
+      "longitude": "-16.70000000",
+      "locales": [
+         {
+            "AR": "تيادياي"
+         }
+      ]
    },
    {
       "name": "Tivaouane",
       "countryCode": "SN",
       "stateCode": "TH",
       "latitude": "15.08519000",
-      "longitude": "-16.71058000"
+      "longitude": "-16.71058000",
+      "locales": [
+         {
+            "AR": "تيفاوان"
+         }
+      ]
    },
    {
       "name": "Warang",
       "countryCode": "SN",
       "stateCode": "TH",
       "latitude": "14.37349000",
-      "longitude": "-16.94366000"
+      "longitude": "-16.94366000",
+      "locales": [
+         {
+            "AR": "وارانج"
+         }
+      ]
    }
 ]

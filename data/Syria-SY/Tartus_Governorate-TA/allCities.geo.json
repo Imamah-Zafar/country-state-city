@@ -4,41 +4,71 @@
       "countryCode": "SY",
       "stateCode": "TA",
       "latitude": "34.89514000",
-      "longitude": "36.14303000"
+      "longitude": "36.14303000",
+      "locales": [
+         {
+            "AR": "الدريكيش"
+         }
+      ]
    },
    {
       "name": "Bāniyās",
       "countryCode": "SY",
       "stateCode": "TA",
       "latitude": "35.18188000",
-      "longitude": "35.94871000"
+      "longitude": "35.94871000",
+      "locales": [
+         {
+            "AR": "بانياس"
+         }
+      ]
    },
    {
       "name": "Kaff al-Jaa",
       "countryCode": "SY",
       "stateCode": "TA",
       "latitude": "35.08638000",
-      "longitude": "36.20605000"
+      "longitude": "36.20605000",
+      "locales": [
+         {
+            "AR": "كاف الجاع"
+         }
+      ]
    },
    {
       "name": "Safita District",
       "countryCode": "SY",
       "stateCode": "TA",
       "latitude": "34.80419000",
-      "longitude": "36.12293000"
+      "longitude": "36.12293000",
+      "locales": [
+         {
+            "AR": "منطقة صافيتا"
+         }
+      ]
    },
    {
       "name": "Satita",
       "countryCode": "SY",
       "stateCode": "TA",
       "latitude": "34.82099000",
-      "longitude": "36.11773000"
+      "longitude": "36.11773000",
+      "locales": [
+         {
+            "AR": "ساتيتا"
+         }
+      ]
    },
    {
       "name": "Tartouss",
       "countryCode": "SY",
       "stateCode": "TA",
       "latitude": "34.88902000",
-      "longitude": "35.88659000"
+      "longitude": "35.88659000",
+      "locales": [
+         {
+            "AR": "طرطوس"
+         }
+      ]
    }
 ]

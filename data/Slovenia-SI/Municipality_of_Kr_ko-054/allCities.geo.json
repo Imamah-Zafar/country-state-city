@@ -4,20 +4,35 @@
       "countryCode": "SI",
       "stateCode": "054",
       "latitude": "45.95915000",
-      "longitude": "15.49167000"
+      "longitude": "15.49167000",
+      "locales": [
+         {
+            "AR": "كرشكو"
+         }
+      ]
    },
    {
       "name": "Leskovec pri Krškem",
       "countryCode": "SI",
       "stateCode": "054",
       "latitude": "45.93566000",
-      "longitude": "15.47184000"
+      "longitude": "15.47184000",
+      "locales": [
+         {
+            "AR": "ليسكوفيك بري كرسكيم"
+         }
+      ]
    },
    {
       "name": "Senovo",
       "countryCode": "SI",
       "stateCode": "054",
       "latitude": "46.02361000",
-      "longitude": "15.47694000"
+      "longitude": "15.47694000",
+      "locales": [
+         {
+            "AR": "سينوفو"
+         }
+      ]
    }
 ]

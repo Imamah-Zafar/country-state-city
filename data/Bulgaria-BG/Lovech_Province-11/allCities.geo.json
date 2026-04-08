@@ -4,76 +4,131 @@
       "countryCode": "BG",
       "stateCode": "11",
       "latitude": "42.84142000",
-      "longitude": "24.91759000"
+      "longitude": "24.91759000",
+      "locales": [
+         {
+            "AR": "أبريلتسي"
+         }
+      ]
    },
    {
       "name": "Letnitsa",
       "countryCode": "BG",
       "stateCode": "11",
       "latitude": "43.31167000",
-      "longitude": "25.07333000"
+      "longitude": "25.07333000",
+      "locales": [
+         {
+            "AR": "ليتنيتسا"
+         }
+      ]
    },
    {
       "name": "Lovech",
       "countryCode": "BG",
       "stateCode": "11",
       "latitude": "43.13333000",
-      "longitude": "24.71667000"
+      "longitude": "24.71667000",
+      "locales": [
+         {
+            "AR": "لوفيتش"
+         }
+      ]
    },
    {
       "name": "Lukovit",
       "countryCode": "BG",
       "stateCode": "11",
       "latitude": "43.20000000",
-      "longitude": "24.16667000"
+      "longitude": "24.16667000",
+      "locales": [
+         {
+            "AR": "لوكوفيت"
+         }
+      ]
    },
    {
       "name": "Obshtina Lovech",
       "countryCode": "BG",
       "stateCode": "11",
       "latitude": "43.16667000",
-      "longitude": "24.80000000"
+      "longitude": "24.80000000",
+      "locales": [
+         {
+            "AR": "أوبشتينا لوفيتش"
+         }
+      ]
    },
    {
       "name": "Obshtina Teteven",
       "countryCode": "BG",
       "stateCode": "11",
       "latitude": "42.91667000",
-      "longitude": "24.26667000"
+      "longitude": "24.26667000",
+      "locales": [
+         {
+            "AR": "أوبشتينا تيتيفن"
+         }
+      ]
    },
    {
       "name": "Obshtina Ugarchin",
       "countryCode": "BG",
       "stateCode": "11",
       "latitude": "43.10000000",
-      "longitude": "24.41667000"
+      "longitude": "24.41667000",
+      "locales": [
+         {
+            "AR": "أوبشتينا أوجارشين"
+         }
+      ]
    },
    {
       "name": "Teteven",
       "countryCode": "BG",
       "stateCode": "11",
       "latitude": "42.91667000",
-      "longitude": "24.26667000"
+      "longitude": "24.26667000",
+      "locales": [
+         {
+            "AR": "تيتيفن"
+         }
+      ]
    },
    {
       "name": "Troyan",
       "countryCode": "BG",
       "stateCode": "11",
       "latitude": "42.89427000",
-      "longitude": "24.71589000"
+      "longitude": "24.71589000",
+      "locales": [
+         {
+            "AR": "طروادة"
+         }
+      ]
    },
    {
       "name": "Ugarchin",
       "countryCode": "BG",
       "stateCode": "11",
       "latitude": "43.10000000",
-      "longitude": "24.41667000"
+      "longitude": "24.41667000",
+      "locales": [
+         {
+            "AR": "أوجارشين"
+         }
+      ]
    },
    {
       "name": "Yablanitsa",
       "countryCode": "BG",
       "stateCode": "11",
       "latitude": "43.03139000",
-      "longitude": "24.11278000"
+      "longitude": "24.11278000",
+      "locales": [
+         {
+            "AR": "يابلانيتسا"
+         }
+      ]
    }
 ]

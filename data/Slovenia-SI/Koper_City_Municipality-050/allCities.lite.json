@@ -2,36 +2,71 @@
    {
       "name": "Dekani",
       "countryCode": "SI",
-      "stateCode": "050"
+      "stateCode": "050",
+      "locales": [
+         {
+            "AR": "ديكاني"
+         }
+      ]
    },
    {
       "name": "Hrvatini",
       "countryCode": "SI",
-      "stateCode": "050"
+      "stateCode": "050",
+      "locales": [
+         {
+            "AR": "هرفاتيني"
+         }
+      ]
    },
    {
       "name": "Koper",
       "countryCode": "SI",
-      "stateCode": "050"
+      "stateCode": "050",
+      "locales": [
+         {
+            "AR": "كوبر"
+         }
+      ]
    },
    {
       "name": "Pobegi",
       "countryCode": "SI",
-      "stateCode": "050"
+      "stateCode": "050",
+      "locales": [
+         {
+            "AR": "بوبيجي"
+         }
+      ]
    },
    {
       "name": "Prade",
       "countryCode": "SI",
-      "stateCode": "050"
+      "stateCode": "050",
+      "locales": [
+         {
+            "AR": "براد"
+         }
+      ]
    },
    {
       "name": "Spodnje Škofije",
       "countryCode": "SI",
-      "stateCode": "050"
+      "stateCode": "050",
+      "locales": [
+         {
+            "AR": "سبودنيي شكوفيجي"
+         }
+      ]
    },
    {
       "name": "Sv. Anton",
       "countryCode": "SI",
-      "stateCode": "050"
+      "stateCode": "050",
+      "locales": [
+         {
+            "AR": "سانت. انطون"
+         }
+      ]
    }
 ]

@@ -2,41 +2,81 @@
    {
       "name": "Aden",
       "countryCode": "YE",
-      "stateCode": "AD"
+      "stateCode": "AD",
+      "locales": [
+         {
+            "AR": "عدن"
+         }
+      ]
    },
    {
       "name": "Al Buraiqeh",
       "countryCode": "YE",
-      "stateCode": "AD"
+      "stateCode": "AD",
+      "locales": [
+         {
+            "AR": "البريقة"
+         }
+      ]
    },
    {
       "name": "Al Mansura",
       "countryCode": "YE",
-      "stateCode": "AD"
+      "stateCode": "AD",
+      "locales": [
+         {
+            "AR": "المنصورة"
+         }
+      ]
    },
    {
       "name": "Al Mualla",
       "countryCode": "YE",
-      "stateCode": "AD"
+      "stateCode": "AD",
+      "locales": [
+         {
+            "AR": "المعلا"
+         }
+      ]
    },
    {
       "name": "Ash Shaikh Outhman",
       "countryCode": "YE",
-      "stateCode": "AD"
+      "stateCode": "AD",
+      "locales": [
+         {
+            "AR": "الشيخ عثمان"
+         }
+      ]
    },
    {
       "name": "Attawahi",
       "countryCode": "YE",
-      "stateCode": "AD"
+      "stateCode": "AD",
+      "locales": [
+         {
+            "AR": "الطواهي"
+         }
+      ]
    },
    {
       "name": "Craiter",
       "countryCode": "YE",
-      "stateCode": "AD"
+      "stateCode": "AD",
+      "locales": [
+         {
+            "AR": "كريتر"
+         }
+      ]
    },
    {
       "name": "Dar Sad",
       "countryCode": "YE",
-      "stateCode": "AD"
+      "stateCode": "AD",
+      "locales": [
+         {
+            "AR": "دار سعد"
+         }
+      ]
    }
 ]

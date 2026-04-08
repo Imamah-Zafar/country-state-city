@@ -2,11 +2,21 @@
    {
       "name": "Mîndreşti",
       "countryCode": "MD",
-      "stateCode": "TE"
+      "stateCode": "TE",
+      "locales": [
+         {
+            "AR": "ميندريستي"
+         }
+      ]
    },
    {
       "name": "Teleneşti",
       "countryCode": "MD",
-      "stateCode": "TE"
+      "stateCode": "TE",
+      "locales": [
+         {
+            "AR": "Teleneşti"
+         }
+      ]
    }
 ]

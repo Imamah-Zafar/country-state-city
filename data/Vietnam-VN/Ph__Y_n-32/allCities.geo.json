@@ -4,27 +4,47 @@
       "countryCode": "VN",
       "stateCode": "32",
       "latitude": "12.91667000",
-      "longitude": "108.91667000"
+      "longitude": "108.91667000",
+      "locales": [
+         {
+            "AR": "هوين سونغ هينه"
+         }
+      ]
    },
    {
       "name": "Huyện Sơn Hòa",
       "countryCode": "VN",
       "stateCode": "32",
       "latitude": "13.15868000",
-      "longitude": "108.97281000"
+      "longitude": "108.97281000",
+      "locales": [
+         {
+            "AR": "هوين سون هوا"
+         }
+      ]
    },
    {
       "name": "Sông Cầu",
       "countryCode": "VN",
       "stateCode": "32",
       "latitude": "13.45560000",
-      "longitude": "109.22348000"
+      "longitude": "109.22348000",
+      "locales": [
+         {
+            "AR": "سونغ كاو"
+         }
+      ]
    },
    {
       "name": "Tuy Hòa",
       "countryCode": "VN",
       "stateCode": "32",
       "latitude": "13.09546000",
-      "longitude": "109.32094000"
+      "longitude": "109.32094000",
+      "locales": [
+         {
+            "AR": "توي هوا"
+         }
+      ]
    }
 ]

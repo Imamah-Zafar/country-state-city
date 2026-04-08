@@ -2,11 +2,21 @@
    {
       "name": "Capitán Pablo Lagerenza",
       "countryCode": "PY",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "الكابتن بابلو لاجيرينزا"
+         }
+      ]
    },
    {
       "name": "Fuerte Olimpo",
       "countryCode": "PY",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "فويرتي أوليمبو"
+         }
+      ]
    }
 ]

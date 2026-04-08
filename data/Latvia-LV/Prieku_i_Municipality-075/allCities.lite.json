@@ -2,6 +2,11 @@
    {
       "name": "Priekuļi",
       "countryCode": "LV",
-      "stateCode": "075"
+      "stateCode": "075",
+      "locales": [
+         {
+            "AR": "بريكوي"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Drochia",
       "countryCode": "MD",
-      "stateCode": "DR"
+      "stateCode": "DR",
+      "locales": [
+         {
+            "AR": "دروتشيا"
+         }
+      ]
    }
 ]

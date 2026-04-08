@@ -2,26 +2,51 @@
    {
       "name": "Gaborone",
       "countryCode": "BW",
-      "stateCode": "SE"
+      "stateCode": "SE",
+      "locales": [
+         {
+            "AR": "جابورون"
+         }
+      ]
    },
    {
       "name": "Janeng",
       "countryCode": "BW",
-      "stateCode": "SE"
+      "stateCode": "SE",
+      "locales": [
+         {
+            "AR": "جانينج"
+         }
+      ]
    },
    {
       "name": "Kopong",
       "countryCode": "BW",
-      "stateCode": "SE"
+      "stateCode": "SE",
+      "locales": [
+         {
+            "AR": "كوبونج"
+         }
+      ]
    },
    {
       "name": "Otse",
       "countryCode": "BW",
-      "stateCode": "SE"
+      "stateCode": "SE",
+      "locales": [
+         {
+            "AR": "أوتسي"
+         }
+      ]
    },
    {
       "name": "Ramotswa",
       "countryCode": "BW",
-      "stateCode": "SE"
+      "stateCode": "SE",
+      "locales": [
+         {
+            "AR": "راموتسوا"
+         }
+      ]
    }
 ]

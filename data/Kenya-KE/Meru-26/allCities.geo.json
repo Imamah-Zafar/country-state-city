@@ -4,13 +4,23 @@
       "countryCode": "KE",
       "stateCode": "26",
       "latitude": "0.23320000",
-      "longitude": "37.94086000"
+      "longitude": "37.94086000",
+      "locales": [
+         {
+            "AR": "ماوا"
+         }
+      ]
    },
    {
       "name": "Meru",
       "countryCode": "KE",
       "stateCode": "26",
       "latitude": "0.04626000",
-      "longitude": "37.65587000"
+      "longitude": "37.65587000",
+      "locales": [
+         {
+            "AR": "ميرو"
+         }
+      ]
    }
 ]

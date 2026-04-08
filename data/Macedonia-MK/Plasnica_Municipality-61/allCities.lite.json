@@ -2,11 +2,21 @@
    {
       "name": "Lisičani",
       "countryCode": "MK",
-      "stateCode": "61"
+      "stateCode": "61",
+      "locales": [
+         {
+            "AR": "ليسيتشاني"
+         }
+      ]
    },
    {
       "name": "Plasnica",
       "countryCode": "MK",
-      "stateCode": "61"
+      "stateCode": "61",
+      "locales": [
+         {
+            "AR": "بلاسنيكا"
+         }
+      ]
    }
 ]

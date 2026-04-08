@@ -2,16 +2,31 @@
    {
       "name": "Cần Giờ",
       "countryCode": "VN",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "كان جي"
+         }
+      ]
    },
    {
       "name": "Củ Chi",
       "countryCode": "VN",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "كو تشي"
+         }
+      ]
    },
    {
       "name": "Ho Chi Minh City",
       "countryCode": "VN",
-      "stateCode": "SG"
+      "stateCode": "SG",
+      "locales": [
+         {
+            "AR": "مدينة هوشي منه"
+         }
+      ]
    }
 ]

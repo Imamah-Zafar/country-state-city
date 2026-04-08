@@ -2,31 +2,61 @@
    {
       "name": "Ad Dujayl",
       "countryCode": "IQ",
-      "stateCode": "SD"
+      "stateCode": "SD",
+      "locales": [
+         {
+            "AR": "الدجيل"
+         }
+      ]
    },
    {
       "name": "Balad",
       "countryCode": "IQ",
-      "stateCode": "SD"
+      "stateCode": "SD",
+      "locales": [
+         {
+            "AR": "بلد"
+         }
+      ]
    },
    {
       "name": "Bayjī",
       "countryCode": "IQ",
-      "stateCode": "SD"
+      "stateCode": "SD",
+      "locales": [
+         {
+            "AR": "بيجي"
+         }
+      ]
    },
    {
       "name": "Sāmarrā’",
       "countryCode": "IQ",
-      "stateCode": "SD"
+      "stateCode": "SD",
+      "locales": [
+         {
+            "AR": "سامراء"
+         }
+      ]
    },
    {
       "name": "Tikrīt",
       "countryCode": "IQ",
-      "stateCode": "SD"
+      "stateCode": "SD",
+      "locales": [
+         {
+            "AR": "تكريت"
+         }
+      ]
    },
    {
       "name": "Tozkhurmato",
       "countryCode": "IQ",
-      "stateCode": "SD"
+      "stateCode": "SD",
+      "locales": [
+         {
+            "AR": "توزخورماتو"
+         }
+      ]
    }
 ]

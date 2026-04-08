@@ -2,6 +2,11 @@
    {
       "name": "Gudja",
       "countryCode": "MT",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "جودجا"
+         }
+      ]
    }
 ]

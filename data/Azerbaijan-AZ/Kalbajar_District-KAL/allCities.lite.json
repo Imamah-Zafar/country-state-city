@@ -2,11 +2,21 @@
    {
       "name": "Kerbakhiar",
       "countryCode": "AZ",
-      "stateCode": "KAL"
+      "stateCode": "KAL",
+      "locales": [
+         {
+            "AR": "كربخير"
+         }
+      ]
    },
    {
       "name": "Vank",
       "countryCode": "AZ",
-      "stateCode": "KAL"
+      "stateCode": "KAL",
+      "locales": [
+         {
+            "AR": "فانك"
+         }
+      ]
    }
 ]

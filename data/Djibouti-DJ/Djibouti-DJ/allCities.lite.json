@@ -2,11 +2,21 @@
    {
       "name": "Djibouti",
       "countryCode": "DJ",
-      "stateCode": "DJ"
+      "stateCode": "DJ",
+      "locales": [
+         {
+            "AR": "جيبوتي"
+         }
+      ]
    },
    {
       "name": "Loyada",
       "countryCode": "DJ",
-      "stateCode": "DJ"
+      "stateCode": "DJ",
+      "locales": [
+         {
+            "AR": "لويادا"
+         }
+      ]
    }
 ]

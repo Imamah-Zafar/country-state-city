@@ -2,11 +2,21 @@
    {
       "name": "Lamu",
       "countryCode": "KE",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "لامو"
+         }
+      ]
    },
    {
       "name": "Witu",
       "countryCode": "KE",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "ويتو"
+         }
+      ]
    }
 ]

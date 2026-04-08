@@ -2,16 +2,31 @@
    {
       "name": "Qarayeri",
       "countryCode": "AZ",
-      "stateCode": "SMX"
+      "stateCode": "SMX",
+      "locales": [
+         {
+            "AR": "قرايري"
+         }
+      ]
    },
    {
       "name": "Qırmızı Samux",
       "countryCode": "AZ",
-      "stateCode": "SMX"
+      "stateCode": "SMX",
+      "locales": [
+         {
+            "AR": "قرميزي ساموكس"
+         }
+      ]
    },
    {
       "name": "Samux",
       "countryCode": "AZ",
-      "stateCode": "SMX"
+      "stateCode": "SMX",
+      "locales": [
+         {
+            "AR": "ساموكس"
+         }
+      ]
    }
 ]

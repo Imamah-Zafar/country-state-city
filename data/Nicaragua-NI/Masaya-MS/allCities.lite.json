@@ -2,66 +2,131 @@
    {
       "name": "Catarina",
       "countryCode": "NI",
-      "stateCode": "MS"
+      "stateCode": "MS",
+      "locales": [
+         {
+            "AR": "كاتارينا"
+         }
+      ]
    },
    {
       "name": "La Concepción",
       "countryCode": "NI",
-      "stateCode": "MS"
+      "stateCode": "MS",
+      "locales": [
+         {
+            "AR": "لا كونسيبسيون"
+         }
+      ]
    },
    {
       "name": "Masatepe",
       "countryCode": "NI",
-      "stateCode": "MS"
+      "stateCode": "MS",
+      "locales": [
+         {
+            "AR": "ماساتيبي"
+         }
+      ]
    },
    {
       "name": "Masaya",
       "countryCode": "NI",
-      "stateCode": "MS"
+      "stateCode": "MS",
+      "locales": [
+         {
+            "AR": "ماسايا"
+         }
+      ]
    },
    {
       "name": "Municipio de Masatepe",
       "countryCode": "NI",
-      "stateCode": "MS"
+      "stateCode": "MS",
+      "locales": [
+         {
+            "AR": "بلدية ماساتيبي"
+         }
+      ]
    },
    {
       "name": "Municipio de Nandasmo",
       "countryCode": "NI",
-      "stateCode": "MS"
+      "stateCode": "MS",
+      "locales": [
+         {
+            "AR": "بلدية نانداسمو"
+         }
+      ]
    },
    {
       "name": "Municipio de Niquinohomo",
       "countryCode": "NI",
-      "stateCode": "MS"
+      "stateCode": "MS",
+      "locales": [
+         {
+            "AR": "بلدية نيكينوهومو"
+         }
+      ]
    },
    {
       "name": "Municipio de San Juan de Oriente",
       "countryCode": "NI",
-      "stateCode": "MS"
+      "stateCode": "MS",
+      "locales": [
+         {
+            "AR": "بلدية سان خوان دي أورينتي"
+         }
+      ]
    },
    {
       "name": "Nandasmo",
       "countryCode": "NI",
-      "stateCode": "MS"
+      "stateCode": "MS",
+      "locales": [
+         {
+            "AR": "نانداسمو"
+         }
+      ]
    },
    {
       "name": "Nindirí",
       "countryCode": "NI",
-      "stateCode": "MS"
+      "stateCode": "MS",
+      "locales": [
+         {
+            "AR": "نينديري"
+         }
+      ]
    },
    {
       "name": "Niquinohomo",
       "countryCode": "NI",
-      "stateCode": "MS"
+      "stateCode": "MS",
+      "locales": [
+         {
+            "AR": "نيكينوهومو"
+         }
+      ]
    },
    {
       "name": "San Juan de Oriente",
       "countryCode": "NI",
-      "stateCode": "MS"
+      "stateCode": "MS",
+      "locales": [
+         {
+            "AR": "سان خوان دي أورينتي"
+         }
+      ]
    },
    {
       "name": "Tisma",
       "countryCode": "NI",
-      "stateCode": "MS"
+      "stateCode": "MS",
+      "locales": [
+         {
+            "AR": "تيسما"
+         }
+      ]
    }
 ]

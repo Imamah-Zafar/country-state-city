@@ -2,6 +2,11 @@
    {
       "name": "Qom",
       "countryCode": "IR",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "قم"
+         }
+      ]
    }
 ]

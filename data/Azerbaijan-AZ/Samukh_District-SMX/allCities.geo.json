@@ -4,20 +4,35 @@
       "countryCode": "AZ",
       "stateCode": "SMX",
       "latitude": "40.78674000",
-      "longitude": "46.31365000"
+      "longitude": "46.31365000",
+      "locales": [
+         {
+            "AR": "قرايري"
+         }
+      ]
    },
    {
       "name": "Qırmızı Samux",
       "countryCode": "AZ",
       "stateCode": "SMX",
       "latitude": "40.93972000",
-      "longitude": "46.37889000"
+      "longitude": "46.37889000",
+      "locales": [
+         {
+            "AR": "قرميزي ساموكس"
+         }
+      ]
    },
    {
       "name": "Samux",
       "countryCode": "AZ",
       "stateCode": "SMX",
       "latitude": "40.76485000",
-      "longitude": "46.40868000"
+      "longitude": "46.40868000",
+      "locales": [
+         {
+            "AR": "ساموكس"
+         }
+      ]
    }
 ]

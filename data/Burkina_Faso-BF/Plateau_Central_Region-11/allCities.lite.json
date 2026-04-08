@@ -2,31 +2,61 @@
    {
       "name": "Boussé",
       "countryCode": "BF",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "بوسيه"
+         }
+      ]
    },
    {
       "name": "Oubritenga",
       "countryCode": "BF",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "أوبريتنغا"
+         }
+      ]
    },
    {
       "name": "Province du Ganzourgou",
       "countryCode": "BF",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "مقاطعة دو غانزورغو"
+         }
+      ]
    },
    {
       "name": "Province du Kourwéogo",
       "countryCode": "BF",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "مقاطعة دو كورويوغو"
+         }
+      ]
    },
    {
       "name": "Ziniaré",
       "countryCode": "BF",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "زينياري"
+         }
+      ]
    },
    {
       "name": "Zorgo",
       "countryCode": "BF",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "زورجو"
+         }
+      ]
    }
 ]

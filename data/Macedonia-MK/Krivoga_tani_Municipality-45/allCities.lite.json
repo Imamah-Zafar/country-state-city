@@ -2,16 +2,31 @@
    {
       "name": "Krivogashtani",
       "countryCode": "MK",
-      "stateCode": "45"
+      "stateCode": "45",
+      "locales": [
+         {
+            "AR": "كريفوغاشتاني"
+         }
+      ]
    },
    {
       "name": "Obršani",
       "countryCode": "MK",
-      "stateCode": "45"
+      "stateCode": "45",
+      "locales": [
+         {
+            "AR": "أوبرشاني"
+         }
+      ]
    },
    {
       "name": "Клечовце",
       "countryCode": "MK",
-      "stateCode": "45"
+      "stateCode": "45",
+      "locales": [
+         {
+            "AR": "المفاتيح"
+         }
+      ]
    }
 ]

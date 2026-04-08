@@ -2,16 +2,31 @@
    {
       "name": "Cheung Prey",
       "countryCode": "KH",
-      "stateCode": "3"
+      "stateCode": "3",
+      "locales": [
+         {
+            "AR": "تشيونغ بري"
+         }
+      ]
    },
    {
       "name": "Kampong Cham",
       "countryCode": "KH",
-      "stateCode": "3"
+      "stateCode": "3",
+      "locales": [
+         {
+            "AR": "كامبونج تشام"
+         }
+      ]
    },
    {
       "name": "Srŏk Bathéay",
       "countryCode": "KH",
-      "stateCode": "3"
+      "stateCode": "3",
+      "locales": [
+         {
+            "AR": "سروك باثياي"
+         }
+      ]
    }
 ]

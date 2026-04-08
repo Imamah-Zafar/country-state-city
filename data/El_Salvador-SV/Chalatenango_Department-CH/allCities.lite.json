@@ -2,11 +2,21 @@
    {
       "name": "Chalatenango",
       "countryCode": "SV",
-      "stateCode": "CH"
+      "stateCode": "CH",
+      "locales": [
+         {
+            "AR": "تشالاتينانغو"
+         }
+      ]
    },
    {
       "name": "Nueva Concepción",
       "countryCode": "SV",
-      "stateCode": "CH"
+      "stateCode": "CH",
+      "locales": [
+         {
+            "AR": "نويفا كونسيبسيون"
+         }
+      ]
    }
 ]

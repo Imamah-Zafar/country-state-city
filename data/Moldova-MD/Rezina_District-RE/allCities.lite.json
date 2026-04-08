@@ -2,11 +2,21 @@
    {
       "name": "Rezina",
       "countryCode": "MD",
-      "stateCode": "RE"
+      "stateCode": "RE",
+      "locales": [
+         {
+            "AR": "ريزينا"
+         }
+      ]
    },
    {
       "name": "Saharna",
       "countryCode": "MD",
-      "stateCode": "RE"
+      "stateCode": "RE",
+      "locales": [
+         {
+            "AR": "صحارنا"
+         }
+      ]
    }
 ]

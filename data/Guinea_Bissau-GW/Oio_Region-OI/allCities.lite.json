@@ -2,16 +2,31 @@
    {
       "name": "Bissorã",
       "countryCode": "GW",
-      "stateCode": "OI"
+      "stateCode": "OI",
+      "locales": [
+         {
+            "AR": "بيسورا"
+         }
+      ]
    },
    {
       "name": "Farim",
       "countryCode": "GW",
-      "stateCode": "OI"
+      "stateCode": "OI",
+      "locales": [
+         {
+            "AR": "فاريم"
+         }
+      ]
    },
    {
       "name": "Mansôa",
       "countryCode": "GW",
-      "stateCode": "OI"
+      "stateCode": "OI",
+      "locales": [
+         {
+            "AR": "مانسوا"
+         }
+      ]
    }
 ]

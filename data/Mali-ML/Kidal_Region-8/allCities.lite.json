@@ -2,16 +2,31 @@
    {
       "name": "Abeïbara",
       "countryCode": "ML",
-      "stateCode": "8"
+      "stateCode": "8",
+      "locales": [
+         {
+            "AR": "أبيبارا"
+         }
+      ]
    },
    {
       "name": "Cercle d’Abeïbara",
       "countryCode": "ML",
-      "stateCode": "8"
+      "stateCode": "8",
+      "locales": [
+         {
+            "AR": "دائرة أبيبارا"
+         }
+      ]
    },
    {
       "name": "Kidal",
       "countryCode": "ML",
-      "stateCode": "8"
+      "stateCode": "8",
+      "locales": [
+         {
+            "AR": "كيدال"
+         }
+      ]
    }
 ]

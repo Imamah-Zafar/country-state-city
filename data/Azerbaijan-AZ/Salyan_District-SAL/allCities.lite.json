@@ -2,11 +2,21 @@
    {
       "name": "Qaraçala",
       "countryCode": "AZ",
-      "stateCode": "SAL"
+      "stateCode": "SAL",
+      "locales": [
+         {
+            "AR": "كاراكالا"
+         }
+      ]
    },
    {
       "name": "Salyan",
       "countryCode": "AZ",
-      "stateCode": "SAL"
+      "stateCode": "SAL",
+      "locales": [
+         {
+            "AR": "ساليان"
+         }
+      ]
    }
 ]

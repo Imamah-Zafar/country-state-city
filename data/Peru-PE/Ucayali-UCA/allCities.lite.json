@@ -2,31 +2,61 @@
    {
       "name": "Atalaya",
       "countryCode": "PE",
-      "stateCode": "UCA"
+      "stateCode": "UCA",
+      "locales": [
+         {
+            "AR": "أتالايا"
+         }
+      ]
    },
    {
       "name": "Campoverde",
       "countryCode": "PE",
-      "stateCode": "UCA"
+      "stateCode": "UCA",
+      "locales": [
+         {
+            "AR": "كامبوفيردي"
+         }
+      ]
    },
    {
       "name": "Padre Abad",
       "countryCode": "PE",
-      "stateCode": "UCA"
+      "stateCode": "UCA",
+      "locales": [
+         {
+            "AR": "بادري آباد"
+         }
+      ]
    },
    {
       "name": "Provincia de Coronel Portillo",
       "countryCode": "PE",
-      "stateCode": "UCA"
+      "stateCode": "UCA",
+      "locales": [
+         {
+            "AR": "مقاطعة كورونيل بورتيلو"
+         }
+      ]
    },
    {
       "name": "Pucallpa",
       "countryCode": "PE",
-      "stateCode": "UCA"
+      "stateCode": "UCA",
+      "locales": [
+         {
+            "AR": "بوكالبا"
+         }
+      ]
    },
    {
       "name": "Purus",
       "countryCode": "PE",
-      "stateCode": "UCA"
+      "stateCode": "UCA",
+      "locales": [
+         {
+            "AR": "بوروس"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Holetown",
       "countryCode": "BB",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "هولتاون"
+         }
+      ]
    }
 ]

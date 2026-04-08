@@ -2,131 +2,261 @@
    {
       "name": "Balfour",
       "countryCode": "ZA",
-      "stateCode": "MP"
+      "stateCode": "MP",
+      "locales": [
+         {
+            "AR": "بلفور"
+         }
+      ]
    },
    {
       "name": "Barberton",
       "countryCode": "ZA",
-      "stateCode": "MP"
+      "stateCode": "MP",
+      "locales": [
+         {
+            "AR": "باربرتون"
+         }
+      ]
    },
    {
       "name": "Belfast",
       "countryCode": "ZA",
-      "stateCode": "MP"
+      "stateCode": "MP",
+      "locales": [
+         {
+            "AR": "بلفاست"
+         }
+      ]
    },
    {
       "name": "Bethal",
       "countryCode": "ZA",
-      "stateCode": "MP"
+      "stateCode": "MP",
+      "locales": [
+         {
+            "AR": "بيتال"
+         }
+      ]
    },
    {
       "name": "Breyten",
       "countryCode": "ZA",
-      "stateCode": "MP"
+      "stateCode": "MP",
+      "locales": [
+         {
+            "AR": "بريتن"
+         }
+      ]
    },
    {
       "name": "Carolina",
       "countryCode": "ZA",
-      "stateCode": "MP"
+      "stateCode": "MP",
+      "locales": [
+         {
+            "AR": "كارولينا"
+         }
+      ]
    },
    {
       "name": "Delmas",
       "countryCode": "ZA",
-      "stateCode": "MP"
+      "stateCode": "MP",
+      "locales": [
+         {
+            "AR": "دلماس"
+         }
+      ]
    },
    {
       "name": "Driefontein",
       "countryCode": "ZA",
-      "stateCode": "MP"
+      "stateCode": "MP",
+      "locales": [
+         {
+            "AR": "دريفونتين"
+         }
+      ]
    },
    {
       "name": "Ehlanzeni District",
       "countryCode": "ZA",
-      "stateCode": "MP"
+      "stateCode": "MP",
+      "locales": [
+         {
+            "AR": "منطقة اهلانزيني"
+         }
+      ]
    },
    {
       "name": "Ermelo",
       "countryCode": "ZA",
-      "stateCode": "MP"
+      "stateCode": "MP",
+      "locales": [
+         {
+            "AR": "إرميلو"
+         }
+      ]
    },
    {
       "name": "Gert Sibande District Municipality",
       "countryCode": "ZA",
-      "stateCode": "MP"
+      "stateCode": "MP",
+      "locales": [
+         {
+            "AR": "بلدية منطقة غيرت سيباندي"
+         }
+      ]
    },
    {
       "name": "Hendrina",
       "countryCode": "ZA",
-      "stateCode": "MP"
+      "stateCode": "MP",
+      "locales": [
+         {
+            "AR": "هندرينا"
+         }
+      ]
    },
    {
       "name": "Komatipoort",
       "countryCode": "ZA",
-      "stateCode": "MP"
+      "stateCode": "MP",
+      "locales": [
+         {
+            "AR": "كوماتيبورت"
+         }
+      ]
    },
    {
       "name": "Kriel",
       "countryCode": "ZA",
-      "stateCode": "MP"
+      "stateCode": "MP",
+      "locales": [
+         {
+            "AR": "كريل"
+         }
+      ]
    },
    {
       "name": "Lydenburg",
       "countryCode": "ZA",
-      "stateCode": "MP"
+      "stateCode": "MP",
+      "locales": [
+         {
+            "AR": "ليدنبورغ"
+         }
+      ]
    },
    {
       "name": "Middelburg",
       "countryCode": "ZA",
-      "stateCode": "MP"
+      "stateCode": "MP",
+      "locales": [
+         {
+            "AR": "ميدلبورغ"
+         }
+      ]
    },
    {
       "name": "Nelspruit",
       "countryCode": "ZA",
-      "stateCode": "MP"
+      "stateCode": "MP",
+      "locales": [
+         {
+            "AR": "نيلسبروت"
+         }
+      ]
    },
    {
       "name": "Nkangala District Municipality",
       "countryCode": "ZA",
-      "stateCode": "MP"
+      "stateCode": "MP",
+      "locales": [
+         {
+            "AR": "بلدية منطقة نكانجالا"
+         }
+      ]
    },
    {
       "name": "Piet Retief",
       "countryCode": "ZA",
-      "stateCode": "MP"
+      "stateCode": "MP",
+      "locales": [
+         {
+            "AR": "بيت ريتيف"
+         }
+      ]
    },
    {
       "name": "Secunda",
       "countryCode": "ZA",
-      "stateCode": "MP"
+      "stateCode": "MP",
+      "locales": [
+         {
+            "AR": "سيكوندا"
+         }
+      ]
    },
    {
       "name": "Siyabuswa",
       "countryCode": "ZA",
-      "stateCode": "MP"
+      "stateCode": "MP",
+      "locales": [
+         {
+            "AR": "سيابوسوا"
+         }
+      ]
    },
    {
       "name": "Standerton",
       "countryCode": "ZA",
-      "stateCode": "MP"
+      "stateCode": "MP",
+      "locales": [
+         {
+            "AR": "ستاندرتون"
+         }
+      ]
    },
    {
       "name": "Volksrust",
       "countryCode": "ZA",
-      "stateCode": "MP"
+      "stateCode": "MP",
+      "locales": [
+         {
+            "AR": "فولكسروست"
+         }
+      ]
    },
    {
       "name": "White River",
       "countryCode": "ZA",
-      "stateCode": "MP"
+      "stateCode": "MP",
+      "locales": [
+         {
+            "AR": "النهر الأبيض"
+         }
+      ]
    },
    {
       "name": "Witbank",
       "countryCode": "ZA",
-      "stateCode": "MP"
+      "stateCode": "MP",
+      "locales": [
+         {
+            "AR": "ويتبانك"
+         }
+      ]
    },
    {
       "name": "eMbalenhle",
       "countryCode": "ZA",
-      "stateCode": "MP"
+      "stateCode": "MP",
+      "locales": [
+         {
+            "AR": "eMbalenhle"
+         }
+      ]
    }
 ]

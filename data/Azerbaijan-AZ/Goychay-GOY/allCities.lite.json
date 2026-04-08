@@ -2,6 +2,11 @@
    {
       "name": "Geoktschai",
       "countryCode": "AZ",
-      "stateCode": "GOY"
+      "stateCode": "GOY",
+      "locales": [
+         {
+            "AR": "جيوكتشاي"
+         }
+      ]
    }
 ]

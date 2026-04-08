@@ -4,27 +4,47 @@
       "countryCode": "LY",
       "stateCode": "ZA",
       "latitude": "32.75710000",
-      "longitude": "12.72764000"
+      "longitude": "12.72764000",
+      "locales": [
+         {
+            "AR": "الزاوية"
+         }
+      ]
    },
    {
       "name": "Zawiya",
       "countryCode": "LY",
       "stateCode": "ZA",
       "latitude": "32.75222000",
-      "longitude": "12.72778000"
+      "longitude": "12.72778000",
+      "locales": [
+         {
+            "AR": "الزاوية"
+         }
+      ]
    },
    {
       "name": "Şabrātah",
       "countryCode": "LY",
       "stateCode": "ZA",
       "latitude": "32.79335000",
-      "longitude": "12.48845000"
+      "longitude": "12.48845000",
+      "locales": [
+         {
+            "AR": "صبراتة"
+         }
+      ]
    },
    {
       "name": "Şurmān",
       "countryCode": "LY",
       "stateCode": "ZA",
       "latitude": "32.75668000",
-      "longitude": "12.57159000"
+      "longitude": "12.57159000",
+      "locales": [
+         {
+            "AR": "شورمان"
+         }
+      ]
    }
 ]

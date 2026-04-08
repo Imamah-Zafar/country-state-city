@@ -4,27 +4,47 @@
       "countryCode": "TN",
       "stateCode": "73",
       "latitude": "33.46632000",
-      "longitude": "9.02030000"
+      "longitude": "9.02030000",
+      "locales": [
+         {
+            "AR": "دوز"
+         }
+      ]
    },
    {
       "name": "El Golaa",
       "countryCode": "TN",
       "stateCode": "73",
       "latitude": "33.48485000",
-      "longitude": "9.00678000"
+      "longitude": "9.00678000",
+      "locales": [
+         {
+            "AR": "الجلاء"
+         }
+      ]
    },
    {
       "name": "Jemna",
       "countryCode": "TN",
       "stateCode": "73",
       "latitude": "33.57778000",
-      "longitude": "9.01472000"
+      "longitude": "9.01472000",
+      "locales": [
+         {
+            "AR": "جيمنا"
+         }
+      ]
    },
    {
       "name": "Kebili",
       "countryCode": "TN",
       "stateCode": "73",
       "latitude": "33.70439000",
-      "longitude": "8.96903000"
+      "longitude": "8.96903000",
+      "locales": [
+         {
+            "AR": "قبلي"
+         }
+      ]
    }
 ]

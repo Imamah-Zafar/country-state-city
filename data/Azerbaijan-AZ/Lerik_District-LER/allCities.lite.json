@@ -2,6 +2,11 @@
    {
       "name": "Lerik",
       "countryCode": "AZ",
-      "stateCode": "LER"
+      "stateCode": "LER",
+      "locales": [
+         {
+            "AR": "ليريك"
+         }
+      ]
    }
 ]

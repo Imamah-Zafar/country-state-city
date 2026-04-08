@@ -2,6 +2,11 @@
    {
       "name": "Isiolo",
       "countryCode": "KE",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "إيسيولو"
+         }
+      ]
    }
 ]

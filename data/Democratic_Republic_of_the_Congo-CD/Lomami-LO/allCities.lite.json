@@ -2,11 +2,21 @@
    {
       "name": "Lubao",
       "countryCode": "CD",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "لوباو"
+         }
+      ]
    },
    {
       "name": "Mwene-Ditu",
       "countryCode": "CD",
-      "stateCode": "LO"
+      "stateCode": "LO",
+      "locales": [
+         {
+            "AR": "مويني ديتو"
+         }
+      ]
    }
 ]

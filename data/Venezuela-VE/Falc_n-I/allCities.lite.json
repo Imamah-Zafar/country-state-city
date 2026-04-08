@@ -2,36 +2,71 @@
    {
       "name": "Chichiriviche",
       "countryCode": "VE",
-      "stateCode": "I"
+      "stateCode": "I",
+      "locales": [
+         {
+            "AR": "تشيتشيريفيتش"
+         }
+      ]
    },
    {
       "name": "Coro",
       "countryCode": "VE",
-      "stateCode": "I"
+      "stateCode": "I",
+      "locales": [
+         {
+            "AR": "كورو"
+         }
+      ]
    },
    {
       "name": "Municipio Los Taques",
       "countryCode": "VE",
-      "stateCode": "I"
+      "stateCode": "I",
+      "locales": [
+         {
+            "AR": "مونيسيبيو لوس تاكيس"
+         }
+      ]
    },
    {
       "name": "Municipio Miranda",
       "countryCode": "VE",
-      "stateCode": "I"
+      "stateCode": "I",
+      "locales": [
+         {
+            "AR": "مونيسيبيو ميراندا"
+         }
+      ]
    },
    {
       "name": "Punta Cardón",
       "countryCode": "VE",
-      "stateCode": "I"
+      "stateCode": "I",
+      "locales": [
+         {
+            "AR": "بونتا كاردون"
+         }
+      ]
    },
    {
       "name": "Punto Fijo",
       "countryCode": "VE",
-      "stateCode": "I"
+      "stateCode": "I",
+      "locales": [
+         {
+            "AR": "بونتو فيجو"
+         }
+      ]
    },
    {
       "name": "Tucacas",
       "countryCode": "VE",
-      "stateCode": "I"
+      "stateCode": "I",
+      "locales": [
+         {
+            "AR": "توكاكاس"
+         }
+      ]
    }
 ]

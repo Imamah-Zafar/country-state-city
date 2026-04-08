@@ -4,27 +4,47 @@
       "countryCode": "ME",
       "stateCode": "10",
       "latitude": "42.45417000",
-      "longitude": "18.76833000"
+      "longitude": "18.76833000",
+      "locales": [
+         {
+            "AR": "دوبروتا"
+         }
+      ]
    },
    {
       "name": "Kotor",
       "countryCode": "ME",
       "stateCode": "10",
       "latitude": "42.42067000",
-      "longitude": "18.76825000"
+      "longitude": "18.76825000",
+      "locales": [
+         {
+            "AR": "كوتور"
+         }
+      ]
    },
    {
       "name": "Prčanj",
       "countryCode": "ME",
       "stateCode": "10",
       "latitude": "42.45750000",
-      "longitude": "18.74222000"
+      "longitude": "18.74222000",
+      "locales": [
+         {
+            "AR": "برتشانج"
+         }
+      ]
    },
    {
       "name": "Risan",
       "countryCode": "ME",
       "stateCode": "10",
       "latitude": "42.51500000",
-      "longitude": "18.69556000"
+      "longitude": "18.69556000",
+      "locales": [
+         {
+            "AR": "ريزان"
+         }
+      ]
    }
 ]

@@ -2,11 +2,21 @@
    {
       "name": "Spodnji Duplek",
       "countryCode": "SI",
-      "stateCode": "026"
+      "stateCode": "026",
+      "locales": [
+         {
+            "AR": "سبودنجي دوبليك"
+         }
+      ]
    },
    {
       "name": "Zgornji Duplek",
       "countryCode": "SI",
-      "stateCode": "026"
+      "stateCode": "026",
+      "locales": [
+         {
+            "AR": "زجورني دوبليك"
+         }
+      ]
    }
 ]

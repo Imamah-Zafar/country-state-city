@@ -4,76 +4,131 @@
       "isoCode": "01",
       "countryCode": "KP",
       "latitude": "39.03921930",
-      "longitude": "125.76252410"
+      "longitude": "125.76252410",
+      "locales": [
+         {
+            "AR": "بيونغ يانغ"
+         }
+      ]
    },
    {
       "name": "South Pyongan Province",
       "isoCode": "02",
       "countryCode": "KP",
       "latitude": "39.35391780",
-      "longitude": "126.16827100"
+      "longitude": "126.16827100",
+      "locales": [
+         {
+            "AR": "مقاطعة بيونغان الجنوبية"
+         }
+      ]
    },
    {
       "name": "North Pyongan Province",
       "isoCode": "03",
       "countryCode": "KP",
       "latitude": "39.92556180",
-      "longitude": "125.39280250"
+      "longitude": "125.39280250",
+      "locales": [
+         {
+            "AR": "مقاطعة شمال بيونغان"
+         }
+      ]
    },
    {
       "name": "Chagang Province",
       "isoCode": "04",
       "countryCode": "KP",
       "latitude": "40.72028090",
-      "longitude": "126.56211370"
+      "longitude": "126.56211370",
+      "locales": [
+         {
+            "AR": "مقاطعة تشاجانج"
+         }
+      ]
    },
    {
       "name": "South Hwanghae Province",
       "isoCode": "05",
       "countryCode": "KP",
       "latitude": "38.20072150",
-      "longitude": "125.47819260"
+      "longitude": "125.47819260",
+      "locales": [
+         {
+            "AR": "مقاطعة هوانغهاي الجنوبية"
+         }
+      ]
    },
    {
       "name": "North Hwanghae Province",
       "isoCode": "06",
       "countryCode": "KP",
       "latitude": "38.37860850",
-      "longitude": "126.43643630"
+      "longitude": "126.43643630",
+      "locales": [
+         {
+            "AR": "مقاطعة هوانغهاي الشمالية"
+         }
+      ]
    },
    {
       "name": "Kangwon Province",
       "isoCode": "07",
       "countryCode": "KP",
       "latitude": "38.84323930",
-      "longitude": "127.55970670"
+      "longitude": "127.55970670",
+      "locales": [
+         {
+            "AR": "مقاطعة كانجوون"
+         }
+      ]
    },
    {
       "name": "South Hamgyong Province",
       "isoCode": "08",
       "countryCode": "KP",
       "latitude": "40.37253390",
-      "longitude": "128.29888400"
+      "longitude": "128.29888400",
+      "locales": [
+         {
+            "AR": "مقاطعة هامغيونغ الجنوبية"
+         }
+      ]
    },
    {
       "name": "North Hamgyong Province",
       "isoCode": "09",
       "countryCode": "KP",
       "latitude": "41.81487580",
-      "longitude": "129.45819550"
+      "longitude": "129.45819550",
+      "locales": [
+         {
+            "AR": "مقاطعة شمال هامغيونغ"
+         }
+      ]
    },
    {
       "name": "Ryanggang Province",
       "isoCode": "10",
       "countryCode": "KP",
       "latitude": "41.23189210",
-      "longitude": "128.50763590"
+      "longitude": "128.50763590",
+      "locales": [
+         {
+            "AR": "مقاطعة ريانغجانج"
+         }
+      ]
    },
    {
       "name": "Rason",
       "isoCode": "13",
       "countryCode": "KP",
       "latitude": "42.25690630",
-      "longitude": "130.29771860"
+      "longitude": "130.29771860",
+      "locales": [
+         {
+            "AR": "راسون"
+         }
+      ]
    }
 ]

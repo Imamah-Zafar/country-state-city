@@ -2,16 +2,31 @@
    {
       "name": "Bassila",
       "countryCode": "BJ",
-      "stateCode": "DO"
+      "stateCode": "DO",
+      "locales": [
+         {
+            "AR": "باسيلا"
+         }
+      ]
    },
    {
       "name": "Commune of Djougou",
       "countryCode": "BJ",
-      "stateCode": "DO"
+      "stateCode": "DO",
+      "locales": [
+         {
+            "AR": "بلدية دجوغو"
+         }
+      ]
    },
    {
       "name": "Djougou",
       "countryCode": "BJ",
-      "stateCode": "DO"
+      "stateCode": "DO",
+      "locales": [
+         {
+            "AR": "دجوجو"
+         }
+      ]
    }
 ]

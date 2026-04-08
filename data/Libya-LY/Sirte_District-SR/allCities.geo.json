@@ -4,13 +4,23 @@
       "countryCode": "LY",
       "stateCode": "SR",
       "latitude": "31.05926000",
-      "longitude": "16.65905000"
+      "longitude": "16.65905000",
+      "locales": [
+         {
+            "AR": "قصر ابو هادي"
+         }
+      ]
    },
    {
       "name": "Sirte",
       "countryCode": "LY",
       "stateCode": "SR",
       "latitude": "31.20892000",
-      "longitude": "16.58866000"
+      "longitude": "16.58866000",
+      "locales": [
+         {
+            "AR": "سرت"
+         }
+      ]
    }
 ]

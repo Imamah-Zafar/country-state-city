@@ -2,71 +2,141 @@
    {
       "name": "Khelvachauri Municipality",
       "isoCode": "29",
-      "countryCode": "GE"
+      "countryCode": "GE",
+      "locales": [
+         {
+            "AR": "بلدية خيلفاشوري"
+         }
+      ]
    },
    {
       "name": "Senaki Municipality",
       "isoCode": "50",
-      "countryCode": "GE"
+      "countryCode": "GE",
+      "locales": [
+         {
+            "AR": "بلدية سيناكي"
+         }
+      ]
    },
    {
       "name": "Autonomous Republic of Abkhazia",
       "isoCode": "AB",
-      "countryCode": "GE"
+      "countryCode": "GE",
+      "locales": [
+         {
+            "AR": "جمهورية أبخازيا المتمتعة بالحكم الذاتي"
+         }
+      ]
    },
    {
       "name": "Adjara",
       "isoCode": "AJ",
-      "countryCode": "GE"
+      "countryCode": "GE",
+      "locales": [
+         {
+            "AR": "أدجارا"
+         }
+      ]
    },
    {
       "name": "Guria",
       "isoCode": "GU",
-      "countryCode": "GE"
+      "countryCode": "GE",
+      "locales": [
+         {
+            "AR": "جوريا"
+         }
+      ]
    },
    {
       "name": "Imereti",
       "isoCode": "IM",
-      "countryCode": "GE"
+      "countryCode": "GE",
+      "locales": [
+         {
+            "AR": "إيميريتي"
+         }
+      ]
    },
    {
       "name": "Kakheti",
       "isoCode": "KA",
-      "countryCode": "GE"
+      "countryCode": "GE",
+      "locales": [
+         {
+            "AR": "كاخيتي"
+         }
+      ]
    },
    {
       "name": "Kvemo Kartli",
       "isoCode": "KK",
-      "countryCode": "GE"
+      "countryCode": "GE",
+      "locales": [
+         {
+            "AR": "كفيمو كارتلي"
+         }
+      ]
    },
    {
       "name": "Mtskheta-Mtianeti",
       "isoCode": "MM",
-      "countryCode": "GE"
+      "countryCode": "GE",
+      "locales": [
+         {
+            "AR": "متسخيتا متيانيتي"
+         }
+      ]
    },
    {
       "name": "Racha-Lechkhumi and Kvemo Svaneti",
       "isoCode": "RL",
-      "countryCode": "GE"
+      "countryCode": "GE",
+      "locales": [
+         {
+            "AR": "راشا ليخومي وكفيمو سفانيتي"
+         }
+      ]
    },
    {
       "name": "Samtskhe-Javakheti",
       "isoCode": "SJ",
-      "countryCode": "GE"
+      "countryCode": "GE",
+      "locales": [
+         {
+            "AR": "سامتسخي جافاخيتي"
+         }
+      ]
    },
    {
       "name": "Shida Kartli",
       "isoCode": "SK",
-      "countryCode": "GE"
+      "countryCode": "GE",
+      "locales": [
+         {
+            "AR": "شيدا كارتلي"
+         }
+      ]
    },
    {
       "name": "Samegrelo-Zemo Svaneti",
       "isoCode": "SZ",
-      "countryCode": "GE"
+      "countryCode": "GE",
+      "locales": [
+         {
+            "AR": "سامجريلو-زيمو سفانيتي"
+         }
+      ]
    },
    {
       "name": "Tbilisi",
       "isoCode": "TB",
-      "countryCode": "GE"
+      "countryCode": "GE",
+      "locales": [
+         {
+            "AR": "تبليسي"
+         }
+      ]
    }
 ]

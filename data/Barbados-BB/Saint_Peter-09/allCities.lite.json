@@ -2,6 +2,11 @@
    {
       "name": "Speightstown",
       "countryCode": "BB",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "سبيتستاون"
+         }
+      ]
    }
 ]

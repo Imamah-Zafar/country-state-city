@@ -2,6 +2,11 @@
    {
       "name": "Al Jahrā’",
       "countryCode": "KW",
-      "stateCode": "JA"
+      "stateCode": "JA",
+      "locales": [
+         {
+            "AR": "الجهراء"
+         }
+      ]
    }
 ]

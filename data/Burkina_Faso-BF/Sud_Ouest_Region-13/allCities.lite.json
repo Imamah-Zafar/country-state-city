@@ -2,36 +2,71 @@
    {
       "name": "Batié",
       "countryCode": "BF",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "باتي"
+         }
+      ]
    },
    {
       "name": "Dano",
       "countryCode": "BF",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "دانو"
+         }
+      ]
    },
    {
       "name": "Diébougou",
       "countryCode": "BF",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "ديبوجو"
+         }
+      ]
    },
    {
       "name": "Province de la Bougouriba",
       "countryCode": "BF",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "إقليم بوقريبة"
+         }
+      ]
    },
    {
       "name": "Province du Ioba",
       "countryCode": "BF",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "مقاطعة دو إيوبا"
+         }
+      ]
    },
    {
       "name": "Province du Noumbièl",
       "countryCode": "BF",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "مقاطعة دو نومبيل"
+         }
+      ]
    },
    {
       "name": "Province du Poni",
       "countryCode": "BF",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "مقاطعة دو بوني"
+         }
+      ]
    }
 ]

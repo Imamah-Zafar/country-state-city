@@ -2,16 +2,31 @@
    {
       "name": "Goundi",
       "countryCode": "TD",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "جوندي"
+         }
+      ]
    },
    {
       "name": "Koumra",
       "countryCode": "TD",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "كومرا"
+         }
+      ]
    },
    {
       "name": "Moïssala",
       "countryCode": "TD",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "مويسالا"
+         }
+      ]
    }
 ]

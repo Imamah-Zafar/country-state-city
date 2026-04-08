@@ -4,13 +4,23 @@
       "countryCode": "QA",
       "stateCode": "KH",
       "latitude": "25.82882000",
-      "longitude": "51.24567000"
+      "longitude": "51.24567000",
+      "locales": [
+         {
+            "AR": "الغويرية"
+         }
+      ]
    },
    {
       "name": "Al Khawr",
       "countryCode": "QA",
       "stateCode": "KH",
       "latitude": "25.68389000",
-      "longitude": "51.50583000"
+      "longitude": "51.50583000",
+      "locales": [
+         {
+            "AR": "الخور"
+         }
+      ]
    }
 ]

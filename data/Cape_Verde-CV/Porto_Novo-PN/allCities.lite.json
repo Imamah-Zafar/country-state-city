@@ -2,6 +2,11 @@
    {
       "name": "Porto Novo",
       "countryCode": "CV",
-      "stateCode": "PN"
+      "stateCode": "PN",
+      "locales": [
+         {
+            "AR": "بورتو نوفو"
+         }
+      ]
    }
 ]

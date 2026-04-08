@@ -2,246 +2,491 @@
    {
       "name": "Aadorf",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "ادورف"
+         }
+      ]
    },
    {
       "name": "Affeltrangen",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "أفيلترانجن"
+         }
+      ]
    },
    {
       "name": "Altnau",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "ألتناو"
+         }
+      ]
    },
    {
       "name": "Amriswil",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "أمريسويل"
+         }
+      ]
    },
    {
       "name": "Arbon",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "أربون"
+         }
+      ]
    },
    {
       "name": "Arbon District",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "منطقة اربون"
+         }
+      ]
    },
    {
       "name": "Berg",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "بيرج"
+         }
+      ]
    },
    {
       "name": "Bottighofen",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "بوتيغوفن"
+         }
+      ]
    },
    {
       "name": "Bürglen",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "بورغلين"
+         }
+      ]
    },
    {
       "name": "Diessenhofen",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "ديسنهوفن"
+         }
+      ]
    },
    {
       "name": "Egnach",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "إجناخ"
+         }
+      ]
    },
    {
       "name": "Erlen",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "إرلين"
+         }
+      ]
    },
    {
       "name": "Ermatingen",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "إرماتنغن"
+         }
+      ]
    },
    {
       "name": "Eschenz",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "إشنز"
+         }
+      ]
    },
    {
       "name": "Eschlikon",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "إشليكون"
+         }
+      ]
    },
    {
       "name": "Fischingen",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "فيشينغن"
+         }
+      ]
    },
    {
       "name": "Frauenfeld",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "فراونفيلد"
+         }
+      ]
    },
    {
       "name": "Frauenfeld District",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "منطقة فراونفيلد"
+         }
+      ]
    },
    {
       "name": "Gachnang",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "جاشنانج"
+         }
+      ]
    },
    {
       "name": "Gottlieben",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "جوتليبن"
+         }
+      ]
    },
    {
       "name": "Güttingen",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "غوتنغن"
+         }
+      ]
    },
    {
       "name": "Homburg",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "هومبورغ"
+         }
+      ]
    },
    {
       "name": "Hüttwilen",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "هوتويلين"
+         }
+      ]
    },
    {
       "name": "Kreuzlingen",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "كروزلينجن"
+         }
+      ]
    },
    {
       "name": "Kreuzlingen District",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "منطقة كروزلينجن"
+         }
+      ]
    },
    {
       "name": "Langrickenbach",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "لانجريكنباخ"
+         }
+      ]
    },
    {
       "name": "Matzingen",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "ماتزينجن"
+         }
+      ]
    },
    {
       "name": "Märstetten-Dorf",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "مارستيتن دورف"
+         }
+      ]
    },
    {
       "name": "Müllheim",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "مولهايم"
+         }
+      ]
    },
    {
       "name": "Münchwilen",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "مونشفايلن"
+         }
+      ]
    },
    {
       "name": "Münchwilen District",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "منطقة مونشفايلن"
+         }
+      ]
    },
    {
       "name": "Münsterlingen",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "مونسترلينغن"
+         }
+      ]
    },
    {
       "name": "Pfyn",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "بفين"
+         }
+      ]
    },
    {
       "name": "Rickenbach bei Wil",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "ريكنباخ باي ويل"
+         }
+      ]
    },
    {
       "name": "Roggwil",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "روجوويل"
+         }
+      ]
    },
    {
       "name": "Romanshorn",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "رومانشورن"
+         }
+      ]
    },
    {
       "name": "Salmsach",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "سالمساش"
+         }
+      ]
    },
    {
       "name": "Sirnach",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "سيرناخ"
+         }
+      ]
    },
    {
       "name": "Steckborn",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "ستكبورن"
+         }
+      ]
    },
    {
       "name": "Stettfurt",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "ستيتفورت"
+         }
+      ]
    },
    {
       "name": "Sulgen",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "سولجين"
+         }
+      ]
    },
    {
       "name": "Thundorf",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "ثندورف"
+         }
+      ]
    },
    {
       "name": "Tägerwilen",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "تاجيرويلين"
+         }
+      ]
    },
    {
       "name": "Uttwil",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "أوتويل"
+         }
+      ]
    },
    {
       "name": "Wagenhausen",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "فاجنهاوزن"
+         }
+      ]
    },
    {
       "name": "Weinfelden",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "وينفيلدن"
+         }
+      ]
    },
    {
       "name": "Weinfelden District",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "منطقة وينفيلدين"
+         }
+      ]
    },
    {
       "name": "Wigoltingen",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "ويجولتينجن"
+         }
+      ]
    },
    {
       "name": "Wängi",
       "countryCode": "CH",
-      "stateCode": "TG"
+      "stateCode": "TG",
+      "locales": [
+         {
+            "AR": "وانجي"
+         }
+      ]
    }
 ]

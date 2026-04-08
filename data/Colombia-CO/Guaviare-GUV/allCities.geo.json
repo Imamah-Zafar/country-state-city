@@ -4,27 +4,47 @@
       "countryCode": "CO",
       "stateCode": "GUV",
       "latitude": "1.95960000",
-      "longitude": "-72.65315000"
+      "longitude": "-72.65315000",
+      "locales": [
+         {
+            "AR": "كالامار"
+         }
+      ]
    },
    {
       "name": "El Retorno",
       "countryCode": "CO",
       "stateCode": "GUV",
       "latitude": "2.33022000",
-      "longitude": "-72.62765000"
+      "longitude": "-72.62765000",
+      "locales": [
+         {
+            "AR": "إل ريتورنو"
+         }
+      ]
    },
    {
       "name": "Miraflores",
       "countryCode": "CO",
       "stateCode": "GUV",
       "latitude": "1.33667000",
-      "longitude": "-71.95111000"
+      "longitude": "-71.95111000",
+      "locales": [
+         {
+            "AR": "ميرافلوريس"
+         }
+      ]
    },
    {
       "name": "San José del Guaviare",
       "countryCode": "CO",
       "stateCode": "GUV",
       "latitude": "2.57286000",
-      "longitude": "-72.64591000"
+      "longitude": "-72.64591000",
+      "locales": [
+         {
+            "AR": "سان خوسيه ديل جوافياري"
+         }
+      ]
    }
 ]

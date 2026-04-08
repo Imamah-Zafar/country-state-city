@@ -2,6 +2,11 @@
    {
       "name": "Hsinchu",
       "countryCode": "TW",
-      "stateCode": "HSQ"
+      "stateCode": "HSQ",
+      "locales": [
+         {
+            "AR": "هسينشو"
+         }
+      ]
    }
 ]

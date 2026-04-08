@@ -2,71 +2,141 @@
    {
       "name": "Abraka",
       "countryCode": "NG",
-      "stateCode": "DE"
+      "stateCode": "DE",
+      "locales": [
+         {
+            "AR": "أبركا"
+         }
+      ]
    },
    {
       "name": "Agbor",
       "countryCode": "NG",
-      "stateCode": "DE"
+      "stateCode": "DE",
+      "locales": [
+         {
+            "AR": "أغبور"
+         }
+      ]
    },
    {
       "name": "Asaba",
       "countryCode": "NG",
-      "stateCode": "DE"
+      "stateCode": "DE",
+      "locales": [
+         {
+            "AR": "اسابا"
+         }
+      ]
    },
    {
       "name": "Bomadi",
       "countryCode": "NG",
-      "stateCode": "DE"
+      "stateCode": "DE",
+      "locales": [
+         {
+            "AR": "بومادي"
+         }
+      ]
    },
    {
       "name": "Burutu",
       "countryCode": "NG",
-      "stateCode": "DE"
+      "stateCode": "DE",
+      "locales": [
+         {
+            "AR": "بوروتو"
+         }
+      ]
    },
    {
       "name": "Kwale",
       "countryCode": "NG",
-      "stateCode": "DE"
+      "stateCode": "DE",
+      "locales": [
+         {
+            "AR": "كوالي"
+         }
+      ]
    },
    {
       "name": "Obiaruku",
       "countryCode": "NG",
-      "stateCode": "DE"
+      "stateCode": "DE",
+      "locales": [
+         {
+            "AR": "أوبياروكو"
+         }
+      ]
    },
    {
       "name": "Ogwashi-Uku",
       "countryCode": "NG",
-      "stateCode": "DE"
+      "stateCode": "DE",
+      "locales": [
+         {
+            "AR": "أوجواشي أوكو"
+         }
+      ]
    },
    {
       "name": "Orerokpe",
       "countryCode": "NG",
-      "stateCode": "DE"
+      "stateCode": "DE",
+      "locales": [
+         {
+            "AR": "أوريروكبي"
+         }
+      ]
    },
    {
       "name": "Patani",
       "countryCode": "NG",
-      "stateCode": "DE"
+      "stateCode": "DE",
+      "locales": [
+         {
+            "AR": "باتاني"
+         }
+      ]
    },
    {
       "name": "Sapele",
       "countryCode": "NG",
-      "stateCode": "DE"
+      "stateCode": "DE",
+      "locales": [
+         {
+            "AR": "سبيلي"
+         }
+      ]
    },
    {
       "name": "Ughelli",
       "countryCode": "NG",
-      "stateCode": "DE"
+      "stateCode": "DE",
+      "locales": [
+         {
+            "AR": "أوغيلي"
+         }
+      ]
    },
    {
       "name": "Umunede",
       "countryCode": "NG",
-      "stateCode": "DE"
+      "stateCode": "DE",
+      "locales": [
+         {
+            "AR": "أوموندي"
+         }
+      ]
    },
    {
       "name": "Warri",
       "countryCode": "NG",
-      "stateCode": "DE"
+      "stateCode": "DE",
+      "locales": [
+         {
+            "AR": "واري"
+         }
+      ]
    }
 ]

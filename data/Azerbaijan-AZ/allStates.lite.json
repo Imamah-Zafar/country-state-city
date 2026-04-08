@@ -2,376 +2,751 @@
    {
       "name": "Absheron District",
       "isoCode": "ABS",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة ابشيرون"
+         }
+      ]
    },
    {
       "name": "Agstafa District",
       "isoCode": "AGA",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة أغستافا"
+         }
+      ]
    },
    {
       "name": "Aghjabadi District",
       "isoCode": "AGC",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة اغجابادي"
+         }
+      ]
    },
    {
       "name": "Agdam District",
       "isoCode": "AGM",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة أغدام"
+         }
+      ]
    },
    {
       "name": "Agdash District",
       "isoCode": "AGS",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة أكداش"
+         }
+      ]
    },
    {
       "name": "Agsu District",
       "isoCode": "AGU",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة اجسو"
+         }
+      ]
    },
    {
       "name": "Astara District",
       "isoCode": "AST",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة أستارا"
+         }
+      ]
    },
    {
       "name": "Baku",
       "isoCode": "BA",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "باكو"
+         }
+      ]
    },
    {
       "name": "Babek District",
       "isoCode": "BAB",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة بابك"
+         }
+      ]
    },
    {
       "name": "Balakan District",
       "isoCode": "BAL",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة بالاكان"
+         }
+      ]
    },
    {
       "name": "Barda District",
       "isoCode": "BAR",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة بردا"
+         }
+      ]
    },
    {
       "name": "Beylagan District",
       "isoCode": "BEY",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة بيلجان"
+         }
+      ]
    },
    {
       "name": "Bilasuvar District",
       "isoCode": "BIL",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة بيلاسوفار"
+         }
+      ]
    },
    {
       "name": "Jabrayil District",
       "isoCode": "CAB",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة جبرائيل"
+         }
+      ]
    },
    {
       "name": "Jalilabad District",
       "isoCode": "CAL",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة جليل آباد"
+         }
+      ]
    },
    {
       "name": "Julfa District",
       "isoCode": "CUL",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة الجلفا"
+         }
+      ]
    },
    {
       "name": "Dashkasan District",
       "isoCode": "DAS",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة داشكاسان"
+         }
+      ]
    },
    {
       "name": "Fizuli District",
       "isoCode": "FUZ",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة فيزولي"
+         }
+      ]
    },
    {
       "name": "Ganja",
       "isoCode": "GA",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "غانجا"
+         }
+      ]
    },
    {
       "name": "Gədəbəy",
       "isoCode": "GAD",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "جيد"
+         }
+      ]
    },
    {
       "name": "Goranboy District",
       "isoCode": "GOR",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة جورانبوي"
+         }
+      ]
    },
    {
       "name": "Goychay",
       "isoCode": "GOY",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "جويتشاي"
+         }
+      ]
    },
    {
       "name": "Goygol District",
       "isoCode": "GYG",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة جويجول"
+         }
+      ]
    },
    {
       "name": "Hajigabul District",
       "isoCode": "HAC",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة حاجيجابول"
+         }
+      ]
    },
    {
       "name": "Imishli District",
       "isoCode": "IMI",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة إميشلي"
+         }
+      ]
    },
    {
       "name": "Ismailli District",
       "isoCode": "ISM",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "حي الإسماعيلي"
+         }
+      ]
    },
    {
       "name": "Kalbajar District",
       "isoCode": "KAL",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة كلبجار"
+         }
+      ]
    },
    {
       "name": "Kangarli District",
       "isoCode": "KAN",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة كانجارلي"
+         }
+      ]
    },
    {
       "name": "Kurdamir District",
       "isoCode": "KUR",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة كوردمير"
+         }
+      ]
    },
    {
       "name": "Lankaran District",
       "isoCode": "LA",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة لانكاران"
+         }
+      ]
    },
    {
       "name": "Lachin District",
       "isoCode": "LAC",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة لاتشين"
+         }
+      ]
    },
    {
       "name": "Lankaran",
       "isoCode": "LAN",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "لانكاران"
+         }
+      ]
    },
    {
       "name": "Lerik District",
       "isoCode": "LER",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة ليريك"
+         }
+      ]
    },
    {
       "name": "Masally District",
       "isoCode": "MAS",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة مسالي"
+         }
+      ]
    },
    {
       "name": "Mingachevir",
       "isoCode": "MI",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "مينجافير"
+         }
+      ]
    },
    {
       "name": "Neftchala District",
       "isoCode": "NEF",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة نيفتشالا"
+         }
+      ]
    },
    {
       "name": "Nakhchivan Autonomous Republic",
       "isoCode": "NX",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "جمهورية ناختشيفان المتمتعة بالحكم الذاتي"
+         }
+      ]
    },
    {
       "name": "Oghuz District",
       "isoCode": "OGU",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة أوغوز"
+         }
+      ]
    },
    {
       "name": "Ordubad District",
       "isoCode": "ORD",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة أوردوباد"
+         }
+      ]
    },
    {
       "name": "Qabala District",
       "isoCode": "QAB",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة قبالا"
+         }
+      ]
    },
    {
       "name": "Qakh District",
       "isoCode": "QAX",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة قاخ"
+         }
+      ]
    },
    {
       "name": "Qazakh District",
       "isoCode": "QAZ",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة قازاخ"
+         }
+      ]
    },
    {
       "name": "Quba District",
       "isoCode": "QBA",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة قباء"
+         }
+      ]
    },
    {
       "name": "Qubadli District",
       "isoCode": "QBI",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة قوبادلي"
+         }
+      ]
    },
    {
       "name": "Gobustan District",
       "isoCode": "QOB",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة قوبوستان"
+         }
+      ]
    },
    {
       "name": "Qusar District",
       "isoCode": "QUS",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة قوصار"
+         }
+      ]
    },
    {
       "name": "Shaki",
       "isoCode": "SA",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "شاكي"
+         }
+      ]
    },
    {
       "name": "Sabirabad District",
       "isoCode": "SAB",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة صبر آباد"
+         }
+      ]
    },
    {
       "name": "Sadarak District",
       "isoCode": "SAD",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة ساداراك"
+         }
+      ]
    },
    {
       "name": "Shahbuz District",
       "isoCode": "SAH",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة شهبوز"
+         }
+      ]
    },
    {
       "name": "Shaki District",
       "isoCode": "SAK",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة شاكي"
+         }
+      ]
    },
    {
       "name": "Salyan District",
       "isoCode": "SAL",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة ساليان"
+         }
+      ]
    },
    {
       "name": "Sharur District",
       "isoCode": "SAR",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة شرور"
+         }
+      ]
    },
    {
       "name": "Saatly District",
       "isoCode": "SAT",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة ساتلي"
+         }
+      ]
    },
    {
       "name": "Shabran District",
       "isoCode": "SBN",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "حي الشبران"
+         }
+      ]
    },
    {
       "name": "Siazan District",
       "isoCode": "SIY",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة سيازان"
+         }
+      ]
    },
    {
       "name": "Shamkir District",
       "isoCode": "SKR",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة شمكير"
+         }
+      ]
    },
    {
       "name": "Sumqayit",
       "isoCode": "SM",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "سومقاييت"
+         }
+      ]
    },
    {
       "name": "Shamakhi District",
       "isoCode": "SMI",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة الشماخي"
+         }
+      ]
    },
    {
       "name": "Samukh District",
       "isoCode": "SMX",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة ساموخ"
+         }
+      ]
    },
    {
       "name": "Shirvan",
       "isoCode": "SR",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "شيرفان"
+         }
+      ]
    },
    {
       "name": "Shusha District",
       "isoCode": "SUS",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة شوشا"
+         }
+      ]
    },
    {
       "name": "Tartar District",
       "isoCode": "TAR",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة التتر"
+         }
+      ]
    },
    {
       "name": "Tovuz District",
       "isoCode": "TOV",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة توفوز"
+         }
+      ]
    },
    {
       "name": "Ujar District",
       "isoCode": "UCA",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة أوجار"
+         }
+      ]
    },
    {
       "name": "Khachmaz District",
       "isoCode": "XAC",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة خاشماز"
+         }
+      ]
    },
    {
       "name": "Khojali District",
       "isoCode": "XCI",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة خوجالي"
+         }
+      ]
    },
    {
       "name": "Khizi District",
       "isoCode": "XIZ",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة خيزي"
+         }
+      ]
    },
    {
       "name": "Martuni",
       "isoCode": "XVD",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "مارتوني"
+         }
+      ]
    },
    {
       "name": "Yardymli District",
       "isoCode": "YAR",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة يارديملي"
+         }
+      ]
    },
    {
       "name": "Yevlakh",
       "isoCode": "YE",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "يفلاخ"
+         }
+      ]
    },
    {
       "name": "Yevlakh District",
       "isoCode": "YEV",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة يفلاخ"
+         }
+      ]
    },
    {
       "name": "Zangilan District",
       "isoCode": "ZAN",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة زنجيلان"
+         }
+      ]
    },
    {
       "name": "Zaqatala District",
       "isoCode": "ZAQ",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة زقتالة"
+         }
+      ]
    },
    {
       "name": "Zardab District",
       "isoCode": "ZAR",
-      "countryCode": "AZ"
+      "countryCode": "AZ",
+      "locales": [
+         {
+            "AR": "منطقة زردب"
+         }
+      ]
    }
 ]

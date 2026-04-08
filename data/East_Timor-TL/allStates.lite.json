@@ -2,61 +2,121 @@
    {
       "name": "Aileu municipality",
       "isoCode": "AL",
-      "countryCode": "TL"
+      "countryCode": "TL",
+      "locales": [
+         {
+            "AR": "بلدية إيليو"
+         }
+      ]
    },
    {
       "name": "Ainaro Municipality",
       "isoCode": "AN",
-      "countryCode": "TL"
+      "countryCode": "TL",
+      "locales": [
+         {
+            "AR": "بلدية عينارو"
+         }
+      ]
    },
    {
       "name": "Baucau Municipality",
       "isoCode": "BA",
-      "countryCode": "TL"
+      "countryCode": "TL",
+      "locales": [
+         {
+            "AR": "بلدية باكاو"
+         }
+      ]
    },
    {
       "name": "Bobonaro Municipality",
       "isoCode": "BO",
-      "countryCode": "TL"
+      "countryCode": "TL",
+      "locales": [
+         {
+            "AR": "بلدية بوبونارو"
+         }
+      ]
    },
    {
       "name": "Cova Lima Municipality",
       "isoCode": "CO",
-      "countryCode": "TL"
+      "countryCode": "TL",
+      "locales": [
+         {
+            "AR": "بلدية كوفا ليما"
+         }
+      ]
    },
    {
       "name": "Dili municipality",
       "isoCode": "DI",
-      "countryCode": "TL"
+      "countryCode": "TL",
+      "locales": [
+         {
+            "AR": "بلدية ديلي"
+         }
+      ]
    },
    {
       "name": "Ermera District",
       "isoCode": "ER",
-      "countryCode": "TL"
+      "countryCode": "TL",
+      "locales": [
+         {
+            "AR": "منطقة إرميرا"
+         }
+      ]
    },
    {
       "name": "Lautém Municipality",
       "isoCode": "LA",
-      "countryCode": "TL"
+      "countryCode": "TL",
+      "locales": [
+         {
+            "AR": "بلدية لوتيم"
+         }
+      ]
    },
    {
       "name": "Liquiçá Municipality",
       "isoCode": "LI",
-      "countryCode": "TL"
+      "countryCode": "TL",
+      "locales": [
+         {
+            "AR": "بلدية ليكيسا"
+         }
+      ]
    },
    {
       "name": "Manufahi Municipality",
       "isoCode": "MF",
-      "countryCode": "TL"
+      "countryCode": "TL",
+      "locales": [
+         {
+            "AR": "بلدية منوفاهي"
+         }
+      ]
    },
    {
       "name": "Manatuto District",
       "isoCode": "MT",
-      "countryCode": "TL"
+      "countryCode": "TL",
+      "locales": [
+         {
+            "AR": "منطقة ماناتوتو"
+         }
+      ]
    },
    {
       "name": "Viqueque Municipality",
       "isoCode": "VI",
-      "countryCode": "TL"
+      "countryCode": "TL",
+      "locales": [
+         {
+            "AR": "بلدية فيكيكي"
+         }
+      ]
    }
 ]

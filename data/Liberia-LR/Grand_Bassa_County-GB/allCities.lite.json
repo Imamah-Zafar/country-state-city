@@ -2,6 +2,11 @@
    {
       "name": "Buchanan",
       "countryCode": "LR",
-      "stateCode": "GB"
+      "stateCode": "GB",
+      "locales": [
+         {
+            "AR": "بوكانان"
+         }
+      ]
    }
 ]

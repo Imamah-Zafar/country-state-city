@@ -2,6 +2,11 @@
    {
       "name": "Takamaka",
       "countryCode": "SC",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "تاكاماكا"
+         }
+      ]
    }
 ]

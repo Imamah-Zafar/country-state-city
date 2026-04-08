@@ -2,26 +2,51 @@
    {
       "name": "Adams Morgan",
       "countryCode": "US",
-      "stateCode": "DC"
+      "stateCode": "DC",
+      "locales": [
+         {
+            "AR": "ادامز مورغان"
+         }
+      ]
    },
    {
       "name": "Bloomingdale",
       "countryCode": "US",
-      "stateCode": "DC"
+      "stateCode": "DC",
+      "locales": [
+         {
+            "AR": "بلومينغديل"
+         }
+      ]
    },
    {
       "name": "Chevy Chase",
       "countryCode": "US",
-      "stateCode": "DC"
+      "stateCode": "DC",
+      "locales": [
+         {
+            "AR": "تشيفي تشيس"
+         }
+      ]
    },
    {
       "name": "Shaw",
       "countryCode": "US",
-      "stateCode": "DC"
+      "stateCode": "DC",
+      "locales": [
+         {
+            "AR": "شو"
+         }
+      ]
    },
    {
       "name": "Washington, D.C.",
       "countryCode": "US",
-      "stateCode": "DC"
+      "stateCode": "DC",
+      "locales": [
+         {
+            "AR": "واشنطن العاصمة"
+         }
+      ]
    }
 ]

@@ -4,69 +4,119 @@
       "isoCode": "BR",
       "countryCode": "SR",
       "latitude": "4.77102470",
-      "longitude": "-55.04933750"
+      "longitude": "-55.04933750",
+      "locales": [
+         {
+            "AR": "منطقة بروكوبوندو"
+         }
+      ]
    },
    {
       "name": "Commewijne District",
       "isoCode": "CM",
       "countryCode": "SR",
       "latitude": "5.74021100",
-      "longitude": "-54.87312190"
+      "longitude": "-54.87312190",
+      "locales": [
+         {
+            "AR": "منطقة كومويجني"
+         }
+      ]
    },
    {
       "name": "Coronie District",
       "isoCode": "CR",
       "countryCode": "SR",
       "latitude": "5.69432710",
-      "longitude": "-56.29293810"
+      "longitude": "-56.29293810",
+      "locales": [
+         {
+            "AR": "منطقة كوروني"
+         }
+      ]
    },
    {
       "name": "Marowijne District",
       "isoCode": "MA",
       "countryCode": "SR",
       "latitude": "5.62681280",
-      "longitude": "-54.25931180"
+      "longitude": "-54.25931180",
+      "locales": [
+         {
+            "AR": "منطقة ماروين"
+         }
+      ]
    },
    {
       "name": "Nickerie District",
       "isoCode": "NI",
       "countryCode": "SR",
       "latitude": "5.58554690",
-      "longitude": "-56.83111170"
+      "longitude": "-56.83111170",
+      "locales": [
+         {
+            "AR": "منطقة نيكيري"
+         }
+      ]
    },
    {
       "name": "Paramaribo District",
       "isoCode": "PM",
       "countryCode": "SR",
       "latitude": "5.85203550",
-      "longitude": "-55.20382780"
+      "longitude": "-55.20382780",
+      "locales": [
+         {
+            "AR": "منطقة باراماريبو"
+         }
+      ]
    },
    {
       "name": "Para District",
       "isoCode": "PR",
       "countryCode": "SR",
       "latitude": "5.48173180",
-      "longitude": "-55.22592070"
+      "longitude": "-55.22592070",
+      "locales": [
+         {
+            "AR": "منطقة بارا"
+         }
+      ]
    },
    {
       "name": "Saramacca District",
       "isoCode": "SA",
       "countryCode": "SR",
       "latitude": "5.72408130",
-      "longitude": "-55.66896360"
+      "longitude": "-55.66896360",
+      "locales": [
+         {
+            "AR": "منطقة ساراماكا"
+         }
+      ]
    },
    {
       "name": "Sipaliwini District",
       "isoCode": "SI",
       "countryCode": "SR",
       "latitude": "3.65673820",
-      "longitude": "-56.20353870"
+      "longitude": "-56.20353870",
+      "locales": [
+         {
+            "AR": "منطقة سيباليويني"
+         }
+      ]
    },
    {
       "name": "Wanica District",
       "isoCode": "WA",
       "countryCode": "SR",
       "latitude": "5.73237620",
-      "longitude": "-55.27012350"
+      "longitude": "-55.27012350",
+      "locales": [
+         {
+            "AR": "منطقة وانيكا"
+         }
+      ]
    }
 ]

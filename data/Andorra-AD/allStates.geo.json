@@ -4,48 +4,83 @@
       "isoCode": "02",
       "countryCode": "AD",
       "latitude": "42.59782490",
-      "longitude": "1.65663770"
+      "longitude": "1.65663770",
+      "locales": [
+         {
+            "AR": "كانيلو"
+         }
+      ]
    },
    {
       "name": "Encamp",
       "isoCode": "03",
       "countryCode": "AD",
       "latitude": "42.53597640",
-      "longitude": "1.58367730"
+      "longitude": "1.58367730",
+      "locales": [
+         {
+            "AR": "انكامب"
+         }
+      ]
    },
    {
       "name": "La Massana",
       "isoCode": "04",
       "countryCode": "AD",
       "latitude": "42.54562500",
-      "longitude": "1.51473920"
+      "longitude": "1.51473920",
+      "locales": [
+         {
+            "AR": "لا ماسانا"
+         }
+      ]
    },
    {
       "name": "Ordino",
       "isoCode": "05",
       "countryCode": "AD",
       "latitude": "42.59944330",
-      "longitude": "1.54023270"
+      "longitude": "1.54023270",
+      "locales": [
+         {
+            "AR": "أوردينو"
+         }
+      ]
    },
    {
       "name": "Sant Julià de Lòria",
       "isoCode": "06",
       "countryCode": "AD",
       "latitude": "42.45296310",
-      "longitude": "1.49182350"
+      "longitude": "1.49182350",
+      "locales": [
+         {
+            "AR": "سانت جوليا دي لوريا"
+         }
+      ]
    },
    {
       "name": "Andorra la Vella",
       "isoCode": "07",
       "countryCode": "AD",
       "latitude": "42.50631740",
-      "longitude": "1.52183550"
+      "longitude": "1.52183550",
+      "locales": [
+         {
+            "AR": "أندورا لا فيلا"
+         }
+      ]
    },
    {
       "name": "Escaldes-Engordany",
       "isoCode": "08",
       "countryCode": "AD",
       "latitude": "42.49093790",
-      "longitude": "1.58869660"
+      "longitude": "1.58869660",
+      "locales": [
+         {
+            "AR": "إسكالديس-إنجورداني"
+         }
+      ]
    }
 ]

@@ -2,26 +2,51 @@
    {
       "name": "Bojane",
       "countryCode": "MK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "بويجان"
+         }
+      ]
    },
    {
       "name": "Dračevo",
       "countryCode": "MK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "دراتشيفو"
+         }
+      ]
    },
    {
       "name": "Ljubin",
       "countryCode": "MK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "ليوبين"
+         }
+      ]
    },
    {
       "name": "Saraj",
       "countryCode": "MK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "سراج"
+         }
+      ]
    },
    {
       "name": "Usje",
       "countryCode": "MK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "Usje"
+         }
+      ]
    }
 ]

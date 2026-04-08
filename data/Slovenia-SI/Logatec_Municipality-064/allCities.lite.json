@@ -2,6 +2,11 @@
    {
       "name": "Logatec",
       "countryCode": "SI",
-      "stateCode": "064"
+      "stateCode": "064",
+      "locales": [
+         {
+            "AR": "لوجيتيك"
+         }
+      ]
    }
 ]

@@ -2,11 +2,21 @@
    {
       "name": "Maua",
       "countryCode": "KE",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "ماوا"
+         }
+      ]
    },
    {
       "name": "Meru",
       "countryCode": "KE",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "ميرو"
+         }
+      ]
    }
 ]

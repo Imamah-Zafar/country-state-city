@@ -2,6 +2,11 @@
    {
       "name": "Miaoli",
       "countryCode": "TW",
-      "stateCode": "MIA"
+      "stateCode": "MIA",
+      "locales": [
+         {
+            "AR": "مياولي"
+         }
+      ]
    }
 ]

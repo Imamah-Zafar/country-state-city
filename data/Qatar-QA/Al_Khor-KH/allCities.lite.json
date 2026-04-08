@@ -2,11 +2,21 @@
    {
       "name": "Al Ghuwayrīyah",
       "countryCode": "QA",
-      "stateCode": "KH"
+      "stateCode": "KH",
+      "locales": [
+         {
+            "AR": "الغويرية"
+         }
+      ]
    },
    {
       "name": "Al Khawr",
       "countryCode": "QA",
-      "stateCode": "KH"
+      "stateCode": "KH",
+      "locales": [
+         {
+            "AR": "الخور"
+         }
+      ]
    }
 ]

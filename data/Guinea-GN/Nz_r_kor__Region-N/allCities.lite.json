@@ -2,46 +2,91 @@
    {
       "name": "Beyla",
       "countryCode": "GN",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "بيلا"
+         }
+      ]
    },
    {
       "name": "Beyla Prefecture",
       "countryCode": "GN",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "ولاية بيلا"
+         }
+      ]
    },
    {
       "name": "Gueckedou",
       "countryCode": "GN",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "جويكيدو"
+         }
+      ]
    },
    {
       "name": "Lola",
       "countryCode": "GN",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "لولا"
+         }
+      ]
    },
    {
       "name": "Macenta",
       "countryCode": "GN",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "ماسينتا"
+         }
+      ]
    },
    {
       "name": "Nzerekore Prefecture",
       "countryCode": "GN",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "محافظة نزيريكوري"
+         }
+      ]
    },
    {
       "name": "Nzérékoré",
       "countryCode": "GN",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "نزيريكوري"
+         }
+      ]
    },
    {
       "name": "Préfecture de Guékédou",
       "countryCode": "GN",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "محافظة غويكيدو"
+         }
+      ]
    },
    {
       "name": "Yomou",
       "countryCode": "GN",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "يومو"
+         }
+      ]
    }
 ]

@@ -4,48 +4,83 @@
       "countryCode": "KG",
       "stateCode": "Y",
       "latitude": "42.49948000",
-      "longitude": "78.52702000"
+      "longitude": "78.52702000",
+      "locales": [
+         {
+            "AR": "آك سو"
+         }
+      ]
    },
    {
       "name": "Balykchy",
       "countryCode": "KG",
       "stateCode": "Y",
       "latitude": "42.46017000",
-      "longitude": "76.18709000"
+      "longitude": "76.18709000",
+      "locales": [
+         {
+            "AR": "باليكتشي"
+         }
+      ]
    },
    {
       "name": "Cholpon-Ata",
       "countryCode": "KG",
       "stateCode": "Y",
       "latitude": "42.64944000",
-      "longitude": "77.08225000"
+      "longitude": "77.08225000",
+      "locales": [
+         {
+            "AR": "شولبون آتا"
+         }
+      ]
    },
    {
       "name": "Kadzhi-Say",
       "countryCode": "KG",
       "stateCode": "Y",
       "latitude": "42.14107000",
-      "longitude": "77.17848000"
+      "longitude": "77.17848000",
+      "locales": [
+         {
+            "AR": "كادجي قل"
+         }
+      ]
    },
    {
       "name": "Karakol",
       "countryCode": "KG",
       "stateCode": "Y",
       "latitude": "42.49068000",
-      "longitude": "78.39362000"
+      "longitude": "78.39362000",
+      "locales": [
+         {
+            "AR": "كاراكول"
+         }
+      ]
    },
    {
       "name": "Kyzyl-Suu",
       "countryCode": "KG",
       "stateCode": "Y",
       "latitude": "42.34211000",
-      "longitude": "78.00644000"
+      "longitude": "78.00644000",
+      "locales": [
+         {
+            "AR": "كيزيل سو"
+         }
+      ]
    },
    {
       "name": "Tyup",
       "countryCode": "KG",
       "stateCode": "Y",
       "latitude": "42.72760000",
-      "longitude": "78.36476000"
+      "longitude": "78.36476000",
+      "locales": [
+         {
+            "AR": "نوع"
+         }
+      ]
    }
 ]

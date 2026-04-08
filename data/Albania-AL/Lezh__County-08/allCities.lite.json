@@ -2,61 +2,121 @@
    {
       "name": "Bashkia Kurbin",
       "countryCode": "AL",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "باشكيا كوربين"
+         }
+      ]
    },
    {
       "name": "Bashkia Lezhë",
       "countryCode": "AL",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "باشكيا ليجي"
+         }
+      ]
    },
    {
       "name": "Bashkia Mirditë",
       "countryCode": "AL",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "باشكيا ميرديت"
+         }
+      ]
    },
    {
       "name": "Kurbnesh",
       "countryCode": "AL",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "كوربنيش"
+         }
+      ]
    },
    {
       "name": "Laç",
       "countryCode": "AL",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "لاك"
+         }
+      ]
    },
    {
       "name": "Lezhë",
       "countryCode": "AL",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "ليجي"
+         }
+      ]
    },
    {
       "name": "Mamurras",
       "countryCode": "AL",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "معمورة"
+         }
+      ]
    },
    {
       "name": "Milot",
       "countryCode": "AL",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "ميلوت"
+         }
+      ]
    },
    {
       "name": "Rrethi i Kurbinit",
       "countryCode": "AL",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "ريثي وكوربينيت"
+         }
+      ]
    },
    {
       "name": "Rrëshen",
       "countryCode": "AL",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "ريشين"
+         }
+      ]
    },
    {
       "name": "Rubik",
       "countryCode": "AL",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "روبيك"
+         }
+      ]
    },
    {
       "name": "Shëngjin",
       "countryCode": "AL",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "شينغجين"
+         }
+      ]
    }
 ]

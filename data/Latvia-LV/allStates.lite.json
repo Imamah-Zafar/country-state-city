@@ -2,591 +2,1181 @@
    {
       "name": "Aglona Municipality",
       "isoCode": "001",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية أجلونا"
+         }
+      ]
    },
    {
       "name": "Aizkraukle Municipality",
       "isoCode": "002",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية ايزكروكلي"
+         }
+      ]
    },
    {
       "name": "Aizpute Municipality",
       "isoCode": "003",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية أيزبوت"
+         }
+      ]
    },
    {
       "name": "Aknīste Municipality",
       "isoCode": "004",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية أكنيستي"
+         }
+      ]
    },
    {
       "name": "Aloja Municipality",
       "isoCode": "005",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية ألوجا"
+         }
+      ]
    },
    {
       "name": "Alsunga Municipality",
       "isoCode": "006",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية ألسونجا"
+         }
+      ]
    },
    {
       "name": "Alūksne Municipality",
       "isoCode": "007",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية ألوكسني"
+         }
+      ]
    },
    {
       "name": "Amata Municipality",
       "isoCode": "008",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية أماتا"
+         }
+      ]
    },
    {
       "name": "Ape Municipality",
       "isoCode": "009",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية القرد"
+         }
+      ]
    },
    {
       "name": "Auce Municipality",
       "isoCode": "010",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية أوس"
+         }
+      ]
    },
    {
       "name": "Babīte Municipality",
       "isoCode": "012",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية بابيتي"
+         }
+      ]
    },
    {
       "name": "Baldone Municipality",
       "isoCode": "013",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية بالدون"
+         }
+      ]
    },
    {
       "name": "Baltinava Municipality",
       "isoCode": "014",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية بالتينافا"
+         }
+      ]
    },
    {
       "name": "Balvi Municipality",
       "isoCode": "015",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية بالفي"
+         }
+      ]
    },
    {
       "name": "Bauska Municipality",
       "isoCode": "016",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية باوسكا"
+         }
+      ]
    },
    {
       "name": "Beverīna Municipality",
       "isoCode": "017",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية بيفيرينا"
+         }
+      ]
    },
    {
       "name": "Brocēni Municipality",
       "isoCode": "018",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية بروتشيني"
+         }
+      ]
    },
    {
       "name": "Burtnieki Municipality",
       "isoCode": "019",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية بورتنيكي"
+         }
+      ]
    },
    {
       "name": "Carnikava Municipality",
       "isoCode": "020",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية كارنيكافا"
+         }
+      ]
    },
    {
       "name": "Cesvaine Municipality",
       "isoCode": "021",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية سيسفين"
+         }
+      ]
    },
    {
       "name": "Cēsis Municipality",
       "isoCode": "022",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية سيسيس"
+         }
+      ]
    },
    {
       "name": "Cibla Municipality",
       "isoCode": "023",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية سيبلا"
+         }
+      ]
    },
    {
       "name": "Dagda Municipality",
       "isoCode": "024",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية دغدا"
+         }
+      ]
    },
    {
       "name": "Daugavpils Municipality",
       "isoCode": "025",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية دوجافبيلس"
+         }
+      ]
    },
    {
       "name": "Dobele Municipality",
       "isoCode": "026",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية دوبيل"
+         }
+      ]
    },
    {
       "name": "Dundaga Municipality",
       "isoCode": "027",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية دونداجا"
+         }
+      ]
    },
    {
       "name": "Durbe Municipality",
       "isoCode": "028",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية دوربي"
+         }
+      ]
    },
    {
       "name": "Engure Municipality",
       "isoCode": "029",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية انجور"
+         }
+      ]
    },
    {
       "name": "Ērgļi Municipality",
       "isoCode": "030",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية جرجي"
+         }
+      ]
    },
    {
       "name": "Garkalne Municipality",
       "isoCode": "031",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية جاركالن"
+         }
+      ]
    },
    {
       "name": "Grobiņa Municipality",
       "isoCode": "032",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية جروبينا"
+         }
+      ]
    },
    {
       "name": "Gulbene Municipality",
       "isoCode": "033",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية جولبين"
+         }
+      ]
    },
    {
       "name": "Iecava Municipality",
       "isoCode": "034",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية إيكافا"
+         }
+      ]
    },
    {
       "name": "Ikšķile Municipality",
       "isoCode": "035",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية إكشيله"
+         }
+      ]
    },
    {
       "name": "Ilūkste Municipality",
       "isoCode": "036",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية إيلوكستي"
+         }
+      ]
    },
    {
       "name": "Inčukalns Municipality",
       "isoCode": "037",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية إينوكالنس"
+         }
+      ]
    },
    {
       "name": "Jaunjelgava Municipality",
       "isoCode": "038",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية جونجيلجافا"
+         }
+      ]
    },
    {
       "name": "Jaunpiebalga Municipality",
       "isoCode": "039",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية جونبيبالجا"
+         }
+      ]
    },
    {
       "name": "Jaunpils Municipality",
       "isoCode": "040",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية جونبيلس"
+         }
+      ]
    },
    {
       "name": "Jelgava Municipality",
       "isoCode": "041",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية جلجافا"
+         }
+      ]
    },
    {
       "name": "Jēkabpils Municipality",
       "isoCode": "042",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية جيكاببيلس"
+         }
+      ]
    },
    {
       "name": "Kandava Municipality",
       "isoCode": "043",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية كاندافا"
+         }
+      ]
    },
    {
       "name": "Kārsava Municipality",
       "isoCode": "044",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية كارسافا"
+         }
+      ]
    },
    {
       "name": "Kocēni Municipality",
       "isoCode": "045",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية كوتشيني"
+         }
+      ]
    },
    {
       "name": "Koknese Municipality",
       "isoCode": "046",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية كوكنيزي"
+         }
+      ]
    },
    {
       "name": "Krāslava Municipality",
       "isoCode": "047",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية كراسلافا"
+         }
+      ]
    },
    {
       "name": "Krimulda Municipality",
       "isoCode": "048",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية كريمولدا"
+         }
+      ]
    },
    {
       "name": "Krustpils Municipality",
       "isoCode": "049",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية كروستبيلز"
+         }
+      ]
    },
    {
       "name": "Kuldīga Municipality",
       "isoCode": "050",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية كولديجا"
+         }
+      ]
    },
    {
       "name": "Ķegums Municipality",
       "isoCode": "051",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية Ķegums"
+         }
+      ]
    },
    {
       "name": "Ķekava Municipality",
       "isoCode": "052",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية سيكافا"
+         }
+      ]
    },
    {
       "name": "Lielvārde Municipality",
       "isoCode": "053",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية ليلفاردي"
+         }
+      ]
    },
    {
       "name": "Limbaži Municipality",
       "isoCode": "054",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية ليمباجي"
+         }
+      ]
    },
    {
       "name": "Līgatne Municipality",
       "isoCode": "055",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية ليجاتني"
+         }
+      ]
    },
    {
       "name": "Līvāni Municipality",
       "isoCode": "056",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية ليفاني"
+         }
+      ]
    },
    {
       "name": "Lubāna Municipality",
       "isoCode": "057",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية لوبانة"
+         }
+      ]
    },
    {
       "name": "Ludza Municipality",
       "isoCode": "058",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية لودزا"
+         }
+      ]
    },
    {
       "name": "Madona Municipality",
       "isoCode": "059",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية مادونا"
+         }
+      ]
    },
    {
       "name": "Mazsalaca Municipality",
       "isoCode": "060",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية ماسالاكا"
+         }
+      ]
    },
    {
       "name": "Mālpils Municipality",
       "isoCode": "061",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية مالبيلس"
+         }
+      ]
    },
    {
       "name": "Mārupe Municipality",
       "isoCode": "062",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية ماروب"
+         }
+      ]
    },
    {
       "name": "Mērsrags Municipality",
       "isoCode": "063",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية ميرسراجس"
+         }
+      ]
    },
    {
       "name": "Naukšēni Municipality",
       "isoCode": "064",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية نوكشيني"
+         }
+      ]
    },
    {
       "name": "Nereta Municipality",
       "isoCode": "065",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية نريتا"
+         }
+      ]
    },
    {
       "name": "Nīca Municipality",
       "isoCode": "066",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية نيكا"
+         }
+      ]
    },
    {
       "name": "Ogre Municipality",
       "isoCode": "067",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية الغول"
+         }
+      ]
    },
    {
       "name": "Olaine Municipality",
       "isoCode": "068",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية أولين"
+         }
+      ]
    },
    {
       "name": "Ozolnieki Municipality",
       "isoCode": "069",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية أوزولنيكي"
+         }
+      ]
    },
    {
       "name": "Pārgauja Municipality",
       "isoCode": "070",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية برجوجا"
+         }
+      ]
    },
    {
       "name": "Pāvilosta Municipality",
       "isoCode": "071",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية بافيلوستا"
+         }
+      ]
    },
    {
       "name": "Pļaviņas Municipality",
       "isoCode": "072",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية باافيناس"
+         }
+      ]
    },
    {
       "name": "Preiļi Municipality",
       "isoCode": "073",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية بريزي"
+         }
+      ]
    },
    {
       "name": "Priekule Municipality",
       "isoCode": "074",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية بريكول"
+         }
+      ]
    },
    {
       "name": "Priekuļi Municipality",
       "isoCode": "075",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية برييكوي"
+         }
+      ]
    },
    {
       "name": "Rauna Municipality",
       "isoCode": "076",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية رونا"
+         }
+      ]
    },
    {
       "name": "Rēzekne Municipality",
       "isoCode": "077",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية ريزكن"
+         }
+      ]
    },
    {
       "name": "Riebiņi Municipality",
       "isoCode": "078",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية ريبيني"
+         }
+      ]
    },
    {
       "name": "Roja Municipality",
       "isoCode": "079",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية روجا"
+         }
+      ]
    },
    {
       "name": "Ropaži Municipality",
       "isoCode": "080",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية روبازي"
+         }
+      ]
    },
    {
       "name": "Rucava Municipality",
       "isoCode": "081",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية روكافا"
+         }
+      ]
    },
    {
       "name": "Rugāji Municipality",
       "isoCode": "082",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية روغاجي"
+         }
+      ]
    },
    {
       "name": "Rundāle Municipality",
       "isoCode": "083",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية روندال"
+         }
+      ]
    },
    {
       "name": "Rūjiena Municipality",
       "isoCode": "084",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية روجينا"
+         }
+      ]
    },
    {
       "name": "Sala Municipality",
       "isoCode": "085",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية سلا"
+         }
+      ]
    },
    {
       "name": "Salacgrīva Municipality",
       "isoCode": "086",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية سالاكجريفا"
+         }
+      ]
    },
    {
       "name": "Salaspils Municipality",
       "isoCode": "087",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية سالاسبيلس"
+         }
+      ]
    },
    {
       "name": "Saldus Municipality",
       "isoCode": "088",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية سالدوس"
+         }
+      ]
    },
    {
       "name": "Saulkrasti Municipality",
       "isoCode": "089",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية سولكراستي"
+         }
+      ]
    },
    {
       "name": "Sēja Municipality",
       "isoCode": "090",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية سيجا"
+         }
+      ]
    },
    {
       "name": "Sigulda Municipality",
       "isoCode": "091",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية سيغولدا"
+         }
+      ]
    },
    {
       "name": "Skrīveri Municipality",
       "isoCode": "092",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية سكريفيري"
+         }
+      ]
    },
    {
       "name": "Skrunda Municipality",
       "isoCode": "093",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية سكروندا"
+         }
+      ]
    },
    {
       "name": "Smiltene Municipality",
       "isoCode": "094",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية سميلتيني"
+         }
+      ]
    },
    {
       "name": "Stopiņi Municipality",
       "isoCode": "095",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية ستوبيني"
+         }
+      ]
    },
    {
       "name": "Strenči Municipality",
       "isoCode": "096",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية سترينشي"
+         }
+      ]
    },
    {
       "name": "Talsi Municipality",
       "isoCode": "097",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية تالسي"
+         }
+      ]
    },
    {
       "name": "Tērvete Municipality",
       "isoCode": "098",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية تورفيت"
+         }
+      ]
    },
    {
       "name": "Tukums Municipality",
       "isoCode": "099",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية توكومس"
+         }
+      ]
    },
    {
       "name": "Vaiņode Municipality",
       "isoCode": "100",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية فينود"
+         }
+      ]
    },
    {
       "name": "Valka Municipality",
       "isoCode": "101",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية فالكا"
+         }
+      ]
    },
    {
       "name": "Varakļāni Municipality",
       "isoCode": "102",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية فاراكاني"
+         }
+      ]
    },
    {
       "name": "Vārkava Municipality",
       "isoCode": "103",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية فاركافا"
+         }
+      ]
    },
    {
       "name": "Vecpiebalga Municipality",
       "isoCode": "104",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية فيكيبيبالجا"
+         }
+      ]
    },
    {
       "name": "Vecumnieki Municipality",
       "isoCode": "105",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية فيكومنيكي"
+         }
+      ]
    },
    {
       "name": "Ventspils Municipality",
       "isoCode": "106",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية فنتسبيلز"
+         }
+      ]
    },
    {
       "name": "Viesīte Municipality",
       "isoCode": "107",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية فيسيتي"
+         }
+      ]
    },
    {
       "name": "Viļaka Municipality",
       "isoCode": "108",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية فياكا"
+         }
+      ]
    },
    {
       "name": "Viļāni Municipality",
       "isoCode": "109",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية فياني"
+         }
+      ]
    },
    {
       "name": "Zilupe Municipality",
       "isoCode": "110",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "بلدية زيلوب"
+         }
+      ]
    },
    {
       "name": "Daugavpils",
       "isoCode": "DGV",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "دوجافبيلز"
+         }
+      ]
    },
    {
       "name": "Jelgava",
       "isoCode": "JEL",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "جيلجافا"
+         }
+      ]
    },
    {
       "name": "Jēkabpils",
       "isoCode": "JKB",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "جيكاببيلز"
+         }
+      ]
    },
    {
       "name": "Jūrmala",
       "isoCode": "JUR",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "جورمالا"
+         }
+      ]
    },
    {
       "name": "Liepāja",
       "isoCode": "LPX",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "ليباجا"
+         }
+      ]
    },
    {
       "name": "Rēzekne",
       "isoCode": "REZ",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "ريزكن"
+         }
+      ]
    },
    {
       "name": "Riga",
       "isoCode": "RIX",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "ريغا"
+         }
+      ]
    },
    {
       "name": "Ventspils",
       "isoCode": "VEN",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "فنتسبيلز"
+         }
+      ]
    },
    {
       "name": "Valmiera",
       "isoCode": "VMR",
-      "countryCode": "LV"
+      "countryCode": "LV",
+      "locales": [
+         {
+            "AR": "فالميرا"
+         }
+      ]
    }
 ]

@@ -2,36 +2,71 @@
    {
       "name": "Kuressaare",
       "countryCode": "EE",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "كوريسار"
+         }
+      ]
    },
    {
       "name": "Liiva",
       "countryCode": "EE",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "ليفا"
+         }
+      ]
    },
    {
       "name": "Muhu vald",
       "countryCode": "EE",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "موهو فالد"
+         }
+      ]
    },
    {
       "name": "Orissaare",
       "countryCode": "EE",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "أوريساري"
+         }
+      ]
    },
    {
       "name": "Ruhnu",
       "countryCode": "EE",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "روهنو"
+         }
+      ]
    },
    {
       "name": "Ruhnu vald",
       "countryCode": "EE",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "روهنو فالد"
+         }
+      ]
    },
    {
       "name": "Tehumardi",
       "countryCode": "EE",
-      "stateCode": "74"
+      "stateCode": "74",
+      "locales": [
+         {
+            "AR": "تيهوماردي"
+         }
+      ]
    }
 ]

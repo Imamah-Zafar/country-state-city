@@ -2,41 +2,81 @@
    {
       "name": "Ciudad Darío",
       "countryCode": "NI",
-      "stateCode": "MT"
+      "stateCode": "MT",
+      "locales": [
+         {
+            "AR": "سيوداد داريو"
+         }
+      ]
    },
    {
       "name": "Matagalpa",
       "countryCode": "NI",
-      "stateCode": "MT"
+      "stateCode": "MT",
+      "locales": [
+         {
+            "AR": "ماتاغالبا"
+         }
+      ]
    },
    {
       "name": "Matiguás",
       "countryCode": "NI",
-      "stateCode": "MT"
+      "stateCode": "MT",
+      "locales": [
+         {
+            "AR": "ماتيغواس"
+         }
+      ]
    },
    {
       "name": "Muy Muy",
       "countryCode": "NI",
-      "stateCode": "MT"
+      "stateCode": "MT",
+      "locales": [
+         {
+            "AR": "موي موي"
+         }
+      ]
    },
    {
       "name": "Río Blanco",
       "countryCode": "NI",
-      "stateCode": "MT"
+      "stateCode": "MT",
+      "locales": [
+         {
+            "AR": "ريو بلانكو"
+         }
+      ]
    },
    {
       "name": "San Dionisio",
       "countryCode": "NI",
-      "stateCode": "MT"
+      "stateCode": "MT",
+      "locales": [
+         {
+            "AR": "سان ديونيسيو"
+         }
+      ]
    },
    {
       "name": "San Ramón",
       "countryCode": "NI",
-      "stateCode": "MT"
+      "stateCode": "MT",
+      "locales": [
+         {
+            "AR": "سان رامون"
+         }
+      ]
    },
    {
       "name": "Terrabona",
       "countryCode": "NI",
-      "stateCode": "MT"
+      "stateCode": "MT",
+      "locales": [
+         {
+            "AR": "تيرابونا"
+         }
+      ]
    }
 ]

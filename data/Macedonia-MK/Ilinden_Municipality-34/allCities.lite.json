@@ -2,31 +2,61 @@
    {
       "name": "Ilinden",
       "countryCode": "MK",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "إيليندن"
+         }
+      ]
    },
    {
       "name": "Kadino",
       "countryCode": "MK",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "كادينو"
+         }
+      ]
    },
    {
       "name": "Marino",
       "countryCode": "MK",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "مارينو"
+         }
+      ]
    },
    {
       "name": "Miladinovci",
       "countryCode": "MK",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "ميلادينوفسي"
+         }
+      ]
    },
    {
       "name": "Јурумлери",
       "countryCode": "MK",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "الأوروبيين"
+         }
+      ]
    },
    {
       "name": "Идризово",
       "countryCode": "MK",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "إدريسوفو"
+         }
+      ]
    }
 ]

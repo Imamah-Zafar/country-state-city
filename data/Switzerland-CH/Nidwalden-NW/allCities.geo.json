@@ -4,62 +4,107 @@
       "countryCode": "CH",
       "stateCode": "NW",
       "latitude": "46.96653000",
-      "longitude": "8.47575000"
+      "longitude": "8.47575000",
+      "locales": [
+         {
+            "AR": "بيكنريد"
+         }
+      ]
    },
    {
       "name": "Buochs",
       "countryCode": "CH",
       "stateCode": "NW",
       "latitude": "46.97398000",
-      "longitude": "8.42279000"
+      "longitude": "8.42279000",
+      "locales": [
+         {
+            "AR": "بوخس"
+         }
+      ]
    },
    {
       "name": "Dallenwil",
       "countryCode": "CH",
       "stateCode": "NW",
       "latitude": "46.92420000",
-      "longitude": "8.38785000"
+      "longitude": "8.38785000",
+      "locales": [
+         {
+            "AR": "دالينويل"
+         }
+      ]
    },
    {
       "name": "Emmetten",
       "countryCode": "CH",
       "stateCode": "NW",
       "latitude": "46.95658000",
-      "longitude": "8.51467000"
+      "longitude": "8.51467000",
+      "locales": [
+         {
+            "AR": "إيميتن"
+         }
+      ]
    },
    {
       "name": "Ennetbürgen",
       "countryCode": "CH",
       "stateCode": "NW",
       "latitude": "46.98423000",
-      "longitude": "8.41003000"
+      "longitude": "8.41003000",
+      "locales": [
+         {
+            "AR": "إنيتبورجن"
+         }
+      ]
    },
    {
       "name": "Hergiswil",
       "countryCode": "CH",
       "stateCode": "NW",
       "latitude": "46.98429000",
-      "longitude": "8.30944000"
+      "longitude": "8.30944000",
+      "locales": [
+         {
+            "AR": "هيرغيسويل"
+         }
+      ]
    },
    {
       "name": "Stans",
       "countryCode": "CH",
       "stateCode": "NW",
       "latitude": "46.95805000",
-      "longitude": "8.36609000"
+      "longitude": "8.36609000",
+      "locales": [
+         {
+            "AR": "ستانس"
+         }
+      ]
    },
    {
       "name": "Stansstad",
       "countryCode": "CH",
       "stateCode": "NW",
       "latitude": "46.97680000",
-      "longitude": "8.33553000"
+      "longitude": "8.33553000",
+      "locales": [
+         {
+            "AR": "ستانسستاد"
+         }
+      ]
    },
    {
       "name": "Wolfenschiessen",
       "countryCode": "CH",
       "stateCode": "NW",
       "latitude": "46.90322000",
-      "longitude": "8.39423000"
+      "longitude": "8.39423000",
+      "locales": [
+         {
+            "AR": "ولفينشيسن"
+         }
+      ]
    }
 ]

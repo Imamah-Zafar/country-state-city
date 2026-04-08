@@ -4,20 +4,35 @@
       "countryCode": "CD",
       "stateCode": "SK",
       "latitude": "-2.49077000",
-      "longitude": "28.84281000"
+      "longitude": "28.84281000",
+      "locales": [
+         {
+            "AR": "بوكافو"
+         }
+      ]
    },
    {
       "name": "Kabare",
       "countryCode": "CD",
       "stateCode": "SK",
       "latitude": "-2.49682000",
-      "longitude": "28.79081000"
+      "longitude": "28.79081000",
+      "locales": [
+         {
+            "AR": "كاباري"
+         }
+      ]
    },
    {
       "name": "Uvira",
       "countryCode": "CD",
       "stateCode": "SK",
       "latitude": "-3.39534000",
-      "longitude": "29.13779000"
+      "longitude": "29.13779000",
+      "locales": [
+         {
+            "AR": "أوفيرا"
+         }
+      ]
    }
 ]

@@ -2,21 +2,41 @@
    {
       "name": "Gemena",
       "countryCode": "CD",
-      "stateCode": "EQ"
+      "stateCode": "EQ",
+      "locales": [
+         {
+            "AR": "جيمينا"
+         }
+      ]
    },
    {
       "name": "Lisala",
       "countryCode": "CD",
-      "stateCode": "EQ"
+      "stateCode": "EQ",
+      "locales": [
+         {
+            "AR": "ليسالا"
+         }
+      ]
    },
    {
       "name": "Lukolela",
       "countryCode": "CD",
-      "stateCode": "EQ"
+      "stateCode": "EQ",
+      "locales": [
+         {
+            "AR": "لوكوليلا"
+         }
+      ]
    },
    {
       "name": "Mbandaka",
       "countryCode": "CD",
-      "stateCode": "EQ"
+      "stateCode": "EQ",
+      "locales": [
+         {
+            "AR": "مبانداكا"
+         }
+      ]
    }
 ]

@@ -2,21 +2,41 @@
    {
       "name": "Caripito",
       "countryCode": "VE",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "كاريبيتو"
+         }
+      ]
    },
    {
       "name": "Maturín",
       "countryCode": "VE",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "ماتورين"
+         }
+      ]
    },
    {
       "name": "Municipio Maturín",
       "countryCode": "VE",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "مونيسيبيو ماتورين"
+         }
+      ]
    },
    {
       "name": "Municipio Uracoa",
       "countryCode": "VE",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "مونيسيبيو أوراكوا"
+         }
+      ]
    }
 ]

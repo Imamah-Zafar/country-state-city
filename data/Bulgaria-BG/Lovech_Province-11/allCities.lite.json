@@ -2,56 +2,111 @@
    {
       "name": "Apriltsi",
       "countryCode": "BG",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "أبريلتسي"
+         }
+      ]
    },
    {
       "name": "Letnitsa",
       "countryCode": "BG",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "ليتنيتسا"
+         }
+      ]
    },
    {
       "name": "Lovech",
       "countryCode": "BG",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "لوفيتش"
+         }
+      ]
    },
    {
       "name": "Lukovit",
       "countryCode": "BG",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "لوكوفيت"
+         }
+      ]
    },
    {
       "name": "Obshtina Lovech",
       "countryCode": "BG",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "أوبشتينا لوفيتش"
+         }
+      ]
    },
    {
       "name": "Obshtina Teteven",
       "countryCode": "BG",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "أوبشتينا تيتيفن"
+         }
+      ]
    },
    {
       "name": "Obshtina Ugarchin",
       "countryCode": "BG",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "أوبشتينا أوجارشين"
+         }
+      ]
    },
    {
       "name": "Teteven",
       "countryCode": "BG",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "تيتيفن"
+         }
+      ]
    },
    {
       "name": "Troyan",
       "countryCode": "BG",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "طروادة"
+         }
+      ]
    },
    {
       "name": "Ugarchin",
       "countryCode": "BG",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "أوجارشين"
+         }
+      ]
    },
    {
       "name": "Yablanitsa",
       "countryCode": "BG",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "يابلانيتسا"
+         }
+      ]
    }
 ]

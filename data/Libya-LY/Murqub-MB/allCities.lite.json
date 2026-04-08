@@ -2,16 +2,31 @@
    {
       "name": "Al Khums",
       "countryCode": "LY",
-      "stateCode": "MB"
+      "stateCode": "MB",
+      "locales": [
+         {
+            "AR": "الخمس"
+         }
+      ]
    },
    {
       "name": "Masallātah",
       "countryCode": "LY",
-      "stateCode": "MB"
+      "stateCode": "MB",
+      "locales": [
+         {
+            "AR": "مسلاتة"
+         }
+      ]
    },
    {
       "name": "Tarhuna",
       "countryCode": "LY",
-      "stateCode": "MB"
+      "stateCode": "MB",
+      "locales": [
+         {
+            "AR": "ترهونة"
+         }
+      ]
    }
 ]

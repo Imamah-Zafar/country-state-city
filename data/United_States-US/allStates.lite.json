@@ -2,331 +2,661 @@
    {
       "name": "Alaska",
       "isoCode": "AK",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "ألاسكا"
+         }
+      ]
    },
    {
       "name": "Alabama",
       "isoCode": "AL",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "ألاباما"
+         }
+      ]
    },
    {
       "name": "Arkansas",
       "isoCode": "AR",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "أركنساس"
+         }
+      ]
    },
    {
       "name": "American Samoa",
       "isoCode": "AS",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "ساموا الأمريكية"
+         }
+      ]
    },
    {
       "name": "Arizona",
       "isoCode": "AZ",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "أريزونا"
+         }
+      ]
    },
    {
       "name": "California",
       "isoCode": "CA",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "كاليفورنيا"
+         }
+      ]
    },
    {
       "name": "Colorado",
       "isoCode": "CO",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "كولورادو"
+         }
+      ]
    },
    {
       "name": "Connecticut",
       "isoCode": "CT",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "كونيتيكت"
+         }
+      ]
    },
    {
       "name": "District of Columbia",
       "isoCode": "DC",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "مقاطعة كولومبيا"
+         }
+      ]
    },
    {
       "name": "Delaware",
       "isoCode": "DE",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "ديلاوير"
+         }
+      ]
    },
    {
       "name": "Florida",
       "isoCode": "FL",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "فلوريدا"
+         }
+      ]
    },
    {
       "name": "Georgia",
       "isoCode": "GA",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "جورجيا"
+         }
+      ]
    },
    {
       "name": "Guam",
       "isoCode": "GU",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "غوام"
+         }
+      ]
    },
    {
       "name": "Hawaii",
       "isoCode": "HI",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "هاواي"
+         }
+      ]
    },
    {
       "name": "Iowa",
       "isoCode": "IA",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "ايوا"
+         }
+      ]
    },
    {
       "name": "Idaho",
       "isoCode": "ID",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "ايداهو"
+         }
+      ]
    },
    {
       "name": "Illinois",
       "isoCode": "IL",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "إلينوي"
+         }
+      ]
    },
    {
       "name": "Indiana",
       "isoCode": "IN",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "إنديانا"
+         }
+      ]
    },
    {
       "name": "Kansas",
       "isoCode": "KS",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "كانساس"
+         }
+      ]
    },
    {
       "name": "Kentucky",
       "isoCode": "KY",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "كنتاكي"
+         }
+      ]
    },
    {
       "name": "Louisiana",
       "isoCode": "LA",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "لويزيانا"
+         }
+      ]
    },
    {
       "name": "Massachusetts",
       "isoCode": "MA",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "ماساتشوستس"
+         }
+      ]
    },
    {
       "name": "Maryland",
       "isoCode": "MD",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "ميريلاند"
+         }
+      ]
    },
    {
       "name": "Maine",
       "isoCode": "ME",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "مين"
+         }
+      ]
    },
    {
       "name": "Michigan",
       "isoCode": "MI",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "ميشيغان"
+         }
+      ]
    },
    {
       "name": "Minnesota",
       "isoCode": "MN",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "مينيسوتا"
+         }
+      ]
    },
    {
       "name": "Missouri",
       "isoCode": "MO",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "ميسوري"
+         }
+      ]
    },
    {
       "name": "Northern Mariana Islands",
       "isoCode": "MP",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "جزر ماريانا الشمالية"
+         }
+      ]
    },
    {
       "name": "Mississippi",
       "isoCode": "MS",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "ميسيسيبي"
+         }
+      ]
    },
    {
       "name": "Montana",
       "isoCode": "MT",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "مونتانا"
+         }
+      ]
    },
    {
       "name": "North Carolina",
       "isoCode": "NC",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "ولاية كارولينا الشمالية"
+         }
+      ]
    },
    {
       "name": "North Dakota",
       "isoCode": "ND",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "داكوتا الشمالية"
+         }
+      ]
    },
    {
       "name": "Nebraska",
       "isoCode": "NE",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "نبراسكا"
+         }
+      ]
    },
    {
       "name": "New Hampshire",
       "isoCode": "NH",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "نيو هامبشاير"
+         }
+      ]
    },
    {
       "name": "New Jersey",
       "isoCode": "NJ",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "نيو جيرسي"
+         }
+      ]
    },
    {
       "name": "New Mexico",
       "isoCode": "NM",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "نيو مكسيكو"
+         }
+      ]
    },
    {
       "name": "Nevada",
       "isoCode": "NV",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "نيفادا"
+         }
+      ]
    },
    {
       "name": "New York",
       "isoCode": "NY",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "نيويورك"
+         }
+      ]
    },
    {
       "name": "Ohio",
       "isoCode": "OH",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "أوهايو"
+         }
+      ]
    },
    {
       "name": "Oklahoma",
       "isoCode": "OK",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "أوكلاهوما"
+         }
+      ]
    },
    {
       "name": "Oregon",
       "isoCode": "OR",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "ولاية أوريغون"
+         }
+      ]
    },
    {
       "name": "Pennsylvania",
       "isoCode": "PA",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "بنسلفانيا"
+         }
+      ]
    },
    {
       "name": "Puerto Rico",
       "isoCode": "PR",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "بورتوريكو"
+         }
+      ]
    },
    {
       "name": "Rhode Island",
       "isoCode": "RI",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "رود آيلاند"
+         }
+      ]
    },
    {
       "name": "South Carolina",
       "isoCode": "SC",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "كارولينا الجنوبية"
+         }
+      ]
    },
    {
       "name": "South Dakota",
       "isoCode": "SD",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "داكوتا الجنوبية"
+         }
+      ]
    },
    {
       "name": "Tennessee",
       "isoCode": "TN",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "تينيسي"
+         }
+      ]
    },
    {
       "name": "Texas",
       "isoCode": "TX",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "تكساس"
+         }
+      ]
    },
    {
       "name": "United States Minor Outlying Islands",
       "isoCode": "UM",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "جزر الولايات المتحدة النائية الصغيرة"
+         }
+      ]
    },
    {
       "name": "Johnston Atoll",
       "isoCode": "UM-67",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "جونستون أتول"
+         }
+      ]
    },
    {
       "name": "Midway Atoll",
       "isoCode": "UM-71",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "ميدواي أتول"
+         }
+      ]
    },
    {
       "name": "Navassa Island",
       "isoCode": "UM-76",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "جزيرة نافاسا"
+         }
+      ]
    },
    {
       "name": "Wake Island",
       "isoCode": "UM-79",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "جزيرة ويك"
+         }
+      ]
    },
    {
       "name": "Baker Island",
       "isoCode": "UM-81",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "جزيرة بيكر"
+         }
+      ]
    },
    {
       "name": "Howland Island",
       "isoCode": "UM-84",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "جزيرة هاولاند"
+         }
+      ]
    },
    {
       "name": "Jarvis Island",
       "isoCode": "UM-86",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "جزيرة جارفيس"
+         }
+      ]
    },
    {
       "name": "Kingman Reef",
       "isoCode": "UM-89",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "كينجمان ريف"
+         }
+      ]
    },
    {
       "name": "Palmyra Atoll",
       "isoCode": "UM-95",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "تدمر أتول"
+         }
+      ]
    },
    {
       "name": "Utah",
       "isoCode": "UT",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "يوتا"
+         }
+      ]
    },
    {
       "name": "Virginia",
       "isoCode": "VA",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "فرجينيا"
+         }
+      ]
    },
    {
       "name": "United States Virgin Islands",
       "isoCode": "VI",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "جزر فيرجن الأمريكية"
+         }
+      ]
    },
    {
       "name": "Vermont",
       "isoCode": "VT",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "فيرمونت"
+         }
+      ]
    },
    {
       "name": "Washington",
       "isoCode": "WA",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "واشنطن"
+         }
+      ]
    },
    {
       "name": "Wisconsin",
       "isoCode": "WI",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "ويسكونسن"
+         }
+      ]
    },
    {
       "name": "West Virginia",
       "isoCode": "WV",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "فرجينيا الغربية"
+         }
+      ]
    },
    {
       "name": "Wyoming",
       "isoCode": "WY",
-      "countryCode": "US"
+      "countryCode": "US",
+      "locales": [
+         {
+            "AR": "وايومنغ"
+         }
+      ]
    }
 ]

@@ -2,16 +2,31 @@
    {
       "name": "Bosilovo",
       "countryCode": "MK",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "بوسيلوفو"
+         }
+      ]
    },
    {
       "name": "Ilovica",
       "countryCode": "MK",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "إيلوفيتشا"
+         }
+      ]
    },
    {
       "name": "Sekirnik",
       "countryCode": "MK",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "سيكيرنيك"
+         }
+      ]
    }
 ]

@@ -4,41 +4,71 @@
       "countryCode": "CU",
       "stateCode": "14",
       "latitude": "20.34711000",
-      "longitude": "-74.49624000"
+      "longitude": "-74.49624000",
+      "locales": [
+         {
+            "AR": "باراكوا"
+         }
+      ]
    },
    {
       "name": "Guantánamo",
       "countryCode": "CU",
       "stateCode": "14",
       "latitude": "20.14444000",
-      "longitude": "-75.20917000"
+      "longitude": "-75.20917000",
+      "locales": [
+         {
+            "AR": "غوانتانامو"
+         }
+      ]
    },
    {
       "name": "Maisí",
       "countryCode": "CU",
       "stateCode": "14",
       "latitude": "20.24673000",
-      "longitude": "-74.15181000"
+      "longitude": "-74.15181000",
+      "locales": [
+         {
+            "AR": "مايسي"
+         }
+      ]
    },
    {
       "name": "Municipio de Guantánamo",
       "countryCode": "CU",
       "stateCode": "14",
       "latitude": "20.26723000",
-      "longitude": "-75.15546000"
+      "longitude": "-75.15546000",
+      "locales": [
+         {
+            "AR": "بلدية غوانتانامو"
+         }
+      ]
    },
    {
       "name": "Río Guayabal de Yateras",
       "countryCode": "CU",
       "stateCode": "14",
       "latitude": "20.36667000",
-      "longitude": "-75.01667000"
+      "longitude": "-75.01667000",
+      "locales": [
+         {
+            "AR": "ريو غوايابال دي ياتيراس"
+         }
+      ]
    },
    {
       "name": "San Antonio del Sur",
       "countryCode": "CU",
       "stateCode": "14",
       "latitude": "20.05564000",
-      "longitude": "-74.80750000"
+      "longitude": "-74.80750000",
+      "locales": [
+         {
+            "AR": "سان أنطونيو ديل سور"
+         }
+      ]
    }
 ]

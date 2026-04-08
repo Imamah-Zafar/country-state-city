@@ -2,11 +2,21 @@
    {
       "name": "Cát Bà",
       "countryCode": "VN",
-      "stateCode": "HP"
+      "stateCode": "HP",
+      "locales": [
+         {
+            "AR": "كات با"
+         }
+      ]
    },
    {
       "name": "Haiphong",
       "countryCode": "VN",
-      "stateCode": "HP"
+      "stateCode": "HP",
+      "locales": [
+         {
+            "AR": "هايفونج"
+         }
+      ]
    }
 ]

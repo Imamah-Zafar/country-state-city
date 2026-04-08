@@ -2,66 +2,131 @@
    {
       "name": "Una-Sana Canton",
       "isoCode": "01",
-      "countryCode": "BA"
+      "countryCode": "BA",
+      "locales": [
+         {
+            "AR": "كانتون أونا سانا"
+         }
+      ]
    },
    {
       "name": "Posavina Canton",
       "isoCode": "02",
-      "countryCode": "BA"
+      "countryCode": "BA",
+      "locales": [
+         {
+            "AR": "كانتون بوسافينا"
+         }
+      ]
    },
    {
       "name": "Tuzla Canton",
       "isoCode": "03",
-      "countryCode": "BA"
+      "countryCode": "BA",
+      "locales": [
+         {
+            "AR": "كانتون توزلا"
+         }
+      ]
    },
    {
       "name": "Zenica-Doboj Canton",
       "isoCode": "04",
-      "countryCode": "BA"
+      "countryCode": "BA",
+      "locales": [
+         {
+            "AR": "كانتون زينيكا-دوبوي"
+         }
+      ]
    },
    {
       "name": "Bosnian Podrinje Canton",
       "isoCode": "05",
-      "countryCode": "BA"
+      "countryCode": "BA",
+      "locales": [
+         {
+            "AR": "كانتون بودرينجي البوسني"
+         }
+      ]
    },
    {
       "name": "Central Bosnia Canton",
       "isoCode": "06",
-      "countryCode": "BA"
+      "countryCode": "BA",
+      "locales": [
+         {
+            "AR": "كانتون البوسنة الوسطى"
+         }
+      ]
    },
    {
       "name": "Herzegovina-Neretva Canton",
       "isoCode": "07",
-      "countryCode": "BA"
+      "countryCode": "BA",
+      "locales": [
+         {
+            "AR": "كانتون الهرسك-نيريتفا"
+         }
+      ]
    },
    {
       "name": "West Herzegovina Canton",
       "isoCode": "08",
-      "countryCode": "BA"
+      "countryCode": "BA",
+      "locales": [
+         {
+            "AR": "كانتون غرب الهرسك"
+         }
+      ]
    },
    {
       "name": "Sarajevo Canton",
       "isoCode": "09",
-      "countryCode": "BA"
+      "countryCode": "BA",
+      "locales": [
+         {
+            "AR": "كانتون سراييفو"
+         }
+      ]
    },
    {
       "name": "Canton 10",
       "isoCode": "10",
-      "countryCode": "BA"
+      "countryCode": "BA",
+      "locales": [
+         {
+            "AR": "كانتون 10"
+         }
+      ]
    },
    {
       "name": "Federation of Bosnia and Herzegovina",
       "isoCode": "BIH",
-      "countryCode": "BA"
+      "countryCode": "BA",
+      "locales": [
+         {
+            "AR": "اتحاد البوسنة والهرسك"
+         }
+      ]
    },
    {
       "name": "Brčko District",
       "isoCode": "BRC",
-      "countryCode": "BA"
+      "countryCode": "BA",
+      "locales": [
+         {
+            "AR": "منطقة برتشكو"
+         }
+      ]
    },
    {
       "name": "Republika Srpska",
       "isoCode": "SRP",
-      "countryCode": "BA"
+      "countryCode": "BA",
+      "locales": [
+         {
+            "AR": "جمهورية صربسكا"
+         }
+      ]
    }
 ]

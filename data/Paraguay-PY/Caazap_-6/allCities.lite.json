@@ -2,36 +2,71 @@
    {
       "name": "Abaí",
       "countryCode": "PY",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "آباي"
+         }
+      ]
    },
    {
       "name": "Buena Vista",
       "countryCode": "PY",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "بوينا فيستا"
+         }
+      ]
    },
    {
       "name": "Caazapá",
       "countryCode": "PY",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "كازابا"
+         }
+      ]
    },
    {
       "name": "General Higinio Morínigo",
       "countryCode": "PY",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "الجنرال هيجينيو مورينيجو"
+         }
+      ]
    },
    {
       "name": "San Juan Nepomuceno",
       "countryCode": "PY",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "سان خوان نيبوموسينو"
+         }
+      ]
    },
    {
       "name": "Yegros",
       "countryCode": "PY",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "ييجروس"
+         }
+      ]
    },
    {
       "name": "Yuty",
       "countryCode": "PY",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "يوتي"
+         }
+      ]
    }
 ]

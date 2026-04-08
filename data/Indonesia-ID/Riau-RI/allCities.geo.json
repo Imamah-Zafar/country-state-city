@@ -4,111 +4,191 @@
       "countryCode": "ID",
       "stateCode": "RI",
       "latitude": "1.05949000",
-      "longitude": "101.29054000"
+      "longitude": "101.29054000",
+      "locales": [
+         {
+            "AR": "بالايبونجوت"
+         }
+      ]
    },
    {
       "name": "Batam",
       "countryCode": "ID",
       "stateCode": "RI",
       "latitude": "1.14937000",
-      "longitude": "104.02491000"
+      "longitude": "104.02491000",
+      "locales": [
+         {
+            "AR": "باتام"
+         }
+      ]
    },
    {
       "name": "Dumai",
       "countryCode": "ID",
       "stateCode": "RI",
       "latitude": "1.66711000",
-      "longitude": "101.44316000"
+      "longitude": "101.44316000",
+      "locales": [
+         {
+            "AR": "دوماي"
+         }
+      ]
    },
    {
       "name": "Kabupaten Bengkalis",
       "countryCode": "ID",
       "stateCode": "RI",
       "latitude": "0.98380000",
-      "longitude": "102.50960000"
+      "longitude": "102.50960000",
+      "locales": [
+         {
+            "AR": "كابوباتين بنجكاليس"
+         }
+      ]
    },
    {
       "name": "Kabupaten Indragiri Hilir",
       "countryCode": "ID",
       "stateCode": "RI",
       "latitude": "-0.33333000",
-      "longitude": "103.16667000"
+      "longitude": "103.16667000",
+      "locales": [
+         {
+            "AR": "كابوباتن إندراجيري هيلير"
+         }
+      ]
    },
    {
       "name": "Kabupaten Indragiri Hulu",
       "countryCode": "ID",
       "stateCode": "RI",
       "latitude": "-0.55000000",
-      "longitude": "102.31667000"
+      "longitude": "102.31667000",
+      "locales": [
+         {
+            "AR": "كابوباتن إندراجيري هولو"
+         }
+      ]
    },
    {
       "name": "Kabupaten Kampar",
       "countryCode": "ID",
       "stateCode": "RI",
       "latitude": "0.23440000",
-      "longitude": "101.21310000"
+      "longitude": "101.21310000",
+      "locales": [
+         {
+            "AR": "كابوباتين كامبار"
+         }
+      ]
    },
    {
       "name": "Kabupaten Kepulauan Meranti",
       "countryCode": "ID",
       "stateCode": "RI",
       "latitude": "0.97488000",
-      "longitude": "102.69539000"
+      "longitude": "102.69539000",
+      "locales": [
+         {
+            "AR": "كابوباتن كيبولاوان ميرانتي"
+         }
+      ]
    },
    {
       "name": "Kabupaten Kuantan Singingi",
       "countryCode": "ID",
       "stateCode": "RI",
       "latitude": "-0.47532000",
-      "longitude": "101.45857000"
+      "longitude": "101.45857000",
+      "locales": [
+         {
+            "AR": "كابوباتن كوانتان سينجينجي"
+         }
+      ]
    },
    {
       "name": "Kabupaten Pelalawan",
       "countryCode": "ID",
       "stateCode": "RI",
       "latitude": "0.20822000",
-      "longitude": "102.18607000"
+      "longitude": "102.18607000",
+      "locales": [
+         {
+            "AR": "كابوباتين بيلاوان"
+         }
+      ]
    },
    {
       "name": "Kabupaten Rokan Hilir",
       "countryCode": "ID",
       "stateCode": "RI",
       "latitude": "2.16599000",
-      "longitude": "100.82514000"
+      "longitude": "100.82514000",
+      "locales": [
+         {
+            "AR": "كابوباتن روكان هيلير"
+         }
+      ]
    },
    {
       "name": "Kabupaten Rokan Hulu",
       "countryCode": "ID",
       "stateCode": "RI",
       "latitude": "0.88333000",
-      "longitude": "100.48333000"
+      "longitude": "100.48333000",
+      "locales": [
+         {
+            "AR": "كابوباتن روكان هولو"
+         }
+      ]
    },
    {
       "name": "Kabupaten Siak",
       "countryCode": "ID",
       "stateCode": "RI",
       "latitude": "0.97453000",
-      "longitude": "102.01355000"
+      "longitude": "102.01355000",
+      "locales": [
+         {
+            "AR": "كابوباتين سياك"
+         }
+      ]
    },
    {
       "name": "Kota Dumai",
       "countryCode": "ID",
       "stateCode": "RI",
       "latitude": "1.61592000",
-      "longitude": "101.49170000"
+      "longitude": "101.49170000",
+      "locales": [
+         {
+            "AR": "كوتا دوماي"
+         }
+      ]
    },
    {
       "name": "Kota Pekanbaru",
       "countryCode": "ID",
       "stateCode": "RI",
       "latitude": "0.53333000",
-      "longitude": "101.46667000"
+      "longitude": "101.46667000",
+      "locales": [
+         {
+            "AR": "كوتا بيكانبارو"
+         }
+      ]
    },
    {
       "name": "Pekanbaru",
       "countryCode": "ID",
       "stateCode": "RI",
       "latitude": "0.51667000",
-      "longitude": "101.44167000"
+      "longitude": "101.44167000",
+      "locales": [
+         {
+            "AR": "بيكانبارو"
+         }
+      ]
    }
 ]

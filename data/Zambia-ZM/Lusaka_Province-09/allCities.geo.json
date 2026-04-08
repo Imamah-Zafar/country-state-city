@@ -4,27 +4,47 @@
       "countryCode": "ZM",
       "stateCode": "09",
       "latitude": "-15.32916000",
-      "longitude": "28.68204000"
+      "longitude": "28.68204000",
+      "locales": [
+         {
+            "AR": "تشونغوي"
+         }
+      ]
    },
    {
       "name": "Kafue",
       "countryCode": "ZM",
       "stateCode": "09",
       "latitude": "-15.76911000",
-      "longitude": "28.18136000"
+      "longitude": "28.18136000",
+      "locales": [
+         {
+            "AR": "كافو"
+         }
+      ]
    },
    {
       "name": "Luangwa",
       "countryCode": "ZM",
       "stateCode": "09",
       "latitude": "-15.61667000",
-      "longitude": "30.41667000"
+      "longitude": "30.41667000",
+      "locales": [
+         {
+            "AR": "لوانجوا"
+         }
+      ]
    },
    {
       "name": "Lusaka",
       "countryCode": "ZM",
       "stateCode": "09",
       "latitude": "-15.40669000",
-      "longitude": "28.28713000"
+      "longitude": "28.28713000",
+      "locales": [
+         {
+            "AR": "لوساكا"
+         }
+      ]
    }
 ]

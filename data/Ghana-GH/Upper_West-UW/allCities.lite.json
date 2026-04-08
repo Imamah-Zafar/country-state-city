@@ -2,6 +2,11 @@
    {
       "name": "Wa",
       "countryCode": "GH",
-      "stateCode": "UW"
+      "stateCode": "UW",
+      "locales": [
+         {
+            "AR": "وا"
+         }
+      ]
    }
 ]

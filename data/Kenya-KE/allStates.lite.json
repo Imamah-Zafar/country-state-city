@@ -2,236 +2,471 @@
    {
       "name": "Baringo",
       "isoCode": "01",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "بارينجو"
+         }
+      ]
    },
    {
       "name": "Bomet",
       "isoCode": "02",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "بوميت"
+         }
+      ]
    },
    {
       "name": "Bungoma",
       "isoCode": "03",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "بونجوما"
+         }
+      ]
    },
    {
       "name": "Busia",
       "isoCode": "04",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "بوسيا"
+         }
+      ]
    },
    {
       "name": "Elgeyo-Marakwet",
       "isoCode": "05",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "إلجيو-ماركويت"
+         }
+      ]
    },
    {
       "name": "Embu",
       "isoCode": "06",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "إمبو"
+         }
+      ]
    },
    {
       "name": "Garissa",
       "isoCode": "07",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "جاريسا"
+         }
+      ]
    },
    {
       "name": "Homa Bay",
       "isoCode": "08",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "خليج هوما"
+         }
+      ]
    },
    {
       "name": "Isiolo",
       "isoCode": "09",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "إيسيولو"
+         }
+      ]
    },
    {
       "name": "Kajiado",
       "isoCode": "10",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "كاجيادو"
+         }
+      ]
    },
    {
       "name": "Kakamega",
       "isoCode": "11",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "كاكاميجا"
+         }
+      ]
    },
    {
       "name": "Kericho",
       "isoCode": "12",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "كيريشو"
+         }
+      ]
    },
    {
       "name": "Kiambu",
       "isoCode": "13",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "كيامبو"
+         }
+      ]
    },
    {
       "name": "Kilifi",
       "isoCode": "14",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "كيليفي"
+         }
+      ]
    },
    {
       "name": "Kirinyaga",
       "isoCode": "15",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "كيرينياغا"
+         }
+      ]
    },
    {
       "name": "Kisii",
       "isoCode": "16",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "كيسي"
+         }
+      ]
    },
    {
       "name": "Kisumu",
       "isoCode": "17",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "كيسومو"
+         }
+      ]
    },
    {
       "name": "Kitui",
       "isoCode": "18",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "كيتوي"
+         }
+      ]
    },
    {
       "name": "Kwale",
       "isoCode": "19",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "كوالي"
+         }
+      ]
    },
    {
       "name": "Laikipia",
       "isoCode": "20",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "لايكيبيا"
+         }
+      ]
    },
    {
       "name": "Lamu",
       "isoCode": "21",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "لامو"
+         }
+      ]
    },
    {
       "name": "Machakos",
       "isoCode": "22",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "مشاكوس"
+         }
+      ]
    },
    {
       "name": "Makueni",
       "isoCode": "23",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "ماكويني"
+         }
+      ]
    },
    {
       "name": "Mandera",
       "isoCode": "24",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "مانديرا"
+         }
+      ]
    },
    {
       "name": "Marsabit",
       "isoCode": "25",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "مارسابيت"
+         }
+      ]
    },
    {
       "name": "Meru",
       "isoCode": "26",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "ميرو"
+         }
+      ]
    },
    {
       "name": "Migori",
       "isoCode": "27",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "ميجوري"
+         }
+      ]
    },
    {
       "name": "Mombasa",
       "isoCode": "28",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "مومباسا"
+         }
+      ]
    },
    {
       "name": "Murang'a",
       "isoCode": "29",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "مورانجا"
+         }
+      ]
    },
    {
       "name": "Nairobi City",
       "isoCode": "30",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "مدينة نيروبي"
+         }
+      ]
    },
    {
       "name": "Nakuru",
       "isoCode": "31",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "ناكورو"
+         }
+      ]
    },
    {
       "name": "Nandi",
       "isoCode": "32",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "ناندي"
+         }
+      ]
    },
    {
       "name": "Narok",
       "isoCode": "33",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "ناروك"
+         }
+      ]
    },
    {
       "name": "Nyamira",
       "isoCode": "34",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "نياميرا"
+         }
+      ]
    },
    {
       "name": "Nyandarua",
       "isoCode": "35",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "نيانداروا"
+         }
+      ]
    },
    {
       "name": "Nyeri",
       "isoCode": "36",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "نيري"
+         }
+      ]
    },
    {
       "name": "Samburu",
       "isoCode": "37",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "سامبورو"
+         }
+      ]
    },
    {
       "name": "Siaya",
       "isoCode": "38",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "سيايا"
+         }
+      ]
    },
    {
       "name": "Taita–Taveta",
       "isoCode": "39",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "تايتا – تافيتا"
+         }
+      ]
    },
    {
       "name": "Tana River",
       "isoCode": "40",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "نهر تانا"
+         }
+      ]
    },
    {
       "name": "Tharaka-Nithi",
       "isoCode": "41",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "ثاراكا-نيثي"
+         }
+      ]
    },
    {
       "name": "Trans Nzoia",
       "isoCode": "42",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "ترانس نزويا"
+         }
+      ]
    },
    {
       "name": "Turkana",
       "isoCode": "43",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "توركانا"
+         }
+      ]
    },
    {
       "name": "Uasin Gishu",
       "isoCode": "44",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "اوسين جيشو"
+         }
+      ]
    },
    {
       "name": "Vihiga",
       "isoCode": "45",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "فيهيجا"
+         }
+      ]
    },
    {
       "name": "Wajir",
       "isoCode": "46",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "واجير"
+         }
+      ]
    },
    {
       "name": "West Pokot",
       "isoCode": "47",
-      "countryCode": "KE"
+      "countryCode": "KE",
+      "locales": [
+         {
+            "AR": "غرب بوكوت"
+         }
+      ]
    }
 ]

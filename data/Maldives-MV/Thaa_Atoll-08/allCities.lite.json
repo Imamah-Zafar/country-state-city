@@ -2,6 +2,11 @@
    {
       "name": "Veymandoo",
       "countryCode": "MV",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "فيماندو"
+         }
+      ]
    }
 ]

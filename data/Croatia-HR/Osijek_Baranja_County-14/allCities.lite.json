@@ -2,306 +2,611 @@
    {
       "name": "Antunovac",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "أنتونوفاك"
+         }
+      ]
    },
    {
       "name": "Beli Manastir",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "بيلي ماناستير"
+         }
+      ]
    },
    {
       "name": "Belišće",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "بيليشي"
+         }
+      ]
    },
    {
       "name": "Bijelo Brdo",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "بيجيلو بردو"
+         }
+      ]
    },
    {
       "name": "Bilje",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "بيلجي"
+         }
+      ]
    },
    {
       "name": "Bistrinci",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "بيسترينشي"
+         }
+      ]
    },
    {
       "name": "Bizovac",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "بيزوفاك"
+         }
+      ]
    },
    {
       "name": "Brijest",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "بريجيست"
+         }
+      ]
    },
    {
       "name": "Budrovci",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "بودروفسي"
+         }
+      ]
    },
    {
       "name": "Dalj",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "دالج"
+         }
+      ]
    },
    {
       "name": "Darda",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "داردا"
+         }
+      ]
    },
    {
       "name": "Donji Miholjac",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "دونجي ميهولجاك"
+         }
+      ]
    },
    {
       "name": "Draž",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "دراز"
+         }
+      ]
    },
    {
       "name": "Erdut",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "إردوت"
+         }
+      ]
    },
    {
       "name": "Ernestinovo",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "إرنستينوفو"
+         }
+      ]
    },
    {
       "name": "Feričanci",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "فريتشانسي"
+         }
+      ]
    },
    {
       "name": "Gorjani",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "قرجاني"
+         }
+      ]
    },
    {
       "name": "Grad Beli Manastir",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "جراد بيلي ماناستير"
+         }
+      ]
    },
    {
       "name": "Grad Donji Miholjac",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "جراد دونجي ميهولجاك"
+         }
+      ]
    },
    {
       "name": "Grad Našice",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "جراد ناسيس"
+         }
+      ]
    },
    {
       "name": "Grad Osijek",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "جراد أوسيجيك"
+         }
+      ]
    },
    {
       "name": "Grad Valpovo",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "جراد فالبوفو"
+         }
+      ]
    },
    {
       "name": "Jagodnjak",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "جاجودنجاك"
+         }
+      ]
    },
    {
       "name": "Jelisavac",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "جيليسافاك"
+         }
+      ]
    },
    {
       "name": "Josipovac",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "يوسيبوفاك"
+         }
+      ]
    },
    {
       "name": "Karanac",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "كاراناك"
+         }
+      ]
    },
    {
       "name": "Kneževi Vinogradi",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "كنيزيفي فينوجرادي"
+         }
+      ]
    },
    {
       "name": "Koška",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "كوسكا"
+         }
+      ]
    },
    {
       "name": "Kuševac",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "كوشيفاتش"
+         }
+      ]
    },
    {
       "name": "Ladimirevci",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "لاديميريفسي"
+         }
+      ]
    },
    {
       "name": "Laslovo",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "لاسلوفو"
+         }
+      ]
    },
    {
       "name": "Magadenovac",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "ماجادينوفاك"
+         }
+      ]
    },
    {
       "name": "Marijanci",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "ماريجانسي"
+         }
+      ]
    },
    {
       "name": "Marjanci",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "مارجانسي"
+         }
+      ]
    },
    {
       "name": "Markovac Našički",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "ماركوفاك ناسيتشكي"
+         }
+      ]
    },
    {
       "name": "Martin",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "مارتن"
+         }
+      ]
    },
    {
       "name": "Našice",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "ناسيس"
+         }
+      ]
    },
    {
       "name": "Osijek",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "أوسيجيك"
+         }
+      ]
    },
    {
       "name": "Petlovac",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "بيتلوفاك"
+         }
+      ]
    },
    {
       "name": "Petrijevci",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "بيتريجيفسي"
+         }
+      ]
    },
    {
       "name": "Piškorevci",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "بيسكوريفسي"
+         }
+      ]
    },
    {
       "name": "Podgorač",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "بودجوراتش"
+         }
+      ]
    },
    {
       "name": "Podravska Moslavina",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "بودرافسكا موسلافينا"
+         }
+      ]
    },
    {
       "name": "Sarvaš",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "سارفاش"
+         }
+      ]
    },
    {
       "name": "Satnica Đakovačka",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "ساتنيكا داكوفاتشكا"
+         }
+      ]
    },
    {
       "name": "Semeljci",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "سيميلجي"
+         }
+      ]
    },
    {
       "name": "Strizivojna",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "ستريزيفوينا"
+         }
+      ]
    },
    {
       "name": "Tenja",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "تينجا"
+         }
+      ]
    },
    {
       "name": "Valpovo",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "فالبوفو"
+         }
+      ]
    },
    {
       "name": "Velimirovac",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "فيليميروفاك"
+         }
+      ]
    },
    {
       "name": "Viljevo",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "فيلييفو"
+         }
+      ]
    },
    {
       "name": "Viškovci",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "فيشكوفيتشي"
+         }
+      ]
    },
    {
       "name": "Višnjevac",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "فيشنجيفاتش"
+         }
+      ]
    },
    {
       "name": "Vladislavci",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "فلاديسلافشي"
+         }
+      ]
    },
    {
       "name": "Vuka",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "فوكا"
+         }
+      ]
    },
    {
       "name": "Čeminac",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "شيميناك"
+         }
+      ]
    },
    {
       "name": "Čepin",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "سيبين"
+         }
+      ]
    },
    {
       "name": "Đakovo",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "داكوفو"
+         }
+      ]
    },
    {
       "name": "Đurđenovac",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "دوردينوفاك"
+         }
+      ]
    },
    {
       "name": "Široko Polje",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "شيروكو بوليي"
+         }
+      ]
    },
    {
       "name": "Šodolovci",
       "countryCode": "HR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "شودولوفسي"
+         }
+      ]
    }
 ]

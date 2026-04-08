@@ -2,41 +2,81 @@
    {
       "name": "Jaffna",
       "countryCode": "LK",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "جافنا"
+         }
+      ]
    },
    {
       "name": "Jaffna District",
       "countryCode": "LK",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "منطقة جافنا"
+         }
+      ]
    },
    {
       "name": "Kilinochchi",
       "countryCode": "LK",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "كيلينوتشي"
+         }
+      ]
    },
    {
       "name": "Kilinochchi District",
       "countryCode": "LK",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "منطقة كيلينوتشي"
+         }
+      ]
    },
    {
       "name": "Point Pedro",
       "countryCode": "LK",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "بوينت بيدرو"
+         }
+      ]
    },
    {
       "name": "Valvedditturai",
       "countryCode": "LK",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "فالفيدديتوراي"
+         }
+      ]
    },
    {
       "name": "Vavuniya",
       "countryCode": "LK",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "فافونيا"
+         }
+      ]
    },
    {
       "name": "Vavuniya District",
       "countryCode": "LK",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "منطقة فافونيا"
+         }
+      ]
    }
 ]

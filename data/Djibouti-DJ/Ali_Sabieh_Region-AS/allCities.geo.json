@@ -4,20 +4,35 @@
       "countryCode": "DJ",
       "stateCode": "AS",
       "latitude": "11.15583000",
-      "longitude": "42.71250000"
+      "longitude": "42.71250000",
+      "locales": [
+         {
+            "AR": "علي صبيح"
+         }
+      ]
    },
    {
       "name": "Goubétto",
       "countryCode": "DJ",
       "stateCode": "AS",
       "latitude": "11.42389000",
-      "longitude": "43.00028000"
+      "longitude": "43.00028000",
+      "locales": [
+         {
+            "AR": "جوبيتو"
+         }
+      ]
    },
    {
       "name": "Holhol",
       "countryCode": "DJ",
       "stateCode": "AS",
       "latitude": "11.31028000",
-      "longitude": "42.92944000"
+      "longitude": "42.92944000",
+      "locales": [
+         {
+            "AR": "هولهول"
+         }
+      ]
    }
 ]

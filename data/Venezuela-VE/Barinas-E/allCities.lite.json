@@ -2,21 +2,41 @@
    {
       "name": "Alto Barinas",
       "countryCode": "VE",
-      "stateCode": "E"
+      "stateCode": "E",
+      "locales": [
+         {
+            "AR": "ألتو باريناس"
+         }
+      ]
    },
    {
       "name": "Barinas",
       "countryCode": "VE",
-      "stateCode": "E"
+      "stateCode": "E",
+      "locales": [
+         {
+            "AR": "باريناس"
+         }
+      ]
    },
    {
       "name": "Barinitas",
       "countryCode": "VE",
-      "stateCode": "E"
+      "stateCode": "E",
+      "locales": [
+         {
+            "AR": "بارينيتاس"
+         }
+      ]
    },
    {
       "name": "Municipio Barinas",
       "countryCode": "VE",
-      "stateCode": "E"
+      "stateCode": "E",
+      "locales": [
+         {
+            "AR": "مونيسيبيو باريناس"
+         }
+      ]
    }
 ]

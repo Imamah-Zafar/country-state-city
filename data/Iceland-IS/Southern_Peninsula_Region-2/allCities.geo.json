@@ -4,41 +4,71 @@
       "countryCode": "IS",
       "stateCode": "2",
       "latitude": "64.06558000",
-      "longitude": "-22.64656000"
+      "longitude": "-22.64656000",
+      "locales": [
+         {
+            "AR": "جارور"
+         }
+      ]
    },
    {
       "name": "Grindavík",
       "countryCode": "IS",
       "stateCode": "2",
       "latitude": "63.83849000",
-      "longitude": "-22.43931000"
+      "longitude": "-22.43931000",
+      "locales": [
+         {
+            "AR": "جريندافيك"
+         }
+      ]
    },
    {
       "name": "Keflavík",
       "countryCode": "IS",
       "stateCode": "2",
       "latitude": "64.00492000",
-      "longitude": "-22.56242000"
+      "longitude": "-22.56242000",
+      "locales": [
+         {
+            "AR": "كيفلافيك"
+         }
+      ]
    },
    {
       "name": "Reykjanesbær",
       "countryCode": "IS",
       "stateCode": "2",
       "latitude": "63.99813000",
-      "longitude": "-22.56111000"
+      "longitude": "-22.56111000",
+      "locales": [
+         {
+            "AR": "ريكجانيسبير"
+         }
+      ]
    },
    {
       "name": "Sandgerði",
       "countryCode": "IS",
       "stateCode": "2",
       "latitude": "64.03762000",
-      "longitude": "-22.70799000"
+      "longitude": "-22.70799000",
+      "locales": [
+         {
+            "AR": "ساندجيري"
+         }
+      ]
    },
    {
       "name": "Vogar",
       "countryCode": "IS",
       "stateCode": "2",
       "latitude": "63.98160000",
-      "longitude": "-22.38473000"
+      "longitude": "-22.38473000",
+      "locales": [
+         {
+            "AR": "فوغار"
+         }
+      ]
    }
 ]

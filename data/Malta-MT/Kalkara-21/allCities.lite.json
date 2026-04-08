@@ -2,11 +2,21 @@
    {
       "name": "Imġarr",
       "countryCode": "MT",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "إيمار"
+         }
+      ]
    },
    {
       "name": "Mġarr",
       "countryCode": "MT",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "معار"
+         }
+      ]
    }
 ]

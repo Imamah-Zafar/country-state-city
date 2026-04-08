@@ -2,11 +2,21 @@
    {
       "name": "Inhambane",
       "countryCode": "MZ",
-      "stateCode": "I"
+      "stateCode": "I",
+      "locales": [
+         {
+            "AR": "إنهامبان"
+         }
+      ]
    },
    {
       "name": "Maxixe",
       "countryCode": "MZ",
-      "stateCode": "I"
+      "stateCode": "I",
+      "locales": [
+         {
+            "AR": "ماكسيكس"
+         }
+      ]
    }
 ]

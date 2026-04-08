@@ -2,16 +2,31 @@
    {
       "name": "Buhovo",
       "countryCode": "BG",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "بوهوفو"
+         }
+      ]
    },
    {
       "name": "Sofia",
       "countryCode": "BG",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "صوفيا"
+         }
+      ]
    },
    {
       "name": "Stolichna Obshtina",
       "countryCode": "BG",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "ستوليتشنا أوبشتينا"
+         }
+      ]
    }
 ]

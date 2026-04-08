@@ -2,51 +2,101 @@
    {
       "name": "Bella Vista",
       "countryCode": "DO",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "بيلا فيستا"
+         }
+      ]
    },
    {
       "name": "Ciudad Nueva",
       "countryCode": "DO",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "سيوداد نويفا"
+         }
+      ]
    },
    {
       "name": "Cristo Rey",
       "countryCode": "DO",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "كريستو ري"
+         }
+      ]
    },
    {
       "name": "Ensanche Luperón",
       "countryCode": "DO",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "انسانشي لوبيرون"
+         }
+      ]
    },
    {
       "name": "La Agustina",
       "countryCode": "DO",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "لا أوجستينا"
+         }
+      ]
    },
    {
       "name": "La Julia",
       "countryCode": "DO",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "لا جوليا"
+         }
+      ]
    },
    {
       "name": "San Carlos",
       "countryCode": "DO",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "سان كارلوس"
+         }
+      ]
    },
    {
       "name": "Santo Domingo",
       "countryCode": "DO",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "سانتو دومينغو"
+         }
+      ]
    },
    {
       "name": "Villa Consuelo",
       "countryCode": "DO",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "فيلا كونسويلو"
+         }
+      ]
    },
    {
       "name": "Villa Francisca",
       "countryCode": "DO",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "فيلا فرانسيسكا"
+         }
+      ]
    }
 ]

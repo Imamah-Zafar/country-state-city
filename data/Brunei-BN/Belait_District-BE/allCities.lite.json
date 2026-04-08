@@ -2,11 +2,21 @@
    {
       "name": "Kuala Belait",
       "countryCode": "BN",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "كوالا بيليت"
+         }
+      ]
    },
    {
       "name": "Seria",
       "countryCode": "BN",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "سيريا"
+         }
+      ]
    }
 ]
