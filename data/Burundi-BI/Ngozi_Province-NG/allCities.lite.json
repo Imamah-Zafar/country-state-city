@@ -2,6 +2,11 @@
    {
       "name": "Ngozi",
       "countryCode": "BI",
-      "stateCode": "NG"
+      "stateCode": "NG",
+      "locales": [
+         {
+            "AR": "نجوزي"
+         }
+      ]
    }
 ]

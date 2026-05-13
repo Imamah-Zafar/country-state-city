@@ -2,6 +2,11 @@
    {
       "name": "Cerkno",
       "countryCode": "SI",
-      "stateCode": "014"
+      "stateCode": "014",
+      "locales": [
+         {
+            "AR": "سيركنو"
+         }
+      ]
    }
 ]

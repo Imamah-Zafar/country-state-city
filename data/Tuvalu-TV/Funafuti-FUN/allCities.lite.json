@@ -2,16 +2,31 @@
    {
       "name": "Alapi Village",
       "countryCode": "TV",
-      "stateCode": "FUN"
+      "stateCode": "FUN",
+      "locales": [
+         {
+            "AR": "قرية ألابي"
+         }
+      ]
    },
    {
       "name": "Fakaifou Village",
       "countryCode": "TV",
-      "stateCode": "FUN"
+      "stateCode": "FUN",
+      "locales": [
+         {
+            "AR": "قرية فاكايفو"
+         }
+      ]
    },
    {
       "name": "Funafuti",
       "countryCode": "TV",
-      "stateCode": "FUN"
+      "stateCode": "FUN",
+      "locales": [
+         {
+            "AR": "فونافوتي"
+         }
+      ]
    }
 ]

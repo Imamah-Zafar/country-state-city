@@ -2,51 +2,101 @@
    {
       "name": "Amphoe Kham Khuan Kaeo",
       "countryCode": "TH",
-      "stateCode": "35"
+      "stateCode": "35",
+      "locales": [
+         {
+            "AR": "أمفو خام خوان كايو"
+         }
+      ]
    },
    {
       "name": "Amphoe Kho Wang",
       "countryCode": "TH",
-      "stateCode": "35"
+      "stateCode": "35",
+      "locales": [
+         {
+            "AR": "أمفوي خو وانغ"
+         }
+      ]
    },
    {
       "name": "Amphoe Kut Chum",
       "countryCode": "TH",
-      "stateCode": "35"
+      "stateCode": "35",
+      "locales": [
+         {
+            "AR": "أمفو كوت تشوم"
+         }
+      ]
    },
    {
       "name": "Amphoe Loeng Nok Tha",
       "countryCode": "TH",
-      "stateCode": "35"
+      "stateCode": "35",
+      "locales": [
+         {
+            "AR": "أمفو لوينج نوك ثا"
+         }
+      ]
    },
    {
       "name": "Amphoe Maha Chana Chai",
       "countryCode": "TH",
-      "stateCode": "35"
+      "stateCode": "35",
+      "locales": [
+         {
+            "AR": "أمفوي مها شانا تشاي"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Yasothon",
       "countryCode": "TH",
-      "stateCode": "35"
+      "stateCode": "35",
+      "locales": [
+         {
+            "AR": "أمفوي موينج ياسوثون"
+         }
+      ]
    },
    {
       "name": "Amphoe Pa Tio",
       "countryCode": "TH",
-      "stateCode": "35"
+      "stateCode": "35",
+      "locales": [
+         {
+            "AR": "أمفوي با تيو"
+         }
+      ]
    },
    {
       "name": "Amphoe Sai Mun",
       "countryCode": "TH",
-      "stateCode": "35"
+      "stateCode": "35",
+      "locales": [
+         {
+            "AR": "أمفو ساي مون"
+         }
+      ]
    },
    {
       "name": "Amphoe Thai Charoen",
       "countryCode": "TH",
-      "stateCode": "35"
+      "stateCode": "35",
+      "locales": [
+         {
+            "AR": "أمفو التايلاندية تشاروين"
+         }
+      ]
    },
    {
       "name": "Yasothon",
       "countryCode": "TH",
-      "stateCode": "35"
+      "stateCode": "35",
+      "locales": [
+         {
+            "AR": "ياسوثون"
+         }
+      ]
    }
 ]

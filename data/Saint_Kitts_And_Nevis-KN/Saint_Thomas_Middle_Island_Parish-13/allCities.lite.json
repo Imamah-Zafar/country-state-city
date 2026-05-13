@@ -2,6 +2,11 @@
    {
       "name": "Middle Island",
       "countryCode": "KN",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "الجزيرة الوسطى"
+         }
+      ]
    }
 ]

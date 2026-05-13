@@ -2,16 +2,31 @@
    {
       "name": "Berberati",
       "countryCode": "CF",
-      "stateCode": "HS"
+      "stateCode": "HS",
+      "locales": [
+         {
+            "AR": "بربراتي"
+         }
+      ]
    },
    {
       "name": "Carnot",
       "countryCode": "CF",
-      "stateCode": "HS"
+      "stateCode": "HS",
+      "locales": [
+         {
+            "AR": "كارنو"
+         }
+      ]
    },
    {
       "name": "Gamboula",
       "countryCode": "CF",
-      "stateCode": "HS"
+      "stateCode": "HS",
+      "locales": [
+         {
+            "AR": "غامبولا"
+         }
+      ]
    }
 ]

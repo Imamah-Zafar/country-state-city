@@ -2,31 +2,61 @@
    {
       "name": "Kanbe",
       "countryCode": "MM",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "كانبي"
+         }
+      ]
    },
    {
       "name": "Kayan",
       "countryCode": "MM",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "كيان"
+         }
+      ]
    },
    {
       "name": "Syriam",
       "countryCode": "MM",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "سوريا"
+         }
+      ]
    },
    {
       "name": "Thongwa",
       "countryCode": "MM",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "ثونجوا"
+         }
+      ]
    },
    {
       "name": "Twante",
       "countryCode": "MM",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "توانتي"
+         }
+      ]
    },
    {
       "name": "Yangon",
       "countryCode": "MM",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "يانجون"
+         }
+      ]
    }
 ]

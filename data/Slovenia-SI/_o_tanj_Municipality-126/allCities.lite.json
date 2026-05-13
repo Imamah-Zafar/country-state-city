@@ -2,16 +2,31 @@
    {
       "name": "Ravne",
       "countryCode": "SI",
-      "stateCode": "126"
+      "stateCode": "126",
+      "locales": [
+         {
+            "AR": "رافني"
+         }
+      ]
    },
    {
       "name": "Topolšica",
       "countryCode": "SI",
-      "stateCode": "126"
+      "stateCode": "126",
+      "locales": [
+         {
+            "AR": "توبولسيكا"
+         }
+      ]
    },
    {
       "name": "Šoštanj",
       "countryCode": "SI",
-      "stateCode": "126"
+      "stateCode": "126",
+      "locales": [
+         {
+            "AR": "شوشتانج"
+         }
+      ]
    }
 ]

@@ -4,83 +4,143 @@
       "countryCode": "DZ",
       "stateCode": "13",
       "latitude": "34.87045000",
-      "longitude": "-1.42319000"
+      "longitude": "-1.42319000",
+      "locales": [
+         {
+            "AR": "بني ميستر"
+         }
+      ]
    },
    {
       "name": "Bensekrane",
       "countryCode": "DZ",
       "stateCode": "13",
       "latitude": "35.07465000",
-      "longitude": "-1.22431000"
+      "longitude": "-1.22431000",
+      "locales": [
+         {
+            "AR": "بنسكران"
+         }
+      ]
    },
    {
       "name": "Chetouane",
       "countryCode": "DZ",
       "stateCode": "13",
       "latitude": "34.92129000",
-      "longitude": "-1.29512000"
+      "longitude": "-1.29512000",
+      "locales": [
+         {
+            "AR": "شتوان"
+         }
+      ]
    },
    {
       "name": "Hennaya",
       "countryCode": "DZ",
       "stateCode": "13",
       "latitude": "34.95139000",
-      "longitude": "-1.36806000"
+      "longitude": "-1.36806000",
+      "locales": [
+         {
+            "AR": "حنايا"
+         }
+      ]
    },
    {
       "name": "Mansoûra",
       "countryCode": "DZ",
       "stateCode": "13",
       "latitude": "34.86158000",
-      "longitude": "-1.33935000"
+      "longitude": "-1.33935000",
+      "locales": [
+         {
+            "AR": "المنصورة"
+         }
+      ]
    },
    {
       "name": "Nedroma",
       "countryCode": "DZ",
       "stateCode": "13",
       "latitude": "35.01361000",
-      "longitude": "-1.74799000"
+      "longitude": "-1.74799000",
+      "locales": [
+         {
+            "AR": "نيدروما"
+         }
+      ]
    },
    {
       "name": "Ouled Mimoun",
       "countryCode": "DZ",
       "stateCode": "13",
       "latitude": "34.90472000",
-      "longitude": "-1.03394000"
+      "longitude": "-1.03394000",
+      "locales": [
+         {
+            "AR": "أولاد ميمون"
+         }
+      ]
    },
    {
       "name": "Remchi",
       "countryCode": "DZ",
       "stateCode": "13",
       "latitude": "35.06196000",
-      "longitude": "-1.43362000"
+      "longitude": "-1.43362000",
+      "locales": [
+         {
+            "AR": "رمتشي"
+         }
+      ]
    },
    {
       "name": "Sebdou",
       "countryCode": "DZ",
       "stateCode": "13",
       "latitude": "34.63703000",
-      "longitude": "-1.33143000"
+      "longitude": "-1.33143000",
+      "locales": [
+         {
+            "AR": "سيبدو"
+         }
+      ]
    },
    {
       "name": "Sidi Abdelli",
       "countryCode": "DZ",
       "stateCode": "13",
       "latitude": "35.06937000",
-      "longitude": "-1.13706000"
+      "longitude": "-1.13706000",
+      "locales": [
+         {
+            "AR": "سيدي العبدلي"
+         }
+      ]
    },
    {
       "name": "Sidi Senoussi سيدي سنوسي",
       "countryCode": "DZ",
       "stateCode": "13",
       "latitude": "34.99691000",
-      "longitude": "-1.09449000"
+      "longitude": "-1.09449000",
+      "locales": [
+         {
+            "AR": "Sidi Senoussi سيدي سنوسي"
+         }
+      ]
    },
    {
       "name": "Tlemcen",
       "countryCode": "DZ",
       "stateCode": "13",
       "latitude": "34.87833000",
-      "longitude": "-1.31500000"
+      "longitude": "-1.31500000",
+      "locales": [
+         {
+            "AR": "تلمسان"
+         }
+      ]
    }
 ]

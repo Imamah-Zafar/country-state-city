@@ -2,6 +2,11 @@
    {
       "name": "Rauna",
       "countryCode": "LV",
-      "stateCode": "076"
+      "stateCode": "076",
+      "locales": [
+         {
+            "AR": "راونا"
+         }
+      ]
    }
 ]

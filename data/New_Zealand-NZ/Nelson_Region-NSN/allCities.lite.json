@@ -2,6 +2,11 @@
    {
       "name": "Nelson",
       "countryCode": "NZ",
-      "stateCode": "NSN"
+      "stateCode": "NSN",
+      "locales": [
+         {
+            "AR": "نيلسون"
+         }
+      ]
    }
 ]

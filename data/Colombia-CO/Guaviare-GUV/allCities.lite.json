@@ -2,21 +2,41 @@
    {
       "name": "Calamar",
       "countryCode": "CO",
-      "stateCode": "GUV"
+      "stateCode": "GUV",
+      "locales": [
+         {
+            "AR": "كالامار"
+         }
+      ]
    },
    {
       "name": "El Retorno",
       "countryCode": "CO",
-      "stateCode": "GUV"
+      "stateCode": "GUV",
+      "locales": [
+         {
+            "AR": "إل ريتورنو"
+         }
+      ]
    },
    {
       "name": "Miraflores",
       "countryCode": "CO",
-      "stateCode": "GUV"
+      "stateCode": "GUV",
+      "locales": [
+         {
+            "AR": "ميرافلوريس"
+         }
+      ]
    },
    {
       "name": "San José del Guaviare",
       "countryCode": "CO",
-      "stateCode": "GUV"
+      "stateCode": "GUV",
+      "locales": [
+         {
+            "AR": "سان خوسيه ديل جوافياري"
+         }
+      ]
    }
 ]

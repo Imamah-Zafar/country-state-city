@@ -2,11 +2,21 @@
    {
       "name": "Al Jawf",
       "countryCode": "LY",
-      "stateCode": "KF"
+      "stateCode": "KF",
+      "locales": [
+         {
+            "AR": "الجوف"
+         }
+      ]
    },
    {
       "name": "At Tāj",
       "countryCode": "LY",
-      "stateCode": "KF"
+      "stateCode": "KF",
+      "locales": [
+         {
+            "AR": "في تاج"
+         }
+      ]
    }
 ]

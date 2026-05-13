@@ -2,21 +2,41 @@
    {
       "name": "Abū Zabad",
       "countryCode": "SD",
-      "stateCode": "GK"
+      "stateCode": "GK",
+      "locales": [
+         {
+            "AR": "أبو زبد"
+         }
+      ]
    },
    {
       "name": "Al Lagowa",
       "countryCode": "SD",
-      "stateCode": "GK"
+      "stateCode": "GK",
+      "locales": [
+         {
+            "AR": "آل لاجوا"
+         }
+      ]
    },
    {
       "name": "Al Mijlad",
       "countryCode": "SD",
-      "stateCode": "GK"
+      "stateCode": "GK",
+      "locales": [
+         {
+            "AR": "المجلاد"
+         }
+      ]
    },
    {
       "name": "An Nuhūd",
       "countryCode": "SD",
-      "stateCode": "GK"
+      "stateCode": "GK",
+      "locales": [
+         {
+            "AR": "نهود"
+         }
+      ]
    }
 ]

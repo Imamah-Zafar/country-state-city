@@ -2,51 +2,101 @@
    {
       "name": "Apam",
       "countryCode": "GH",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "أبام"
+         }
+      ]
    },
    {
       "name": "Cape Coast",
       "countryCode": "GH",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "كيب كوست"
+         }
+      ]
    },
    {
       "name": "Dunkwa",
       "countryCode": "GH",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "دونكوا"
+         }
+      ]
    },
    {
       "name": "Elmina",
       "countryCode": "GH",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "المينا"
+         }
+      ]
    },
    {
       "name": "Foso",
       "countryCode": "GH",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "فوزو"
+         }
+      ]
    },
    {
       "name": "Kasoa",
       "countryCode": "GH",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "كاسوا"
+         }
+      ]
    },
    {
       "name": "Mumford",
       "countryCode": "GH",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "مومفورد"
+         }
+      ]
    },
    {
       "name": "Saltpond",
       "countryCode": "GH",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "بركة الملح"
+         }
+      ]
    },
    {
       "name": "Swedru",
       "countryCode": "GH",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "السويدرو"
+         }
+      ]
    },
    {
       "name": "Winneba",
       "countryCode": "GH",
-      "stateCode": "CP"
+      "stateCode": "CP",
+      "locales": [
+         {
+            "AR": "وينيبا"
+         }
+      ]
    }
 ]

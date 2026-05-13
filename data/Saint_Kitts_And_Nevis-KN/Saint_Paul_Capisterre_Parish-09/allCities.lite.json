@@ -2,6 +2,11 @@
    {
       "name": "Saint Paul’s",
       "countryCode": "KN",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "القديس بولس"
+         }
+      ]
    }
 ]

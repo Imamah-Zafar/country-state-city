@@ -2,36 +2,71 @@
    {
       "name": "Al Hasaheisa",
       "countryCode": "SD",
-      "stateCode": "GZ"
+      "stateCode": "GZ",
+      "locales": [
+         {
+            "AR": "الحصاحيصا"
+         }
+      ]
    },
    {
       "name": "Al Hilāliyya",
       "countryCode": "SD",
-      "stateCode": "GZ"
+      "stateCode": "GZ",
+      "locales": [
+         {
+            "AR": "الهلالية"
+         }
+      ]
    },
    {
       "name": "Al Kiremit al ‘Arakiyyīn",
       "countryCode": "SD",
-      "stateCode": "GZ"
+      "stateCode": "GZ",
+      "locales": [
+         {
+            "AR": "الكريمت العراقيين"
+         }
+      ]
    },
    {
       "name": "Al Manāqil",
       "countryCode": "SD",
-      "stateCode": "GZ"
+      "stateCode": "GZ",
+      "locales": [
+         {
+            "AR": "المناقل"
+         }
+      ]
    },
    {
       "name": "Al Masallamiyya",
       "countryCode": "SD",
-      "stateCode": "GZ"
+      "stateCode": "GZ",
+      "locales": [
+         {
+            "AR": "المسلمية"
+         }
+      ]
    },
    {
       "name": "Wad Medani",
       "countryCode": "SD",
-      "stateCode": "GZ"
+      "stateCode": "GZ",
+      "locales": [
+         {
+            "AR": "ود مدني"
+         }
+      ]
    },
    {
       "name": "Wad Rāwah",
       "countryCode": "SD",
-      "stateCode": "GZ"
+      "stateCode": "GZ",
+      "locales": [
+         {
+            "AR": "ود راوه"
+         }
+      ]
    }
 ]

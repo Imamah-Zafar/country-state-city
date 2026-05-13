@@ -2,6 +2,11 @@
    {
       "name": "Santo Domingo de los Colorados",
       "countryCode": "EC",
-      "stateCode": "SD"
+      "stateCode": "SD",
+      "locales": [
+         {
+            "AR": "سانتو دومينغو دي لوس كولورادوس"
+         }
+      ]
    }
 ]

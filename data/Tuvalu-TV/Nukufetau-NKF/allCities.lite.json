@@ -2,6 +2,11 @@
    {
       "name": "Savave Village",
       "countryCode": "TV",
-      "stateCode": "NKF"
+      "stateCode": "NKF",
+      "locales": [
+         {
+            "AR": "قرية سافاف"
+         }
+      ]
    }
 ]

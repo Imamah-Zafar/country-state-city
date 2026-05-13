@@ -2,6 +2,11 @@
    {
       "name": "Porto-Novo",
       "countryCode": "BJ",
-      "stateCode": "OU"
+      "stateCode": "OU",
+      "locales": [
+         {
+            "AR": "بورتو نوفو"
+         }
+      ]
    }
 ]

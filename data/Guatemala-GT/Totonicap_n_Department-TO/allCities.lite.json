@@ -2,56 +2,111 @@
    {
       "name": "Momostenango",
       "countryCode": "GT",
-      "stateCode": "TO"
+      "stateCode": "TO",
+      "locales": [
+         {
+            "AR": "موموستينانغو"
+         }
+      ]
    },
    {
       "name": "Municipio de Momostenango",
       "countryCode": "GT",
-      "stateCode": "TO"
+      "stateCode": "TO",
+      "locales": [
+         {
+            "AR": "بلدية موموستينانغو"
+         }
+      ]
    },
    {
       "name": "Municipio de Santa María Chiquimula",
       "countryCode": "GT",
-      "stateCode": "TO"
+      "stateCode": "TO",
+      "locales": [
+         {
+            "AR": "بلدية سانتا ماريا تشيكيمولا"
+         }
+      ]
    },
    {
       "name": "Municipio de Totonicapán",
       "countryCode": "GT",
-      "stateCode": "TO"
+      "stateCode": "TO",
+      "locales": [
+         {
+            "AR": "بلدية توتونيكابان"
+         }
+      ]
    },
    {
       "name": "San Andrés Xecul",
       "countryCode": "GT",
-      "stateCode": "TO"
+      "stateCode": "TO",
+      "locales": [
+         {
+            "AR": "سان أندريس زيكول"
+         }
+      ]
    },
    {
       "name": "San Bartolo",
       "countryCode": "GT",
-      "stateCode": "TO"
+      "stateCode": "TO",
+      "locales": [
+         {
+            "AR": "سان بارتولو"
+         }
+      ]
    },
    {
       "name": "San Cristóbal Totonicapán",
       "countryCode": "GT",
-      "stateCode": "TO"
+      "stateCode": "TO",
+      "locales": [
+         {
+            "AR": "سان كريستوبال توتونيكابان"
+         }
+      ]
    },
    {
       "name": "San Francisco El Alto",
       "countryCode": "GT",
-      "stateCode": "TO"
+      "stateCode": "TO",
+      "locales": [
+         {
+            "AR": "سان فرانسيسكو إل ألتو"
+         }
+      ]
    },
    {
       "name": "Santa Lucia La Reforma",
       "countryCode": "GT",
-      "stateCode": "TO"
+      "stateCode": "TO",
+      "locales": [
+         {
+            "AR": "سانتا لوسيا لا ريفورما"
+         }
+      ]
    },
    {
       "name": "Santa María Chiquimula",
       "countryCode": "GT",
-      "stateCode": "TO"
+      "stateCode": "TO",
+      "locales": [
+         {
+            "AR": "سانتا ماريا تشيكيمولا"
+         }
+      ]
    },
    {
       "name": "Totonicapán",
       "countryCode": "GT",
-      "stateCode": "TO"
+      "stateCode": "TO",
+      "locales": [
+         {
+            "AR": "توتونيكابان"
+         }
+      ]
    }
 ]

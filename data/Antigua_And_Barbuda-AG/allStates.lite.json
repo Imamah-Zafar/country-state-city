@@ -2,41 +2,81 @@
    {
       "name": "Saint George Parish",
       "isoCode": "03",
-      "countryCode": "AG"
+      "countryCode": "AG",
+      "locales": [
+         {
+            "AR": "أبرشية القديس جورج"
+         }
+      ]
    },
    {
       "name": "Saint John Parish",
       "isoCode": "04",
-      "countryCode": "AG"
+      "countryCode": "AG",
+      "locales": [
+         {
+            "AR": "أبرشية القديس يوحنا"
+         }
+      ]
    },
    {
       "name": "Saint Mary Parish",
       "isoCode": "05",
-      "countryCode": "AG"
+      "countryCode": "AG",
+      "locales": [
+         {
+            "AR": "أبرشية سانت ماري"
+         }
+      ]
    },
    {
       "name": "Saint Paul Parish",
       "isoCode": "06",
-      "countryCode": "AG"
+      "countryCode": "AG",
+      "locales": [
+         {
+            "AR": "أبرشية القديس بولس"
+         }
+      ]
    },
    {
       "name": "Saint Peter Parish",
       "isoCode": "07",
-      "countryCode": "AG"
+      "countryCode": "AG",
+      "locales": [
+         {
+            "AR": "أبرشية القديس بطرس"
+         }
+      ]
    },
    {
       "name": "Saint Philip Parish",
       "isoCode": "08",
-      "countryCode": "AG"
+      "countryCode": "AG",
+      "locales": [
+         {
+            "AR": "رعية القديس فيليب"
+         }
+      ]
    },
    {
       "name": "Barbuda",
       "isoCode": "10",
-      "countryCode": "AG"
+      "countryCode": "AG",
+      "locales": [
+         {
+            "AR": "باربودا"
+         }
+      ]
    },
    {
       "name": "Redonda",
       "isoCode": "11",
-      "countryCode": "AG"
+      "countryCode": "AG",
+      "locales": [
+         {
+            "AR": "ريدوندا"
+         }
+      ]
    }
 ]

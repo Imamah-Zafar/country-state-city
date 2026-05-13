@@ -4,20 +4,35 @@
       "countryCode": "SI",
       "stateCode": "003",
       "latitude": "46.36917000",
-      "longitude": "14.11361000"
+      "longitude": "14.11361000",
+      "locales": [
+         {
+            "AR": "بليد"
+         }
+      ]
    },
    {
       "name": "Kostanjevica na Krki",
       "countryCode": "SI",
       "stateCode": "003",
       "latitude": "45.84611000",
-      "longitude": "15.42222000"
+      "longitude": "15.42222000",
+      "locales": [
+         {
+            "AR": "كوستانجيفيكا نا كركي"
+         }
+      ]
    },
    {
       "name": "Zasip",
       "countryCode": "SI",
       "stateCode": "003",
       "latitude": "46.39284000",
-      "longitude": "14.10869000"
+      "longitude": "14.10869000",
+      "locales": [
+         {
+            "AR": "زسيب"
+         }
+      ]
    }
 ]

@@ -4,34 +4,59 @@
       "countryCode": "ZM",
       "stateCode": "04",
       "latitude": "-9.79150000",
-      "longitude": "29.07913000"
+      "longitude": "29.07913000",
+      "locales": [
+         {
+            "AR": "كاوامبوا"
+         }
+      ]
    },
    {
       "name": "Mansa",
       "countryCode": "ZM",
       "stateCode": "04",
       "latitude": "-11.19976000",
-      "longitude": "28.89431000"
+      "longitude": "28.89431000",
+      "locales": [
+         {
+            "AR": "مانسا"
+         }
+      ]
    },
    {
       "name": "Mwense",
       "countryCode": "ZM",
       "stateCode": "04",
       "latitude": "-10.38447000",
-      "longitude": "28.69800000"
+      "longitude": "28.69800000",
+      "locales": [
+         {
+            "AR": "موينسي"
+         }
+      ]
    },
    {
       "name": "Nchelenge",
       "countryCode": "ZM",
       "stateCode": "04",
       "latitude": "-9.34506000",
-      "longitude": "28.73396000"
+      "longitude": "28.73396000",
+      "locales": [
+         {
+            "AR": "نشيلينج"
+         }
+      ]
    },
    {
       "name": "Samfya",
       "countryCode": "ZM",
       "stateCode": "04",
       "latitude": "-11.36491000",
-      "longitude": "29.55652000"
+      "longitude": "29.55652000",
+      "locales": [
+         {
+            "AR": "سامفيا"
+         }
+      ]
    }
 ]

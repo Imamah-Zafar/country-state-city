@@ -2,76 +2,151 @@
    {
       "name": "Bonaire",
       "isoCode": "BQ1",
-      "countryCode": "NL"
+      "countryCode": "NL",
+      "locales": [
+         {
+            "AR": "بونير"
+         }
+      ]
    },
    {
       "name": "Saba",
       "isoCode": "BQ2",
-      "countryCode": "NL"
+      "countryCode": "NL",
+      "locales": [
+         {
+            "AR": "سابا"
+         }
+      ]
    },
    {
       "name": "Sint Eustatius",
       "isoCode": "BQ3",
-      "countryCode": "NL"
+      "countryCode": "NL",
+      "locales": [
+         {
+            "AR": "سينت اوستاتيوس"
+         }
+      ]
    },
    {
       "name": "Drenthe",
       "isoCode": "DR",
-      "countryCode": "NL"
+      "countryCode": "NL",
+      "locales": [
+         {
+            "AR": "درينثي"
+         }
+      ]
    },
    {
       "name": "Flevoland",
       "isoCode": "FL",
-      "countryCode": "NL"
+      "countryCode": "NL",
+      "locales": [
+         {
+            "AR": "فليفولاند"
+         }
+      ]
    },
    {
       "name": "Friesland",
       "isoCode": "FR",
-      "countryCode": "NL"
+      "countryCode": "NL",
+      "locales": [
+         {
+            "AR": "فريزلاند"
+         }
+      ]
    },
    {
       "name": "Gelderland",
       "isoCode": "GE",
-      "countryCode": "NL"
+      "countryCode": "NL",
+      "locales": [
+         {
+            "AR": "جيلديرلاند"
+         }
+      ]
    },
    {
       "name": "Groningen",
       "isoCode": "GR",
-      "countryCode": "NL"
+      "countryCode": "NL",
+      "locales": [
+         {
+            "AR": "جرونينجن"
+         }
+      ]
    },
    {
       "name": "Limburg",
       "isoCode": "LI",
-      "countryCode": "NL"
+      "countryCode": "NL",
+      "locales": [
+         {
+            "AR": "ليمبورغ"
+         }
+      ]
    },
    {
       "name": "North Brabant",
       "isoCode": "NB",
-      "countryCode": "NL"
+      "countryCode": "NL",
+      "locales": [
+         {
+            "AR": "شمال برابانت"
+         }
+      ]
    },
    {
       "name": "North Holland",
       "isoCode": "NH",
-      "countryCode": "NL"
+      "countryCode": "NL",
+      "locales": [
+         {
+            "AR": "شمال هولندا"
+         }
+      ]
    },
    {
       "name": "Overijssel",
       "isoCode": "OV",
-      "countryCode": "NL"
+      "countryCode": "NL",
+      "locales": [
+         {
+            "AR": "أوفيريجسيل"
+         }
+      ]
    },
    {
       "name": "Utrecht",
       "isoCode": "UT",
-      "countryCode": "NL"
+      "countryCode": "NL",
+      "locales": [
+         {
+            "AR": "أوتريخت"
+         }
+      ]
    },
    {
       "name": "Zeeland",
       "isoCode": "ZE",
-      "countryCode": "NL"
+      "countryCode": "NL",
+      "locales": [
+         {
+            "AR": "زيلاند"
+         }
+      ]
    },
    {
       "name": "South Holland",
       "isoCode": "ZH",
-      "countryCode": "NL"
+      "countryCode": "NL",
+      "locales": [
+         {
+            "AR": "جنوب هولندا"
+         }
+      ]
    }
 ]

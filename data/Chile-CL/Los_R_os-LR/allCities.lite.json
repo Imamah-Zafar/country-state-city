@@ -2,61 +2,121 @@
    {
       "name": "Corral",
       "countryCode": "CL",
-      "stateCode": "LR"
+      "stateCode": "LR",
+      "locales": [
+         {
+            "AR": "زريبة"
+         }
+      ]
    },
    {
       "name": "Futrono",
       "countryCode": "CL",
-      "stateCode": "LR"
+      "stateCode": "LR",
+      "locales": [
+         {
+            "AR": "فوترونو"
+         }
+      ]
    },
    {
       "name": "La Unión",
       "countryCode": "CL",
-      "stateCode": "LR"
+      "stateCode": "LR",
+      "locales": [
+         {
+            "AR": "لا يونيون"
+         }
+      ]
    },
    {
       "name": "Lago Ranco",
       "countryCode": "CL",
-      "stateCode": "LR"
+      "stateCode": "LR",
+      "locales": [
+         {
+            "AR": "لاجو رانكو"
+         }
+      ]
    },
    {
       "name": "Lanco",
       "countryCode": "CL",
-      "stateCode": "LR"
+      "stateCode": "LR",
+      "locales": [
+         {
+            "AR": "لانكو"
+         }
+      ]
    },
    {
       "name": "Los Lagos",
       "countryCode": "CL",
-      "stateCode": "LR"
+      "stateCode": "LR",
+      "locales": [
+         {
+            "AR": "لوس لاغوس"
+         }
+      ]
    },
    {
       "name": "Mariquina",
       "countryCode": "CL",
-      "stateCode": "LR"
+      "stateCode": "LR",
+      "locales": [
+         {
+            "AR": "ماريكينا"
+         }
+      ]
    },
    {
       "name": "Máfil",
       "countryCode": "CL",
-      "stateCode": "LR"
+      "stateCode": "LR",
+      "locales": [
+         {
+            "AR": "مافيل"
+         }
+      ]
    },
    {
       "name": "Paillaco",
       "countryCode": "CL",
-      "stateCode": "LR"
+      "stateCode": "LR",
+      "locales": [
+         {
+            "AR": "باياكو"
+         }
+      ]
    },
    {
       "name": "Panguipulli",
       "countryCode": "CL",
-      "stateCode": "LR"
+      "stateCode": "LR",
+      "locales": [
+         {
+            "AR": "بانجيبولي"
+         }
+      ]
    },
    {
       "name": "Río Bueno",
       "countryCode": "CL",
-      "stateCode": "LR"
+      "stateCode": "LR",
+      "locales": [
+         {
+            "AR": "ريو بوينو"
+         }
+      ]
    },
    {
       "name": "Valdivia",
       "countryCode": "CL",
-      "stateCode": "LR"
+      "stateCode": "LR",
+      "locales": [
+         {
+            "AR": "فالديفيا"
+         }
+      ]
    }
 ]

@@ -2,31 +2,61 @@
    {
       "name": "Aiguá",
       "countryCode": "UY",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "إيغوا"
+         }
+      ]
    },
    {
       "name": "Maldonado",
       "countryCode": "UY",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "مالدونادو"
+         }
+      ]
    },
    {
       "name": "Pan de Azúcar",
       "countryCode": "UY",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "بان دي أزوكار"
+         }
+      ]
    },
    {
       "name": "Piriápolis",
       "countryCode": "UY",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "بيريابوليس"
+         }
+      ]
    },
    {
       "name": "Punta del Este",
       "countryCode": "UY",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "بونتا دل إستي"
+         }
+      ]
    },
    {
       "name": "San Carlos",
       "countryCode": "UY",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "سان كارلوس"
+         }
+      ]
    }
 ]

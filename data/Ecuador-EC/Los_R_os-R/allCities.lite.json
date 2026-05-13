@@ -2,36 +2,71 @@
    {
       "name": "Babahoyo",
       "countryCode": "EC",
-      "stateCode": "R"
+      "stateCode": "R",
+      "locales": [
+         {
+            "AR": "باباهويو"
+         }
+      ]
    },
    {
       "name": "Catarama",
       "countryCode": "EC",
-      "stateCode": "R"
+      "stateCode": "R",
+      "locales": [
+         {
+            "AR": "كاتاراما"
+         }
+      ]
    },
    {
       "name": "Montalvo",
       "countryCode": "EC",
-      "stateCode": "R"
+      "stateCode": "R",
+      "locales": [
+         {
+            "AR": "مونتالفو"
+         }
+      ]
    },
    {
       "name": "Palenque",
       "countryCode": "EC",
-      "stateCode": "R"
+      "stateCode": "R",
+      "locales": [
+         {
+            "AR": "بالينكي"
+         }
+      ]
    },
    {
       "name": "Quevedo",
       "countryCode": "EC",
-      "stateCode": "R"
+      "stateCode": "R",
+      "locales": [
+         {
+            "AR": "كيفيدو"
+         }
+      ]
    },
    {
       "name": "Ventanas",
       "countryCode": "EC",
-      "stateCode": "R"
+      "stateCode": "R",
+      "locales": [
+         {
+            "AR": "فينتاناس"
+         }
+      ]
    },
    {
       "name": "Vinces",
       "countryCode": "EC",
-      "stateCode": "R"
+      "stateCode": "R",
+      "locales": [
+         {
+            "AR": "فينس"
+         }
+      ]
    }
 ]

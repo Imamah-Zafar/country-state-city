@@ -2,136 +2,271 @@
    {
       "name": "Acre",
       "isoCode": "AC",
-      "countryCode": "BR"
+      "countryCode": "BR",
+      "locales": [
+         {
+            "AR": "فدان"
+         }
+      ]
    },
    {
       "name": "Alagoas",
       "isoCode": "AL",
-      "countryCode": "BR"
+      "countryCode": "BR",
+      "locales": [
+         {
+            "AR": "ألاغواس"
+         }
+      ]
    },
    {
       "name": "Amazonas",
       "isoCode": "AM",
-      "countryCode": "BR"
+      "countryCode": "BR",
+      "locales": [
+         {
+            "AR": "أمازوناس"
+         }
+      ]
    },
    {
       "name": "Amapá",
       "isoCode": "AP",
-      "countryCode": "BR"
+      "countryCode": "BR",
+      "locales": [
+         {
+            "AR": "أمابا"
+         }
+      ]
    },
    {
       "name": "Bahia",
       "isoCode": "BA",
-      "countryCode": "BR"
+      "countryCode": "BR",
+      "locales": [
+         {
+            "AR": "باهيا"
+         }
+      ]
    },
    {
       "name": "Ceará",
       "isoCode": "CE",
-      "countryCode": "BR"
+      "countryCode": "BR",
+      "locales": [
+         {
+            "AR": "سيارا"
+         }
+      ]
    },
    {
       "name": "Distrito Federal",
       "isoCode": "DF",
-      "countryCode": "BR"
+      "countryCode": "BR",
+      "locales": [
+         {
+            "AR": "المنطقة الفيدرالية"
+         }
+      ]
    },
    {
       "name": "Espírito Santo",
       "isoCode": "ES",
-      "countryCode": "BR"
+      "countryCode": "BR",
+      "locales": [
+         {
+            "AR": "إسبيريتو سانتو"
+         }
+      ]
    },
    {
       "name": "Goiás",
       "isoCode": "GO",
-      "countryCode": "BR"
+      "countryCode": "BR",
+      "locales": [
+         {
+            "AR": "غوياس"
+         }
+      ]
    },
    {
       "name": "Maranhão",
       "isoCode": "MA",
-      "countryCode": "BR"
+      "countryCode": "BR",
+      "locales": [
+         {
+            "AR": "مارانهاو"
+         }
+      ]
    },
    {
       "name": "Minas Gerais",
       "isoCode": "MG",
-      "countryCode": "BR"
+      "countryCode": "BR",
+      "locales": [
+         {
+            "AR": "ميناس جيرايس"
+         }
+      ]
    },
    {
       "name": "Mato Grosso do Sul",
       "isoCode": "MS",
-      "countryCode": "BR"
+      "countryCode": "BR",
+      "locales": [
+         {
+            "AR": "ماتو جروسو دو سول"
+         }
+      ]
    },
    {
       "name": "Mato Grosso",
       "isoCode": "MT",
-      "countryCode": "BR"
+      "countryCode": "BR",
+      "locales": [
+         {
+            "AR": "ماتو جروسو"
+         }
+      ]
    },
    {
       "name": "Pará",
       "isoCode": "PA",
-      "countryCode": "BR"
+      "countryCode": "BR",
+      "locales": [
+         {
+            "AR": "بارا"
+         }
+      ]
    },
    {
       "name": "Paraíba",
       "isoCode": "PB",
-      "countryCode": "BR"
+      "countryCode": "BR",
+      "locales": [
+         {
+            "AR": "بارايبا"
+         }
+      ]
    },
    {
       "name": "Pernambuco",
       "isoCode": "PE",
-      "countryCode": "BR"
+      "countryCode": "BR",
+      "locales": [
+         {
+            "AR": "بيرنامبوكو"
+         }
+      ]
    },
    {
       "name": "Piauí",
       "isoCode": "PI",
-      "countryCode": "BR"
+      "countryCode": "BR",
+      "locales": [
+         {
+            "AR": "بياوي"
+         }
+      ]
    },
    {
       "name": "Paraná",
       "isoCode": "PR",
-      "countryCode": "BR"
+      "countryCode": "BR",
+      "locales": [
+         {
+            "AR": "بارانا"
+         }
+      ]
    },
    {
       "name": "Rio de Janeiro",
       "isoCode": "RJ",
-      "countryCode": "BR"
+      "countryCode": "BR",
+      "locales": [
+         {
+            "AR": "ريو دي جانيرو"
+         }
+      ]
    },
    {
       "name": "Rio Grande do Norte",
       "isoCode": "RN",
-      "countryCode": "BR"
+      "countryCode": "BR",
+      "locales": [
+         {
+            "AR": "ريو غراندي دو نورتي"
+         }
+      ]
    },
    {
       "name": "Rondônia",
       "isoCode": "RO",
-      "countryCode": "BR"
+      "countryCode": "BR",
+      "locales": [
+         {
+            "AR": "روندونيا"
+         }
+      ]
    },
    {
       "name": "Roraima",
       "isoCode": "RR",
-      "countryCode": "BR"
+      "countryCode": "BR",
+      "locales": [
+         {
+            "AR": "رورايما"
+         }
+      ]
    },
    {
       "name": "Rio Grande do Sul",
       "isoCode": "RS",
-      "countryCode": "BR"
+      "countryCode": "BR",
+      "locales": [
+         {
+            "AR": "ريو غراندي دو سول"
+         }
+      ]
    },
    {
       "name": "Santa Catarina",
       "isoCode": "SC",
-      "countryCode": "BR"
+      "countryCode": "BR",
+      "locales": [
+         {
+            "AR": "سانتا كاتارينا"
+         }
+      ]
    },
    {
       "name": "Sergipe",
       "isoCode": "SE",
-      "countryCode": "BR"
+      "countryCode": "BR",
+      "locales": [
+         {
+            "AR": "سيرجيبي"
+         }
+      ]
    },
    {
       "name": "São Paulo",
       "isoCode": "SP",
-      "countryCode": "BR"
+      "countryCode": "BR",
+      "locales": [
+         {
+            "AR": "ساو باولو"
+         }
+      ]
    },
    {
       "name": "Tocantins",
       "isoCode": "TO",
-      "countryCode": "BR"
+      "countryCode": "BR",
+      "locales": [
+         {
+            "AR": "توكانتينز"
+         }
+      ]
    }
 ]

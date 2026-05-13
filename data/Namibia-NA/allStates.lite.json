@@ -2,71 +2,141 @@
    {
       "name": "Zambezi Region",
       "isoCode": "CA",
-      "countryCode": "NA"
+      "countryCode": "NA",
+      "locales": [
+         {
+            "AR": "منطقة زامبيزي"
+         }
+      ]
    },
    {
       "name": "Erongo Region",
       "isoCode": "ER",
-      "countryCode": "NA"
+      "countryCode": "NA",
+      "locales": [
+         {
+            "AR": "منطقة إيرونجو"
+         }
+      ]
    },
    {
       "name": "Hardap Region",
       "isoCode": "HA",
-      "countryCode": "NA"
+      "countryCode": "NA",
+      "locales": [
+         {
+            "AR": "منطقة هارداب"
+         }
+      ]
    },
    {
       "name": "Karas Region",
       "isoCode": "KA",
-      "countryCode": "NA"
+      "countryCode": "NA",
+      "locales": [
+         {
+            "AR": "منطقة كاراس"
+         }
+      ]
    },
    {
       "name": "Kavango East Region",
       "isoCode": "KE",
-      "countryCode": "NA"
+      "countryCode": "NA",
+      "locales": [
+         {
+            "AR": "منطقة كافانجو الشرقية"
+         }
+      ]
    },
    {
       "name": "Khomas Region",
       "isoCode": "KH",
-      "countryCode": "NA"
+      "countryCode": "NA",
+      "locales": [
+         {
+            "AR": "منطقة خوماس"
+         }
+      ]
    },
    {
       "name": "Kunene Region",
       "isoCode": "KU",
-      "countryCode": "NA"
+      "countryCode": "NA",
+      "locales": [
+         {
+            "AR": "منطقة كونين"
+         }
+      ]
    },
    {
       "name": "Kavango West Region",
       "isoCode": "KW",
-      "countryCode": "NA"
+      "countryCode": "NA",
+      "locales": [
+         {
+            "AR": "منطقة كافانغو الغربية"
+         }
+      ]
    },
    {
       "name": "Otjozondjupa Region",
       "isoCode": "OD",
-      "countryCode": "NA"
+      "countryCode": "NA",
+      "locales": [
+         {
+            "AR": "منطقة أوتجوزوندجوبا"
+         }
+      ]
    },
    {
       "name": "Omaheke Region",
       "isoCode": "OH",
-      "countryCode": "NA"
+      "countryCode": "NA",
+      "locales": [
+         {
+            "AR": "منطقة أوماهيكي"
+         }
+      ]
    },
    {
       "name": "Oshana Region",
       "isoCode": "ON",
-      "countryCode": "NA"
+      "countryCode": "NA",
+      "locales": [
+         {
+            "AR": "منطقة أوشانا"
+         }
+      ]
    },
    {
       "name": "Omusati Region",
       "isoCode": "OS",
-      "countryCode": "NA"
+      "countryCode": "NA",
+      "locales": [
+         {
+            "AR": "منطقة أوموساتي"
+         }
+      ]
    },
    {
       "name": "Oshikoto Region",
       "isoCode": "OT",
-      "countryCode": "NA"
+      "countryCode": "NA",
+      "locales": [
+         {
+            "AR": "منطقة أوشيكوتو"
+         }
+      ]
    },
    {
       "name": "Ohangwena Region",
       "isoCode": "OW",
-      "countryCode": "NA"
+      "countryCode": "NA",
+      "locales": [
+         {
+            "AR": "منطقة أوهانجوينا"
+         }
+      ]
    }
 ]

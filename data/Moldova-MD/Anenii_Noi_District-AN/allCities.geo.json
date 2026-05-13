@@ -4,13 +4,23 @@
       "countryCode": "MD",
       "stateCode": "AN",
       "latitude": "46.87839000",
-      "longitude": "29.23483000"
+      "longitude": "29.23483000",
+      "locales": [
+         {
+            "AR": "أنيني نوي"
+         }
+      ]
    },
    {
       "name": "Varniţa",
       "countryCode": "MD",
       "stateCode": "AN",
       "latitude": "46.86606000",
-      "longitude": "29.46636000"
+      "longitude": "29.46636000",
+      "locales": [
+         {
+            "AR": "فارنيتا"
+         }
+      ]
    }
 ]

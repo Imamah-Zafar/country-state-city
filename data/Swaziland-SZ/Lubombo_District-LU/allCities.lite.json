@@ -2,41 +2,81 @@
    {
       "name": "Big Bend",
       "countryCode": "SZ",
-      "stateCode": "LU"
+      "stateCode": "LU",
+      "locales": [
+         {
+            "AR": "بيج بيند"
+         }
+      ]
    },
    {
       "name": "Dvokodvweni Inkhundla",
       "countryCode": "SZ",
-      "stateCode": "LU"
+      "stateCode": "LU",
+      "locales": [
+         {
+            "AR": "دفوكودفويني إنخوندلا"
+         }
+      ]
    },
    {
       "name": "Lomashasha",
       "countryCode": "SZ",
-      "stateCode": "LU"
+      "stateCode": "LU",
+      "locales": [
+         {
+            "AR": "لوماشاشا"
+         }
+      ]
    },
    {
       "name": "Mhlume",
       "countryCode": "SZ",
-      "stateCode": "LU"
+      "stateCode": "LU",
+      "locales": [
+         {
+            "AR": "محلومي"
+         }
+      ]
    },
    {
       "name": "Nsoko",
       "countryCode": "SZ",
-      "stateCode": "LU"
+      "stateCode": "LU",
+      "locales": [
+         {
+            "AR": "نسوكو"
+         }
+      ]
    },
    {
       "name": "Siteki",
       "countryCode": "SZ",
-      "stateCode": "LU"
+      "stateCode": "LU",
+      "locales": [
+         {
+            "AR": "سيتيكي"
+         }
+      ]
    },
    {
       "name": "Tshaneni",
       "countryCode": "SZ",
-      "stateCode": "LU"
+      "stateCode": "LU",
+      "locales": [
+         {
+            "AR": "تشانيني"
+         }
+      ]
    },
    {
       "name": "Vuvulane",
       "countryCode": "SZ",
-      "stateCode": "LU"
+      "stateCode": "LU",
+      "locales": [
+         {
+            "AR": "فوفولان"
+         }
+      ]
    }
 ]

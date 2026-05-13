@@ -4,125 +4,215 @@
       "countryCode": "HN",
       "stateCode": "IN",
       "latitude": "14.00000000",
-      "longitude": "-88.38333000"
+      "longitude": "-88.38333000",
+      "locales": [
+         {
+            "AR": "كاماسكا"
+         }
+      ]
    },
    {
       "name": "Colomoncagua",
       "countryCode": "HN",
       "stateCode": "IN",
       "latitude": "13.97245000",
-      "longitude": "-88.27673000"
+      "longitude": "-88.27673000",
+      "locales": [
+         {
+            "AR": "كولومونكاجوا"
+         }
+      ]
    },
    {
       "name": "Concepción",
       "countryCode": "HN",
       "stateCode": "IN",
       "latitude": "14.04725000",
-      "longitude": "-88.31942000"
+      "longitude": "-88.31942000",
+      "locales": [
+         {
+            "AR": "كونسيبسيون"
+         }
+      ]
    },
    {
       "name": "Dolores",
       "countryCode": "HN",
       "stateCode": "IN",
       "latitude": "14.26188000",
-      "longitude": "-88.35787000"
+      "longitude": "-88.35787000",
+      "locales": [
+         {
+            "AR": "دولوريس"
+         }
+      ]
    },
    {
       "name": "Intibucá",
       "countryCode": "HN",
       "stateCode": "IN",
       "latitude": "14.43000000",
-      "longitude": "-88.17000000"
+      "longitude": "-88.17000000",
+      "locales": [
+         {
+            "AR": "انتيبوكا"
+         }
+      ]
    },
    {
       "name": "Jesús de Otoro",
       "countryCode": "HN",
       "stateCode": "IN",
       "latitude": "14.48333000",
-      "longitude": "-87.98333000"
+      "longitude": "-87.98333000",
+      "locales": [
+         {
+            "AR": "خيسوس دي أوتورو"
+         }
+      ]
    },
    {
       "name": "Jiquinlaca",
       "countryCode": "HN",
       "stateCode": "IN",
       "latitude": "14.00000000",
-      "longitude": "-88.35000000"
+      "longitude": "-88.35000000",
+      "locales": [
+         {
+            "AR": "جيكينلاكا"
+         }
+      ]
    },
    {
       "name": "La Esperanza",
       "countryCode": "HN",
       "stateCode": "IN",
       "latitude": "14.31111000",
-      "longitude": "-88.18056000"
+      "longitude": "-88.18056000",
+      "locales": [
+         {
+            "AR": "لا إسبيرانزا"
+         }
+      ]
    },
    {
       "name": "Magdalena",
       "countryCode": "HN",
       "stateCode": "IN",
       "latitude": "13.92452000",
-      "longitude": "-88.36675000"
+      "longitude": "-88.36675000",
+      "locales": [
+         {
+            "AR": "ماجدالينا"
+         }
+      ]
    },
    {
       "name": "Masaguara",
       "countryCode": "HN",
       "stateCode": "IN",
       "latitude": "14.40428000",
-      "longitude": "-87.98247000"
+      "longitude": "-87.98247000",
+      "locales": [
+         {
+            "AR": "ماساجوارا"
+         }
+      ]
    },
    {
       "name": "San Antonio",
       "countryCode": "HN",
       "stateCode": "IN",
       "latitude": "13.95043000",
-      "longitude": "-88.46493000"
+      "longitude": "-88.46493000",
+      "locales": [
+         {
+            "AR": "سان أنطونيو"
+         }
+      ]
    },
    {
       "name": "San Francisco de Opalaca",
       "countryCode": "HN",
       "stateCode": "IN",
       "latitude": "14.58441000",
-      "longitude": "-88.30253000"
+      "longitude": "-88.30253000",
+      "locales": [
+         {
+            "AR": "سان فرانسيسكو دي أوبالاكا"
+         }
+      ]
    },
    {
       "name": "San Isidro",
       "countryCode": "HN",
       "stateCode": "IN",
       "latitude": "14.56763000",
-      "longitude": "-88.11743000"
+      "longitude": "-88.11743000",
+      "locales": [
+         {
+            "AR": "سان إيسيدرو"
+         }
+      ]
    },
    {
       "name": "San Juan",
       "countryCode": "HN",
       "stateCode": "IN",
       "latitude": "14.42127000",
-      "longitude": "-88.41953000"
+      "longitude": "-88.41953000",
+      "locales": [
+         {
+            "AR": "سان خوان"
+         }
+      ]
    },
    {
       "name": "San Marcos de la Sierra",
       "countryCode": "HN",
       "stateCode": "IN",
       "latitude": "14.13236000",
-      "longitude": "-88.24690000"
+      "longitude": "-88.24690000",
+      "locales": [
+         {
+            "AR": "سان ماركوس دي لا سييرا"
+         }
+      ]
    },
    {
       "name": "San Miguelito",
       "countryCode": "HN",
       "stateCode": "IN",
       "latitude": "14.34875000",
-      "longitude": "-88.33983000"
+      "longitude": "-88.33983000",
+      "locales": [
+         {
+            "AR": "سان ميغيليتو"
+         }
+      ]
    },
    {
       "name": "Santa Lucía",
       "countryCode": "HN",
       "stateCode": "IN",
       "latitude": "13.90812000",
-      "longitude": "-88.41566000"
+      "longitude": "-88.41566000",
+      "locales": [
+         {
+            "AR": "سانتا لوسيا"
+         }
+      ]
    },
    {
       "name": "Yamaranguila",
       "countryCode": "HN",
       "stateCode": "IN",
       "latitude": "14.26826000",
-      "longitude": "-88.24652000"
+      "longitude": "-88.24652000",
+      "locales": [
+         {
+            "AR": "يامارانغويلا"
+         }
+      ]
    }
 ]

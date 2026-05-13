@@ -2,46 +2,91 @@
    {
       "name": "Chebba",
       "countryCode": "TN",
-      "stateCode": "53"
+      "stateCode": "53",
+      "locales": [
+         {
+            "AR": "الشابة"
+         }
+      ]
    },
    {
       "name": "Chorbane",
       "countryCode": "TN",
-      "stateCode": "53"
+      "stateCode": "53",
+      "locales": [
+         {
+            "AR": "كوربان"
+         }
+      ]
    },
    {
       "name": "El Jem",
       "countryCode": "TN",
-      "stateCode": "53"
+      "stateCode": "53",
+      "locales": [
+         {
+            "AR": "الجم"
+         }
+      ]
    },
    {
       "name": "Ksour Essaf",
       "countryCode": "TN",
-      "stateCode": "53"
+      "stateCode": "53",
+      "locales": [
+         {
+            "AR": "كسور العساف"
+         }
+      ]
    },
    {
       "name": "Mahdia",
       "countryCode": "TN",
-      "stateCode": "53"
+      "stateCode": "53",
+      "locales": [
+         {
+            "AR": "المهدية"
+         }
+      ]
    },
    {
       "name": "Melloulèche",
       "countryCode": "TN",
-      "stateCode": "53"
+      "stateCode": "53",
+      "locales": [
+         {
+            "AR": "ملوليش"
+         }
+      ]
    },
    {
       "name": "Salakta",
       "countryCode": "TN",
-      "stateCode": "53"
+      "stateCode": "53",
+      "locales": [
+         {
+            "AR": "سالكتا"
+         }
+      ]
    },
    {
       "name": "Sidi Alouane",
       "countryCode": "TN",
-      "stateCode": "53"
+      "stateCode": "53",
+      "locales": [
+         {
+            "AR": "سيدي علوان"
+         }
+      ]
    },
    {
       "name": "Zouila",
       "countryCode": "TN",
-      "stateCode": "53"
+      "stateCode": "53",
+      "locales": [
+         {
+            "AR": "زويلة"
+         }
+      ]
    }
 ]

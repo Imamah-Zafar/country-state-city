@@ -2,21 +2,41 @@
    {
       "name": "Prey Veng",
       "countryCode": "KH",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "فريسة فنغ"
+         }
+      ]
    },
    {
       "name": "Srŏk Kâmpóng Léav",
       "countryCode": "KH",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "سروك كامبونج لياف"
+         }
+      ]
    },
    {
       "name": "Srŏk Mésang",
       "countryCode": "KH",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "سروك ميسانج"
+         }
+      ]
    },
    {
       "name": "Srŏk Preăh Sdéch",
       "countryCode": "KH",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "سروك بريه سديش"
+         }
+      ]
    }
 ]

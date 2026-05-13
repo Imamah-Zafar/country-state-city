@@ -4,62 +4,107 @@
       "isoCode": "01",
       "countryCode": "SM",
       "latitude": "41.86715970",
-      "longitude": "14.74694790"
+      "longitude": "14.74694790",
+      "locales": [
+         {
+            "AR": "أكوافيفا"
+         }
+      ]
    },
    {
       "name": "Chiesanuova",
       "isoCode": "02",
       "countryCode": "SM",
       "latitude": "45.42261720",
-      "longitude": "7.65038540"
+      "longitude": "7.65038540",
+      "locales": [
+         {
+            "AR": "تشيسانوفا"
+         }
+      ]
    },
    {
       "name": "Domagnano",
       "isoCode": "03",
       "countryCode": "SM",
       "latitude": "43.95019290",
-      "longitude": "12.46815370"
+      "longitude": "12.46815370",
+      "locales": [
+         {
+            "AR": "دومانيانو"
+         }
+      ]
    },
    {
       "name": "Faetano",
       "isoCode": "04",
       "countryCode": "SM",
       "latitude": "43.93489670",
-      "longitude": "12.48965540"
+      "longitude": "12.48965540",
+      "locales": [
+         {
+            "AR": "فايتانو"
+         }
+      ]
    },
    {
       "name": "Fiorentino",
       "isoCode": "05",
       "countryCode": "SM",
       "latitude": "43.90783370",
-      "longitude": "12.45812090"
+      "longitude": "12.45812090",
+      "locales": [
+         {
+            "AR": "فيورنتينو"
+         }
+      ]
    },
    {
       "name": "Borgo Maggiore",
       "isoCode": "06",
       "countryCode": "SM",
       "latitude": "43.95748820",
-      "longitude": "12.45525460"
+      "longitude": "12.45525460",
+      "locales": [
+         {
+            "AR": "بورجو ماجيوري"
+         }
+      ]
    },
    {
       "name": "San Marino",
       "isoCode": "07",
       "countryCode": "SM",
       "latitude": "43.94236000",
-      "longitude": "12.45777700"
+      "longitude": "12.45777700",
+      "locales": [
+         {
+            "AR": "سان مارينو"
+         }
+      ]
    },
    {
       "name": "Montegiardino",
       "isoCode": "08",
       "countryCode": "SM",
       "latitude": "43.90529990",
-      "longitude": "12.48105420"
+      "longitude": "12.48105420",
+      "locales": [
+         {
+            "AR": "مونتيجياردينو"
+         }
+      ]
    },
    {
       "name": "Serravalle",
       "isoCode": "09",
       "countryCode": "SM",
       "latitude": "44.72320840",
-      "longitude": "8.85740050"
+      "longitude": "8.85740050",
+      "locales": [
+         {
+            "AR": "سيرافالي"
+         }
+      ]
    }
 ]

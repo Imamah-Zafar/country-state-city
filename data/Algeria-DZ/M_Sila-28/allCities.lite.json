@@ -2,21 +2,41 @@
    {
       "name": "M’Sila",
       "countryCode": "DZ",
-      "stateCode": "28"
+      "stateCode": "28",
+      "locales": [
+         {
+            "AR": "المسيلة"
+         }
+      ]
    },
    {
       "name": "Sidi Aïssa",
       "countryCode": "DZ",
-      "stateCode": "28"
+      "stateCode": "28",
+      "locales": [
+         {
+            "AR": "سيدي عيسى"
+         }
+      ]
    },
    {
       "name": "‘Aïn el Hadjel",
       "countryCode": "DZ",
-      "stateCode": "28"
+      "stateCode": "28",
+      "locales": [
+         {
+            "AR": "عين الهجل"
+         }
+      ]
    },
    {
       "name": "’Aïn el Melh",
       "countryCode": "DZ",
-      "stateCode": "28"
+      "stateCode": "28",
+      "locales": [
+         {
+            "AR": "عين الملح"
+         }
+      ]
    }
 ]

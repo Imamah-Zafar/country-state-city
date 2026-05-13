@@ -4,13 +4,23 @@
       "countryCode": "AO",
       "stateCode": "CNO",
       "latitude": "-8.18812000",
-      "longitude": "15.37495000"
+      "longitude": "15.37495000",
+      "locales": [
+         {
+            "AR": "كامباتيلا"
+         }
+      ]
    },
    {
       "name": "N’dalatando",
       "countryCode": "AO",
       "stateCode": "CNO",
       "latitude": "-9.29782000",
-      "longitude": "14.91162000"
+      "longitude": "14.91162000",
+      "locales": [
+         {
+            "AR": "ندالاتاندو"
+         }
+      ]
    }
 ]

@@ -2,21 +2,41 @@
    {
       "name": "Ansavo",
       "countryCode": "HT",
-      "stateCode": "NI"
+      "stateCode": "NI",
+      "locales": [
+         {
+            "AR": "أنسافو"
+         }
+      ]
    },
    {
       "name": "Baradères",
       "countryCode": "HT",
-      "stateCode": "NI"
+      "stateCode": "NI",
+      "locales": [
+         {
+            "AR": "باراديري"
+         }
+      ]
    },
    {
       "name": "Miragoâne",
       "countryCode": "HT",
-      "stateCode": "NI"
+      "stateCode": "NI",
+      "locales": [
+         {
+            "AR": "ميراجوان"
+         }
+      ]
    },
    {
       "name": "Petit Trou de Nippes",
       "countryCode": "HT",
-      "stateCode": "NI"
+      "stateCode": "NI",
+      "locales": [
+         {
+            "AR": "بيتي ترو دي نيب"
+         }
+      ]
    }
 ]

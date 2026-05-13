@@ -4,118 +4,203 @@
       "isoCode": "AUK",
       "countryCode": "NZ",
       "latitude": "-36.66753280",
-      "longitude": "174.77333250"
+      "longitude": "174.77333250",
+      "locales": [
+         {
+            "AR": "منطقة أوكلاند"
+         }
+      ]
    },
    {
       "name": "Bay of Plenty Region",
       "isoCode": "BOP",
       "countryCode": "NZ",
       "latitude": "-37.42339170",
-      "longitude": "176.74163740"
+      "longitude": "176.74163740",
+      "locales": [
+         {
+            "AR": "منطقة خليج بلنتي"
+         }
+      ]
    },
    {
       "name": "Canterbury Region",
       "isoCode": "CAN",
       "countryCode": "NZ",
       "latitude": "-43.75422750",
-      "longitude": "171.16372450"
+      "longitude": "171.16372450",
+      "locales": [
+         {
+            "AR": "منطقة كانتربري"
+         }
+      ]
    },
    {
       "name": "Chatham Islands",
       "isoCode": "CIT",
       "countryCode": "NZ",
       "latitude": "-44.00575230",
-      "longitude": "-176.54006740"
+      "longitude": "-176.54006740",
+      "locales": [
+         {
+            "AR": "جزر تشاتام"
+         }
+      ]
    },
    {
       "name": "Gisborne District",
       "isoCode": "GIS",
       "countryCode": "NZ",
       "latitude": "-38.13581740",
-      "longitude": "178.32393090"
+      "longitude": "178.32393090",
+      "locales": [
+         {
+            "AR": "منطقة جيسبورن"
+         }
+      ]
    },
    {
       "name": "Hawke's Bay Region",
       "isoCode": "HKB",
       "countryCode": "NZ",
       "latitude": "-39.60165970",
-      "longitude": "176.58044730"
+      "longitude": "176.58044730",
+      "locales": [
+         {
+            "AR": "منطقة خليج هوك"
+         }
+      ]
    },
    {
       "name": "Marlborough Region",
       "isoCode": "MBH",
       "countryCode": "NZ",
       "latitude": "-41.59168830",
-      "longitude": "173.76240530"
+      "longitude": "173.76240530",
+      "locales": [
+         {
+            "AR": "منطقة مارلبورو"
+         }
+      ]
    },
    {
       "name": "Manawatu-Wanganui Region",
       "isoCode": "MWT",
       "countryCode": "NZ",
       "latitude": "-39.72733560",
-      "longitude": "175.43755740"
+      "longitude": "175.43755740",
+      "locales": [
+         {
+            "AR": "منطقة ماناواتو وانجانوي"
+         }
+      ]
    },
    {
       "name": "Nelson Region",
       "isoCode": "NSN",
       "countryCode": "NZ",
       "latitude": "-41.29853970",
-      "longitude": "173.24414910"
+      "longitude": "173.24414910",
+      "locales": [
+         {
+            "AR": "منطقة نيلسون"
+         }
+      ]
    },
    {
       "name": "Northland Region",
       "isoCode": "NTL",
       "countryCode": "NZ",
       "latitude": "-35.41361720",
-      "longitude": "173.93208060"
+      "longitude": "173.93208060",
+      "locales": [
+         {
+            "AR": "منطقة نورثلاند"
+         }
+      ]
    },
    {
       "name": "Otago Region",
       "isoCode": "OTA",
       "countryCode": "NZ",
       "latitude": "-45.47906710",
-      "longitude": "170.15475670"
+      "longitude": "170.15475670",
+      "locales": [
+         {
+            "AR": "منطقة أوتاجو"
+         }
+      ]
    },
    {
       "name": "Southland Region",
       "isoCode": "STL",
       "countryCode": "NZ",
       "latitude": "-45.84891590",
-      "longitude": "167.67553870"
+      "longitude": "167.67553870",
+      "locales": [
+         {
+            "AR": "منطقة ساوثلاند"
+         }
+      ]
    },
    {
       "name": "Tasman District",
       "isoCode": "TAS",
       "countryCode": "NZ",
       "latitude": "-41.45711840",
-      "longitude": "172.82097400"
+      "longitude": "172.82097400",
+      "locales": [
+         {
+            "AR": "منطقة تسمان"
+         }
+      ]
    },
    {
       "name": "Taranaki Region",
       "isoCode": "TKI",
       "countryCode": "NZ",
       "latitude": "-39.35381490",
-      "longitude": "174.43827210"
+      "longitude": "174.43827210",
+      "locales": [
+         {
+            "AR": "منطقة تاراناكي"
+         }
+      ]
    },
    {
       "name": "Wellington Region",
       "isoCode": "WGN",
       "countryCode": "NZ",
       "latitude": "-41.02993230",
-      "longitude": "175.43755740"
+      "longitude": "175.43755740",
+      "locales": [
+         {
+            "AR": "منطقة ولنجتون"
+         }
+      ]
    },
    {
       "name": "Waikato Region",
       "isoCode": "WKO",
       "countryCode": "NZ",
       "latitude": "-37.61908620",
-      "longitude": "175.02334600"
+      "longitude": "175.02334600",
+      "locales": [
+         {
+            "AR": "منطقة وايكاتو"
+         }
+      ]
    },
    {
       "name": "West Coast Region",
       "isoCode": "WTC",
       "countryCode": "NZ",
       "latitude": "62.41136340",
-      "longitude": "-149.07297140"
+      "longitude": "-149.07297140",
+      "locales": [
+         {
+            "AR": "منطقة الساحل الغربي"
+         }
+      ]
    }
 ]

@@ -4,62 +4,107 @@
       "countryCode": "UZ",
       "stateCode": "QA",
       "latitude": "38.82139000",
-      "longitude": "65.65306000"
+      "longitude": "65.65306000",
+      "locales": [
+         {
+            "AR": "بشكنت"
+         }
+      ]
    },
    {
       "name": "Chiroqchi",
       "countryCode": "UZ",
       "stateCode": "QA",
       "latitude": "39.03361000",
-      "longitude": "66.57222000"
+      "longitude": "66.57222000",
+      "locales": [
+         {
+            "AR": "شيروكتشي"
+         }
+      ]
    },
    {
       "name": "G‘uzor",
       "countryCode": "UZ",
       "stateCode": "QA",
       "latitude": "38.62083000",
-      "longitude": "66.24806000"
+      "longitude": "66.24806000",
+      "locales": [
+         {
+            "AR": "جوزور"
+         }
+      ]
    },
    {
       "name": "Kitob",
       "countryCode": "UZ",
       "stateCode": "QA",
       "latitude": "39.08425000",
-      "longitude": "66.83318000"
+      "longitude": "66.83318000",
+      "locales": [
+         {
+            "AR": "كيتوب"
+         }
+      ]
    },
    {
       "name": "Koson",
       "countryCode": "UZ",
       "stateCode": "QA",
       "latitude": "39.03750000",
-      "longitude": "65.58500000"
+      "longitude": "65.58500000",
+      "locales": [
+         {
+            "AR": "كوسون"
+         }
+      ]
    },
    {
       "name": "Muborak",
       "countryCode": "UZ",
       "stateCode": "QA",
       "latitude": "39.25528000",
-      "longitude": "65.15278000"
+      "longitude": "65.15278000",
+      "locales": [
+         {
+            "AR": "مبارك"
+         }
+      ]
    },
    {
       "name": "Nishon Tumani",
       "countryCode": "UZ",
       "stateCode": "QA",
       "latitude": "38.69395000",
-      "longitude": "65.67512000"
+      "longitude": "65.67512000",
+      "locales": [
+         {
+            "AR": "نيشون توماني"
+         }
+      ]
    },
    {
       "name": "Qarshi",
       "countryCode": "UZ",
       "stateCode": "QA",
       "latitude": "38.86056000",
-      "longitude": "65.78905000"
+      "longitude": "65.78905000",
+      "locales": [
+         {
+            "AR": "قرشي"
+         }
+      ]
    },
    {
       "name": "Shahrisabz",
       "countryCode": "UZ",
       "stateCode": "QA",
       "latitude": "39.05778000",
-      "longitude": "66.83417000"
+      "longitude": "66.83417000",
+      "locales": [
+         {
+            "AR": "شهرسبز"
+         }
+      ]
    }
 ]

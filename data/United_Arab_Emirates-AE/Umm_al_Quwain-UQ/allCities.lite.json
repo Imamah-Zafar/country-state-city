@@ -2,11 +2,21 @@
    {
       "name": "Umm AL Quwain",
       "countryCode": "AE",
-      "stateCode": "UQ"
+      "stateCode": "UQ",
+      "locales": [
+         {
+            "AR": "ام القيوين"
+         }
+      ]
    },
    {
       "name": "Umm Al Quwain City",
       "countryCode": "AE",
-      "stateCode": "UQ"
+      "stateCode": "UQ",
+      "locales": [
+         {
+            "AR": "مدينة أم القيوين"
+         }
+      ]
    }
 ]

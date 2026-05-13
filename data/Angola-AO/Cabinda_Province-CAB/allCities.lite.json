@@ -2,6 +2,11 @@
    {
       "name": "Cabinda",
       "countryCode": "AO",
-      "stateCode": "CAB"
+      "stateCode": "CAB",
+      "locales": [
+         {
+            "AR": "كابيندا"
+         }
+      ]
    }
 ]

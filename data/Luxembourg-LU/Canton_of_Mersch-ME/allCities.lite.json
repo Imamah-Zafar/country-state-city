@@ -2,61 +2,121 @@
    {
       "name": "Bissen",
       "countryCode": "LU",
-      "stateCode": "ME"
+      "stateCode": "ME",
+      "locales": [
+         {
+            "AR": "بيسن"
+         }
+      ]
    },
    {
       "name": "Boevange-sur-Attert",
       "countryCode": "LU",
-      "stateCode": "ME"
+      "stateCode": "ME",
+      "locales": [
+         {
+            "AR": "بويفانج سور أتيرت"
+         }
+      ]
    },
    {
       "name": "Colmar",
       "countryCode": "LU",
-      "stateCode": "ME"
+      "stateCode": "ME",
+      "locales": [
+         {
+            "AR": "كولمار"
+         }
+      ]
    },
    {
       "name": "Fischbach",
       "countryCode": "LU",
-      "stateCode": "ME"
+      "stateCode": "ME",
+      "locales": [
+         {
+            "AR": "فيشباخ"
+         }
+      ]
    },
    {
       "name": "Heffingen",
       "countryCode": "LU",
-      "stateCode": "ME"
+      "stateCode": "ME",
+      "locales": [
+         {
+            "AR": "هيفينجن"
+         }
+      ]
    },
    {
       "name": "Larochette",
       "countryCode": "LU",
-      "stateCode": "ME"
+      "stateCode": "ME",
+      "locales": [
+         {
+            "AR": "لاروشيت"
+         }
+      ]
    },
    {
       "name": "Lintgen",
       "countryCode": "LU",
-      "stateCode": "ME"
+      "stateCode": "ME",
+      "locales": [
+         {
+            "AR": "لينتجن"
+         }
+      ]
    },
    {
       "name": "Lorentzweiler",
       "countryCode": "LU",
-      "stateCode": "ME"
+      "stateCode": "ME",
+      "locales": [
+         {
+            "AR": "لورنتزويلر"
+         }
+      ]
    },
    {
       "name": "Mersch",
       "countryCode": "LU",
-      "stateCode": "ME"
+      "stateCode": "ME",
+      "locales": [
+         {
+            "AR": "ميرش"
+         }
+      ]
    },
    {
       "name": "Nommern",
       "countryCode": "LU",
-      "stateCode": "ME"
+      "stateCode": "ME",
+      "locales": [
+         {
+            "AR": "نوميرن"
+         }
+      ]
    },
    {
       "name": "Rollingen",
       "countryCode": "LU",
-      "stateCode": "ME"
+      "stateCode": "ME",
+      "locales": [
+         {
+            "AR": "رولينجن"
+         }
+      ]
    },
    {
       "name": "Tuntange",
       "countryCode": "LU",
-      "stateCode": "ME"
+      "stateCode": "ME",
+      "locales": [
+         {
+            "AR": "تونتانج"
+         }
+      ]
    }
 ]

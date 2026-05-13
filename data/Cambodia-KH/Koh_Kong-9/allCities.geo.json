@@ -4,34 +4,59 @@
       "countryCode": "KH",
       "stateCode": "9",
       "latitude": "11.61531000",
-      "longitude": "102.98380000"
+      "longitude": "102.98380000",
+      "locales": [
+         {
+            "AR": "كوه كونج"
+         }
+      ]
    },
    {
       "name": "Smach Mean Chey",
       "countryCode": "KH",
       "stateCode": "9",
       "latitude": "11.54665000",
-      "longitude": "103.03569000"
+      "longitude": "103.03569000",
+      "locales": [
+         {
+            "AR": "سماك يعني تشي"
+         }
+      ]
    },
    {
       "name": "Srae Ambel",
       "countryCode": "KH",
       "stateCode": "9",
       "latitude": "11.10968000",
-      "longitude": "103.76226000"
+      "longitude": "103.76226000",
+      "locales": [
+         {
+            "AR": "ساري امبل"
+         }
+      ]
    },
    {
       "name": "Srŏk Batum Sakôr",
       "countryCode": "KH",
       "stateCode": "9",
       "latitude": "11.11465000",
-      "longitude": "103.38993000"
+      "longitude": "103.38993000",
+      "locales": [
+         {
+            "AR": "صريك باتوم ساكور"
+         }
+      ]
    },
    {
       "name": "Srŏk Môndôl Seima",
       "countryCode": "KH",
       "stateCode": "9",
       "latitude": "11.81292000",
-      "longitude": "103.01159000"
+      "longitude": "103.01159000",
+      "locales": [
+         {
+            "AR": "سروك موندول سيما"
+         }
+      ]
    }
 ]

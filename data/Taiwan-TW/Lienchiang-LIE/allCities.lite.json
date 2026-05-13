@@ -2,11 +2,21 @@
    {
       "name": "Lienchiang",
       "countryCode": "TW",
-      "stateCode": "LIE"
+      "stateCode": "LIE",
+      "locales": [
+         {
+            "AR": "لينشيانغ"
+         }
+      ]
    },
    {
       "name": "Nangan",
       "countryCode": "TW",
-      "stateCode": "LIE"
+      "stateCode": "LIE",
+      "locales": [
+         {
+            "AR": "نانجان"
+         }
+      ]
    }
 ]

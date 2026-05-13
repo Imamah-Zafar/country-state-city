@@ -4,62 +4,107 @@
       "isoCode": "EC",
       "countryCode": "ZA",
       "latitude": "-32.29684020",
-      "longitude": "26.41938900"
+      "longitude": "26.41938900",
+      "locales": [
+         {
+            "AR": "كيب الشرقية"
+         }
+      ]
    },
    {
       "name": "Free State",
       "isoCode": "FS",
       "countryCode": "ZA",
       "latitude": "37.68585250",
-      "longitude": "-97.28112560"
+      "longitude": "-97.28112560",
+      "locales": [
+         {
+            "AR": "الدولة الحرة"
+         }
+      ]
    },
    {
       "name": "Gauteng",
       "isoCode": "GP",
       "countryCode": "ZA",
       "latitude": "-26.27075930",
-      "longitude": "28.11226790"
+      "longitude": "28.11226790",
+      "locales": [
+         {
+            "AR": "غوتنغ"
+         }
+      ]
    },
    {
       "name": "KwaZulu-Natal",
       "isoCode": "KZN",
       "countryCode": "ZA",
       "latitude": "-28.53055390",
-      "longitude": "30.89582420"
+      "longitude": "30.89582420",
+      "locales": [
+         {
+            "AR": "كوازولو ناتال"
+         }
+      ]
    },
    {
       "name": "Limpopo",
       "isoCode": "LP",
       "countryCode": "ZA",
       "latitude": "-23.40129460",
-      "longitude": "29.41793240"
+      "longitude": "29.41793240",
+      "locales": [
+         {
+            "AR": "ليمبوبو"
+         }
+      ]
    },
    {
       "name": "Mpumalanga",
       "isoCode": "MP",
       "countryCode": "ZA",
       "latitude": "-25.56533600",
-      "longitude": "30.52790960"
+      "longitude": "30.52790960",
+      "locales": [
+         {
+            "AR": "مبومالانجا"
+         }
+      ]
    },
    {
       "name": "Northern Cape",
       "isoCode": "NC",
       "countryCode": "ZA",
       "latitude": "-29.04668080",
-      "longitude": "21.85685860"
+      "longitude": "21.85685860",
+      "locales": [
+         {
+            "AR": "كيب الشمالية"
+         }
+      ]
    },
    {
       "name": "North West",
       "isoCode": "NW",
       "countryCode": "ZA",
       "latitude": "32.75885200",
-      "longitude": "-97.32880600"
+      "longitude": "-97.32880600",
+      "locales": [
+         {
+            "AR": "الشمال الغربي"
+         }
+      ]
    },
    {
       "name": "Western Cape",
       "isoCode": "WC",
       "countryCode": "ZA",
       "latitude": "-33.22779180",
-      "longitude": "21.85685860"
+      "longitude": "21.85685860",
+      "locales": [
+         {
+            "AR": "كيب الغربية"
+         }
+      ]
    }
 ]

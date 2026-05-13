@@ -2,36 +2,71 @@
    {
       "name": "Kalabo",
       "countryCode": "ZM",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "كالابو"
+         }
+      ]
    },
    {
       "name": "Kaoma",
       "countryCode": "ZM",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "كاوما"
+         }
+      ]
    },
    {
       "name": "Limulunga",
       "countryCode": "ZM",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "ليمولونجا"
+         }
+      ]
    },
    {
       "name": "Lukulu",
       "countryCode": "ZM",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "لوكولو"
+         }
+      ]
    },
    {
       "name": "Mongu",
       "countryCode": "ZM",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "مونغو"
+         }
+      ]
    },
    {
       "name": "Senanga",
       "countryCode": "ZM",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "سينانجا"
+         }
+      ]
    },
    {
       "name": "Sesheke",
       "countryCode": "ZM",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "سيشيكي"
+         }
+      ]
    }
 ]

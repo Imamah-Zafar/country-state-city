@@ -2,56 +2,111 @@
    {
       "name": "Beckerich",
       "countryCode": "LU",
-      "stateCode": "RD"
+      "stateCode": "RD",
+      "locales": [
+         {
+            "AR": "بيكريش"
+         }
+      ]
    },
    {
       "name": "Bettborn",
       "countryCode": "LU",
-      "stateCode": "RD"
+      "stateCode": "RD",
+      "locales": [
+         {
+            "AR": "بيتبورن"
+         }
+      ]
    },
    {
       "name": "Commune de Préizerdaul",
       "countryCode": "LU",
-      "stateCode": "RD"
+      "stateCode": "RD",
+      "locales": [
+         {
+            "AR": "كوميون دي بريزيردول"
+         }
+      ]
    },
    {
       "name": "Ell",
       "countryCode": "LU",
-      "stateCode": "RD"
+      "stateCode": "RD",
+      "locales": [
+         {
+            "AR": "إل"
+         }
+      ]
    },
    {
       "name": "Grosbous",
       "countryCode": "LU",
-      "stateCode": "RD"
+      "stateCode": "RD",
+      "locales": [
+         {
+            "AR": "ضخم"
+         }
+      ]
    },
    {
       "name": "Rambrouch",
       "countryCode": "LU",
-      "stateCode": "RD"
+      "stateCode": "RD",
+      "locales": [
+         {
+            "AR": "رامبروش"
+         }
+      ]
    },
    {
       "name": "Redange-sur-Attert",
       "countryCode": "LU",
-      "stateCode": "RD"
+      "stateCode": "RD",
+      "locales": [
+         {
+            "AR": "ريدانج سور أتيرت"
+         }
+      ]
    },
    {
       "name": "Saeul",
       "countryCode": "LU",
-      "stateCode": "RD"
+      "stateCode": "RD",
+      "locales": [
+         {
+            "AR": "سايول"
+         }
+      ]
    },
    {
       "name": "Useldange",
       "countryCode": "LU",
-      "stateCode": "RD"
+      "stateCode": "RD",
+      "locales": [
+         {
+            "AR": "أوسيلدانج"
+         }
+      ]
    },
    {
       "name": "Vichten",
       "countryCode": "LU",
-      "stateCode": "RD"
+      "stateCode": "RD",
+      "locales": [
+         {
+            "AR": "فيشتن"
+         }
+      ]
    },
    {
       "name": "Wahl",
       "countryCode": "LU",
-      "stateCode": "RD"
+      "stateCode": "RD",
+      "locales": [
+         {
+            "AR": "واهل"
+         }
+      ]
    }
 ]

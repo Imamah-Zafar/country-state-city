@@ -2,11 +2,21 @@
    {
       "name": "Dorra",
       "countryCode": "DJ",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "درة"
+         }
+      ]
    },
    {
       "name": "Tadjourah",
       "countryCode": "DJ",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "تاجورة"
+         }
+      ]
    }
 ]

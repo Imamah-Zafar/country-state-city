@@ -4,13 +4,23 @@
       "countryCode": "TV",
       "stateCode": "NIT",
       "latitude": "-6.10819000",
-      "longitude": "177.33393000"
+      "longitude": "177.33393000",
+      "locales": [
+         {
+            "AR": "قرية كوليا"
+         }
+      ]
    },
    {
       "name": "Niulakita",
       "countryCode": "TV",
       "stateCode": "NIT",
       "latitude": "-10.78800000",
-      "longitude": "179.46600000"
+      "longitude": "179.46600000",
+      "locales": [
+         {
+            "AR": "نيولاكيتا"
+         }
+      ]
    }
 ]

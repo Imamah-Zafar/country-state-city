@@ -2,31 +2,61 @@
    {
       "name": "Aïn Bessem",
       "countryCode": "DZ",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "عين بسام"
+         }
+      ]
    },
    {
       "name": "Bouïra",
       "countryCode": "DZ",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "البويرة"
+         }
+      ]
    },
    {
       "name": "Chorfa",
       "countryCode": "DZ",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "الشرفة"
+         }
+      ]
    },
    {
       "name": "Draa el Mizan",
       "countryCode": "DZ",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "درعة الميزان"
+         }
+      ]
    },
    {
       "name": "Lakhdaria",
       "countryCode": "DZ",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "الأخضرية"
+         }
+      ]
    },
    {
       "name": "Sour el Ghozlane",
       "countryCode": "DZ",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "سور الغزلان"
+         }
+      ]
    }
 ]

@@ -2,71 +2,141 @@
    {
       "name": "Ahuachapán Department",
       "isoCode": "AH",
-      "countryCode": "SV"
+      "countryCode": "SV",
+      "locales": [
+         {
+            "AR": "قسم أهواتشابان"
+         }
+      ]
    },
    {
       "name": "Cabañas Department",
       "isoCode": "CA",
-      "countryCode": "SV"
+      "countryCode": "SV",
+      "locales": [
+         {
+            "AR": "قسم كابانياس"
+         }
+      ]
    },
    {
       "name": "Chalatenango Department",
       "isoCode": "CH",
-      "countryCode": "SV"
+      "countryCode": "SV",
+      "locales": [
+         {
+            "AR": "قسم تشالاتينانغو"
+         }
+      ]
    },
    {
       "name": "Cuscatlán Department",
       "isoCode": "CU",
-      "countryCode": "SV"
+      "countryCode": "SV",
+      "locales": [
+         {
+            "AR": "قسم كوسكاتلان"
+         }
+      ]
    },
    {
       "name": "La Libertad Department",
       "isoCode": "LI",
-      "countryCode": "SV"
+      "countryCode": "SV",
+      "locales": [
+         {
+            "AR": "قسم لا ليبرتاد"
+         }
+      ]
    },
    {
       "name": "Morazán Department",
       "isoCode": "MO",
-      "countryCode": "SV"
+      "countryCode": "SV",
+      "locales": [
+         {
+            "AR": "قسم مورازان"
+         }
+      ]
    },
    {
       "name": "La Paz Department",
       "isoCode": "PA",
-      "countryCode": "SV"
+      "countryCode": "SV",
+      "locales": [
+         {
+            "AR": "قسم لاباز"
+         }
+      ]
    },
    {
       "name": "Santa Ana Department",
       "isoCode": "SA",
-      "countryCode": "SV"
+      "countryCode": "SV",
+      "locales": [
+         {
+            "AR": "قسم سانتا آنا"
+         }
+      ]
    },
    {
       "name": "San Miguel Department",
       "isoCode": "SM",
-      "countryCode": "SV"
+      "countryCode": "SV",
+      "locales": [
+         {
+            "AR": "قسم سان ميغيل"
+         }
+      ]
    },
    {
       "name": "Sonsonate Department",
       "isoCode": "SO",
-      "countryCode": "SV"
+      "countryCode": "SV",
+      "locales": [
+         {
+            "AR": "قسم سونسونات"
+         }
+      ]
    },
    {
       "name": "San Salvador Department",
       "isoCode": "SS",
-      "countryCode": "SV"
+      "countryCode": "SV",
+      "locales": [
+         {
+            "AR": "قسم سان سلفادور"
+         }
+      ]
    },
    {
       "name": "San Vicente Department",
       "isoCode": "SV",
-      "countryCode": "SV"
+      "countryCode": "SV",
+      "locales": [
+         {
+            "AR": "قسم سان فيسينتي"
+         }
+      ]
    },
    {
       "name": "La Unión Department",
       "isoCode": "UN",
-      "countryCode": "SV"
+      "countryCode": "SV",
+      "locales": [
+         {
+            "AR": "قسم لا يونيون"
+         }
+      ]
    },
    {
       "name": "Usulután Department",
       "isoCode": "US",
-      "countryCode": "SV"
+      "countryCode": "SV",
+      "locales": [
+         {
+            "AR": "قسم أوسولوتان"
+         }
+      ]
    }
 ]

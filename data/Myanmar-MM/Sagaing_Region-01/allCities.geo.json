@@ -4,27 +4,47 @@
       "countryCode": "MM",
       "stateCode": "01",
       "latitude": "23.64254000",
-      "longitude": "94.40478000"
+      "longitude": "94.40478000",
+      "locales": [
+         {
+            "AR": "مولايك"
+         }
+      ]
    },
    {
       "name": "Monywa",
       "countryCode": "MM",
       "stateCode": "01",
       "latitude": "22.10856000",
-      "longitude": "95.13583000"
+      "longitude": "95.13583000",
+      "locales": [
+         {
+            "AR": "مونيوا"
+         }
+      ]
    },
    {
       "name": "Sagaing",
       "countryCode": "MM",
       "stateCode": "01",
       "latitude": "21.87870000",
-      "longitude": "95.97965000"
+      "longitude": "95.97965000",
+      "locales": [
+         {
+            "AR": "ساجاينج"
+         }
+      ]
    },
    {
       "name": "Shwebo",
       "countryCode": "MM",
       "stateCode": "01",
       "latitude": "22.56925000",
-      "longitude": "95.69818000"
+      "longitude": "95.69818000",
+      "locales": [
+         {
+            "AR": "شويبو"
+         }
+      ]
    }
 ]

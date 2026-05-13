@@ -4,55 +4,95 @@
       "countryCode": "VE",
       "stateCode": "V",
       "latitude": "10.39907000",
-      "longitude": "-71.45206000"
+      "longitude": "-71.45206000",
+      "locales": [
+         {
+            "AR": "كابيماس"
+         }
+      ]
    },
    {
       "name": "Ciudad Ojeda",
       "countryCode": "VE",
       "stateCode": "V",
       "latitude": "10.20161000",
-      "longitude": "-71.31480000"
+      "longitude": "-71.31480000",
+      "locales": [
+         {
+            "AR": "سيوداد أوخيدا"
+         }
+      ]
    },
    {
       "name": "La Villa del Rosario",
       "countryCode": "VE",
       "stateCode": "V",
       "latitude": "10.32580000",
-      "longitude": "-72.31343000"
+      "longitude": "-72.31343000",
+      "locales": [
+         {
+            "AR": "لا فيلا ديل روزاريو"
+         }
+      ]
    },
    {
       "name": "Lagunillas",
       "countryCode": "VE",
       "stateCode": "V",
       "latitude": "10.13008000",
-      "longitude": "-71.25946000"
+      "longitude": "-71.25946000",
+      "locales": [
+         {
+            "AR": "لاجونيلا"
+         }
+      ]
    },
    {
       "name": "Machiques",
       "countryCode": "VE",
       "stateCode": "V",
       "latitude": "10.06077000",
-      "longitude": "-72.55212000"
+      "longitude": "-72.55212000",
+      "locales": [
+         {
+            "AR": "آلات"
+         }
+      ]
    },
    {
       "name": "Maracaibo",
       "countryCode": "VE",
       "stateCode": "V",
       "latitude": "10.66663000",
-      "longitude": "-71.61245000"
+      "longitude": "-71.61245000",
+      "locales": [
+         {
+            "AR": "ماراكايبو"
+         }
+      ]
    },
    {
       "name": "San Carlos del Zulia",
       "countryCode": "VE",
       "stateCode": "V",
       "latitude": "9.00098000",
-      "longitude": "-71.92683000"
+      "longitude": "-71.92683000",
+      "locales": [
+         {
+            "AR": "سان كارلوس ديل زوليا"
+         }
+      ]
    },
    {
       "name": "Santa Rita",
       "countryCode": "VE",
       "stateCode": "V",
       "latitude": "10.53642000",
-      "longitude": "-71.51104000"
+      "longitude": "-71.51104000",
+      "locales": [
+         {
+            "AR": "سانتا ريتا"
+         }
+      ]
    }
 ]

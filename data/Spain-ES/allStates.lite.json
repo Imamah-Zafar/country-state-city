@@ -2,141 +2,281 @@
    {
       "name": "Andalusia",
       "isoCode": "AN",
-      "countryCode": "ES"
+      "countryCode": "ES",
+      "locales": [
+         {
+            "AR": "الأندلس"
+         }
+      ]
    },
    {
       "name": "Aragon",
       "isoCode": "AR",
-      "countryCode": "ES"
+      "countryCode": "ES",
+      "locales": [
+         {
+            "AR": "أراغون"
+         }
+      ]
    },
    {
       "name": "Asturias",
       "isoCode": "AS",
-      "countryCode": "ES"
+      "countryCode": "ES",
+      "locales": [
+         {
+            "AR": "أستورياس"
+         }
+      ]
    },
    {
       "name": "Ávila",
       "isoCode": "AV",
-      "countryCode": "ES"
+      "countryCode": "ES",
+      "locales": [
+         {
+            "AR": "أفيلا"
+         }
+      ]
    },
    {
       "name": "Burgos Province",
       "isoCode": "BU",
-      "countryCode": "ES"
+      "countryCode": "ES",
+      "locales": [
+         {
+            "AR": "مقاطعة بورغوس"
+         }
+      ]
    },
    {
       "name": "Cantabria",
       "isoCode": "CB",
-      "countryCode": "ES"
+      "countryCode": "ES",
+      "locales": [
+         {
+            "AR": "كانتابريا"
+         }
+      ]
    },
    {
       "name": "Ceuta",
       "isoCode": "CE",
-      "countryCode": "ES"
+      "countryCode": "ES",
+      "locales": [
+         {
+            "AR": "سبتة"
+         }
+      ]
    },
    {
       "name": "Castile and León",
       "isoCode": "CL",
-      "countryCode": "ES"
+      "countryCode": "ES",
+      "locales": [
+         {
+            "AR": "قشتالة وليون"
+         }
+      ]
    },
    {
       "name": "Castilla La Mancha",
       "isoCode": "CM",
-      "countryCode": "ES"
+      "countryCode": "ES",
+      "locales": [
+         {
+            "AR": "كاستيا لا مانشا"
+         }
+      ]
    },
    {
       "name": "Canary Islands",
       "isoCode": "CN",
-      "countryCode": "ES"
+      "countryCode": "ES",
+      "locales": [
+         {
+            "AR": "جزر الكناري"
+         }
+      ]
    },
    {
       "name": "Catalonia",
       "isoCode": "CT",
-      "countryCode": "ES"
+      "countryCode": "ES",
+      "locales": [
+         {
+            "AR": "كاتالونيا"
+         }
+      ]
    },
    {
       "name": "Extremadura",
       "isoCode": "EX",
-      "countryCode": "ES"
+      "countryCode": "ES",
+      "locales": [
+         {
+            "AR": "إكستريمادورا"
+         }
+      ]
    },
    {
       "name": "Galicia",
       "isoCode": "GA",
-      "countryCode": "ES"
+      "countryCode": "ES",
+      "locales": [
+         {
+            "AR": "غاليسيا"
+         }
+      ]
    },
    {
       "name": "Léon",
       "isoCode": "LE",
-      "countryCode": "ES"
+      "countryCode": "ES",
+      "locales": [
+         {
+            "AR": "ليون"
+         }
+      ]
    },
    {
       "name": "Murcia",
       "isoCode": "MC",
-      "countryCode": "ES"
+      "countryCode": "ES",
+      "locales": [
+         {
+            "AR": "مورسيا"
+         }
+      ]
    },
    {
       "name": "Madrid",
       "isoCode": "MD",
-      "countryCode": "ES"
+      "countryCode": "ES",
+      "locales": [
+         {
+            "AR": "مدريد"
+         }
+      ]
    },
    {
       "name": "Melilla",
       "isoCode": "ML",
-      "countryCode": "ES"
+      "countryCode": "ES",
+      "locales": [
+         {
+            "AR": "مليلية"
+         }
+      ]
    },
    {
       "name": "Navarra",
       "isoCode": "NC",
-      "countryCode": "ES"
+      "countryCode": "ES",
+      "locales": [
+         {
+            "AR": "نافارا"
+         }
+      ]
    },
    {
       "name": "Palencia Province",
       "isoCode": "P",
-      "countryCode": "ES"
+      "countryCode": "ES",
+      "locales": [
+         {
+            "AR": "مقاطعة بلنسيا"
+         }
+      ]
    },
    {
       "name": "Balearic Islands",
       "isoCode": "PM",
-      "countryCode": "ES"
+      "countryCode": "ES",
+      "locales": [
+         {
+            "AR": "جزر البليار"
+         }
+      ]
    },
    {
       "name": "Basque Country",
       "isoCode": "PV",
-      "countryCode": "ES"
+      "countryCode": "ES",
+      "locales": [
+         {
+            "AR": "بلاد الباسك"
+         }
+      ]
    },
    {
       "name": "La Rioja",
       "isoCode": "RI",
-      "countryCode": "ES"
+      "countryCode": "ES",
+      "locales": [
+         {
+            "AR": "لاريوخا"
+         }
+      ]
    },
    {
       "name": "Salamanca Province",
       "isoCode": "SA",
-      "countryCode": "ES"
+      "countryCode": "ES",
+      "locales": [
+         {
+            "AR": "مقاطعة سالامانكا"
+         }
+      ]
    },
    {
       "name": "Segovia Province",
       "isoCode": "SG",
-      "countryCode": "ES"
+      "countryCode": "ES",
+      "locales": [
+         {
+            "AR": "مقاطعة سيغوفيا"
+         }
+      ]
    },
    {
       "name": "Soria Province",
       "isoCode": "SO",
-      "countryCode": "ES"
+      "countryCode": "ES",
+      "locales": [
+         {
+            "AR": "مقاطعة سوريا"
+         }
+      ]
    },
    {
       "name": "Valladolid Province",
       "isoCode": "VA",
-      "countryCode": "ES"
+      "countryCode": "ES",
+      "locales": [
+         {
+            "AR": "مقاطعة بلد الوليد"
+         }
+      ]
    },
    {
       "name": "Valencia",
       "isoCode": "VC",
-      "countryCode": "ES"
+      "countryCode": "ES",
+      "locales": [
+         {
+            "AR": "فالنسيا"
+         }
+      ]
    },
    {
       "name": "Zamora Province",
       "isoCode": "ZA",
-      "countryCode": "ES"
+      "countryCode": "ES",
+      "locales": [
+         {
+            "AR": "مقاطعة زامورا"
+         }
+      ]
    }
 ]

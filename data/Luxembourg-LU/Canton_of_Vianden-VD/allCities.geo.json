@@ -4,20 +4,35 @@
       "countryCode": "LU",
       "stateCode": "VD",
       "latitude": "49.96083000",
-      "longitude": "6.14306000"
+      "longitude": "6.14306000",
+      "locales": [
+         {
+            "AR": "بوتشيد"
+         }
+      ]
    },
    {
       "name": "Tandel",
       "countryCode": "LU",
       "stateCode": "VD",
       "latitude": "49.89750000",
-      "longitude": "6.18333000"
+      "longitude": "6.18333000",
+      "locales": [
+         {
+            "AR": "تاندل"
+         }
+      ]
    },
    {
       "name": "Vianden",
       "countryCode": "LU",
       "stateCode": "VD",
       "latitude": "49.93500000",
-      "longitude": "6.20889000"
+      "longitude": "6.20889000",
+      "locales": [
+         {
+            "AR": "فياندين"
+         }
+      ]
    }
 ]

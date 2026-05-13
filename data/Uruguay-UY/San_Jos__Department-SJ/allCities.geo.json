@@ -4,48 +4,83 @@
       "countryCode": "UY",
       "stateCode": "SJ",
       "latitude": "-34.76488000",
-      "longitude": "-56.36450000"
+      "longitude": "-56.36450000",
+      "locales": [
+         {
+            "AR": "دلتا ديل تيغري"
+         }
+      ]
    },
    {
       "name": "Ecilda Paullier",
       "countryCode": "UY",
       "stateCode": "SJ",
       "latitude": "-34.35778000",
-      "longitude": "-57.04883000"
+      "longitude": "-57.04883000",
+      "locales": [
+         {
+            "AR": "إيسيلدا بولييه"
+         }
+      ]
    },
    {
       "name": "Libertad",
       "countryCode": "UY",
       "stateCode": "SJ",
       "latitude": "-34.63459000",
-      "longitude": "-56.61739000"
+      "longitude": "-56.61739000",
+      "locales": [
+         {
+            "AR": "ليبرتاد"
+         }
+      ]
    },
    {
       "name": "Puntas de Valdéz",
       "countryCode": "UY",
       "stateCode": "SJ",
       "latitude": "-34.58550000",
-      "longitude": "-56.70097000"
+      "longitude": "-56.70097000",
+      "locales": [
+         {
+            "AR": "بونتاس دي فالديز"
+         }
+      ]
    },
    {
       "name": "Rafael Perazza",
       "countryCode": "UY",
       "stateCode": "SJ",
       "latitude": "-34.52335000",
-      "longitude": "-56.79710000"
+      "longitude": "-56.79710000",
+      "locales": [
+         {
+            "AR": "رافائيل بيرازا"
+         }
+      ]
    },
    {
       "name": "Rodríguez",
       "countryCode": "UY",
       "stateCode": "SJ",
       "latitude": "-34.38100000",
-      "longitude": "-56.53797000"
+      "longitude": "-56.53797000",
+      "locales": [
+         {
+            "AR": "رودريغيز"
+         }
+      ]
    },
    {
       "name": "San José de Mayo",
       "countryCode": "UY",
       "stateCode": "SJ",
       "latitude": "-34.33750000",
-      "longitude": "-56.71361000"
+      "longitude": "-56.71361000",
+      "locales": [
+         {
+            "AR": "سان خوسيه دي مايو"
+         }
+      ]
    }
 ]

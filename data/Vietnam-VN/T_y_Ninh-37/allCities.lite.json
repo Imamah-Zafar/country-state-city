@@ -2,41 +2,81 @@
    {
       "name": "Huyện Bến Cầu",
       "countryCode": "VN",
-      "stateCode": "37"
+      "stateCode": "37",
+      "locales": [
+         {
+            "AR": "هوين بن كاو"
+         }
+      ]
    },
    {
       "name": "Huyện Dương Minh Châu",
       "countryCode": "VN",
-      "stateCode": "37"
+      "stateCode": "37",
+      "locales": [
+         {
+            "AR": "هوين دونغ مينه تشاو"
+         }
+      ]
    },
    {
       "name": "Huyện Gò Dầu",
       "countryCode": "VN",
-      "stateCode": "37"
+      "stateCode": "37",
+      "locales": [
+         {
+            "AR": "هوين جو داو"
+         }
+      ]
    },
    {
       "name": "Huyện Hòa Thành",
       "countryCode": "VN",
-      "stateCode": "37"
+      "stateCode": "37",
+      "locales": [
+         {
+            "AR": "هوين هوا ثانه"
+         }
+      ]
    },
    {
       "name": "Huyện Trảng Bàng",
       "countryCode": "VN",
-      "stateCode": "37"
+      "stateCode": "37",
+      "locales": [
+         {
+            "AR": "هوين ترانج بانج"
+         }
+      ]
    },
    {
       "name": "Huyện Tân Châu",
       "countryCode": "VN",
-      "stateCode": "37"
+      "stateCode": "37",
+      "locales": [
+         {
+            "AR": "هوين تان تشاو"
+         }
+      ]
    },
    {
       "name": "Phú Khương",
       "countryCode": "VN",
-      "stateCode": "37"
+      "stateCode": "37",
+      "locales": [
+         {
+            "AR": "فو خونج"
+         }
+      ]
    },
    {
       "name": "Tây Ninh",
       "countryCode": "VN",
-      "stateCode": "37"
+      "stateCode": "37",
+      "locales": [
+         {
+            "AR": "تاي نينه"
+         }
+      ]
    }
 ]

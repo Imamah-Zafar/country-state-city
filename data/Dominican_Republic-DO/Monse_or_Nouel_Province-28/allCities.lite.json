@@ -2,26 +2,51 @@
    {
       "name": "Bonao",
       "countryCode": "DO",
-      "stateCode": "28"
+      "stateCode": "28",
+      "locales": [
+         {
+            "AR": "بوناو"
+         }
+      ]
    },
    {
       "name": "Juan Adrián",
       "countryCode": "DO",
-      "stateCode": "28"
+      "stateCode": "28",
+      "locales": [
+         {
+            "AR": "خوان أدريان"
+         }
+      ]
    },
    {
       "name": "Maimón",
       "countryCode": "DO",
-      "stateCode": "28"
+      "stateCode": "28",
+      "locales": [
+         {
+            "AR": "ميمون"
+         }
+      ]
    },
    {
       "name": "Piedra Blanca",
       "countryCode": "DO",
-      "stateCode": "28"
+      "stateCode": "28",
+      "locales": [
+         {
+            "AR": "بيدرا بلانكا"
+         }
+      ]
    },
    {
       "name": "Sabana del Puerto",
       "countryCode": "DO",
-      "stateCode": "28"
+      "stateCode": "28",
+      "locales": [
+         {
+            "AR": "سابانا ديل بويرتو"
+         }
+      ]
    }
 ]

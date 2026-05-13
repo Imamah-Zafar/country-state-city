@@ -4,27 +4,47 @@
       "countryCode": "SI",
       "stateCode": "023",
       "latitude": "46.15194000",
-      "longitude": "14.62861000"
+      "longitude": "14.62861000",
+      "locales": [
+         {
+            "AR": "دوب"
+         }
+      ]
    },
    {
       "name": "Domžale",
       "countryCode": "SI",
       "stateCode": "023",
       "latitude": "46.13774000",
-      "longitude": "14.59371000"
+      "longitude": "14.59371000",
+      "locales": [
+         {
+            "AR": "دومزالي"
+         }
+      ]
    },
    {
       "name": "Radomlje",
       "countryCode": "SI",
       "stateCode": "023",
       "latitude": "46.17361000",
-      "longitude": "14.61222000"
+      "longitude": "14.61222000",
+      "locales": [
+         {
+            "AR": "رادوملي"
+         }
+      ]
    },
    {
       "name": "Vir",
       "countryCode": "SI",
       "stateCode": "023",
       "latitude": "46.15325000",
-      "longitude": "14.60741000"
+      "longitude": "14.60741000",
+      "locales": [
+         {
+            "AR": "فير"
+         }
+      ]
    }
 ]

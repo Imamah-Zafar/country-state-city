@@ -2,31 +2,61 @@
    {
       "name": "Bunkpurugu-Nyakpanduri",
       "countryCode": "GH",
-      "stateCode": "NE"
+      "stateCode": "NE",
+      "locales": [
+         {
+            "AR": "بونكبوروغو-نياكباندوري"
+         }
+      ]
    },
    {
       "name": "Chereponi",
       "countryCode": "GH",
-      "stateCode": "NE"
+      "stateCode": "NE",
+      "locales": [
+         {
+            "AR": "تشيريبوني"
+         }
+      ]
    },
    {
       "name": "East Mamprusi",
       "countryCode": "GH",
-      "stateCode": "NE"
+      "stateCode": "NE",
+      "locales": [
+         {
+            "AR": "شرق مامبروسي"
+         }
+      ]
    },
    {
       "name": "Mamprugu-Moagduri",
       "countryCode": "GH",
-      "stateCode": "NE"
+      "stateCode": "NE",
+      "locales": [
+         {
+            "AR": "مامبروجو-موجدوري"
+         }
+      ]
    },
    {
       "name": "West Mamprusi",
       "countryCode": "GH",
-      "stateCode": "NE"
+      "stateCode": "NE",
+      "locales": [
+         {
+            "AR": "غرب مامبروسي"
+         }
+      ]
    },
    {
       "name": "Yunyoo-Nasuan",
       "countryCode": "GH",
-      "stateCode": "NE"
+      "stateCode": "NE",
+      "locales": [
+         {
+            "AR": "يونيو ناسوان"
+         }
+      ]
    }
 ]

@@ -2,11 +2,21 @@
    {
       "name": "Aïn Sefra",
       "countryCode": "DZ",
-      "stateCode": "45"
+      "stateCode": "45",
+      "locales": [
+         {
+            "AR": "عين الصفراء"
+         }
+      ]
    },
    {
       "name": "Naama",
       "countryCode": "DZ",
-      "stateCode": "45"
+      "stateCode": "45",
+      "locales": [
+         {
+            "AR": "نعمة"
+         }
+      ]
    }
 ]

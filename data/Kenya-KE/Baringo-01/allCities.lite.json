@@ -2,16 +2,31 @@
    {
       "name": "Baringo",
       "countryCode": "KE",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "بارينجو"
+         }
+      ]
    },
    {
       "name": "Eldama Ravine",
       "countryCode": "KE",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "إلداما رافين"
+         }
+      ]
    },
    {
       "name": "Kabarnet",
       "countryCode": "KE",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "كبارنيت"
+         }
+      ]
    }
 ]

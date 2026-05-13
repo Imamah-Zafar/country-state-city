@@ -2,26 +2,51 @@
    {
       "name": "Aranos",
       "countryCode": "NA",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "أرانوس"
+         }
+      ]
    },
    {
       "name": "Hoachanas",
       "countryCode": "NA",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "هواشاناس"
+         }
+      ]
    },
    {
       "name": "Maltahöhe",
       "countryCode": "NA",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "مالتهوهي"
+         }
+      ]
    },
    {
       "name": "Mariental",
       "countryCode": "NA",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "مارينتال"
+         }
+      ]
    },
    {
       "name": "Rehoboth",
       "countryCode": "NA",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "ريهوبوث"
+         }
+      ]
    }
 ]

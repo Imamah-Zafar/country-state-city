@@ -2,16 +2,31 @@
    {
       "name": "Bukavu",
       "countryCode": "CD",
-      "stateCode": "SK"
+      "stateCode": "SK",
+      "locales": [
+         {
+            "AR": "بوكافو"
+         }
+      ]
    },
    {
       "name": "Kabare",
       "countryCode": "CD",
-      "stateCode": "SK"
+      "stateCode": "SK",
+      "locales": [
+         {
+            "AR": "كاباري"
+         }
+      ]
    },
    {
       "name": "Uvira",
       "countryCode": "CD",
-      "stateCode": "SK"
+      "stateCode": "SK",
+      "locales": [
+         {
+            "AR": "أوفيرا"
+         }
+      ]
    }
 ]

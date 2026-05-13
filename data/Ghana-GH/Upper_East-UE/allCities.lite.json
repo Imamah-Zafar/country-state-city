@@ -2,16 +2,31 @@
    {
       "name": "Bawku",
       "countryCode": "GH",
-      "stateCode": "UE"
+      "stateCode": "UE",
+      "locales": [
+         {
+            "AR": "باوكو"
+         }
+      ]
    },
    {
       "name": "Bolgatanga",
       "countryCode": "GH",
-      "stateCode": "UE"
+      "stateCode": "UE",
+      "locales": [
+         {
+            "AR": "بولجاتانجا"
+         }
+      ]
    },
    {
       "name": "Navrongo",
       "countryCode": "GH",
-      "stateCode": "UE"
+      "stateCode": "UE",
+      "locales": [
+         {
+            "AR": "نافرونجو"
+         }
+      ]
    }
 ]

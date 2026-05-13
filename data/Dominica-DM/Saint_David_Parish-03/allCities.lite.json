@@ -2,11 +2,21 @@
    {
       "name": "Castle Bruce",
       "countryCode": "DM",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "قلعة بروس"
+         }
+      ]
    },
    {
       "name": "Rosalie",
       "countryCode": "DM",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "روزالي"
+         }
+      ]
    }
 ]

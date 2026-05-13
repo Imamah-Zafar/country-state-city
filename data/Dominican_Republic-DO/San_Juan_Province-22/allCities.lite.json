@@ -2,46 +2,91 @@
    {
       "name": "Bohechío",
       "countryCode": "DO",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "بوهيتشيو"
+         }
+      ]
    },
    {
       "name": "Cercado Abajo",
       "countryCode": "DO",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "سيركادو أباجو"
+         }
+      ]
    },
    {
       "name": "El Cercado",
       "countryCode": "DO",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "إل سيركادو"
+         }
+      ]
    },
    {
       "name": "Juan de Herrera",
       "countryCode": "DO",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "خوان دي هيريرا"
+         }
+      ]
    },
    {
       "name": "Las Matas de Farfán",
       "countryCode": "DO",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "لاس ماتاس دي فارفان"
+         }
+      ]
    },
    {
       "name": "Matayaya",
       "countryCode": "DO",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "ماتايا"
+         }
+      ]
    },
    {
       "name": "Pedro Corto",
       "countryCode": "DO",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "بيدرو كورتو"
+         }
+      ]
    },
    {
       "name": "San Juan de la Maguana",
       "countryCode": "DO",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "سان خوان دي لا ماجوانا"
+         }
+      ]
    },
    {
       "name": "Vallejuelo",
       "countryCode": "DO",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "فاليخويلو"
+         }
+      ]
    }
 ]

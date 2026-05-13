@@ -2,26 +2,51 @@
    {
       "name": "Gamba",
       "countryCode": "TZ",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "جامبا"
+         }
+      ]
    },
    {
       "name": "Kijini",
       "countryCode": "TZ",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "كيجيني"
+         }
+      ]
    },
    {
       "name": "Kiwengwa",
       "countryCode": "TZ",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "كيوينجوا"
+         }
+      ]
    },
    {
       "name": "Mkokotoni",
       "countryCode": "TZ",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "مكوكوتوني"
+         }
+      ]
    },
    {
       "name": "Nungwi",
       "countryCode": "TZ",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "نونجوي"
+         }
+      ]
    }
 ]

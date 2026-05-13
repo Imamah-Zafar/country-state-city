@@ -4,321 +4,551 @@
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.47104000",
-      "longitude": "7.59730000"
+      "longitude": "7.59730000",
+      "locales": [
+         {
+            "AR": "إيش"
+         }
+      ]
    },
    {
       "name": "Allschwil",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.55074000",
-      "longitude": "7.53599000"
+      "longitude": "7.53599000",
+      "locales": [
+         {
+            "AR": "ألشويل"
+         }
+      ]
    },
    {
       "name": "Arisdorf",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.51323000",
-      "longitude": "7.76515000"
+      "longitude": "7.76515000",
+      "locales": [
+         {
+            "AR": "أريسدورف"
+         }
+      ]
    },
    {
       "name": "Arlesheim",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.49412000",
-      "longitude": "7.61979000"
+      "longitude": "7.61979000",
+      "locales": [
+         {
+            "AR": "آرليشيم"
+         }
+      ]
    },
    {
       "name": "Bezirk Arlesheim",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.51668000",
-      "longitude": "7.58733000"
+      "longitude": "7.58733000",
+      "locales": [
+         {
+            "AR": "بيزيرك آرليشيم"
+         }
+      ]
    },
    {
       "name": "Bezirk Laufen",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.42324000",
-      "longitude": "7.48750000"
+      "longitude": "7.48750000",
+      "locales": [
+         {
+            "AR": "بيزيرك لاوفين"
+         }
+      ]
    },
    {
       "name": "Bezirk Liestal",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.48124000",
-      "longitude": "7.72714000"
+      "longitude": "7.72714000",
+      "locales": [
+         {
+            "AR": "بيزيرك ليستال"
+         }
+      ]
    },
    {
       "name": "Bezirk Sissach",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.44237000",
-      "longitude": "7.84871000"
+      "longitude": "7.84871000",
+      "locales": [
+         {
+            "AR": "بيزيرك سيساتش"
+         }
+      ]
    },
    {
       "name": "Bezirk Waldenburg",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.39367000",
-      "longitude": "7.74137000"
+      "longitude": "7.74137000",
+      "locales": [
+         {
+            "AR": "بيزيرك فالدنبورغ"
+         }
+      ]
    },
    {
       "name": "Binningen",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.54021000",
-      "longitude": "7.56932000"
+      "longitude": "7.56932000",
+      "locales": [
+         {
+            "AR": "بينينجن"
+         }
+      ]
    },
    {
       "name": "Birsfelden",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.55290000",
-      "longitude": "7.62322000"
+      "longitude": "7.62322000",
+      "locales": [
+         {
+            "AR": "بيرسفيلدن"
+         }
+      ]
    },
    {
       "name": "Bottmingen",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.52343000",
-      "longitude": "7.57211000"
+      "longitude": "7.57211000",
+      "locales": [
+         {
+            "AR": "بوتمينجن"
+         }
+      ]
    },
    {
       "name": "Brislach",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.41763000",
-      "longitude": "7.54340000"
+      "longitude": "7.54340000",
+      "locales": [
+         {
+            "AR": "بريسلاخ"
+         }
+      ]
    },
    {
       "name": "Bubendorf",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.44586000",
-      "longitude": "7.73759000"
+      "longitude": "7.73759000",
+      "locales": [
+         {
+            "AR": "بوبندورف"
+         }
+      ]
    },
    {
       "name": "Buus",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.50635000",
-      "longitude": "7.86414000"
+      "longitude": "7.86414000",
+      "locales": [
+         {
+            "AR": "حافلة"
+         }
+      ]
    },
    {
       "name": "Diegten",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.41380000",
-      "longitude": "7.81085000"
+      "longitude": "7.81085000",
+      "locales": [
+         {
+            "AR": "ديجتن"
+         }
+      ]
    },
    {
       "name": "Ettingen",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.48225000",
-      "longitude": "7.54654000"
+      "longitude": "7.54654000",
+      "locales": [
+         {
+            "AR": "إيتنغن"
+         }
+      ]
    },
    {
       "name": "Frenkendorf",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.50686000",
-      "longitude": "7.71648000"
+      "longitude": "7.71648000",
+      "locales": [
+         {
+            "AR": "فرينكيندورف"
+         }
+      ]
    },
    {
       "name": "Füllinsdorf",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.50688000",
-      "longitude": "7.73129000"
+      "longitude": "7.73129000",
+      "locales": [
+         {
+            "AR": "فولينسدورف"
+         }
+      ]
    },
    {
       "name": "Gelterkinden",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.46497000",
-      "longitude": "7.85174000"
+      "longitude": "7.85174000",
+      "locales": [
+         {
+            "AR": "جيلتركيندن"
+         }
+      ]
    },
    {
       "name": "Grellingen",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.44231000",
-      "longitude": "7.58906000"
+      "longitude": "7.58906000",
+      "locales": [
+         {
+            "AR": "جريلينجن"
+         }
+      ]
    },
    {
       "name": "Hölstein",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.42290000",
-      "longitude": "7.77041000"
+      "longitude": "7.77041000",
+      "locales": [
+         {
+            "AR": "هولشتاين"
+         }
+      ]
    },
    {
       "name": "Itingen",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.46651000",
-      "longitude": "7.78502000"
+      "longitude": "7.78502000",
+      "locales": [
+         {
+            "AR": "إيتنجن"
+         }
+      ]
    },
    {
       "name": "Langenbruck",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.34917000",
-      "longitude": "7.76802000"
+      "longitude": "7.76802000",
+      "locales": [
+         {
+            "AR": "لانجينبروك"
+         }
+      ]
    },
    {
       "name": "Laufen",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.42193000",
-      "longitude": "7.49946000"
+      "longitude": "7.49946000",
+      "locales": [
+         {
+            "AR": "لوفين"
+         }
+      ]
    },
    {
       "name": "Lausen",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.47139000",
-      "longitude": "7.76030000"
+      "longitude": "7.76030000",
+      "locales": [
+         {
+            "AR": "لوزين"
+         }
+      ]
    },
    {
       "name": "Liesberg",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.40398000",
-      "longitude": "7.42787000"
+      "longitude": "7.42787000",
+      "locales": [
+         {
+            "AR": "ليسبيرج"
+         }
+      ]
    },
    {
       "name": "Liestal",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.48455000",
-      "longitude": "7.73446000"
+      "longitude": "7.73446000",
+      "locales": [
+         {
+            "AR": "ليستال"
+         }
+      ]
    },
    {
       "name": "Läufelfingen",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.39457000",
-      "longitude": "7.85578000"
+      "longitude": "7.85578000",
+      "locales": [
+         {
+            "AR": "لوفلفينجن"
+         }
+      ]
    },
    {
       "name": "Muttenz",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.52271000",
-      "longitude": "7.64511000"
+      "longitude": "7.64511000",
+      "locales": [
+         {
+            "AR": "موتينز"
+         }
+      ]
    },
    {
       "name": "Münchenstein",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.51848000",
-      "longitude": "7.60966000"
+      "longitude": "7.60966000",
+      "locales": [
+         {
+            "AR": "مونشنشتاين"
+         }
+      ]
    },
    {
       "name": "Oberdorf",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.39353000",
-      "longitude": "7.75169000"
+      "longitude": "7.75169000",
+      "locales": [
+         {
+            "AR": "أوبردورف"
+         }
+      ]
    },
    {
       "name": "Oberwil",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.51407000",
-      "longitude": "7.55786000"
+      "longitude": "7.55786000",
+      "locales": [
+         {
+            "AR": "أوبرويل"
+         }
+      ]
    },
    {
       "name": "Ormalingen",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.46936000",
-      "longitude": "7.87248000"
+      "longitude": "7.87248000",
+      "locales": [
+         {
+            "AR": "أورمالينجن"
+         }
+      ]
    },
    {
       "name": "Pfeffingen",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.45984000",
-      "longitude": "7.58975000"
+      "longitude": "7.58975000",
+      "locales": [
+         {
+            "AR": "بفيفنجن"
+         }
+      ]
    },
    {
       "name": "Pratteln",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.52071000",
-      "longitude": "7.69356000"
+      "longitude": "7.69356000",
+      "locales": [
+         {
+            "AR": "براتيلن"
+         }
+      ]
    },
    {
       "name": "Reigoldswil",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.39824000",
-      "longitude": "7.68718000"
+      "longitude": "7.68718000",
+      "locales": [
+         {
+            "AR": "ريجولدسويل"
+         }
+      ]
    },
    {
       "name": "Röschenz",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.42366000",
-      "longitude": "7.48024000"
+      "longitude": "7.48024000",
+      "locales": [
+         {
+            "AR": "روشينز"
+         }
+      ]
    },
    {
       "name": "Schönenbuch",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.53853000",
-      "longitude": "7.50572000"
+      "longitude": "7.50572000",
+      "locales": [
+         {
+            "AR": "شونينباخ"
+         }
+      ]
    },
    {
       "name": "Seltisberg",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.46249000",
-      "longitude": "7.72039000"
+      "longitude": "7.72039000",
+      "locales": [
+         {
+            "AR": "سيلتيسبيرج"
+         }
+      ]
    },
    {
       "name": "Sissach",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.46408000",
-      "longitude": "7.80888000"
+      "longitude": "7.80888000",
+      "locales": [
+         {
+            "AR": "سيساتش"
+         }
+      ]
    },
    {
       "name": "Therwil",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.49941000",
-      "longitude": "7.55669000"
+      "longitude": "7.55669000",
+      "locales": [
+         {
+            "AR": "ثيرويل"
+         }
+      ]
    },
    {
       "name": "Wahlen",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.40226000",
-      "longitude": "7.51511000"
+      "longitude": "7.51511000",
+      "locales": [
+         {
+            "AR": "واهلين"
+         }
+      ]
    },
    {
       "name": "Waldenburg",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.38333000",
-      "longitude": "7.75000000"
+      "longitude": "7.75000000",
+      "locales": [
+         {
+            "AR": "فالدنبورغ"
+         }
+      ]
    },
    {
       "name": "Zunzgen",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.44925000",
-      "longitude": "7.80789000"
+      "longitude": "7.80789000",
+      "locales": [
+         {
+            "AR": "زونزجين"
+         }
+      ]
    },
    {
       "name": "Zwingen",
       "countryCode": "CH",
       "stateCode": "BL",
       "latitude": "47.43825000",
-      "longitude": "7.53027000"
+      "longitude": "7.53027000",
+      "locales": [
+         {
+            "AR": "زوينجن"
+         }
+      ]
    }
 ]

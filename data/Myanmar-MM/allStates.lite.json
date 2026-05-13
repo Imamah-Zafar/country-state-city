@@ -2,76 +2,151 @@
    {
       "name": "Sagaing Region",
       "isoCode": "01",
-      "countryCode": "MM"
+      "countryCode": "MM",
+      "locales": [
+         {
+            "AR": "منطقة ساجاينج"
+         }
+      ]
    },
    {
       "name": "Bago",
       "isoCode": "02",
-      "countryCode": "MM"
+      "countryCode": "MM",
+      "locales": [
+         {
+            "AR": "باجو"
+         }
+      ]
    },
    {
       "name": "Magway Region",
       "isoCode": "03",
-      "countryCode": "MM"
+      "countryCode": "MM",
+      "locales": [
+         {
+            "AR": "منطقة ماجواي"
+         }
+      ]
    },
    {
       "name": "Mandalay Region",
       "isoCode": "04",
-      "countryCode": "MM"
+      "countryCode": "MM",
+      "locales": [
+         {
+            "AR": "منطقة ماندالاي"
+         }
+      ]
    },
    {
       "name": "Tanintharyi Region",
       "isoCode": "05",
-      "countryCode": "MM"
+      "countryCode": "MM",
+      "locales": [
+         {
+            "AR": "منطقة تانينثاري"
+         }
+      ]
    },
    {
       "name": "Yangon Region",
       "isoCode": "06",
-      "countryCode": "MM"
+      "countryCode": "MM",
+      "locales": [
+         {
+            "AR": "منطقة يانجون"
+         }
+      ]
    },
    {
       "name": "Ayeyarwady Region",
       "isoCode": "07",
-      "countryCode": "MM"
+      "countryCode": "MM",
+      "locales": [
+         {
+            "AR": "منطقة أياروادي"
+         }
+      ]
    },
    {
       "name": "Kachin State",
       "isoCode": "11",
-      "countryCode": "MM"
+      "countryCode": "MM",
+      "locales": [
+         {
+            "AR": "ولاية كاشين"
+         }
+      ]
    },
    {
       "name": "Kayah State",
       "isoCode": "12",
-      "countryCode": "MM"
+      "countryCode": "MM",
+      "locales": [
+         {
+            "AR": "ولاية كايا"
+         }
+      ]
    },
    {
       "name": "Kayin State",
       "isoCode": "13",
-      "countryCode": "MM"
+      "countryCode": "MM",
+      "locales": [
+         {
+            "AR": "ولاية كايين"
+         }
+      ]
    },
    {
       "name": "Chin State",
       "isoCode": "14",
-      "countryCode": "MM"
+      "countryCode": "MM",
+      "locales": [
+         {
+            "AR": "ولاية تشين"
+         }
+      ]
    },
    {
       "name": "Mon State",
       "isoCode": "15",
-      "countryCode": "MM"
+      "countryCode": "MM",
+      "locales": [
+         {
+            "AR": "ولاية مون"
+         }
+      ]
    },
    {
       "name": "Rakhine State",
       "isoCode": "16",
-      "countryCode": "MM"
+      "countryCode": "MM",
+      "locales": [
+         {
+            "AR": "ولاية راخين"
+         }
+      ]
    },
    {
       "name": "Shan State",
       "isoCode": "17",
-      "countryCode": "MM"
+      "countryCode": "MM",
+      "locales": [
+         {
+            "AR": "ولاية شان"
+         }
+      ]
    },
    {
       "name": "Naypyidaw Union Territory",
       "isoCode": "18",
-      "countryCode": "MM"
+      "countryCode": "MM",
+      "locales": [
+         {
+            "AR": "إقليم اتحاد نايبيداو"
+         }
+      ]
    }
 ]

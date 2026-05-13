@@ -4,41 +4,71 @@
       "countryCode": "AZ",
       "stateCode": "ABS",
       "latitude": "40.54194000",
-      "longitude": "49.66073000"
+      "longitude": "49.66073000",
+      "locales": [
+         {
+            "AR": "سيرانباتان"
+         }
+      ]
    },
    {
       "name": "Digah",
       "countryCode": "AZ",
       "stateCode": "ABS",
       "latitude": "40.49257000",
-      "longitude": "49.87477000"
+      "longitude": "49.87477000",
+      "locales": [
+         {
+            "AR": "ديجاه"
+         }
+      ]
    },
    {
       "name": "Gyuzdek",
       "countryCode": "AZ",
       "stateCode": "ABS",
       "latitude": "40.37444000",
-      "longitude": "49.68194000"
+      "longitude": "49.68194000",
+      "locales": [
+         {
+            "AR": "جيوزديك"
+         }
+      ]
    },
    {
       "name": "Khirdalan",
       "countryCode": "AZ",
       "stateCode": "ABS",
       "latitude": "40.44808000",
-      "longitude": "49.75502000"
+      "longitude": "49.75502000",
+      "locales": [
+         {
+            "AR": "خردلان"
+         }
+      ]
    },
    {
       "name": "Qobu",
       "countryCode": "AZ",
       "stateCode": "ABS",
       "latitude": "40.40472000",
-      "longitude": "49.71306000"
+      "longitude": "49.71306000",
+      "locales": [
+         {
+            "AR": "كوبو"
+         }
+      ]
    },
    {
       "name": "Saray",
       "countryCode": "AZ",
       "stateCode": "ABS",
       "latitude": "40.53299000",
-      "longitude": "49.71681000"
+      "longitude": "49.71681000",
+      "locales": [
+         {
+            "AR": "سراي"
+         }
+      ]
    }
 ]

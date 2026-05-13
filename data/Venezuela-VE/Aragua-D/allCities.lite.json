@@ -2,51 +2,101 @@
    {
       "name": "Cagua",
       "countryCode": "VE",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "كاغوا"
+         }
+      ]
    },
    {
       "name": "El Limón",
       "countryCode": "VE",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "إل ليمون"
+         }
+      ]
    },
    {
       "name": "La Victoria",
       "countryCode": "VE",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "لا فيكتوريا"
+         }
+      ]
    },
    {
       "name": "Las Tejerías",
       "countryCode": "VE",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "لاس تيجيرياس"
+         }
+      ]
    },
    {
       "name": "Maracay",
       "countryCode": "VE",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "ماراكاي"
+         }
+      ]
    },
    {
       "name": "Palo Negro",
       "countryCode": "VE",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "بالو نيغرو"
+         }
+      ]
    },
    {
       "name": "San Mateo",
       "countryCode": "VE",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "سان ماتيو"
+         }
+      ]
    },
    {
       "name": "Santa Rita",
       "countryCode": "VE",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "سانتا ريتا"
+         }
+      ]
    },
    {
       "name": "Turmero",
       "countryCode": "VE",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "تورميرو"
+         }
+      ]
    },
    {
       "name": "Villa de Cura",
       "countryCode": "VE",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "فيلا دي كورا"
+         }
+      ]
    }
 ]

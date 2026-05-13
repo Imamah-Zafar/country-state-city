@@ -4,678 +4,1163 @@
       "isoCode": "01",
       "countryCode": "PH",
       "latitude": "16.08321440",
-      "longitude": "120.61998950"
+      "longitude": "120.61998950",
+      "locales": [
+         {
+            "AR": "منطقة ايلوكوس"
+         }
+      ]
    },
    {
       "name": "Cagayan Valley",
       "isoCode": "02",
       "countryCode": "PH",
       "latitude": "16.97537580",
-      "longitude": "121.81070790"
+      "longitude": "121.81070790",
+      "locales": [
+         {
+            "AR": "وادي كاجايان"
+         }
+      ]
    },
    {
       "name": "Central Luzon",
       "isoCode": "03",
       "countryCode": "PH",
       "latitude": "15.48277220",
-      "longitude": "120.71200230"
+      "longitude": "120.71200230",
+      "locales": [
+         {
+            "AR": "وسط لوزون"
+         }
+      ]
    },
    {
       "name": "Bicol Region",
       "isoCode": "05",
       "countryCode": "PH",
       "latitude": "13.42098850",
-      "longitude": "123.41367360"
+      "longitude": "123.41367360",
+      "locales": [
+         {
+            "AR": "منطقة بيكول"
+         }
+      ]
    },
    {
       "name": "Western Visayas",
       "isoCode": "06",
       "countryCode": "PH",
       "latitude": "11.00498360",
-      "longitude": "122.53727410"
+      "longitude": "122.53727410",
+      "locales": [
+         {
+            "AR": "فيساياس الغربية"
+         }
+      ]
    },
    {
       "name": "Central Visayas",
       "isoCode": "07",
       "countryCode": "PH",
       "latitude": "9.81687500",
-      "longitude": "124.06414190"
+      "longitude": "124.06414190",
+      "locales": [
+         {
+            "AR": "فيساياس الوسطى"
+         }
+      ]
    },
    {
       "name": "Eastern Visayas",
       "isoCode": "08",
       "countryCode": "PH",
       "latitude": "12.24455330",
-      "longitude": "125.03881640"
+      "longitude": "125.03881640",
+      "locales": [
+         {
+            "AR": "فيساياس الشرقية"
+         }
+      ]
    },
    {
       "name": "Zamboanga Peninsula",
       "isoCode": "09",
       "countryCode": "PH",
       "latitude": "8.15407700",
-      "longitude": "123.25879300"
+      "longitude": "123.25879300",
+      "locales": [
+         {
+            "AR": "شبه جزيرة زامبوانجا"
+         }
+      ]
    },
    {
       "name": "Northern Mindanao",
       "isoCode": "10",
       "countryCode": "PH",
       "latitude": "8.02016350",
-      "longitude": "124.68565090"
+      "longitude": "124.68565090",
+      "locales": [
+         {
+            "AR": "شمال مينداناو"
+         }
+      ]
    },
    {
       "name": "Davao Region",
       "isoCode": "11",
       "countryCode": "PH",
       "latitude": "7.30416220",
-      "longitude": "126.08934060"
+      "longitude": "126.08934060",
+      "locales": [
+         {
+            "AR": "منطقة دافاو"
+         }
+      ]
    },
    {
       "name": "Soccsksargen",
       "isoCode": "12",
       "countryCode": "PH",
       "latitude": "6.27069180",
-      "longitude": "124.68565090"
+      "longitude": "124.68565090",
+      "locales": [
+         {
+            "AR": "سوكسكسسارجين"
+         }
+      ]
    },
    {
       "name": "Caraga",
       "isoCode": "13",
       "countryCode": "PH",
       "latitude": "8.80145620",
-      "longitude": "125.74068820"
+      "longitude": "125.74068820",
+      "locales": [
+         {
+            "AR": "كاراجا"
+         }
+      ]
    },
    {
       "name": "Autonomous Region in Muslim Mindanao",
       "isoCode": "14",
       "countryCode": "PH",
       "latitude": "6.95683130",
-      "longitude": "124.24215970"
+      "longitude": "124.24215970",
+      "locales": [
+         {
+            "AR": "منطقة الحكم الذاتي في مينداناو المسلمة"
+         }
+      ]
    },
    {
       "name": "Cordillera Administrative Region",
       "isoCode": "15",
       "countryCode": "PH",
       "latitude": "17.35125420",
-      "longitude": "121.17188510"
+      "longitude": "121.17188510",
+      "locales": [
+         {
+            "AR": "منطقة كورديليرا الإدارية"
+         }
+      ]
    },
    {
       "name": "Calabarzon",
       "isoCode": "40",
       "countryCode": "PH",
       "latitude": "14.10078030",
-      "longitude": "121.07937050"
+      "longitude": "121.07937050",
+      "locales": [
+         {
+            "AR": "كالابارزون"
+         }
+      ]
    },
    {
       "name": "Mimaropa",
       "isoCode": "41",
       "countryCode": "PH",
       "latitude": "9.84320650",
-      "longitude": "118.73647830"
+      "longitude": "118.73647830",
+      "locales": [
+         {
+            "AR": "ميماروبا"
+         }
+      ]
    },
    {
       "name": "Abra",
       "isoCode": "ABR",
       "countryCode": "PH",
       "latitude": "42.49708300",
-      "longitude": "-96.38441000"
+      "longitude": "-96.38441000",
+      "locales": [
+         {
+            "AR": "العبرة"
+         }
+      ]
    },
    {
       "name": "Agusan del Norte",
       "isoCode": "AGN",
       "countryCode": "PH",
       "latitude": "8.94562590",
-      "longitude": "125.53192340"
+      "longitude": "125.53192340",
+      "locales": [
+         {
+            "AR": "أجوسان ديل نورتي"
+         }
+      ]
    },
    {
       "name": "Agusan del Sur",
       "isoCode": "AGS",
       "countryCode": "PH",
       "latitude": "8.04638880",
-      "longitude": "126.06153840"
+      "longitude": "126.06153840",
+      "locales": [
+         {
+            "AR": "أجوسان ديل سور"
+         }
+      ]
    },
    {
       "name": "Aklan",
       "isoCode": "AKL",
       "countryCode": "PH",
       "latitude": "11.81661090",
-      "longitude": "122.09415410"
+      "longitude": "122.09415410",
+      "locales": [
+         {
+            "AR": "أكلان"
+         }
+      ]
    },
    {
       "name": "Albay",
       "isoCode": "ALB",
       "countryCode": "PH",
       "latitude": "13.17748270",
-      "longitude": "123.52800720"
+      "longitude": "123.52800720",
+      "locales": [
+         {
+            "AR": "الباي"
+         }
+      ]
    },
    {
       "name": "Antique",
       "isoCode": "ANT",
       "countryCode": "PH",
       "latitude": "37.03586950",
-      "longitude": "-95.63616940"
+      "longitude": "-95.63616940",
+      "locales": [
+         {
+            "AR": "العتيقة"
+         }
+      ]
    },
    {
       "name": "Apayao",
       "isoCode": "APA",
       "countryCode": "PH",
       "latitude": "18.01203040",
-      "longitude": "121.17103890"
+      "longitude": "121.17103890",
+      "locales": [
+         {
+            "AR": "أباياو"
+         }
+      ]
    },
    {
       "name": "Aurora",
       "isoCode": "AUR",
       "countryCode": "PH",
       "latitude": "36.97089100",
-      "longitude": "-93.71797900"
+      "longitude": "-93.71797900",
+      "locales": [
+         {
+            "AR": "أورورا"
+         }
+      ]
    },
    {
       "name": "Bataan",
       "isoCode": "BAN",
       "countryCode": "PH",
       "latitude": "14.64168420",
-      "longitude": "120.48184460"
+      "longitude": "120.48184460",
+      "locales": [
+         {
+            "AR": "باتان"
+         }
+      ]
    },
    {
       "name": "Basilan",
       "isoCode": "BAS",
       "countryCode": "PH",
       "latitude": "6.42963490",
-      "longitude": "121.98701650"
+      "longitude": "121.98701650",
+      "locales": [
+         {
+            "AR": "باسيلان"
+         }
+      ]
    },
    {
       "name": "Benguet",
       "isoCode": "BEN",
       "countryCode": "PH",
       "latitude": "16.55772570",
-      "longitude": "120.80394740"
+      "longitude": "120.80394740",
+      "locales": [
+         {
+            "AR": "بينجويت"
+         }
+      ]
    },
    {
       "name": "Biliran",
       "isoCode": "BIL",
       "countryCode": "PH",
       "latitude": "11.58331520",
-      "longitude": "124.46418480"
+      "longitude": "124.46418480",
+      "locales": [
+         {
+            "AR": "بيليران"
+         }
+      ]
    },
    {
       "name": "Bohol",
       "isoCode": "BOH",
       "countryCode": "PH",
       "latitude": "9.84999110",
-      "longitude": "124.14354270"
+      "longitude": "124.14354270",
+      "locales": [
+         {
+            "AR": "بوهول"
+         }
+      ]
    },
    {
       "name": "Batangas",
       "isoCode": "BTG",
       "countryCode": "PH",
       "latitude": "13.75646510",
-      "longitude": "121.05830760"
+      "longitude": "121.05830760",
+      "locales": [
+         {
+            "AR": "باتانجاس"
+         }
+      ]
    },
    {
       "name": "Batanes",
       "isoCode": "BTN",
       "countryCode": "PH",
       "latitude": "20.44850740",
-      "longitude": "121.97081290"
+      "longitude": "121.97081290",
+      "locales": [
+         {
+            "AR": "باتانيس"
+         }
+      ]
    },
    {
       "name": "Bukidnon",
       "isoCode": "BUK",
       "countryCode": "PH",
       "latitude": "8.05150540",
-      "longitude": "124.92299460"
+      "longitude": "124.92299460",
+      "locales": [
+         {
+            "AR": "بوكيدنون"
+         }
+      ]
    },
    {
       "name": "Bulacan",
       "isoCode": "BUL",
       "countryCode": "PH",
       "latitude": "14.79427350",
-      "longitude": "120.87990080"
+      "longitude": "120.87990080",
+      "locales": [
+         {
+            "AR": "بولاكان"
+         }
+      ]
    },
    {
       "name": "Cagayan",
       "isoCode": "CAG",
       "countryCode": "PH",
       "latitude": "18.24896290",
-      "longitude": "121.87878330"
+      "longitude": "121.87878330",
+      "locales": [
+         {
+            "AR": "كاجايان"
+         }
+      ]
    },
    {
       "name": "Camiguin",
       "isoCode": "CAM",
       "countryCode": "PH",
       "latitude": "9.17321640",
-      "longitude": "124.72987650"
+      "longitude": "124.72987650",
+      "locales": [
+         {
+            "AR": "كاميجوين"
+         }
+      ]
    },
    {
       "name": "Camarines Norte",
       "isoCode": "CAN",
       "countryCode": "PH",
       "latitude": "14.13902650",
-      "longitude": "122.76330360"
+      "longitude": "122.76330360",
+      "locales": [
+         {
+            "AR": "كامارينس نورتي"
+         }
+      ]
    },
    {
       "name": "Capiz",
       "isoCode": "CAP",
       "countryCode": "PH",
       "latitude": "11.55288160",
-      "longitude": "122.74072300"
+      "longitude": "122.74072300",
+      "locales": [
+         {
+            "AR": "كابيز"
+         }
+      ]
    },
    {
       "name": "Camarines Sur",
       "isoCode": "CAS",
       "countryCode": "PH",
       "latitude": "13.52501970",
-      "longitude": "123.34861470"
+      "longitude": "123.34861470",
+      "locales": [
+         {
+            "AR": "كامارينس سور"
+         }
+      ]
    },
    {
       "name": "Catanduanes",
       "isoCode": "CAT",
       "countryCode": "PH",
       "latitude": "13.70886840",
-      "longitude": "124.24215970"
+      "longitude": "124.24215970",
+      "locales": [
+         {
+            "AR": "كاتاندوانيس"
+         }
+      ]
    },
    {
       "name": "Cavite",
       "isoCode": "CAV",
       "countryCode": "PH",
       "latitude": "14.47912970",
-      "longitude": "120.89696340"
+      "longitude": "120.89696340",
+      "locales": [
+         {
+            "AR": "كافيت"
+         }
+      ]
    },
    {
       "name": "Cebu",
       "isoCode": "CEB",
       "countryCode": "PH",
       "latitude": "10.31569920",
-      "longitude": "123.88543660"
+      "longitude": "123.88543660",
+      "locales": [
+         {
+            "AR": "سيبو"
+         }
+      ]
    },
    {
       "name": "Compostela Valley",
       "isoCode": "COM",
       "countryCode": "PH",
       "latitude": "7.51251500",
-      "longitude": "126.17626150"
+      "longitude": "126.17626150",
+      "locales": [
+         {
+            "AR": "وادي كومبوستيلا"
+         }
+      ]
    },
    {
       "name": "Davao Oriental",
       "isoCode": "DAO",
       "countryCode": "PH",
       "latitude": "7.31715850",
-      "longitude": "126.54198870"
+      "longitude": "126.54198870",
+      "locales": [
+         {
+            "AR": "دافاو الشرقية"
+         }
+      ]
    },
    {
       "name": "Davao del Sur",
       "isoCode": "DAS",
       "countryCode": "PH",
       "latitude": "6.76626870",
-      "longitude": "125.32842690"
+      "longitude": "125.32842690",
+      "locales": [
+         {
+            "AR": "دافاو ديل سور"
+         }
+      ]
    },
    {
       "name": "Davao del Norte",
       "isoCode": "DAV",
       "countryCode": "PH",
       "latitude": "7.56176990",
-      "longitude": "125.65328480"
+      "longitude": "125.65328480",
+      "locales": [
+         {
+            "AR": "دافاو ديل نورتي"
+         }
+      ]
    },
    {
       "name": "Dinagat Islands",
       "isoCode": "DIN",
       "countryCode": "PH",
       "latitude": "10.12818160",
-      "longitude": "125.60954740"
+      "longitude": "125.60954740",
+      "locales": [
+         {
+            "AR": "جزر ديناجات"
+         }
+      ]
    },
    {
       "name": "Davao Occidental",
       "isoCode": "DVO",
       "countryCode": "PH",
       "latitude": "6.09413960",
-      "longitude": "125.60954740"
+      "longitude": "125.60954740",
+      "locales": [
+         {
+            "AR": "دافاو الغربية"
+         }
+      ]
    },
    {
       "name": "Eastern Samar",
       "isoCode": "EAS",
       "countryCode": "PH",
       "latitude": "11.50007310",
-      "longitude": "125.49999080"
+      "longitude": "125.49999080",
+      "locales": [
+         {
+            "AR": "سمر الشرقية"
+         }
+      ]
    },
    {
       "name": "Guimaras",
       "isoCode": "GUI",
       "countryCode": "PH",
       "latitude": "10.59286610",
-      "longitude": "122.63250810"
+      "longitude": "122.63250810",
+      "locales": [
+         {
+            "AR": "غيماراس"
+         }
+      ]
    },
    {
       "name": "Ifugao",
       "isoCode": "IFU",
       "countryCode": "PH",
       "latitude": "16.83307920",
-      "longitude": "121.17103890"
+      "longitude": "121.17103890",
+      "locales": [
+         {
+            "AR": "إيفوجاو"
+         }
+      ]
    },
    {
       "name": "Iloilo",
       "isoCode": "ILI",
       "countryCode": "PH",
       "latitude": "10.72015010",
-      "longitude": "122.56210630"
+      "longitude": "122.56210630",
+      "locales": [
+         {
+            "AR": "إيلويلو"
+         }
+      ]
    },
    {
       "name": "Ilocos Norte",
       "isoCode": "ILN",
       "countryCode": "PH",
       "latitude": "18.16472810",
-      "longitude": "120.71155920"
+      "longitude": "120.71155920",
+      "locales": [
+         {
+            "AR": "ايلوكوس نورتي"
+         }
+      ]
    },
    {
       "name": "Ilocos Sur",
       "isoCode": "ILS",
       "countryCode": "PH",
       "latitude": "17.22786640",
-      "longitude": "120.57395790"
+      "longitude": "120.57395790",
+      "locales": [
+         {
+            "AR": "ايلوكوس سور"
+         }
+      ]
    },
    {
       "name": "Isabela",
       "isoCode": "ISA",
       "countryCode": "PH",
       "latitude": "18.50077590",
-      "longitude": "-67.02434620"
+      "longitude": "-67.02434620",
+      "locales": [
+         {
+            "AR": "إيزابيلا"
+         }
+      ]
    },
    {
       "name": "Kalinga",
       "isoCode": "KAL",
       "countryCode": "PH",
       "latitude": "17.47404220",
-      "longitude": "121.35416310"
+      "longitude": "121.35416310",
+      "locales": [
+         {
+            "AR": "كالينجا"
+         }
+      ]
    },
    {
       "name": "Laguna",
       "isoCode": "LAG",
       "countryCode": "PH",
       "latitude": "33.54271890",
-      "longitude": "-117.78535680"
+      "longitude": "-117.78535680",
+      "locales": [
+         {
+            "AR": "لاجونا"
+         }
+      ]
    },
    {
       "name": "Lanao del Norte",
       "isoCode": "LAN",
       "countryCode": "PH",
       "latitude": "7.87218110",
-      "longitude": "123.88577470"
+      "longitude": "123.88577470",
+      "locales": [
+         {
+            "AR": "لاناو ديل نورتي"
+         }
+      ]
    },
    {
       "name": "Lanao del Sur",
       "isoCode": "LAS",
       "countryCode": "PH",
       "latitude": "7.82317600",
-      "longitude": "124.41982430"
+      "longitude": "124.41982430",
+      "locales": [
+         {
+            "AR": "لاناو ديل سور"
+         }
+      ]
    },
    {
       "name": "Leyte",
       "isoCode": "LEY",
       "countryCode": "PH",
       "latitude": "10.86245360",
-      "longitude": "124.88111950"
+      "longitude": "124.88111950",
+      "locales": [
+         {
+            "AR": "ليتي"
+         }
+      ]
    },
    {
       "name": "La Union",
       "isoCode": "LUN",
       "countryCode": "PH",
       "latitude": "38.87668780",
-      "longitude": "-77.12809120"
+      "longitude": "-77.12809120",
+      "locales": [
+         {
+            "AR": "لا يونيون"
+         }
+      ]
    },
    {
       "name": "Marinduque",
       "isoCode": "MAD",
       "countryCode": "PH",
       "latitude": "13.47671710",
-      "longitude": "121.90321920"
+      "longitude": "121.90321920",
+      "locales": [
+         {
+            "AR": "ماريندوك"
+         }
+      ]
    },
    {
       "name": "Maguindanao",
       "isoCode": "MAG",
       "countryCode": "PH",
       "latitude": "6.94225810",
-      "longitude": "124.41982430"
+      "longitude": "124.41982430",
+      "locales": [
+         {
+            "AR": "ماجوينداناو"
+         }
+      ]
    },
    {
       "name": "Masbate",
       "isoCode": "MAS",
       "countryCode": "PH",
       "latitude": "12.35743460",
-      "longitude": "123.55040760"
+      "longitude": "123.55040760",
+      "locales": [
+         {
+            "AR": "ماسبات"
+         }
+      ]
    },
    {
       "name": "Occidental Mindoro",
       "isoCode": "MDC",
       "countryCode": "PH",
       "latitude": "13.10241110",
-      "longitude": "120.76512840"
+      "longitude": "120.76512840",
+      "locales": [
+         {
+            "AR": "أوكسيدنتال ميندورو"
+         }
+      ]
    },
    {
       "name": "Oriental Mindoro",
       "isoCode": "MDR",
       "countryCode": "PH",
       "latitude": "13.05645980",
-      "longitude": "121.40694170"
+      "longitude": "121.40694170",
+      "locales": [
+         {
+            "AR": "أورينتال ميندورو"
+         }
+      ]
    },
    {
       "name": "Mountain Province",
       "isoCode": "MOU",
       "countryCode": "PH",
       "latitude": "40.70754370",
-      "longitude": "-73.95010330"
+      "longitude": "-73.95010330",
+      "locales": [
+         {
+            "AR": "محافظة الجبل"
+         }
+      ]
    },
    {
       "name": "Misamis Occidental",
       "isoCode": "MSC",
       "countryCode": "PH",
       "latitude": "8.33749030",
-      "longitude": "123.70706190"
+      "longitude": "123.70706190",
+      "locales": [
+         {
+            "AR": "ميساميس الغربية"
+         }
+      ]
    },
    {
       "name": "Misamis Oriental",
       "isoCode": "MSR",
       "countryCode": "PH",
       "latitude": "8.50455580",
-      "longitude": "124.62195920"
+      "longitude": "124.62195920",
+      "locales": [
+         {
+            "AR": "ميساميس الشرقية"
+         }
+      ]
    },
    {
       "name": "Cotabato",
       "isoCode": "NCO",
       "countryCode": "PH",
       "latitude": "7.20466680",
-      "longitude": "124.23104390"
+      "longitude": "124.23104390",
+      "locales": [
+         {
+            "AR": "كوتاباتو"
+         }
+      ]
    },
    {
       "name": "Metro Manila",
       "isoCode": "NCR",
       "countryCode": "PH",
       "latitude": "14.60905370",
-      "longitude": "121.02225650"
+      "longitude": "121.02225650",
+      "locales": [
+         {
+            "AR": "مترو مانيلا"
+         }
+      ]
    },
    {
       "name": "Negros Occidental",
       "isoCode": "NEC",
       "countryCode": "PH",
       "latitude": "10.29256090",
-      "longitude": "123.02465180"
+      "longitude": "123.02465180",
+      "locales": [
+         {
+            "AR": "نيجروس أوكسيدنتال"
+         }
+      ]
    },
    {
       "name": "Negros Oriental",
       "isoCode": "NER",
       "countryCode": "PH",
       "latitude": "9.62820830",
-      "longitude": "122.98883190"
+      "longitude": "122.98883190",
+      "locales": [
+         {
+            "AR": "نيجروس أورينتال"
+         }
+      ]
    },
    {
       "name": "Northern Samar",
       "isoCode": "NSA",
       "countryCode": "PH",
       "latitude": "12.36131990",
-      "longitude": "124.77407930"
+      "longitude": "124.77407930",
+      "locales": [
+         {
+            "AR": "سمر الشمالية"
+         }
+      ]
    },
    {
       "name": "Nueva Ecija",
       "isoCode": "NUE",
       "countryCode": "PH",
       "latitude": "15.57837500",
-      "longitude": "121.11126150"
+      "longitude": "121.11126150",
+      "locales": [
+         {
+            "AR": "نويفا إيسيجا"
+         }
+      ]
    },
    {
       "name": "Nueva Vizcaya",
       "isoCode": "NUV",
       "countryCode": "PH",
       "latitude": "16.33011070",
-      "longitude": "121.17103890"
+      "longitude": "121.17103890",
+      "locales": [
+         {
+            "AR": "نويفا فيزكايا"
+         }
+      ]
    },
    {
       "name": "Pampanga",
       "isoCode": "PAM",
       "countryCode": "PH",
       "latitude": "15.07940900",
-      "longitude": "120.61998950"
+      "longitude": "120.61998950",
+      "locales": [
+         {
+            "AR": "بامبانجا"
+         }
+      ]
    },
    {
       "name": "Pangasinan",
       "isoCode": "PAN",
       "countryCode": "PH",
       "latitude": "15.89490550",
-      "longitude": "120.28631830"
+      "longitude": "120.28631830",
+      "locales": [
+         {
+            "AR": "بانجاسينان"
+         }
+      ]
    },
    {
       "name": "Palawan",
       "isoCode": "PLW",
       "countryCode": "PH",
       "latitude": "9.83494930",
-      "longitude": "118.73836150"
+      "longitude": "118.73836150",
+      "locales": [
+         {
+            "AR": "بالاوان"
+         }
+      ]
    },
    {
       "name": "Quezon",
       "isoCode": "QUE",
       "countryCode": "PH",
       "latitude": "14.03139060",
-      "longitude": "122.11309090"
+      "longitude": "122.11309090",
+      "locales": [
+         {
+            "AR": "كويزون"
+         }
+      ]
    },
    {
       "name": "Quirino",
       "isoCode": "QUI",
       "countryCode": "PH",
       "latitude": "16.27004240",
-      "longitude": "121.53700030"
+      "longitude": "121.53700030",
+      "locales": [
+         {
+            "AR": "كيرينو"
+         }
+      ]
    },
    {
       "name": "Rizal",
       "isoCode": "RIZ",
       "countryCode": "PH",
       "latitude": "14.60374460",
-      "longitude": "121.30840880"
+      "longitude": "121.30840880",
+      "locales": [
+         {
+            "AR": "ريزال"
+         }
+      ]
    },
    {
       "name": "Romblon",
       "isoCode": "ROM",
       "countryCode": "PH",
       "latitude": "12.57780160",
-      "longitude": "122.26914600"
+      "longitude": "122.26914600",
+      "locales": [
+         {
+            "AR": "رومبلون"
+         }
+      ]
    },
    {
       "name": "Sarangani",
       "isoCode": "SAR",
       "countryCode": "PH",
       "latitude": "5.92671750",
-      "longitude": "124.99475100"
+      "longitude": "124.99475100",
+      "locales": [
+         {
+            "AR": "سارانجاني"
+         }
+      ]
    },
    {
       "name": "South Cotabato",
       "isoCode": "SCO",
       "countryCode": "PH",
       "latitude": "6.33575650",
-      "longitude": "124.77407930"
+      "longitude": "124.77407930",
+      "locales": [
+         {
+            "AR": "جنوب كوتاباتو"
+         }
+      ]
    },
    {
       "name": "Siquijor",
       "isoCode": "SIG",
       "countryCode": "PH",
       "latitude": "9.19987790",
-      "longitude": "123.59519250"
+      "longitude": "123.59519250",
+      "locales": [
+         {
+            "AR": "سيكويجور"
+         }
+      ]
    },
    {
       "name": "Southern Leyte",
       "isoCode": "SLE",
       "countryCode": "PH",
       "latitude": "10.33462060",
-      "longitude": "125.17087410"
+      "longitude": "125.17087410",
+      "locales": [
+         {
+            "AR": "ليتي الجنوبية"
+         }
+      ]
    },
    {
       "name": "Sulu",
       "isoCode": "SLU",
       "countryCode": "PH",
       "latitude": "5.97490110",
-      "longitude": "121.03351000"
+      "longitude": "121.03351000",
+      "locales": [
+         {
+            "AR": "سولو"
+         }
+      ]
    },
    {
       "name": "Sorsogon",
       "isoCode": "SOR",
       "countryCode": "PH",
       "latitude": "12.99270950",
-      "longitude": "124.01474640"
+      "longitude": "124.01474640",
+      "locales": [
+         {
+            "AR": "سورسوجون"
+         }
+      ]
    },
    {
       "name": "Sultan Kudarat",
       "isoCode": "SUK",
       "countryCode": "PH",
       "latitude": "6.50694010",
-      "longitude": "124.41982430"
+      "longitude": "124.41982430",
+      "locales": [
+         {
+            "AR": "سلطان قدرات"
+         }
+      ]
    },
    {
       "name": "Surigao del Norte",
       "isoCode": "SUN",
       "countryCode": "PH",
       "latitude": "9.51482800",
-      "longitude": "125.69699840"
+      "longitude": "125.69699840",
+      "locales": [
+         {
+            "AR": "سوريجاو ديل نورتي"
+         }
+      ]
    },
    {
       "name": "Surigao del Sur",
       "isoCode": "SUR",
       "countryCode": "PH",
       "latitude": "8.54049060",
-      "longitude": "126.11447580"
+      "longitude": "126.11447580",
+      "locales": [
+         {
+            "AR": "سوريجاو ديل سور"
+         }
+      ]
    },
    {
       "name": "Tarlac",
       "isoCode": "TAR",
       "countryCode": "PH",
       "latitude": "15.47547860",
-      "longitude": "120.59634920"
+      "longitude": "120.59634920",
+      "locales": [
+         {
+            "AR": "تارلاك"
+         }
+      ]
    },
    {
       "name": "Tawi-Tawi",
       "isoCode": "TAW",
       "countryCode": "PH",
       "latitude": "5.13381100",
-      "longitude": "119.95092600"
+      "longitude": "119.95092600",
+      "locales": [
+         {
+            "AR": "تاوي تاوي"
+         }
+      ]
    },
    {
       "name": "Zamboanga del Norte",
       "isoCode": "ZAN",
       "countryCode": "PH",
       "latitude": "8.38862820",
-      "longitude": "123.16888830"
+      "longitude": "123.16888830",
+      "locales": [
+         {
+            "AR": "زامبوانجا ديل نورتي"
+         }
+      ]
    },
    {
       "name": "Zamboanga del Sur",
       "isoCode": "ZAS",
       "countryCode": "PH",
       "latitude": "7.83830540",
-      "longitude": "123.29666570"
+      "longitude": "123.29666570",
+      "locales": [
+         {
+            "AR": "زامبوانجا ديل سور"
+         }
+      ]
    },
    {
       "name": "Zambales",
       "isoCode": "ZMB",
       "countryCode": "PH",
       "latitude": "15.50817660",
-      "longitude": "119.96978080"
+      "longitude": "119.96978080",
+      "locales": [
+         {
+            "AR": "زامباليس"
+         }
+      ]
    },
    {
       "name": "Zamboanga Sibugay",
       "isoCode": "ZSI",
       "countryCode": "PH",
       "latitude": "7.52252470",
-      "longitude": "122.31075170"
+      "longitude": "122.31075170",
+      "locales": [
+         {
+            "AR": "زامبوانجا سيبوغاي"
+         }
+      ]
    }
 ]

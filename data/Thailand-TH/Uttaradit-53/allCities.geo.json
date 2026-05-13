@@ -4,69 +4,119 @@
       "countryCode": "TH",
       "stateCode": "53",
       "latitude": "18.14680000",
-      "longitude": "101.06610000"
+      "longitude": "101.06610000",
+      "locales": [
+         {
+            "AR": "أمفوي بان خوك"
+         }
+      ]
    },
    {
       "name": "Amphoe Fak Tha",
       "countryCode": "TH",
       "stateCode": "53",
       "latitude": "18.00078000",
-      "longitude": "100.88885000"
+      "longitude": "100.88885000",
+      "locales": [
+         {
+            "AR": "أمفو فاك ثا"
+         }
+      ]
    },
    {
       "name": "Amphoe Lap Lae",
       "countryCode": "TH",
       "stateCode": "53",
       "latitude": "17.65741000",
-      "longitude": "100.01484000"
+      "longitude": "100.01484000",
+      "locales": [
+         {
+            "AR": "أمفو لاب لاي"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Uttaradit",
       "countryCode": "TH",
       "stateCode": "53",
       "latitude": "17.68138000",
-      "longitude": "100.19963000"
+      "longitude": "100.19963000",
+      "locales": [
+         {
+            "AR": "أمفو موينج أوتاراديت"
+         }
+      ]
    },
    {
       "name": "Amphoe Nam Pat",
       "countryCode": "TH",
       "stateCode": "53",
       "latitude": "17.70025000",
-      "longitude": "100.72738000"
+      "longitude": "100.72738000",
+      "locales": [
+         {
+            "AR": "أمفو نام بات"
+         }
+      ]
    },
    {
       "name": "Amphoe Phichai",
       "countryCode": "TH",
       "stateCode": "53",
       "latitude": "17.30188000",
-      "longitude": "100.11281000"
+      "longitude": "100.11281000",
+      "locales": [
+         {
+            "AR": "أمفو فيشاي"
+         }
+      ]
    },
    {
       "name": "Amphoe Tha Pla",
       "countryCode": "TH",
       "stateCode": "53",
       "latitude": "17.85868000",
-      "longitude": "100.47061000"
+      "longitude": "100.47061000",
+      "locales": [
+         {
+            "AR": "أمفو ثا بلا"
+         }
+      ]
    },
    {
       "name": "Amphoe Thong Saen Khan",
       "countryCode": "TH",
       "stateCode": "53",
       "latitude": "17.49930000",
-      "longitude": "100.39658000"
+      "longitude": "100.39658000",
+      "locales": [
+         {
+            "AR": "أمفوي ثونغ ساين خان"
+         }
+      ]
    },
    {
       "name": "Amphoe Tron",
       "countryCode": "TH",
       "stateCode": "53",
       "latitude": "17.47231000",
-      "longitude": "100.13467000"
+      "longitude": "100.13467000",
+      "locales": [
+         {
+            "AR": "أمفو ترون"
+         }
+      ]
    },
    {
       "name": "Uttaradit",
       "countryCode": "TH",
       "stateCode": "53",
       "latitude": "17.62557000",
-      "longitude": "100.09421000"
+      "longitude": "100.09421000",
+      "locales": [
+         {
+            "AR": "أوتاراديت"
+         }
+      ]
    }
 ]

@@ -4,27 +4,47 @@
       "countryCode": "CN",
       "stateCode": "SH",
       "latitude": "31.22222000",
-      "longitude": "121.45806000"
+      "longitude": "121.45806000",
+      "locales": [
+         {
+            "AR": "شنغهاي"
+         }
+      ]
    },
    {
       "name": "Songjiang",
       "countryCode": "CN",
       "stateCode": "SH",
       "latitude": "31.03595000",
-      "longitude": "121.21460000"
+      "longitude": "121.21460000",
+      "locales": [
+         {
+            "AR": "سونغجيانغ"
+         }
+      ]
    },
    {
       "name": "Zhabei",
       "countryCode": "CN",
       "stateCode": "SH",
       "latitude": "31.25861000",
-      "longitude": "121.45972000"
+      "longitude": "121.45972000",
+      "locales": [
+         {
+            "AR": "زابي"
+         }
+      ]
    },
    {
       "name": "Zhujiajiao",
       "countryCode": "CN",
       "stateCode": "SH",
       "latitude": "31.10757000",
-      "longitude": "121.05696000"
+      "longitude": "121.05696000",
+      "locales": [
+         {
+            "AR": "زوجياجياو"
+         }
+      ]
    }
 ]

@@ -2,56 +2,111 @@
    {
       "name": "Beatrice",
       "countryCode": "ZW",
-      "stateCode": "ME"
+      "stateCode": "ME",
+      "locales": [
+         {
+            "AR": "بياتريس"
+         }
+      ]
    },
    {
       "name": "Chivhu",
       "countryCode": "ZW",
-      "stateCode": "ME"
+      "stateCode": "ME",
+      "locales": [
+         {
+            "AR": "تشيفو"
+         }
+      ]
    },
    {
       "name": "Goromonzi District",
       "countryCode": "ZW",
-      "stateCode": "ME"
+      "stateCode": "ME",
+      "locales": [
+         {
+            "AR": "منطقة جورومونزي"
+         }
+      ]
    },
    {
       "name": "Macheke",
       "countryCode": "ZW",
-      "stateCode": "ME"
+      "stateCode": "ME",
+      "locales": [
+         {
+            "AR": "ماشيكي"
+         }
+      ]
    },
    {
       "name": "Marondera",
       "countryCode": "ZW",
-      "stateCode": "ME"
+      "stateCode": "ME",
+      "locales": [
+         {
+            "AR": "مارونديرا"
+         }
+      ]
    },
    {
       "name": "Marondera District",
       "countryCode": "ZW",
-      "stateCode": "ME"
+      "stateCode": "ME",
+      "locales": [
+         {
+            "AR": "منطقة مارونديرا"
+         }
+      ]
    },
    {
       "name": "Mudzi District",
       "countryCode": "ZW",
-      "stateCode": "ME"
+      "stateCode": "ME",
+      "locales": [
+         {
+            "AR": "منطقة مودزي"
+         }
+      ]
    },
    {
       "name": "Murehwa",
       "countryCode": "ZW",
-      "stateCode": "ME"
+      "stateCode": "ME",
+      "locales": [
+         {
+            "AR": "موريهوا"
+         }
+      ]
    },
    {
       "name": "Murehwa District",
       "countryCode": "ZW",
-      "stateCode": "ME"
+      "stateCode": "ME",
+      "locales": [
+         {
+            "AR": "منطقة موريهوا"
+         }
+      ]
    },
    {
       "name": "Mutoko",
       "countryCode": "ZW",
-      "stateCode": "ME"
+      "stateCode": "ME",
+      "locales": [
+         {
+            "AR": "موتوكو"
+         }
+      ]
    },
    {
       "name": "Ruwa",
       "countryCode": "ZW",
-      "stateCode": "ME"
+      "stateCode": "ME",
+      "locales": [
+         {
+            "AR": "روا"
+         }
+      ]
    }
 ]

@@ -4,41 +4,71 @@
       "countryCode": "ID",
       "stateCode": "KU",
       "latitude": "3.00000000",
-      "longitude": "117.16667000"
+      "longitude": "117.16667000",
+      "locales": [
+         {
+            "AR": "كابوباتين بولونجان"
+         }
+      ]
    },
    {
       "name": "Kabupaten Malinau",
       "countryCode": "ID",
       "stateCode": "KU",
       "latitude": "2.45000000",
-      "longitude": "115.68333000"
+      "longitude": "115.68333000",
+      "locales": [
+         {
+            "AR": "كابوباتين ماليناو"
+         }
+      ]
    },
    {
       "name": "Kabupaten Nunukan",
       "countryCode": "ID",
       "stateCode": "KU",
       "latitude": "4.13333000",
-      "longitude": "116.70000000"
+      "longitude": "116.70000000",
+      "locales": [
+         {
+            "AR": "كابوباتين نونوكان"
+         }
+      ]
    },
    {
       "name": "Kabupaten Tana Tidung",
       "countryCode": "ID",
       "stateCode": "KU",
       "latitude": "3.55000000",
-      "longitude": "117.25000000"
+      "longitude": "117.25000000",
+      "locales": [
+         {
+            "AR": "كابوباتن تانا تيدونج"
+         }
+      ]
    },
    {
       "name": "Tanjung Selor",
       "countryCode": "ID",
       "stateCode": "KU",
       "latitude": "2.83750000",
-      "longitude": "117.36528000"
+      "longitude": "117.36528000",
+      "locales": [
+         {
+            "AR": "تانجونج سيلور"
+         }
+      ]
    },
    {
       "name": "Tarakan",
       "countryCode": "ID",
       "stateCode": "KU",
       "latitude": "3.31332000",
-      "longitude": "117.59152000"
+      "longitude": "117.59152000",
+      "locales": [
+         {
+            "AR": "تاراكان"
+         }
+      ]
    }
 ]

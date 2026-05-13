@@ -2,96 +2,191 @@
    {
       "name": "Crnac",
       "countryCode": "HR",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "كرنك"
+         }
+      ]
    },
    {
       "name": "Grad Orahovica",
       "countryCode": "HR",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "جراد أوراهوفيتشا"
+         }
+      ]
    },
    {
       "name": "Grad Slatina",
       "countryCode": "HR",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "غراد سلاتينا"
+         }
+      ]
    },
    {
       "name": "Grad Virovitica",
       "countryCode": "HR",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "غراد فيروفيتيكا"
+         }
+      ]
    },
    {
       "name": "Gradina",
       "countryCode": "HR",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "غرادينا"
+         }
+      ]
    },
    {
       "name": "Mikleuš",
       "countryCode": "HR",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "ميكلوش"
+         }
+      ]
    },
    {
       "name": "Nova Bukovica",
       "countryCode": "HR",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "نوفا بوكوفيتشا"
+         }
+      ]
    },
    {
       "name": "Orahovica",
       "countryCode": "HR",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "أوراهوفيتشا"
+         }
+      ]
    },
    {
       "name": "Pitomača",
       "countryCode": "HR",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "بيتوماتشا"
+         }
+      ]
    },
    {
       "name": "Rezovac",
       "countryCode": "HR",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "ريزوفاك"
+         }
+      ]
    },
    {
       "name": "Slatina",
       "countryCode": "HR",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "سلاتينا"
+         }
+      ]
    },
    {
       "name": "Sopje",
       "countryCode": "HR",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "سوبجي"
+         }
+      ]
    },
    {
       "name": "Suhopolje",
       "countryCode": "HR",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "سوهوبوليي"
+         }
+      ]
    },
    {
       "name": "Virovitica",
       "countryCode": "HR",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "فيروفيتيكا"
+         }
+      ]
    },
    {
       "name": "Voćin",
       "countryCode": "HR",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "فوشين"
+         }
+      ]
    },
    {
       "name": "Zdenci",
       "countryCode": "HR",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "زدينسي"
+         }
+      ]
    },
    {
       "name": "Čačinci",
       "countryCode": "HR",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "كاتشينسي"
+         }
+      ]
    },
    {
       "name": "Čađavica",
       "countryCode": "HR",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "تشادافيكا"
+         }
+      ]
    },
    {
       "name": "Špišić Bukovica",
       "countryCode": "HR",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "سبيشيتش بوكوفيتشا"
+         }
+      ]
    }
 ]

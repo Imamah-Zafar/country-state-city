@@ -4,90 +4,155 @@
       "countryCode": "CU",
       "stateCode": "16",
       "latitude": "22.71794000",
-      "longitude": "-82.28965000"
+      "longitude": "-82.28965000",
+      "locales": [
+         {
+            "AR": "باتابانو"
+         }
+      ]
    },
    {
       "name": "Bejucal",
       "countryCode": "CU",
       "stateCode": "16",
       "latitude": "22.92861000",
-      "longitude": "-82.38861000"
+      "longitude": "-82.38861000",
+      "locales": [
+         {
+            "AR": "بيجوكال"
+         }
+      ]
    },
    {
       "name": "Güines",
       "countryCode": "CU",
       "stateCode": "16",
       "latitude": "22.83727000",
-      "longitude": "-82.02641000"
+      "longitude": "-82.02641000",
+      "locales": [
+         {
+            "AR": "غوينس"
+         }
+      ]
    },
    {
       "name": "Jamaica",
       "countryCode": "CU",
       "stateCode": "16",
       "latitude": "22.97559000",
-      "longitude": "-82.16852000"
+      "longitude": "-82.16852000",
+      "locales": [
+         {
+            "AR": "جامايكا"
+         }
+      ]
    },
    {
       "name": "Jaruco",
       "countryCode": "CU",
       "stateCode": "16",
       "latitude": "23.04419000",
-      "longitude": "-82.00919000"
+      "longitude": "-82.00919000",
+      "locales": [
+         {
+            "AR": "جاروكو"
+         }
+      ]
    },
    {
       "name": "La Salud",
       "countryCode": "CU",
       "stateCode": "16",
       "latitude": "22.87199000",
-      "longitude": "-82.42328000"
+      "longitude": "-82.42328000",
+      "locales": [
+         {
+            "AR": "لا سالود"
+         }
+      ]
    },
    {
       "name": "Madruga",
       "countryCode": "CU",
       "stateCode": "16",
       "latitude": "22.91000000",
-      "longitude": "-81.85639000"
+      "longitude": "-81.85639000",
+      "locales": [
+         {
+            "AR": "مادروجا"
+         }
+      ]
    },
    {
       "name": "Municipio de Güines",
       "countryCode": "CU",
       "stateCode": "16",
       "latitude": "22.78712000",
-      "longitude": "-82.01602000"
+      "longitude": "-82.01602000",
+      "locales": [
+         {
+            "AR": "بلدية غوينس"
+         }
+      ]
    },
    {
       "name": "Municipio de Melena del Sur",
       "countryCode": "CU",
       "stateCode": "16",
       "latitude": "22.78821000",
-      "longitude": "-82.15113000"
+      "longitude": "-82.15113000",
+      "locales": [
+         {
+            "AR": "بلدية ميلينا ديل سور"
+         }
+      ]
    },
    {
       "name": "Quivicán",
       "countryCode": "CU",
       "stateCode": "16",
       "latitude": "22.82313000",
-      "longitude": "-82.35558000"
+      "longitude": "-82.35558000",
+      "locales": [
+         {
+            "AR": "كويفيكان"
+         }
+      ]
    },
    {
       "name": "San José de las Lajas",
       "countryCode": "CU",
       "stateCode": "16",
       "latitude": "22.96139000",
-      "longitude": "-82.15111000"
+      "longitude": "-82.15111000",
+      "locales": [
+         {
+            "AR": "سان خوسيه دي لاخاس"
+         }
+      ]
    },
    {
       "name": "San Nicolás de Bari",
       "countryCode": "CU",
       "stateCode": "16",
       "latitude": "22.78444000",
-      "longitude": "-81.91333000"
+      "longitude": "-81.91333000",
+      "locales": [
+         {
+            "AR": "سان نيكولاس دي باري"
+         }
+      ]
    },
    {
       "name": "Santa Cruz del Norte",
       "countryCode": "CU",
       "stateCode": "16",
       "latitude": "23.15424000",
-      "longitude": "-81.92556000"
+      "longitude": "-81.92556000",
+      "locales": [
+         {
+            "AR": "سانتا كروز ديل نورتي"
+         }
+      ]
    }
 ]

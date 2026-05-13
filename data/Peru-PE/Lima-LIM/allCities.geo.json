@@ -4,265 +4,455 @@
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-11.93573000",
-      "longitude": "-76.70611000"
+      "longitude": "-76.70611000",
+      "locales": [
+         {
+            "AR": "Asentamiento Humano نيكولاس دي بييرولا"
+         }
+      ]
    },
    {
       "name": "Barranca",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-10.75000000",
-      "longitude": "-77.76667000"
+      "longitude": "-77.76667000",
+      "locales": [
+         {
+            "AR": "بارانكا"
+         }
+      ]
    },
    {
       "name": "Caleta de Carquín",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-11.09250000",
-      "longitude": "-77.62667000"
+      "longitude": "-77.62667000",
+      "locales": [
+         {
+            "AR": "كاليتا دي كاركين"
+         }
+      ]
    },
    {
       "name": "Chancay",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-11.57139000",
-      "longitude": "-77.26722000"
+      "longitude": "-77.26722000",
+      "locales": [
+         {
+            "AR": "تشانكاي"
+         }
+      ]
    },
    {
       "name": "Chilca",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-12.52111000",
-      "longitude": "-76.73722000"
+      "longitude": "-76.73722000",
+      "locales": [
+         {
+            "AR": "تشيلكا"
+         }
+      ]
    },
    {
       "name": "Chosica",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-11.94306000",
-      "longitude": "-76.70944000"
+      "longitude": "-76.70944000",
+      "locales": [
+         {
+            "AR": "تشوسيكا"
+         }
+      ]
    },
    {
       "name": "Huacho",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-11.10667000",
-      "longitude": "-77.60500000"
+      "longitude": "-77.60500000",
+      "locales": [
+         {
+            "AR": "هواتشو"
+         }
+      ]
    },
    {
       "name": "Hualmay",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-11.09639000",
-      "longitude": "-77.61389000"
+      "longitude": "-77.61389000",
+      "locales": [
+         {
+            "AR": "هوالماي"
+         }
+      ]
    },
    {
       "name": "Huaral",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-11.49500000",
-      "longitude": "-77.20778000"
+      "longitude": "-77.20778000",
+      "locales": [
+         {
+            "AR": "هورال"
+         }
+      ]
    },
    {
       "name": "Huaura",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-11.07000000",
-      "longitude": "-77.59944000"
+      "longitude": "-77.59944000",
+      "locales": [
+         {
+            "AR": "هوورا"
+         }
+      ]
    },
    {
       "name": "Imperial",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-13.05927000",
-      "longitude": "-76.35269000"
+      "longitude": "-76.35269000",
+      "locales": [
+         {
+            "AR": "إمبراطوري"
+         }
+      ]
    },
    {
       "name": "Independencia",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-11.99000000",
-      "longitude": "-77.04583000"
+      "longitude": "-77.04583000",
+      "locales": [
+         {
+            "AR": "الاستقلال"
+         }
+      ]
    },
    {
       "name": "Lima",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-12.04318000",
-      "longitude": "-77.02824000"
+      "longitude": "-77.02824000",
+      "locales": [
+         {
+            "AR": "ليما"
+         }
+      ]
    },
    {
       "name": "Mala",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-12.65806000",
-      "longitude": "-76.63083000"
+      "longitude": "-76.63083000",
+      "locales": [
+         {
+            "AR": "مالا"
+         }
+      ]
    },
    {
       "name": "Matucana",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-11.85000000",
-      "longitude": "-76.40000000"
+      "longitude": "-76.40000000",
+      "locales": [
+         {
+            "AR": "ماتوكانا"
+         }
+      ]
    },
    {
       "name": "Nuevo Imperial",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-13.07541000",
-      "longitude": "-76.31719000"
+      "longitude": "-76.31719000",
+      "locales": [
+         {
+            "AR": "نويفو إمبريال"
+         }
+      ]
    },
    {
       "name": "Oyon",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-10.75869000",
-      "longitude": "-76.87634000"
+      "longitude": "-76.87634000",
+      "locales": [
+         {
+            "AR": "عيون"
+         }
+      ]
    },
    {
       "name": "Paramonga",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-10.66667000",
-      "longitude": "-77.83333000"
+      "longitude": "-77.83333000",
+      "locales": [
+         {
+            "AR": "بارامونجا"
+         }
+      ]
    },
    {
       "name": "Pativilca",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-10.70000000",
-      "longitude": "-77.78333000"
+      "longitude": "-77.78333000",
+      "locales": [
+         {
+            "AR": "باتيفيلكا"
+         }
+      ]
    },
    {
       "name": "Provincia de Cajatambo",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-10.66667000",
-      "longitude": "-77.00000000"
+      "longitude": "-77.00000000",
+      "locales": [
+         {
+            "AR": "مقاطعة كاجاتامبو"
+         }
+      ]
    },
    {
       "name": "Provincia de Canta",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-11.46667000",
-      "longitude": "-76.61667000"
+      "longitude": "-76.61667000",
+      "locales": [
+         {
+            "AR": "مقاطعة دي كانتا"
+         }
+      ]
    },
    {
       "name": "Provincia de Cañete",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-12.75000000",
-      "longitude": "-76.33333000"
+      "longitude": "-76.33333000",
+      "locales": [
+         {
+            "AR": "مقاطعة دي كانيتي"
+         }
+      ]
    },
    {
       "name": "Provincia de Huaral",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-11.25000000",
-      "longitude": "-76.91667000"
+      "longitude": "-76.91667000",
+      "locales": [
+         {
+            "AR": "مقاطعة دي هوارال"
+         }
+      ]
    },
    {
       "name": "Provincia de Huarochirí",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-11.91667000",
-      "longitude": "-76.41667000"
+      "longitude": "-76.41667000",
+      "locales": [
+         {
+            "AR": "مقاطعة هواروشيري"
+         }
+      ]
    },
    {
       "name": "Provincia de Yauyos",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-12.41667000",
-      "longitude": "-76.00000000"
+      "longitude": "-76.00000000",
+      "locales": [
+         {
+            "AR": "مقاطعة ياويوس"
+         }
+      ]
    },
    {
       "name": "Puerto Supe",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-10.80135000",
-      "longitude": "-77.74333000"
+      "longitude": "-77.74333000",
+      "locales": [
+         {
+            "AR": "بويرتو سوب"
+         }
+      ]
    },
    {
       "name": "Quilmaná",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-12.94860000",
-      "longitude": "-76.38112000"
+      "longitude": "-76.38112000",
+      "locales": [
+         {
+            "AR": "كويلمانا"
+         }
+      ]
    },
    {
       "name": "Ricardo Palma",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-11.91978000",
-      "longitude": "-76.65610000"
+      "longitude": "-76.65610000",
+      "locales": [
+         {
+            "AR": "ريكاردو بالما"
+         }
+      ]
    },
    {
       "name": "San Bartolo",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-12.38333000",
-      "longitude": "-76.78333000"
+      "longitude": "-76.78333000",
+      "locales": [
+         {
+            "AR": "سان بارتولو"
+         }
+      ]
    },
    {
       "name": "San Isidro",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-12.11667000",
-      "longitude": "-77.05000000"
+      "longitude": "-77.05000000",
+      "locales": [
+         {
+            "AR": "سان إيسيدرو"
+         }
+      ]
    },
    {
       "name": "San Luis",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-12.07674000",
-      "longitude": "-76.99435000"
+      "longitude": "-76.99435000",
+      "locales": [
+         {
+            "AR": "سان لويس"
+         }
+      ]
    },
    {
       "name": "San Vicente de Cañete",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-13.07556000",
-      "longitude": "-76.38528000"
+      "longitude": "-76.38528000",
+      "locales": [
+         {
+            "AR": "سان فيسينتي دي كانيتي"
+         }
+      ]
    },
    {
       "name": "Santa María",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-12.00538000",
-      "longitude": "-76.89329000"
+      "longitude": "-76.89329000",
+      "locales": [
+         {
+            "AR": "سانتا ماريا"
+         }
+      ]
    },
    {
       "name": "Santiago de Surco",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-12.13588000",
-      "longitude": "-77.00742000"
+      "longitude": "-77.00742000",
+      "locales": [
+         {
+            "AR": "سانتياغو دي سوركو"
+         }
+      ]
    },
    {
       "name": "Sayán",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-11.13333000",
-      "longitude": "-77.19460000"
+      "longitude": "-77.19460000",
+      "locales": [
+         {
+            "AR": "سايان"
+         }
+      ]
    },
    {
       "name": "Supe",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-10.79750000",
-      "longitude": "-77.71306000"
+      "longitude": "-77.71306000",
+      "locales": [
+         {
+            "AR": "سوب"
+         }
+      ]
    },
    {
       "name": "Urb. Santo Domingo",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-11.87655000",
-      "longitude": "-77.03345000"
+      "longitude": "-77.03345000",
+      "locales": [
+         {
+            "AR": "Urb. سانتو دومينغو"
+         }
+      ]
    },
    {
       "name": "Végueta",
       "countryCode": "PE",
       "stateCode": "LIM",
       "latitude": "-11.02253000",
-      "longitude": "-77.64378000"
+      "longitude": "-77.64378000",
+      "locales": [
+         {
+            "AR": "فيجيتا"
+         }
+      ]
    }
 ]

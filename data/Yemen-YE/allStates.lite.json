@@ -2,106 +2,211 @@
    {
       "name": "Abyan Governorate",
       "isoCode": "AB",
-      "countryCode": "YE"
+      "countryCode": "YE",
+      "locales": [
+         {
+            "AR": "محافظة أبين"
+         }
+      ]
    },
    {
       "name": "'Adan Governorate",
       "isoCode": "AD",
-      "countryCode": "YE"
+      "countryCode": "YE",
+      "locales": [
+         {
+            "AR": "محافظة عدن"
+         }
+      ]
    },
    {
       "name": "'Amran Governorate",
       "isoCode": "AM",
-      "countryCode": "YE"
+      "countryCode": "YE",
+      "locales": [
+         {
+            "AR": "محافظة عمران"
+         }
+      ]
    },
    {
       "name": "Al Bayda' Governorate",
       "isoCode": "BA",
-      "countryCode": "YE"
+      "countryCode": "YE",
+      "locales": [
+         {
+            "AR": "محافظة البيضاء"
+         }
+      ]
    },
    {
       "name": "Dhamar Governorate",
       "isoCode": "DH",
-      "countryCode": "YE"
+      "countryCode": "YE",
+      "locales": [
+         {
+            "AR": "محافظة ذمار"
+         }
+      ]
    },
    {
       "name": "Hadhramaut Governorate",
       "isoCode": "HD",
-      "countryCode": "YE"
+      "countryCode": "YE",
+      "locales": [
+         {
+            "AR": "محافظة حضرموت"
+         }
+      ]
    },
    {
       "name": "Hajjah Governorate",
       "isoCode": "HJ",
-      "countryCode": "YE"
+      "countryCode": "YE",
+      "locales": [
+         {
+            "AR": "محافظة حجة"
+         }
+      ]
    },
    {
       "name": "Al Hudaydah Governorate",
       "isoCode": "HU",
-      "countryCode": "YE"
+      "countryCode": "YE",
+      "locales": [
+         {
+            "AR": "محافظة الحديدة"
+         }
+      ]
    },
    {
       "name": "Ibb Governorate",
       "isoCode": "IB",
-      "countryCode": "YE"
+      "countryCode": "YE",
+      "locales": [
+         {
+            "AR": "محافظة إب"
+         }
+      ]
    },
    {
       "name": "Al Jawf Governorate",
       "isoCode": "JA",
-      "countryCode": "YE"
+      "countryCode": "YE",
+      "locales": [
+         {
+            "AR": "محافظة الجوف"
+         }
+      ]
    },
    {
       "name": "Lahij Governorate",
       "isoCode": "LA",
-      "countryCode": "YE"
+      "countryCode": "YE",
+      "locales": [
+         {
+            "AR": "محافظة لحج"
+         }
+      ]
    },
    {
       "name": "Ma'rib Governorate",
       "isoCode": "MA",
-      "countryCode": "YE"
+      "countryCode": "YE",
+      "locales": [
+         {
+            "AR": "محافظة مأرب"
+         }
+      ]
    },
    {
       "name": "Al Mahrah Governorate",
       "isoCode": "MR",
-      "countryCode": "YE"
+      "countryCode": "YE",
+      "locales": [
+         {
+            "AR": "محافظة المهرة"
+         }
+      ]
    },
    {
       "name": "Al Mahwit Governorate",
       "isoCode": "MW",
-      "countryCode": "YE"
+      "countryCode": "YE",
+      "locales": [
+         {
+            "AR": "محافظة المحويت"
+         }
+      ]
    },
    {
       "name": "Raymah Governorate",
       "isoCode": "RA",
-      "countryCode": "YE"
+      "countryCode": "YE",
+      "locales": [
+         {
+            "AR": "محافظة ريمة"
+         }
+      ]
    },
    {
       "name": "Sana'a",
       "isoCode": "SA",
-      "countryCode": "YE"
+      "countryCode": "YE",
+      "locales": [
+         {
+            "AR": "صنعاء"
+         }
+      ]
    },
    {
       "name": "Saada Governorate",
       "isoCode": "SD",
-      "countryCode": "YE"
+      "countryCode": "YE",
+      "locales": [
+         {
+            "AR": "محافظة صعدة"
+         }
+      ]
    },
    {
       "name": "Shabwah Governorate",
       "isoCode": "SH",
-      "countryCode": "YE"
+      "countryCode": "YE",
+      "locales": [
+         {
+            "AR": "محافظة شبوة"
+         }
+      ]
    },
    {
       "name": "Sana'a Governorate",
       "isoCode": "SN",
-      "countryCode": "YE"
+      "countryCode": "YE",
+      "locales": [
+         {
+            "AR": "محافظة صنعاء"
+         }
+      ]
    },
    {
       "name": "Socotra Governorate",
       "isoCode": "SU",
-      "countryCode": "YE"
+      "countryCode": "YE",
+      "locales": [
+         {
+            "AR": "محافظة سقطرى"
+         }
+      ]
    },
    {
       "name": "Ta'izz Governorate",
       "isoCode": "TA",
-      "countryCode": "YE"
+      "countryCode": "YE",
+      "locales": [
+         {
+            "AR": "محافظة تعز"
+         }
+      ]
    }
 ]

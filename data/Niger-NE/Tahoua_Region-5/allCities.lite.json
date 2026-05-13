@@ -2,76 +2,151 @@
    {
       "name": "Abalak",
       "countryCode": "NE",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "أبالاك"
+         }
+      ]
    },
    {
       "name": "Birni N Konni",
       "countryCode": "NE",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "بيرني ن كوني"
+         }
+      ]
    },
    {
       "name": "Bouza",
       "countryCode": "NE",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "بوزا"
+         }
+      ]
    },
    {
       "name": "Département d' Illéla",
       "countryCode": "NE",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "قسم إليلا"
+         }
+      ]
    },
    {
       "name": "Département de Birni Nkonni",
       "countryCode": "NE",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "قسم بيرني نكوني"
+         }
+      ]
    },
    {
       "name": "Département de Bouza",
       "countryCode": "NE",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "مديرية بوزا"
+         }
+      ]
    },
    {
       "name": "Département de Keïta",
       "countryCode": "NE",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "مقاطعة دي كيتا"
+         }
+      ]
    },
    {
       "name": "Département de Madaoua",
       "countryCode": "NE",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "مقاطعة ماداوا"
+         }
+      ]
    },
    {
       "name": "Département de Tahoua",
       "countryCode": "NE",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "مديرية تاهوا"
+         }
+      ]
    },
    {
       "name": "Département de Tchin-Tabaraden",
       "countryCode": "NE",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "مقاطعة تشين تابارادين"
+         }
+      ]
    },
    {
       "name": "Illéla",
       "countryCode": "NE",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "إليلا"
+         }
+      ]
    },
    {
       "name": "Keïta",
       "countryCode": "NE",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "كيتا"
+         }
+      ]
    },
    {
       "name": "Madaoua",
       "countryCode": "NE",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "ماداوا"
+         }
+      ]
    },
    {
       "name": "Tahoua",
       "countryCode": "NE",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "تاهوا"
+         }
+      ]
    },
    {
       "name": "Tchintabaraden",
       "countryCode": "NE",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "تشينتابارادين"
+         }
+      ]
    }
 ]

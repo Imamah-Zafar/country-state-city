@@ -2,26 +2,51 @@
    {
       "name": "Artigas",
       "countryCode": "UY",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "أرتيجاس"
+         }
+      ]
    },
    {
       "name": "Baltasar Brum",
       "countryCode": "UY",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "بالتازار بروم"
+         }
+      ]
    },
    {
       "name": "Bella Unión",
       "countryCode": "UY",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "بيلا يونيون"
+         }
+      ]
    },
    {
       "name": "Las Piedras",
       "countryCode": "UY",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "لاس بيدراس"
+         }
+      ]
    },
    {
       "name": "Tomás Gomensoro",
       "countryCode": "UY",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "توماس جومينسورو"
+         }
+      ]
    }
 ]

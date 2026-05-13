@@ -4,76 +4,131 @@
       "countryCode": "IR",
       "stateCode": "20",
       "latitude": "36.16790000",
-      "longitude": "54.34292000"
+      "longitude": "54.34292000",
+      "locales": [
+         {
+            "AR": "دامغان"
+         }
+      ]
    },
    {
       "name": "Mahdishahr",
       "countryCode": "IR",
       "stateCode": "20",
       "latitude": "35.70806000",
-      "longitude": "53.35083000"
+      "longitude": "53.35083000",
+      "locales": [
+         {
+            "AR": "مهديشهر"
+         }
+      ]
    },
    {
       "name": "Semnan",
       "countryCode": "IR",
       "stateCode": "20",
       "latitude": "35.57691000",
-      "longitude": "53.39205000"
+      "longitude": "53.39205000",
+      "locales": [
+         {
+            "AR": "سمنان"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Dāmghān",
       "countryCode": "IR",
       "stateCode": "20",
       "latitude": "35.50000000",
-      "longitude": "54.33333000"
+      "longitude": "54.33333000",
+      "locales": [
+         {
+            "AR": "شهرستان دامغان"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Garmsār",
       "countryCode": "IR",
       "stateCode": "20",
       "latitude": "34.96362000",
-      "longitude": "52.21270000"
+      "longitude": "52.21270000",
+      "locales": [
+         {
+            "AR": "شهرستان جارمسار"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Mayāmey",
       "countryCode": "IR",
       "stateCode": "20",
       "latitude": "36.63333000",
-      "longitude": "55.95000000"
+      "longitude": "55.95000000",
+      "locales": [
+         {
+            "AR": "شهرستان ميامي"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Semnān",
       "countryCode": "IR",
       "stateCode": "20",
       "latitude": "35.11667000",
-      "longitude": "53.78333000"
+      "longitude": "53.78333000",
+      "locales": [
+         {
+            "AR": "شهرستان سمنان"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Shāhrūd",
       "countryCode": "IR",
       "stateCode": "20",
       "latitude": "35.50000000",
-      "longitude": "55.50000000"
+      "longitude": "55.50000000",
+      "locales": [
+         {
+            "AR": "شهرستان شهرود"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Ārādān",
       "countryCode": "IR",
       "stateCode": "20",
       "latitude": "34.90000000",
-      "longitude": "52.61667000"
+      "longitude": "52.61667000",
+      "locales": [
+         {
+            "AR": "شهرستان أرادان"
+         }
+      ]
    },
    {
       "name": "Shahrud",
       "countryCode": "IR",
       "stateCode": "20",
       "latitude": "36.41819000",
-      "longitude": "54.97628000"
+      "longitude": "54.97628000",
+      "locales": [
+         {
+            "AR": "شهرود"
+         }
+      ]
    },
    {
       "name": "Īstgāh-e Rāh Āhan-e Garmsār",
       "countryCode": "IR",
       "stateCode": "20",
       "latitude": "35.23455000",
-      "longitude": "52.30942000"
+      "longitude": "52.30942000",
+      "locales": [
+         {
+            "AR": "Īstgāh-e Rāh Āhan-e Garmsār"
+         }
+      ]
    }
 ]

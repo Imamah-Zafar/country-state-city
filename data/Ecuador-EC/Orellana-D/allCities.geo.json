@@ -4,27 +4,47 @@
       "countryCode": "EC",
       "stateCode": "D",
       "latitude": "-0.69832000",
-      "longitude": "-77.14083000"
+      "longitude": "-77.14083000",
+      "locales": [
+         {
+            "AR": "بوكا سونو"
+         }
+      ]
    },
    {
       "name": "Francisco de Orellana Canton",
       "countryCode": "EC",
       "stateCode": "D",
       "latitude": "-0.46667000",
-      "longitude": "-76.96667000"
+      "longitude": "-76.96667000",
+      "locales": [
+         {
+            "AR": "فرانسيسكو دي أوريانا كانتون"
+         }
+      ]
    },
    {
       "name": "Loreto Canton",
       "countryCode": "EC",
       "stateCode": "D",
       "latitude": "-0.69487000",
-      "longitude": "-77.30255000"
+      "longitude": "-77.30255000",
+      "locales": [
+         {
+            "AR": "كانتون لوريتو"
+         }
+      ]
    },
    {
       "name": "Puerto Francisco de Orellana",
       "countryCode": "EC",
       "stateCode": "D",
       "latitude": "-0.46645000",
-      "longitude": "-76.98719000"
+      "longitude": "-76.98719000",
+      "locales": [
+         {
+            "AR": "بويرتو فرانسيسكو دي أوريانا"
+         }
+      ]
    }
 ]

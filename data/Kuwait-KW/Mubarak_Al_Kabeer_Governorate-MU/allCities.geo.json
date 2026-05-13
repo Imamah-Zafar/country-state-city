@@ -4,34 +4,59 @@
       "countryCode": "KW",
       "stateCode": "MU",
       "latitude": "29.19076000",
-      "longitude": "48.11355000"
+      "longitude": "48.11355000",
+      "locales": [
+         {
+            "AR": "ابو الحسنية"
+         }
+      ]
    },
    {
       "name": "Abu Fatira",
       "countryCode": "KW",
       "stateCode": "MU",
       "latitude": "29.19746000",
-      "longitude": "48.10278000"
+      "longitude": "48.10278000",
+      "locales": [
+         {
+            "AR": "ابو فطيرة"
+         }
+      ]
    },
    {
       "name": "Al Funayţīs",
       "countryCode": "KW",
       "stateCode": "MU",
       "latitude": "29.22528000",
-      "longitude": "48.10167000"
+      "longitude": "48.10167000",
+      "locales": [
+         {
+            "AR": "الفنيطيس"
+         }
+      ]
    },
    {
       "name": "Al-Masayel",
       "countryCode": "KW",
       "stateCode": "MU",
       "latitude": "29.23930000",
-      "longitude": "48.08862000"
+      "longitude": "48.08862000",
+      "locales": [
+         {
+            "AR": "المسايل"
+         }
+      ]
    },
    {
       "name": "Şabāḩ as Sālim",
       "countryCode": "KW",
       "stateCode": "MU",
       "latitude": "29.25722000",
-      "longitude": "48.05722000"
+      "longitude": "48.05722000",
+      "locales": [
+         {
+            "AR": "صباح سالم"
+         }
+      ]
    }
 ]

@@ -2,46 +2,91 @@
    {
       "name": "Kabupaten Majene",
       "countryCode": "ID",
-      "stateCode": "SR"
+      "stateCode": "SR",
+      "locales": [
+         {
+            "AR": "كابوباتن ماجيني"
+         }
+      ]
    },
    {
       "name": "Kabupaten Mamasa",
       "countryCode": "ID",
-      "stateCode": "SR"
+      "stateCode": "SR",
+      "locales": [
+         {
+            "AR": "كابوباتن ماماسا"
+         }
+      ]
    },
    {
       "name": "Kabupaten Mamuju",
       "countryCode": "ID",
-      "stateCode": "SR"
+      "stateCode": "SR",
+      "locales": [
+         {
+            "AR": "كابوباتين ماموجو"
+         }
+      ]
    },
    {
       "name": "Kabupaten Mamuju Tengah",
       "countryCode": "ID",
-      "stateCode": "SR"
+      "stateCode": "SR",
+      "locales": [
+         {
+            "AR": "كابوباتين ماموجو تينجاه"
+         }
+      ]
    },
    {
       "name": "Kabupaten Mamuju Utara",
       "countryCode": "ID",
-      "stateCode": "SR"
+      "stateCode": "SR",
+      "locales": [
+         {
+            "AR": "كابوباتين ماموجو أوتارا"
+         }
+      ]
    },
    {
       "name": "Kabupaten Polewali Mandar",
       "countryCode": "ID",
-      "stateCode": "SR"
+      "stateCode": "SR",
+      "locales": [
+         {
+            "AR": "كابوباتن بوليوالي ماندار"
+         }
+      ]
    },
    {
       "name": "Majene",
       "countryCode": "ID",
-      "stateCode": "SR"
+      "stateCode": "SR",
+      "locales": [
+         {
+            "AR": "ماجين"
+         }
+      ]
    },
    {
       "name": "Mamuju",
       "countryCode": "ID",
-      "stateCode": "SR"
+      "stateCode": "SR",
+      "locales": [
+         {
+            "AR": "ماموجو"
+         }
+      ]
    },
    {
       "name": "Polewali",
       "countryCode": "ID",
-      "stateCode": "SR"
+      "stateCode": "SR",
+      "locales": [
+         {
+            "AR": "بوليوالي"
+         }
+      ]
    }
 ]

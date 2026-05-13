@@ -4,48 +4,83 @@
       "countryCode": "ID",
       "stateCode": "GO",
       "latitude": "0.53750000",
-      "longitude": "123.06250000"
+      "longitude": "123.06250000",
+      "locales": [
+         {
+            "AR": "جورونتالو"
+         }
+      ]
    },
    {
       "name": "Kabupaten Boalemo",
       "countryCode": "ID",
       "stateCode": "GO",
       "latitude": "0.62689000",
-      "longitude": "122.35680000"
+      "longitude": "122.35680000",
+      "locales": [
+         {
+            "AR": "كابوباتين بوالمو"
+         }
+      ]
    },
    {
       "name": "Kabupaten Bone Bolango",
       "countryCode": "ID",
       "stateCode": "GO",
       "latitude": "0.50296000",
-      "longitude": "123.27501000"
+      "longitude": "123.27501000",
+      "locales": [
+         {
+            "AR": "كابوباتين بون بولانجو"
+         }
+      ]
    },
    {
       "name": "Kabupaten Gorontalo",
       "countryCode": "ID",
       "stateCode": "GO",
       "latitude": "0.57280000",
-      "longitude": "122.23370000"
+      "longitude": "122.23370000",
+      "locales": [
+         {
+            "AR": "كابوباتين جورونتالو"
+         }
+      ]
    },
    {
       "name": "Kabupaten Gorontalo Utara",
       "countryCode": "ID",
       "stateCode": "GO",
       "latitude": "0.77000000",
-      "longitude": "122.31667000"
+      "longitude": "122.31667000",
+      "locales": [
+         {
+            "AR": "كابوباتن جورونتالو أوتارا"
+         }
+      ]
    },
    {
       "name": "Kabupaten Pohuwato",
       "countryCode": "ID",
       "stateCode": "GO",
       "latitude": "0.70980000",
-      "longitude": "121.59582000"
+      "longitude": "121.59582000",
+      "locales": [
+         {
+            "AR": "كابوباتين بوهوواتو"
+         }
+      ]
    },
    {
       "name": "Kota Gorontalo",
       "countryCode": "ID",
       "stateCode": "GO",
       "latitude": "0.53333000",
-      "longitude": "123.10000000"
+      "longitude": "123.10000000",
+      "locales": [
+         {
+            "AR": "كوتا جورونتالو"
+         }
+      ]
    }
 ]

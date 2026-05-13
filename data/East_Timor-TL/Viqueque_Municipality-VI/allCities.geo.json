@@ -4,34 +4,59 @@
       "countryCode": "TL",
       "stateCode": "VI",
       "latitude": "-8.80000000",
-      "longitude": "126.13333000"
+      "longitude": "126.13333000",
+      "locales": [
+         {
+            "AR": "لاكلوتا"
+         }
+      ]
    },
    {
       "name": "Ossu",
       "countryCode": "TL",
       "stateCode": "VI",
       "latitude": "-8.73477000",
-      "longitude": "126.38324000"
+      "longitude": "126.38324000",
+      "locales": [
+         {
+            "AR": "أوسو"
+         }
+      ]
    },
    {
       "name": "Uatocarabau",
       "countryCode": "TL",
       "stateCode": "VI",
       "latitude": "-8.75658000",
-      "longitude": "126.68060000"
+      "longitude": "126.68060000",
+      "locales": [
+         {
+            "AR": "أواتوكاراباو"
+         }
+      ]
    },
    {
       "name": "Uatolari",
       "countryCode": "TL",
       "stateCode": "VI",
       "latitude": "-8.76277000",
-      "longitude": "126.57353000"
+      "longitude": "126.57353000",
+      "locales": [
+         {
+            "AR": "أواتولاري"
+         }
+      ]
    },
    {
       "name": "Viqueque",
       "countryCode": "TL",
       "stateCode": "VI",
       "latitude": "-8.85908000",
-      "longitude": "126.36972000"
+      "longitude": "126.36972000",
+      "locales": [
+         {
+            "AR": "فيكيكي"
+         }
+      ]
    }
 ]

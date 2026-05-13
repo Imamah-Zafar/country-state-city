@@ -4,27 +4,47 @@
       "countryCode": "TW",
       "stateCode": "TPE",
       "latitude": "25.01427000",
-      "longitude": "121.46719000"
+      "longitude": "121.46719000",
+      "locales": [
+         {
+            "AR": "بانكياو"
+         }
+      ]
    },
    {
       "name": "Jiufen",
       "countryCode": "TW",
       "stateCode": "TPE",
       "latitude": "25.10957000",
-      "longitude": "121.84424000"
+      "longitude": "121.84424000",
+      "locales": [
+         {
+            "AR": "جوفين"
+         }
+      ]
    },
    {
       "name": "Taipei",
       "countryCode": "TW",
       "stateCode": "TPE",
       "latitude": "25.04776000",
-      "longitude": "121.53185000"
+      "longitude": "121.53185000",
+      "locales": [
+         {
+            "AR": "تايبيه"
+         }
+      ]
    },
    {
       "name": "Taipei City",
       "countryCode": "TW",
       "stateCode": "TPE",
       "latitude": "25.08300000",
-      "longitude": "121.55331000"
+      "longitude": "121.55331000",
+      "locales": [
+         {
+            "AR": "مدينة تايبيه"
+         }
+      ]
    }
 ]

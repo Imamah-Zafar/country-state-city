@@ -2,46 +2,91 @@
    {
       "name": "Alberton",
       "countryCode": "CA",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "ألبرتون"
+         }
+      ]
    },
    {
       "name": "Belfast",
       "countryCode": "CA",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "بلفاست"
+         }
+      ]
    },
    {
       "name": "Charlottetown",
       "countryCode": "CA",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "شارلوت تاون"
+         }
+      ]
    },
    {
       "name": "Cornwall",
       "countryCode": "CA",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "كورنوال"
+         }
+      ]
    },
    {
       "name": "Fallingbrook",
       "countryCode": "CA",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "فالينجبروك"
+         }
+      ]
    },
    {
       "name": "Kensington",
       "countryCode": "CA",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "كنسينغتون في لندن"
+         }
+      ]
    },
    {
       "name": "Montague",
       "countryCode": "CA",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "مونتاجو"
+         }
+      ]
    },
    {
       "name": "Souris",
       "countryCode": "CA",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "سوريس"
+         }
+      ]
    },
    {
       "name": "Summerside",
       "countryCode": "CA",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "سامرسايد"
+         }
+      ]
    }
 ]

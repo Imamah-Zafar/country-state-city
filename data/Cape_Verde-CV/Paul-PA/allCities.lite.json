@@ -2,6 +2,11 @@
    {
       "name": "Pombas",
       "countryCode": "CV",
-      "stateCode": "PA"
+      "stateCode": "PA",
+      "locales": [
+         {
+            "AR": "بومباس"
+         }
+      ]
    }
 ]

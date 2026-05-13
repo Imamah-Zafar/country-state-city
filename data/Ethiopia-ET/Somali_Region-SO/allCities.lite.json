@@ -2,31 +2,61 @@
    {
       "name": "Afder Zone",
       "countryCode": "ET",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "منطقة افدر"
+         }
+      ]
    },
    {
       "name": "Degehabur Zone",
       "countryCode": "ET",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "منطقة ديجيهابور"
+         }
+      ]
    },
    {
       "name": "Gode Zone",
       "countryCode": "ET",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "منطقة جود"
+         }
+      ]
    },
    {
       "name": "Jijiga",
       "countryCode": "ET",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "جيجيجا"
+         }
+      ]
    },
    {
       "name": "Liben zone",
       "countryCode": "ET",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "منطقة ليبين"
+         }
+      ]
    },
    {
       "name": "Shinile Zone",
       "countryCode": "ET",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "منطقة شينيل"
+         }
+      ]
    }
 ]

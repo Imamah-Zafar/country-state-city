@@ -2,11 +2,21 @@
    {
       "name": "Inčukalns",
       "countryCode": "LV",
-      "stateCode": "037"
+      "stateCode": "037",
+      "locales": [
+         {
+            "AR": "إينوكالنس"
+         }
+      ]
    },
    {
       "name": "Vangaži",
       "countryCode": "LV",
-      "stateCode": "037"
+      "stateCode": "037",
+      "locales": [
+         {
+            "AR": "فانجازي"
+         }
+      ]
    }
 ]

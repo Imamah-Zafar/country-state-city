@@ -2,11 +2,21 @@
    {
       "name": "Kingstown",
       "countryCode": "VC",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "كينغستاون"
+         }
+      ]
    },
    {
       "name": "Kingstown Park",
       "countryCode": "VC",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "كينغستاون بارك"
+         }
+      ]
    }
 ]

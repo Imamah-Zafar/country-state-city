@@ -4,55 +4,95 @@
       "countryCode": "SN",
       "stateCode": "DK",
       "latitude": "14.69370000",
-      "longitude": "-17.44406000"
+      "longitude": "-17.44406000",
+      "locales": [
+         {
+            "AR": "داكار"
+         }
+      ]
    },
    {
       "name": "Dakar Department",
       "countryCode": "SN",
       "stateCode": "DK",
       "latitude": "14.71403000",
-      "longitude": "-17.45534000"
+      "longitude": "-17.45534000",
+      "locales": [
+         {
+            "AR": "قسم داكار"
+         }
+      ]
    },
    {
       "name": "Guédiawaye Department",
       "countryCode": "SN",
       "stateCode": "DK",
       "latitude": "14.77610000",
-      "longitude": "-17.39560000"
+      "longitude": "-17.39560000",
+      "locales": [
+         {
+            "AR": "قسم جويدياواي"
+         }
+      ]
    },
    {
       "name": "Mermoz Boabab",
       "countryCode": "SN",
       "stateCode": "DK",
       "latitude": "14.70649000",
-      "longitude": "-17.47581000"
+      "longitude": "-17.47581000",
+      "locales": [
+         {
+            "AR": "مرموز بوباب"
+         }
+      ]
    },
    {
       "name": "N’diareme limamoulaye",
       "countryCode": "SN",
       "stateCode": "DK",
       "latitude": "14.78148000",
-      "longitude": "-17.38410000"
+      "longitude": "-17.38410000",
+      "locales": [
+         {
+            "AR": "ندياريمي ليمامولاي"
+         }
+      ]
    },
    {
       "name": "Pikine",
       "countryCode": "SN",
       "stateCode": "DK",
       "latitude": "14.76457000",
-      "longitude": "-17.39071000"
+      "longitude": "-17.39071000",
+      "locales": [
+         {
+            "AR": "بيكين"
+         }
+      ]
    },
    {
       "name": "Pikine Department",
       "countryCode": "SN",
       "stateCode": "DK",
       "latitude": "14.76515000",
-      "longitude": "-17.35198000"
+      "longitude": "-17.35198000",
+      "locales": [
+         {
+            "AR": "قسم بيكين"
+         }
+      ]
    },
    {
       "name": "Rufisque Department",
       "countryCode": "SN",
       "stateCode": "DK",
       "latitude": "14.74339000",
-      "longitude": "-17.19841000"
+      "longitude": "-17.19841000",
+      "locales": [
+         {
+            "AR": "قسم روفيسك"
+         }
+      ]
    }
 ]

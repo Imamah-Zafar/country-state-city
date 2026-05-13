@@ -2,51 +2,101 @@
    {
       "name": "Guacara",
       "countryCode": "VE",
-      "stateCode": "G"
+      "stateCode": "G",
+      "locales": [
+         {
+            "AR": "جواكارا"
+         }
+      ]
    },
    {
       "name": "Güigüe",
       "countryCode": "VE",
-      "stateCode": "G"
+      "stateCode": "G",
+      "locales": [
+         {
+            "AR": "غويغو"
+         }
+      ]
    },
    {
       "name": "Los Guayos",
       "countryCode": "VE",
-      "stateCode": "G"
+      "stateCode": "G",
+      "locales": [
+         {
+            "AR": "لوس غوايوس"
+         }
+      ]
    },
    {
       "name": "Mariara",
       "countryCode": "VE",
-      "stateCode": "G"
+      "stateCode": "G",
+      "locales": [
+         {
+            "AR": "ماريارا"
+         }
+      ]
    },
    {
       "name": "Morón",
       "countryCode": "VE",
-      "stateCode": "G"
+      "stateCode": "G",
+      "locales": [
+         {
+            "AR": "المغفل"
+         }
+      ]
    },
    {
       "name": "Puerto Cabello",
       "countryCode": "VE",
-      "stateCode": "G"
+      "stateCode": "G",
+      "locales": [
+         {
+            "AR": "بويرتو كابيلو"
+         }
+      ]
    },
    {
       "name": "San Joaquín",
       "countryCode": "VE",
-      "stateCode": "G"
+      "stateCode": "G",
+      "locales": [
+         {
+            "AR": "سان خواكين"
+         }
+      ]
    },
    {
       "name": "Tacarigua",
       "countryCode": "VE",
-      "stateCode": "G"
+      "stateCode": "G",
+      "locales": [
+         {
+            "AR": "تاكاريغوا"
+         }
+      ]
    },
    {
       "name": "Tocuyito",
       "countryCode": "VE",
-      "stateCode": "G"
+      "stateCode": "G",
+      "locales": [
+         {
+            "AR": "توكويتو"
+         }
+      ]
    },
    {
       "name": "Valencia",
       "countryCode": "VE",
-      "stateCode": "G"
+      "stateCode": "G",
+      "locales": [
+         {
+            "AR": "فالنسيا"
+         }
+      ]
    }
 ]

@@ -4,34 +4,59 @@
       "countryCode": "KH",
       "stateCode": "1",
       "latitude": "13.45531000",
-      "longitude": "102.99186000"
+      "longitude": "102.99186000",
+      "locales": [
+         {
+            "AR": "مونجكول بوري"
+         }
+      ]
    },
    {
       "name": "Paoy Paet",
       "countryCode": "KH",
       "stateCode": "1",
       "latitude": "13.65805000",
-      "longitude": "102.56365000"
+      "longitude": "102.56365000",
+      "locales": [
+         {
+            "AR": "باوي بايت"
+         }
+      ]
    },
    {
       "name": "Sisophon",
       "countryCode": "KH",
       "stateCode": "1",
       "latitude": "13.58588000",
-      "longitude": "102.97369000"
+      "longitude": "102.97369000",
+      "locales": [
+         {
+            "AR": "سيسوفون"
+         }
+      ]
    },
    {
       "name": "Srŏk Malai",
       "countryCode": "KH",
       "stateCode": "1",
       "latitude": "13.49902000",
-      "longitude": "102.60164000"
+      "longitude": "102.60164000",
+      "locales": [
+         {
+            "AR": "سروك مالاي"
+         }
+      ]
    },
    {
       "name": "Srŏk Svay Chék",
       "countryCode": "KH",
       "stateCode": "1",
       "latitude": "13.81305000",
-      "longitude": "102.95269000"
+      "longitude": "102.95269000",
+      "locales": [
+         {
+            "AR": "سروك سفاي تشيك"
+         }
+      ]
    }
 ]

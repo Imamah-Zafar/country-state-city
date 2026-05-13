@@ -2,16 +2,31 @@
    {
       "name": "Bokoro",
       "countryCode": "TD",
-      "stateCode": "HL"
+      "stateCode": "HL",
+      "locales": [
+         {
+            "AR": "بوكورو"
+         }
+      ]
    },
    {
       "name": "Massaguet",
       "countryCode": "TD",
-      "stateCode": "HL"
+      "stateCode": "HL",
+      "locales": [
+         {
+            "AR": "ماساجيت"
+         }
+      ]
    },
    {
       "name": "Massakory",
       "countryCode": "TD",
-      "stateCode": "HL"
+      "stateCode": "HL",
+      "locales": [
+         {
+            "AR": "ماساكوري"
+         }
+      ]
    }
 ]

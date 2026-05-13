@@ -2,16 +2,31 @@
    {
       "name": "Medvode",
       "countryCode": "SI",
-      "stateCode": "071"
+      "stateCode": "071",
+      "locales": [
+         {
+            "AR": "ميدفود"
+         }
+      ]
    },
    {
       "name": "Opština [historical] Ljubljana-Šiška",
       "countryCode": "SI",
-      "stateCode": "071"
+      "stateCode": "071",
+      "locales": [
+         {
+            "AR": "أوبشتينا [تاريخية] ليوبليانا-شيشكا"
+         }
+      ]
    },
    {
       "name": "Zgornje Pirniče",
       "countryCode": "SI",
-      "stateCode": "071"
+      "stateCode": "071",
+      "locales": [
+         {
+            "AR": "زجورنيي بيرنيس"
+         }
+      ]
    }
 ]

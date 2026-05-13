@@ -4,13 +4,23 @@
       "countryCode": "MM",
       "stateCode": "11",
       "latitude": "24.25256000",
-      "longitude": "97.23357000"
+      "longitude": "97.23357000",
+      "locales": [
+         {
+            "AR": "بهامو"
+         }
+      ]
    },
    {
       "name": "Myitkyina",
       "countryCode": "MM",
       "stateCode": "11",
       "latitude": "25.38327000",
-      "longitude": "97.39637000"
+      "longitude": "97.39637000",
+      "locales": [
+         {
+            "AR": "ميتكيينا"
+         }
+      ]
    }
 ]

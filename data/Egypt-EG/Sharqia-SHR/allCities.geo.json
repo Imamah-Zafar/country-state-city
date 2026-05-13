@@ -4,97 +4,167 @@
       "countryCode": "EG",
       "stateCode": "SHR",
       "latitude": "30.29939390",
-      "longitude": "31.61417890"
+      "longitude": "31.61417890",
+      "locales": [
+         {
+            "AR": "العاشر من رمضان"
+         }
+      ]
    },
    {
       "name": "Al Qurein",
       "countryCode": "EG",
       "stateCode": "SHR",
       "latitude": "26.29300660",
-      "longitude": "31.84950350"
+      "longitude": "31.84950350",
+      "locales": [
+         {
+            "AR": "القرين"
+         }
+      ]
    },
    {
       "name": "Awlad Saqr",
       "countryCode": "EG",
       "stateCode": "SHR",
       "latitude": "30.93096230",
-      "longitude": "31.69132380"
+      "longitude": "31.69132380",
+      "locales": [
+         {
+            "AR": "اولاد صقر"
+         }
+      ]
    },
    {
       "name": "Bilbeis",
       "countryCode": "EG",
       "stateCode": "SHR",
       "latitude": "30.41676920",
-      "longitude": "31.55430480"
+      "longitude": "31.55430480",
+      "locales": [
+         {
+            "AR": "بلبيس"
+         }
+      ]
    },
    {
       "name": "Diyarb Negm",
       "countryCode": "EG",
       "stateCode": "SHR",
       "latitude": "30.74800820",
-      "longitude": "31.38893080"
+      "longitude": "31.38893080",
+      "locales": [
+         {
+            "AR": "ديرب نجم"
+         }
+      ]
    },
    {
       "name": "El Husseiniya",
       "countryCode": "EG",
       "stateCode": "SHR",
       "latitude": "31.13933960",
-      "longitude": "32.14949670"
+      "longitude": "32.14949670",
+      "locales": [
+         {
+            "AR": "الحسينية"
+         }
+      ]
    },
    {
       "name": "Faqous",
       "countryCode": "EG",
       "stateCode": "SHR",
       "latitude": "30.72291740",
-      "longitude": "31.76136580"
+      "longitude": "31.76136580",
+      "locales": [
+         {
+            "AR": "فاقوس"
+         }
+      ]
    },
    {
       "name": "Hihya",
       "countryCode": "EG",
       "stateCode": "SHR",
       "latitude": "30.65516210",
-      "longitude": "31.50671570"
+      "longitude": "31.50671570",
+      "locales": [
+         {
+            "AR": "هيهيا"
+         }
+      ]
    },
    {
       "name": "Kafr Saqr",
       "countryCode": "EG",
       "stateCode": "SHR",
       "latitude": "30.77955140",
-      "longitude": "31.61774120"
+      "longitude": "31.61774120",
+      "locales": [
+         {
+            "AR": "كفر صقر"
+         }
+      ]
    },
    {
       "name": "Markaz Abū Ḩammād",
       "countryCode": "EG",
       "stateCode": "SHR",
       "latitude": "30.53604430",
-      "longitude": "31.65970230"
+      "longitude": "31.65970230",
+      "locales": [
+         {
+            "AR": "مركز أبو حماد"
+         }
+      ]
    },
    {
       "name": "Mashtoul El Souk",
       "countryCode": "EG",
       "stateCode": "SHR",
       "latitude": "30.35570110",
-      "longitude": "31.36278530"
+      "longitude": "31.36278530",
+      "locales": [
+         {
+            "AR": "مشتول السوق"
+         }
+      ]
    },
    {
       "name": "Minya El Qamh",
       "countryCode": "EG",
       "stateCode": "SHR",
       "latitude": "30.50037450",
-      "longitude": "31.23766850"
+      "longitude": "31.23766850",
+      "locales": [
+         {
+            "AR": "منية القمح"
+         }
+      ]
    },
    {
       "name": "New Salhia",
       "countryCode": "EG",
       "stateCode": "SHR",
       "latitude": "30.62868790",
-      "longitude": "31.92099060"
+      "longitude": "31.92099060",
+      "locales": [
+         {
+            "AR": "الصالحية الجديدة"
+         }
+      ]
    },
    {
       "name": "Zagazig",
       "countryCode": "EG",
       "stateCode": "SHR",
       "latitude": "30.58456230",
-      "longitude": "31.34747790"
+      "longitude": "31.34747790",
+      "locales": [
+         {
+            "AR": "الزقازيق"
+         }
+      ]
    }
 ]

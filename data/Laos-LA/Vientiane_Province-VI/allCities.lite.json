@@ -2,11 +2,21 @@
    {
       "name": "Muang Phôn-Hông",
       "countryCode": "LA",
-      "stateCode": "VI"
+      "stateCode": "VI",
+      "locales": [
+         {
+            "AR": "موانج فون هونغ"
+         }
+      ]
    },
    {
       "name": "Vangviang",
       "countryCode": "LA",
-      "stateCode": "VI"
+      "stateCode": "VI",
+      "locales": [
+         {
+            "AR": "فانجفيانج"
+         }
+      ]
    }
 ]

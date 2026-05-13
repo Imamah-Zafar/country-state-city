@@ -2,21 +2,41 @@
    {
       "name": "Santa Clara de Olimar",
       "countryCode": "UY",
-      "stateCode": "TT"
+      "stateCode": "TT",
+      "locales": [
+         {
+            "AR": "سانتا كلارا دي أوليمار"
+         }
+      ]
    },
    {
       "name": "Treinta y Tres",
       "countryCode": "UY",
-      "stateCode": "TT"
+      "stateCode": "TT",
+      "locales": [
+         {
+            "AR": "ترينتا وتريس"
+         }
+      ]
    },
    {
       "name": "Vergara",
       "countryCode": "UY",
-      "stateCode": "TT"
+      "stateCode": "TT",
+      "locales": [
+         {
+            "AR": "فيرجارا"
+         }
+      ]
    },
    {
       "name": "Villa Sara",
       "countryCode": "UY",
-      "stateCode": "TT"
+      "stateCode": "TT",
+      "locales": [
+         {
+            "AR": "فيلا سارة"
+         }
+      ]
    }
 ]

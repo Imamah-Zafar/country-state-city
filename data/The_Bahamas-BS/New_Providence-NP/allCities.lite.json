@@ -2,6 +2,11 @@
    {
       "name": "Nassau",
       "countryCode": "BS",
-      "stateCode": "NP"
+      "stateCode": "NP",
+      "locales": [
+         {
+            "AR": "ناسو"
+         }
+      ]
    }
 ]

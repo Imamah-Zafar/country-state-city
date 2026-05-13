@@ -2,6 +2,11 @@
    {
       "name": "Princes Town",
       "countryCode": "TT",
-      "stateCode": "PRT"
+      "stateCode": "PRT",
+      "locales": [
+         {
+            "AR": "مدينة الأمراء"
+         }
+      ]
    }
 ]

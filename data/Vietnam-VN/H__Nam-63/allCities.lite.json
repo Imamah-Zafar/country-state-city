@@ -2,31 +2,61 @@
    {
       "name": "Huyện Bình Lục",
       "countryCode": "VN",
-      "stateCode": "63"
+      "stateCode": "63",
+      "locales": [
+         {
+            "AR": "هوين بينه لوك"
+         }
+      ]
    },
    {
       "name": "Huyện Duy Tiên",
       "countryCode": "VN",
-      "stateCode": "63"
+      "stateCode": "63",
+      "locales": [
+         {
+            "AR": "هوين دوي تيان"
+         }
+      ]
    },
    {
       "name": "Huyện Kim Bảng",
       "countryCode": "VN",
-      "stateCode": "63"
+      "stateCode": "63",
+      "locales": [
+         {
+            "AR": "هوين كيم بانج"
+         }
+      ]
    },
    {
       "name": "Huyện Lý Nhân",
       "countryCode": "VN",
-      "stateCode": "63"
+      "stateCode": "63",
+      "locales": [
+         {
+            "AR": "هوين لي نهان"
+         }
+      ]
    },
    {
       "name": "Huyện Thanh Liêm",
       "countryCode": "VN",
-      "stateCode": "63"
+      "stateCode": "63",
+      "locales": [
+         {
+            "AR": "هوين ثانه ليم"
+         }
+      ]
    },
    {
       "name": "Phủ Lý",
       "countryCode": "VN",
-      "stateCode": "63"
+      "stateCode": "63",
+      "locales": [
+         {
+            "AR": "فو لي"
+         }
+      ]
    }
 ]

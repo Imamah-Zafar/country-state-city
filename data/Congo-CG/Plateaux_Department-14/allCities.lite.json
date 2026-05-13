@@ -2,11 +2,21 @@
    {
       "name": "Djambala",
       "countryCode": "CG",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "جامبالا"
+         }
+      ]
    },
    {
       "name": "Gamboma",
       "countryCode": "CG",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "جامبوما"
+         }
+      ]
    }
 ]

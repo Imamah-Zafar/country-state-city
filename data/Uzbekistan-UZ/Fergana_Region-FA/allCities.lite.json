@@ -2,76 +2,151 @@
    {
       "name": "Beshariq",
       "countryCode": "UZ",
-      "stateCode": "FA"
+      "stateCode": "FA",
+      "locales": [
+         {
+            "AR": "بشارق"
+         }
+      ]
    },
    {
       "name": "Fergana",
       "countryCode": "UZ",
-      "stateCode": "FA"
+      "stateCode": "FA",
+      "locales": [
+         {
+            "AR": "فرغانة"
+         }
+      ]
    },
    {
       "name": "Hamza",
       "countryCode": "UZ",
-      "stateCode": "FA"
+      "stateCode": "FA",
+      "locales": [
+         {
+            "AR": "حمزة"
+         }
+      ]
    },
    {
       "name": "Kirguli",
       "countryCode": "UZ",
-      "stateCode": "FA"
+      "stateCode": "FA",
+      "locales": [
+         {
+            "AR": "كيرجولي"
+         }
+      ]
    },
    {
       "name": "Marg‘ilon",
       "countryCode": "UZ",
-      "stateCode": "FA"
+      "stateCode": "FA",
+      "locales": [
+         {
+            "AR": "مارجيلون"
+         }
+      ]
    },
    {
       "name": "Oltiariq",
       "countryCode": "UZ",
-      "stateCode": "FA"
+      "stateCode": "FA",
+      "locales": [
+         {
+            "AR": "أولتياريك"
+         }
+      ]
    },
    {
       "name": "Qo‘qon",
       "countryCode": "UZ",
-      "stateCode": "FA"
+      "stateCode": "FA",
+      "locales": [
+         {
+            "AR": "قوقون"
+         }
+      ]
    },
    {
       "name": "Quva",
       "countryCode": "UZ",
-      "stateCode": "FA"
+      "stateCode": "FA",
+      "locales": [
+         {
+            "AR": "Quva"
+         }
+      ]
    },
    {
       "name": "Quvasoy",
       "countryCode": "UZ",
-      "stateCode": "FA"
+      "stateCode": "FA",
+      "locales": [
+         {
+            "AR": "كوفاسوي"
+         }
+      ]
    },
    {
       "name": "Rishton",
       "countryCode": "UZ",
-      "stateCode": "FA"
+      "stateCode": "FA",
+      "locales": [
+         {
+            "AR": "ريشتون"
+         }
+      ]
    },
    {
       "name": "Shohimardon",
       "countryCode": "UZ",
-      "stateCode": "FA"
+      "stateCode": "FA",
+      "locales": [
+         {
+            "AR": "شوهيماردون"
+         }
+      ]
    },
    {
       "name": "So‘x Tumani",
       "countryCode": "UZ",
-      "stateCode": "FA"
+      "stateCode": "FA",
+      "locales": [
+         {
+            "AR": "سوكس توماني"
+         }
+      ]
    },
    {
       "name": "Toshloq",
       "countryCode": "UZ",
-      "stateCode": "FA"
+      "stateCode": "FA",
+      "locales": [
+         {
+            "AR": "توشلوك"
+         }
+      ]
    },
    {
       "name": "Yangi Marg‘ilon",
       "countryCode": "UZ",
-      "stateCode": "FA"
+      "stateCode": "FA",
+      "locales": [
+         {
+            "AR": "يانجي مارجيلون"
+         }
+      ]
    },
    {
       "name": "Yaypan",
       "countryCode": "UZ",
-      "stateCode": "FA"
+      "stateCode": "FA",
+      "locales": [
+         {
+            "AR": "يايبان"
+         }
+      ]
    }
 ]

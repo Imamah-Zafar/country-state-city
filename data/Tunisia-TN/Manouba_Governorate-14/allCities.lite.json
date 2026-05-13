@@ -2,21 +2,41 @@
    {
       "name": "El Battan",
       "countryCode": "TN",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "البطان"
+         }
+      ]
    },
    {
       "name": "Manouba",
       "countryCode": "TN",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "منوبة"
+         }
+      ]
    },
    {
       "name": "Mu‘tamadīyat Manūbah",
       "countryCode": "TN",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "معتمدية منوبة"
+         }
+      ]
    },
    {
       "name": "Oued Lill",
       "countryCode": "TN",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "واد ليل"
+         }
+      ]
    }
 ]

@@ -2,61 +2,121 @@
    {
       "name": "Amphoe Aranyaprathet",
       "countryCode": "TH",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "أمفو أرانيابراتيت"
+         }
+      ]
    },
    {
       "name": "Amphoe Khao Chakan",
       "countryCode": "TH",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "أمفوي خاو تشاكان"
+         }
+      ]
    },
    {
       "name": "Amphoe Khlong Hat",
       "countryCode": "TH",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "قبعة أمفوي خلونج"
+         }
+      ]
    },
    {
       "name": "Amphoe Khok Sung",
       "countryCode": "TH",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "أمفوي خوك سونج"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Sa Kaeo",
       "countryCode": "TH",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "أمفوي موينج سا كايو"
+         }
+      ]
    },
    {
       "name": "Amphoe Ta Phraya",
       "countryCode": "TH",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "أمفو تا فرايا"
+         }
+      ]
    },
    {
       "name": "Amphoe Wang Nam Yen",
       "countryCode": "TH",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "أمفوي وانغ نام ين"
+         }
+      ]
    },
    {
       "name": "Amphoe Wang Sombun",
       "countryCode": "TH",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "أمفوي وانغ سومبون"
+         }
+      ]
    },
    {
       "name": "Amphoe Watthana Nakhon",
       "countryCode": "TH",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "أمفوي واتانا ناخون"
+         }
+      ]
    },
    {
       "name": "Aranyaprathet",
       "countryCode": "TH",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "أرانيابراتيت"
+         }
+      ]
    },
    {
       "name": "Sa Kaeo",
       "countryCode": "TH",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "سا كايو"
+         }
+      ]
    },
    {
       "name": "Wang Nam Yen",
       "countryCode": "TH",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "وانغ نام ين"
+         }
+      ]
    }
 ]

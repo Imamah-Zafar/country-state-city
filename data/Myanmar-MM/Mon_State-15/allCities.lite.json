@@ -2,31 +2,61 @@
    {
       "name": "Kyaikkami",
       "countryCode": "MM",
-      "stateCode": "15"
+      "stateCode": "15",
+      "locales": [
+         {
+            "AR": "كيايكامي"
+         }
+      ]
    },
    {
       "name": "Kyaikto",
       "countryCode": "MM",
-      "stateCode": "15"
+      "stateCode": "15",
+      "locales": [
+         {
+            "AR": "كيايكتو"
+         }
+      ]
    },
    {
       "name": "Martaban",
       "countryCode": "MM",
-      "stateCode": "15"
+      "stateCode": "15",
+      "locales": [
+         {
+            "AR": "مارتابان"
+         }
+      ]
    },
    {
       "name": "Mawlamyine",
       "countryCode": "MM",
-      "stateCode": "15"
+      "stateCode": "15",
+      "locales": [
+         {
+            "AR": "ماولامين"
+         }
+      ]
    },
    {
       "name": "Mudon",
       "countryCode": "MM",
-      "stateCode": "15"
+      "stateCode": "15",
+      "locales": [
+         {
+            "AR": "مدن"
+         }
+      ]
    },
    {
       "name": "Thaton",
       "countryCode": "MM",
-      "stateCode": "15"
+      "stateCode": "15",
+      "locales": [
+         {
+            "AR": "ثاتون"
+         }
+      ]
    }
 ]

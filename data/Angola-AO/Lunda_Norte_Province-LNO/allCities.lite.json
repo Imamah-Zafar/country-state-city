@@ -2,6 +2,11 @@
    {
       "name": "Lucapa",
       "countryCode": "AO",
-      "stateCode": "LNO"
+      "stateCode": "LNO",
+      "locales": [
+         {
+            "AR": "لوكابا"
+         }
+      ]
    }
 ]

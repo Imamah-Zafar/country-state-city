@@ -2,51 +2,101 @@
    {
       "name": "Adamawa",
       "isoCode": "AD",
-      "countryCode": "CM"
+      "countryCode": "CM",
+      "locales": [
+         {
+            "AR": "أداماوا"
+         }
+      ]
    },
    {
       "name": "Centre",
       "isoCode": "CE",
-      "countryCode": "CM"
+      "countryCode": "CM",
+      "locales": [
+         {
+            "AR": "مركز"
+         }
+      ]
    },
    {
       "name": "Far North",
       "isoCode": "EN",
-      "countryCode": "CM"
+      "countryCode": "CM",
+      "locales": [
+         {
+            "AR": "أقصى الشمال"
+         }
+      ]
    },
    {
       "name": "East",
       "isoCode": "ES",
-      "countryCode": "CM"
+      "countryCode": "CM",
+      "locales": [
+         {
+            "AR": "شرق"
+         }
+      ]
    },
    {
       "name": "Littoral",
       "isoCode": "LT",
-      "countryCode": "CM"
+      "countryCode": "CM",
+      "locales": [
+         {
+            "AR": "ساحلية"
+         }
+      ]
    },
    {
       "name": "North",
       "isoCode": "NO",
-      "countryCode": "CM"
+      "countryCode": "CM",
+      "locales": [
+         {
+            "AR": "شمال"
+         }
+      ]
    },
    {
       "name": "Northwest",
       "isoCode": "NW",
-      "countryCode": "CM"
+      "countryCode": "CM",
+      "locales": [
+         {
+            "AR": "شمال غرب"
+         }
+      ]
    },
    {
       "name": "West",
       "isoCode": "OU",
-      "countryCode": "CM"
+      "countryCode": "CM",
+      "locales": [
+         {
+            "AR": "الغرب"
+         }
+      ]
    },
    {
       "name": "South",
       "isoCode": "SU",
-      "countryCode": "CM"
+      "countryCode": "CM",
+      "locales": [
+         {
+            "AR": "جنوب"
+         }
+      ]
    },
    {
       "name": "Southwest",
       "isoCode": "SW",
-      "countryCode": "CM"
+      "countryCode": "CM",
+      "locales": [
+         {
+            "AR": "الجنوب الغربي"
+         }
+      ]
    }
 ]

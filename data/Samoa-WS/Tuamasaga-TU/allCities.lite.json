@@ -2,26 +2,51 @@
    {
       "name": "Afega",
       "countryCode": "WS",
-      "stateCode": "TU"
+      "stateCode": "TU",
+      "locales": [
+         {
+            "AR": "افيجا"
+         }
+      ]
    },
    {
       "name": "Apia",
       "countryCode": "WS",
-      "stateCode": "TU"
+      "stateCode": "TU",
+      "locales": [
+         {
+            "AR": "آبيا"
+         }
+      ]
    },
    {
       "name": "Malie",
       "countryCode": "WS",
-      "stateCode": "TU"
+      "stateCode": "TU",
+      "locales": [
+         {
+            "AR": "مالي"
+         }
+      ]
    },
    {
       "name": "Vailima",
       "countryCode": "WS",
-      "stateCode": "TU"
+      "stateCode": "TU",
+      "locales": [
+         {
+            "AR": "فايليما"
+         }
+      ]
    },
    {
       "name": "Vaiusu",
       "countryCode": "WS",
-      "stateCode": "TU"
+      "stateCode": "TU",
+      "locales": [
+         {
+            "AR": "فايوسو"
+         }
+      ]
    }
 ]

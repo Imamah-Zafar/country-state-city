@@ -2,11 +2,21 @@
    {
       "name": "Cacheu",
       "countryCode": "GW",
-      "stateCode": "CA"
+      "stateCode": "CA",
+      "locales": [
+         {
+            "AR": "كاشيو"
+         }
+      ]
    },
    {
       "name": "Canchungo",
       "countryCode": "GW",
-      "stateCode": "CA"
+      "stateCode": "CA",
+      "locales": [
+         {
+            "AR": "كانشونغو"
+         }
+      ]
    }
 ]

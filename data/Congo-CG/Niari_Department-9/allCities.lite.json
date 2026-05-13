@@ -2,11 +2,21 @@
    {
       "name": "Dolisie",
       "countryCode": "CG",
-      "stateCode": "9"
+      "stateCode": "9",
+      "locales": [
+         {
+            "AR": "دوليسي"
+         }
+      ]
    },
    {
       "name": "Mossendjo",
       "countryCode": "CG",
-      "stateCode": "9"
+      "stateCode": "9",
+      "locales": [
+         {
+            "AR": "موسندجو"
+         }
+      ]
    }
 ]

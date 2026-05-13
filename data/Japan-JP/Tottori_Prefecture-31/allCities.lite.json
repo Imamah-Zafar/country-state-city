@@ -2,26 +2,51 @@
    {
       "name": "Kurayoshi-shi",
       "countryCode": "JP",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "كورايوشي شي"
+         }
+      ]
    },
    {
       "name": "Sakaiminato",
       "countryCode": "JP",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "ساكايميناتو"
+         }
+      ]
    },
    {
       "name": "Sakaiminato Shi",
       "countryCode": "JP",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "ساكايميناتو شي"
+         }
+      ]
    },
    {
       "name": "Tottori-shi",
       "countryCode": "JP",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "توتوري شي"
+         }
+      ]
    },
    {
       "name": "Yonago Shi",
       "countryCode": "JP",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "يوناغو شي"
+         }
+      ]
    }
 ]

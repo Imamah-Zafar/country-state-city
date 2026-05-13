@@ -2,41 +2,81 @@
    {
       "name": "Eltham",
       "countryCode": "NZ",
-      "stateCode": "TKI"
+      "stateCode": "TKI",
+      "locales": [
+         {
+            "AR": "إلثام"
+         }
+      ]
    },
    {
       "name": "Hawera",
       "countryCode": "NZ",
-      "stateCode": "TKI"
+      "stateCode": "TKI",
+      "locales": [
+         {
+            "AR": "هويرا"
+         }
+      ]
    },
    {
       "name": "New Plymouth",
       "countryCode": "NZ",
-      "stateCode": "TKI"
+      "stateCode": "TKI",
+      "locales": [
+         {
+            "AR": "نيو بلايموث"
+         }
+      ]
    },
    {
       "name": "New Plymouth District",
       "countryCode": "NZ",
-      "stateCode": "TKI"
+      "stateCode": "TKI",
+      "locales": [
+         {
+            "AR": "منطقة نيو بلايموث"
+         }
+      ]
    },
    {
       "name": "Opunake",
       "countryCode": "NZ",
-      "stateCode": "TKI"
+      "stateCode": "TKI",
+      "locales": [
+         {
+            "AR": "أوبوناكي"
+         }
+      ]
    },
    {
       "name": "Patea",
       "countryCode": "NZ",
-      "stateCode": "TKI"
+      "stateCode": "TKI",
+      "locales": [
+         {
+            "AR": "باتيا"
+         }
+      ]
    },
    {
       "name": "South Taranaki District",
       "countryCode": "NZ",
-      "stateCode": "TKI"
+      "stateCode": "TKI",
+      "locales": [
+         {
+            "AR": "منطقة جنوب تاراناكي"
+         }
+      ]
    },
    {
       "name": "Waitara",
       "countryCode": "NZ",
-      "stateCode": "TKI"
+      "stateCode": "TKI",
+      "locales": [
+         {
+            "AR": "وايتارا"
+         }
+      ]
    }
 ]

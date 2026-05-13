@@ -2,11 +2,21 @@
    {
       "name": "Douliu",
       "countryCode": "TW",
-      "stateCode": "YUN"
+      "stateCode": "YUN",
+      "locales": [
+         {
+            "AR": "دوليو"
+         }
+      ]
    },
    {
       "name": "Yunlin",
       "countryCode": "TW",
-      "stateCode": "YUN"
+      "stateCode": "YUN",
+      "locales": [
+         {
+            "AR": "يونلين"
+         }
+      ]
    }
 ]

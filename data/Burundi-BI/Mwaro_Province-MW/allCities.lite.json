@@ -2,6 +2,11 @@
    {
       "name": "Mwaro",
       "countryCode": "BI",
-      "stateCode": "MW"
+      "stateCode": "MW",
+      "locales": [
+         {
+            "AR": "موارو"
+         }
+      ]
    }
 ]

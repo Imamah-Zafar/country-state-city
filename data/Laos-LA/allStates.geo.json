@@ -4,132 +4,227 @@
       "isoCode": "AT",
       "countryCode": "LA",
       "latitude": "14.93634000",
-      "longitude": "107.10119310"
+      "longitude": "107.10119310",
+      "locales": [
+         {
+            "AR": "مقاطعة أتابو"
+         }
+      ]
    },
    {
       "name": "Bokeo Province",
       "isoCode": "BK",
       "countryCode": "LA",
       "latitude": "20.28726620",
-      "longitude": "100.70978670"
+      "longitude": "100.70978670",
+      "locales": [
+         {
+            "AR": "مقاطعة بوكيو"
+         }
+      ]
    },
    {
       "name": "Bolikhamsai Province",
       "isoCode": "BL",
       "countryCode": "LA",
       "latitude": "18.43629240",
-      "longitude": "104.47233010"
+      "longitude": "104.47233010",
+      "locales": [
+         {
+            "AR": "مقاطعة بوليخامساي"
+         }
+      ]
    },
    {
       "name": "Champasak Province",
       "isoCode": "CH",
       "countryCode": "LA",
       "latitude": "14.65786640",
-      "longitude": "105.96998780"
+      "longitude": "105.96998780",
+      "locales": [
+         {
+            "AR": "مقاطعة تشامباساك"
+         }
+      ]
    },
    {
       "name": "Houaphanh Province",
       "isoCode": "HO",
       "countryCode": "LA",
       "latitude": "20.32541750",
-      "longitude": "104.10013260"
+      "longitude": "104.10013260",
+      "locales": [
+         {
+            "AR": "مقاطعة هوافانه"
+         }
+      ]
    },
    {
       "name": "Khammouane Province",
       "isoCode": "KH",
       "countryCode": "LA",
       "latitude": "17.63840660",
-      "longitude": "105.21948080"
+      "longitude": "105.21948080",
+      "locales": [
+         {
+            "AR": "إقليم خاموان"
+         }
+      ]
    },
    {
       "name": "Luang Namtha Province",
       "isoCode": "LM",
       "countryCode": "LA",
       "latitude": "20.91701870",
-      "longitude": "101.16173560"
+      "longitude": "101.16173560",
+      "locales": [
+         {
+            "AR": "مقاطعة لوانغ نامثا"
+         }
+      ]
    },
    {
       "name": "Luang Prabang Province",
       "isoCode": "LP",
       "countryCode": "LA",
       "latitude": "20.06562290",
-      "longitude": "102.62162110"
+      "longitude": "102.62162110",
+      "locales": [
+         {
+            "AR": "مقاطعة لوانغ برابانغ"
+         }
+      ]
    },
    {
       "name": "Oudomxay Province",
       "isoCode": "OU",
       "countryCode": "LA",
       "latitude": "20.49219290",
-      "longitude": "101.88917210"
+      "longitude": "101.88917210",
+      "locales": [
+         {
+            "AR": "مقاطعة أودومكساي"
+         }
+      ]
    },
    {
       "name": "Phongsaly Province",
       "isoCode": "PH",
       "countryCode": "LA",
       "latitude": "21.59193770",
-      "longitude": "102.25479190"
+      "longitude": "102.25479190",
+      "locales": [
+         {
+            "AR": "مقاطعة فونجسالي"
+         }
+      ]
    },
    {
       "name": "Salavan Province",
       "isoCode": "SL",
       "countryCode": "LA",
       "latitude": "15.81710730",
-      "longitude": "106.25221430"
+      "longitude": "106.25221430",
+      "locales": [
+         {
+            "AR": "محافظة صلفان"
+         }
+      ]
    },
    {
       "name": "Savannakhet Province",
       "isoCode": "SV",
       "countryCode": "LA",
       "latitude": "16.50653810",
-      "longitude": "105.59433880"
+      "longitude": "105.59433880",
+      "locales": [
+         {
+            "AR": "مقاطعة سافانخت"
+         }
+      ]
    },
    {
       "name": "Vientiane Province",
       "isoCode": "VI",
       "countryCode": "LA",
       "latitude": "18.57050630",
-      "longitude": "102.62162110"
+      "longitude": "102.62162110",
+      "locales": [
+         {
+            "AR": "مقاطعة فينتيان"
+         }
+      ]
    },
    {
       "name": "Vientiane Prefecture",
       "isoCode": "VT",
       "countryCode": "LA",
       "latitude": "18.11054100",
-      "longitude": "102.52980280"
+      "longitude": "102.52980280",
+      "locales": [
+         {
+            "AR": "ولاية فينتيان"
+         }
+      ]
    },
    {
       "name": "Sainyabuli Province",
       "isoCode": "XA",
       "countryCode": "LA",
       "latitude": "19.39078860",
-      "longitude": "101.52480550"
+      "longitude": "101.52480550",
+      "locales": [
+         {
+            "AR": "مقاطعة سينيابولي"
+         }
+      ]
    },
    {
       "name": "Sekong Province",
       "isoCode": "XE",
       "countryCode": "LA",
       "latitude": "15.57674460",
-      "longitude": "107.00670310"
+      "longitude": "107.00670310",
+      "locales": [
+         {
+            "AR": "مقاطعة سيكونج"
+         }
+      ]
    },
    {
       "name": "Xiangkhouang Province",
       "isoCode": "XI",
       "countryCode": "LA",
       "latitude": "19.60930030",
-      "longitude": "103.72891670"
+      "longitude": "103.72891670",
+      "locales": [
+         {
+            "AR": "مقاطعة شيانغخوانغ"
+         }
+      ]
    },
    {
       "name": "Xaisomboun",
       "isoCode": "XN",
       "countryCode": "LA",
       "latitude": null,
-      "longitude": null
+      "longitude": null,
+      "locales": [
+         {
+            "AR": "زيسومبون"
+         }
+      ]
    },
    {
       "name": "Xaisomboun Province",
       "isoCode": "XS",
       "countryCode": "LA",
       "latitude": "18.43629240",
-      "longitude": "104.47233010"
+      "longitude": "104.47233010",
+      "locales": [
+         {
+            "AR": "مقاطعة شيسومبون"
+         }
+      ]
    }
 ]

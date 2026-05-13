@@ -2,31 +2,61 @@
    {
       "name": "Barquisimeto",
       "countryCode": "VE",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "باركيسيميتو"
+         }
+      ]
    },
    {
       "name": "Cabudare",
       "countryCode": "VE",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "كابوداري"
+         }
+      ]
    },
    {
       "name": "Carora",
       "countryCode": "VE",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "كارورا"
+         }
+      ]
    },
    {
       "name": "El Tocuyo",
       "countryCode": "VE",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "إل توكويو"
+         }
+      ]
    },
    {
       "name": "Los Rastrojos",
       "countryCode": "VE",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "لوس راستروخوس"
+         }
+      ]
    },
    {
       "name": "Quíbor",
       "countryCode": "VE",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "كيبور"
+         }
+      ]
    }
 ]

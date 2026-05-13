@@ -2,16 +2,31 @@
    {
       "name": "Okahao",
       "countryCode": "NA",
-      "stateCode": "OS"
+      "stateCode": "OS",
+      "locales": [
+         {
+            "AR": "أوكاهاو"
+         }
+      ]
    },
    {
       "name": "Ongandjera",
       "countryCode": "NA",
-      "stateCode": "OS"
+      "stateCode": "OS",
+      "locales": [
+         {
+            "AR": "أونجاندجيرا"
+         }
+      ]
    },
    {
       "name": "Outapi",
       "countryCode": "NA",
-      "stateCode": "OS"
+      "stateCode": "OS",
+      "locales": [
+         {
+            "AR": "أوتابي"
+         }
+      ]
    }
 ]

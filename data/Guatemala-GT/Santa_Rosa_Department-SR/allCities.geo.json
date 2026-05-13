@@ -4,118 +4,203 @@
       "countryCode": "GT",
       "stateCode": "SR",
       "latitude": "14.30739000",
-      "longitude": "-90.36156000"
+      "longitude": "-90.36156000",
+      "locales": [
+         {
+            "AR": "باربيرينا"
+         }
+      ]
    },
    {
       "name": "Casillas",
       "countryCode": "GT",
       "stateCode": "SR",
       "latitude": "14.42222000",
-      "longitude": "-90.24417000"
+      "longitude": "-90.24417000",
+      "locales": [
+         {
+            "AR": "كاسياس"
+         }
+      ]
    },
    {
       "name": "Chiquimulilla",
       "countryCode": "GT",
       "stateCode": "SR",
       "latitude": "14.08380000",
-      "longitude": "-90.38547000"
+      "longitude": "-90.38547000",
+      "locales": [
+         {
+            "AR": "تشيكيموليلا"
+         }
+      ]
    },
    {
       "name": "Cuilapa",
       "countryCode": "GT",
       "stateCode": "SR",
       "latitude": "14.27639000",
-      "longitude": "-90.29889000"
+      "longitude": "-90.29889000",
+      "locales": [
+         {
+            "AR": "كويلابا"
+         }
+      ]
    },
    {
       "name": "Guazacapán",
       "countryCode": "GT",
       "stateCode": "SR",
       "latitude": "14.07417000",
-      "longitude": "-90.41667000"
+      "longitude": "-90.41667000",
+      "locales": [
+         {
+            "AR": "جوزاكابان"
+         }
+      ]
    },
    {
       "name": "Municipio de Casillas",
       "countryCode": "GT",
       "stateCode": "SR",
       "latitude": "14.37854000",
-      "longitude": "-90.17260000"
+      "longitude": "-90.17260000",
+      "locales": [
+         {
+            "AR": "بلدية كاسياس"
+         }
+      ]
    },
    {
       "name": "Municipio de Chiquimulilla",
       "countryCode": "GT",
       "stateCode": "SR",
       "latitude": "14.09716000",
-      "longitude": "-90.37903000"
+      "longitude": "-90.37903000",
+      "locales": [
+         {
+            "AR": "بلدية تشيكيمولا"
+         }
+      ]
    },
    {
       "name": "Municipio de Guazacapán",
       "countryCode": "GT",
       "stateCode": "SR",
       "latitude": "14.01786000",
-      "longitude": "-90.43400000"
+      "longitude": "-90.43400000",
+      "locales": [
+         {
+            "AR": "بلدية غوازاكابان"
+         }
+      ]
    },
    {
       "name": "Nueva Santa Rosa",
       "countryCode": "GT",
       "stateCode": "SR",
       "latitude": "14.38111000",
-      "longitude": "-90.27611000"
+      "longitude": "-90.27611000",
+      "locales": [
+         {
+            "AR": "نويفا سانتا روزا"
+         }
+      ]
    },
    {
       "name": "Oratorio",
       "countryCode": "GT",
       "stateCode": "SR",
       "latitude": "14.22806000",
-      "longitude": "-90.17583000"
+      "longitude": "-90.17583000",
+      "locales": [
+         {
+            "AR": "خطابة"
+         }
+      ]
    },
    {
       "name": "Pueblo Nuevo Viñas",
       "countryCode": "GT",
       "stateCode": "SR",
       "latitude": "14.22576000",
-      "longitude": "-90.47613000"
+      "longitude": "-90.47613000",
+      "locales": [
+         {
+            "AR": "بويبلو نويفو فينياس"
+         }
+      ]
    },
    {
       "name": "San Juan Tecuaco",
       "countryCode": "GT",
       "stateCode": "SR",
       "latitude": "14.08361000",
-      "longitude": "-90.26649000"
+      "longitude": "-90.26649000",
+      "locales": [
+         {
+            "AR": "سان خوان تيكواكو"
+         }
+      ]
    },
    {
       "name": "San Rafael Las Flores",
       "countryCode": "GT",
       "stateCode": "SR",
       "latitude": "14.48139000",
-      "longitude": "-90.17333000"
+      "longitude": "-90.17333000",
+      "locales": [
+         {
+            "AR": "سان رافائيل لاس فلوريس"
+         }
+      ]
    },
    {
       "name": "Santa Cruz Naranjo",
       "countryCode": "GT",
       "stateCode": "SR",
       "latitude": "14.38806000",
-      "longitude": "-90.36972000"
+      "longitude": "-90.36972000",
+      "locales": [
+         {
+            "AR": "سانتا كروز نارانجو"
+         }
+      ]
    },
    {
       "name": "Santa María Ixhuatán",
       "countryCode": "GT",
       "stateCode": "SR",
       "latitude": "14.19000000",
-      "longitude": "-90.27472000"
+      "longitude": "-90.27472000",
+      "locales": [
+         {
+            "AR": "سانتا ماريا اكسهواتان"
+         }
+      ]
    },
    {
       "name": "Santa Rosa de Lima",
       "countryCode": "GT",
       "stateCode": "SR",
       "latitude": "14.38806000",
-      "longitude": "-90.29556000"
+      "longitude": "-90.29556000",
+      "locales": [
+         {
+            "AR": "سانتا روزا دي ليما"
+         }
+      ]
    },
    {
       "name": "Taxisco",
       "countryCode": "GT",
       "stateCode": "SR",
       "latitude": "14.06719000",
-      "longitude": "-90.46791000"
+      "longitude": "-90.46791000",
+      "locales": [
+         {
+            "AR": "تاكسيسكو"
+         }
+      ]
    }
 ]

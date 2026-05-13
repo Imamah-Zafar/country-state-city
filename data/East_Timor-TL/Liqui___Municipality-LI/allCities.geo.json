@@ -4,20 +4,35 @@
       "countryCode": "TL",
       "stateCode": "LI",
       "latitude": "-8.62464000",
-      "longitude": "125.38168000"
+      "longitude": "125.38168000",
+      "locales": [
+         {
+            "AR": "بازارتيت"
+         }
+      ]
    },
    {
       "name": "Likisá",
       "countryCode": "TL",
       "stateCode": "LI",
       "latitude": "-8.58750000",
-      "longitude": "125.34194000"
+      "longitude": "125.34194000",
+      "locales": [
+         {
+            "AR": "ليكيسا"
+         }
+      ]
    },
    {
       "name": "Maubara",
       "countryCode": "TL",
       "stateCode": "LI",
       "latitude": "-8.61194000",
-      "longitude": "125.20611000"
+      "longitude": "125.20611000",
+      "locales": [
+         {
+            "AR": "موبارا"
+         }
+      ]
    }
 ]

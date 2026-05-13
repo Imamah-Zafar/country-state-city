@@ -2,161 +2,321 @@
    {
       "name": "Aguascalientes",
       "isoCode": "AGU",
-      "countryCode": "MX"
+      "countryCode": "MX",
+      "locales": [
+         {
+            "AR": "أغواسكاليينتس"
+         }
+      ]
    },
    {
       "name": "Baja California",
       "isoCode": "BCN",
-      "countryCode": "MX"
+      "countryCode": "MX",
+      "locales": [
+         {
+            "AR": "باجا كاليفورنيا"
+         }
+      ]
    },
    {
       "name": "Baja California Sur",
       "isoCode": "BCS",
-      "countryCode": "MX"
+      "countryCode": "MX",
+      "locales": [
+         {
+            "AR": "باجا كاليفورنيا سور"
+         }
+      ]
    },
    {
       "name": "Campeche",
       "isoCode": "CAM",
-      "countryCode": "MX"
+      "countryCode": "MX",
+      "locales": [
+         {
+            "AR": "كامبيتشي"
+         }
+      ]
    },
    {
       "name": "Ciudad de México",
       "isoCode": "CDMX",
-      "countryCode": "MX"
+      "countryCode": "MX",
+      "locales": [
+         {
+            "AR": "مدينة المكسيك"
+         }
+      ]
    },
    {
       "name": "Chihuahua",
       "isoCode": "CHH",
-      "countryCode": "MX"
+      "countryCode": "MX",
+      "locales": [
+         {
+            "AR": "تشيهواهوا"
+         }
+      ]
    },
    {
       "name": "Chiapas",
       "isoCode": "CHP",
-      "countryCode": "MX"
+      "countryCode": "MX",
+      "locales": [
+         {
+            "AR": "تشياباس"
+         }
+      ]
    },
    {
       "name": "Coahuila de Zaragoza",
       "isoCode": "COA",
-      "countryCode": "MX"
+      "countryCode": "MX",
+      "locales": [
+         {
+            "AR": "كواويلا دي سرقسطة"
+         }
+      ]
    },
    {
       "name": "Colima",
       "isoCode": "COL",
-      "countryCode": "MX"
+      "countryCode": "MX",
+      "locales": [
+         {
+            "AR": "كوليما"
+         }
+      ]
    },
    {
       "name": "Durango",
       "isoCode": "DUR",
-      "countryCode": "MX"
+      "countryCode": "MX",
+      "locales": [
+         {
+            "AR": "دورانجو"
+         }
+      ]
    },
    {
       "name": "Guerrero",
       "isoCode": "GRO",
-      "countryCode": "MX"
+      "countryCode": "MX",
+      "locales": [
+         {
+            "AR": "غيريرو"
+         }
+      ]
    },
    {
       "name": "Guanajuato",
       "isoCode": "GUA",
-      "countryCode": "MX"
+      "countryCode": "MX",
+      "locales": [
+         {
+            "AR": "غواناخواتو"
+         }
+      ]
    },
    {
       "name": "Hidalgo",
       "isoCode": "HID",
-      "countryCode": "MX"
+      "countryCode": "MX",
+      "locales": [
+         {
+            "AR": "هيدالجو"
+         }
+      ]
    },
    {
       "name": "Jalisco",
       "isoCode": "JAL",
-      "countryCode": "MX"
+      "countryCode": "MX",
+      "locales": [
+         {
+            "AR": "خاليسكو"
+         }
+      ]
    },
    {
       "name": "Estado de México",
       "isoCode": "MEX",
-      "countryCode": "MX"
+      "countryCode": "MX",
+      "locales": [
+         {
+            "AR": "دولة المكسيك"
+         }
+      ]
    },
    {
       "name": "Michoacán de Ocampo",
       "isoCode": "MIC",
-      "countryCode": "MX"
+      "countryCode": "MX",
+      "locales": [
+         {
+            "AR": "ميتشواكان دي أوكامبو"
+         }
+      ]
    },
    {
       "name": "Morelos",
       "isoCode": "MOR",
-      "countryCode": "MX"
+      "countryCode": "MX",
+      "locales": [
+         {
+            "AR": "موريلوس"
+         }
+      ]
    },
    {
       "name": "Nayarit",
       "isoCode": "NAY",
-      "countryCode": "MX"
+      "countryCode": "MX",
+      "locales": [
+         {
+            "AR": "ناياريت"
+         }
+      ]
    },
    {
       "name": "Nuevo León",
       "isoCode": "NLE",
-      "countryCode": "MX"
+      "countryCode": "MX",
+      "locales": [
+         {
+            "AR": "نويفو ليون"
+         }
+      ]
    },
    {
       "name": "Oaxaca",
       "isoCode": "OAX",
-      "countryCode": "MX"
+      "countryCode": "MX",
+      "locales": [
+         {
+            "AR": "أواكساكا"
+         }
+      ]
    },
    {
       "name": "Puebla",
       "isoCode": "PUE",
-      "countryCode": "MX"
+      "countryCode": "MX",
+      "locales": [
+         {
+            "AR": "بويبلا"
+         }
+      ]
    },
    {
       "name": "Querétaro",
       "isoCode": "QUE",
-      "countryCode": "MX"
+      "countryCode": "MX",
+      "locales": [
+         {
+            "AR": "كويريتارو"
+         }
+      ]
    },
    {
       "name": "Quintana Roo",
       "isoCode": "ROO",
-      "countryCode": "MX"
+      "countryCode": "MX",
+      "locales": [
+         {
+            "AR": "كوينتانا رو"
+         }
+      ]
    },
    {
       "name": "Sinaloa",
       "isoCode": "SIN",
-      "countryCode": "MX"
+      "countryCode": "MX",
+      "locales": [
+         {
+            "AR": "سينالوا"
+         }
+      ]
    },
    {
       "name": "San Luis Potosí",
       "isoCode": "SLP",
-      "countryCode": "MX"
+      "countryCode": "MX",
+      "locales": [
+         {
+            "AR": "سان لويس بوتوسي"
+         }
+      ]
    },
    {
       "name": "Sonora",
       "isoCode": "SON",
-      "countryCode": "MX"
+      "countryCode": "MX",
+      "locales": [
+         {
+            "AR": "سونورا"
+         }
+      ]
    },
    {
       "name": "Tabasco",
       "isoCode": "TAB",
-      "countryCode": "MX"
+      "countryCode": "MX",
+      "locales": [
+         {
+            "AR": "تاباسكو"
+         }
+      ]
    },
    {
       "name": "Tamaulipas",
       "isoCode": "TAM",
-      "countryCode": "MX"
+      "countryCode": "MX",
+      "locales": [
+         {
+            "AR": "تاماوليباس"
+         }
+      ]
    },
    {
       "name": "Tlaxcala",
       "isoCode": "TLA",
-      "countryCode": "MX"
+      "countryCode": "MX",
+      "locales": [
+         {
+            "AR": "تلاكسكالا"
+         }
+      ]
    },
    {
       "name": "Veracruz de Ignacio de la Llave",
       "isoCode": "VER",
-      "countryCode": "MX"
+      "countryCode": "MX",
+      "locales": [
+         {
+            "AR": "فيراكروز دي إجناسيو دي لا لاف"
+         }
+      ]
    },
    {
       "name": "Yucatán",
       "isoCode": "YUC",
-      "countryCode": "MX"
+      "countryCode": "MX",
+      "locales": [
+         {
+            "AR": "يوكاتان"
+         }
+      ]
    },
    {
       "name": "Zacatecas",
       "isoCode": "ZAC",
-      "countryCode": "MX"
+      "countryCode": "MX",
+      "locales": [
+         {
+            "AR": "زاكاتيكاس"
+         }
+      ]
    }
 ]

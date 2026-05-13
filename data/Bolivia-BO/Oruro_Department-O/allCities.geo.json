@@ -4,153 +4,263 @@
       "countryCode": "BO",
       "stateCode": "O",
       "latitude": "-18.90208000",
-      "longitude": "-66.77048000"
+      "longitude": "-66.77048000",
+      "locales": [
+         {
+            "AR": "تشالاباتا"
+         }
+      ]
    },
    {
       "name": "Huanuni",
       "countryCode": "BO",
       "stateCode": "O",
       "latitude": "-18.28900000",
-      "longitude": "-66.83583000"
+      "longitude": "-66.83583000",
+      "locales": [
+         {
+            "AR": "هوانوني"
+         }
+      ]
    },
    {
       "name": "Litoral de Atacama",
       "countryCode": "BO",
       "stateCode": "O",
       "latitude": "-18.76071000",
-      "longitude": "-68.24295000"
+      "longitude": "-68.24295000",
+      "locales": [
+         {
+            "AR": "ساحل أتاكاما"
+         }
+      ]
    },
    {
       "name": "Machacamarca",
       "countryCode": "BO",
       "stateCode": "O",
       "latitude": "-18.17251000",
-      "longitude": "-67.02099000"
+      "longitude": "-67.02099000",
+      "locales": [
+         {
+            "AR": "ماتشاماركا"
+         }
+      ]
    },
    {
       "name": "Nor Carangas Province",
       "countryCode": "BO",
       "stateCode": "O",
       "latitude": "-17.83750000",
-      "longitude": "-67.94330000"
+      "longitude": "-67.94330000",
+      "locales": [
+         {
+            "AR": "(مقاطعة نور كارانغاس)."
+         }
+      ]
    },
    {
       "name": "Oruro",
       "countryCode": "BO",
       "stateCode": "O",
       "latitude": "-17.98333000",
-      "longitude": "-67.15000000"
+      "longitude": "-67.15000000",
+      "locales": [
+         {
+            "AR": "أورورو"
+         }
+      ]
    },
    {
       "name": "Poopó",
       "countryCode": "BO",
       "stateCode": "O",
       "latitude": "-18.38026000",
-      "longitude": "-66.96695000"
+      "longitude": "-66.96695000",
+      "locales": [
+         {
+            "AR": "بوبو"
+         }
+      ]
    },
    {
       "name": "Provincia Avaroa",
       "countryCode": "BO",
       "stateCode": "O",
       "latitude": "-19.00000000",
-      "longitude": "-66.66667000"
+      "longitude": "-66.66667000",
+      "locales": [
+         {
+            "AR": "مقاطعة أفاروا"
+         }
+      ]
    },
    {
       "name": "Provincia Carangas",
       "countryCode": "BO",
       "stateCode": "O",
       "latitude": "-18.33333000",
-      "longitude": "-67.75000000"
+      "longitude": "-67.75000000",
+      "locales": [
+         {
+            "AR": "مقاطعة كارانغاس"
+         }
+      ]
    },
    {
       "name": "Provincia Cercado",
       "countryCode": "BO",
       "stateCode": "O",
       "latitude": "-17.91667000",
-      "longitude": "-67.08333000"
+      "longitude": "-67.08333000",
+      "locales": [
+         {
+            "AR": "مقاطعة سيركادو"
+         }
+      ]
    },
    {
       "name": "Provincia Ladislao Cabrera",
       "countryCode": "BO",
       "stateCode": "O",
       "latitude": "-19.50000000",
-      "longitude": "-67.66667000"
+      "longitude": "-67.66667000",
+      "locales": [
+         {
+            "AR": "مقاطعة لاديسلاو كابريرا"
+         }
+      ]
    },
    {
       "name": "Provincia Pantaleón Dalence",
       "countryCode": "BO",
       "stateCode": "O",
       "latitude": "-18.33333000",
-      "longitude": "-66.91667000"
+      "longitude": "-66.91667000",
+      "locales": [
+         {
+            "AR": "مقاطعة بانتاليون دالينس"
+         }
+      ]
    },
    {
       "name": "Provincia Poopó",
       "countryCode": "BO",
       "stateCode": "O",
       "latitude": "-18.50000000",
-      "longitude": "-66.91667000"
+      "longitude": "-66.91667000",
+      "locales": [
+         {
+            "AR": "بروفينسيا بوبو"
+         }
+      ]
    },
    {
       "name": "Provincia Sabaya",
       "countryCode": "BO",
       "stateCode": "O",
       "latitude": "-19.00000000",
-      "longitude": "-68.58333000"
+      "longitude": "-68.58333000",
+      "locales": [
+         {
+            "AR": "محافظة صبايا"
+         }
+      ]
    },
    {
       "name": "Provincia Sajama",
       "countryCode": "BO",
       "stateCode": "O",
       "latitude": "-18.20000000",
-      "longitude": "-68.55000000"
+      "longitude": "-68.55000000",
+      "locales": [
+         {
+            "AR": "مقاطعة ساجاما"
+         }
+      ]
    },
    {
       "name": "Provincia San Pedro de Totora",
       "countryCode": "BO",
       "stateCode": "O",
       "latitude": "-17.83333000",
-      "longitude": "-68.20000000"
+      "longitude": "-68.20000000",
+      "locales": [
+         {
+            "AR": "مقاطعة سان بيدرو دي توتورا"
+         }
+      ]
    },
    {
       "name": "Provincia Saucari",
       "countryCode": "BO",
       "stateCode": "O",
       "latitude": "-18.25000000",
-      "longitude": "-67.41667000"
+      "longitude": "-67.41667000",
+      "locales": [
+         {
+            "AR": "مقاطعة ساوكاري"
+         }
+      ]
    },
    {
       "name": "Provincia Tomás Barron",
       "countryCode": "BO",
       "stateCode": "O",
       "latitude": "-17.83333000",
-      "longitude": "-68.25000000"
+      "longitude": "-68.25000000",
+      "locales": [
+         {
+            "AR": "مقاطعة توماس بارون"
+         }
+      ]
    },
    {
       "name": "Puerto de Mejillones",
       "countryCode": "BO",
       "stateCode": "O",
       "latitude": "-18.99266000",
-      "longitude": "-68.68446000"
+      "longitude": "-68.68446000",
+      "locales": [
+         {
+            "AR": "بويرتو دي ميجيلونيس"
+         }
+      ]
    },
    {
       "name": "Sebastian Pagador Province",
       "countryCode": "BO",
       "stateCode": "O",
       "latitude": "-19.21667000",
-      "longitude": "-66.21667000"
+      "longitude": "-66.21667000",
+      "locales": [
+         {
+            "AR": "مقاطعة سيباستيان باغادور"
+         }
+      ]
    },
    {
       "name": "Sud Carangas Province",
       "countryCode": "BO",
       "stateCode": "O",
       "latitude": "-18.50000000",
-      "longitude": "-68.25000000"
+      "longitude": "-68.25000000",
+      "locales": [
+         {
+            "AR": "مقاطعة سود كارانغاس"
+         }
+      ]
    },
    {
       "name": "Totoral",
       "countryCode": "BO",
       "stateCode": "O",
       "latitude": "-18.49587000",
-      "longitude": "-66.87380000"
+      "longitude": "-66.87380000",
+      "locales": [
+         {
+            "AR": "إجمالي"
+         }
+      ]
    }
 ]

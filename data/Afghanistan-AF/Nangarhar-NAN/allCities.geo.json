@@ -4,20 +4,35 @@
       "countryCode": "AF",
       "stateCode": "NAN",
       "latitude": "34.24749000",
-      "longitude": "70.87218000"
+      "longitude": "70.87218000",
+      "locales": [
+         {
+            "AR": "باساوول"
+         }
+      ]
    },
    {
       "name": "Jalālābād",
       "countryCode": "AF",
       "stateCode": "NAN",
       "latitude": "34.42647000",
-      "longitude": "70.45153000"
+      "longitude": "70.45153000",
+      "locales": [
+         {
+            "AR": "جلال اباد"
+         }
+      ]
    },
    {
       "name": "Markaz-e Woluswalī-ye Āchīn",
       "countryCode": "AF",
       "stateCode": "NAN",
       "latitude": "34.12583000",
-      "longitude": "70.70778000"
+      "longitude": "70.70778000",
+      "locales": [
+         {
+            "AR": "مركز ولوسوالي يي آشين"
+         }
+      ]
    }
 ]

@@ -2,96 +2,191 @@
    {
       "name": "Artigas Department",
       "isoCode": "AR",
-      "countryCode": "UY"
+      "countryCode": "UY",
+      "locales": [
+         {
+            "AR": "قسم ارتيجاس"
+         }
+      ]
    },
    {
       "name": "Canelones Department",
       "isoCode": "CA",
-      "countryCode": "UY"
+      "countryCode": "UY",
+      "locales": [
+         {
+            "AR": "قسم كانيلونيس"
+         }
+      ]
    },
    {
       "name": "Cerro Largo Department",
       "isoCode": "CL",
-      "countryCode": "UY"
+      "countryCode": "UY",
+      "locales": [
+         {
+            "AR": "قسم سيرو لارجو"
+         }
+      ]
    },
    {
       "name": "Colonia Department",
       "isoCode": "CO",
-      "countryCode": "UY"
+      "countryCode": "UY",
+      "locales": [
+         {
+            "AR": "قسم الكولونيا"
+         }
+      ]
    },
    {
       "name": "Durazno Department",
       "isoCode": "DU",
-      "countryCode": "UY"
+      "countryCode": "UY",
+      "locales": [
+         {
+            "AR": "قسم دورازنو"
+         }
+      ]
    },
    {
       "name": "Florida Department",
       "isoCode": "FD",
-      "countryCode": "UY"
+      "countryCode": "UY",
+      "locales": [
+         {
+            "AR": "قسم فلوريدا"
+         }
+      ]
    },
    {
       "name": "Flores Department",
       "isoCode": "FS",
-      "countryCode": "UY"
+      "countryCode": "UY",
+      "locales": [
+         {
+            "AR": "قسم فلوريس"
+         }
+      ]
    },
    {
       "name": "Lavalleja Department",
       "isoCode": "LA",
-      "countryCode": "UY"
+      "countryCode": "UY",
+      "locales": [
+         {
+            "AR": "قسم لافاليجا"
+         }
+      ]
    },
    {
       "name": "Maldonado Department",
       "isoCode": "MA",
-      "countryCode": "UY"
+      "countryCode": "UY",
+      "locales": [
+         {
+            "AR": "قسم مالدونادو"
+         }
+      ]
    },
    {
       "name": "Montevideo Department",
       "isoCode": "MO",
-      "countryCode": "UY"
+      "countryCode": "UY",
+      "locales": [
+         {
+            "AR": "قسم مونتيفيديو"
+         }
+      ]
    },
    {
       "name": "Paysandú Department",
       "isoCode": "PA",
-      "countryCode": "UY"
+      "countryCode": "UY",
+      "locales": [
+         {
+            "AR": "قسم بايساندو"
+         }
+      ]
    },
    {
       "name": "Río Negro Department",
       "isoCode": "RN",
-      "countryCode": "UY"
+      "countryCode": "UY",
+      "locales": [
+         {
+            "AR": "قسم ريو نيغرو"
+         }
+      ]
    },
    {
       "name": "Rocha Department",
       "isoCode": "RO",
-      "countryCode": "UY"
+      "countryCode": "UY",
+      "locales": [
+         {
+            "AR": "قسم روشا"
+         }
+      ]
    },
    {
       "name": "Rivera Department",
       "isoCode": "RV",
-      "countryCode": "UY"
+      "countryCode": "UY",
+      "locales": [
+         {
+            "AR": "قسم ريفيرا"
+         }
+      ]
    },
    {
       "name": "Salto Department",
       "isoCode": "SA",
-      "countryCode": "UY"
+      "countryCode": "UY",
+      "locales": [
+         {
+            "AR": "قسم سالتو"
+         }
+      ]
    },
    {
       "name": "San José Department",
       "isoCode": "SJ",
-      "countryCode": "UY"
+      "countryCode": "UY",
+      "locales": [
+         {
+            "AR": "قسم سان خوسيه"
+         }
+      ]
    },
    {
       "name": "Soriano Department",
       "isoCode": "SO",
-      "countryCode": "UY"
+      "countryCode": "UY",
+      "locales": [
+         {
+            "AR": "قسم سوريانو"
+         }
+      ]
    },
    {
       "name": "Tacuarembó Department",
       "isoCode": "TA",
-      "countryCode": "UY"
+      "countryCode": "UY",
+      "locales": [
+         {
+            "AR": "قسم تاكواريمبو"
+         }
+      ]
    },
    {
       "name": "Treinta y Tres Department",
       "isoCode": "TT",
-      "countryCode": "UY"
+      "countryCode": "UY",
+      "locales": [
+         {
+            "AR": "قسم ترينتا إي تريس"
+         }
+      ]
    }
 ]

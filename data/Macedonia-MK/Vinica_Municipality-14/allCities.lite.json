@@ -2,16 +2,31 @@
    {
       "name": "Blatec",
       "countryCode": "MK",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "بلاتيك"
+         }
+      ]
    },
    {
       "name": "Gradec",
       "countryCode": "MK",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "جرادك"
+         }
+      ]
    },
    {
       "name": "Vinica",
       "countryCode": "MK",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "فينيتسا"
+         }
+      ]
    }
 ]

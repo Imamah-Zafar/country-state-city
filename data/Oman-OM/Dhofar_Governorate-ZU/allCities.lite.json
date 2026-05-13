@@ -2,6 +2,11 @@
    {
       "name": "Şalālah",
       "countryCode": "OM",
-      "stateCode": "ZU"
+      "stateCode": "ZU",
+      "locales": [
+         {
+            "AR": "صلالة"
+         }
+      ]
    }
 ]

@@ -2,41 +2,81 @@
    {
       "name": "Gourcy",
       "countryCode": "BF",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "جورسي"
+         }
+      ]
    },
    {
       "name": "Ouahigouya",
       "countryCode": "BF",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "أواهيجويا"
+         }
+      ]
    },
    {
       "name": "Province du Loroum",
       "countryCode": "BF",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "مقاطعة دو لوروم"
+         }
+      ]
    },
    {
       "name": "Province du Passoré",
       "countryCode": "BF",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "مقاطعة دو باسوريه"
+         }
+      ]
    },
    {
       "name": "Province du Yatenga",
       "countryCode": "BF",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "مقاطعة دو ياتينجا"
+         }
+      ]
    },
    {
       "name": "Province du Zondoma",
       "countryCode": "BF",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "مقاطعة دو زوندوما"
+         }
+      ]
    },
    {
       "name": "Titao",
       "countryCode": "BF",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "تيتاو"
+         }
+      ]
    },
    {
       "name": "Yako",
       "countryCode": "BF",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "ياكو"
+         }
+      ]
    }
 ]

@@ -4,13 +4,23 @@
       "countryCode": "SN",
       "stateCode": "SE",
       "latitude": "12.57778000",
-      "longitude": "-15.87222000"
+      "longitude": "-15.87222000",
+      "locales": [
+         {
+            "AR": "قسم جودومب"
+         }
+      ]
    },
    {
       "name": "Sédhiou",
       "countryCode": "SN",
       "stateCode": "SE",
       "latitude": "12.70806000",
-      "longitude": "-15.55694000"
+      "longitude": "-15.55694000",
+      "locales": [
+         {
+            "AR": "سيديو"
+         }
+      ]
    }
 ]

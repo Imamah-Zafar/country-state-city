@@ -2,6 +2,11 @@
    {
       "name": "Kitale",
       "countryCode": "KE",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "كيتالي"
+         }
+      ]
    }
 ]

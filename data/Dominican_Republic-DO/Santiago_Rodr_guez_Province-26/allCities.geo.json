@@ -4,20 +4,35 @@
       "countryCode": "DO",
       "stateCode": "26",
       "latitude": "19.46667000",
-      "longitude": "-71.16667000"
+      "longitude": "-71.16667000",
+      "locales": [
+         {
+            "AR": "مونسيون"
+         }
+      ]
    },
    {
       "name": "Sabaneta",
       "countryCode": "DO",
       "stateCode": "26",
       "latitude": "19.47793000",
-      "longitude": "-71.34125000"
+      "longitude": "-71.34125000",
+      "locales": [
+         {
+            "AR": "سابانيتا"
+         }
+      ]
    },
    {
       "name": "San Ignacio de Sabaneta",
       "countryCode": "DO",
       "stateCode": "26",
       "latitude": "19.38333000",
-      "longitude": "-71.35000000"
+      "longitude": "-71.35000000",
+      "locales": [
+         {
+            "AR": "سان إجناسيو دي سابانيتا"
+         }
+      ]
    }
 ]

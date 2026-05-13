@@ -2,36 +2,71 @@
    {
       "name": "Algiers",
       "countryCode": "DZ",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "الجزائر العاصمة"
+         }
+      ]
    },
    {
       "name": "Aïn Taya",
       "countryCode": "DZ",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "عين طاية"
+         }
+      ]
    },
    {
       "name": "Bab Ezzouar",
       "countryCode": "DZ",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "باب الزوار"
+         }
+      ]
    },
    {
       "name": "Birkhadem",
       "countryCode": "DZ",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "بيرخادم"
+         }
+      ]
    },
    {
       "name": "Bordj el Kiffan",
       "countryCode": "DZ",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "برج الكيفان"
+         }
+      ]
    },
    {
       "name": "Dar el Beïda",
       "countryCode": "DZ",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "الدار البيضاء"
+         }
+      ]
    },
    {
       "name": "Rouiba",
       "countryCode": "DZ",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "الرويبة"
+         }
+      ]
    }
 ]

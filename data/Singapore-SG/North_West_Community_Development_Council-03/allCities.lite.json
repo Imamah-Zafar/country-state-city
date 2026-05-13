@@ -2,6 +2,11 @@
    {
       "name": "Woodlands",
       "countryCode": "SG",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "الغابات"
+         }
+      ]
    }
 ]

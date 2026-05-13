@@ -4,34 +4,59 @@
       "countryCode": "KR",
       "stateCode": "30",
       "latitude": "36.34913000",
-      "longitude": "127.38493000"
+      "longitude": "127.38493000",
+      "locales": [
+         {
+            "AR": "دايجون"
+         }
+      ]
    },
    {
       "name": "Seo-gu",
       "countryCode": "KR",
       "stateCode": "30",
       "latitude": "36.27211000",
-      "longitude": "127.33100000"
+      "longitude": "127.33100000",
+      "locales": [
+         {
+            "AR": "سيو غو"
+         }
+      ]
    },
    {
       "name": "Sintansin",
       "countryCode": "KR",
       "stateCode": "30",
       "latitude": "36.45361000",
-      "longitude": "127.43111000"
+      "longitude": "127.43111000",
+      "locales": [
+         {
+            "AR": "سينتانسين"
+         }
+      ]
    },
    {
       "name": "Songgangdong",
       "countryCode": "KR",
       "stateCode": "30",
       "latitude": "36.43387000",
-      "longitude": "127.37587000"
+      "longitude": "127.37587000",
+      "locales": [
+         {
+            "AR": "سونججانجدونج"
+         }
+      ]
    },
    {
       "name": "Yuseong-gu",
       "countryCode": "KR",
       "stateCode": "30",
       "latitude": "36.36685000",
-      "longitude": "127.32700000"
+      "longitude": "127.32700000",
+      "locales": [
+         {
+            "AR": "يوسونغ غو"
+         }
+      ]
    }
 ]

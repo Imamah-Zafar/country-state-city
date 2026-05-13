@@ -2,6 +2,11 @@
    {
       "name": "Cockburn Town",
       "countryCode": "BS",
-      "stateCode": "SS"
+      "stateCode": "SS",
+      "locales": [
+         {
+            "AR": "مدينة كوكبيرن"
+         }
+      ]
    }
 ]

@@ -4,27 +4,47 @@
       "countryCode": "SA",
       "stateCode": "07",
       "latitude": "26.24551000",
-      "longitude": "36.45249000"
+      "longitude": "36.45249000",
+      "locales": [
+         {
+            "AR": "الوجه"
+         }
+      ]
    },
    {
       "name": "Duba",
       "countryCode": "SA",
       "stateCode": "07",
       "latitude": "27.35134000",
-      "longitude": "35.69014000"
+      "longitude": "35.69014000",
+      "locales": [
+         {
+            "AR": "ضباء"
+         }
+      ]
    },
    {
       "name": "Tabuk",
       "countryCode": "SA",
       "stateCode": "07",
       "latitude": "28.39980000",
-      "longitude": "36.57151000"
+      "longitude": "36.57151000",
+      "locales": [
+         {
+            "AR": "تبوك"
+         }
+      ]
    },
    {
       "name": "Umm Lajj",
       "countryCode": "SA",
       "stateCode": "07",
       "latitude": "25.02126000",
-      "longitude": "37.26850000"
+      "longitude": "37.26850000",
+      "locales": [
+         {
+            "AR": "ام لاج"
+         }
+      ]
    }
 ]

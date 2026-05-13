@@ -4,230 +4,395 @@
       "countryCode": "CL",
       "stateCode": "BI",
       "latitude": "-38.05000000",
-      "longitude": "-71.31666667"
+      "longitude": "-71.31666667",
+      "locales": [
+         {
+            "AR": "ألتو بيوبيو"
+         }
+      ]
    },
    {
       "name": "Antuco",
       "countryCode": "CL",
       "stateCode": "BI",
       "latitude": "-37.33333333",
-      "longitude": "-71.68333333"
+      "longitude": "-71.68333333",
+      "locales": [
+         {
+            "AR": "أنتوكو"
+         }
+      ]
    },
    {
       "name": "Arauco",
       "countryCode": "CL",
       "stateCode": "BI",
       "latitude": "-37.24630000",
-      "longitude": "-73.31752000"
+      "longitude": "-73.31752000",
+      "locales": [
+         {
+            "AR": "أراوكو"
+         }
+      ]
    },
    {
       "name": "Cabrero",
       "countryCode": "CL",
       "stateCode": "BI",
       "latitude": "-37.03394000",
-      "longitude": "-72.40468000"
+      "longitude": "-72.40468000",
+      "locales": [
+         {
+            "AR": "كابريرو"
+         }
+      ]
    },
    {
       "name": "Cañete",
       "countryCode": "CL",
       "stateCode": "BI",
       "latitude": "-37.80128000",
-      "longitude": "-73.39616000"
+      "longitude": "-73.39616000",
+      "locales": [
+         {
+            "AR": "كانيتي"
+         }
+      ]
    },
    {
       "name": "Chiguayante",
       "countryCode": "CL",
       "stateCode": "BI",
       "latitude": "-36.92560000",
-      "longitude": "-73.02841000"
+      "longitude": "-73.02841000",
+      "locales": [
+         {
+            "AR": "تشيغوايانتي"
+         }
+      ]
    },
    {
       "name": "Concepción",
       "countryCode": "CL",
       "stateCode": "BI",
       "latitude": "-36.82699000",
-      "longitude": "-73.04977000"
+      "longitude": "-73.04977000",
+      "locales": [
+         {
+            "AR": "كونسيبسيون"
+         }
+      ]
    },
    {
       "name": "Contulmo",
       "countryCode": "CL",
       "stateCode": "BI",
       "latitude": "-38.00000000",
-      "longitude": "-73.23333333"
+      "longitude": "-73.23333333",
+      "locales": [
+         {
+            "AR": "كونتولمو"
+         }
+      ]
    },
    {
       "name": "Coronel",
       "countryCode": "CL",
       "stateCode": "BI",
       "latitude": "-37.03386000",
-      "longitude": "-73.14019000"
+      "longitude": "-73.14019000",
+      "locales": [
+         {
+            "AR": "كورونيل"
+         }
+      ]
    },
    {
       "name": "Curanilahue",
       "countryCode": "CL",
       "stateCode": "BI",
       "latitude": "-37.47793000",
-      "longitude": "-73.34495000"
+      "longitude": "-73.34495000",
+      "locales": [
+         {
+            "AR": "كورانيلاهو"
+         }
+      ]
    },
    {
       "name": "Florida",
       "countryCode": "CL",
       "stateCode": "BI",
       "latitude": "-36.81666667",
-      "longitude": "-72.66666667"
+      "longitude": "-72.66666667",
+      "locales": [
+         {
+            "AR": "فلوريدا"
+         }
+      ]
    },
    {
       "name": "Hualpén",
       "countryCode": "CL",
       "stateCode": "BI",
       "latitude": "-36.78333333",
-      "longitude": "-73.08333333"
+      "longitude": "-73.08333333",
+      "locales": [
+         {
+            "AR": "هوالبين"
+         }
+      ]
    },
    {
       "name": "Hualqui",
       "countryCode": "CL",
       "stateCode": "BI",
       "latitude": "-36.97266000",
-      "longitude": "-72.93559000"
+      "longitude": "-72.93559000",
+      "locales": [
+         {
+            "AR": "هوالكي"
+         }
+      ]
    },
    {
       "name": "Laja",
       "countryCode": "CL",
       "stateCode": "BI",
       "latitude": "-37.28415000",
-      "longitude": "-72.71105000"
+      "longitude": "-72.71105000",
+      "locales": [
+         {
+            "AR": "لاجا"
+         }
+      ]
    },
    {
       "name": "Lebu",
       "countryCode": "CL",
       "stateCode": "BI",
       "latitude": "-37.60825000",
-      "longitude": "-73.65356000"
+      "longitude": "-73.65356000",
+      "locales": [
+         {
+            "AR": "ليبو"
+         }
+      ]
    },
    {
       "name": "Los Álamos",
       "countryCode": "CL",
       "stateCode": "BI",
       "latitude": "-37.61666667",
-      "longitude": "-73.46666667"
+      "longitude": "-73.46666667",
+      "locales": [
+         {
+            "AR": "لوس ألاموس"
+         }
+      ]
    },
    {
       "name": "Los Ángeles",
       "countryCode": "CL",
       "stateCode": "BI",
       "latitude": "-37.46973000",
-      "longitude": "-72.35366000"
+      "longitude": "-72.35366000",
+      "locales": [
+         {
+            "AR": "لوس أنجلوس"
+         }
+      ]
    },
    {
       "name": "Lota",
       "countryCode": "CL",
       "stateCode": "BI",
       "latitude": "-37.08994000",
-      "longitude": "-73.15770000"
+      "longitude": "-73.15770000",
+      "locales": [
+         {
+            "AR": "لوتا"
+         }
+      ]
    },
    {
       "name": "Mulchén",
       "countryCode": "CL",
       "stateCode": "BI",
       "latitude": "-37.71893000",
-      "longitude": "-72.24099000"
+      "longitude": "-72.24099000",
+      "locales": [
+         {
+            "AR": "مولشين"
+         }
+      ]
    },
    {
       "name": "Nacimiento",
       "countryCode": "CL",
       "stateCode": "BI",
       "latitude": "-37.50253000",
-      "longitude": "-72.67307000"
+      "longitude": "-72.67307000",
+      "locales": [
+         {
+            "AR": "ناسيمينتو"
+         }
+      ]
    },
    {
       "name": "Negrete",
       "countryCode": "CL",
       "stateCode": "BI",
       "latitude": "-37.58333333",
-      "longitude": "-72.51666667"
+      "longitude": "-72.51666667",
+      "locales": [
+         {
+            "AR": "زنجي"
+         }
+      ]
    },
    {
       "name": "Penco",
       "countryCode": "CL",
       "stateCode": "BI",
       "latitude": "-36.74075000",
-      "longitude": "-72.99528000"
+      "longitude": "-72.99528000",
+      "locales": [
+         {
+            "AR": "بنكو"
+         }
+      ]
    },
    {
       "name": "Quilaco",
       "countryCode": "CL",
       "stateCode": "BI",
       "latitude": "-37.68436111",
-      "longitude": "-72.00636111"
+      "longitude": "-72.00636111",
+      "locales": [
+         {
+            "AR": "كويلاكو"
+         }
+      ]
    },
    {
       "name": "Quilleco",
       "countryCode": "CL",
       "stateCode": "BI",
       "latitude": "-37.46666667",
-      "longitude": "-71.96666667"
+      "longitude": "-71.96666667",
+      "locales": [
+         {
+            "AR": "كويليكو"
+         }
+      ]
    },
    {
       "name": "San Pedro de la Paz",
       "countryCode": "CL",
       "stateCode": "BI",
       "latitude": "-36.84082000",
-      "longitude": "-73.10311000"
+      "longitude": "-73.10311000",
+      "locales": [
+         {
+            "AR": "سان بيدرو دي لاباز"
+         }
+      ]
    },
    {
       "name": "San Rosendo",
       "countryCode": "CL",
       "stateCode": "BI",
       "latitude": "-37.26666667",
-      "longitude": "-72.71666667"
+      "longitude": "-72.71666667",
+      "locales": [
+         {
+            "AR": "سان روزيندو"
+         }
+      ]
    },
    {
       "name": "Santa Bárbara",
       "countryCode": "CL",
       "stateCode": "BI",
       "latitude": "-37.66666667",
-      "longitude": "-72.01666667"
+      "longitude": "-72.01666667",
+      "locales": [
+         {
+            "AR": "سانتا باربرا"
+         }
+      ]
    },
    {
       "name": "Santa Juana",
       "countryCode": "CL",
       "stateCode": "BI",
       "latitude": "-37.16666667",
-      "longitude": "-72.93333333"
+      "longitude": "-72.93333333",
+      "locales": [
+         {
+            "AR": "سانتا خوانا"
+         }
+      ]
    },
    {
       "name": "Talcahuano",
       "countryCode": "CL",
       "stateCode": "BI",
       "latitude": "-36.72494000",
-      "longitude": "-73.11684000"
+      "longitude": "-73.11684000",
+      "locales": [
+         {
+            "AR": "تالكاهوانو"
+         }
+      ]
    },
    {
       "name": "Tirúa",
       "countryCode": "CL",
       "stateCode": "BI",
       "latitude": "-38.33333333",
-      "longitude": "-73.50000000"
+      "longitude": "-73.50000000",
+      "locales": [
+         {
+            "AR": "تيروا"
+         }
+      ]
    },
    {
       "name": "Tomé",
       "countryCode": "CL",
       "stateCode": "BI",
       "latitude": "-36.61756000",
-      "longitude": "-72.95593000"
+      "longitude": "-72.95593000",
+      "locales": [
+         {
+            "AR": "تومي"
+         }
+      ]
    },
    {
       "name": "Tucapel",
       "countryCode": "CL",
       "stateCode": "BI",
       "latitude": "-37.28333333",
-      "longitude": "-71.95000000"
+      "longitude": "-71.95000000",
+      "locales": [
+         {
+            "AR": "توكابيل"
+         }
+      ]
    },
    {
       "name": "Yumbel",
       "countryCode": "CL",
       "stateCode": "BI",
       "latitude": "-37.09820000",
-      "longitude": "-72.56084000"
+      "longitude": "-72.56084000",
+      "locales": [
+         {
+            "AR": "يومبل"
+         }
+      ]
    }
 ]

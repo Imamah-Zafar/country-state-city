@@ -4,20 +4,35 @@
       "countryCode": "CD",
       "stateCode": "HU",
       "latitude": "2.77391000",
-      "longitude": "27.61603000"
+      "longitude": "27.61603000",
+      "locales": [
+         {
+            "AR": "إيسيرو"
+         }
+      ]
    },
    {
       "name": "Wamba",
       "countryCode": "CD",
       "stateCode": "HU",
       "latitude": "2.14838000",
-      "longitude": "27.99466000"
+      "longitude": "27.99466000",
+      "locales": [
+         {
+            "AR": "وامبا"
+         }
+      ]
    },
    {
       "name": "Watsa",
       "countryCode": "CD",
       "stateCode": "HU",
       "latitude": "3.03716000",
-      "longitude": "29.53551000"
+      "longitude": "29.53551000",
+      "locales": [
+         {
+            "AR": "واتسا"
+         }
+      ]
    }
 ]

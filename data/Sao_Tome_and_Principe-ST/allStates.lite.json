@@ -2,11 +2,21 @@
    {
       "name": "Príncipe Province",
       "isoCode": "P",
-      "countryCode": "ST"
+      "countryCode": "ST",
+      "locales": [
+         {
+            "AR": "مقاطعة برينسيبي"
+         }
+      ]
    },
    {
       "name": "São Tomé Province",
       "isoCode": "S",
-      "countryCode": "ST"
+      "countryCode": "ST",
+      "locales": [
+         {
+            "AR": "مقاطعة ساو تومي"
+         }
+      ]
    }
 ]

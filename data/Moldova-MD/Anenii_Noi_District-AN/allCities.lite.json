@@ -2,11 +2,21 @@
    {
       "name": "Anenii Noi",
       "countryCode": "MD",
-      "stateCode": "AN"
+      "stateCode": "AN",
+      "locales": [
+         {
+            "AR": "أنيني نوي"
+         }
+      ]
    },
    {
       "name": "Varniţa",
       "countryCode": "MD",
-      "stateCode": "AN"
+      "stateCode": "AN",
+      "locales": [
+         {
+            "AR": "فارنيتا"
+         }
+      ]
    }
 ]

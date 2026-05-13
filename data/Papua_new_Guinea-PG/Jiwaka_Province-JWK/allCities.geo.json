@@ -4,20 +4,35 @@
       "countryCode": "PG",
       "stateCode": "JWK",
       "latitude": "-6.05000000",
-      "longitude": "144.56667000"
+      "longitude": "144.56667000",
+      "locales": [
+         {
+            "AR": "أنجاليمب جنوب واهجي"
+         }
+      ]
    },
    {
       "name": "Jimi",
       "countryCode": "PG",
       "stateCode": "JWK",
       "latitude": "-5.53333000",
-      "longitude": "144.56667000"
+      "longitude": "144.56667000",
+      "locales": [
+         {
+            "AR": "جيمي"
+         }
+      ]
    },
    {
       "name": "North Wahgi",
       "countryCode": "PG",
       "stateCode": "JWK",
       "latitude": "-5.80000000",
-      "longitude": "144.68333000"
+      "longitude": "144.68333000",
+      "locales": [
+         {
+            "AR": "شمال واجى"
+         }
+      ]
    }
 ]

@@ -4,104 +4,179 @@
       "isoCode": "01",
       "countryCode": "MR",
       "latitude": "18.67370260",
-      "longitude": "-7.09287700"
+      "longitude": "-7.09287700",
+      "locales": [
+         {
+            "AR": "منطقة حوض إيتش تشارجي"
+         }
+      ]
    },
    {
       "name": "Hodh El Gharbi Region",
       "isoCode": "02",
       "countryCode": "MR",
       "latitude": "16.69121490",
-      "longitude": "-9.54509740"
+      "longitude": "-9.54509740",
+      "locales": [
+         {
+            "AR": "منطقة الحوض الغربي"
+         }
+      ]
    },
    {
       "name": "Assaba Region",
       "isoCode": "03",
       "countryCode": "MR",
       "latitude": "16.77595580",
-      "longitude": "-11.52480550"
+      "longitude": "-11.52480550",
+      "locales": [
+         {
+            "AR": "منطقة العصابة"
+         }
+      ]
    },
    {
       "name": "Gorgol Region",
       "isoCode": "04",
       "countryCode": "MR",
       "latitude": "15.97173570",
-      "longitude": "-12.62162110"
+      "longitude": "-12.62162110",
+      "locales": [
+         {
+            "AR": "منطقة كوركول"
+         }
+      ]
    },
    {
       "name": "Brakna Region",
       "isoCode": "05",
       "countryCode": "MR",
       "latitude": "17.23175610",
-      "longitude": "-13.17403480"
+      "longitude": "-13.17403480",
+      "locales": [
+         {
+            "AR": "منطقة البراكنة"
+         }
+      ]
    },
    {
       "name": "Trarza Region",
       "isoCode": "06",
       "countryCode": "MR",
       "latitude": "17.86649640",
-      "longitude": "-14.65878210"
+      "longitude": "-14.65878210",
+      "locales": [
+         {
+            "AR": "منطقة الترارزة"
+         }
+      ]
    },
    {
       "name": "Adrar Region",
       "isoCode": "07",
       "countryCode": "MR",
       "latitude": "19.86521760",
-      "longitude": "-12.80547530"
+      "longitude": "-12.80547530",
+      "locales": [
+         {
+            "AR": "منطقة أدرار"
+         }
+      ]
    },
    {
       "name": "Dakhlet Nouadhibou",
       "isoCode": "08",
       "countryCode": "MR",
       "latitude": "20.59855880",
-      "longitude": "-16.25221430"
+      "longitude": "-16.25221430",
+      "locales": [
+         {
+            "AR": "داخلة نواذيبو"
+         }
+      ]
    },
    {
       "name": "Tagant Region",
       "isoCode": "09",
       "countryCode": "MR",
       "latitude": "18.54675270",
-      "longitude": "-9.90181310"
+      "longitude": "-9.90181310",
+      "locales": [
+         {
+            "AR": "منطقة تكانت"
+         }
+      ]
    },
    {
       "name": "Guidimaka Region",
       "isoCode": "10",
       "countryCode": "MR",
       "latitude": "15.25573310",
-      "longitude": "-12.25479190"
+      "longitude": "-12.25479190",
+      "locales": [
+         {
+            "AR": "منطقة غيديماكا"
+         }
+      ]
    },
    {
       "name": "Tiris Zemmour Region",
       "isoCode": "11",
       "countryCode": "MR",
       "latitude": "24.57737640",
-      "longitude": "-9.90181310"
+      "longitude": "-9.90181310",
+      "locales": [
+         {
+            "AR": "منطقة تيرس زمور"
+         }
+      ]
    },
    {
       "name": "Inchiri Region",
       "isoCode": "12",
       "countryCode": "MR",
       "latitude": "20.02805610",
-      "longitude": "-15.40680790"
+      "longitude": "-15.40680790",
+      "locales": [
+         {
+            "AR": "منطقة إنشيري"
+         }
+      ]
    },
    {
       "name": "Nouakchott-Ouest Region",
       "isoCode": "13",
       "countryCode": "MR",
       "latitude": "18.15113570",
-      "longitude": "-15.99349100"
+      "longitude": "-15.99349100",
+      "locales": [
+         {
+            "AR": "منطقة نواكشوط الغربية"
+         }
+      ]
    },
    {
       "name": "Nouakchott-Nord Region",
       "isoCode": "14",
       "countryCode": "MR",
       "latitude": "18.11302050",
-      "longitude": "-15.89949560"
+      "longitude": "-15.89949560",
+      "locales": [
+         {
+            "AR": "منطقة نواكشوط الشمالية"
+         }
+      ]
    },
    {
       "name": "Nouakchott-Sud Region",
       "isoCode": "15",
       "countryCode": "MR",
       "latitude": "17.97092880",
-      "longitude": "-15.94648740"
+      "longitude": "-15.94648740",
+      "locales": [
+         {
+            "AR": "منطقة نواكشوط الجنوبية"
+         }
+      ]
    }
 ]

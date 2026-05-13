@@ -2,6 +2,11 @@
    {
       "name": "Qubadlı",
       "countryCode": "AZ",
-      "stateCode": "QBI"
+      "stateCode": "QBI",
+      "locales": [
+         {
+            "AR": "قوبادلي"
+         }
+      ]
    }
 ]

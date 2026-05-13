@@ -2,56 +2,111 @@
    {
       "name": "Bermejo",
       "countryCode": "BO",
-      "stateCode": "T"
+      "stateCode": "T",
+      "locales": [
+         {
+            "AR": "بيرميجو"
+         }
+      ]
    },
    {
       "name": "Entre Ríos",
       "countryCode": "BO",
-      "stateCode": "T"
+      "stateCode": "T",
+      "locales": [
+         {
+            "AR": "انتري ريوس"
+         }
+      ]
    },
    {
       "name": "Provincia Arce",
       "countryCode": "BO",
-      "stateCode": "T"
+      "stateCode": "T",
+      "locales": [
+         {
+            "AR": "مقاطعة آرسي"
+         }
+      ]
    },
    {
       "name": "Provincia Avilez",
       "countryCode": "BO",
-      "stateCode": "T"
+      "stateCode": "T",
+      "locales": [
+         {
+            "AR": "مقاطعة أفيليز"
+         }
+      ]
    },
    {
       "name": "Provincia Cercado",
       "countryCode": "BO",
-      "stateCode": "T"
+      "stateCode": "T",
+      "locales": [
+         {
+            "AR": "مقاطعة سيركادو"
+         }
+      ]
    },
    {
       "name": "Provincia Gran Chaco",
       "countryCode": "BO",
-      "stateCode": "T"
+      "stateCode": "T",
+      "locales": [
+         {
+            "AR": "مقاطعة جران تشاكو"
+         }
+      ]
    },
    {
       "name": "Provincia Méndez",
       "countryCode": "BO",
-      "stateCode": "T"
+      "stateCode": "T",
+      "locales": [
+         {
+            "AR": "مقاطعة مينديز"
+         }
+      ]
    },
    {
       "name": "Provincia O’Connor",
       "countryCode": "BO",
-      "stateCode": "T"
+      "stateCode": "T",
+      "locales": [
+         {
+            "AR": "مقاطعة أوكونور"
+         }
+      ]
    },
    {
       "name": "Tarija",
       "countryCode": "BO",
-      "stateCode": "T"
+      "stateCode": "T",
+      "locales": [
+         {
+            "AR": "تاريخا"
+         }
+      ]
    },
    {
       "name": "Villamontes",
       "countryCode": "BO",
-      "stateCode": "T"
+      "stateCode": "T",
+      "locales": [
+         {
+            "AR": "فيلامونتس"
+         }
+      ]
    },
    {
       "name": "Yacuiba",
       "countryCode": "BO",
-      "stateCode": "T"
+      "stateCode": "T",
+      "locales": [
+         {
+            "AR": "ياكويبا"
+         }
+      ]
    }
 ]

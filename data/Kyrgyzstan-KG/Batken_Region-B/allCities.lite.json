@@ -2,36 +2,71 @@
    {
       "name": "Aydarken",
       "countryCode": "KG",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "أيداركين"
+         }
+      ]
    },
    {
       "name": "Batken",
       "countryCode": "KG",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "باتكن"
+         }
+      ]
    },
    {
       "name": "Iradan",
       "countryCode": "KG",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "إرادان"
+         }
+      ]
    },
    {
       "name": "Isfana",
       "countryCode": "KG",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "إسفانا"
+         }
+      ]
    },
    {
       "name": "Karavan",
       "countryCode": "KG",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "قافلة"
+         }
+      ]
    },
    {
       "name": "Kyzyl-Kyya",
       "countryCode": "KG",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "كيزيل كيا"
+         }
+      ]
    },
    {
       "name": "Suluktu",
       "countryCode": "KG",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "سولوكتو"
+         }
+      ]
    }
 ]

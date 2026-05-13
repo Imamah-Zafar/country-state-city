@@ -2,6 +2,11 @@
    {
       "name": "Angaur State",
       "countryCode": "PW",
-      "stateCode": "010"
+      "stateCode": "010",
+      "locales": [
+         {
+            "AR": "ولاية أنجور"
+         }
+      ]
    }
 ]

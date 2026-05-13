@@ -2,31 +2,61 @@
    {
       "name": "Goléré",
       "countryCode": "SN",
-      "stateCode": "SL"
+      "stateCode": "SL",
+      "locales": [
+         {
+            "AR": "جوليري"
+         }
+      ]
    },
    {
       "name": "Ndioum",
       "countryCode": "SN",
-      "stateCode": "SL"
+      "stateCode": "SL",
+      "locales": [
+         {
+            "AR": "نديوم"
+         }
+      ]
    },
    {
       "name": "Polel Diaoubé",
       "countryCode": "SN",
-      "stateCode": "SL"
+      "stateCode": "SL",
+      "locales": [
+         {
+            "AR": "بوليل ديوبي"
+         }
+      ]
    },
    {
       "name": "Richard-Toll",
       "countryCode": "SN",
-      "stateCode": "SL"
+      "stateCode": "SL",
+      "locales": [
+         {
+            "AR": "ريتشارد تول"
+         }
+      ]
    },
    {
       "name": "Rosso",
       "countryCode": "SN",
-      "stateCode": "SL"
+      "stateCode": "SL",
+      "locales": [
+         {
+            "AR": "روسو"
+         }
+      ]
    },
    {
       "name": "Saint-Louis",
       "countryCode": "SN",
-      "stateCode": "SL"
+      "stateCode": "SL",
+      "locales": [
+         {
+            "AR": "سانت لويس"
+         }
+      ]
    }
 ]

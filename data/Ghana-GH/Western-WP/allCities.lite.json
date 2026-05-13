@@ -2,41 +2,81 @@
    {
       "name": "Aboso",
       "countryCode": "GH",
-      "stateCode": "WP"
+      "stateCode": "WP",
+      "locales": [
+         {
+            "AR": "أبوسو"
+         }
+      ]
    },
    {
       "name": "Axim",
       "countryCode": "GH",
-      "stateCode": "WP"
+      "stateCode": "WP",
+      "locales": [
+         {
+            "AR": "اكسيم"
+         }
+      ]
    },
    {
       "name": "Bibiani",
       "countryCode": "GH",
-      "stateCode": "WP"
+      "stateCode": "WP",
+      "locales": [
+         {
+            "AR": "بيبياني"
+         }
+      ]
    },
    {
       "name": "Prestea",
       "countryCode": "GH",
-      "stateCode": "WP"
+      "stateCode": "WP",
+      "locales": [
+         {
+            "AR": "بريستيا"
+         }
+      ]
    },
    {
       "name": "Sekondi-Takoradi",
       "countryCode": "GH",
-      "stateCode": "WP"
+      "stateCode": "WP",
+      "locales": [
+         {
+            "AR": "سيكوندي تاكورادي"
+         }
+      ]
    },
    {
       "name": "Shama Junction",
       "countryCode": "GH",
-      "stateCode": "WP"
+      "stateCode": "WP",
+      "locales": [
+         {
+            "AR": "مفرق الشام"
+         }
+      ]
    },
    {
       "name": "Takoradi",
       "countryCode": "GH",
-      "stateCode": "WP"
+      "stateCode": "WP",
+      "locales": [
+         {
+            "AR": "تاكورادي"
+         }
+      ]
    },
    {
       "name": "Tarkwa",
       "countryCode": "GH",
-      "stateCode": "WP"
+      "stateCode": "WP",
+      "locales": [
+         {
+            "AR": "تاركوا"
+         }
+      ]
    }
 ]

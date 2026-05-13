@@ -4,13 +4,23 @@
       "countryCode": "KE",
       "stateCode": "27",
       "latitude": "-1.19347000",
-      "longitude": "34.61967000"
+      "longitude": "34.61967000",
+      "locales": [
+         {
+            "AR": "كيهانشا"
+         }
+      ]
    },
    {
       "name": "Migori",
       "countryCode": "KE",
       "stateCode": "27",
       "latitude": "-1.06343000",
-      "longitude": "34.47313000"
+      "longitude": "34.47313000",
+      "locales": [
+         {
+            "AR": "ميجوري"
+         }
+      ]
    }
 ]

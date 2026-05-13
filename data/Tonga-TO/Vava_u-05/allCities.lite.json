@@ -2,6 +2,11 @@
    {
       "name": "Neiafu",
       "countryCode": "TO",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "نيافو"
+         }
+      ]
    }
 ]

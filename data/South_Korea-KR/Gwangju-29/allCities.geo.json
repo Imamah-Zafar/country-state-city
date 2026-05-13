@@ -4,20 +4,35 @@
       "countryCode": "KR",
       "stateCode": "29",
       "latitude": "35.15472000",
-      "longitude": "126.91556000"
+      "longitude": "126.91556000",
+      "locales": [
+         {
+            "AR": "غوانغجو"
+         }
+      ]
    },
    {
       "name": "Gwangsan-gu",
       "countryCode": "KR",
       "stateCode": "29",
       "latitude": "35.16158000",
-      "longitude": "126.80810000"
+      "longitude": "126.80810000",
+      "locales": [
+         {
+            "AR": "جوانجسان غو"
+         }
+      ]
    },
    {
       "name": "Masan",
       "countryCode": "KR",
       "stateCode": "29",
       "latitude": "35.12725000",
-      "longitude": "126.83149000"
+      "longitude": "126.83149000",
+      "locales": [
+         {
+            "AR": "ماسان"
+         }
+      ]
    }
 ]

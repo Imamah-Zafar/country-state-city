@@ -2,41 +2,81 @@
    {
       "name": "Beaufort",
       "countryCode": "LU",
-      "stateCode": "EC"
+      "stateCode": "EC",
+      "locales": [
+         {
+            "AR": "بوفورت"
+         }
+      ]
    },
    {
       "name": "Bech",
       "countryCode": "LU",
-      "stateCode": "EC"
+      "stateCode": "EC",
+      "locales": [
+         {
+            "AR": "بيك"
+         }
+      ]
    },
    {
       "name": "Berdorf",
       "countryCode": "LU",
-      "stateCode": "EC"
+      "stateCode": "EC",
+      "locales": [
+         {
+            "AR": "بيردورف"
+         }
+      ]
    },
    {
       "name": "Consdorf",
       "countryCode": "LU",
-      "stateCode": "EC"
+      "stateCode": "EC",
+      "locales": [
+         {
+            "AR": "كونسدورف"
+         }
+      ]
    },
    {
       "name": "Echternach",
       "countryCode": "LU",
-      "stateCode": "EC"
+      "stateCode": "EC",
+      "locales": [
+         {
+            "AR": "إيتشتيرناخ"
+         }
+      ]
    },
    {
       "name": "Mompach",
       "countryCode": "LU",
-      "stateCode": "EC"
+      "stateCode": "EC",
+      "locales": [
+         {
+            "AR": "مومباتش"
+         }
+      ]
    },
    {
       "name": "Rosport",
       "countryCode": "LU",
-      "stateCode": "EC"
+      "stateCode": "EC",
+      "locales": [
+         {
+            "AR": "روسبورت"
+         }
+      ]
    },
    {
       "name": "Waldbillig",
       "countryCode": "LU",
-      "stateCode": "EC"
+      "stateCode": "EC",
+      "locales": [
+         {
+            "AR": "والدبيليج"
+         }
+      ]
    }
 ]

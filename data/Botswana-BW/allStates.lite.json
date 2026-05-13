@@ -2,51 +2,101 @@
    {
       "name": "Central District",
       "isoCode": "CE",
-      "countryCode": "BW"
+      "countryCode": "BW",
+      "locales": [
+         {
+            "AR": "المنطقة الوسطى"
+         }
+      ]
    },
    {
       "name": "Ghanzi District",
       "isoCode": "GH",
-      "countryCode": "BW"
+      "countryCode": "BW",
+      "locales": [
+         {
+            "AR": "منطقة غانزي"
+         }
+      ]
    },
    {
       "name": "Kgalagadi District",
       "isoCode": "KG",
-      "countryCode": "BW"
+      "countryCode": "BW",
+      "locales": [
+         {
+            "AR": "منطقة كجالاجادي"
+         }
+      ]
    },
    {
       "name": "Kgatleng District",
       "isoCode": "KL",
-      "countryCode": "BW"
+      "countryCode": "BW",
+      "locales": [
+         {
+            "AR": "منطقة كجاتلينج"
+         }
+      ]
    },
    {
       "name": "Kweneng District",
       "isoCode": "KW",
-      "countryCode": "BW"
+      "countryCode": "BW",
+      "locales": [
+         {
+            "AR": "منطقة كوينينج"
+         }
+      ]
    },
    {
       "name": "North-East District",
       "isoCode": "NE",
-      "countryCode": "BW"
+      "countryCode": "BW",
+      "locales": [
+         {
+            "AR": "المنطقة الشمالية الشرقية"
+         }
+      ]
    },
    {
       "name": "Ngamiland",
       "isoCode": "NG",
-      "countryCode": "BW"
+      "countryCode": "BW",
+      "locales": [
+         {
+            "AR": "نجاميلاند"
+         }
+      ]
    },
    {
       "name": "North-West District",
       "isoCode": "NW",
-      "countryCode": "BW"
+      "countryCode": "BW",
+      "locales": [
+         {
+            "AR": "المنطقة الشمالية الغربية"
+         }
+      ]
    },
    {
       "name": "South-East District",
       "isoCode": "SE",
-      "countryCode": "BW"
+      "countryCode": "BW",
+      "locales": [
+         {
+            "AR": "المنطقة الجنوبية الشرقية"
+         }
+      ]
    },
    {
       "name": "Southern District",
       "isoCode": "SO",
-      "countryCode": "BW"
+      "countryCode": "BW",
+      "locales": [
+         {
+            "AR": "المنطقة الجنوبية"
+         }
+      ]
    }
 ]

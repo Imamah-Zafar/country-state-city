@@ -2,11 +2,21 @@
    {
       "name": "Ghormach",
       "countryCode": "AF",
-      "stateCode": "BDG"
+      "stateCode": "BDG",
+      "locales": [
+         {
+            "AR": "جورماش"
+         }
+      ]
    },
    {
       "name": "Qala i Naw",
       "countryCode": "AF",
-      "stateCode": "BDG"
+      "stateCode": "BDG",
+      "locales": [
+         {
+            "AR": "قلعة وناو"
+         }
+      ]
    }
 ]

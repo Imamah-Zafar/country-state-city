@@ -2,6 +2,11 @@
    {
       "name": "Eschen",
       "countryCode": "LI",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "إشن"
+         }
+      ]
    }
 ]

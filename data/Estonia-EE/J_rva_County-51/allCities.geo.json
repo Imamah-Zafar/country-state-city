@@ -4,48 +4,83 @@
       "countryCode": "EE",
       "stateCode": "51",
       "latitude": "59.03861000",
-      "longitude": "25.88639000"
+      "longitude": "25.88639000",
+      "locales": [
+         {
+            "AR": "يارفا جاني"
+         }
+      ]
    },
    {
       "name": "Koeru",
       "countryCode": "EE",
       "stateCode": "51",
       "latitude": "58.96306000",
-      "longitude": "26.03083000"
+      "longitude": "26.03083000",
+      "locales": [
+         {
+            "AR": "كويرو"
+         }
+      ]
    },
    {
       "name": "Paide",
       "countryCode": "EE",
       "stateCode": "51",
       "latitude": "58.88556000",
-      "longitude": "25.55722000"
+      "longitude": "25.55722000",
+      "locales": [
+         {
+            "AR": "بايد"
+         }
+      ]
    },
    {
       "name": "Paide linn",
       "countryCode": "EE",
       "stateCode": "51",
       "latitude": "58.88504000",
-      "longitude": "25.56021000"
+      "longitude": "25.56021000",
+      "locales": [
+         {
+            "AR": "بايد لين"
+         }
+      ]
    },
    {
       "name": "Särevere",
       "countryCode": "EE",
       "stateCode": "51",
       "latitude": "58.79000000",
-      "longitude": "25.42806000"
+      "longitude": "25.42806000",
+      "locales": [
+         {
+            "AR": "سريفير"
+         }
+      ]
    },
    {
       "name": "Türi",
       "countryCode": "EE",
       "stateCode": "51",
       "latitude": "58.80861000",
-      "longitude": "25.43250000"
+      "longitude": "25.43250000",
+      "locales": [
+         {
+            "AR": "توري"
+         }
+      ]
    },
    {
       "name": "Türi vald",
       "countryCode": "EE",
       "stateCode": "51",
       "latitude": "58.74143000",
-      "longitude": "25.46443000"
+      "longitude": "25.46443000",
+      "locales": [
+         {
+            "AR": "توري فالد"
+         }
+      ]
    }
 ]

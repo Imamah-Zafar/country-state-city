@@ -2,31 +2,61 @@
    {
       "name": "Arta Region",
       "isoCode": "AR",
-      "countryCode": "DJ"
+      "countryCode": "DJ",
+      "locales": [
+         {
+            "AR": "منطقة ارتا"
+         }
+      ]
    },
    {
       "name": "Ali Sabieh Region",
       "isoCode": "AS",
-      "countryCode": "DJ"
+      "countryCode": "DJ",
+      "locales": [
+         {
+            "AR": "منطقة علي صبيح"
+         }
+      ]
    },
    {
       "name": "Dikhil Region",
       "isoCode": "DI",
-      "countryCode": "DJ"
+      "countryCode": "DJ",
+      "locales": [
+         {
+            "AR": "منطقة دخيل"
+         }
+      ]
    },
    {
       "name": "Djibouti",
       "isoCode": "DJ",
-      "countryCode": "DJ"
+      "countryCode": "DJ",
+      "locales": [
+         {
+            "AR": "جيبوتي"
+         }
+      ]
    },
    {
       "name": "Obock Region",
       "isoCode": "OB",
-      "countryCode": "DJ"
+      "countryCode": "DJ",
+      "locales": [
+         {
+            "AR": "منطقة أوبوك"
+         }
+      ]
    },
    {
       "name": "Tadjourah Region",
       "isoCode": "TA",
-      "countryCode": "DJ"
+      "countryCode": "DJ",
+      "locales": [
+         {
+            "AR": "منطقة تاجورة"
+         }
+      ]
    }
 ]

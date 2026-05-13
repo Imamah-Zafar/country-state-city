@@ -4,76 +4,131 @@
       "countryCode": "AL",
       "stateCode": "SH",
       "latitude": "42.36798000",
-      "longitude": "19.58977000"
+      "longitude": "19.58977000",
+      "locales": [
+         {
+            "AR": "باشكيا ماليسي إي مادهي"
+         }
+      ]
    },
    {
       "name": "Bashkia Pukë",
       "countryCode": "AL",
       "stateCode": "SH",
       "latitude": "42.02997000",
-      "longitude": "19.92778000"
+      "longitude": "19.92778000",
+      "locales": [
+         {
+            "AR": "باشكيا بوكي"
+         }
+      ]
    },
    {
       "name": "Bashkia Vau i Dejës",
       "countryCode": "AL",
       "stateCode": "SH",
       "latitude": "42.04834000",
-      "longitude": "19.69999000"
+      "longitude": "19.69999000",
+      "locales": [
+         {
+            "AR": "باشكيا فاو إي ديجيس"
+         }
+      ]
    },
    {
       "name": "Fushë-Arrëz",
       "countryCode": "AL",
       "stateCode": "SH",
       "latitude": "42.06222000",
-      "longitude": "20.01667000"
+      "longitude": "20.01667000",
+      "locales": [
+         {
+            "AR": "فوشي أريز"
+         }
+      ]
    },
    {
       "name": "Koplik",
       "countryCode": "AL",
       "stateCode": "SH",
       "latitude": "42.21361000",
-      "longitude": "19.43639000"
+      "longitude": "19.43639000",
+      "locales": [
+         {
+            "AR": "كوبليك"
+         }
+      ]
    },
    {
       "name": "Pukë",
       "countryCode": "AL",
       "stateCode": "SH",
       "latitude": "42.04444000",
-      "longitude": "19.89972000"
+      "longitude": "19.89972000",
+      "locales": [
+         {
+            "AR": "تقيؤ"
+         }
+      ]
    },
    {
       "name": "Rrethi i Malësia e Madhe",
       "countryCode": "AL",
       "stateCode": "SH",
       "latitude": "42.33333000",
-      "longitude": "19.58333000"
+      "longitude": "19.58333000",
+      "locales": [
+         {
+            "AR": "Rrethi i Malësia e Madhe"
+         }
+      ]
    },
    {
       "name": "Rrethi i Shkodrës",
       "countryCode": "AL",
       "stateCode": "SH",
       "latitude": "42.06917000",
-      "longitude": "19.53506000"
+      "longitude": "19.53506000",
+      "locales": [
+         {
+            "AR": "ريثي وشكودريس"
+         }
+      ]
    },
    {
       "name": "Shkodër",
       "countryCode": "AL",
       "stateCode": "SH",
       "latitude": "42.06828000",
-      "longitude": "19.51258000"
+      "longitude": "19.51258000",
+      "locales": [
+         {
+            "AR": "شكودر"
+         }
+      ]
    },
    {
       "name": "Vau i Dejës",
       "countryCode": "AL",
       "stateCode": "SH",
       "latitude": "42.01000000",
-      "longitude": "19.62472000"
+      "longitude": "19.62472000",
+      "locales": [
+         {
+            "AR": "فاو و ديجيس"
+         }
+      ]
    },
    {
       "name": "Vukatanë",
       "countryCode": "AL",
       "stateCode": "SH",
       "latitude": "42.02806000",
-      "longitude": "19.54778000"
+      "longitude": "19.54778000",
+      "locales": [
+         {
+            "AR": "فوكاتاني"
+         }
+      ]
    }
 ]

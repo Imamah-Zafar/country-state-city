@@ -2,16 +2,31 @@
    {
       "name": "Berriane",
       "countryCode": "DZ",
-      "stateCode": "47"
+      "stateCode": "47",
+      "locales": [
+         {
+            "AR": "بيرياني"
+         }
+      ]
    },
    {
       "name": "Ghardaïa",
       "countryCode": "DZ",
-      "stateCode": "47"
+      "stateCode": "47",
+      "locales": [
+         {
+            "AR": "غرداية"
+         }
+      ]
    },
    {
       "name": "Metlili Chaamba",
       "countryCode": "DZ",
-      "stateCode": "47"
+      "stateCode": "47",
+      "locales": [
+         {
+            "AR": "ميتليلي تشامبا"
+         }
+      ]
    }
 ]

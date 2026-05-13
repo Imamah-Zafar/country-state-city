@@ -2,11 +2,21 @@
    {
       "name": "Grosuplje",
       "countryCode": "SI",
-      "stateCode": "032"
+      "stateCode": "032",
+      "locales": [
+         {
+            "AR": "مجموعة"
+         }
+      ]
    },
    {
       "name": "Šmarje-Sap",
       "countryCode": "SI",
-      "stateCode": "032"
+      "stateCode": "032",
+      "locales": [
+         {
+            "AR": "سمارجي ساب"
+         }
+      ]
    }
 ]

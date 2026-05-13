@@ -2,11 +2,21 @@
    {
       "name": "Danilovgrad",
       "countryCode": "ME",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "دانيلوفغراد"
+         }
+      ]
    },
    {
       "name": "Spuž",
       "countryCode": "ME",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "سبوز"
+         }
+      ]
    }
 ]

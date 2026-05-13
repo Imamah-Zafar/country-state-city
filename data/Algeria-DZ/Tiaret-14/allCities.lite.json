@@ -2,36 +2,71 @@
    {
       "name": "Djebilet Rosfa",
       "countryCode": "DZ",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "جبيلت الرصافة"
+         }
+      ]
    },
    {
       "name": "Frenda",
       "countryCode": "DZ",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "فريندا"
+         }
+      ]
    },
    {
       "name": "Ksar Chellala",
       "countryCode": "DZ",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "قصر شلالة"
+         }
+      ]
    },
    {
       "name": "Mehdia daira de meghila",
       "countryCode": "DZ",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "المهدية دائرة المغيلة"
+         }
+      ]
    },
    {
       "name": "Sougueur",
       "countryCode": "DZ",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "سوجور"
+         }
+      ]
    },
    {
       "name": "Tiaret",
       "countryCode": "DZ",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "تيارت"
+         }
+      ]
    },
    {
       "name": "’Aïn Deheb",
       "countryCode": "DZ",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "عين دهب"
+         }
+      ]
    }
 ]

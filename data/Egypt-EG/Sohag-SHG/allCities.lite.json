@@ -2,46 +2,91 @@
    {
       "name": "Akhmīm",
       "countryCode": "EG",
-      "stateCode": "SHG"
+      "stateCode": "SHG",
+      "locales": [
+         {
+            "AR": "اخميم"
+         }
+      ]
    },
    {
       "name": "Al Balyanā",
       "countryCode": "EG",
-      "stateCode": "SHG"
+      "stateCode": "SHG",
+      "locales": [
+         {
+            "AR": "البلينا"
+         }
+      ]
    },
    {
       "name": "Al Manshāh",
       "countryCode": "EG",
-      "stateCode": "SHG"
+      "stateCode": "SHG",
+      "locales": [
+         {
+            "AR": "المنشاه"
+         }
+      ]
    },
    {
       "name": "Jirjā",
       "countryCode": "EG",
-      "stateCode": "SHG"
+      "stateCode": "SHG",
+      "locales": [
+         {
+            "AR": "جرجا"
+         }
+      ]
    },
    {
       "name": "Juhaynah",
       "countryCode": "EG",
-      "stateCode": "SHG"
+      "stateCode": "SHG",
+      "locales": [
+         {
+            "AR": "جهينة"
+         }
+      ]
    },
    {
       "name": "Markaz Jirjā",
       "countryCode": "EG",
-      "stateCode": "SHG"
+      "stateCode": "SHG",
+      "locales": [
+         {
+            "AR": "مركز جرجا"
+         }
+      ]
    },
    {
       "name": "Markaz Sūhāj",
       "countryCode": "EG",
-      "stateCode": "SHG"
+      "stateCode": "SHG",
+      "locales": [
+         {
+            "AR": "مركز سوهاج"
+         }
+      ]
    },
    {
       "name": "Sohag",
       "countryCode": "EG",
-      "stateCode": "SHG"
+      "stateCode": "SHG",
+      "locales": [
+         {
+            "AR": "سوهاج"
+         }
+      ]
    },
    {
       "name": "Ţahţā",
       "countryCode": "EG",
-      "stateCode": "SHG"
+      "stateCode": "SHG",
+      "locales": [
+         {
+            "AR": "طهطا"
+         }
+      ]
    }
 ]

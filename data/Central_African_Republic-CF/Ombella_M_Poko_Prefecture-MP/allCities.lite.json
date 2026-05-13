@@ -2,16 +2,31 @@
    {
       "name": "Bimbo",
       "countryCode": "CF",
-      "stateCode": "MP"
+      "stateCode": "MP",
+      "locales": [
+         {
+            "AR": "بيمبو"
+         }
+      ]
    },
    {
       "name": "Boali",
       "countryCode": "CF",
-      "stateCode": "MP"
+      "stateCode": "MP",
+      "locales": [
+         {
+            "AR": "بوالي"
+         }
+      ]
    },
    {
       "name": "Damara",
       "countryCode": "CF",
-      "stateCode": "MP"
+      "stateCode": "MP",
+      "locales": [
+         {
+            "AR": "دامارا"
+         }
+      ]
    }
 ]

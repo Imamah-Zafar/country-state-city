@@ -4,90 +4,155 @@
       "countryCode": "IN",
       "stateCode": "MN",
       "latitude": "24.60769000",
-      "longitude": "93.77998000"
+      "longitude": "93.77998000",
+      "locales": [
+         {
+            "AR": "بيشنوبور"
+         }
+      ]
    },
    {
       "name": "Churachandpur",
       "countryCode": "IN",
       "stateCode": "MN",
       "latitude": "24.33333000",
-      "longitude": "93.68333000"
+      "longitude": "93.68333000",
+      "locales": [
+         {
+            "AR": "تشوراشاندبور"
+         }
+      ]
    },
    {
       "name": "Imphal",
       "countryCode": "IN",
       "stateCode": "MN",
       "latitude": "24.80805000",
-      "longitude": "93.94420000"
+      "longitude": "93.94420000",
+      "locales": [
+         {
+            "AR": "امفال"
+         }
+      ]
    },
    {
       "name": "Kakching",
       "countryCode": "IN",
       "stateCode": "MN",
       "latitude": "24.49820000",
-      "longitude": "93.98126000"
+      "longitude": "93.98126000",
+      "locales": [
+         {
+            "AR": "كاكشينج"
+         }
+      ]
    },
    {
       "name": "Mayang Imphal",
       "countryCode": "IN",
       "stateCode": "MN",
       "latitude": "24.60998000",
-      "longitude": "93.88873000"
+      "longitude": "93.88873000",
+      "locales": [
+         {
+            "AR": "مايانج امفال"
+         }
+      ]
    },
    {
       "name": "Moirang",
       "countryCode": "IN",
       "stateCode": "MN",
       "latitude": "24.49750000",
-      "longitude": "93.77791000"
+      "longitude": "93.77791000",
+      "locales": [
+         {
+            "AR": "مويرانج"
+         }
+      ]
    },
    {
       "name": "Phek",
       "countryCode": "IN",
       "stateCode": "MN",
       "latitude": "25.66667000",
-      "longitude": "94.50000000"
+      "longitude": "94.50000000",
+      "locales": [
+         {
+            "AR": "بيك"
+         }
+      ]
    },
    {
       "name": "Senapati",
       "countryCode": "IN",
       "stateCode": "MN",
       "latitude": "25.26705000",
-      "longitude": "94.02237000"
+      "longitude": "94.02237000",
+      "locales": [
+         {
+            "AR": "سيناباتي"
+         }
+      ]
    },
    {
       "name": "Tamenglong",
       "countryCode": "IN",
       "stateCode": "MN",
       "latitude": "24.97548000",
-      "longitude": "93.51563000"
+      "longitude": "93.51563000",
+      "locales": [
+         {
+            "AR": "تامنج لونج"
+         }
+      ]
    },
    {
       "name": "Thoubal",
       "countryCode": "IN",
       "stateCode": "MN",
       "latitude": "24.62205000",
-      "longitude": "94.01001000"
+      "longitude": "94.01001000",
+      "locales": [
+         {
+            "AR": "ثوبال"
+         }
+      ]
    },
    {
       "name": "Ukhrul",
       "countryCode": "IN",
       "stateCode": "MN",
       "latitude": "25.04828000",
-      "longitude": "94.35883000"
+      "longitude": "94.35883000",
+      "locales": [
+         {
+            "AR": "أوكرول"
+         }
+      ]
    },
    {
       "name": "Wangjing",
       "countryCode": "IN",
       "stateCode": "MN",
       "latitude": "24.58921000",
-      "longitude": "94.06386000"
+      "longitude": "94.06386000",
+      "locales": [
+         {
+            "AR": "وانغجينغ"
+         }
+      ]
    },
    {
       "name": "Yairipok",
       "countryCode": "IN",
       "stateCode": "MN",
       "latitude": "24.67792000",
-      "longitude": "94.04767000"
+      "longitude": "94.04767000",
+      "locales": [
+         {
+            "AR": "ييريبوك"
+         }
+      ]
    }
 ]

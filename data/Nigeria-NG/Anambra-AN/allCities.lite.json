@@ -2,61 +2,121 @@
    {
       "name": "Agulu",
       "countryCode": "NG",
-      "stateCode": "AN"
+      "stateCode": "AN",
+      "locales": [
+         {
+            "AR": "أغولو"
+         }
+      ]
    },
    {
       "name": "Atani",
       "countryCode": "NG",
-      "stateCode": "AN"
+      "stateCode": "AN",
+      "locales": [
+         {
+            "AR": "أتاني"
+         }
+      ]
    },
    {
       "name": "Awka",
       "countryCode": "NG",
-      "stateCode": "AN"
+      "stateCode": "AN",
+      "locales": [
+         {
+            "AR": "أوكا"
+         }
+      ]
    },
    {
       "name": "Enugu-Ukwu",
       "countryCode": "NG",
-      "stateCode": "AN"
+      "stateCode": "AN",
+      "locales": [
+         {
+            "AR": "إينوجو أوكوو"
+         }
+      ]
    },
    {
       "name": "Igbo-Ukwu",
       "countryCode": "NG",
-      "stateCode": "AN"
+      "stateCode": "AN",
+      "locales": [
+         {
+            "AR": "الإيغبو أوكوو"
+         }
+      ]
    },
    {
       "name": "Ihiala",
       "countryCode": "NG",
-      "stateCode": "AN"
+      "stateCode": "AN",
+      "locales": [
+         {
+            "AR": "ايهيالا"
+         }
+      ]
    },
    {
       "name": "Nkpor",
       "countryCode": "NG",
-      "stateCode": "AN"
+      "stateCode": "AN",
+      "locales": [
+         {
+            "AR": "نكبور"
+         }
+      ]
    },
    {
       "name": "Nnewi",
       "countryCode": "NG",
-      "stateCode": "AN"
+      "stateCode": "AN",
+      "locales": [
+         {
+            "AR": "ننيوي"
+         }
+      ]
    },
    {
       "name": "Onitsha",
       "countryCode": "NG",
-      "stateCode": "AN"
+      "stateCode": "AN",
+      "locales": [
+         {
+            "AR": "اونيتشا"
+         }
+      ]
    },
    {
       "name": "Ozubulu",
       "countryCode": "NG",
-      "stateCode": "AN"
+      "stateCode": "AN",
+      "locales": [
+         {
+            "AR": "أوزوبولو"
+         }
+      ]
    },
    {
       "name": "Uga",
       "countryCode": "NG",
-      "stateCode": "AN"
+      "stateCode": "AN",
+      "locales": [
+         {
+            "AR": "أوجا"
+         }
+      ]
    },
    {
       "name": "Uruobo-Okija",
       "countryCode": "NG",
-      "stateCode": "AN"
+      "stateCode": "AN",
+      "locales": [
+         {
+            "AR": "أوروبو أوكيجا"
+         }
+      ]
    }
 ]

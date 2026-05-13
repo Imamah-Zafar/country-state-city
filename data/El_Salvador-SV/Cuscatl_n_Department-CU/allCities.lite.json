@@ -2,26 +2,51 @@
    {
       "name": "Cojutepeque",
       "countryCode": "SV",
-      "stateCode": "CU"
+      "stateCode": "CU",
+      "locales": [
+         {
+            "AR": "كوجوتيبيك"
+         }
+      ]
    },
    {
       "name": "San Martín",
       "countryCode": "SV",
-      "stateCode": "CU"
+      "stateCode": "CU",
+      "locales": [
+         {
+            "AR": "سان مارتن"
+         }
+      ]
    },
    {
       "name": "Suchitoto",
       "countryCode": "SV",
-      "stateCode": "CU"
+      "stateCode": "CU",
+      "locales": [
+         {
+            "AR": "سوشيتوتو"
+         }
+      ]
    },
    {
       "name": "Tecoluca",
       "countryCode": "SV",
-      "stateCode": "CU"
+      "stateCode": "CU",
+      "locales": [
+         {
+            "AR": "تيكولوكا"
+         }
+      ]
    },
    {
       "name": "Tenancingo",
       "countryCode": "SV",
-      "stateCode": "CU"
+      "stateCode": "CU",
+      "locales": [
+         {
+            "AR": "Tenancingo"
+         }
+      ]
    }
 ]

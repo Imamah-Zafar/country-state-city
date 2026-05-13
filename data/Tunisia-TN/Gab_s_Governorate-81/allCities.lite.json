@@ -2,21 +2,41 @@
    {
       "name": "Bou Attouche",
       "countryCode": "TN",
-      "stateCode": "81"
+      "stateCode": "81",
+      "locales": [
+         {
+            "AR": "بو عطوش"
+         }
+      ]
    },
    {
       "name": "El Hamma",
       "countryCode": "TN",
-      "stateCode": "81"
+      "stateCode": "81",
+      "locales": [
+         {
+            "AR": "الحامة"
+         }
+      ]
    },
    {
       "name": "Gabès",
       "countryCode": "TN",
-      "stateCode": "81"
+      "stateCode": "81",
+      "locales": [
+         {
+            "AR": "قابس"
+         }
+      ]
    },
    {
       "name": "Matmata",
       "countryCode": "TN",
-      "stateCode": "81"
+      "stateCode": "81",
+      "locales": [
+         {
+            "AR": "مطماطة"
+         }
+      ]
    }
 ]

@@ -2,11 +2,21 @@
    {
       "name": "Catió",
       "countryCode": "GW",
-      "stateCode": "TO"
+      "stateCode": "TO",
+      "locales": [
+         {
+            "AR": "كاتيو"
+         }
+      ]
    },
    {
       "name": "Quebo",
       "countryCode": "GW",
-      "stateCode": "TO"
+      "stateCode": "TO",
+      "locales": [
+         {
+            "AR": "كيبو"
+         }
+      ]
    }
 ]

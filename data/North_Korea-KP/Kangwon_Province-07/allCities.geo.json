@@ -4,34 +4,59 @@
       "countryCode": "KP",
       "stateCode": "07",
       "latitude": "39.04250000",
-      "longitude": "127.52389000"
+      "longitude": "127.52389000",
+      "locales": [
+         {
+            "AR": "أنبين-ŭp"
+         }
+      ]
    },
    {
       "name": "Hoeyang",
       "countryCode": "KP",
       "stateCode": "07",
       "latitude": "38.71028000",
-      "longitude": "127.59833000"
+      "longitude": "127.59833000",
+      "locales": [
+         {
+            "AR": "هويانغ"
+         }
+      ]
    },
    {
       "name": "Kosan",
       "countryCode": "KP",
       "stateCode": "07",
       "latitude": "38.85583000",
-      "longitude": "127.41806000"
+      "longitude": "127.41806000",
+      "locales": [
+         {
+            "AR": "كوسان"
+         }
+      ]
    },
    {
       "name": "T’ongch’ŏn-ŭp",
       "countryCode": "KP",
       "stateCode": "07",
       "latitude": "38.95389000",
-      "longitude": "127.89167000"
+      "longitude": "127.89167000",
+      "locales": [
+         {
+            "AR": "T'ongch’ŏn-ŭp"
+         }
+      ]
    },
    {
       "name": "Wŏnsan",
       "countryCode": "KP",
       "stateCode": "07",
       "latitude": "39.15278000",
-      "longitude": "127.44361000"
+      "longitude": "127.44361000",
+      "locales": [
+         {
+            "AR": "ونسان"
+         }
+      ]
    }
 ]

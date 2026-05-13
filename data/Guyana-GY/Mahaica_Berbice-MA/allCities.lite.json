@@ -2,11 +2,21 @@
    {
       "name": "Mahaicony Village",
       "countryCode": "GY",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "قرية ماهايكوني"
+         }
+      ]
    },
    {
       "name": "Rosignol",
       "countryCode": "GY",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "روسينول"
+         }
+      ]
    }
 ]

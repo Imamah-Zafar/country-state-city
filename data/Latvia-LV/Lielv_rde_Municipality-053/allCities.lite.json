@@ -2,6 +2,11 @@
    {
       "name": "Lielvārde",
       "countryCode": "LV",
-      "stateCode": "053"
+      "stateCode": "053",
+      "locales": [
+         {
+            "AR": "ليلفاردي"
+         }
+      ]
    }
 ]

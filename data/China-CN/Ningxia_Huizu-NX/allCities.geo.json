@@ -4,48 +4,83 @@
       "countryCode": "CN",
       "stateCode": "NX",
       "latitude": "39.04194000",
-      "longitude": "106.39583000"
+      "longitude": "106.39583000",
+      "locales": [
+         {
+            "AR": "داووكو"
+         }
+      ]
    },
    {
       "name": "Dongta",
       "countryCode": "CN",
       "stateCode": "NX",
       "latitude": "38.08140000",
-      "longitude": "106.34444000"
+      "longitude": "106.34444000",
+      "locales": [
+         {
+            "AR": "دونجتا"
+         }
+      ]
    },
    {
       "name": "Shitanjing",
       "countryCode": "CN",
       "stateCode": "NX",
       "latitude": "39.23417000",
-      "longitude": "106.34389000"
+      "longitude": "106.34389000",
+      "locales": [
+         {
+            "AR": "شيتانجينغ"
+         }
+      ]
    },
    {
       "name": "Shizuishan",
       "countryCode": "CN",
       "stateCode": "NX",
       "latitude": "39.23333000",
-      "longitude": "106.76944000"
+      "longitude": "106.76944000",
+      "locales": [
+         {
+            "AR": "شيزويشان"
+         }
+      ]
    },
    {
       "name": "Wuzhong",
       "countryCode": "CN",
       "stateCode": "NX",
       "latitude": "37.98670000",
-      "longitude": "106.20100000"
+      "longitude": "106.20100000",
+      "locales": [
+         {
+            "AR": "ووتشونغ"
+         }
+      ]
    },
    {
       "name": "Yinchuan",
       "countryCode": "CN",
       "stateCode": "NX",
       "latitude": "38.46806000",
-      "longitude": "106.27306000"
+      "longitude": "106.27306000",
+      "locales": [
+         {
+            "AR": "ينتشوان"
+         }
+      ]
    },
    {
       "name": "Zhongwei",
       "countryCode": "CN",
       "stateCode": "NX",
       "latitude": "37.51129000",
-      "longitude": "105.19067000"
+      "longitude": "105.19067000",
+      "locales": [
+         {
+            "AR": "تشونغوي"
+         }
+      ]
    }
 ]

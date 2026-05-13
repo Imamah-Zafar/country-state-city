@@ -2,46 +2,91 @@
    {
       "name": "Acquaviva",
       "isoCode": "01",
-      "countryCode": "SM"
+      "countryCode": "SM",
+      "locales": [
+         {
+            "AR": "أكوافيفا"
+         }
+      ]
    },
    {
       "name": "Chiesanuova",
       "isoCode": "02",
-      "countryCode": "SM"
+      "countryCode": "SM",
+      "locales": [
+         {
+            "AR": "تشيسانوفا"
+         }
+      ]
    },
    {
       "name": "Domagnano",
       "isoCode": "03",
-      "countryCode": "SM"
+      "countryCode": "SM",
+      "locales": [
+         {
+            "AR": "دومانيانو"
+         }
+      ]
    },
    {
       "name": "Faetano",
       "isoCode": "04",
-      "countryCode": "SM"
+      "countryCode": "SM",
+      "locales": [
+         {
+            "AR": "فايتانو"
+         }
+      ]
    },
    {
       "name": "Fiorentino",
       "isoCode": "05",
-      "countryCode": "SM"
+      "countryCode": "SM",
+      "locales": [
+         {
+            "AR": "فيورنتينو"
+         }
+      ]
    },
    {
       "name": "Borgo Maggiore",
       "isoCode": "06",
-      "countryCode": "SM"
+      "countryCode": "SM",
+      "locales": [
+         {
+            "AR": "بورجو ماجيوري"
+         }
+      ]
    },
    {
       "name": "San Marino",
       "isoCode": "07",
-      "countryCode": "SM"
+      "countryCode": "SM",
+      "locales": [
+         {
+            "AR": "سان مارينو"
+         }
+      ]
    },
    {
       "name": "Montegiardino",
       "isoCode": "08",
-      "countryCode": "SM"
+      "countryCode": "SM",
+      "locales": [
+         {
+            "AR": "مونتيجياردينو"
+         }
+      ]
    },
    {
       "name": "Serravalle",
       "isoCode": "09",
-      "countryCode": "SM"
+      "countryCode": "SM",
+      "locales": [
+         {
+            "AR": "سيرافالي"
+         }
+      ]
    }
 ]

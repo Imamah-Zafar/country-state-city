@@ -2,16 +2,31 @@
    {
       "name": "Booué",
       "countryCode": "GA",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "باوي"
+         }
+      ]
    },
    {
       "name": "Makokou",
       "countryCode": "GA",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "ماكوكو"
+         }
+      ]
    },
    {
       "name": "Zadie",
       "countryCode": "GA",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "زادي"
+         }
+      ]
    }
 ]

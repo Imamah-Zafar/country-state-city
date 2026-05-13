@@ -2,31 +2,61 @@
    {
       "name": "Béja",
       "countryCode": "TN",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "باجة"
+         }
+      ]
    },
    {
       "name": "Délégation de Béja Nord",
       "countryCode": "TN",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "بعثة باجة الشمالية"
+         }
+      ]
    },
    {
       "name": "Goubellat",
       "countryCode": "TN",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "جوبيلات"
+         }
+      ]
    },
    {
       "name": "Medjez el Bab",
       "countryCode": "TN",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "مجاز الباب"
+         }
+      ]
    },
    {
       "name": "Tabursuq",
       "countryCode": "TN",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "تبرسوق"
+         }
+      ]
    },
    {
       "name": "Testour",
       "countryCode": "TN",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "تستور"
+         }
+      ]
    }
 ]

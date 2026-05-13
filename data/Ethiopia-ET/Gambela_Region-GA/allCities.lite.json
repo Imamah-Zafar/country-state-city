@@ -2,11 +2,21 @@
    {
       "name": "Administrative Zone 1",
       "countryCode": "ET",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "المنطقة الادارية 1"
+         }
+      ]
    },
    {
       "name": "Gambēla",
       "countryCode": "ET",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "غامبيلا"
+         }
+      ]
    }
 ]

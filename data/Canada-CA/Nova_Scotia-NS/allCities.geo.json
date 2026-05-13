@@ -4,300 +4,515 @@
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "45.83345000",
-      "longitude": "-64.19874000"
+      "longitude": "-64.19874000",
+      "locales": [
+         {
+            "AR": "امهرست"
+         }
+      ]
    },
    {
       "name": "Annapolis County",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "44.58345000",
-      "longitude": "-65.16551000"
+      "longitude": "-65.16551000",
+      "locales": [
+         {
+            "AR": "مقاطعة أنابوليس"
+         }
+      ]
    },
    {
       "name": "Antigonish",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "45.61685000",
-      "longitude": "-61.99858000"
+      "longitude": "-61.99858000",
+      "locales": [
+         {
+            "AR": "أنتيجونيش"
+         }
+      ]
    },
    {
       "name": "Berwick",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "45.05015000",
-      "longitude": "-64.73208000"
+      "longitude": "-64.73208000",
+      "locales": [
+         {
+            "AR": "بيرويك"
+         }
+      ]
    },
    {
       "name": "Bridgewater",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "44.37856000",
-      "longitude": "-64.51882000"
+      "longitude": "-64.51882000",
+      "locales": [
+         {
+            "AR": "بريدجووتر"
+         }
+      ]
    },
    {
       "name": "Cape Breton County",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "46.00014000",
-      "longitude": "-60.31516000"
+      "longitude": "-60.31516000",
+      "locales": [
+         {
+            "AR": "مقاطعة كيب بريتون"
+         }
+      ]
    },
    {
       "name": "Chester",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "44.54225000",
-      "longitude": "-64.23891000"
+      "longitude": "-64.23891000",
+      "locales": [
+         {
+            "AR": "تشيستر"
+         }
+      ]
    },
    {
       "name": "Colchester",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "45.33345000",
-      "longitude": "-63.24868000"
+      "longitude": "-63.24868000",
+      "locales": [
+         {
+            "AR": "كولشيستر"
+         }
+      ]
    },
    {
       "name": "Cole Harbour",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "44.67244000",
-      "longitude": "-63.47506000"
+      "longitude": "-63.47506000",
+      "locales": [
+         {
+            "AR": "كول هاربور"
+         }
+      ]
    },
    {
       "name": "Cow Bay",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "44.63141000",
-      "longitude": "-63.43218000"
+      "longitude": "-63.43218000",
+      "locales": [
+         {
+            "AR": "خليج البقرة"
+         }
+      ]
    },
    {
       "name": "Dartmouth",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "44.67134000",
-      "longitude": "-63.57719000"
+      "longitude": "-63.57719000",
+      "locales": [
+         {
+            "AR": "دارتموث"
+         }
+      ]
    },
    {
       "name": "Digby",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "44.62188000",
-      "longitude": "-65.75860000"
+      "longitude": "-65.75860000",
+      "locales": [
+         {
+            "AR": "ديجبي"
+         }
+      ]
    },
    {
       "name": "Digby County",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "44.36685000",
-      "longitude": "-65.69884000"
+      "longitude": "-65.69884000",
+      "locales": [
+         {
+            "AR": "مقاطعة ديجبي"
+         }
+      ]
    },
    {
       "name": "English Corner",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "44.73345000",
-      "longitude": "-63.78201000"
+      "longitude": "-63.78201000",
+      "locales": [
+         {
+            "AR": "ركن اللغة الإنجليزية"
+         }
+      ]
    },
    {
       "name": "Eskasoni 3",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "45.94522000",
-      "longitude": "-60.61617000"
+      "longitude": "-60.61617000",
+      "locales": [
+         {
+            "AR": "اسكاسوني 3"
+         }
+      ]
    },
    {
       "name": "Fall River",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "44.81685000",
-      "longitude": "-63.61540000"
+      "longitude": "-63.61540000",
+      "locales": [
+         {
+            "AR": "نهر الخريف"
+         }
+      ]
    },
    {
       "name": "Glace Bay",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "46.19695000",
-      "longitude": "-59.95698000"
+      "longitude": "-59.95698000",
+      "locales": [
+         {
+            "AR": "خليج جلايس"
+         }
+      ]
    },
    {
       "name": "Greenwood",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "44.97413000",
-      "longitude": "-64.93169000"
+      "longitude": "-64.93169000",
+      "locales": [
+         {
+            "AR": "غرينوود"
+         }
+      ]
    },
    {
       "name": "Halifax",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "44.64533000",
-      "longitude": "-63.57239000"
+      "longitude": "-63.57239000",
+      "locales": [
+         {
+            "AR": "هاليفاكس"
+         }
+      ]
    },
    {
       "name": "Hantsport",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "45.06685000",
-      "longitude": "-64.16544000"
+      "longitude": "-64.16544000",
+      "locales": [
+         {
+            "AR": "هانتسبورت"
+         }
+      ]
    },
    {
       "name": "Hayes Subdivision",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "45.05519000",
-      "longitude": "-64.58795000"
+      "longitude": "-64.58795000",
+      "locales": [
+         {
+            "AR": "تقسيم هايز"
+         }
+      ]
    },
    {
       "name": "Kentville",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "45.07710000",
-      "longitude": "-64.49605000"
+      "longitude": "-64.49605000",
+      "locales": [
+         {
+            "AR": "كنتفيل"
+         }
+      ]
    },
    {
       "name": "Lake Echo",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "44.73345000",
-      "longitude": "-63.38198000"
+      "longitude": "-63.38198000",
+      "locales": [
+         {
+            "AR": "بحيرة إيكو"
+         }
+      ]
    },
    {
       "name": "Lantz",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "44.98345000",
-      "longitude": "-63.48199000"
+      "longitude": "-63.48199000",
+      "locales": [
+         {
+            "AR": "لانتز"
+         }
+      ]
    },
    {
       "name": "Lower Sackville",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "44.77599000",
-      "longitude": "-63.67865000"
+      "longitude": "-63.67865000",
+      "locales": [
+         {
+            "AR": "ساكفيل السفلى"
+         }
+      ]
    },
    {
       "name": "Lunenburg",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "44.37847000",
-      "longitude": "-64.31658000"
+      "longitude": "-64.31658000",
+      "locales": [
+         {
+            "AR": "لونينبورج"
+         }
+      ]
    },
    {
       "name": "Middleton",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "44.94284000",
-      "longitude": "-65.07022000"
+      "longitude": "-65.07022000",
+      "locales": [
+         {
+            "AR": "ميدلتون"
+         }
+      ]
    },
    {
       "name": "New Glasgow",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "45.58344000",
-      "longitude": "-62.64863000"
+      "longitude": "-62.64863000",
+      "locales": [
+         {
+            "AR": "نيو جلاسكو"
+         }
+      ]
    },
    {
       "name": "Oxford",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "45.73345000",
-      "longitude": "-63.86542000"
+      "longitude": "-63.86542000",
+      "locales": [
+         {
+            "AR": "أكسفورد"
+         }
+      ]
    },
    {
       "name": "Parrsboro",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "45.40567000",
-      "longitude": "-64.32585000"
+      "longitude": "-64.32585000",
+      "locales": [
+         {
+            "AR": "بارسبورو"
+         }
+      ]
    },
    {
       "name": "Pictou",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "45.67875000",
-      "longitude": "-62.70936000"
+      "longitude": "-62.70936000",
+      "locales": [
+         {
+            "AR": "بيكتو"
+         }
+      ]
    },
    {
       "name": "Pictou County",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "45.50015000",
-      "longitude": "-62.58193000"
+      "longitude": "-62.58193000",
+      "locales": [
+         {
+            "AR": "مقاطعة بيكتو"
+         }
+      ]
    },
    {
       "name": "Port Hawkesbury",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "45.61685000",
-      "longitude": "-61.34853000"
+      "longitude": "-61.34853000",
+      "locales": [
+         {
+            "AR": "بورت هوكسبوري"
+         }
+      ]
    },
    {
       "name": "Port Williams",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "45.10015000",
-      "longitude": "-64.41546000"
+      "longitude": "-64.41546000",
+      "locales": [
+         {
+            "AR": "بورت ويليامز"
+         }
+      ]
    },
    {
       "name": "Princeville",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "45.76684000",
-      "longitude": "-61.29853000"
+      "longitude": "-61.29853000",
+      "locales": [
+         {
+            "AR": "برينسفيل"
+         }
+      ]
    },
    {
       "name": "Shelburne",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "43.76325000",
-      "longitude": "-65.32355000"
+      "longitude": "-65.32355000",
+      "locales": [
+         {
+            "AR": "شلبورن"
+         }
+      ]
    },
    {
       "name": "Springhill",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "45.65015000",
-      "longitude": "-64.04873000"
+      "longitude": "-64.04873000",
+      "locales": [
+         {
+            "AR": "سبرينجهيل"
+         }
+      ]
    },
    {
       "name": "Sydney",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "46.13510000",
-      "longitude": "-60.18310000"
+      "longitude": "-60.18310000",
+      "locales": [
+         {
+            "AR": "سيدني"
+         }
+      ]
    },
    {
       "name": "Sydney Mines",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "46.23669000",
-      "longitude": "-60.21767000"
+      "longitude": "-60.21767000",
+      "locales": [
+         {
+            "AR": "مناجم سيدني"
+         }
+      ]
    },
    {
       "name": "Truro",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "45.36685000",
-      "longitude": "-63.26538000"
+      "longitude": "-63.26538000",
+      "locales": [
+         {
+            "AR": "ترورو"
+         }
+      ]
    },
    {
       "name": "Windsor",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "44.98345000",
-      "longitude": "-64.13204000"
+      "longitude": "-64.13204000",
+      "locales": [
+         {
+            "AR": "وندسور"
+         }
+      ]
    },
    {
       "name": "Wolfville",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "45.08345000",
-      "longitude": "-64.36546000"
+      "longitude": "-64.36546000",
+      "locales": [
+         {
+            "AR": "وولففيل"
+         }
+      ]
    },
    {
       "name": "Yarmouth",
       "countryCode": "CA",
       "stateCode": "NS",
       "latitude": "43.83345000",
-      "longitude": "-66.11557000"
+      "longitude": "-66.11557000",
+      "locales": [
+         {
+            "AR": "يارموث"
+         }
+      ]
    }
 ]

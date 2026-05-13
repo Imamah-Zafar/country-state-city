@@ -2,36 +2,71 @@
    {
       "name": "Abnūb",
       "countryCode": "EG",
-      "stateCode": "AST"
+      "stateCode": "AST",
+      "locales": [
+         {
+            "AR": "أبنوب"
+         }
+      ]
    },
    {
       "name": "Abū Tīj",
       "countryCode": "EG",
-      "stateCode": "AST"
+      "stateCode": "AST",
+      "locales": [
+         {
+            "AR": "ابو تيج"
+         }
+      ]
    },
    {
       "name": "Al Badārī",
       "countryCode": "EG",
-      "stateCode": "AST"
+      "stateCode": "AST",
+      "locales": [
+         {
+            "AR": "البداري"
+         }
+      ]
    },
    {
       "name": "Al Qūşīyah",
       "countryCode": "EG",
-      "stateCode": "AST"
+      "stateCode": "AST",
+      "locales": [
+         {
+            "AR": "القوصية"
+         }
+      ]
    },
    {
       "name": "Asyūţ",
       "countryCode": "EG",
-      "stateCode": "AST"
+      "stateCode": "AST",
+      "locales": [
+         {
+            "AR": "اسيوط"
+         }
+      ]
    },
    {
       "name": "Dayrūţ",
       "countryCode": "EG",
-      "stateCode": "AST"
+      "stateCode": "AST",
+      "locales": [
+         {
+            "AR": "ديروط"
+         }
+      ]
    },
    {
       "name": "Manfalūţ",
       "countryCode": "EG",
-      "stateCode": "AST"
+      "stateCode": "AST",
+      "locales": [
+         {
+            "AR": "منفلوط"
+         }
+      ]
    }
 ]

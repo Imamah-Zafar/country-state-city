@@ -4,13 +4,23 @@
       "countryCode": "MD",
       "stateCode": "CA",
       "latitude": "45.90425000",
-      "longitude": "28.19929000"
+      "longitude": "28.19929000",
+      "locales": [
+         {
+            "AR": "كاهول"
+         }
+      ]
    },
    {
       "name": "Giurgiuleşti",
       "countryCode": "MD",
       "stateCode": "CA",
       "latitude": "45.48167000",
-      "longitude": "28.19722000"
+      "longitude": "28.19722000",
+      "locales": [
+         {
+            "AR": "جورجيوليستي"
+         }
+      ]
    }
 ]

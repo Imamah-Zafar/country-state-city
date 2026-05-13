@@ -2,11 +2,21 @@
    {
       "name": "Bhamo",
       "countryCode": "MM",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "بهامو"
+         }
+      ]
    },
    {
       "name": "Myitkyina",
       "countryCode": "MM",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "ميتكيينا"
+         }
+      ]
    }
 ]

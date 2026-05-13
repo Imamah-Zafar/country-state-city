@@ -2,31 +2,61 @@
    {
       "name": "Bou Arada",
       "countryCode": "TN",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "بو عرادة"
+         }
+      ]
    },
    {
       "name": "Gafour",
       "countryCode": "TN",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "غفور"
+         }
+      ]
    },
    {
       "name": "Kesra",
       "countryCode": "TN",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "كسرى"
+         }
+      ]
    },
    {
       "name": "Le Krib",
       "countryCode": "TN",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "لو كريب"
+         }
+      ]
    },
    {
       "name": "Maktar",
       "countryCode": "TN",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "مختار"
+         }
+      ]
    },
    {
       "name": "Siliana",
       "countryCode": "TN",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "سليانة"
+         }
+      ]
    }
 ]

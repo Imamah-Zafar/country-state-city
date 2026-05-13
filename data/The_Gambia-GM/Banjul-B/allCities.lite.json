@@ -2,21 +2,41 @@
    {
       "name": "Bakau",
       "countryCode": "GM",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "باكاو"
+         }
+      ]
    },
    {
       "name": "Banjul",
       "countryCode": "GM",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "بانجول"
+         }
+      ]
    },
    {
       "name": "Kombo Saint Mary District",
       "countryCode": "GM",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "منطقة كومبو سانت ماري"
+         }
+      ]
    },
    {
       "name": "Serekunda",
       "countryCode": "GM",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "سيريكوندا"
+         }
+      ]
    }
 ]

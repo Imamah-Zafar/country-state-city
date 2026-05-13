@@ -2,31 +2,61 @@
    {
       "name": "Britof",
       "countryCode": "SI",
-      "stateCode": "052"
+      "stateCode": "052",
+      "locales": [
+         {
+            "AR": "بريتوف"
+         }
+      ]
    },
    {
       "name": "Golnik",
       "countryCode": "SI",
-      "stateCode": "052"
+      "stateCode": "052",
+      "locales": [
+         {
+            "AR": "جولنيك"
+         }
+      ]
    },
    {
       "name": "Kokrica",
       "countryCode": "SI",
-      "stateCode": "052"
+      "stateCode": "052",
+      "locales": [
+         {
+            "AR": "كوكريتشا"
+         }
+      ]
    },
    {
       "name": "Kranj",
       "countryCode": "SI",
-      "stateCode": "052"
+      "stateCode": "052",
+      "locales": [
+         {
+            "AR": "كرانج"
+         }
+      ]
    },
    {
       "name": "Mlaka pri Kranju",
       "countryCode": "SI",
-      "stateCode": "052"
+      "stateCode": "052",
+      "locales": [
+         {
+            "AR": "ملاكا بري كرانجو"
+         }
+      ]
    },
    {
       "name": "Zgornje Bitnje",
       "countryCode": "SI",
-      "stateCode": "052"
+      "stateCode": "052",
+      "locales": [
+         {
+            "AR": "زغورنيي بيتنيي"
+         }
+      ]
    }
 ]

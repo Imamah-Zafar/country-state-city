@@ -2,11 +2,21 @@
    {
       "name": "Jumprava",
       "countryCode": "LV",
-      "stateCode": "067"
+      "stateCode": "067",
+      "locales": [
+         {
+            "AR": "جمبرافا"
+         }
+      ]
    },
    {
       "name": "Ogre",
       "countryCode": "LV",
-      "stateCode": "067"
+      "stateCode": "067",
+      "locales": [
+         {
+            "AR": "غول"
+         }
+      ]
    }
 ]

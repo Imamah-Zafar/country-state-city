@@ -4,55 +4,95 @@
       "countryCode": "PY",
       "stateCode": "8",
       "latitude": "-27.38662000",
-      "longitude": "-56.84724000"
+      "longitude": "-56.84724000",
+      "locales": [
+         {
+            "AR": "خوان دي أيولاس"
+         }
+      ]
    },
    {
       "name": "San Juan Bautista",
       "countryCode": "PY",
       "stateCode": "8",
       "latitude": "-26.66944000",
-      "longitude": "-57.14583000"
+      "longitude": "-57.14583000",
+      "locales": [
+         {
+            "AR": "سان خوان باوتيستا"
+         }
+      ]
    },
    {
       "name": "San Miguel",
       "countryCode": "PY",
       "stateCode": "8",
       "latitude": "-26.50000000",
-      "longitude": "-57.05000000"
+      "longitude": "-57.05000000",
+      "locales": [
+         {
+            "AR": "سان ميغيل"
+         }
+      ]
    },
    {
       "name": "San Patricio",
       "countryCode": "PY",
       "stateCode": "8",
       "latitude": "-26.96667000",
-      "longitude": "-56.81667000"
+      "longitude": "-56.81667000",
+      "locales": [
+         {
+            "AR": "سان باتريسيو"
+         }
+      ]
    },
    {
       "name": "Santa María",
       "countryCode": "PY",
       "stateCode": "8",
       "latitude": "-26.78333000",
-      "longitude": "-56.93333000"
+      "longitude": "-56.93333000",
+      "locales": [
+         {
+            "AR": "سانتا ماريا"
+         }
+      ]
    },
    {
       "name": "Santa Rosa Misiones",
       "countryCode": "PY",
       "stateCode": "8",
       "latitude": "-26.88730000",
-      "longitude": "-56.84905000"
+      "longitude": "-56.84905000",
+      "locales": [
+         {
+            "AR": "سانتا روزا ميسيونس"
+         }
+      ]
    },
    {
       "name": "Santiago",
       "countryCode": "PY",
       "stateCode": "8",
       "latitude": "-27.14310000",
-      "longitude": "-56.76803000"
+      "longitude": "-56.76803000",
+      "locales": [
+         {
+            "AR": "سانتياغو"
+         }
+      ]
    },
    {
       "name": "Villa Florida",
       "countryCode": "PY",
       "stateCode": "8",
       "latitude": "-26.38333000",
-      "longitude": "-57.15000000"
+      "longitude": "-57.15000000",
+      "locales": [
+         {
+            "AR": "فيلا فلوريدا"
+         }
+      ]
    }
 ]

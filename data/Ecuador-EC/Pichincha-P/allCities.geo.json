@@ -4,34 +4,59 @@
       "countryCode": "EC",
       "stateCode": "P",
       "latitude": "0.04084000",
-      "longitude": "-78.14524000"
+      "longitude": "-78.14524000",
+      "locales": [
+         {
+            "AR": "كايامبي"
+         }
+      ]
    },
    {
       "name": "Machachi",
       "countryCode": "EC",
       "stateCode": "P",
       "latitude": "-0.51011000",
-      "longitude": "-78.56712000"
+      "longitude": "-78.56712000",
+      "locales": [
+         {
+            "AR": "ماتاشي"
+         }
+      ]
    },
    {
       "name": "Quito",
       "countryCode": "EC",
       "stateCode": "P",
       "latitude": "-0.22985000",
-      "longitude": "-78.52495000"
+      "longitude": "-78.52495000",
+      "locales": [
+         {
+            "AR": "كيتو"
+         }
+      ]
    },
    {
       "name": "Sangolquí",
       "countryCode": "EC",
       "stateCode": "P",
       "latitude": "-0.33405000",
-      "longitude": "-78.45217000"
+      "longitude": "-78.45217000",
+      "locales": [
+         {
+            "AR": "سانجولكي"
+         }
+      ]
    },
    {
       "name": "Tutamandahostel",
       "countryCode": "EC",
       "stateCode": "P",
       "latitude": "-0.19727000",
-      "longitude": "-78.49750000"
+      "longitude": "-78.49750000",
+      "locales": [
+         {
+            "AR": "توتاماندا هوستل"
+         }
+      ]
    }
 ]

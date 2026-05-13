@@ -4,27 +4,47 @@
       "countryCode": "PG",
       "stateCode": "WBK",
       "latitude": "-6.20655000",
-      "longitude": "149.54744000"
+      "longitude": "149.54744000",
+      "locales": [
+         {
+            "AR": "كاندريان"
+         }
+      ]
    },
    {
       "name": "Kandrian Gloucester",
       "countryCode": "PG",
       "stateCode": "WBK",
       "latitude": "-6.08333000",
-      "longitude": "149.91667000"
+      "longitude": "149.91667000",
+      "locales": [
+         {
+            "AR": "كاندريان غلوستر"
+         }
+      ]
    },
    {
       "name": "Kimbe",
       "countryCode": "PG",
       "stateCode": "WBK",
       "latitude": "-5.55085000",
-      "longitude": "150.13766000"
+      "longitude": "150.13766000",
+      "locales": [
+         {
+            "AR": "كيمبي"
+         }
+      ]
    },
    {
       "name": "Talasea",
       "countryCode": "PG",
       "stateCode": "WBK",
       "latitude": "-5.66667000",
-      "longitude": "149.58333000"
+      "longitude": "149.58333000",
+      "locales": [
+         {
+            "AR": "تالاسيا"
+         }
+      ]
    }
 ]

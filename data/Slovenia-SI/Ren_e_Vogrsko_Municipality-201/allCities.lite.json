@@ -2,11 +2,21 @@
    {
       "name": "Renče",
       "countryCode": "SI",
-      "stateCode": "201"
+      "stateCode": "201",
+      "locales": [
+         {
+            "AR": "رينيه"
+         }
+      ]
    },
    {
       "name": "Volčja Draga",
       "countryCode": "SI",
-      "stateCode": "201"
+      "stateCode": "201",
+      "locales": [
+         {
+            "AR": "فولجا دراجا"
+         }
+      ]
    }
 ]

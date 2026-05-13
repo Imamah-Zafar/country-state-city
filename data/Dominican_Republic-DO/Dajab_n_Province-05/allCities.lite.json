@@ -2,26 +2,51 @@
    {
       "name": "Dajabón",
       "countryCode": "DO",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "داجابون"
+         }
+      ]
    },
    {
       "name": "El Pino",
       "countryCode": "DO",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "إل بينو"
+         }
+      ]
    },
    {
       "name": "Loma de Cabrera",
       "countryCode": "DO",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "لوما دي كابريرا"
+         }
+      ]
    },
    {
       "name": "Partido",
       "countryCode": "DO",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "جزء"
+         }
+      ]
    },
    {
       "name": "Restauración",
       "countryCode": "DO",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "ريستوراسيون"
+         }
+      ]
    }
 ]

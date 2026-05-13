@@ -2,31 +2,61 @@
    {
       "name": "Bazega Province",
       "countryCode": "BF",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "ولاية بازيكة"
+         }
+      ]
    },
    {
       "name": "Kombissiri",
       "countryCode": "BF",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "كومبيسيري"
+         }
+      ]
    },
    {
       "name": "Manga",
       "countryCode": "BF",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "مانغا"
+         }
+      ]
    },
    {
       "name": "Nahouri Province",
       "countryCode": "BF",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "محافظة الناهوري"
+         }
+      ]
    },
    {
       "name": "Pô",
       "countryCode": "BF",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "بو"
+         }
+      ]
    },
    {
       "name": "Zoundweogo Province",
       "countryCode": "BF",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "مقاطعة زوندويغو"
+         }
+      ]
    }
 ]

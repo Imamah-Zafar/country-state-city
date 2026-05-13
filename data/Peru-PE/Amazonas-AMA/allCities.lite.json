@@ -2,56 +2,111 @@
    {
       "name": "Bagua Grande",
       "countryCode": "PE",
-      "stateCode": "AMA"
+      "stateCode": "AMA",
+      "locales": [
+         {
+            "AR": "باغوا غراندي"
+         }
+      ]
    },
    {
       "name": "Cajaruro",
       "countryCode": "PE",
-      "stateCode": "AMA"
+      "stateCode": "AMA",
+      "locales": [
+         {
+            "AR": "كاجارورو"
+         }
+      ]
    },
    {
       "name": "Chachapoyas",
       "countryCode": "PE",
-      "stateCode": "AMA"
+      "stateCode": "AMA",
+      "locales": [
+         {
+            "AR": "تشاتشابوياس"
+         }
+      ]
    },
    {
       "name": "Condorcanqui",
       "countryCode": "PE",
-      "stateCode": "AMA"
+      "stateCode": "AMA",
+      "locales": [
+         {
+            "AR": "كوندوركانكي"
+         }
+      ]
    },
    {
       "name": "La Peca",
       "countryCode": "PE",
-      "stateCode": "AMA"
+      "stateCode": "AMA",
+      "locales": [
+         {
+            "AR": "لا بيكا"
+         }
+      ]
    },
    {
       "name": "Provincia de Bagua",
       "countryCode": "PE",
-      "stateCode": "AMA"
+      "stateCode": "AMA",
+      "locales": [
+         {
+            "AR": "مقاطعة باغوا"
+         }
+      ]
    },
    {
       "name": "Provincia de Bongará",
       "countryCode": "PE",
-      "stateCode": "AMA"
+      "stateCode": "AMA",
+      "locales": [
+         {
+            "AR": "مقاطعة بونجارا"
+         }
+      ]
    },
    {
       "name": "Provincia de Chachapoyas",
       "countryCode": "PE",
-      "stateCode": "AMA"
+      "stateCode": "AMA",
+      "locales": [
+         {
+            "AR": "مقاطعة تشاشابوياس"
+         }
+      ]
    },
    {
       "name": "Provincia de Luya",
       "countryCode": "PE",
-      "stateCode": "AMA"
+      "stateCode": "AMA",
+      "locales": [
+         {
+            "AR": "مقاطعة دي لويا"
+         }
+      ]
    },
    {
       "name": "Provincia de Rodríguez de Mendoza",
       "countryCode": "PE",
-      "stateCode": "AMA"
+      "stateCode": "AMA",
+      "locales": [
+         {
+            "AR": "مقاطعة رودريغيز دي ميندوزا"
+         }
+      ]
    },
    {
       "name": "Utcubamba",
       "countryCode": "PE",
-      "stateCode": "AMA"
+      "stateCode": "AMA",
+      "locales": [
+         {
+            "AR": "أوتكوبامبا"
+         }
+      ]
    }
 ]

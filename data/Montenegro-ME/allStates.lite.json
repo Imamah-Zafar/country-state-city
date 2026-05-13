@@ -2,111 +2,221 @@
    {
       "name": "Andrijevica Municipality",
       "isoCode": "01",
-      "countryCode": "ME"
+      "countryCode": "ME",
+      "locales": [
+         {
+            "AR": "بلدية أندرييفيكا"
+         }
+      ]
    },
    {
       "name": "Bar Municipality",
       "isoCode": "02",
-      "countryCode": "ME"
+      "countryCode": "ME",
+      "locales": [
+         {
+            "AR": "بلدية البار"
+         }
+      ]
    },
    {
       "name": "Berane Municipality",
       "isoCode": "03",
-      "countryCode": "ME"
+      "countryCode": "ME",
+      "locales": [
+         {
+            "AR": "بلدية بيران"
+         }
+      ]
    },
    {
       "name": "Bijelo Polje Municipality",
       "isoCode": "04",
-      "countryCode": "ME"
+      "countryCode": "ME",
+      "locales": [
+         {
+            "AR": "بلدية بيجيلو بوليي"
+         }
+      ]
    },
    {
       "name": "Budva Municipality",
       "isoCode": "05",
-      "countryCode": "ME"
+      "countryCode": "ME",
+      "locales": [
+         {
+            "AR": "بلدية بودفا"
+         }
+      ]
    },
    {
       "name": "Old Royal Capital Cetinje",
       "isoCode": "06",
-      "countryCode": "ME"
+      "countryCode": "ME",
+      "locales": [
+         {
+            "AR": "العاصمة الملكية القديمة سيتينيي"
+         }
+      ]
    },
    {
       "name": "Danilovgrad Municipality",
       "isoCode": "07",
-      "countryCode": "ME"
+      "countryCode": "ME",
+      "locales": [
+         {
+            "AR": "بلدية دانيلوفغراد"
+         }
+      ]
    },
    {
       "name": "Kolašin Municipality",
       "isoCode": "09",
-      "countryCode": "ME"
+      "countryCode": "ME",
+      "locales": [
+         {
+            "AR": "بلدية كولاسين"
+         }
+      ]
    },
    {
       "name": "Kotor Municipality",
       "isoCode": "10",
-      "countryCode": "ME"
+      "countryCode": "ME",
+      "locales": [
+         {
+            "AR": "بلدية كوتور"
+         }
+      ]
    },
    {
       "name": "Mojkovac Municipality",
       "isoCode": "11",
-      "countryCode": "ME"
+      "countryCode": "ME",
+      "locales": [
+         {
+            "AR": "بلدية مويكوفاتش"
+         }
+      ]
    },
    {
       "name": "Nikšić Municipality",
       "isoCode": "12",
-      "countryCode": "ME"
+      "countryCode": "ME",
+      "locales": [
+         {
+            "AR": "بلدية نيكشيتش"
+         }
+      ]
    },
    {
       "name": "Plav Municipality",
       "isoCode": "13",
-      "countryCode": "ME"
+      "countryCode": "ME",
+      "locales": [
+         {
+            "AR": "بلدية بلاف"
+         }
+      ]
    },
    {
       "name": "Pljevlja Municipality",
       "isoCode": "14",
-      "countryCode": "ME"
+      "countryCode": "ME",
+      "locales": [
+         {
+            "AR": "بلدية بلييفليا"
+         }
+      ]
    },
    {
       "name": "Plužine Municipality",
       "isoCode": "15",
-      "countryCode": "ME"
+      "countryCode": "ME",
+      "locales": [
+         {
+            "AR": "بلدية بلوزين"
+         }
+      ]
    },
    {
       "name": "Podgorica Municipality",
       "isoCode": "16",
-      "countryCode": "ME"
+      "countryCode": "ME",
+      "locales": [
+         {
+            "AR": "بلدية بودغوريتشا"
+         }
+      ]
    },
    {
       "name": "Rožaje Municipality",
       "isoCode": "17",
-      "countryCode": "ME"
+      "countryCode": "ME",
+      "locales": [
+         {
+            "AR": "بلدية رواجي"
+         }
+      ]
    },
    {
       "name": "Šavnik Municipality",
       "isoCode": "18",
-      "countryCode": "ME"
+      "countryCode": "ME",
+      "locales": [
+         {
+            "AR": "بلدية سافنيك"
+         }
+      ]
    },
    {
       "name": "Tivat Municipality",
       "isoCode": "19",
-      "countryCode": "ME"
+      "countryCode": "ME",
+      "locales": [
+         {
+            "AR": "بلدية تيفات"
+         }
+      ]
    },
    {
       "name": "Ulcinj Municipality",
       "isoCode": "20",
-      "countryCode": "ME"
+      "countryCode": "ME",
+      "locales": [
+         {
+            "AR": "بلدية أولسيني"
+         }
+      ]
    },
    {
       "name": "Žabljak Municipality",
       "isoCode": "21",
-      "countryCode": "ME"
+      "countryCode": "ME",
+      "locales": [
+         {
+            "AR": "بلدية زبلجك"
+         }
+      ]
    },
    {
       "name": "Gusinje Municipality",
       "isoCode": "22",
-      "countryCode": "ME"
+      "countryCode": "ME",
+      "locales": [
+         {
+            "AR": "بلدية جوسينجي"
+         }
+      ]
    },
    {
       "name": "Petnjica Municipality",
       "isoCode": "23",
-      "countryCode": "ME"
+      "countryCode": "ME",
+      "locales": [
+         {
+            "AR": "بلدية بيتنجيكا"
+         }
+      ]
    }
 ]

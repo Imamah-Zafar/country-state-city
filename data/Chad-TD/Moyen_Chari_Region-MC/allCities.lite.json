@@ -2,11 +2,21 @@
    {
       "name": "Kyabé",
       "countryCode": "TD",
-      "stateCode": "MC"
+      "stateCode": "MC",
+      "locales": [
+         {
+            "AR": "كيابي"
+         }
+      ]
    },
    {
       "name": "Sarh",
       "countryCode": "TD",
-      "stateCode": "MC"
+      "stateCode": "MC",
+      "locales": [
+         {
+            "AR": "ساره"
+         }
+      ]
    }
 ]

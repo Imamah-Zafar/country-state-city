@@ -2,31 +2,61 @@
    {
       "name": "Ba",
       "countryCode": "FJ",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "با"
+         }
+      ]
    },
    {
       "name": "Ba Province",
       "countryCode": "FJ",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "مقاطعة با"
+         }
+      ]
    },
    {
       "name": "Lautoka",
       "countryCode": "FJ",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "لاوتوكا"
+         }
+      ]
    },
    {
       "name": "Nadi",
       "countryCode": "FJ",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "نادي"
+         }
+      ]
    },
    {
       "name": "Nandronga and Navosa Province",
       "countryCode": "FJ",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "(مقاطعة ناندرونجا ونافوسا)."
+         }
+      ]
    },
    {
       "name": "Ra Province",
       "countryCode": "FJ",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "مقاطعة رع"
+         }
+      ]
    }
 ]

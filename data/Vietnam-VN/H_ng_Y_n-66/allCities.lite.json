@@ -2,36 +2,71 @@
    {
       "name": "Huyện Khoái Châu",
       "countryCode": "VN",
-      "stateCode": "66"
+      "stateCode": "66",
+      "locales": [
+         {
+            "AR": "هوين خواي تشاو"
+         }
+      ]
    },
    {
       "name": "Huyện Kim Động",
       "countryCode": "VN",
-      "stateCode": "66"
+      "stateCode": "66",
+      "locales": [
+         {
+            "AR": "هوين كيم دونغ"
+         }
+      ]
    },
    {
       "name": "Huyện Mỹ Hào",
       "countryCode": "VN",
-      "stateCode": "66"
+      "stateCode": "66",
+      "locales": [
+         {
+            "AR": "هوين مو هاو"
+         }
+      ]
    },
    {
       "name": "Huyện Phù Cừ",
       "countryCode": "VN",
-      "stateCode": "66"
+      "stateCode": "66",
+      "locales": [
+         {
+            "AR": "هوين فو كو"
+         }
+      ]
    },
    {
       "name": "Huyện Tiên Lữ",
       "countryCode": "VN",
-      "stateCode": "66"
+      "stateCode": "66",
+      "locales": [
+         {
+            "AR": "هوين تيان لو"
+         }
+      ]
    },
    {
       "name": "Huyện Ân Thi",
       "countryCode": "VN",
-      "stateCode": "66"
+      "stateCode": "66",
+      "locales": [
+         {
+            "AR": "هوين آن ثي"
+         }
+      ]
    },
    {
       "name": "Hưng Yên",
       "countryCode": "VN",
-      "stateCode": "66"
+      "stateCode": "66",
+      "locales": [
+         {
+            "AR": "هونغ ين"
+         }
+      ]
    }
 ]

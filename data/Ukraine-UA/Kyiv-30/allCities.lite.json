@@ -2,61 +2,121 @@
    {
       "name": "Darnytsia Raion",
       "countryCode": "UA",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "دارنيتسيا رايون"
+         }
+      ]
    },
    {
       "name": "Desnyans’kyy Rayon",
       "countryCode": "UA",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "ديسنيانسكي رايون"
+         }
+      ]
    },
    {
       "name": "Dnipro Raion",
       "countryCode": "UA",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "دنيبرو رايون"
+         }
+      ]
    },
    {
       "name": "Holosiiv Raion",
       "countryCode": "UA",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "هولوسييف رايون"
+         }
+      ]
    },
    {
       "name": "Kotsyubyns’ke",
       "countryCode": "UA",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "كوتسيوبينسكي"
+         }
+      ]
    },
    {
       "name": "Kyiv",
       "countryCode": "UA",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "كييف"
+         }
+      ]
    },
    {
       "name": "Pechersk Raion",
       "countryCode": "UA",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "بيشيرسك رايون"
+         }
+      ]
    },
    {
       "name": "Podil’s’kyy Rayon",
       "countryCode": "UA",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "بوديل'كي رايون"
+         }
+      ]
    },
    {
       "name": "Prolisky",
       "countryCode": "UA",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "بروليسكي"
+         }
+      ]
    },
    {
       "name": "Shevchenkivs’kyy Rayon",
       "countryCode": "UA",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "شيفشينكيفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Solomianka Rayon",
       "countryCode": "UA",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "سولوميانكا رايون"
+         }
+      ]
    },
    {
       "name": "Svyatoshyns’kyy Rayon",
       "countryCode": "UA",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "سفياتوشينسكي رايون"
+         }
+      ]
    }
 ]

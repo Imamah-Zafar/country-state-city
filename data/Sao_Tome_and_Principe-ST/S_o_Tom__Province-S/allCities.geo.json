@@ -4,27 +4,47 @@
       "countryCode": "ST",
       "stateCode": "S",
       "latitude": "0.21667000",
-      "longitude": "6.70000000"
+      "longitude": "6.70000000",
+      "locales": [
+         {
+            "AR": "منطقة كانتاجالو"
+         }
+      ]
    },
    {
       "name": "Caué District",
       "countryCode": "ST",
       "stateCode": "S",
       "latitude": "0.13415000",
-      "longitude": "6.63825000"
+      "longitude": "6.63825000",
+      "locales": [
+         {
+            "AR": "منطقة كاويه"
+         }
+      ]
    },
    {
       "name": "São Tomé",
       "countryCode": "ST",
       "stateCode": "S",
       "latitude": "0.33654000",
-      "longitude": "6.72732000"
+      "longitude": "6.72732000",
+      "locales": [
+         {
+            "AR": "ساو تومي"
+         }
+      ]
    },
    {
       "name": "Trindade",
       "countryCode": "ST",
       "stateCode": "S",
       "latitude": "0.29667000",
-      "longitude": "6.68139000"
+      "longitude": "6.68139000",
+      "locales": [
+         {
+            "AR": "ترينداد"
+         }
+      ]
    }
 ]

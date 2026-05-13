@@ -2,41 +2,81 @@
    {
       "name": "Delingha",
       "countryCode": "CN",
-      "stateCode": "QH"
+      "stateCode": "QH",
+      "locales": [
+         {
+            "AR": "دلينجا"
+         }
+      ]
    },
    {
       "name": "Golmud",
       "countryCode": "CN",
-      "stateCode": "QH"
+      "stateCode": "QH",
+      "locales": [
+         {
+            "AR": "جولمود"
+         }
+      ]
    },
    {
       "name": "Golog Tibetan Autonomous Prefecture",
       "countryCode": "CN",
-      "stateCode": "QH"
+      "stateCode": "QH",
+      "locales": [
+         {
+            "AR": "ولاية غولوغ التبتية ذاتية الحكم"
+         }
+      ]
    },
    {
       "name": "Haibei Tibetan Autonomous Prefecture",
       "countryCode": "CN",
-      "stateCode": "QH"
+      "stateCode": "QH",
+      "locales": [
+         {
+            "AR": "ولاية هايبي التبتية ذاتية الحكم"
+         }
+      ]
    },
    {
       "name": "Huangnan Zangzu Zizhizhou",
       "countryCode": "CN",
-      "stateCode": "QH"
+      "stateCode": "QH",
+      "locales": [
+         {
+            "AR": "هوانغنان Zangzu Zizhizhou"
+         }
+      ]
    },
    {
       "name": "Xining",
       "countryCode": "CN",
-      "stateCode": "QH"
+      "stateCode": "QH",
+      "locales": [
+         {
+            "AR": "شينينغ"
+         }
+      ]
    },
    {
       "name": "Xireg",
       "countryCode": "CN",
-      "stateCode": "QH"
+      "stateCode": "QH",
+      "locales": [
+         {
+            "AR": "شيريج"
+         }
+      ]
    },
    {
       "name": "Yushu Zangzu Zizhizhou",
       "countryCode": "CN",
-      "stateCode": "QH"
+      "stateCode": "QH",
+      "locales": [
+         {
+            "AR": "يوشو زانزو زيزهيتشو"
+         }
+      ]
    }
 ]

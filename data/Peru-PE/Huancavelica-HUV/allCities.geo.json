@@ -4,62 +4,107 @@
       "countryCode": "PE",
       "stateCode": "HUV",
       "latitude": "-12.78261000",
-      "longitude": "-74.97266000"
+      "longitude": "-74.97266000",
+      "locales": [
+         {
+            "AR": "هوانكافيليكا"
+         }
+      ]
    },
    {
       "name": "Huaytara",
       "countryCode": "PE",
       "stateCode": "HUV",
       "latitude": "-13.65616000",
-      "longitude": "-75.09234000"
+      "longitude": "-75.09234000",
+      "locales": [
+         {
+            "AR": "هوايتارا"
+         }
+      ]
    },
    {
       "name": "Pampas",
       "countryCode": "PE",
       "stateCode": "HUV",
       "latitude": "-12.39490000",
-      "longitude": "-74.86687000"
+      "longitude": "-74.86687000",
+      "locales": [
+         {
+            "AR": "بامباس"
+         }
+      ]
    },
    {
       "name": "Provincia de Acobamba",
       "countryCode": "PE",
       "stateCode": "HUV",
       "latitude": "-12.75000000",
-      "longitude": "-74.66667000"
+      "longitude": "-74.66667000",
+      "locales": [
+         {
+            "AR": "مقاطعة دي أكوبامبا"
+         }
+      ]
    },
    {
       "name": "Provincia de Angaraes",
       "countryCode": "PE",
       "stateCode": "HUV",
       "latitude": "-13.00000000",
-      "longitude": "-74.75000000"
+      "longitude": "-74.75000000",
+      "locales": [
+         {
+            "AR": "مقاطعة أنجارايش"
+         }
+      ]
    },
    {
       "name": "Provincia de Castrovirreyna",
       "countryCode": "PE",
       "stateCode": "HUV",
       "latitude": "-13.14535000",
-      "longitude": "-75.40598000"
+      "longitude": "-75.40598000",
+      "locales": [
+         {
+            "AR": "مقاطعة دي كاستروفيررينا"
+         }
+      ]
    },
    {
       "name": "Provincia de Churcampa",
       "countryCode": "PE",
       "stateCode": "HUV",
       "latitude": "-12.60000000",
-      "longitude": "-74.52000000"
+      "longitude": "-74.52000000",
+      "locales": [
+         {
+            "AR": "مقاطعة تشوركامبا"
+         }
+      ]
    },
    {
       "name": "Provincia de Huancavelica",
       "countryCode": "PE",
       "stateCode": "HUV",
       "latitude": "-12.66667000",
-      "longitude": "-75.25000000"
+      "longitude": "-75.25000000",
+      "locales": [
+         {
+            "AR": "مقاطعة هوانكافيليكا"
+         }
+      ]
    },
    {
       "name": "Provincia de Tayacaja",
       "countryCode": "PE",
       "stateCode": "HUV",
       "latitude": "-12.25000000",
-      "longitude": "-74.75000000"
+      "longitude": "-74.75000000",
+      "locales": [
+         {
+            "AR": "مقاطعة تاياكاجا"
+         }
+      ]
    }
 ]

@@ -4,20 +4,35 @@
       "countryCode": "TV",
       "stateCode": "FUN",
       "latitude": "-8.52074000",
-      "longitude": "179.19680000"
+      "longitude": "179.19680000",
+      "locales": [
+         {
+            "AR": "قرية ألابي"
+         }
+      ]
    },
    {
       "name": "Fakaifou Village",
       "countryCode": "TV",
       "stateCode": "FUN",
       "latitude": "-8.51758000",
-      "longitude": "179.20094000"
+      "longitude": "179.20094000",
+      "locales": [
+         {
+            "AR": "قرية فاكايفو"
+         }
+      ]
    },
    {
       "name": "Funafuti",
       "countryCode": "TV",
       "stateCode": "FUN",
       "latitude": "-8.52425000",
-      "longitude": "179.19417000"
+      "longitude": "179.19417000",
+      "locales": [
+         {
+            "AR": "فونافوتي"
+         }
+      ]
    }
 ]

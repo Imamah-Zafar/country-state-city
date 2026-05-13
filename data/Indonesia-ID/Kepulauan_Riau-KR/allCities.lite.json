@@ -2,46 +2,91 @@
    {
       "name": "Kabupaten Bintan",
       "countryCode": "ID",
-      "stateCode": "KR"
+      "stateCode": "KR",
+      "locales": [
+         {
+            "AR": "كابوباتين بنتان"
+         }
+      ]
    },
    {
       "name": "Kabupaten Karimun",
       "countryCode": "ID",
-      "stateCode": "KR"
+      "stateCode": "KR",
+      "locales": [
+         {
+            "AR": "كابوباتن كاريمون"
+         }
+      ]
    },
    {
       "name": "Kabupaten Kepulauan Anambas",
       "countryCode": "ID",
-      "stateCode": "KR"
+      "stateCode": "KR",
+      "locales": [
+         {
+            "AR": "كابوباتن كيبولاوان أنامباس"
+         }
+      ]
    },
    {
       "name": "Kabupaten Lingga",
       "countryCode": "ID",
-      "stateCode": "KR"
+      "stateCode": "KR",
+      "locales": [
+         {
+            "AR": "كابوباتين لينجا"
+         }
+      ]
    },
    {
       "name": "Kabupaten Natuna",
       "countryCode": "ID",
-      "stateCode": "KR"
+      "stateCode": "KR",
+      "locales": [
+         {
+            "AR": "كابوباتين ناتونا"
+         }
+      ]
    },
    {
       "name": "Kijang",
       "countryCode": "ID",
-      "stateCode": "KR"
+      "stateCode": "KR",
+      "locales": [
+         {
+            "AR": "كيجانج"
+         }
+      ]
    },
    {
       "name": "Kota Batam",
       "countryCode": "ID",
-      "stateCode": "KR"
+      "stateCode": "KR",
+      "locales": [
+         {
+            "AR": "كوتا باتام"
+         }
+      ]
    },
    {
       "name": "Kota Tanjung Pinang",
       "countryCode": "ID",
-      "stateCode": "KR"
+      "stateCode": "KR",
+      "locales": [
+         {
+            "AR": "كوتا تانجونج بينانج"
+         }
+      ]
    },
    {
       "name": "Tanjung Pinang",
       "countryCode": "ID",
-      "stateCode": "KR"
+      "stateCode": "KR",
+      "locales": [
+         {
+            "AR": "تانجونج بينانج"
+         }
+      ]
    }
 ]

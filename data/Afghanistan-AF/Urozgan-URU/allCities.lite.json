@@ -2,11 +2,21 @@
    {
       "name": "Tarinkot",
       "countryCode": "AF",
-      "stateCode": "URU"
+      "stateCode": "URU",
+      "locales": [
+         {
+            "AR": "تارينكوت"
+         }
+      ]
    },
    {
       "name": "Uruzgān",
       "countryCode": "AF",
-      "stateCode": "URU"
+      "stateCode": "URU",
+      "locales": [
+         {
+            "AR": "أوروزجان"
+         }
+      ]
    }
 ]

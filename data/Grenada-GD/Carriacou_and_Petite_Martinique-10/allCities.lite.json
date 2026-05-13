@@ -2,6 +2,11 @@
    {
       "name": "Hillsborough",
       "countryCode": "GD",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "هيلزبورو"
+         }
+      ]
    }
 ]

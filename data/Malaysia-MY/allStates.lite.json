@@ -2,81 +2,161 @@
    {
       "name": "Johor",
       "isoCode": "01",
-      "countryCode": "MY"
+      "countryCode": "MY",
+      "locales": [
+         {
+            "AR": "جوهر"
+         }
+      ]
    },
    {
       "name": "Kedah",
       "isoCode": "02",
-      "countryCode": "MY"
+      "countryCode": "MY",
+      "locales": [
+         {
+            "AR": "قدح"
+         }
+      ]
    },
    {
       "name": "Kelantan",
       "isoCode": "03",
-      "countryCode": "MY"
+      "countryCode": "MY",
+      "locales": [
+         {
+            "AR": "كيلانتان"
+         }
+      ]
    },
    {
       "name": "Malacca",
       "isoCode": "04",
-      "countryCode": "MY"
+      "countryCode": "MY",
+      "locales": [
+         {
+            "AR": "ملقا"
+         }
+      ]
    },
    {
       "name": "Negeri Sembilan",
       "isoCode": "05",
-      "countryCode": "MY"
+      "countryCode": "MY",
+      "locales": [
+         {
+            "AR": "نيجيري سمبيلان"
+         }
+      ]
    },
    {
       "name": "Pahang",
       "isoCode": "06",
-      "countryCode": "MY"
+      "countryCode": "MY",
+      "locales": [
+         {
+            "AR": "باهانج"
+         }
+      ]
    },
    {
       "name": "Penang",
       "isoCode": "07",
-      "countryCode": "MY"
+      "countryCode": "MY",
+      "locales": [
+         {
+            "AR": "بينانج"
+         }
+      ]
    },
    {
       "name": "Perak",
       "isoCode": "08",
-      "countryCode": "MY"
+      "countryCode": "MY",
+      "locales": [
+         {
+            "AR": "بيراك"
+         }
+      ]
    },
    {
       "name": "Perlis",
       "isoCode": "09",
-      "countryCode": "MY"
+      "countryCode": "MY",
+      "locales": [
+         {
+            "AR": "برليس"
+         }
+      ]
    },
    {
       "name": "Selangor",
       "isoCode": "10",
-      "countryCode": "MY"
+      "countryCode": "MY",
+      "locales": [
+         {
+            "AR": "سيلانجور"
+         }
+      ]
    },
    {
       "name": "Terengganu",
       "isoCode": "11",
-      "countryCode": "MY"
+      "countryCode": "MY",
+      "locales": [
+         {
+            "AR": "تيرينجانو"
+         }
+      ]
    },
    {
       "name": "Sabah",
       "isoCode": "12",
-      "countryCode": "MY"
+      "countryCode": "MY",
+      "locales": [
+         {
+            "AR": "صباح"
+         }
+      ]
    },
    {
       "name": "Sarawak",
       "isoCode": "13",
-      "countryCode": "MY"
+      "countryCode": "MY",
+      "locales": [
+         {
+            "AR": "ساراواك"
+         }
+      ]
    },
    {
       "name": "Kuala Lumpur",
       "isoCode": "14",
-      "countryCode": "MY"
+      "countryCode": "MY",
+      "locales": [
+         {
+            "AR": "كوالا لمبور"
+         }
+      ]
    },
    {
       "name": "Labuan",
       "isoCode": "15",
-      "countryCode": "MY"
+      "countryCode": "MY",
+      "locales": [
+         {
+            "AR": "لابوان"
+         }
+      ]
    },
    {
       "name": "Putrajaya",
       "isoCode": "16",
-      "countryCode": "MY"
+      "countryCode": "MY",
+      "locales": [
+         {
+            "AR": "بوتراجايا"
+         }
+      ]
    }
 ]

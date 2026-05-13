@@ -2,61 +2,121 @@
    {
       "name": "Armenia",
       "countryCode": "CO",
-      "stateCode": "QUI"
+      "stateCode": "QUI",
+      "locales": [
+         {
+            "AR": "أرمينيا"
+         }
+      ]
    },
    {
       "name": "Buenavista",
       "countryCode": "CO",
-      "stateCode": "QUI"
+      "stateCode": "QUI",
+      "locales": [
+         {
+            "AR": "بوينافيستا"
+         }
+      ]
    },
    {
       "name": "Calarca",
       "countryCode": "CO",
-      "stateCode": "QUI"
+      "stateCode": "QUI",
+      "locales": [
+         {
+            "AR": "كالاركا"
+         }
+      ]
    },
    {
       "name": "Circasia",
       "countryCode": "CO",
-      "stateCode": "QUI"
+      "stateCode": "QUI",
+      "locales": [
+         {
+            "AR": "شركسيا"
+         }
+      ]
    },
    {
       "name": "Córdoba",
       "countryCode": "CO",
-      "stateCode": "QUI"
+      "stateCode": "QUI",
+      "locales": [
+         {
+            "AR": "قرطبة"
+         }
+      ]
    },
    {
       "name": "Filandia",
       "countryCode": "CO",
-      "stateCode": "QUI"
+      "stateCode": "QUI",
+      "locales": [
+         {
+            "AR": "فيلانديا"
+         }
+      ]
    },
    {
       "name": "Génova",
       "countryCode": "CO",
-      "stateCode": "QUI"
+      "stateCode": "QUI",
+      "locales": [
+         {
+            "AR": "جينوفا"
+         }
+      ]
    },
    {
       "name": "La Tebaida",
       "countryCode": "CO",
-      "stateCode": "QUI"
+      "stateCode": "QUI",
+      "locales": [
+         {
+            "AR": "لا تيبايدا"
+         }
+      ]
    },
    {
       "name": "Montenegro",
       "countryCode": "CO",
-      "stateCode": "QUI"
+      "stateCode": "QUI",
+      "locales": [
+         {
+            "AR": "الجبل الأسود"
+         }
+      ]
    },
    {
       "name": "Pijao",
       "countryCode": "CO",
-      "stateCode": "QUI"
+      "stateCode": "QUI",
+      "locales": [
+         {
+            "AR": "بيجاو"
+         }
+      ]
    },
    {
       "name": "Quimbaya",
       "countryCode": "CO",
-      "stateCode": "QUI"
+      "stateCode": "QUI",
+      "locales": [
+         {
+            "AR": "كويمبايا"
+         }
+      ]
    },
    {
       "name": "Salento",
       "countryCode": "CO",
-      "stateCode": "QUI"
+      "stateCode": "QUI",
+      "locales": [
+         {
+            "AR": "سالنتو"
+         }
+      ]
    }
 ]

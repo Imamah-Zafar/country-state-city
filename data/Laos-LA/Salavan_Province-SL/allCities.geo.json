@@ -4,62 +4,107 @@
       "countryCode": "LA",
       "stateCode": "SL",
       "latitude": "15.54626000",
-      "longitude": "105.77051000"
+      "longitude": "105.77051000",
+      "locales": [
+         {
+            "AR": "موانج خونجكسيدون"
+         }
+      ]
    },
    {
       "name": "Muang Lakhonphéng",
       "countryCode": "LA",
       "stateCode": "SL",
       "latitude": "15.83308000",
-      "longitude": "105.59745000"
+      "longitude": "105.59745000",
+      "locales": [
+         {
+            "AR": "موانج لاخونفينج"
+         }
+      ]
    },
    {
       "name": "Muang Laongam",
       "countryCode": "LA",
       "stateCode": "SL",
       "latitude": "15.47745000",
-      "longitude": "106.14111000"
+      "longitude": "106.14111000",
+      "locales": [
+         {
+            "AR": "موانج لاونغام"
+         }
+      ]
    },
    {
       "name": "Muang Samouay",
       "countryCode": "LA",
       "stateCode": "SL",
       "latitude": "16.35868000",
-      "longitude": "106.87480000"
+      "longitude": "106.87480000",
+      "locales": [
+         {
+            "AR": "موانج سامواي"
+         }
+      ]
    },
    {
       "name": "Muang Saravan",
       "countryCode": "LA",
       "stateCode": "SL",
       "latitude": "15.71587000",
-      "longitude": "106.36158000"
+      "longitude": "106.36158000",
+      "locales": [
+         {
+            "AR": "موانج سارافان"
+         }
+      ]
    },
    {
       "name": "Muang Ta-Ôy",
       "countryCode": "LA",
       "stateCode": "SL",
       "latitude": "16.07765000",
-      "longitude": "106.70304000"
+      "longitude": "106.70304000",
+      "locales": [
+         {
+            "AR": "موانج تا-ي"
+         }
+      ]
    },
    {
       "name": "Muang Toumlan",
       "countryCode": "LA",
       "stateCode": "SL",
       "latitude": "16.02236000",
-      "longitude": "106.23837000"
+      "longitude": "106.23837000",
+      "locales": [
+         {
+            "AR": "موانج توملان"
+         }
+      ]
    },
    {
       "name": "Muang Vapi",
       "countryCode": "LA",
       "stateCode": "SL",
       "latitude": "15.75005000",
-      "longitude": "105.95529000"
+      "longitude": "105.95529000",
+      "locales": [
+         {
+            "AR": "موانج فابي"
+         }
+      ]
    },
    {
       "name": "Salavan",
       "countryCode": "LA",
       "stateCode": "SL",
       "latitude": "15.71652000",
-      "longitude": "106.41744000"
+      "longitude": "106.41744000",
+      "locales": [
+         {
+            "AR": "سالافان"
+         }
+      ]
    }
 ]

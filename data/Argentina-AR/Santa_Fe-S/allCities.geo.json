@@ -4,489 +4,839 @@
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-32.78215000",
-      "longitude": "-61.60222000"
+      "longitude": "-61.60222000",
+      "locales": [
+         {
+            "AR": "ارمسترونج"
+         }
+      ]
    },
    {
       "name": "Arroyo Seco",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-33.15489000",
-      "longitude": "-60.50863000"
+      "longitude": "-60.50863000",
+      "locales": [
+         {
+            "AR": "أرويو سيكو"
+         }
+      ]
    },
    {
       "name": "Arrufó",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-30.23281000",
-      "longitude": "-61.72862000"
+      "longitude": "-61.72862000",
+      "locales": [
+         {
+            "AR": "أروفو"
+         }
+      ]
    },
    {
       "name": "Avellaneda",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-29.11761000",
-      "longitude": "-59.65834000"
+      "longitude": "-59.65834000",
+      "locales": [
+         {
+            "AR": "أفيلانيدا"
+         }
+      ]
    },
    {
       "name": "Bella Italia",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-31.28182000",
-      "longitude": "-61.41092000"
+      "longitude": "-61.41092000",
+      "locales": [
+         {
+            "AR": "بيلا إيطاليا"
+         }
+      ]
    },
    {
       "name": "Calchaquí",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-29.88767000",
-      "longitude": "-60.28697000"
+      "longitude": "-60.28697000",
+      "locales": [
+         {
+            "AR": "كالتشاكي"
+         }
+      ]
    },
    {
       "name": "Capitán Bermúdez",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-32.82262000",
-      "longitude": "-60.71852000"
+      "longitude": "-60.71852000",
+      "locales": [
+         {
+            "AR": "كابيتان بيرموديز"
+         }
+      ]
    },
    {
       "name": "Carcarañá",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-32.85679000",
-      "longitude": "-61.15331000"
+      "longitude": "-61.15331000",
+      "locales": [
+         {
+            "AR": "كاركارانيا"
+         }
+      ]
    },
    {
       "name": "Casilda",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-33.04417000",
-      "longitude": "-61.16806000"
+      "longitude": "-61.16806000",
+      "locales": [
+         {
+            "AR": "كاسيلدا"
+         }
+      ]
    },
    {
       "name": "Cañada de Gómez",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-32.81636000",
-      "longitude": "-61.39493000"
+      "longitude": "-61.39493000",
+      "locales": [
+         {
+            "AR": "كندا دي غوميز"
+         }
+      ]
    },
    {
       "name": "Ceres",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-29.88100000",
-      "longitude": "-61.94504000"
+      "longitude": "-61.94504000",
+      "locales": [
+         {
+            "AR": "سيريس"
+         }
+      ]
    },
    {
       "name": "Chañar Ladeado",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-33.32524000",
-      "longitude": "-62.03831000"
+      "longitude": "-62.03831000",
+      "locales": [
+         {
+            "AR": "شانيار لادادو"
+         }
+      ]
    },
    {
       "name": "Coronda",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-31.97263000",
-      "longitude": "-60.91983000"
+      "longitude": "-60.91983000",
+      "locales": [
+         {
+            "AR": "كورونادا"
+         }
+      ]
    },
    {
       "name": "Departamento de Belgrano",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-32.50000000",
-      "longitude": "-61.75000000"
+      "longitude": "-61.75000000",
+      "locales": [
+         {
+            "AR": "قسم بيلجرانو"
+         }
+      ]
    },
    {
       "name": "Departamento de Caseros",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-33.25000000",
-      "longitude": "-61.66667000"
+      "longitude": "-61.66667000",
+      "locales": [
+         {
+            "AR": "قسم دي كاسيروس"
+         }
+      ]
    },
    {
       "name": "Departamento de Castellanos",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-31.16667000",
-      "longitude": "-61.66667000"
+      "longitude": "-61.66667000",
+      "locales": [
+         {
+            "AR": "قسم كاستيلانوس"
+         }
+      ]
    },
    {
       "name": "Departamento de Constitución",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-33.50000000",
-      "longitude": "-60.91667000"
+      "longitude": "-60.91667000",
+      "locales": [
+         {
+            "AR": "إدارة الدستور"
+         }
+      ]
    },
    {
       "name": "Departamento de La Capital",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-31.50000000",
-      "longitude": "-60.66667000"
+      "longitude": "-60.66667000",
+      "locales": [
+         {
+            "AR": "قسم العاصمة"
+         }
+      ]
    },
    {
       "name": "Departamento de Nueve de Julio",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-28.83333000",
-      "longitude": "-61.33333000"
+      "longitude": "-61.33333000",
+      "locales": [
+         {
+            "AR": "Departamento de Nueve de Julio"
+         }
+      ]
    },
    {
       "name": "Departamento de San Cristóbal",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-30.33333000",
-      "longitude": "-61.33333000"
+      "longitude": "-61.33333000",
+      "locales": [
+         {
+            "AR": "قسم سان كريستوبال"
+         }
+      ]
    },
    {
       "name": "Departamento de San Javier",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-30.33333000",
-      "longitude": "-59.91667000"
+      "longitude": "-59.91667000",
+      "locales": [
+         {
+            "AR": "قسم دي سان خافيير"
+         }
+      ]
    },
    {
       "name": "Departamento de San Justo",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-30.66667000",
-      "longitude": "-60.50000000"
+      "longitude": "-60.50000000",
+      "locales": [
+         {
+            "AR": "قسم دي سان جوستو"
+         }
+      ]
    },
    {
       "name": "Departamento de San Lorenzo",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-33.00000000",
-      "longitude": "-61.00000000"
+      "longitude": "-61.00000000",
+      "locales": [
+         {
+            "AR": "قسم سان لورينزو"
+         }
+      ]
    },
    {
       "name": "Departamento de San Martín",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-32.00000000",
-      "longitude": "-61.83333000"
+      "longitude": "-61.83333000",
+      "locales": [
+         {
+            "AR": "ديبارتامنتو دي سان مارتن"
+         }
+      ]
    },
    {
       "name": "Departamento de Vera",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-29.00000000",
-      "longitude": "-60.50000000"
+      "longitude": "-60.50000000",
+      "locales": [
+         {
+            "AR": "قسم دي فيرا"
+         }
+      ]
    },
    {
       "name": "El Trébol",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-32.20080000",
-      "longitude": "-61.70140000"
+      "longitude": "-61.70140000",
+      "locales": [
+         {
+            "AR": "تريبول"
+         }
+      ]
    },
    {
       "name": "Esperanza",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-31.44880000",
-      "longitude": "-60.93173000"
+      "longitude": "-60.93173000",
+      "locales": [
+         {
+            "AR": "اسبيرانزا"
+         }
+      ]
    },
    {
       "name": "Firmat",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-33.45937000",
-      "longitude": "-61.48320000"
+      "longitude": "-61.48320000",
+      "locales": [
+         {
+            "AR": "فيرمات"
+         }
+      ]
    },
    {
       "name": "Fray Luis A. Beltrán",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-32.79122000",
-      "longitude": "-60.72819000"
+      "longitude": "-60.72819000",
+      "locales": [
+         {
+            "AR": "فراي لويس أ. بلتران"
+         }
+      ]
    },
    {
       "name": "Funes",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-32.91568000",
-      "longitude": "-60.80995000"
+      "longitude": "-60.80995000",
+      "locales": [
+         {
+            "AR": "فونيس"
+         }
+      ]
    },
    {
       "name": "Gato Colorado",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-28.02219000",
-      "longitude": "-61.18663000"
+      "longitude": "-61.18663000",
+      "locales": [
+         {
+            "AR": "جاتو كولورادو"
+         }
+      ]
    },
    {
       "name": "Gobernador Gálvez",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-33.03016000",
-      "longitude": "-60.64045000"
+      "longitude": "-60.64045000",
+      "locales": [
+         {
+            "AR": "جوبيرنادور جالفيز"
+         }
+      ]
    },
    {
       "name": "Granadero Baigorria",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-32.85683000",
-      "longitude": "-60.71754000"
+      "longitude": "-60.71754000",
+      "locales": [
+         {
+            "AR": "جراناديرو بايجوريا"
+         }
+      ]
    },
    {
       "name": "Gálvez",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-32.02927000",
-      "longitude": "-61.22103000"
+      "longitude": "-61.22103000",
+      "locales": [
+         {
+            "AR": "جالفيز"
+         }
+      ]
    },
    {
       "name": "Helvecia",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-31.09834000",
-      "longitude": "-60.08830000"
+      "longitude": "-60.08830000",
+      "locales": [
+         {
+            "AR": "هيلفيسيا"
+         }
+      ]
    },
    {
       "name": "Hersilia",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-30.00447000",
-      "longitude": "-61.84080000"
+      "longitude": "-61.84080000",
+      "locales": [
+         {
+            "AR": "هرسيليا"
+         }
+      ]
    },
    {
       "name": "Iriondo Department",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-32.63333000",
-      "longitude": "-61.33333000"
+      "longitude": "-61.33333000",
+      "locales": [
+         {
+            "AR": "قسم إيريوندو"
+         }
+      ]
    },
    {
       "name": "Laguna Paiva",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-31.30391000",
-      "longitude": "-60.65894000"
+      "longitude": "-60.65894000",
+      "locales": [
+         {
+            "AR": "لاجونا بايفا"
+         }
+      ]
    },
    {
       "name": "Las Parejas",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-32.68478000",
-      "longitude": "-61.51637000"
+      "longitude": "-61.51637000",
+      "locales": [
+         {
+            "AR": "لاس باريخاس"
+         }
+      ]
    },
    {
       "name": "Las Rosas",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-32.47661000",
-      "longitude": "-61.58041000"
+      "longitude": "-61.58041000",
+      "locales": [
+         {
+            "AR": "لاس روساس"
+         }
+      ]
    },
    {
       "name": "Las Toscas",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-28.35290000",
-      "longitude": "-59.25795000"
+      "longitude": "-59.25795000",
+      "locales": [
+         {
+            "AR": "لاس توسكاس"
+         }
+      ]
    },
    {
       "name": "Los Laureles",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-29.36847000",
-      "longitude": "-59.73634000"
+      "longitude": "-59.73634000",
+      "locales": [
+         {
+            "AR": "لوس لوريليس"
+         }
+      ]
    },
    {
       "name": "Malabrigo",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-29.34636000",
-      "longitude": "-59.96957000"
+      "longitude": "-59.96957000",
+      "locales": [
+         {
+            "AR": "مالابريجو"
+         }
+      ]
    },
    {
       "name": "Melincué",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-33.65847000",
-      "longitude": "-61.45459000"
+      "longitude": "-61.45459000",
+      "locales": [
+         {
+            "AR": "ميلينكو"
+         }
+      ]
    },
    {
       "name": "Pérez",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-32.99835000",
-      "longitude": "-60.76791000"
+      "longitude": "-60.76791000",
+      "locales": [
+         {
+            "AR": "بيريز"
+         }
+      ]
    },
    {
       "name": "Rafaela",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-31.25033000",
-      "longitude": "-61.48670000"
+      "longitude": "-61.48670000",
+      "locales": [
+         {
+            "AR": "رافائيلا"
+         }
+      ]
    },
    {
       "name": "Reconquista",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-29.15000000",
-      "longitude": "-59.65000000"
+      "longitude": "-59.65000000",
+      "locales": [
+         {
+            "AR": "الاسترداد"
+         }
+      ]
    },
    {
       "name": "Recreo",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-31.49076000",
-      "longitude": "-60.73299000"
+      "longitude": "-60.73299000",
+      "locales": [
+         {
+            "AR": "ريكريو"
+         }
+      ]
    },
    {
       "name": "Roldán",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-32.89846000",
-      "longitude": "-60.90681000"
+      "longitude": "-60.90681000",
+      "locales": [
+         {
+            "AR": "رولدان"
+         }
+      ]
    },
    {
       "name": "Rosario",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-32.94682000",
-      "longitude": "-60.63932000"
+      "longitude": "-60.63932000",
+      "locales": [
+         {
+            "AR": "روزاريو"
+         }
+      ]
    },
    {
       "name": "Rufino",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-34.26827000",
-      "longitude": "-62.71262000"
+      "longitude": "-62.71262000",
+      "locales": [
+         {
+            "AR": "روفينو"
+         }
+      ]
    },
    {
       "name": "San Carlos Centro",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-31.72864000",
-      "longitude": "-61.09192000"
+      "longitude": "-61.09192000",
+      "locales": [
+         {
+            "AR": "سان كارلوس سنترو"
+         }
+      ]
    },
    {
       "name": "San Cristóbal",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-30.31053000",
-      "longitude": "-61.23724000"
+      "longitude": "-61.23724000",
+      "locales": [
+         {
+            "AR": "سان كريستوبال"
+         }
+      ]
    },
    {
       "name": "San Javier",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-30.57781000",
-      "longitude": "-59.93170000"
+      "longitude": "-59.93170000",
+      "locales": [
+         {
+            "AR": "سان خافيير"
+         }
+      ]
    },
    {
       "name": "San Jorge",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-31.89618000",
-      "longitude": "-61.85984000"
+      "longitude": "-61.85984000",
+      "locales": [
+         {
+            "AR": "سان خورخي"
+         }
+      ]
    },
    {
       "name": "San Justo",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-30.78913000",
-      "longitude": "-60.59189000"
+      "longitude": "-60.59189000",
+      "locales": [
+         {
+            "AR": "سان جوستو"
+         }
+      ]
    },
    {
       "name": "Santa Fe",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-31.64881000",
-      "longitude": "-60.70868000"
+      "longitude": "-60.70868000",
+      "locales": [
+         {
+            "AR": "سانتا في"
+         }
+      ]
    },
    {
       "name": "Santo Tomé",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-31.66274000",
-      "longitude": "-60.76530000"
+      "longitude": "-60.76530000",
+      "locales": [
+         {
+            "AR": "سانتو تومي"
+         }
+      ]
    },
    {
       "name": "Sastre",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-31.76762000",
-      "longitude": "-61.82887000"
+      "longitude": "-61.82887000",
+      "locales": [
+         {
+            "AR": "ساستر"
+         }
+      ]
    },
    {
       "name": "Sunchales",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-30.94404000",
-      "longitude": "-61.56148000"
+      "longitude": "-61.56148000",
+      "locales": [
+         {
+            "AR": "سنشالز"
+         }
+      ]
    },
    {
       "name": "Tacuarendí",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-28.41265000",
-      "longitude": "-59.26000000"
+      "longitude": "-59.26000000",
+      "locales": [
+         {
+            "AR": "تاكوارندي"
+         }
+      ]
    },
    {
       "name": "Tostado",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-29.23202000",
-      "longitude": "-61.76917000"
+      "longitude": "-61.76917000",
+      "locales": [
+         {
+            "AR": "توستادو"
+         }
+      ]
    },
    {
       "name": "Totoras",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-32.58440000",
-      "longitude": "-61.16852000"
+      "longitude": "-61.16852000",
+      "locales": [
+         {
+            "AR": "توتوراس"
+         }
+      ]
    },
    {
       "name": "Venado Tuerto",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-33.74556000",
-      "longitude": "-61.96885000"
+      "longitude": "-61.96885000",
+      "locales": [
+         {
+            "AR": "فينادو تورتو"
+         }
+      ]
    },
    {
       "name": "Vera",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-29.45930000",
-      "longitude": "-60.21261000"
+      "longitude": "-60.21261000",
+      "locales": [
+         {
+            "AR": "فيرا"
+         }
+      ]
    },
    {
       "name": "Villa Cañás",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-34.00565000",
-      "longitude": "-61.60757000"
+      "longitude": "-61.60757000",
+      "locales": [
+         {
+            "AR": "فيلا كانياس"
+         }
+      ]
    },
    {
       "name": "Villa Constitución",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-33.22778000",
-      "longitude": "-60.32970000"
+      "longitude": "-60.32970000",
+      "locales": [
+         {
+            "AR": "فيلا كونستيتسيون"
+         }
+      ]
    },
    {
       "name": "Villa Mugueta",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-33.31129000",
-      "longitude": "-61.05515000"
+      "longitude": "-61.05515000",
+      "locales": [
+         {
+            "AR": "فيلا موغيتا"
+         }
+      ]
    },
    {
       "name": "Villa Ocampo",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-28.48752000",
-      "longitude": "-59.35515000"
+      "longitude": "-59.35515000",
+      "locales": [
+         {
+            "AR": "فيلا أوكامبو"
+         }
+      ]
    },
    {
       "name": "Villa Trinidad",
       "countryCode": "AR",
       "stateCode": "S",
       "latitude": "-30.21329000",
-      "longitude": "-61.87597000"
+      "longitude": "-61.87597000",
+      "locales": [
+         {
+            "AR": "فيلا ترينيداد"
+         }
+      ]
    }
 ]

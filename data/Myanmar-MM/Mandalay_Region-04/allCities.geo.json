@@ -4,55 +4,95 @@
       "countryCode": "MM",
       "stateCode": "04",
       "latitude": "21.60560000",
-      "longitude": "96.13508000"
+      "longitude": "96.13508000",
+      "locales": [
+         {
+            "AR": "كيوكسي"
+         }
+      ]
    },
    {
       "name": "Mandalay",
       "countryCode": "MM",
       "stateCode": "04",
       "latitude": "21.97473000",
-      "longitude": "96.08359000"
+      "longitude": "96.08359000",
+      "locales": [
+         {
+            "AR": "ماندالاي"
+         }
+      ]
    },
    {
       "name": "Meiktila",
       "countryCode": "MM",
       "stateCode": "04",
       "latitude": "20.87776000",
-      "longitude": "95.85844000"
+      "longitude": "95.85844000",
+      "locales": [
+         {
+            "AR": "ميكتيلا"
+         }
+      ]
    },
    {
       "name": "Mogok",
       "countryCode": "MM",
       "stateCode": "04",
       "latitude": "22.91766000",
-      "longitude": "96.50982000"
+      "longitude": "96.50982000",
+      "locales": [
+         {
+            "AR": "موجوك"
+         }
+      ]
    },
    {
       "name": "Myingyan",
       "countryCode": "MM",
       "stateCode": "04",
       "latitude": "21.46002000",
-      "longitude": "95.38840000"
+      "longitude": "95.38840000",
+      "locales": [
+         {
+            "AR": "مينجيان"
+         }
+      ]
    },
    {
       "name": "Nyaungshwe",
       "countryCode": "MM",
       "stateCode": "04",
       "latitude": "20.66084000",
-      "longitude": "96.93405000"
+      "longitude": "96.93405000",
+      "locales": [
+         {
+            "AR": "نياونجشوي"
+         }
+      ]
    },
    {
       "name": "Pyin Oo Lwin",
       "countryCode": "MM",
       "stateCode": "04",
       "latitude": "22.03501000",
-      "longitude": "96.45683000"
+      "longitude": "96.45683000",
+      "locales": [
+         {
+            "AR": "بين أو لوين"
+         }
+      ]
    },
    {
       "name": "Yamethin",
       "countryCode": "MM",
       "stateCode": "04",
       "latitude": "20.43189000",
-      "longitude": "96.13875000"
+      "longitude": "96.13875000",
+      "locales": [
+         {
+            "AR": "ياميثين"
+         }
+      ]
    }
 ]

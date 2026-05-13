@@ -2,41 +2,81 @@
    {
       "name": "Cubulco",
       "countryCode": "GT",
-      "stateCode": "BV"
+      "stateCode": "BV",
+      "locales": [
+         {
+            "AR": "كوبولكو"
+         }
+      ]
    },
    {
       "name": "El Chol",
       "countryCode": "GT",
-      "stateCode": "BV"
+      "stateCode": "BV",
+      "locales": [
+         {
+            "AR": "الشول"
+         }
+      ]
    },
    {
       "name": "Granados",
       "countryCode": "GT",
-      "stateCode": "BV"
+      "stateCode": "BV",
+      "locales": [
+         {
+            "AR": "غرانادوس"
+         }
+      ]
    },
    {
       "name": "Purulhá",
       "countryCode": "GT",
-      "stateCode": "BV"
+      "stateCode": "BV",
+      "locales": [
+         {
+            "AR": "بورولاها"
+         }
+      ]
    },
    {
       "name": "Rabinal",
       "countryCode": "GT",
-      "stateCode": "BV"
+      "stateCode": "BV",
+      "locales": [
+         {
+            "AR": "رابينال"
+         }
+      ]
    },
    {
       "name": "Salamá",
       "countryCode": "GT",
-      "stateCode": "BV"
+      "stateCode": "BV",
+      "locales": [
+         {
+            "AR": "سلامة"
+         }
+      ]
    },
    {
       "name": "San Jerónimo",
       "countryCode": "GT",
-      "stateCode": "BV"
+      "stateCode": "BV",
+      "locales": [
+         {
+            "AR": "سان جيرونيمو"
+         }
+      ]
    },
    {
       "name": "San Miguel Chicaj",
       "countryCode": "GT",
-      "stateCode": "BV"
+      "stateCode": "BV",
+      "locales": [
+         {
+            "AR": "سان ميغيل تشيكاج"
+         }
+      ]
    }
 ]

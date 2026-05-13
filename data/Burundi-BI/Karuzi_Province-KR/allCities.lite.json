@@ -2,6 +2,11 @@
    {
       "name": "Karuzi",
       "countryCode": "BI",
-      "stateCode": "KR"
+      "stateCode": "KR",
+      "locales": [
+         {
+            "AR": "كاروزي"
+         }
+      ]
    }
 ]

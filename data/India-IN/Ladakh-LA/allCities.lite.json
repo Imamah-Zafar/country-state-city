@@ -2,11 +2,21 @@
    {
       "name": "Kargil",
       "countryCode": "IN",
-      "stateCode": "LA"
+      "stateCode": "LA",
+      "locales": [
+         {
+            "AR": "كارجيل"
+         }
+      ]
    },
    {
       "name": "Leh",
       "countryCode": "IN",
-      "stateCode": "LA"
+      "stateCode": "LA",
+      "locales": [
+         {
+            "AR": "ليه"
+         }
+      ]
    }
 ]

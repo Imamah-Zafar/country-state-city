@@ -2,61 +2,121 @@
    {
       "name": "Altamira",
       "countryCode": "DO",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "التاميرا"
+         }
+      ]
    },
    {
       "name": "Cabarete",
       "countryCode": "DO",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "ملهى"
+         }
+      ]
    },
    {
       "name": "Estero Hondo",
       "countryCode": "DO",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "استيرو هوندو"
+         }
+      ]
    },
    {
       "name": "Guananico",
       "countryCode": "DO",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "جوانانيكو"
+         }
+      ]
    },
    {
       "name": "Imbert",
       "countryCode": "DO",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "إمبرت"
+         }
+      ]
    },
    {
       "name": "Los Hidalgos",
       "countryCode": "DO",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "لوس هيدالجوس"
+         }
+      ]
    },
    {
       "name": "Luperón",
       "countryCode": "DO",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "لوبيرون"
+         }
+      ]
    },
    {
       "name": "Monte Llano",
       "countryCode": "DO",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "مونتي لانو"
+         }
+      ]
    },
    {
       "name": "Puerto Plata",
       "countryCode": "DO",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "بويرتو بلاتا"
+         }
+      ]
    },
    {
       "name": "Río Grande",
       "countryCode": "DO",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "ريو غراندي"
+         }
+      ]
    },
    {
       "name": "Sosúa",
       "countryCode": "DO",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "سوسوا"
+         }
+      ]
    },
    {
       "name": "Villa Isabela",
       "countryCode": "DO",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "فيلا إيزابيلا"
+         }
+      ]
    }
 ]

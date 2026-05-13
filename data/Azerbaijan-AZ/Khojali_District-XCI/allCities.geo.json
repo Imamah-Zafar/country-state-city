@@ -4,13 +4,23 @@
       "countryCode": "AZ",
       "stateCode": "XCI",
       "latitude": "39.93910000",
-      "longitude": "46.83161000"
+      "longitude": "46.83161000",
+      "locales": [
+         {
+            "AR": "أسكياران"
+         }
+      ]
    },
    {
       "name": "Xocalı",
       "countryCode": "AZ",
       "stateCode": "XCI",
       "latitude": "39.91297000",
-      "longitude": "46.79028000"
+      "longitude": "46.79028000",
+      "locales": [
+         {
+            "AR": "Xocalı"
+         }
+      ]
    }
 ]

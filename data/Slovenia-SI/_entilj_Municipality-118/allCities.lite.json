@@ -2,11 +2,21 @@
    {
       "name": "Selnica ob Muri",
       "countryCode": "SI",
-      "stateCode": "118"
+      "stateCode": "118",
+      "locales": [
+         {
+            "AR": "سيلنيكا أوب موري"
+         }
+      ]
    },
    {
       "name": "Šentilj v Slov. Goricah",
       "countryCode": "SI",
-      "stateCode": "118"
+      "stateCode": "118",
+      "locales": [
+         {
+            "AR": "سينتيلج ضد سلوف. جوريكا"
+         }
+      ]
    }
 ]

@@ -4,405 +4,695 @@
       "isoCode": "01",
       "countryCode": "DZ",
       "latitude": "26.41813100",
-      "longitude": "-0.60147170"
+      "longitude": "-0.60147170",
+      "locales": [
+         {
+            "AR": "أدرار"
+         }
+      ]
    },
    {
       "name": "Chlef",
       "isoCode": "02",
       "countryCode": "DZ",
       "latitude": "36.16935150",
-      "longitude": "1.28910360"
+      "longitude": "1.28910360",
+      "locales": [
+         {
+            "AR": "الشلف"
+         }
+      ]
    },
    {
       "name": "Laghouat",
       "isoCode": "03",
       "countryCode": "DZ",
       "latitude": "33.80783410",
-      "longitude": "2.86282940"
+      "longitude": "2.86282940",
+      "locales": [
+         {
+            "AR": "الأغواط"
+         }
+      ]
    },
    {
       "name": "Oum El Bouaghi",
       "isoCode": "04",
       "countryCode": "DZ",
       "latitude": "35.86887890",
-      "longitude": "7.11082660"
+      "longitude": "7.11082660",
+      "locales": [
+         {
+            "AR": "ام البواقي"
+         }
+      ]
    },
    {
       "name": "Batna",
       "isoCode": "05",
       "countryCode": "DZ",
       "latitude": "35.59659540",
-      "longitude": "5.89871390"
+      "longitude": "5.89871390",
+      "locales": [
+         {
+            "AR": "باتنة"
+         }
+      ]
    },
    {
       "name": "Béjaïa",
       "isoCode": "06",
       "countryCode": "DZ",
       "latitude": "36.75152580",
-      "longitude": "5.05568370"
+      "longitude": "5.05568370",
+      "locales": [
+         {
+            "AR": "بجاية"
+         }
+      ]
    },
    {
       "name": "Biskra",
       "isoCode": "07",
       "countryCode": "DZ",
       "latitude": "34.84494370",
-      "longitude": "5.72485670"
+      "longitude": "5.72485670",
+      "locales": [
+         {
+            "AR": "بسكرة"
+         }
+      ]
    },
    {
       "name": "Béchar",
       "isoCode": "08",
       "countryCode": "DZ",
       "latitude": "31.62380980",
-      "longitude": "-2.21624430"
+      "longitude": "-2.21624430",
+      "locales": [
+         {
+            "AR": "بشار"
+         }
+      ]
    },
    {
       "name": "Blida",
       "isoCode": "09",
       "countryCode": "DZ",
       "latitude": "36.53112300",
-      "longitude": "2.89762540"
+      "longitude": "2.89762540",
+      "locales": [
+         {
+            "AR": "البليدة"
+         }
+      ]
    },
    {
       "name": "Bouïra",
       "isoCode": "10",
       "countryCode": "DZ",
       "latitude": "36.36918460",
-      "longitude": "3.90061940"
+      "longitude": "3.90061940",
+      "locales": [
+         {
+            "AR": "البويرة"
+         }
+      ]
    },
    {
       "name": "Tamanghasset",
       "isoCode": "11",
       "countryCode": "DZ",
       "latitude": "22.79029720",
-      "longitude": "5.51932680"
+      "longitude": "5.51932680",
+      "locales": [
+         {
+            "AR": "تمنغاست"
+         }
+      ]
    },
    {
       "name": "Tébessa",
       "isoCode": "12",
       "countryCode": "DZ",
       "latitude": "35.12906910",
-      "longitude": "7.95928630"
+      "longitude": "7.95928630",
+      "locales": [
+         {
+            "AR": "تبسة"
+         }
+      ]
    },
    {
       "name": "Tlemcen",
       "isoCode": "13",
       "countryCode": "DZ",
       "latitude": "34.67802840",
-      "longitude": "-1.36621600"
+      "longitude": "-1.36621600",
+      "locales": [
+         {
+            "AR": "تلمسان"
+         }
+      ]
    },
    {
       "name": "Tiaret",
       "isoCode": "14",
       "countryCode": "DZ",
       "latitude": "35.37086890",
-      "longitude": "1.32178520"
+      "longitude": "1.32178520",
+      "locales": [
+         {
+            "AR": "تيارت"
+         }
+      ]
    },
    {
       "name": "Tizi Ouzou",
       "isoCode": "15",
       "countryCode": "DZ",
       "latitude": "36.70691100",
-      "longitude": "4.23333550"
+      "longitude": "4.23333550",
+      "locales": [
+         {
+            "AR": "تيزي وزو"
+         }
+      ]
    },
    {
       "name": "Algiers",
       "isoCode": "16",
       "countryCode": "DZ",
       "latitude": "36.69972940",
-      "longitude": "3.05761990"
+      "longitude": "3.05761990",
+      "locales": [
+         {
+            "AR": "الجزائر العاصمة"
+         }
+      ]
    },
    {
       "name": "Djelfa",
       "isoCode": "17",
       "countryCode": "DZ",
       "latitude": "34.67039560",
-      "longitude": "3.25037610"
+      "longitude": "3.25037610",
+      "locales": [
+         {
+            "AR": "الجلفة"
+         }
+      ]
    },
    {
       "name": "Jijel",
       "isoCode": "18",
       "countryCode": "DZ",
       "latitude": "36.71796810",
-      "longitude": "5.98325770"
+      "longitude": "5.98325770",
+      "locales": [
+         {
+            "AR": "جيجل"
+         }
+      ]
    },
    {
       "name": "Sétif",
       "isoCode": "19",
       "countryCode": "DZ",
       "latitude": "36.30733890",
-      "longitude": "5.56172790"
+      "longitude": "5.56172790",
+      "locales": [
+         {
+            "AR": "سطيف"
+         }
+      ]
    },
    {
       "name": "Saïda",
       "isoCode": "20",
       "countryCode": "DZ",
       "latitude": "34.84152070",
-      "longitude": "0.14560550"
+      "longitude": "0.14560550",
+      "locales": [
+         {
+            "AR": "صيدا"
+         }
+      ]
    },
    {
       "name": "Skikda",
       "isoCode": "21",
       "countryCode": "DZ",
       "latitude": "36.67211980",
-      "longitude": "6.83509990"
+      "longitude": "6.83509990",
+      "locales": [
+         {
+            "AR": "سكيكدة"
+         }
+      ]
    },
    {
       "name": "Sidi Bel Abbès",
       "isoCode": "22",
       "countryCode": "DZ",
       "latitude": "34.68060240",
-      "longitude": "-1.09994950"
+      "longitude": "-1.09994950",
+      "locales": [
+         {
+            "AR": "سيدي بلعباس"
+         }
+      ]
    },
    {
       "name": "Annaba",
       "isoCode": "23",
       "countryCode": "DZ",
       "latitude": "36.80205080",
-      "longitude": "7.52472430"
+      "longitude": "7.52472430",
+      "locales": [
+         {
+            "AR": "عنابة"
+         }
+      ]
    },
    {
       "name": "Guelma",
       "isoCode": "24",
       "countryCode": "DZ",
       "latitude": "36.46274440",
-      "longitude": "7.43308330"
+      "longitude": "7.43308330",
+      "locales": [
+         {
+            "AR": "قالمة"
+         }
+      ]
    },
    {
       "name": "Constantine",
       "isoCode": "25",
       "countryCode": "DZ",
       "latitude": "36.33739110",
-      "longitude": "6.66381200"
+      "longitude": "6.66381200",
+      "locales": [
+         {
+            "AR": "قسنطينة"
+         }
+      ]
    },
    {
       "name": "Médéa",
       "isoCode": "26",
       "countryCode": "DZ",
       "latitude": "36.26370780",
-      "longitude": "2.75878570"
+      "longitude": "2.75878570",
+      "locales": [
+         {
+            "AR": "المدية"
+         }
+      ]
    },
    {
       "name": "Mostaganem",
       "isoCode": "27",
       "countryCode": "DZ",
       "latitude": "35.95830540",
-      "longitude": "0.33718890"
+      "longitude": "0.33718890",
+      "locales": [
+         {
+            "AR": "مستغانم"
+         }
+      ]
    },
    {
       "name": "M'Sila",
       "isoCode": "28",
       "countryCode": "DZ",
       "latitude": "35.71866460",
-      "longitude": "4.52334230"
+      "longitude": "4.52334230",
+      "locales": [
+         {
+            "AR": "المسيلة"
+         }
+      ]
    },
    {
       "name": "Mascara",
       "isoCode": "29",
       "countryCode": "DZ",
       "latitude": "35.39041250",
-      "longitude": "0.14949880"
+      "longitude": "0.14949880",
+      "locales": [
+         {
+            "AR": "ماسكارا"
+         }
+      ]
    },
    {
       "name": "Ouargla",
       "isoCode": "30",
       "countryCode": "DZ",
       "latitude": "32.22648630",
-      "longitude": "5.72998210"
+      "longitude": "5.72998210",
+      "locales": [
+         {
+            "AR": "ورقلة"
+         }
+      ]
    },
    {
       "name": "Oran",
       "isoCode": "31",
       "countryCode": "DZ",
       "latitude": "35.60823510",
-      "longitude": "-0.56360900"
+      "longitude": "-0.56360900",
+      "locales": [
+         {
+            "AR": "وهران"
+         }
+      ]
    },
    {
       "name": "El Bayadh",
       "isoCode": "32",
       "countryCode": "DZ",
       "latitude": "32.71488240",
-      "longitude": "0.90566230"
+      "longitude": "0.90566230",
+      "locales": [
+         {
+            "AR": "البياض"
+         }
+      ]
    },
    {
       "name": "Illizi",
       "isoCode": "33",
       "countryCode": "DZ",
       "latitude": "26.16900050",
-      "longitude": "8.48424650"
+      "longitude": "8.48424650",
+      "locales": [
+         {
+            "AR": "إليزي"
+         }
+      ]
    },
    {
       "name": "Bordj Bou Arréridj",
       "isoCode": "34",
       "countryCode": "DZ",
       "latitude": "36.07399250",
-      "longitude": "4.76302710"
+      "longitude": "4.76302710",
+      "locales": [
+         {
+            "AR": "برج بوعريريج"
+         }
+      ]
    },
    {
       "name": "Boumerdès",
       "isoCode": "35",
       "countryCode": "DZ",
       "latitude": "36.68395590",
-      "longitude": "3.62178020"
+      "longitude": "3.62178020",
+      "locales": [
+         {
+            "AR": "بومرداس"
+         }
+      ]
    },
    {
       "name": "El Tarf",
       "isoCode": "36",
       "countryCode": "DZ",
       "latitude": "36.75766780",
-      "longitude": "8.30763430"
+      "longitude": "8.30763430",
+      "locales": [
+         {
+            "AR": "الطارف"
+         }
+      ]
    },
    {
       "name": "Tindouf",
       "isoCode": "37",
       "countryCode": "DZ",
       "latitude": "27.80631190",
-      "longitude": "-5.72998210"
+      "longitude": "-5.72998210",
+      "locales": [
+         {
+            "AR": "تندوف"
+         }
+      ]
    },
    {
       "name": "Tissemsilt",
       "isoCode": "38",
       "countryCode": "DZ",
       "latitude": "35.60537810",
-      "longitude": "1.81309800"
+      "longitude": "1.81309800",
+      "locales": [
+         {
+            "AR": "تيسمسيلت"
+         }
+      ]
    },
    {
       "name": "El Oued",
       "isoCode": "39",
       "countryCode": "DZ",
       "latitude": "33.36781100",
-      "longitude": "6.85165110"
+      "longitude": "6.85165110",
+      "locales": [
+         {
+            "AR": "الواد"
+         }
+      ]
    },
    {
       "name": "Khenchela",
       "isoCode": "40",
       "countryCode": "DZ",
       "latitude": "35.42694040",
-      "longitude": "7.14601550"
+      "longitude": "7.14601550",
+      "locales": [
+         {
+            "AR": "خنشلة"
+         }
+      ]
    },
    {
       "name": "Souk Ahras",
       "isoCode": "41",
       "countryCode": "DZ",
       "latitude": "36.28010620",
-      "longitude": "7.93840330"
+      "longitude": "7.93840330",
+      "locales": [
+         {
+            "AR": "سوق أهراس"
+         }
+      ]
    },
    {
       "name": "Tipasa",
       "isoCode": "42",
       "countryCode": "DZ",
       "latitude": "36.54626500",
-      "longitude": "2.18432850"
+      "longitude": "2.18432850",
+      "locales": [
+         {
+            "AR": "تيبازة"
+         }
+      ]
    },
    {
       "name": "Mila",
       "isoCode": "43",
       "countryCode": "DZ",
       "latitude": "36.36479570",
-      "longitude": "6.15269850"
+      "longitude": "6.15269850",
+      "locales": [
+         {
+            "AR": "ميلة"
+         }
+      ]
    },
    {
       "name": "Aïn Defla",
       "isoCode": "44",
       "countryCode": "DZ",
       "latitude": "36.25094290",
-      "longitude": "1.93938150"
+      "longitude": "1.93938150",
+      "locales": [
+         {
+            "AR": "عين الدفلى"
+         }
+      ]
    },
    {
       "name": "Naama",
       "isoCode": "45",
       "countryCode": "DZ",
       "latitude": "33.26673170",
-      "longitude": "-0.31286590"
+      "longitude": "-0.31286590",
+      "locales": [
+         {
+            "AR": "نعمة"
+         }
+      ]
    },
    {
       "name": "Aïn Témouchent",
       "isoCode": "46",
       "countryCode": "DZ",
       "latitude": "35.29926980",
-      "longitude": "-1.13927920"
+      "longitude": "-1.13927920",
+      "locales": [
+         {
+            "AR": "عين تموشنت"
+         }
+      ]
    },
    {
       "name": "Ghardaïa",
       "isoCode": "47",
       "countryCode": "DZ",
       "latitude": "32.49437410",
-      "longitude": "3.64446000"
+      "longitude": "3.64446000",
+      "locales": [
+         {
+            "AR": "غرداية"
+         }
+      ]
    },
    {
       "name": "Relizane",
       "isoCode": "48",
       "countryCode": "DZ",
       "latitude": "35.73834050",
-      "longitude": "0.75328090"
+      "longitude": "0.75328090",
+      "locales": [
+         {
+            "AR": "غليزان"
+         }
+      ]
    },
    {
       "name": "El M'ghair",
       "isoCode": "49",
       "countryCode": "DZ",
       "latitude": "33.95405610",
-      "longitude": "5.13464180"
+      "longitude": "5.13464180",
+      "locales": [
+         {
+            "AR": "المغير"
+         }
+      ]
    },
    {
       "name": "El Menia",
       "isoCode": "50",
       "countryCode": "DZ",
       "latitude": "31.36422500",
-      "longitude": "2.57844950"
+      "longitude": "2.57844950",
+      "locales": [
+         {
+            "AR": "المنيا"
+         }
+      ]
    },
    {
       "name": "Ouled Djellal",
       "isoCode": "51",
       "countryCode": "DZ",
       "latitude": "34.41782210",
-      "longitude": "4.96858430"
+      "longitude": "4.96858430",
+      "locales": [
+         {
+            "AR": "أولاد جلال"
+         }
+      ]
    },
    {
       "name": "Bordj Baji Mokhtar",
       "isoCode": "52",
       "countryCode": "DZ",
       "latitude": "22.96633500",
-      "longitude": "-3.94727320"
+      "longitude": "-3.94727320",
+      "locales": [
+         {
+            "AR": "برج باجي مختار"
+         }
+      ]
    },
    {
       "name": "Béni Abbès",
       "isoCode": "53",
       "countryCode": "DZ",
       "latitude": "30.08310420",
-      "longitude": "-2.83450520"
+      "longitude": "-2.83450520",
+      "locales": [
+         {
+            "AR": "بني عباس"
+         }
+      ]
    },
    {
       "name": "Timimoun",
       "isoCode": "54",
       "countryCode": "DZ",
       "latitude": "29.67890600",
-      "longitude": "0.50046080"
+      "longitude": "0.50046080",
+      "locales": [
+         {
+            "AR": "تيميمون"
+         }
+      ]
    },
    {
       "name": "Touggourt",
       "isoCode": "55",
       "countryCode": "DZ",
       "latitude": "33.12484760",
-      "longitude": "5.78327150"
+      "longitude": "5.78327150",
+      "locales": [
+         {
+            "AR": "تقرت"
+         }
+      ]
    },
    {
       "name": "Djanet",
       "isoCode": "56",
       "countryCode": "DZ",
       "latitude": "23.83108720",
-      "longitude": "8.70046720"
+      "longitude": "8.70046720",
+      "locales": [
+         {
+            "AR": "جانيت"
+         }
+      ]
    },
    {
       "name": "In Salah",
       "isoCode": "57",
       "countryCode": "DZ",
       "latitude": "27.21492290",
-      "longitude": "1.84843960"
+      "longitude": "1.84843960",
+      "locales": [
+         {
+            "AR": "في صلاح"
+         }
+      ]
    },
    {
       "name": "In Guezzam",
       "isoCode": "58",
       "countryCode": "DZ",
       "latitude": "20.38643230",
-      "longitude": "4.77893940"
+      "longitude": "4.77893940",
+      "locales": [
+         {
+            "AR": "في قزام"
+         }
+      ]
    }
 ]

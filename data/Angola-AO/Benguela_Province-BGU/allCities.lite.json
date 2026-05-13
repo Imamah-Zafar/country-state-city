@@ -2,16 +2,31 @@
    {
       "name": "Benguela",
       "countryCode": "AO",
-      "stateCode": "BGU"
+      "stateCode": "BGU",
+      "locales": [
+         {
+            "AR": "بنجويلا"
+         }
+      ]
    },
    {
       "name": "Catumbela",
       "countryCode": "AO",
-      "stateCode": "BGU"
+      "stateCode": "BGU",
+      "locales": [
+         {
+            "AR": "كاتومبيلا"
+         }
+      ]
    },
    {
       "name": "Lobito",
       "countryCode": "AO",
-      "stateCode": "BGU"
+      "stateCode": "BGU",
+      "locales": [
+         {
+            "AR": "لوبيتو"
+         }
+      ]
    }
 ]

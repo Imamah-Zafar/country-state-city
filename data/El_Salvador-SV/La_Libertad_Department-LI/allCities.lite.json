@@ -2,46 +2,91 @@
    {
       "name": "Antiguo Cuscatlán",
       "countryCode": "SV",
-      "stateCode": "LI"
+      "stateCode": "LI",
+      "locales": [
+         {
+            "AR": "أنتيغو كوسكاتلان"
+         }
+      ]
    },
    {
       "name": "Ciudad Arce",
       "countryCode": "SV",
-      "stateCode": "LI"
+      "stateCode": "LI",
+      "locales": [
+         {
+            "AR": "سيوداد آرسي"
+         }
+      ]
    },
    {
       "name": "La Libertad",
       "countryCode": "SV",
-      "stateCode": "LI"
+      "stateCode": "LI",
+      "locales": [
+         {
+            "AR": "لا ليبرتاد"
+         }
+      ]
    },
    {
       "name": "Nuevo Cuscatlán",
       "countryCode": "SV",
-      "stateCode": "LI"
+      "stateCode": "LI",
+      "locales": [
+         {
+            "AR": "نويفو كوسكاتلان"
+         }
+      ]
    },
    {
       "name": "Quezaltepeque",
       "countryCode": "SV",
-      "stateCode": "LI"
+      "stateCode": "LI",
+      "locales": [
+         {
+            "AR": "كويزالتيبيك"
+         }
+      ]
    },
    {
       "name": "San Juan Opico",
       "countryCode": "SV",
-      "stateCode": "LI"
+      "stateCode": "LI",
+      "locales": [
+         {
+            "AR": "سان خوان أوبيكو"
+         }
+      ]
    },
    {
       "name": "San Pablo Tacachico",
       "countryCode": "SV",
-      "stateCode": "LI"
+      "stateCode": "LI",
+      "locales": [
+         {
+            "AR": "سان بابلو تاكاتشيكو"
+         }
+      ]
    },
    {
       "name": "Santa Tecla",
       "countryCode": "SV",
-      "stateCode": "LI"
+      "stateCode": "LI",
+      "locales": [
+         {
+            "AR": "سانتا تيكلا"
+         }
+      ]
    },
    {
       "name": "Zaragoza",
       "countryCode": "SV",
-      "stateCode": "LI"
+      "stateCode": "LI",
+      "locales": [
+         {
+            "AR": "سرقسطة"
+         }
+      ]
    }
 ]

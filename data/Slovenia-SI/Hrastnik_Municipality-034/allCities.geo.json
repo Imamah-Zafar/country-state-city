@@ -4,13 +4,23 @@
       "countryCode": "SI",
       "stateCode": "034",
       "latitude": "46.14194000",
-      "longitude": "15.11278000"
+      "longitude": "15.11278000",
+      "locales": [
+         {
+            "AR": "دول بري هراستنيكو"
+         }
+      ]
    },
    {
       "name": "Hrastnik",
       "countryCode": "SI",
       "stateCode": "034",
       "latitude": "46.14611000",
-      "longitude": "15.08139000"
+      "longitude": "15.08139000",
+      "locales": [
+         {
+            "AR": "هراستنيك"
+         }
+      ]
    }
 ]

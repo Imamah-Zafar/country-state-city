@@ -4,48 +4,83 @@
       "countryCode": "IQ",
       "stateCode": "DI",
       "latitude": "33.97861000",
-      "longitude": "44.93694000"
+      "longitude": "44.93694000",
+      "locales": [
+         {
+            "AR": "المقدادية"
+         }
+      ]
    },
    {
       "name": "Baladrūz",
       "countryCode": "IQ",
       "stateCode": "DI",
       "latitude": "33.69631000",
-      "longitude": "45.07782000"
+      "longitude": "45.07782000",
+      "locales": [
+         {
+            "AR": "بلدروز"
+         }
+      ]
    },
    {
       "name": "Baqubah",
       "countryCode": "IQ",
       "stateCode": "DI",
       "latitude": "33.75403000",
-      "longitude": "44.60518000"
+      "longitude": "44.60518000",
+      "locales": [
+         {
+            "AR": "بعقوبة"
+         }
+      ]
    },
    {
       "name": "Khāliş",
       "countryCode": "IQ",
       "stateCode": "DI",
       "latitude": "33.80809000",
-      "longitude": "44.53343000"
+      "longitude": "44.53343000",
+      "locales": [
+         {
+            "AR": "خالص"
+         }
+      ]
    },
    {
       "name": "Kifrī",
       "countryCode": "IQ",
       "stateCode": "DI",
       "latitude": "34.68963000",
-      "longitude": "44.96057000"
+      "longitude": "44.96057000",
+      "locales": [
+         {
+            "AR": "كفري"
+         }
+      ]
    },
    {
       "name": "Mandalī",
       "countryCode": "IQ",
       "stateCode": "DI",
       "latitude": "33.74810000",
-      "longitude": "45.55503000"
+      "longitude": "45.55503000",
+      "locales": [
+         {
+            "AR": "مندلي"
+         }
+      ]
    },
    {
       "name": "Qaḑā’ Kifrī",
       "countryCode": "IQ",
       "stateCode": "DI",
       "latitude": "34.52289000",
-      "longitude": "44.85821000"
+      "longitude": "44.85821000",
+      "locales": [
+         {
+            "AR": "قضاء كفري"
+         }
+      ]
    }
 ]

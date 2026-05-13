@@ -4,118 +4,203 @@
       "isoCode": "AN",
       "countryCode": "NI",
       "latitude": "13.83944560",
-      "longitude": "-83.93208060"
+      "longitude": "-83.93208060",
+      "locales": [
+         {
+            "AR": "ساحل شمال البحر الكاريبي"
+         }
+      ]
    },
    {
       "name": "South Caribbean Coast",
       "isoCode": "AS",
       "countryCode": "NI",
       "latitude": "12.19185020",
-      "longitude": "-84.10128610"
+      "longitude": "-84.10128610",
+      "locales": [
+         {
+            "AR": "ساحل جنوب البحر الكاريبي"
+         }
+      ]
    },
    {
       "name": "Boaco",
       "isoCode": "BO",
       "countryCode": "NI",
       "latitude": "12.46928400",
-      "longitude": "-85.66146820"
+      "longitude": "-85.66146820",
+      "locales": [
+         {
+            "AR": "بواكو"
+         }
+      ]
    },
    {
       "name": "Carazo",
       "isoCode": "CA",
       "countryCode": "NI",
       "latitude": "11.72747290",
-      "longitude": "-86.21584970"
+      "longitude": "-86.21584970",
+      "locales": [
+         {
+            "AR": "كارازو"
+         }
+      ]
    },
    {
       "name": "Chinandega",
       "isoCode": "CI",
       "countryCode": "NI",
       "latitude": "12.88200620",
-      "longitude": "-87.14228950"
+      "longitude": "-87.14228950",
+      "locales": [
+         {
+            "AR": "شينانديجا"
+         }
+      ]
    },
    {
       "name": "Chontales",
       "isoCode": "CO",
       "countryCode": "NI",
       "latitude": "11.93947170",
-      "longitude": "-85.18940450"
+      "longitude": "-85.18940450",
+      "locales": [
+         {
+            "AR": "شونتاليز"
+         }
+      ]
    },
    {
       "name": "Estelí",
       "isoCode": "ES",
       "countryCode": "NI",
       "latitude": "13.08511390",
-      "longitude": "-86.36301970"
+      "longitude": "-86.36301970",
+      "locales": [
+         {
+            "AR": "إستيلي"
+         }
+      ]
    },
    {
       "name": "Granada",
       "isoCode": "GR",
       "countryCode": "NI",
       "latitude": "11.93440730",
-      "longitude": "-85.95600050"
+      "longitude": "-85.95600050",
+      "locales": [
+         {
+            "AR": "غرناطة"
+         }
+      ]
    },
    {
       "name": "Jinotega",
       "isoCode": "JI",
       "countryCode": "NI",
       "latitude": "13.08839070",
-      "longitude": "-85.99939970"
+      "longitude": "-85.99939970",
+      "locales": [
+         {
+            "AR": "جينوتيغا"
+         }
+      ]
    },
    {
       "name": "León",
       "isoCode": "LE",
       "countryCode": "NI",
       "latitude": "12.50920370",
-      "longitude": "-86.66110830"
+      "longitude": "-86.66110830",
+      "locales": [
+         {
+            "AR": "ليون"
+         }
+      ]
    },
    {
       "name": "Madriz",
       "isoCode": "MD",
       "countryCode": "NI",
       "latitude": "13.47260050",
-      "longitude": "-86.45920910"
+      "longitude": "-86.45920910",
+      "locales": [
+         {
+            "AR": "مدريد"
+         }
+      ]
    },
    {
       "name": "Managua",
       "isoCode": "MN",
       "countryCode": "NI",
       "latitude": "12.13916990",
-      "longitude": "-86.33767610"
+      "longitude": "-86.33767610",
+      "locales": [
+         {
+            "AR": "ماناغوا"
+         }
+      ]
    },
    {
       "name": "Masaya",
       "isoCode": "MS",
       "countryCode": "NI",
       "latitude": "11.97593280",
-      "longitude": "-86.07334980"
+      "longitude": "-86.07334980",
+      "locales": [
+         {
+            "AR": "ماسايا"
+         }
+      ]
    },
    {
       "name": "Matagalpa",
       "isoCode": "MT",
       "countryCode": "NI",
       "latitude": "12.94984360",
-      "longitude": "-85.43755740"
+      "longitude": "-85.43755740",
+      "locales": [
+         {
+            "AR": "ماتاغالبا"
+         }
+      ]
    },
    {
       "name": "Nueva Segovia",
       "isoCode": "NS",
       "countryCode": "NI",
       "latitude": "13.76570610",
-      "longitude": "-86.53700390"
+      "longitude": "-86.53700390",
+      "locales": [
+         {
+            "AR": "نويفا سيغوفيا"
+         }
+      ]
    },
    {
       "name": "Rivas",
       "isoCode": "RI",
       "countryCode": "NI",
       "latitude": "11.40234900",
-      "longitude": "-85.68457800"
+      "longitude": "-85.68457800",
+      "locales": [
+         {
+            "AR": "ريفاس"
+         }
+      ]
    },
    {
       "name": "Río San Juan",
       "isoCode": "SJ",
       "countryCode": "NI",
       "latitude": "11.47816100",
-      "longitude": "-84.77333250"
+      "longitude": "-84.77333250",
+      "locales": [
+         {
+            "AR": "ريو سان خوان"
+         }
+      ]
    }
 ]

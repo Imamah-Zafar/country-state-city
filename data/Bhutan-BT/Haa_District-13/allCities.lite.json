@@ -2,6 +2,11 @@
    {
       "name": "Ha",
       "countryCode": "BT",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "ها"
+         }
+      ]
    }
 ]

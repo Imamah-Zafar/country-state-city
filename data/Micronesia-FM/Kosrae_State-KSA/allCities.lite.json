@@ -2,26 +2,51 @@
    {
       "name": "Lelu Municipality",
       "countryCode": "FM",
-      "stateCode": "KSA"
+      "stateCode": "KSA",
+      "locales": [
+         {
+            "AR": "بلدية لولو"
+         }
+      ]
    },
    {
       "name": "Malem Municipality",
       "countryCode": "FM",
-      "stateCode": "KSA"
+      "stateCode": "KSA",
+      "locales": [
+         {
+            "AR": "بلدية ماليم"
+         }
+      ]
    },
    {
       "name": "Tafunsak Municipality",
       "countryCode": "FM",
-      "stateCode": "KSA"
+      "stateCode": "KSA",
+      "locales": [
+         {
+            "AR": "بلدية تافونساك"
+         }
+      ]
    },
    {
       "name": "Tofol",
       "countryCode": "FM",
-      "stateCode": "KSA"
+      "stateCode": "KSA",
+      "locales": [
+         {
+            "AR": "توفول"
+         }
+      ]
    },
    {
       "name": "Utwe Municipality",
       "countryCode": "FM",
-      "stateCode": "KSA"
+      "stateCode": "KSA",
+      "locales": [
+         {
+            "AR": "بلدية أوتوي"
+         }
+      ]
    }
 ]

@@ -4,48 +4,83 @@
       "countryCode": "EE",
       "stateCode": "57",
       "latitude": "58.94306000",
-      "longitude": "23.54139000"
+      "longitude": "23.54139000",
+      "locales": [
+         {
+            "AR": "هابسالو"
+         }
+      ]
    },
    {
       "name": "Haapsalu linn",
       "countryCode": "EE",
       "stateCode": "57",
       "latitude": "58.93580000",
-      "longitude": "23.53005000"
+      "longitude": "23.53005000",
+      "locales": [
+         {
+            "AR": "هابسالو لين"
+         }
+      ]
    },
    {
       "name": "Hullo",
       "countryCode": "EE",
       "stateCode": "57",
       "latitude": "58.99004000",
-      "longitude": "23.24441000"
+      "longitude": "23.24441000",
+      "locales": [
+         {
+            "AR": "يا مرحبا"
+         }
+      ]
    },
    {
       "name": "Lääne-Nigula vald",
       "countryCode": "EE",
       "stateCode": "57",
       "latitude": "58.96045000",
-      "longitude": "23.74489000"
+      "longitude": "23.74489000",
+      "locales": [
+         {
+            "AR": "لين-نيجولا فالد"
+         }
+      ]
    },
    {
       "name": "Taebla",
       "countryCode": "EE",
       "stateCode": "57",
       "latitude": "58.95389000",
-      "longitude": "23.75222000"
+      "longitude": "23.75222000",
+      "locales": [
+         {
+            "AR": "طيبة"
+         }
+      ]
    },
    {
       "name": "Uuemõisa",
       "countryCode": "EE",
       "stateCode": "57",
       "latitude": "58.93944000",
-      "longitude": "23.58944000"
+      "longitude": "23.58944000",
+      "locales": [
+         {
+            "AR": "أويمويسا"
+         }
+      ]
    },
    {
       "name": "Vormsi vald",
       "countryCode": "EE",
       "stateCode": "57",
       "latitude": "58.99986000",
-      "longitude": "23.23408000"
+      "longitude": "23.23408000",
+      "locales": [
+         {
+            "AR": "فورمسي فالد"
+         }
+      ]
    }
 ]

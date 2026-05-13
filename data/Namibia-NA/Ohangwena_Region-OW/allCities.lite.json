@@ -2,6 +2,11 @@
    {
       "name": "Oshikango",
       "countryCode": "NA",
-      "stateCode": "OW"
+      "stateCode": "OW",
+      "locales": [
+         {
+            "AR": "أوشيكانغو"
+         }
+      ]
    }
 ]

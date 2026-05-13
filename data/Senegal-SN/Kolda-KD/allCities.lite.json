@@ -2,21 +2,41 @@
    {
       "name": "Kolda",
       "countryCode": "SN",
-      "stateCode": "KD"
+      "stateCode": "KD",
+      "locales": [
+         {
+            "AR": "كولدا"
+         }
+      ]
    },
    {
       "name": "Kolda Department",
       "countryCode": "SN",
-      "stateCode": "KD"
+      "stateCode": "KD",
+      "locales": [
+         {
+            "AR": "قسم كولدا"
+         }
+      ]
    },
    {
       "name": "Marsassoum",
       "countryCode": "SN",
-      "stateCode": "KD"
+      "stateCode": "KD",
+      "locales": [
+         {
+            "AR": "مرصوم"
+         }
+      ]
    },
    {
       "name": "Vélingara",
       "countryCode": "SN",
-      "stateCode": "KD"
+      "stateCode": "KD",
+      "locales": [
+         {
+            "AR": "فيلينجارا"
+         }
+      ]
    }
 ]

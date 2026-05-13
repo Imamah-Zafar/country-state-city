@@ -2,6 +2,11 @@
    {
       "name": "Ghazni",
       "countryCode": "AF",
-      "stateCode": "GHA"
+      "stateCode": "GHA",
+      "locales": [
+         {
+            "AR": "غزني"
+         }
+      ]
    }
 ]

@@ -4,48 +4,83 @@
       "countryCode": "SD",
       "stateCode": "GZ",
       "latitude": "14.75264000",
-      "longitude": "33.29836000"
+      "longitude": "33.29836000",
+      "locales": [
+         {
+            "AR": "الحصاحيصا"
+         }
+      ]
    },
    {
       "name": "Al Hilāliyya",
       "countryCode": "SD",
       "stateCode": "GZ",
       "latitude": "14.93980000",
-      "longitude": "33.23400000"
+      "longitude": "33.23400000",
+      "locales": [
+         {
+            "AR": "الهلالية"
+         }
+      ]
    },
    {
       "name": "Al Kiremit al ‘Arakiyyīn",
       "countryCode": "SD",
       "stateCode": "GZ",
       "latitude": "14.34760000",
-      "longitude": "32.94370000"
+      "longitude": "32.94370000",
+      "locales": [
+         {
+            "AR": "الكريمت العراقيين"
+         }
+      ]
    },
    {
       "name": "Al Manāqil",
       "countryCode": "SD",
       "stateCode": "GZ",
       "latitude": "14.24590000",
-      "longitude": "32.98910000"
+      "longitude": "32.98910000",
+      "locales": [
+         {
+            "AR": "المناقل"
+         }
+      ]
    },
    {
       "name": "Al Masallamiyya",
       "countryCode": "SD",
       "stateCode": "GZ",
       "latitude": "14.57480000",
-      "longitude": "33.33730000"
+      "longitude": "33.33730000",
+      "locales": [
+         {
+            "AR": "المسلمية"
+         }
+      ]
    },
    {
       "name": "Wad Medani",
       "countryCode": "SD",
       "stateCode": "GZ",
       "latitude": "14.40118000",
-      "longitude": "33.51989000"
+      "longitude": "33.51989000",
+      "locales": [
+         {
+            "AR": "ود مدني"
+         }
+      ]
    },
    {
       "name": "Wad Rāwah",
       "countryCode": "SD",
       "stateCode": "GZ",
       "latitude": "15.16028000",
-      "longitude": "33.13972000"
+      "longitude": "33.13972000",
+      "locales": [
+         {
+            "AR": "ود راوه"
+         }
+      ]
    }
 ]

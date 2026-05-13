@@ -2,41 +2,81 @@
    {
       "name": "Cukai",
       "countryCode": "MY",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "كوكاي"
+         }
+      ]
    },
    {
       "name": "Jertih",
       "countryCode": "MY",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "جيرتيه"
+         }
+      ]
    },
    {
       "name": "Kampung Kuala Besut",
       "countryCode": "MY",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "كامبونج كوالا بيسوت"
+         }
+      ]
    },
    {
       "name": "Kertih",
       "countryCode": "MY",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "كيرتيه"
+         }
+      ]
    },
    {
       "name": "Kuala Besut",
       "countryCode": "MY",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "كوالا بيسوت"
+         }
+      ]
    },
    {
       "name": "Kuala Terengganu",
       "countryCode": "MY",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "كوالا تيرينجانو"
+         }
+      ]
    },
    {
       "name": "Marang",
       "countryCode": "MY",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "مارانغ"
+         }
+      ]
    },
    {
       "name": "Paka",
       "countryCode": "MY",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "باكا"
+         }
+      ]
    }
 ]

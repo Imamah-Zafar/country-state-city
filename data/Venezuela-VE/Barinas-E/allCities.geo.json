@@ -4,27 +4,47 @@
       "countryCode": "VE",
       "stateCode": "E",
       "latitude": "8.59310000",
-      "longitude": "-70.22610000"
+      "longitude": "-70.22610000",
+      "locales": [
+         {
+            "AR": "ألتو باريناس"
+         }
+      ]
    },
    {
       "name": "Barinas",
       "countryCode": "VE",
       "stateCode": "E",
       "latitude": "8.62261000",
-      "longitude": "-70.20749000"
+      "longitude": "-70.20749000",
+      "locales": [
+         {
+            "AR": "باريناس"
+         }
+      ]
    },
    {
       "name": "Barinitas",
       "countryCode": "VE",
       "stateCode": "E",
       "latitude": "8.76171000",
-      "longitude": "-70.41199000"
+      "longitude": "-70.41199000",
+      "locales": [
+         {
+            "AR": "بارينيتاس"
+         }
+      ]
    },
    {
       "name": "Municipio Barinas",
       "countryCode": "VE",
       "stateCode": "E",
       "latitude": "8.61497000",
-      "longitude": "-70.19852000"
+      "longitude": "-70.19852000",
+      "locales": [
+         {
+            "AR": "مونيسيبيو باريناس"
+         }
+      ]
    }
 ]

@@ -2,11 +2,21 @@
    {
       "name": "Dar es Salaam",
       "countryCode": "TZ",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "دار السلام"
+         }
+      ]
    },
    {
       "name": "Magomeni",
       "countryCode": "TZ",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "ماجوميني"
+         }
+      ]
    }
 ]

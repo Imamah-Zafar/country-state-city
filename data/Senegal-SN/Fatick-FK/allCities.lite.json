@@ -2,36 +2,71 @@
    {
       "name": "Diofior",
       "countryCode": "SN",
-      "stateCode": "FK"
+      "stateCode": "FK",
+      "locales": [
+         {
+            "AR": "ديوفيور"
+         }
+      ]
    },
    {
       "name": "Fatick Department",
       "countryCode": "SN",
-      "stateCode": "FK"
+      "stateCode": "FK",
+      "locales": [
+         {
+            "AR": "قسم فاتيك"
+         }
+      ]
    },
    {
       "name": "Foundiougne",
       "countryCode": "SN",
-      "stateCode": "FK"
+      "stateCode": "FK",
+      "locales": [
+         {
+            "AR": "فونديوجني"
+         }
+      ]
    },
    {
       "name": "Guinguinéo",
       "countryCode": "SN",
-      "stateCode": "FK"
+      "stateCode": "FK",
+      "locales": [
+         {
+            "AR": "غوينغينيو"
+         }
+      ]
    },
    {
       "name": "Passi",
       "countryCode": "SN",
-      "stateCode": "FK"
+      "stateCode": "FK",
+      "locales": [
+         {
+            "AR": "باسي"
+         }
+      ]
    },
    {
       "name": "Pourham",
       "countryCode": "SN",
-      "stateCode": "FK"
+      "stateCode": "FK",
+      "locales": [
+         {
+            "AR": "بورهام"
+         }
+      ]
    },
    {
       "name": "Sokone",
       "countryCode": "SN",
-      "stateCode": "FK"
+      "stateCode": "FK",
+      "locales": [
+         {
+            "AR": "سوكون"
+         }
+      ]
    }
 ]

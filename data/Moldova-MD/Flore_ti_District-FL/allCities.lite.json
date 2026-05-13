@@ -2,16 +2,31 @@
    {
       "name": "Floreşti",
       "countryCode": "MD",
-      "stateCode": "FL"
+      "stateCode": "FL",
+      "locales": [
+         {
+            "AR": "فلوريستي"
+         }
+      ]
    },
    {
       "name": "Ghindești",
       "countryCode": "MD",
-      "stateCode": "FL"
+      "stateCode": "FL",
+      "locales": [
+         {
+            "AR": "غينديشتي"
+         }
+      ]
    },
    {
       "name": "Mărculeşti",
       "countryCode": "MD",
-      "stateCode": "FL"
+      "stateCode": "FL",
+      "locales": [
+         {
+            "AR": "ماركوليستي"
+         }
+      ]
    }
 ]

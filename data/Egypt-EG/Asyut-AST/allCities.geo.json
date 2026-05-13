@@ -4,48 +4,83 @@
       "countryCode": "EG",
       "stateCode": "AST",
       "latitude": "27.26960000",
-      "longitude": "31.15105000"
+      "longitude": "31.15105000",
+      "locales": [
+         {
+            "AR": "أبنوب"
+         }
+      ]
    },
    {
       "name": "Abū Tīj",
       "countryCode": "EG",
       "stateCode": "AST",
       "latitude": "27.04411000",
-      "longitude": "31.31897000"
+      "longitude": "31.31897000",
+      "locales": [
+         {
+            "AR": "ابو تيج"
+         }
+      ]
    },
    {
       "name": "Al Badārī",
       "countryCode": "EG",
       "stateCode": "AST",
       "latitude": "26.99257000",
-      "longitude": "31.41554000"
+      "longitude": "31.41554000",
+      "locales": [
+         {
+            "AR": "البداري"
+         }
+      ]
    },
    {
       "name": "Al Qūşīyah",
       "countryCode": "EG",
       "stateCode": "AST",
       "latitude": "27.44020000",
-      "longitude": "30.81841000"
+      "longitude": "30.81841000",
+      "locales": [
+         {
+            "AR": "القوصية"
+         }
+      ]
    },
    {
       "name": "Asyūţ",
       "countryCode": "EG",
       "stateCode": "AST",
       "latitude": "27.18096000",
-      "longitude": "31.18368000"
+      "longitude": "31.18368000",
+      "locales": [
+         {
+            "AR": "اسيوط"
+         }
+      ]
    },
    {
       "name": "Dayrūţ",
       "countryCode": "EG",
       "stateCode": "AST",
       "latitude": "27.55602000",
-      "longitude": "30.80764000"
+      "longitude": "30.80764000",
+      "locales": [
+         {
+            "AR": "ديروط"
+         }
+      ]
    },
    {
       "name": "Manfalūţ",
       "countryCode": "EG",
       "stateCode": "AST",
       "latitude": "27.31040000",
-      "longitude": "30.97004000"
+      "longitude": "30.97004000",
+      "locales": [
+         {
+            "AR": "منفلوط"
+         }
+      ]
    }
 ]

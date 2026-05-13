@@ -4,27 +4,47 @@
       "countryCode": "BJ",
       "stateCode": "ZO",
       "latitude": "7.18286000",
-      "longitude": "1.99119000"
+      "longitude": "1.99119000",
+      "locales": [
+         {
+            "AR": "أبومي"
+         }
+      ]
    },
    {
       "name": "Bohicon",
       "countryCode": "BJ",
       "stateCode": "ZO",
       "latitude": "7.17826000",
-      "longitude": "2.06670000"
+      "longitude": "2.06670000",
+      "locales": [
+         {
+            "AR": "بوهيكون"
+         }
+      ]
    },
    {
       "name": "Commune of Agbangnizoun",
       "countryCode": "BJ",
       "stateCode": "ZO",
       "latitude": "7.07600000",
-      "longitude": "1.96100000"
+      "longitude": "1.96100000",
+      "locales": [
+         {
+            "AR": "بلدية اغبانجنيزون"
+         }
+      ]
    },
    {
       "name": "Cové",
       "countryCode": "BJ",
       "stateCode": "ZO",
       "latitude": "7.22097000",
-      "longitude": "2.34017000"
+      "longitude": "2.34017000",
+      "locales": [
+         {
+            "AR": "كوف"
+         }
+      ]
    }
 ]

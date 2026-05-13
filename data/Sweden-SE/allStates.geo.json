@@ -4,139 +4,239 @@
       "isoCode": "AB",
       "countryCode": "SE",
       "latitude": "59.60249580",
-      "longitude": "18.13843830"
+      "longitude": "18.13843830",
+      "locales": [
+         {
+            "AR": "مقاطعة ستوكهولم"
+         }
+      ]
    },
    {
       "name": "Västerbotten County",
       "isoCode": "AC",
       "countryCode": "SE",
       "latitude": "65.33373110",
-      "longitude": "16.51616940"
+      "longitude": "16.51616940",
+      "locales": [
+         {
+            "AR": "مقاطعة فاستربوتن"
+         }
+      ]
    },
    {
       "name": "Norrbotten County",
       "isoCode": "BD",
       "countryCode": "SE",
       "latitude": "66.83092160",
-      "longitude": "20.39919660"
+      "longitude": "20.39919660",
+      "locales": [
+         {
+            "AR": "مقاطعة نوربوتن"
+         }
+      ]
    },
    {
       "name": "Uppsala County",
       "isoCode": "C",
       "countryCode": "SE",
       "latitude": "60.00922620",
-      "longitude": "17.27145880"
+      "longitude": "17.27145880",
+      "locales": [
+         {
+            "AR": "مقاطعة أوبسالا"
+         }
+      ]
    },
    {
       "name": "Södermanland County",
       "isoCode": "D",
       "countryCode": "SE",
       "latitude": "59.03363490",
-      "longitude": "16.75188990"
+      "longitude": "16.75188990",
+      "locales": [
+         {
+            "AR": "مقاطعة سودرمانلاند"
+         }
+      ]
    },
    {
       "name": "Östergötland County",
       "isoCode": "E",
       "countryCode": "SE",
       "latitude": "58.34536350",
-      "longitude": "15.51978440"
+      "longitude": "15.51978440",
+      "locales": [
+         {
+            "AR": "مقاطعة أوسترجوتلاند"
+         }
+      ]
    },
    {
       "name": "Jönköping County",
       "isoCode": "F",
       "countryCode": "SE",
       "latitude": "57.37084340",
-      "longitude": "14.34391740"
+      "longitude": "14.34391740",
+      "locales": [
+         {
+            "AR": "مقاطعة يونشوبينغ"
+         }
+      ]
    },
    {
       "name": "Kronoberg County",
       "isoCode": "G",
       "countryCode": "SE",
       "latitude": "56.71834030",
-      "longitude": "14.41146730"
+      "longitude": "14.41146730",
+      "locales": [
+         {
+            "AR": "مقاطعة كرونوبيرج"
+         }
+      ]
    },
    {
       "name": "Kalmar County",
       "isoCode": "H",
       "countryCode": "SE",
       "latitude": "57.23501560",
-      "longitude": "16.18493490"
+      "longitude": "16.18493490",
+      "locales": [
+         {
+            "AR": "مقاطعة كالمار"
+         }
+      ]
    },
    {
       "name": "Gotland County",
       "isoCode": "I",
       "countryCode": "SE",
       "latitude": "57.46841210",
-      "longitude": "18.48674470"
+      "longitude": "18.48674470",
+      "locales": [
+         {
+            "AR": "مقاطعة جوتلاند"
+         }
+      ]
    },
    {
       "name": "Blekinge",
       "isoCode": "K",
       "countryCode": "SE",
       "latitude": "56.27838370",
-      "longitude": "15.01800580"
+      "longitude": "15.01800580",
+      "locales": [
+         {
+            "AR": "بليكينج"
+         }
+      ]
    },
    {
       "name": "Skåne County",
       "isoCode": "M",
       "countryCode": "SE",
       "latitude": "55.99025720",
-      "longitude": "13.59576920"
+      "longitude": "13.59576920",
+      "locales": [
+         {
+            "AR": "مقاطعة سكاين"
+         }
+      ]
    },
    {
       "name": "Halland County",
       "isoCode": "N",
       "countryCode": "SE",
       "latitude": "56.89668050",
-      "longitude": "12.80339930"
+      "longitude": "12.80339930",
+      "locales": [
+         {
+            "AR": "مقاطعة هالاند"
+         }
+      ]
    },
    {
       "name": "Västra Götaland County",
       "isoCode": "O",
       "countryCode": "SE",
       "latitude": "58.25279260",
-      "longitude": "13.05964250"
+      "longitude": "13.05964250",
+      "locales": [
+         {
+            "AR": "مقاطعة فاسترا يوتالاند"
+         }
+      ]
    },
    {
       "name": "Värmland County",
       "isoCode": "S",
       "countryCode": "SE",
       "latitude": "59.72940650",
-      "longitude": "13.23540240"
+      "longitude": "13.23540240",
+      "locales": [
+         {
+            "AR": "مقاطعة فارملاند"
+         }
+      ]
    },
    {
       "name": "Örebro County",
       "isoCode": "T",
       "countryCode": "SE",
       "latitude": "59.53503600",
-      "longitude": "15.00657310"
+      "longitude": "15.00657310",
+      "locales": [
+         {
+            "AR": "مقاطعة أوريبرو"
+         }
+      ]
    },
    {
       "name": "Västmanland County",
       "isoCode": "U",
       "countryCode": "SE",
       "latitude": "59.67138790",
-      "longitude": "16.21589530"
+      "longitude": "16.21589530",
+      "locales": [
+         {
+            "AR": "مقاطعة فاستمانلاند"
+         }
+      ]
    },
    {
       "name": "Dalarna County",
       "isoCode": "W",
       "countryCode": "SE",
       "latitude": "61.09170120",
-      "longitude": "14.66636530"
+      "longitude": "14.66636530",
+      "locales": [
+         {
+            "AR": "مقاطعة دالارنا"
+         }
+      ]
    },
    {
       "name": "Gävleborg County",
       "isoCode": "X",
       "countryCode": "SE",
       "latitude": "61.30119930",
-      "longitude": "16.15342140"
+      "longitude": "16.15342140",
+      "locales": [
+         {
+            "AR": "مقاطعة يافلبورج"
+         }
+      ]
    },
    {
       "name": "Västernorrland County",
       "isoCode": "Y",
       "countryCode": "SE",
       "latitude": "63.42764730",
-      "longitude": "17.72924440"
+      "longitude": "17.72924440",
+      "locales": [
+         {
+            "AR": "مقاطعة فاسترنورلاند"
+         }
+      ]
    }
 ]

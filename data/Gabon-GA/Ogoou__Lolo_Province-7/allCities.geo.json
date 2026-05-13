@@ -4,13 +4,23 @@
       "countryCode": "GA",
       "stateCode": "7",
       "latitude": "-1.13667000",
-      "longitude": "12.46399000"
+      "longitude": "12.46399000",
+      "locales": [
+         {
+            "AR": "كولاموتو"
+         }
+      ]
    },
    {
       "name": "Lastoursville",
       "countryCode": "GA",
       "stateCode": "7",
       "latitude": "-0.81742000",
-      "longitude": "12.70818000"
+      "longitude": "12.70818000",
+      "locales": [
+         {
+            "AR": "لاستورسفيل"
+         }
+      ]
    }
 ]

@@ -4,41 +4,71 @@
       "countryCode": "VN",
       "stateCode": "49",
       "latitude": "10.21640000",
-      "longitude": "105.98483000"
+      "longitude": "105.98483000",
+      "locales": [
+         {
+            "AR": "هوين لونج هو"
+         }
+      ]
    },
    {
       "name": "Huyện Mang Thít",
       "countryCode": "VN",
       "stateCode": "49",
       "latitude": "10.18731000",
-      "longitude": "106.07472000"
+      "longitude": "106.07472000",
+      "locales": [
+         {
+            "AR": "هوين مانج ثيت"
+         }
+      ]
    },
    {
       "name": "Huyện Tam Bình",
       "countryCode": "VN",
       "stateCode": "49",
       "latitude": "10.08127000",
-      "longitude": "105.95352000"
+      "longitude": "105.95352000",
+      "locales": [
+         {
+            "AR": "هوين تام بينه"
+         }
+      ]
    },
    {
       "name": "Huyện Trà Ôn",
       "countryCode": "VN",
       "stateCode": "49",
       "latitude": "9.97522000",
-      "longitude": "106.00957000"
+      "longitude": "106.00957000",
+      "locales": [
+         {
+            "AR": "هوين ترا أون"
+         }
+      ]
    },
    {
       "name": "Huyện Vũng Liêm",
       "countryCode": "VN",
       "stateCode": "49",
       "latitude": "10.08717000",
-      "longitude": "106.16038000"
+      "longitude": "106.16038000",
+      "locales": [
+         {
+            "AR": "هوين فونج ليم"
+         }
+      ]
    },
    {
       "name": "Vĩnh Long",
       "countryCode": "VN",
       "stateCode": "49",
       "latitude": "10.25369000",
-      "longitude": "105.97220000"
+      "longitude": "105.97220000",
+      "locales": [
+         {
+            "AR": "فينه لونج"
+         }
+      ]
    }
 ]

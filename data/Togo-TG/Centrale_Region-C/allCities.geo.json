@@ -4,20 +4,35 @@
       "countryCode": "TG",
       "stateCode": "C",
       "latitude": "8.98333000",
-      "longitude": "1.13333000"
+      "longitude": "1.13333000",
+      "locales": [
+         {
+            "AR": "سوكودي"
+         }
+      ]
    },
    {
       "name": "Sotouboua",
       "countryCode": "TG",
       "stateCode": "C",
       "latitude": "8.56340000",
-      "longitude": "0.98399000"
+      "longitude": "0.98399000",
+      "locales": [
+         {
+            "AR": "سوتوبوا"
+         }
+      ]
    },
    {
       "name": "Tchamba",
       "countryCode": "TG",
       "stateCode": "C",
       "latitude": "9.03333000",
-      "longitude": "1.41667000"
+      "longitude": "1.41667000",
+      "locales": [
+         {
+            "AR": "تشامبا"
+         }
+      ]
    }
 ]

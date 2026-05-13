@@ -4,20 +4,35 @@
       "countryCode": "PY",
       "stateCode": "19",
       "latitude": "-22.36667000",
-      "longitude": "-59.81667000"
+      "longitude": "-59.81667000",
+      "locales": [
+         {
+            "AR": "كولونيا مينو"
+         }
+      ]
    },
    {
       "name": "Colonia Neuland",
       "countryCode": "PY",
       "stateCode": "19",
       "latitude": "-22.66667000",
-      "longitude": "-60.11667000"
+      "longitude": "-60.11667000",
+      "locales": [
+         {
+            "AR": "كولونيا نيولاند"
+         }
+      ]
    },
    {
       "name": "Filadelfia",
       "countryCode": "PY",
       "stateCode": "19",
       "latitude": "-22.33936000",
-      "longitude": "-60.03157000"
+      "longitude": "-60.03157000",
+      "locales": [
+         {
+            "AR": "فيلادلفيا"
+         }
+      ]
    }
 ]

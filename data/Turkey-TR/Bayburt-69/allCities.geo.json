@@ -4,27 +4,47 @@
       "countryCode": "TR",
       "stateCode": "69",
       "latitude": "40.38325000",
-      "longitude": "40.14272000"
+      "longitude": "40.14272000",
+      "locales": [
+         {
+            "AR": "ايدينتيبي"
+         }
+      ]
    },
    {
       "name": "Bayburt",
       "countryCode": "TR",
       "stateCode": "69",
       "latitude": "40.25631000",
-      "longitude": "40.22289000"
+      "longitude": "40.22289000",
+      "locales": [
+         {
+            "AR": "بايبورت"
+         }
+      ]
    },
    {
       "name": "Demirözü İlçesi",
       "countryCode": "TR",
       "stateCode": "69",
       "latitude": "40.16560000",
-      "longitude": "39.89343000"
+      "longitude": "39.89343000",
+      "locales": [
+         {
+            "AR": "ديميروزو إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Pulur",
       "countryCode": "TR",
       "stateCode": "69",
       "latitude": "40.16023000",
-      "longitude": "39.89239000"
+      "longitude": "39.89239000",
+      "locales": [
+         {
+            "AR": "بولور"
+         }
+      ]
    }
 ]

@@ -4,13 +4,23 @@
       "countryCode": "SR",
       "stateCode": "CM",
       "latitude": "5.87722000",
-      "longitude": "-55.04322000"
+      "longitude": "-55.04322000",
+      "locales": [
+         {
+            "AR": "مارينبورغ"
+         }
+      ]
    },
    {
       "name": "Nieuw Amsterdam",
       "countryCode": "SR",
       "stateCode": "CM",
       "latitude": "5.88573000",
-      "longitude": "-55.08871000"
+      "longitude": "-55.08871000",
+      "locales": [
+         {
+            "AR": "نيو أمستردام"
+         }
+      ]
    }
 ]

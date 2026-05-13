@@ -2,66 +2,131 @@
    {
       "name": "Arrondissement de Fort Liberté",
       "countryCode": "HT",
-      "stateCode": "NE"
+      "stateCode": "NE",
+      "locales": [
+         {
+            "AR": "دائرة فورت ليبرتي"
+         }
+      ]
    },
    {
       "name": "Arrondissement du Trou du Nord",
       "countryCode": "HT",
-      "stateCode": "NE"
+      "stateCode": "NE",
+      "locales": [
+         {
+            "AR": "منطقة دو ترو دو نورد"
+         }
+      ]
    },
    {
       "name": "Caracol",
       "countryCode": "HT",
-      "stateCode": "NE"
+      "stateCode": "NE",
+      "locales": [
+         {
+            "AR": "كاراكول"
+         }
+      ]
    },
    {
       "name": "Carice",
       "countryCode": "HT",
-      "stateCode": "NE"
+      "stateCode": "NE",
+      "locales": [
+         {
+            "AR": "كاريس"
+         }
+      ]
    },
    {
       "name": "Dérac",
       "countryCode": "HT",
-      "stateCode": "NE"
+      "stateCode": "NE",
+      "locales": [
+         {
+            "AR": "ديراك"
+         }
+      ]
    },
    {
       "name": "Ferrier",
       "countryCode": "HT",
-      "stateCode": "NE"
+      "stateCode": "NE",
+      "locales": [
+         {
+            "AR": "فيرير"
+         }
+      ]
    },
    {
       "name": "Fort Liberté",
       "countryCode": "HT",
-      "stateCode": "NE"
+      "stateCode": "NE",
+      "locales": [
+         {
+            "AR": "فورت ليبرتي"
+         }
+      ]
    },
    {
       "name": "Montòrganize",
       "countryCode": "HT",
-      "stateCode": "NE"
+      "stateCode": "NE",
+      "locales": [
+         {
+            "AR": "تنظيم"
+         }
+      ]
    },
    {
       "name": "Ouanaminthe",
       "countryCode": "HT",
-      "stateCode": "NE"
+      "stateCode": "NE",
+      "locales": [
+         {
+            "AR": "وانامينت"
+         }
+      ]
    },
    {
       "name": "Perches",
       "countryCode": "HT",
-      "stateCode": "NE"
+      "stateCode": "NE",
+      "locales": [
+         {
+            "AR": "مجثم"
+         }
+      ]
    },
    {
       "name": "Phaëton",
       "countryCode": "HT",
-      "stateCode": "NE"
+      "stateCode": "NE",
+      "locales": [
+         {
+            "AR": "السيارة السياحية"
+         }
+      ]
    },
    {
       "name": "Trou du Nord",
       "countryCode": "HT",
-      "stateCode": "NE"
+      "stateCode": "NE",
+      "locales": [
+         {
+            "AR": "ترو دو نورد"
+         }
+      ]
    },
    {
       "name": "Wanament",
       "countryCode": "HT",
-      "stateCode": "NE"
+      "stateCode": "NE",
+      "locales": [
+         {
+            "AR": "وانامينت"
+         }
+      ]
    }
 ]

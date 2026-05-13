@@ -4,69 +4,119 @@
       "countryCode": "NG",
       "stateCode": "SO",
       "latitude": "13.22294000",
-      "longitude": "4.90888000"
+      "longitude": "4.90888000",
+      "locales": [
+         {
+            "AR": "بينجي"
+         }
+      ]
    },
    {
       "name": "Dange",
       "countryCode": "NG",
       "stateCode": "SO",
       "latitude": "12.85313000",
-      "longitude": "5.34572000"
+      "longitude": "5.34572000",
+      "locales": [
+         {
+            "AR": "دانج"
+         }
+      ]
    },
    {
       "name": "Gandi",
       "countryCode": "NG",
       "stateCode": "SO",
       "latitude": "12.96358000",
-      "longitude": "5.74337000"
+      "longitude": "5.74337000",
+      "locales": [
+         {
+            "AR": "غاندي"
+         }
+      ]
    },
    {
       "name": "Goronyo",
       "countryCode": "NG",
       "stateCode": "SO",
       "latitude": "13.44226000",
-      "longitude": "5.67234000"
+      "longitude": "5.67234000",
+      "locales": [
+         {
+            "AR": "جورونيو"
+         }
+      ]
    },
    {
       "name": "Gwadabawa",
       "countryCode": "NG",
       "stateCode": "SO",
       "latitude": "13.35819000",
-      "longitude": "5.23812000"
+      "longitude": "5.23812000",
+      "locales": [
+         {
+            "AR": "جواداباوا"
+         }
+      ]
    },
    {
       "name": "Illela",
       "countryCode": "NG",
       "stateCode": "SO",
       "latitude": "13.73064000",
-      "longitude": "5.29777000"
+      "longitude": "5.29777000",
+      "locales": [
+         {
+            "AR": "إليلا"
+         }
+      ]
    },
    {
       "name": "Rabah",
       "countryCode": "NG",
       "stateCode": "SO",
       "latitude": "13.12257000",
-      "longitude": "5.50762000"
+      "longitude": "5.50762000",
+      "locales": [
+         {
+            "AR": "رباح"
+         }
+      ]
    },
    {
       "name": "Sokoto",
       "countryCode": "NG",
       "stateCode": "SO",
       "latitude": "13.06269000",
-      "longitude": "5.24322000"
+      "longitude": "5.24322000",
+      "locales": [
+         {
+            "AR": "سوكوتو"
+         }
+      ]
    },
    {
       "name": "Tambuwal",
       "countryCode": "NG",
       "stateCode": "SO",
       "latitude": "12.40592000",
-      "longitude": "4.64605000"
+      "longitude": "4.64605000",
+      "locales": [
+         {
+            "AR": "تامبوال"
+         }
+      ]
    },
    {
       "name": "Wurno",
       "countryCode": "NG",
       "stateCode": "SO",
       "latitude": "13.29048000",
-      "longitude": "5.42373000"
+      "longitude": "5.42373000",
+      "locales": [
+         {
+            "AR": "ورنو"
+         }
+      ]
    }
 ]

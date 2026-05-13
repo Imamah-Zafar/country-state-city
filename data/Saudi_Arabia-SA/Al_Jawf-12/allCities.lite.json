@@ -2,41 +2,81 @@
    {
       "name": "Al Isawiyah",
       "countryCode": "SA",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "العيسوية"
+         }
+      ]
    },
    {
       "name": "Al-Haditha",
       "countryCode": "SA",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "الحديثة"
+         }
+      ]
    },
    {
       "name": "Halat Ammar",
       "countryCode": "SA",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "حلات عمار"
+         }
+      ]
    },
    {
       "name": "Qurayyat",
       "countryCode": "SA",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "القريات"
+         }
+      ]
    },
    {
       "name": "Sakakah",
       "countryCode": "SA",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "سكاكا"
+         }
+      ]
    },
    {
       "name": "Tabarjal",
       "countryCode": "SA",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "طبرجل"
+         }
+      ]
    },
    {
       "name": "Şuwayr",
       "countryCode": "SA",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "الصوير"
+         }
+      ]
    },
    {
       "name": "Ţubarjal",
       "countryCode": "SA",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "طبرجل"
+         }
+      ]
    }
 ]

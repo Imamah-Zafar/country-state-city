@@ -2,36 +2,71 @@
    {
       "name": "Iberia",
       "countryCode": "PE",
-      "stateCode": "MDD"
+      "stateCode": "MDD",
+      "locales": [
+         {
+            "AR": "ايبيريا"
+         }
+      ]
    },
    {
       "name": "Provincia de Manú",
       "countryCode": "PE",
-      "stateCode": "MDD"
+      "stateCode": "MDD",
+      "locales": [
+         {
+            "AR": "مقاطعة دي مانو"
+         }
+      ]
    },
    {
       "name": "Provincia de Tahuamanú",
       "countryCode": "PE",
-      "stateCode": "MDD"
+      "stateCode": "MDD",
+      "locales": [
+         {
+            "AR": "مقاطعة تاهوامانو"
+         }
+      ]
    },
    {
       "name": "Provincia de Tambopata",
       "countryCode": "PE",
-      "stateCode": "MDD"
+      "stateCode": "MDD",
+      "locales": [
+         {
+            "AR": "مقاطعة تامبوباتا"
+         }
+      ]
    },
    {
       "name": "Puerto Maldonado",
       "countryCode": "PE",
-      "stateCode": "MDD"
+      "stateCode": "MDD",
+      "locales": [
+         {
+            "AR": "بويرتو مالدونادو"
+         }
+      ]
    },
    {
       "name": "Salvación",
       "countryCode": "PE",
-      "stateCode": "MDD"
+      "stateCode": "MDD",
+      "locales": [
+         {
+            "AR": "خلاص"
+         }
+      ]
    },
    {
       "name": "Tambopata",
       "countryCode": "PE",
-      "stateCode": "MDD"
+      "stateCode": "MDD",
+      "locales": [
+         {
+            "AR": "تامبوباتا"
+         }
+      ]
    }
 ]

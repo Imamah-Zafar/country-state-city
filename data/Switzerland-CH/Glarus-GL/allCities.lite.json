@@ -2,56 +2,111 @@
    {
       "name": "Bilten",
       "countryCode": "CH",
-      "stateCode": "GL"
+      "stateCode": "GL",
+      "locales": [
+         {
+            "AR": "بيلتن"
+         }
+      ]
    },
    {
       "name": "Ennenda",
       "countryCode": "CH",
-      "stateCode": "GL"
+      "stateCode": "GL",
+      "locales": [
+         {
+            "AR": "إنيندا"
+         }
+      ]
    },
    {
       "name": "Glarus",
       "countryCode": "CH",
-      "stateCode": "GL"
+      "stateCode": "GL",
+      "locales": [
+         {
+            "AR": "جلاروس"
+         }
+      ]
    },
    {
       "name": "Linthal",
       "countryCode": "CH",
-      "stateCode": "GL"
+      "stateCode": "GL",
+      "locales": [
+         {
+            "AR": "لينثال"
+         }
+      ]
    },
    {
       "name": "Luchsingen",
       "countryCode": "CH",
-      "stateCode": "GL"
+      "stateCode": "GL",
+      "locales": [
+         {
+            "AR": "لوشسينجين"
+         }
+      ]
    },
    {
       "name": "Mollis",
       "countryCode": "CH",
-      "stateCode": "GL"
+      "stateCode": "GL",
+      "locales": [
+         {
+            "AR": "موليس"
+         }
+      ]
    },
    {
       "name": "Netstal",
       "countryCode": "CH",
-      "stateCode": "GL"
+      "stateCode": "GL",
+      "locales": [
+         {
+            "AR": "نتستال"
+         }
+      ]
    },
    {
       "name": "Niederurnen",
       "countryCode": "CH",
-      "stateCode": "GL"
+      "stateCode": "GL",
+      "locales": [
+         {
+            "AR": "نيديرورنين"
+         }
+      ]
    },
    {
       "name": "Näfels",
       "countryCode": "CH",
-      "stateCode": "GL"
+      "stateCode": "GL",
+      "locales": [
+         {
+            "AR": "نافلس"
+         }
+      ]
    },
    {
       "name": "Oberurnen",
       "countryCode": "CH",
-      "stateCode": "GL"
+      "stateCode": "GL",
+      "locales": [
+         {
+            "AR": "أوبيرورنين"
+         }
+      ]
    },
    {
       "name": "Schwanden",
       "countryCode": "CH",
-      "stateCode": "GL"
+      "stateCode": "GL",
+      "locales": [
+         {
+            "AR": "شواندن"
+         }
+      ]
    }
 ]

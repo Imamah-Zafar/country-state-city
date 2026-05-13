@@ -2,11 +2,21 @@
    {
       "name": "Qasr Abu Hadi",
       "countryCode": "LY",
-      "stateCode": "SR"
+      "stateCode": "SR",
+      "locales": [
+         {
+            "AR": "قصر ابو هادي"
+         }
+      ]
    },
    {
       "name": "Sirte",
       "countryCode": "LY",
-      "stateCode": "SR"
+      "stateCode": "SR",
+      "locales": [
+         {
+            "AR": "سرت"
+         }
+      ]
    }
 ]

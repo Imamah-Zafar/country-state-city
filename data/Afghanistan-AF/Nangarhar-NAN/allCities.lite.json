@@ -2,16 +2,31 @@
    {
       "name": "Bāsawul",
       "countryCode": "AF",
-      "stateCode": "NAN"
+      "stateCode": "NAN",
+      "locales": [
+         {
+            "AR": "باساوول"
+         }
+      ]
    },
    {
       "name": "Jalālābād",
       "countryCode": "AF",
-      "stateCode": "NAN"
+      "stateCode": "NAN",
+      "locales": [
+         {
+            "AR": "جلال اباد"
+         }
+      ]
    },
    {
       "name": "Markaz-e Woluswalī-ye Āchīn",
       "countryCode": "AF",
-      "stateCode": "NAN"
+      "stateCode": "NAN",
+      "locales": [
+         {
+            "AR": "مركز ولوسوالي يي آشين"
+         }
+      ]
    }
 ]

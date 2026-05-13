@@ -2,16 +2,31 @@
    {
       "name": "Quibala",
       "countryCode": "AO",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "كيبالا"
+         }
+      ]
    },
    {
       "name": "Sumbe",
       "countryCode": "AO",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "سومبي"
+         }
+      ]
    },
    {
       "name": "Uacu Cungo",
       "countryCode": "AO",
-      "stateCode": "CUS"
+      "stateCode": "CUS",
+      "locales": [
+         {
+            "AR": "أواكو كونغو"
+         }
+      ]
    }
 ]

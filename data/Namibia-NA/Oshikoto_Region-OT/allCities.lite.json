@@ -2,11 +2,21 @@
    {
       "name": "Omuthiya",
       "countryCode": "NA",
-      "stateCode": "OT"
+      "stateCode": "OT",
+      "locales": [
+         {
+            "AR": "أوموتيا"
+         }
+      ]
    },
    {
       "name": "Tsumeb",
       "countryCode": "NA",
-      "stateCode": "OT"
+      "stateCode": "OT",
+      "locales": [
+         {
+            "AR": "تسوميب"
+         }
+      ]
    }
 ]

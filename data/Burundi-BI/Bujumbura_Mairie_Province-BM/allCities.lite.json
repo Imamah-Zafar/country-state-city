@@ -2,6 +2,11 @@
    {
       "name": "Bujumbura",
       "countryCode": "BI",
-      "stateCode": "BM"
+      "stateCode": "BM",
+      "locales": [
+         {
+            "AR": "بوجمبورا"
+         }
+      ]
    }
 ]

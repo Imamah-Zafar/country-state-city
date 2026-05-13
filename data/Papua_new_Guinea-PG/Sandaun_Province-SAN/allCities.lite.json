@@ -2,31 +2,61 @@
    {
       "name": "Aitape",
       "countryCode": "PG",
-      "stateCode": "SAN"
+      "stateCode": "SAN",
+      "locales": [
+         {
+            "AR": "أيتاب"
+         }
+      ]
    },
    {
       "name": "Aitape Lumi",
       "countryCode": "PG",
-      "stateCode": "SAN"
+      "stateCode": "SAN",
+      "locales": [
+         {
+            "AR": "أيتاب لومي"
+         }
+      ]
    },
    {
       "name": "Nuku",
       "countryCode": "PG",
-      "stateCode": "SAN"
+      "stateCode": "SAN",
+      "locales": [
+         {
+            "AR": "نوكو"
+         }
+      ]
    },
    {
       "name": "Telefomin",
       "countryCode": "PG",
-      "stateCode": "SAN"
+      "stateCode": "SAN",
+      "locales": [
+         {
+            "AR": "تيليفومين"
+         }
+      ]
    },
    {
       "name": "Vanimo",
       "countryCode": "PG",
-      "stateCode": "SAN"
+      "stateCode": "SAN",
+      "locales": [
+         {
+            "AR": "فانيمو"
+         }
+      ]
    },
    {
       "name": "Vanimo Green",
       "countryCode": "PG",
-      "stateCode": "SAN"
+      "stateCode": "SAN",
+      "locales": [
+         {
+            "AR": "فانيمو جرين"
+         }
+      ]
    }
 ]

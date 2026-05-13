@@ -2,66 +2,131 @@
    {
       "name": "Barani",
       "countryCode": "BF",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "براني"
+         }
+      ]
    },
    {
       "name": "Boromo",
       "countryCode": "BF",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "بورومو"
+         }
+      ]
    },
    {
       "name": "Dédougou",
       "countryCode": "BF",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "ديدوغو"
+         }
+      ]
    },
    {
       "name": "Nouna",
       "countryCode": "BF",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "نونا"
+         }
+      ]
    },
    {
       "name": "Province de la Kossi",
       "countryCode": "BF",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "مقاطعة دي لا كوسي"
+         }
+      ]
    },
    {
       "name": "Province des Balé",
       "countryCode": "BF",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "مقاطعة بالي"
+         }
+      ]
    },
    {
       "name": "Province des Banwa",
       "countryCode": "BF",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "مقاطعة بانوا"
+         }
+      ]
    },
    {
       "name": "Province du Mouhoun",
       "countryCode": "BF",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "مقاطعة دو موهون"
+         }
+      ]
    },
    {
       "name": "Province du Nayala",
       "countryCode": "BF",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "محافظة نيالا"
+         }
+      ]
    },
    {
       "name": "Province du Sourou",
       "countryCode": "BF",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "مقاطعة دو سورو"
+         }
+      ]
    },
    {
       "name": "Salanso",
       "countryCode": "BF",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "سالانسو"
+         }
+      ]
    },
    {
       "name": "Toma",
       "countryCode": "BF",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "توما"
+         }
+      ]
    },
    {
       "name": "Tougan",
       "countryCode": "BF",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "توغان"
+         }
+      ]
    }
 ]

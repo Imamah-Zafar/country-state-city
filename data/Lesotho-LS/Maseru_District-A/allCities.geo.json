@@ -4,13 +4,23 @@
       "countryCode": "LS",
       "stateCode": "A",
       "latitude": "-29.31667000",
-      "longitude": "27.48333000"
+      "longitude": "27.48333000",
+      "locales": [
+         {
+            "AR": "ماسيرو"
+         }
+      ]
    },
    {
       "name": "Nako",
       "countryCode": "LS",
       "stateCode": "A",
       "latitude": "-29.61667000",
-      "longitude": "27.76667000"
+      "longitude": "27.76667000",
+      "locales": [
+         {
+            "AR": "ناكو"
+         }
+      ]
    }
 ]

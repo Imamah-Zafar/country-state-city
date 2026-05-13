@@ -4,13 +4,23 @@
       "countryCode": "MD",
       "stateCode": "ST",
       "latitude": "47.19064000",
-      "longitude": "28.45802000"
+      "longitude": "28.45802000",
+      "locales": [
+         {
+            "AR": "بوكوفا"
+         }
+      ]
    },
    {
       "name": "Strășeni",
       "countryCode": "MD",
       "stateCode": "ST",
       "latitude": "47.14216000",
-      "longitude": "28.60774000"
+      "longitude": "28.60774000",
+      "locales": [
+         {
+            "AR": "ستراتيني"
+         }
+      ]
    }
 ]

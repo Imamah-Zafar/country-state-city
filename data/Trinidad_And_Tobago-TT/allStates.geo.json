@@ -4,111 +4,191 @@
       "isoCode": "ARI",
       "countryCode": "TT",
       "latitude": "46.79316040",
-      "longitude": "-71.25843110"
+      "longitude": "-71.25843110",
+      "locales": [
+         {
+            "AR": "اريما"
+         }
+      ]
    },
    {
       "name": "Chaguanas",
       "isoCode": "CHA",
       "countryCode": "TT",
       "latitude": "10.51683870",
-      "longitude": "-61.41144820"
+      "longitude": "-61.41144820",
+      "locales": [
+         {
+            "AR": "تشاجوانا"
+         }
+      ]
    },
    {
       "name": "Couva-Tabaquite-Talparo Regional Corporation",
       "isoCode": "CTT",
       "countryCode": "TT",
       "latitude": "10.42971450",
-      "longitude": "-61.37352100"
+      "longitude": "-61.37352100",
+      "locales": [
+         {
+            "AR": "شركة كوفا-تاباكيت-تالبارو الإقليمية"
+         }
+      ]
    },
    {
       "name": "Diego Martin Regional Corporation",
       "isoCode": "DMN",
       "countryCode": "TT",
       "latitude": "10.73622860",
-      "longitude": "-61.55448360"
+      "longitude": "-61.55448360",
+      "locales": [
+         {
+            "AR": "شركة دييغو مارتن الإقليمية"
+         }
+      ]
    },
    {
       "name": "Eastern Tobago",
       "isoCode": "ETO",
       "countryCode": "TT",
       "latitude": "11.29793480",
-      "longitude": "-60.55885240"
+      "longitude": "-60.55885240",
+      "locales": [
+         {
+            "AR": "شرق توباغو"
+         }
+      ]
    },
    {
       "name": "Rio Claro-Mayaro Regional Corporation",
       "isoCode": "MRC",
       "countryCode": "TT",
       "latitude": "10.24128320",
-      "longitude": "-61.09372060"
+      "longitude": "-61.09372060",
+      "locales": [
+         {
+            "AR": "شركة ريو كلارو-مايارو الإقليمية"
+         }
+      ]
    },
    {
       "name": "Penal-Debe Regional Corporation",
       "isoCode": "PED",
       "countryCode": "TT",
       "latitude": "10.13374020",
-      "longitude": "-61.44354740"
+      "longitude": "-61.44354740",
+      "locales": [
+         {
+            "AR": "شركة بينال ديبي الإقليمية"
+         }
+      ]
    },
    {
       "name": "Port of Spain",
       "isoCode": "POS",
       "countryCode": "TT",
       "latitude": "10.66031960",
-      "longitude": "-61.50856250"
+      "longitude": "-61.50856250",
+      "locales": [
+         {
+            "AR": "ميناء اسبانيا"
+         }
+      ]
    },
    {
       "name": "Princes Town Regional Corporation",
       "isoCode": "PRT",
       "countryCode": "TT",
       "latitude": "10.17867460",
-      "longitude": "-61.28019960"
+      "longitude": "-61.28019960",
+      "locales": [
+         {
+            "AR": "شركة برنسيس تاون الإقليمية"
+         }
+      ]
    },
    {
       "name": "Point Fortin",
       "isoCode": "PTF",
       "countryCode": "TT",
       "latitude": "10.17027370",
-      "longitude": "-61.67133860"
+      "longitude": "-61.67133860",
+      "locales": [
+         {
+            "AR": "بوينت فورتين"
+         }
+      ]
    },
    {
       "name": "San Fernando",
       "isoCode": "SFO",
       "countryCode": "TT",
       "latitude": "34.28194610",
-      "longitude": "-118.43897190"
+      "longitude": "-118.43897190",
+      "locales": [
+         {
+            "AR": "سان فرناندو"
+         }
+      ]
    },
    {
       "name": "Sangre Grande Regional Corporation",
       "isoCode": "SGE",
       "countryCode": "TT",
       "latitude": "10.58529390",
-      "longitude": "-61.13158130"
+      "longitude": "-61.13158130",
+      "locales": [
+         {
+            "AR": "شركة سانجر غراندي الإقليمية"
+         }
+      ]
    },
    {
       "name": "Siparia Regional Corporation",
       "isoCode": "SIP",
       "countryCode": "TT",
       "latitude": "10.12456260",
-      "longitude": "-61.56032440"
+      "longitude": "-61.56032440",
+      "locales": [
+         {
+            "AR": "شركة سيباريا الإقليمية"
+         }
+      ]
    },
    {
       "name": "San Juan-Laventille Regional Corporation",
       "isoCode": "SJL",
       "countryCode": "TT",
       "latitude": "10.69085780",
-      "longitude": "-61.45522130"
+      "longitude": "-61.45522130",
+      "locales": [
+         {
+            "AR": "شركة سان خوان لافينتيل الإقليمية"
+         }
+      ]
    },
    {
       "name": "Tunapuna-Piarco Regional Corporation",
       "isoCode": "TUP",
       "countryCode": "TT",
       "latitude": "10.68590960",
-      "longitude": "-61.30352480"
+      "longitude": "-61.30352480",
+      "locales": [
+         {
+            "AR": "شركة تونابونا-بياركو الإقليمية"
+         }
+      ]
    },
    {
       "name": "Western Tobago",
       "isoCode": "WTO",
       "countryCode": "TT",
       "latitude": "11.18970720",
-      "longitude": "-60.77954520"
+      "longitude": "-60.77954520",
+      "locales": [
+         {
+            "AR": "توباغو الغربية"
+         }
+      ]
    }
 ]

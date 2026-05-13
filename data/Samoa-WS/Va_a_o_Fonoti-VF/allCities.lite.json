@@ -2,6 +2,11 @@
    {
       "name": "Samamea",
       "countryCode": "WS",
-      "stateCode": "VF"
+      "stateCode": "VF",
+      "locales": [
+         {
+            "AR": "سمامية"
+         }
+      ]
    }
 ]

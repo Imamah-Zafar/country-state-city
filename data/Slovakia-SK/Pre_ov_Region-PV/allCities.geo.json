@@ -4,279 +4,479 @@
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "49.29175000",
-      "longitude": "21.27271000"
+      "longitude": "21.27271000",
+      "locales": [
+         {
+            "AR": "بارديجوف"
+         }
+      ]
    },
    {
       "name": "Chlmec",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "48.88628000",
-      "longitude": "21.93930000"
+      "longitude": "21.93930000",
+      "locales": [
+         {
+            "AR": "تشلميك"
+         }
+      ]
    },
    {
       "name": "Giraltovce",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "49.11398000",
-      "longitude": "21.51731000"
+      "longitude": "21.51731000",
+      "locales": [
+         {
+            "AR": "جيرالتوفسي"
+         }
+      ]
    },
    {
       "name": "Humenné",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "48.93707000",
-      "longitude": "21.91625000"
+      "longitude": "21.91625000",
+      "locales": [
+         {
+            "AR": "هوميني"
+         }
+      ]
    },
    {
       "name": "Kežmarok",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "49.13571000",
-      "longitude": "20.43352000"
+      "longitude": "20.43352000",
+      "locales": [
+         {
+            "AR": "كيماروك"
+         }
+      ]
    },
    {
       "name": "Levoča",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "49.02173000",
-      "longitude": "20.59212000"
+      "longitude": "20.59212000",
+      "locales": [
+         {
+            "AR": "ليفوتشا"
+         }
+      ]
    },
    {
       "name": "Lipany",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "49.15376000",
-      "longitude": "20.96382000"
+      "longitude": "20.96382000",
+      "locales": [
+         {
+            "AR": "ليباني"
+         }
+      ]
    },
    {
       "name": "Medzilaborce",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "49.27195000",
-      "longitude": "21.90073000"
+      "longitude": "21.90073000",
+      "locales": [
+         {
+            "AR": "ميدزيلابورس"
+         }
+      ]
    },
    {
       "name": "Nová Lesná",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "49.12253000",
-      "longitude": "20.26737000"
+      "longitude": "20.26737000",
+      "locales": [
+         {
+            "AR": "نوفا ليسنا"
+         }
+      ]
    },
    {
       "name": "Okres Bardejov",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "49.28333000",
-      "longitude": "21.28333000"
+      "longitude": "21.28333000",
+      "locales": [
+         {
+            "AR": "أوكريس بارديجوف"
+         }
+      ]
    },
    {
       "name": "Okres Humenné",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "48.93333000",
-      "longitude": "21.91667000"
+      "longitude": "21.91667000",
+      "locales": [
+         {
+            "AR": "أوكريس هوميني"
+         }
+      ]
    },
    {
       "name": "Okres Kežmarok",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "49.13593000",
-      "longitude": "20.42929000"
+      "longitude": "20.42929000",
+      "locales": [
+         {
+            "AR": "أوكريس كيماروك"
+         }
+      ]
    },
    {
       "name": "Okres Levoča",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "49.01986000",
-      "longitude": "20.57688000"
+      "longitude": "20.57688000",
+      "locales": [
+         {
+            "AR": "أوكريس ليفوتشا"
+         }
+      ]
    },
    {
       "name": "Okres Medzilaborce",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "49.27062000",
-      "longitude": "21.90200000"
+      "longitude": "21.90200000",
+      "locales": [
+         {
+            "AR": "أوكريس ميدزيلابوريس"
+         }
+      ]
    },
    {
       "name": "Okres Poprad",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "49.05000000",
-      "longitude": "20.30000000"
+      "longitude": "20.30000000",
+      "locales": [
+         {
+            "AR": "أوكريس بوبراد"
+         }
+      ]
    },
    {
       "name": "Okres Prešov",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "49.00000000",
-      "longitude": "21.25000000"
+      "longitude": "21.25000000",
+      "locales": [
+         {
+            "AR": "أوكريس بريشوف"
+         }
+      ]
    },
    {
       "name": "Okres Sabinov",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "49.10115000",
-      "longitude": "21.09844000"
+      "longitude": "21.09844000",
+      "locales": [
+         {
+            "AR": "أوكريس سابينوف"
+         }
+      ]
    },
    {
       "name": "Okres Snina",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "48.98579000",
-      "longitude": "22.15059000"
+      "longitude": "22.15059000",
+      "locales": [
+         {
+            "AR": "أوكريس سنينا"
+         }
+      ]
    },
    {
       "name": "Okres Stará Ĺubovňa",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "49.30000000",
-      "longitude": "20.70000000"
+      "longitude": "20.70000000",
+      "locales": [
+         {
+            "AR": "أوكريس ستارا توبوفنا"
+         }
+      ]
    },
    {
       "name": "Okres Stropkov",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "49.20249000",
-      "longitude": "21.65025000"
+      "longitude": "21.65025000",
+      "locales": [
+         {
+            "AR": "أوكريس ستروبكوف"
+         }
+      ]
    },
    {
       "name": "Okres Svidník",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "49.30000000",
-      "longitude": "21.56667000"
+      "longitude": "21.56667000",
+      "locales": [
+         {
+            "AR": "أوكريس سفيدنيك"
+         }
+      ]
    },
    {
       "name": "Okres Vranov nad Topľou",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "48.90000000",
-      "longitude": "21.68333000"
+      "longitude": "21.68333000",
+      "locales": [
+         {
+            "AR": "أوكريس فرانوف ناد توبو"
+         }
+      ]
    },
    {
       "name": "Podolínec",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "49.25869000",
-      "longitude": "20.53600000"
+      "longitude": "20.53600000",
+      "locales": [
+         {
+            "AR": "بودولينيك"
+         }
+      ]
    },
    {
       "name": "Poprad",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "49.06144000",
-      "longitude": "20.29798000"
+      "longitude": "20.29798000",
+      "locales": [
+         {
+            "AR": "بوبراد"
+         }
+      ]
    },
    {
       "name": "Prešov",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "48.99839000",
-      "longitude": "21.23393000"
+      "longitude": "21.23393000",
+      "locales": [
+         {
+            "AR": "بريشوف"
+         }
+      ]
    },
    {
       "name": "Sabinov",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "49.10309000",
-      "longitude": "21.09880000"
+      "longitude": "21.09880000",
+      "locales": [
+         {
+            "AR": "سابينوف"
+         }
+      ]
    },
    {
       "name": "Snina",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "48.98857000",
-      "longitude": "22.15099000"
+      "longitude": "22.15099000",
+      "locales": [
+         {
+            "AR": "سنينا"
+         }
+      ]
    },
    {
       "name": "Spišská Belá",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "49.18725000",
-      "longitude": "20.45948000"
+      "longitude": "20.45948000",
+      "locales": [
+         {
+            "AR": "سبيشسكا بيلا"
+         }
+      ]
    },
    {
       "name": "Spišské Podhradie",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "49.00088000",
-      "longitude": "20.75307000"
+      "longitude": "20.75307000",
+      "locales": [
+         {
+            "AR": "سبيشسكي بودرادي"
+         }
+      ]
    },
    {
       "name": "Stará Ľubovňa",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "49.29859000",
-      "longitude": "20.68620000"
+      "longitude": "20.68620000",
+      "locales": [
+         {
+            "AR": "ستارا يوبوفنا"
+         }
+      ]
    },
    {
       "name": "Stropkov",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "49.20211000",
-      "longitude": "21.65216000"
+      "longitude": "21.65216000",
+      "locales": [
+         {
+            "AR": "ستروبكوف"
+         }
+      ]
    },
    {
       "name": "Svidník",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "49.30819000",
-      "longitude": "21.57030000"
+      "longitude": "21.57030000",
+      "locales": [
+         {
+            "AR": "سفيدنيك"
+         }
+      ]
    },
    {
       "name": "Svit",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "49.06014000",
-      "longitude": "20.20695000"
+      "longitude": "20.20695000",
+      "locales": [
+         {
+            "AR": "سفيت"
+         }
+      ]
    },
    {
       "name": "Vranov nad Topľou",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "48.88836000",
-      "longitude": "21.68479000"
+      "longitude": "21.68479000",
+      "locales": [
+         {
+            "AR": "فرانوف ناد توبو"
+         }
+      ]
    },
    {
       "name": "Vrbov",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "49.08764000",
-      "longitude": "20.42530000"
+      "longitude": "20.42530000",
+      "locales": [
+         {
+            "AR": "فربوف"
+         }
+      ]
    },
    {
       "name": "Vysoké Tatry",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "49.13637000",
-      "longitude": "20.24386000"
+      "longitude": "20.24386000",
+      "locales": [
+         {
+            "AR": "فيسوكي تاتري"
+         }
+      ]
    },
    {
       "name": "Vyšné Ružbachy",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "49.30387000",
-      "longitude": "20.56558000"
+      "longitude": "20.56558000",
+      "locales": [
+         {
+            "AR": "فيسني روباتشي"
+         }
+      ]
    },
    {
       "name": "Ľubica",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "49.11667000",
-      "longitude": "20.45000000"
+      "longitude": "20.45000000",
+      "locales": [
+         {
+            "AR": "يوبيكا"
+         }
+      ]
    },
    {
       "name": "Štrba",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "49.05913000",
-      "longitude": "20.07975000"
+      "longitude": "20.07975000",
+      "locales": [
+         {
+            "AR": "شتربا"
+         }
+      ]
    },
    {
       "name": "Ždiar",
       "countryCode": "SK",
       "stateCode": "PV",
       "latitude": "49.27100000",
-      "longitude": "20.26239000"
+      "longitude": "20.26239000",
+      "locales": [
+         {
+            "AR": "زديار"
+         }
+      ]
    }
 ]

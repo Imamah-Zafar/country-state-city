@@ -2,6 +2,11 @@
    {
       "name": "Tbilisi",
       "countryCode": "GE",
-      "stateCode": "TB"
+      "stateCode": "TB",
+      "locales": [
+         {
+            "AR": "تبليسي"
+         }
+      ]
    }
 ]

@@ -2,11 +2,21 @@
    {
       "name": "Debe",
       "countryCode": "TT",
-      "stateCode": "PED"
+      "stateCode": "PED",
+      "locales": [
+         {
+            "AR": "ديبي"
+         }
+      ]
    },
    {
       "name": "Peñal",
       "countryCode": "TT",
-      "stateCode": "PED"
+      "stateCode": "PED",
+      "locales": [
+         {
+            "AR": "بينال"
+         }
+      ]
    }
 ]

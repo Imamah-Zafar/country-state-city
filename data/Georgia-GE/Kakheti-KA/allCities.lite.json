@@ -2,56 +2,111 @@
    {
       "name": "Akhmet’a",
       "countryCode": "GE",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "أحمد"
+         }
+      ]
    },
    {
       "name": "Akhmet’is Munitsip’alit’et’i",
       "countryCode": "GE",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "أحمد'يس مونيتسيب'عليت"
+         }
+      ]
    },
    {
       "name": "Gurjaani",
       "countryCode": "GE",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "قرجاني"
+         }
+      ]
    },
    {
       "name": "Lagodekhi",
       "countryCode": "GE",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "لاجوديخي"
+         }
+      ]
    },
    {
       "name": "Qvareli",
       "countryCode": "GE",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "قفاريلي"
+         }
+      ]
    },
    {
       "name": "Sagarejo",
       "countryCode": "GE",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "ساجاريجو"
+         }
+      ]
    },
    {
       "name": "Sighnaghi",
       "countryCode": "GE",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "سيغناغي"
+         }
+      ]
    },
    {
       "name": "Sighnaghis Munitsip’alit’et’i",
       "countryCode": "GE",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "Sighnaghis Munitsip’alit’et’i"
+         }
+      ]
    },
    {
       "name": "Telavi",
       "countryCode": "GE",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "تيلافي"
+         }
+      ]
    },
    {
       "name": "Tsinandali",
       "countryCode": "GE",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "تسيناندالي"
+         }
+      ]
    },
    {
       "name": "Tsnori",
       "countryCode": "GE",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "تسنوري"
+         }
+      ]
    }
 ]

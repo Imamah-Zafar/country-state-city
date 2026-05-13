@@ -2,31 +2,61 @@
    {
       "name": "Nicosia District (Lefkoşa)",
       "isoCode": "01",
-      "countryCode": "CY"
+      "countryCode": "CY",
+      "locales": [
+         {
+            "AR": "منطقة نيقوسيا (ليفكوشا)"
+         }
+      ]
    },
    {
       "name": "Limassol District (Leymasun)",
       "isoCode": "02",
-      "countryCode": "CY"
+      "countryCode": "CY",
+      "locales": [
+         {
+            "AR": "منطقة ليماسول (ليماسون)"
+         }
+      ]
    },
    {
       "name": "Larnaca District (Larnaka)",
       "isoCode": "03",
-      "countryCode": "CY"
+      "countryCode": "CY",
+      "locales": [
+         {
+            "AR": "منطقة لارنكا (لارنكا)"
+         }
+      ]
    },
    {
       "name": "Famagusta District (Mağusa)",
       "isoCode": "04",
-      "countryCode": "CY"
+      "countryCode": "CY",
+      "locales": [
+         {
+            "AR": "منطقة فاماغوستا (ماغوسا)"
+         }
+      ]
    },
    {
       "name": "Paphos District (Pafos)",
       "isoCode": "05",
-      "countryCode": "CY"
+      "countryCode": "CY",
+      "locales": [
+         {
+            "AR": "منطقة بافوس (بافوس)"
+         }
+      ]
    },
    {
       "name": "Kyrenia District (Keryneia)",
       "isoCode": "06",
-      "countryCode": "CY"
+      "countryCode": "CY",
+      "locales": [
+         {
+            "AR": "منطقة كيرينيا (كيرينيا)"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Mādabā",
       "countryCode": "JO",
-      "stateCode": "MD"
+      "stateCode": "MD",
+      "locales": [
+         {
+            "AR": "مادبا"
+         }
+      ]
    }
 ]

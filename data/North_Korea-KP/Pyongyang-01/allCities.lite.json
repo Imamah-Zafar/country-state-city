@@ -2,26 +2,51 @@
    {
       "name": "Chunghwa",
       "countryCode": "KP",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "تشونغهوا"
+         }
+      ]
    },
    {
       "name": "Kangdong-ŭp",
       "countryCode": "KP",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "كانغدونغ-ŭp"
+         }
+      ]
    },
    {
       "name": "Pyongyang",
       "countryCode": "KP",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "بيونغ يانغ"
+         }
+      ]
    },
    {
       "name": "Sunan",
       "countryCode": "KP",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "سنن"
+         }
+      ]
    },
    {
       "name": "Sŭngho 1-tong",
       "countryCode": "KP",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "سنغو 1-تونغ"
+         }
+      ]
    }
 ]

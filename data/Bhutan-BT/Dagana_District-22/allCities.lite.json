@@ -2,11 +2,21 @@
    {
       "name": "Daga",
       "countryCode": "BT",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "داجا"
+         }
+      ]
    },
    {
       "name": "Wangdue Phodrang",
       "countryCode": "BT",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "وانغدو فودرانج"
+         }
+      ]
    }
 ]

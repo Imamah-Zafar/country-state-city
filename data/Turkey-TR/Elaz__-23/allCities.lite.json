@@ -2,66 +2,131 @@
    {
       "name": "Arıcak",
       "countryCode": "TR",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "أريكاك"
+         }
+      ]
    },
    {
       "name": "Ağın",
       "countryCode": "TR",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "الآن"
+         }
+      ]
    },
    {
       "name": "Baskil",
       "countryCode": "TR",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "باسكيل"
+         }
+      ]
    },
    {
       "name": "Elazığ",
       "countryCode": "TR",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "إيلازيغ"
+         }
+      ]
    },
    {
       "name": "Karakoçan",
       "countryCode": "TR",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "كاراكوشان"
+         }
+      ]
    },
    {
       "name": "Karakoçan / Elazığ",
       "countryCode": "TR",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "كاراكوجان / إيلازيغ"
+         }
+      ]
    },
    {
       "name": "Keban",
       "countryCode": "TR",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "كيبان"
+         }
+      ]
    },
    {
       "name": "Kovancılar",
       "countryCode": "TR",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "كوفانجيلار"
+         }
+      ]
    },
    {
       "name": "Maden İlçesi",
       "countryCode": "TR",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "مادن إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Merkez",
       "countryCode": "TR",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "مركز"
+         }
+      ]
    },
    {
       "name": "Palu",
       "countryCode": "TR",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "بالو"
+         }
+      ]
    },
    {
       "name": "Sivrice",
       "countryCode": "TR",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "سيفريس"
+         }
+      ]
    },
    {
       "name": "Turluk",
       "countryCode": "TR",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "تورلوك"
+         }
+      ]
    }
 ]

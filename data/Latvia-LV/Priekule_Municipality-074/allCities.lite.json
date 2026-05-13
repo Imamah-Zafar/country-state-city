@@ -2,6 +2,11 @@
    {
       "name": "Priekule",
       "countryCode": "LV",
-      "stateCode": "074"
+      "stateCode": "074",
+      "locales": [
+         {
+            "AR": "بريكول"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Impfondo",
       "countryCode": "CG",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "إمفوندو"
+         }
+      ]
    }
 ]

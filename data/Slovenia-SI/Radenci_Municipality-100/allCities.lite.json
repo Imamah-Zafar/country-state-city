@@ -2,6 +2,11 @@
    {
       "name": "Radenci",
       "countryCode": "SI",
-      "stateCode": "100"
+      "stateCode": "100",
+      "locales": [
+         {
+            "AR": "رادينسي"
+         }
+      ]
    }
 ]

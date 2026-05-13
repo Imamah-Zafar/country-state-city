@@ -2,6 +2,11 @@
    {
       "name": "Erdenet",
       "countryCode": "MN",
-      "stateCode": "035"
+      "stateCode": "035",
+      "locales": [
+         {
+            "AR": "إردنيت"
+         }
+      ]
    }
 ]

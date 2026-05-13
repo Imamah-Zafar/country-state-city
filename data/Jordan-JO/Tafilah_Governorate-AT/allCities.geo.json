@@ -4,13 +4,23 @@
       "countryCode": "JO",
       "stateCode": "AT",
       "latitude": "30.83752000",
-      "longitude": "35.60442000"
+      "longitude": "35.60442000",
+      "locales": [
+         {
+            "AR": "الطفيلة"
+         }
+      ]
    },
    {
       "name": "Buşayrā",
       "countryCode": "JO",
       "stateCode": "AT",
       "latitude": "30.73256000",
-      "longitude": "35.60943000"
+      "longitude": "35.60943000",
+      "locales": [
+         {
+            "AR": "بشايرا"
+         }
+      ]
    }
 ]

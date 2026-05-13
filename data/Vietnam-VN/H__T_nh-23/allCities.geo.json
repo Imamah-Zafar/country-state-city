@@ -4,48 +4,83 @@
       "countryCode": "VN",
       "stateCode": "23",
       "latitude": "18.44414000",
-      "longitude": "105.76350000"
+      "longitude": "105.76350000",
+      "locales": [
+         {
+            "AR": "هوين كان لوك"
+         }
+      ]
    },
    {
       "name": "Huyện Cẩm Xuyên",
       "countryCode": "VN",
       "stateCode": "23",
       "latitude": "18.19059000",
-      "longitude": "106.00186000"
+      "longitude": "106.00186000",
+      "locales": [
+         {
+            "AR": "Huyện Cẩm Xuyên"
+         }
+      ]
    },
    {
       "name": "Huyện Kỳ Anh",
       "countryCode": "VN",
       "stateCode": "23",
       "latitude": "18.05805000",
-      "longitude": "106.24580000"
+      "longitude": "106.24580000",
+      "locales": [
+         {
+            "AR": "هوين كو آنه"
+         }
+      ]
    },
    {
       "name": "Huyện Nghi Xuân",
       "countryCode": "VN",
       "stateCode": "23",
       "latitude": "18.62419000",
-      "longitude": "105.76829000"
+      "longitude": "105.76829000",
+      "locales": [
+         {
+            "AR": "هوين نغي شوان"
+         }
+      ]
    },
    {
       "name": "Huyện Thạch Hà",
       "countryCode": "VN",
       "stateCode": "23",
       "latitude": "18.35091000",
-      "longitude": "105.81123000"
+      "longitude": "105.81123000",
+      "locales": [
+         {
+            "AR": "هوين ثاش ها"
+         }
+      ]
    },
    {
       "name": "Huyện Ðức Thọ",
       "countryCode": "VN",
       "stateCode": "23",
       "latitude": "18.49699000",
-      "longitude": "105.61016000"
+      "longitude": "105.61016000",
+      "locales": [
+         {
+            "AR": "Huyện Ðức Thọ"
+         }
+      ]
    },
    {
       "name": "Hà Tĩnh",
       "countryCode": "VN",
       "stateCode": "23",
       "latitude": "18.34282000",
-      "longitude": "105.90569000"
+      "longitude": "105.90569000",
+      "locales": [
+         {
+            "AR": "ها تينه"
+         }
+      ]
    }
 ]

@@ -2,41 +2,81 @@
    {
       "name": "Aguas Verdes",
       "countryCode": "PE",
-      "stateCode": "TUM"
+      "stateCode": "TUM",
+      "locales": [
+         {
+            "AR": "أغواس فيرديس"
+         }
+      ]
    },
    {
       "name": "Papayal",
       "countryCode": "PE",
-      "stateCode": "TUM"
+      "stateCode": "TUM",
+      "locales": [
+         {
+            "AR": "بابيال"
+         }
+      ]
    },
    {
       "name": "Provincia de Contralmirante Villar",
       "countryCode": "PE",
-      "stateCode": "TUM"
+      "stateCode": "TUM",
+      "locales": [
+         {
+            "AR": "مقاطعة كونترالميرانتي فيلار"
+         }
+      ]
    },
    {
       "name": "Provincia de Tumbes",
       "countryCode": "PE",
-      "stateCode": "TUM"
+      "stateCode": "TUM",
+      "locales": [
+         {
+            "AR": "مقاطعة تومبيس"
+         }
+      ]
    },
    {
       "name": "Provincia de Zarumilla",
       "countryCode": "PE",
-      "stateCode": "TUM"
+      "stateCode": "TUM",
+      "locales": [
+         {
+            "AR": "مقاطعة زاروميلا"
+         }
+      ]
    },
    {
       "name": "Tumbes",
       "countryCode": "PE",
-      "stateCode": "TUM"
+      "stateCode": "TUM",
+      "locales": [
+         {
+            "AR": "تومبيس"
+         }
+      ]
    },
    {
       "name": "Zarumilla",
       "countryCode": "PE",
-      "stateCode": "TUM"
+      "stateCode": "TUM",
+      "locales": [
+         {
+            "AR": "زاروميلا"
+         }
+      ]
    },
    {
       "name": "Zorritos",
       "countryCode": "PE",
-      "stateCode": "TUM"
+      "stateCode": "TUM",
+      "locales": [
+         {
+            "AR": "زوريتوس"
+         }
+      ]
    }
 ]

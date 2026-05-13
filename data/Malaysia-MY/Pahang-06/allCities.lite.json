@@ -2,56 +2,111 @@
    {
       "name": "Bentong Town",
       "countryCode": "MY",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "مدينة بينتونج"
+         }
+      ]
    },
    {
       "name": "Jerantut",
       "countryCode": "MY",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "جيرانتوت"
+         }
+      ]
    },
    {
       "name": "Kampung Bukit Tinggi, Bentong",
       "countryCode": "MY",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "كامبونج بوكيت تينجي، بينتونج"
+         }
+      ]
    },
    {
       "name": "Kampung Tekek",
       "countryCode": "MY",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "كامبونج تيكيك"
+         }
+      ]
    },
    {
       "name": "Kuala Lipis",
       "countryCode": "MY",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "كوالا ليبيس"
+         }
+      ]
    },
    {
       "name": "Kuantan",
       "countryCode": "MY",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "كوانتان"
+         }
+      ]
    },
    {
       "name": "Mentekab",
       "countryCode": "MY",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "منتكاب"
+         }
+      ]
    },
    {
       "name": "Pekan",
       "countryCode": "MY",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "بيكان"
+         }
+      ]
    },
    {
       "name": "Raub",
       "countryCode": "MY",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "راوب"
+         }
+      ]
    },
    {
       "name": "Tanah Rata",
       "countryCode": "MY",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "تاناه راتا"
+         }
+      ]
    },
    {
       "name": "Temerluh",
       "countryCode": "MY",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "تيميرلوه"
+         }
+      ]
    }
 ]

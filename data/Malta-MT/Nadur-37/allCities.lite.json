@@ -2,6 +2,11 @@
    {
       "name": "Nadur",
       "countryCode": "MT",
-      "stateCode": "37"
+      "stateCode": "37",
+      "locales": [
+         {
+            "AR": "نادور"
+         }
+      ]
    }
 ]

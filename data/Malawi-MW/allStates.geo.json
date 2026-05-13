@@ -4,209 +4,359 @@
       "isoCode": "BA",
       "countryCode": "MW",
       "latitude": "-15.05065950",
-      "longitude": "35.08285880"
+      "longitude": "35.08285880",
+      "locales": [
+         {
+            "AR": "منطقة بالاكا"
+         }
+      ]
    },
    {
       "name": "Blantyre District",
       "isoCode": "BL",
       "countryCode": "MW",
       "latitude": "-15.67785410",
-      "longitude": "34.95066250"
+      "longitude": "34.95066250",
+      "locales": [
+         {
+            "AR": "منطقة بلانتير"
+         }
+      ]
    },
    {
       "name": "Central Region",
       "isoCode": "C",
       "countryCode": "MW",
       "latitude": null,
-      "longitude": null
+      "longitude": null,
+      "locales": [
+         {
+            "AR": "المنطقة الوسطى"
+         }
+      ]
    },
    {
       "name": "Chikwawa District",
       "isoCode": "CK",
       "countryCode": "MW",
       "latitude": "-16.19584460",
-      "longitude": "34.77407930"
+      "longitude": "34.77407930",
+      "locales": [
+         {
+            "AR": "منطقة تشيكواوا"
+         }
+      ]
    },
    {
       "name": "Chiradzulu District",
       "isoCode": "CR",
       "countryCode": "MW",
       "latitude": "-15.74231510",
-      "longitude": "35.25879640"
+      "longitude": "35.25879640",
+      "locales": [
+         {
+            "AR": "منطقة شيرادزولو"
+         }
+      ]
    },
    {
       "name": "Chitipa district",
       "isoCode": "CT",
       "countryCode": "MW",
       "latitude": "-9.70376550",
-      "longitude": "33.27002530"
+      "longitude": "33.27002530",
+      "locales": [
+         {
+            "AR": "منطقة تشيتيبا"
+         }
+      ]
    },
    {
       "name": "Dedza District",
       "isoCode": "DE",
       "countryCode": "MW",
       "latitude": "-14.18945850",
-      "longitude": "34.24215970"
+      "longitude": "34.24215970",
+      "locales": [
+         {
+            "AR": "منطقة ديدزا"
+         }
+      ]
    },
    {
       "name": "Dowa District",
       "isoCode": "DO",
       "countryCode": "MW",
       "latitude": "-13.60412560",
-      "longitude": "33.88577470"
+      "longitude": "33.88577470",
+      "locales": [
+         {
+            "AR": "منطقة الدوا"
+         }
+      ]
    },
    {
       "name": "Karonga District",
       "isoCode": "KR",
       "countryCode": "MW",
       "latitude": "-9.90363650",
-      "longitude": "33.97500180"
+      "longitude": "33.97500180",
+      "locales": [
+         {
+            "AR": "منطقة كارونجا"
+         }
+      ]
    },
    {
       "name": "Kasungu District",
       "isoCode": "KS",
       "countryCode": "MW",
       "latitude": "-13.13670650",
-      "longitude": "33.25879300"
+      "longitude": "33.25879300",
+      "locales": [
+         {
+            "AR": "منطقة كاسونجو"
+         }
+      ]
    },
    {
       "name": "Lilongwe District",
       "isoCode": "LI",
       "countryCode": "MW",
       "latitude": "-14.04752280",
-      "longitude": "33.61757700"
+      "longitude": "33.61757700",
+      "locales": [
+         {
+            "AR": "منطقة ليلونغوي"
+         }
+      ]
    },
    {
       "name": "Likoma District",
       "isoCode": "LK",
       "countryCode": "MW",
       "latitude": "-12.05840050",
-      "longitude": "34.73540310"
+      "longitude": "34.73540310",
+      "locales": [
+         {
+            "AR": "منطقة ليكوما"
+         }
+      ]
    },
    {
       "name": "Mchinji District",
       "isoCode": "MC",
       "countryCode": "MW",
       "latitude": "-13.74015250",
-      "longitude": "32.98883190"
+      "longitude": "32.98883190",
+      "locales": [
+         {
+            "AR": "منطقة مشينجي"
+         }
+      ]
    },
    {
       "name": "Mangochi District",
       "isoCode": "MG",
       "countryCode": "MW",
       "latitude": "-14.13882480",
-      "longitude": "35.03881640"
+      "longitude": "35.03881640",
+      "locales": [
+         {
+            "AR": "منطقة مانجوتشي"
+         }
+      ]
    },
    {
       "name": "Machinga District",
       "isoCode": "MH",
       "countryCode": "MW",
       "latitude": "-14.94072630",
-      "longitude": "35.47819260"
+      "longitude": "35.47819260",
+      "locales": [
+         {
+            "AR": "منطقة ماتشينجا"
+         }
+      ]
    },
    {
       "name": "Mulanje District",
       "isoCode": "MU",
       "countryCode": "MW",
       "latitude": "-15.93464340",
-      "longitude": "35.52200120"
+      "longitude": "35.52200120",
+      "locales": [
+         {
+            "AR": "منطقة مولانجي"
+         }
+      ]
    },
    {
       "name": "Mwanza District",
       "isoCode": "MW",
       "countryCode": "MW",
       "latitude": "-2.46711970",
-      "longitude": "32.89868120"
+      "longitude": "32.89868120",
+      "locales": [
+         {
+            "AR": "منطقة موانزا"
+         }
+      ]
    },
    {
       "name": "Mzimba District",
       "isoCode": "MZ",
       "countryCode": "MW",
       "latitude": "-11.74754520",
-      "longitude": "33.52800720"
+      "longitude": "33.52800720",
+      "locales": [
+         {
+            "AR": "منطقة مزيمبا"
+         }
+      ]
    },
    {
       "name": "Northern Region",
       "isoCode": "N",
       "countryCode": "MW",
       "latitude": null,
-      "longitude": null
+      "longitude": null,
+      "locales": [
+         {
+            "AR": "المنطقة الشمالية"
+         }
+      ]
    },
    {
       "name": "Nkhata Bay District",
       "isoCode": "NB",
       "countryCode": "MW",
       "latitude": "-11.71850420",
-      "longitude": "34.33103640"
+      "longitude": "34.33103640",
+      "locales": [
+         {
+            "AR": "منطقة خليج نخاتا"
+         }
+      ]
    },
    {
       "name": "Ntchisi District",
       "isoCode": "NI",
       "countryCode": "MW",
       "latitude": "-13.28419920",
-      "longitude": "33.88577470"
+      "longitude": "33.88577470",
+      "locales": [
+         {
+            "AR": "منطقة نتشيسي"
+         }
+      ]
    },
    {
       "name": "Nkhotakota District",
       "isoCode": "NK",
       "countryCode": "MW",
       "latitude": "-12.75419610",
-      "longitude": "34.24215970"
+      "longitude": "34.24215970",
+      "locales": [
+         {
+            "AR": "منطقة نخوتاكوتا"
+         }
+      ]
    },
    {
       "name": "Nsanje District",
       "isoCode": "NS",
       "countryCode": "MW",
       "latitude": "-16.72882020",
-      "longitude": "35.17087410"
+      "longitude": "35.17087410",
+      "locales": [
+         {
+            "AR": "منطقة نسانجي"
+         }
+      ]
    },
    {
       "name": "Ntcheu District",
       "isoCode": "NU",
       "countryCode": "MW",
       "latitude": "-14.90375380",
-      "longitude": "34.77407930"
+      "longitude": "34.77407930",
+      "locales": [
+         {
+            "AR": "منطقة نتشو"
+         }
+      ]
    },
    {
       "name": "Phalombe District",
       "isoCode": "PH",
       "countryCode": "MW",
       "latitude": "-15.70920380",
-      "longitude": "35.65328480"
+      "longitude": "35.65328480",
+      "locales": [
+         {
+            "AR": "منطقة فالومبي"
+         }
+      ]
    },
    {
       "name": "Rumphi District",
       "isoCode": "RU",
       "countryCode": "MW",
       "latitude": "-10.78515370",
-      "longitude": "34.33103640"
+      "longitude": "34.33103640",
+      "locales": [
+         {
+            "AR": "منطقة رومفي"
+         }
+      ]
    },
    {
       "name": "Southern Region",
       "isoCode": "S",
       "countryCode": "MW",
       "latitude": "32.75049570",
-      "longitude": "-97.33154760"
+      "longitude": "-97.33154760",
+      "locales": [
+         {
+            "AR": "المنطقة الجنوبية"
+         }
+      ]
    },
    {
       "name": "Salima District",
       "isoCode": "SA",
       "countryCode": "MW",
       "latitude": "-13.68095860",
-      "longitude": "34.41982430"
+      "longitude": "34.41982430",
+      "locales": [
+         {
+            "AR": "منطقة سليمة"
+         }
+      ]
    },
    {
       "name": "Thyolo District",
       "isoCode": "TH",
       "countryCode": "MW",
       "latitude": "-16.12991770",
-      "longitude": "35.12687810"
+      "longitude": "35.12687810",
+      "locales": [
+         {
+            "AR": "منطقة ثيولو"
+         }
+      ]
    },
    {
       "name": "Zomba District",
       "isoCode": "ZO",
       "countryCode": "MW",
       "latitude": "-15.37658570",
-      "longitude": "35.33565180"
+      "longitude": "35.33565180",
+      "locales": [
+         {
+            "AR": "منطقة زومبا"
+         }
+      ]
    }
 ]

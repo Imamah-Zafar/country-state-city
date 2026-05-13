@@ -2,6 +2,11 @@
    {
       "name": "Groningen",
       "countryCode": "SR",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "جرونينجن"
+         }
+      ]
    }
 ]

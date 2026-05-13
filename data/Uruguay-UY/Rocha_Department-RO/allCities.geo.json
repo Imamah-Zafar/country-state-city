@@ -4,55 +4,95 @@
       "countryCode": "UY",
       "stateCode": "RO",
       "latitude": "-34.19871000",
-      "longitude": "-53.85919000"
+      "longitude": "-53.85919000",
+      "locales": [
+         {
+            "AR": "كاستيوس"
+         }
+      ]
    },
    {
       "name": "Cebollatí",
       "countryCode": "UY",
       "stateCode": "RO",
       "latitude": "-33.26703000",
-      "longitude": "-53.79425000"
+      "longitude": "-53.79425000",
+      "locales": [
+         {
+            "AR": "سيبولاتي"
+         }
+      ]
    },
    {
       "name": "Chui",
       "countryCode": "UY",
       "stateCode": "RO",
       "latitude": "-33.69792000",
-      "longitude": "-53.45926000"
+      "longitude": "-53.45926000",
+      "locales": [
+         {
+            "AR": "تشوي"
+         }
+      ]
    },
    {
       "name": "Dieciocho de Julio",
       "countryCode": "UY",
       "stateCode": "RO",
       "latitude": "-33.68216000",
-      "longitude": "-53.55325000"
+      "longitude": "-53.55325000",
+      "locales": [
+         {
+            "AR": "ديسيوتشو دي خوليو"
+         }
+      ]
    },
    {
       "name": "La Paloma",
       "countryCode": "UY",
       "stateCode": "RO",
       "latitude": "-34.66268000",
-      "longitude": "-54.16452000"
+      "longitude": "-54.16452000",
+      "locales": [
+         {
+            "AR": "لا بالوما"
+         }
+      ]
    },
    {
       "name": "Lascano",
       "countryCode": "UY",
       "stateCode": "RO",
       "latitude": "-33.67235000",
-      "longitude": "-54.20650000"
+      "longitude": "-54.20650000",
+      "locales": [
+         {
+            "AR": "لاسكانو"
+         }
+      ]
    },
    {
       "name": "Rocha",
       "countryCode": "UY",
       "stateCode": "RO",
       "latitude": "-34.48333000",
-      "longitude": "-54.33333000"
+      "longitude": "-54.33333000",
+      "locales": [
+         {
+            "AR": "روشا"
+         }
+      ]
    },
    {
       "name": "Velázquez",
       "countryCode": "UY",
       "stateCode": "RO",
       "latitude": "-34.03631000",
-      "longitude": "-54.28054000"
+      "longitude": "-54.28054000",
+      "locales": [
+         {
+            "AR": "فيلاسكيز"
+         }
+      ]
    }
 ]

@@ -2,16 +2,31 @@
    {
       "name": "Iğdır",
       "countryCode": "TR",
-      "stateCode": "76"
+      "stateCode": "76",
+      "locales": [
+         {
+            "AR": "إغدير"
+         }
+      ]
    },
    {
       "name": "Karakoyunlu",
       "countryCode": "TR",
-      "stateCode": "76"
+      "stateCode": "76",
+      "locales": [
+         {
+            "AR": "كاراكويونلو"
+         }
+      ]
    },
    {
       "name": "Tuzluca İlçesi",
       "countryCode": "TR",
-      "stateCode": "76"
+      "stateCode": "76",
+      "locales": [
+         {
+            "AR": "توزلوكا إلتشيسي"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Ashgabat",
       "countryCode": "TM",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "عشق أباد"
+         }
+      ]
    }
 ]

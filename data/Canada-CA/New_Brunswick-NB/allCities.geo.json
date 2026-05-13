@@ -4,258 +4,443 @@
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "47.05231000",
-      "longitude": "-64.95355000"
+      "longitude": "-64.95355000",
+      "locales": [
+         {
+            "AR": "باي ستي. آن"
+         }
+      ]
    },
    {
       "name": "Bathurst",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "47.61814000",
-      "longitude": "-65.65112000"
+      "longitude": "-65.65112000",
+      "locales": [
+         {
+            "AR": "باثورست"
+         }
+      ]
    },
    {
       "name": "Bouctouche",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "46.46844000",
-      "longitude": "-64.73905000"
+      "longitude": "-64.73905000",
+      "locales": [
+         {
+            "AR": "بوكتوش"
+         }
+      ]
    },
    {
       "name": "Campbellton",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "48.00751000",
-      "longitude": "-66.67272000"
+      "longitude": "-66.67272000",
+      "locales": [
+         {
+            "AR": "كامبلتون"
+         }
+      ]
    },
    {
       "name": "Dieppe",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "46.07844000",
-      "longitude": "-64.68735000"
+      "longitude": "-64.68735000",
+      "locales": [
+         {
+            "AR": "دييب"
+         }
+      ]
    },
    {
       "name": "Edmundston",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "47.37370000",
-      "longitude": "-68.32512000"
+      "longitude": "-68.32512000",
+      "locales": [
+         {
+            "AR": "إدموندستون"
+         }
+      ]
    },
    {
       "name": "Florenceville-Bristol",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "46.44353000",
-      "longitude": "-67.61536000"
+      "longitude": "-67.61536000",
+      "locales": [
+         {
+            "AR": "فلورنسفيل-بريستول"
+         }
+      ]
    },
    {
       "name": "Fredericton",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "45.94541000",
-      "longitude": "-66.66558000"
+      "longitude": "-66.66558000",
+      "locales": [
+         {
+            "AR": "فريدريكتون"
+         }
+      ]
    },
    {
       "name": "Fundy Bay",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "44.74100000",
-      "longitude": "-66.76041000"
+      "longitude": "-66.76041000",
+      "locales": [
+         {
+            "AR": "خليج فندي"
+         }
+      ]
    },
    {
       "name": "Grande-Digue",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "46.30014000",
-      "longitude": "-64.56546000"
+      "longitude": "-64.56546000",
+      "locales": [
+         {
+            "AR": "غراند ديج"
+         }
+      ]
    },
    {
       "name": "Greater Lakeburn",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "46.07651000",
-      "longitude": "-64.66818000"
+      "longitude": "-64.66818000",
+      "locales": [
+         {
+            "AR": "ليكبورن الكبرى"
+         }
+      ]
    },
    {
       "name": "Hampton",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "45.52876000",
-      "longitude": "-65.85354000"
+      "longitude": "-65.85354000",
+      "locales": [
+         {
+            "AR": "هامبتون"
+         }
+      ]
    },
    {
       "name": "Harrison Brook",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "47.21304000",
-      "longitude": "-67.92847000"
+      "longitude": "-67.92847000",
+      "locales": [
+         {
+            "AR": "هاريسون بروك"
+         }
+      ]
    },
    {
       "name": "Keswick Ridge",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "46.00011000",
-      "longitude": "-66.88218000"
+      "longitude": "-66.88218000",
+      "locales": [
+         {
+            "AR": "كيسويك ريدج"
+         }
+      ]
    },
    {
       "name": "Lincoln",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "45.90012000",
-      "longitude": "-66.58218000"
+      "longitude": "-66.58218000",
+      "locales": [
+         {
+            "AR": "لينكولن"
+         }
+      ]
    },
    {
       "name": "Lutes Mountain",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "46.13544000",
-      "longitude": "-64.90504000"
+      "longitude": "-64.90504000",
+      "locales": [
+         {
+            "AR": "جبل اللوتس"
+         }
+      ]
    },
    {
       "name": "McEwen",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "46.14520000",
-      "longitude": "-64.78615000"
+      "longitude": "-64.78615000",
+      "locales": [
+         {
+            "AR": "ماكيوين"
+         }
+      ]
    },
    {
       "name": "Miramichi",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "47.02895000",
-      "longitude": "-65.50186000"
+      "longitude": "-65.50186000",
+      "locales": [
+         {
+            "AR": "ميراميتشي"
+         }
+      ]
    },
    {
       "name": "Moncton",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "46.09454000",
-      "longitude": "-64.79650000"
+      "longitude": "-64.79650000",
+      "locales": [
+         {
+            "AR": "مونكتون"
+         }
+      ]
    },
    {
       "name": "Nackawic",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "45.99666000",
-      "longitude": "-67.24028000"
+      "longitude": "-67.24028000",
+      "locales": [
+         {
+            "AR": "ناكاويك"
+         }
+      ]
    },
    {
       "name": "New Maryland",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "45.87932000",
-      "longitude": "-66.66828000"
+      "longitude": "-66.66828000",
+      "locales": [
+         {
+            "AR": "نيو ميريلاند"
+         }
+      ]
    },
    {
       "name": "Noonan",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "45.96682000",
-      "longitude": "-66.53218000"
+      "longitude": "-66.53218000",
+      "locales": [
+         {
+            "AR": "نونان"
+         }
+      ]
    },
    {
       "name": "Oromocto",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "45.83512000",
-      "longitude": "-66.47917000"
+      "longitude": "-66.47917000",
+      "locales": [
+         {
+            "AR": "أوروموكتو"
+         }
+      ]
    },
    {
       "name": "Richibucto",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "46.68073000",
-      "longitude": "-64.88044000"
+      "longitude": "-64.88044000",
+      "locales": [
+         {
+            "AR": "ريتشيبوكتو"
+         }
+      ]
    },
    {
       "name": "Sackville",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "45.91875000",
-      "longitude": "-64.38455000"
+      "longitude": "-64.38455000",
+      "locales": [
+         {
+            "AR": "ساكفيل"
+         }
+      ]
    },
    {
       "name": "Saint Andrews",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "45.07370000",
-      "longitude": "-67.05312000"
+      "longitude": "-67.05312000",
+      "locales": [
+         {
+            "AR": "سانت أندروز"
+         }
+      ]
    },
    {
       "name": "Saint John",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "45.27271000",
-      "longitude": "-66.06766000"
+      "longitude": "-66.06766000",
+      "locales": [
+         {
+            "AR": "القديس يوحنا"
+         }
+      ]
    },
    {
       "name": "Saint-Antoine",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "46.36294000",
-      "longitude": "-64.74985000"
+      "longitude": "-64.74985000",
+      "locales": [
+         {
+            "AR": "سانت أنطوان"
+         }
+      ]
    },
    {
       "name": "Saint-Léonard",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "47.16317000",
-      "longitude": "-67.92460000"
+      "longitude": "-67.92460000",
+      "locales": [
+         {
+            "AR": "سان ليونارد"
+         }
+      ]
    },
    {
       "name": "Salisbury",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "46.03905000",
-      "longitude": "-65.04628000"
+      "longitude": "-65.04628000",
+      "locales": [
+         {
+            "AR": "سالزبوري"
+         }
+      ]
    },
    {
       "name": "Shediac",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "46.21981000",
-      "longitude": "-64.54107000"
+      "longitude": "-64.54107000",
+      "locales": [
+         {
+            "AR": "شدياق"
+         }
+      ]
    },
    {
       "name": "Shediac Bridge-Shediac River",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "46.26886000",
-      "longitude": "-64.60047000"
+      "longitude": "-64.60047000",
+      "locales": [
+         {
+            "AR": "جسر شدياق - نهر شدياق"
+         }
+      ]
    },
    {
       "name": "Shippagan",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "47.74424000",
-      "longitude": "-64.70804000"
+      "longitude": "-64.70804000",
+      "locales": [
+         {
+            "AR": "شيباجان"
+         }
+      ]
    },
    {
       "name": "Starlight Village",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "45.88308000",
-      "longitude": "-66.76905000"
+      "longitude": "-66.76905000",
+      "locales": [
+         {
+            "AR": "قرية ضوء النجوم"
+         }
+      ]
    },
    {
       "name": "Sussex",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "45.72266000",
-      "longitude": "-65.50663000"
+      "longitude": "-65.50663000",
+      "locales": [
+         {
+            "AR": "ساسكس"
+         }
+      ]
    },
    {
       "name": "Tracadie-Sheila",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "47.51444000",
-      "longitude": "-64.91806000"
+      "longitude": "-64.91806000",
+      "locales": [
+         {
+            "AR": "تراكادي شيلا"
+         }
+      ]
    },
    {
       "name": "Wells",
       "countryCode": "CA",
       "stateCode": "NB",
       "latitude": "45.39274000",
-      "longitude": "-65.92313000"
+      "longitude": "-65.92313000",
+      "locales": [
+         {
+            "AR": "ويلز"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Cayon",
       "countryCode": "KN",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "كايون"
+         }
+      ]
    }
 ]

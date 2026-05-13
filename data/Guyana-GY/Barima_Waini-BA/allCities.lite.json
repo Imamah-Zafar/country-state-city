@@ -2,6 +2,11 @@
    {
       "name": "Mabaruma",
       "countryCode": "GY",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "ماباروما"
+         }
+      ]
    }
 ]

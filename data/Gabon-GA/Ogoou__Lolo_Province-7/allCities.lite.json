@@ -2,11 +2,21 @@
    {
       "name": "Koulamoutou",
       "countryCode": "GA",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "كولاموتو"
+         }
+      ]
    },
    {
       "name": "Lastoursville",
       "countryCode": "GA",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "لاستورسفيل"
+         }
+      ]
    }
 ]

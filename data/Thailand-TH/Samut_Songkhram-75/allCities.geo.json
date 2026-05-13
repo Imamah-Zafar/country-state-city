@@ -4,27 +4,47 @@
       "countryCode": "TH",
       "stateCode": "75",
       "latitude": "13.36721000",
-      "longitude": "99.91232000"
+      "longitude": "99.91232000",
+      "locales": [
+         {
+            "AR": "أمفو أمفاوا"
+         }
+      ]
    },
    {
       "name": "Amphoe Bang Khonthi",
       "countryCode": "TH",
       "stateCode": "75",
       "latitude": "13.47448000",
-      "longitude": "99.94838000"
+      "longitude": "99.94838000",
+      "locales": [
+         {
+            "AR": "أمفوي بانج خونثي"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Samut Songkhram",
       "countryCode": "TH",
       "stateCode": "75",
       "latitude": "13.39587000",
-      "longitude": "99.99929000"
+      "longitude": "99.99929000",
+      "locales": [
+         {
+            "AR": "أمفوي موينج ساموت سونجكرام"
+         }
+      ]
    },
    {
       "name": "Samut Songkhram",
       "countryCode": "TH",
       "stateCode": "75",
       "latitude": "13.41456000",
-      "longitude": "100.00264000"
+      "longitude": "100.00264000",
+      "locales": [
+         {
+            "AR": "ساموت سونجكرام"
+         }
+      ]
    }
 ]

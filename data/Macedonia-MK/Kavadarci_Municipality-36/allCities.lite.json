@@ -2,11 +2,21 @@
    {
       "name": "Kavadarci",
       "countryCode": "MK",
-      "stateCode": "36"
+      "stateCode": "36",
+      "locales": [
+         {
+            "AR": "كافادارسي"
+         }
+      ]
    },
    {
       "name": "Vataša",
       "countryCode": "MK",
-      "stateCode": "36"
+      "stateCode": "36",
+      "locales": [
+         {
+            "AR": "فاتاشا"
+         }
+      ]
    }
 ]

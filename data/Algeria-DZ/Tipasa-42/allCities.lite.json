@@ -2,66 +2,131 @@
    {
       "name": "Baraki",
       "countryCode": "DZ",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "باراكي"
+         }
+      ]
    },
    {
       "name": "Bou Ismaïl",
       "countryCode": "DZ",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "بو اسماعيل"
+         }
+      ]
    },
    {
       "name": "Cheraga",
       "countryCode": "DZ",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "شيراجا"
+         }
+      ]
    },
    {
       "name": "Douera",
       "countryCode": "DZ",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "دويرا"
+         }
+      ]
    },
    {
       "name": "El Affroun",
       "countryCode": "DZ",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "العفرون"
+         }
+      ]
    },
    {
       "name": "Hadjout",
       "countryCode": "DZ",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "هدجوت"
+         }
+      ]
    },
    {
       "name": "Kolea",
       "countryCode": "DZ",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "كوليا"
+         }
+      ]
    },
    {
       "name": "Mouzaïa",
       "countryCode": "DZ",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "موزاية"
+         }
+      ]
    },
    {
       "name": "Oued el Alleug",
       "countryCode": "DZ",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "وادي العلوج"
+         }
+      ]
    },
    {
       "name": "Saoula",
       "countryCode": "DZ",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "ساولا"
+         }
+      ]
    },
    {
       "name": "Tipasa",
       "countryCode": "DZ",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "تيبازة"
+         }
+      ]
    },
    {
       "name": "Zeralda",
       "countryCode": "DZ",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "زرالدة"
+         }
+      ]
    },
    {
       "name": "’Aïn Benian",
       "countryCode": "DZ",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "عين بنيان"
+         }
+      ]
    }
 ]

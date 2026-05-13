@@ -2,51 +2,101 @@
    {
       "name": "Bhunya",
       "countryCode": "SZ",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "بهونيا"
+         }
+      ]
    },
    {
       "name": "Ekukhanyeni",
       "countryCode": "SZ",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "إكوكانييني"
+         }
+      ]
    },
    {
       "name": "Kwaluseni",
       "countryCode": "SZ",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "كوالوسيني"
+         }
+      ]
    },
    {
       "name": "Malkerns",
       "countryCode": "SZ",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "مالكيرنس"
+         }
+      ]
    },
    {
       "name": "Manzini",
       "countryCode": "SZ",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "مانزيني"
+         }
+      ]
    },
    {
       "name": "Manzini South",
       "countryCode": "SZ",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "مانزيني الجنوبية"
+         }
+      ]
    },
    {
       "name": "Mhlambanyatsi",
       "countryCode": "SZ",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "مهلامبانياتسي"
+         }
+      ]
    },
    {
       "name": "Ngwempisi",
       "countryCode": "SZ",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "نجويمبيسي"
+         }
+      ]
    },
    {
       "name": "Ntondozi",
       "countryCode": "SZ",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "نتوندوزي"
+         }
+      ]
    },
    {
       "name": "Sidvokodvo",
       "countryCode": "SZ",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "سيدفوكودفو"
+         }
+      ]
    }
 ]

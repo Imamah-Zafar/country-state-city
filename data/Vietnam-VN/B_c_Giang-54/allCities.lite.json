@@ -2,21 +2,41 @@
    {
       "name": "Bắc Giang",
       "countryCode": "VN",
-      "stateCode": "54"
+      "stateCode": "54",
+      "locales": [
+         {
+            "AR": "بيك جيانج"
+         }
+      ]
    },
    {
       "name": "Huyện Lục Nam",
       "countryCode": "VN",
-      "stateCode": "54"
+      "stateCode": "54",
+      "locales": [
+         {
+            "AR": "هوين ليك نام"
+         }
+      ]
    },
    {
       "name": "Huyện Lục Ngạn",
       "countryCode": "VN",
-      "stateCode": "54"
+      "stateCode": "54",
+      "locales": [
+         {
+            "AR": "هوين ليك نجان"
+         }
+      ]
    },
    {
       "name": "Huyện Yên Thế",
       "countryCode": "VN",
-      "stateCode": "54"
+      "stateCode": "54",
+      "locales": [
+         {
+            "AR": "هوين ين ثو"
+         }
+      ]
    }
 ]

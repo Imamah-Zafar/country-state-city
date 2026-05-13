@@ -2,31 +2,61 @@
    {
       "name": "Al Ḩamrā’",
       "countryCode": "JO",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "الحمراء"
+         }
+      ]
    },
    {
       "name": "Mafraq",
       "countryCode": "JO",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "المفرق"
+         }
+      ]
    },
    {
       "name": "Rehab",
       "countryCode": "JO",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "رحاب"
+         }
+      ]
    },
    {
       "name": "Rukban",
       "countryCode": "JO",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "الركبان"
+         }
+      ]
    },
    {
       "name": "Umm al Qiţţayn",
       "countryCode": "JO",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "ام القحطين"
+         }
+      ]
    },
    {
       "name": "Şabḩā",
       "countryCode": "JO",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "صباح"
+         }
+      ]
    }
 ]

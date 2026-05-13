@@ -4,41 +4,71 @@
       "countryCode": "SY",
       "stateCode": "RA",
       "latitude": "35.79843000",
-      "longitude": "38.34550000"
+      "longitude": "38.34550000",
+      "locales": [
+         {
+            "AR": "حي الثورة"
+         }
+      ]
    },
    {
       "name": "Ar Raqqah",
       "countryCode": "SY",
       "stateCode": "RA",
       "latitude": "35.95283000",
-      "longitude": "39.00788000"
+      "longitude": "39.00788000",
+      "locales": [
+         {
+            "AR": "الرقة"
+         }
+      ]
    },
    {
       "name": "Ar-Raqqah District",
       "countryCode": "SY",
       "stateCode": "RA",
       "latitude": "35.87204000",
-      "longitude": "39.04706000"
+      "longitude": "39.04706000",
+      "locales": [
+         {
+            "AR": "منطقة الرقة"
+         }
+      ]
    },
    {
       "name": "Ath Thawrah",
       "countryCode": "SY",
       "stateCode": "RA",
       "latitude": "35.83758000",
-      "longitude": "38.54828000"
+      "longitude": "38.54828000",
+      "locales": [
+         {
+            "AR": "الثورة"
+         }
+      ]
    },
    {
       "name": "Tall Abyaḑ",
       "countryCode": "SY",
       "stateCode": "RA",
       "latitude": "36.69648000",
-      "longitude": "38.95382000"
+      "longitude": "38.95382000",
+      "locales": [
+         {
+            "AR": "تل ابيض"
+         }
+      ]
    },
    {
       "name": "Tell Abyad District",
       "countryCode": "SY",
       "stateCode": "RA",
       "latitude": "36.48280000",
-      "longitude": "39.21360000"
+      "longitude": "39.21360000",
+      "locales": [
+         {
+            "AR": "منطقة تل أبيض"
+         }
+      ]
    }
 ]

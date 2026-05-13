@@ -2,11 +2,21 @@
    {
       "name": "Komenda",
       "countryCode": "SI",
-      "stateCode": "164"
+      "stateCode": "164",
+      "locales": [
+         {
+            "AR": "كوميندا"
+         }
+      ]
    },
    {
       "name": "Moste",
       "countryCode": "SI",
-      "stateCode": "164"
+      "stateCode": "164",
+      "locales": [
+         {
+            "AR": "موستي"
+         }
+      ]
    }
 ]

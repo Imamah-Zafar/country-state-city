@@ -4,223 +4,383 @@
       "countryCode": "CA",
       "stateCode": "NL",
       "latitude": "47.59989000",
-      "longitude": "-53.26478000"
+      "longitude": "-53.26478000",
+      "locales": [
+         {
+            "AR": "باي روبرتس"
+         }
+      ]
    },
    {
       "name": "Bay St. George South",
       "countryCode": "CA",
       "stateCode": "NL",
       "latitude": "48.22781000",
-      "longitude": "-58.84162000"
+      "longitude": "-58.84162000",
+      "locales": [
+         {
+            "AR": "خليج سانت جورج ساوث"
+         }
+      ]
    },
    {
       "name": "Bonavista",
       "countryCode": "CA",
       "stateCode": "NL",
       "latitude": "48.64989000",
-      "longitude": "-53.11474000"
+      "longitude": "-53.11474000",
+      "locales": [
+         {
+            "AR": "بونافيستا"
+         }
+      ]
    },
    {
       "name": "Botwood",
       "countryCode": "CA",
       "stateCode": "NL",
       "latitude": "49.14994000",
-      "longitude": "-55.34819000"
+      "longitude": "-55.34819000",
+      "locales": [
+         {
+            "AR": "بوتوود"
+         }
+      ]
    },
    {
       "name": "Burgeo",
       "countryCode": "CA",
       "stateCode": "NL",
       "latitude": "47.61668000",
-      "longitude": "-57.61516000"
+      "longitude": "-57.61516000",
+      "locales": [
+         {
+            "AR": "بورجيو"
+         }
+      ]
    },
    {
       "name": "Carbonear",
       "countryCode": "CA",
       "stateCode": "NL",
       "latitude": "47.73319000",
-      "longitude": "-53.21478000"
+      "longitude": "-53.21478000",
+      "locales": [
+         {
+            "AR": "كاربونير"
+         }
+      ]
    },
    {
       "name": "Catalina",
       "countryCode": "CA",
       "stateCode": "NL",
       "latitude": "48.51659000",
-      "longitude": "-53.08135000"
+      "longitude": "-53.08135000",
+      "locales": [
+         {
+            "AR": "كاتالينا"
+         }
+      ]
    },
    {
       "name": "Channel-Port aux Basques",
       "countryCode": "CA",
       "stateCode": "NL",
       "latitude": "47.57286000",
-      "longitude": "-59.13808000"
+      "longitude": "-59.13808000",
+      "locales": [
+         {
+            "AR": "قناة ميناء aux الباسك"
+         }
+      ]
    },
    {
       "name": "Clarenville-Shoal Harbour",
       "countryCode": "CA",
       "stateCode": "NL",
       "latitude": "48.18050000",
-      "longitude": "-53.96982000"
+      "longitude": "-53.96982000",
+      "locales": [
+         {
+            "AR": "ميناء كلارينفيل-شوال"
+         }
+      ]
    },
    {
       "name": "Conception Bay South",
       "countryCode": "CA",
       "stateCode": "NL",
       "latitude": "47.49989000",
-      "longitude": "-52.99806000"
+      "longitude": "-52.99806000",
+      "locales": [
+         {
+            "AR": "كونسيبشن باي ساوث"
+         }
+      ]
    },
    {
       "name": "Corner Brook",
       "countryCode": "CA",
       "stateCode": "NL",
       "latitude": "48.95001000",
-      "longitude": "-57.95202000"
+      "longitude": "-57.95202000",
+      "locales": [
+         {
+            "AR": "ركن بروك"
+         }
+      ]
    },
    {
       "name": "Deer Lake",
       "countryCode": "CA",
       "stateCode": "NL",
       "latitude": "49.16671000",
-      "longitude": "-57.43163000"
+      "longitude": "-57.43163000",
+      "locales": [
+         {
+            "AR": "بحيرة الغزلان"
+         }
+      ]
    },
    {
       "name": "Fogo Island",
       "countryCode": "CA",
       "stateCode": "NL",
       "latitude": "49.71649000",
-      "longitude": "-54.16981000"
+      "longitude": "-54.16981000",
+      "locales": [
+         {
+            "AR": "جزيرة فوجو"
+         }
+      ]
    },
    {
       "name": "Gambo",
       "countryCode": "CA",
       "stateCode": "NL",
       "latitude": "48.78320000",
-      "longitude": "-54.21482000"
+      "longitude": "-54.21482000",
+      "locales": [
+         {
+            "AR": "جامبو"
+         }
+      ]
    },
    {
       "name": "Goulds",
       "countryCode": "CA",
       "stateCode": "NL",
       "latitude": "47.45532000",
-      "longitude": "-52.77552000"
+      "longitude": "-52.77552000",
+      "locales": [
+         {
+            "AR": "جولدز"
+         }
+      ]
    },
    {
       "name": "Grand Bank",
       "countryCode": "CA",
       "stateCode": "NL",
       "latitude": "47.09995000",
-      "longitude": "-55.76504000"
+      "longitude": "-55.76504000",
+      "locales": [
+         {
+            "AR": "جراند بنك"
+         }
+      ]
    },
    {
       "name": "Grand Falls-Windsor",
       "countryCode": "CA",
       "stateCode": "NL",
       "latitude": "48.93324000",
-      "longitude": "-55.66492000"
+      "longitude": "-55.66492000",
+      "locales": [
+         {
+            "AR": "جراند فولز-ويندسور"
+         }
+      ]
    },
    {
       "name": "Happy Valley-Goose Bay",
       "countryCode": "CA",
       "stateCode": "NL",
       "latitude": "53.30380000",
-      "longitude": "-60.32576000"
+      "longitude": "-60.32576000",
+      "locales": [
+         {
+            "AR": "هابي فالي-غوس باي"
+         }
+      ]
    },
    {
       "name": "Harbour Breton",
       "countryCode": "CA",
       "stateCode": "NL",
       "latitude": "47.48325000",
-      "longitude": "-55.79833000"
+      "longitude": "-55.79833000",
+      "locales": [
+         {
+            "AR": "هاربور بريتون"
+         }
+      ]
    },
    {
       "name": "Labrador City",
       "countryCode": "CA",
       "stateCode": "NL",
       "latitude": "52.94626000",
-      "longitude": "-66.91137000"
+      "longitude": "-66.91137000",
+      "locales": [
+         {
+            "AR": "مدينة لابرادور"
+         }
+      ]
    },
    {
       "name": "Lewisporte",
       "countryCode": "CA",
       "stateCode": "NL",
       "latitude": "49.24993000",
-      "longitude": "-55.04816000"
+      "longitude": "-55.04816000",
+      "locales": [
+         {
+            "AR": "لويسبورت"
+         }
+      ]
    },
    {
       "name": "Marystown",
       "countryCode": "CA",
       "stateCode": "NL",
       "latitude": "47.16663000",
-      "longitude": "-55.14829000"
+      "longitude": "-55.14829000",
+      "locales": [
+         {
+            "AR": "ماريستاون"
+         }
+      ]
    },
    {
       "name": "Mount Pearl",
       "countryCode": "CA",
       "stateCode": "NL",
       "latitude": "47.51659000",
-      "longitude": "-52.78135000"
+      "longitude": "-52.78135000",
+      "locales": [
+         {
+            "AR": "جبل اللؤلؤة"
+         }
+      ]
    },
    {
       "name": "Pasadena",
       "countryCode": "CA",
       "stateCode": "NL",
       "latitude": "49.01671000",
-      "longitude": "-57.59837000"
+      "longitude": "-57.59837000",
+      "locales": [
+         {
+            "AR": "باسادينا"
+         }
+      ]
    },
    {
       "name": "Springdale",
       "countryCode": "CA",
       "stateCode": "NL",
       "latitude": "49.49995000",
-      "longitude": "-56.06492000"
+      "longitude": "-56.06492000",
+      "locales": [
+         {
+            "AR": "سبرينجديل"
+         }
+      ]
    },
    {
       "name": "St. Anthony",
       "countryCode": "CA",
       "stateCode": "NL",
       "latitude": "51.37039000",
-      "longitude": "-55.59743000"
+      "longitude": "-55.59743000",
+      "locales": [
+         {
+            "AR": "القديس أنتوني"
+         }
+      ]
    },
    {
       "name": "St. John's",
       "countryCode": "CA",
       "stateCode": "NL",
       "latitude": "47.56494000",
-      "longitude": "-52.70931000"
+      "longitude": "-52.70931000",
+      "locales": [
+         {
+            "AR": "سانت جون"
+         }
+      ]
    },
    {
       "name": "Stephenville",
       "countryCode": "CA",
       "stateCode": "NL",
       "latitude": "48.55001000",
-      "longitude": "-58.58180000"
+      "longitude": "-58.58180000",
+      "locales": [
+         {
+            "AR": "ستيفنفيل"
+         }
+      ]
    },
    {
       "name": "Stephenville Crossing",
       "countryCode": "CA",
       "stateCode": "NL",
       "latitude": "48.50001000",
-      "longitude": "-58.43180000"
+      "longitude": "-58.43180000",
+      "locales": [
+         {
+            "AR": "معبر ستيفنفيل"
+         }
+      ]
    },
    {
       "name": "Torbay",
       "countryCode": "CA",
       "stateCode": "NL",
       "latitude": "47.66659000",
-      "longitude": "-52.73135000"
+      "longitude": "-52.73135000",
+      "locales": [
+         {
+            "AR": "تورباي"
+         }
+      ]
    },
    {
       "name": "Upper Island Cove",
       "countryCode": "CA",
       "stateCode": "NL",
       "latitude": "47.64989000",
-      "longitude": "-53.21478000"
+      "longitude": "-53.21478000",
+      "locales": [
+         {
+            "AR": "خليج الجزيرة العليا"
+         }
+      ]
    },
    {
       "name": "Wabana",
       "countryCode": "CA",
       "stateCode": "NL",
       "latitude": "47.63319000",
-      "longitude": "-52.94806000"
+      "longitude": "-52.94806000",
+      "locales": [
+         {
+            "AR": "وابانا"
+         }
+      ]
    }
 ]

@@ -4,13 +4,23 @@
       "countryCode": "ES",
       "stateCode": "CE",
       "latitude": "35.91653000",
-      "longitude": "-5.37293000"
+      "longitude": "-5.37293000",
+      "locales": [
+         {
+            "AR": "بنزو"
+         }
+      ]
    },
    {
       "name": "Ceuta",
       "countryCode": "ES",
       "stateCode": "CE",
       "latitude": "35.88919000",
-      "longitude": "-5.32042000"
+      "longitude": "-5.32042000",
+      "locales": [
+         {
+            "AR": "سبتة"
+         }
+      ]
    }
 ]

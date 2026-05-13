@@ -2,76 +2,151 @@
    {
       "name": "Araban",
       "countryCode": "TR",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "عربان"
+         }
+      ]
    },
    {
       "name": "Doğanpınar",
       "countryCode": "TR",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "دوغانبينار"
+         }
+      ]
    },
    {
       "name": "Gaziantep",
       "countryCode": "TR",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "غازي عنتاب"
+         }
+      ]
    },
    {
       "name": "Karkamış",
       "countryCode": "TR",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "كاركاميش"
+         }
+      ]
    },
    {
       "name": "Nizip",
       "countryCode": "TR",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "نيزيب"
+         }
+      ]
    },
    {
       "name": "Nurdağı",
       "countryCode": "TR",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "نورداجي"
+         }
+      ]
    },
    {
       "name": "Oğuzeli",
       "countryCode": "TR",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "أوغوزلي"
+         }
+      ]
    },
    {
       "name": "Sekili",
       "countryCode": "TR",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "سيكيلي"
+         }
+      ]
    },
    {
       "name": "Uluyatır",
       "countryCode": "TR",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "أولوياتير"
+         }
+      ]
    },
    {
       "name": "Yavuzeli",
       "countryCode": "TR",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "يافوزيلي"
+         }
+      ]
    },
    {
       "name": "Yeşildere",
       "countryCode": "TR",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "نعم"
+         }
+      ]
    },
    {
       "name": "İkizce",
       "countryCode": "TR",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "إكيزجي"
+         }
+      ]
    },
    {
       "name": "İslahiye İlçesi",
       "countryCode": "TR",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "اصلاحية إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Şahinbey İlçesi",
       "countryCode": "TR",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "شاهين بي إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Şehitkamil",
       "countryCode": "TR",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "شهيت كامل"
+         }
+      ]
    }
 ]

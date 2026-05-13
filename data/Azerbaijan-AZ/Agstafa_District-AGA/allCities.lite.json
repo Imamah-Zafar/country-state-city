@@ -2,16 +2,31 @@
    {
       "name": "Aghstafa",
       "countryCode": "AZ",
-      "stateCode": "AGA"
+      "stateCode": "AGA",
+      "locales": [
+         {
+            "AR": "أغستافا"
+         }
+      ]
    },
    {
       "name": "Saloğlu",
       "countryCode": "AZ",
-      "stateCode": "AGA"
+      "stateCode": "AGA",
+      "locales": [
+         {
+            "AR": "سالوغلو"
+         }
+      ]
    },
    {
       "name": "Vurğun",
       "countryCode": "AZ",
-      "stateCode": "AGA"
+      "stateCode": "AGA",
+      "locales": [
+         {
+            "AR": "فورجون"
+         }
+      ]
    }
 ]

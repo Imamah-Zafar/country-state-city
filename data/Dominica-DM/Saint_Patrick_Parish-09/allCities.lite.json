@@ -2,11 +2,21 @@
    {
       "name": "Berekua",
       "countryCode": "DM",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "بيريكوا"
+         }
+      ]
    },
    {
       "name": "La Plaine",
       "countryCode": "DM",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "لا بلين"
+         }
+      ]
    }
 ]

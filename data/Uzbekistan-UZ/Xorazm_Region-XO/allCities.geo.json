@@ -4,48 +4,83 @@
       "countryCode": "UZ",
       "stateCode": "XO",
       "latitude": "41.31495000",
-      "longitude": "60.85327000"
+      "longitude": "60.85327000",
+      "locales": [
+         {
+            "AR": "بوغوت توماني"
+         }
+      ]
    },
    {
       "name": "Gurlan",
       "countryCode": "UZ",
       "stateCode": "XO",
       "latitude": "41.84472000",
-      "longitude": "60.39194000"
+      "longitude": "60.39194000",
+      "locales": [
+         {
+            "AR": "جورلان"
+         }
+      ]
    },
    {
       "name": "Hazorasp",
       "countryCode": "UZ",
       "stateCode": "XO",
       "latitude": "41.31944000",
-      "longitude": "61.07417000"
+      "longitude": "61.07417000",
+      "locales": [
+         {
+            "AR": "هازوراسب"
+         }
+      ]
    },
    {
       "name": "Khiwa",
       "countryCode": "UZ",
       "stateCode": "XO",
       "latitude": "41.37833000",
-      "longitude": "60.36389000"
+      "longitude": "60.36389000",
+      "locales": [
+         {
+            "AR": "خيوا"
+         }
+      ]
    },
    {
       "name": "Qŭshkŭpir",
       "countryCode": "UZ",
       "stateCode": "XO",
       "latitude": "41.53500000",
-      "longitude": "60.34556000"
+      "longitude": "60.34556000",
+      "locales": [
+         {
+            "AR": "قشكبير"
+         }
+      ]
    },
    {
       "name": "Showot",
       "countryCode": "UZ",
       "stateCode": "XO",
       "latitude": "41.65583000",
-      "longitude": "60.30250000"
+      "longitude": "60.30250000",
+      "locales": [
+         {
+            "AR": "شوت"
+         }
+      ]
    },
    {
       "name": "Urganch",
       "countryCode": "UZ",
       "stateCode": "XO",
       "latitude": "41.55000000",
-      "longitude": "60.63333000"
+      "longitude": "60.63333000",
+      "locales": [
+         {
+            "AR": "أورجانش"
+         }
+      ]
    }
 ]

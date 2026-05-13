@@ -4,363 +4,623 @@
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-34.03333333",
-      "longitude": "-71.10000000"
+      "longitude": "-71.10000000",
+      "locales": [
+         {
+            "AR": "ألوي"
+         }
+      ]
    },
    {
       "name": "Buin",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.73257000",
-      "longitude": "-70.74281000"
+      "longitude": "-70.74281000",
+      "locales": [
+         {
+            "AR": "بوين"
+         }
+      ]
    },
    {
       "name": "Calera de Tango",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.65000000",
-      "longitude": "-70.81666667"
+      "longitude": "-70.81666667",
+      "locales": [
+         {
+            "AR": "كاليرا دي تانجو"
+         }
+      ]
    },
    {
       "name": "Cerrillos",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.50229190",
-      "longitude": "-70.73009420"
+      "longitude": "-70.73009420",
+      "locales": [
+         {
+            "AR": "سيريلوس"
+         }
+      ]
    },
    {
       "name": "Cerro Navia",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.42516430",
-      "longitude": "-70.78407540"
+      "longitude": "-70.78407540",
+      "locales": [
+         {
+            "AR": "سيرو نافيا"
+         }
+      ]
    },
    {
       "name": "Colina",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.20000000",
-      "longitude": "-70.68333333"
+      "longitude": "-70.68333333",
+      "locales": [
+         {
+            "AR": "كولينا"
+         }
+      ]
    },
    {
       "name": "Conchalí",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.35000000",
-      "longitude": "-70.61666667"
+      "longitude": "-70.61666667",
+      "locales": [
+         {
+            "AR": "كونتشالي"
+         }
+      ]
    },
    {
       "name": "Curacaví",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.46937830",
-      "longitude": "-70.72612030"
+      "longitude": "-70.72612030",
+      "locales": [
+         {
+            "AR": "كوراكافي"
+         }
+      ]
    },
    {
       "name": "El Bosque",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.56666667",
-      "longitude": "-70.70000000"
+      "longitude": "-70.70000000",
+      "locales": [
+         {
+            "AR": "البوسكي"
+         }
+      ]
    },
    {
       "name": "El Monte",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.67969000",
-      "longitude": "-70.98482000"
+      "longitude": "-70.98482000",
+      "locales": [
+         {
+            "AR": "المونت"
+         }
+      ]
    },
    {
       "name": "Estación Central",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.45194400",
-      "longitude": "-70.67888900"
+      "longitude": "-70.67888900",
+      "locales": [
+         {
+            "AR": "المحطة المركزية"
+         }
+      ]
    },
    {
       "name": "Huechuraba",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.36928270",
-      "longitude": "-70.66482650"
+      "longitude": "-70.66482650",
+      "locales": [
+         {
+            "AR": "هويتشورابا"
+         }
+      ]
    },
    {
       "name": "Independencia",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.41666667",
-      "longitude": "-70.63333333"
+      "longitude": "-70.63333333",
+      "locales": [
+         {
+            "AR": "الاستقلال"
+         }
+      ]
    },
    {
       "name": "Isla de Maipo",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.75000000",
-      "longitude": "-70.90000000"
+      "longitude": "-70.90000000",
+      "locales": [
+         {
+            "AR": "جزيرة دي مايبو"
+         }
+      ]
    },
    {
       "name": "La Cisterna",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.55000000",
-      "longitude": "-70.68333000"
+      "longitude": "-70.68333000",
+      "locales": [
+         {
+            "AR": "لا سيسترنا"
+         }
+      ]
    },
    {
       "name": "La Florida",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.55000000",
-      "longitude": "-70.56666667"
+      "longitude": "-70.56666667",
+      "locales": [
+         {
+            "AR": "لا فلوريدا"
+         }
+      ]
    },
    {
       "name": "La Granja",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.54305556",
-      "longitude": "-70.63194444"
+      "longitude": "-70.63194444",
+      "locales": [
+         {
+            "AR": "لا جرانجا"
+         }
+      ]
    },
    {
       "name": "La Pintana",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.58331000",
-      "longitude": "-70.63419000"
+      "longitude": "-70.63419000",
+      "locales": [
+         {
+            "AR": "لا بينتانا"
+         }
+      ]
    },
    {
       "name": "La Reina",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.45000000",
-      "longitude": "-70.55000000"
+      "longitude": "-70.55000000",
+      "locales": [
+         {
+            "AR": "لا رينا"
+         }
+      ]
    },
    {
       "name": "Lampa",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.28630000",
-      "longitude": "-70.87561000"
+      "longitude": "-70.87561000",
+      "locales": [
+         {
+            "AR": "لامبا"
+         }
+      ]
    },
    {
       "name": "Las Condes",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.41666667",
-      "longitude": "-70.58333333"
+      "longitude": "-70.58333333",
+      "locales": [
+         {
+            "AR": "لاس كونديس"
+         }
+      ]
    },
    {
       "name": "Lo Barnechea",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.35000000",
-      "longitude": "-70.51666667"
+      "longitude": "-70.51666667",
+      "locales": [
+         {
+            "AR": "لو بارنيتشيا"
+         }
+      ]
    },
    {
       "name": "Lo Espejo",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.53333333",
-      "longitude": "-70.71666667"
+      "longitude": "-70.71666667",
+      "locales": [
+         {
+            "AR": "لو إسبيجو"
+         }
+      ]
    },
    {
       "name": "Lo Prado",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.44430000",
-      "longitude": "-70.72552000"
+      "longitude": "-70.72552000",
+      "locales": [
+         {
+            "AR": "لو برادو"
+         }
+      ]
    },
    {
       "name": "Macul",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.50000000",
-      "longitude": "-70.56666667"
+      "longitude": "-70.56666667",
+      "locales": [
+         {
+            "AR": "ماكول"
+         }
+      ]
    },
    {
       "name": "Maipú",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.51666667",
-      "longitude": "-70.76666667"
+      "longitude": "-70.76666667",
+      "locales": [
+         {
+            "AR": "مايبو"
+         }
+      ]
    },
    {
       "name": "María Pinto",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.53333333",
-      "longitude": "-71.13333333"
+      "longitude": "-71.13333333",
+      "locales": [
+         {
+            "AR": "ماريا بينتو"
+         }
+      ]
    },
    {
       "name": "Melipilla",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.68909000",
-      "longitude": "-71.21528000"
+      "longitude": "-71.21528000",
+      "locales": [
+         {
+            "AR": "ميلبيلا"
+         }
+      ]
    },
    {
       "name": "Padre Hurtado",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.56666667",
-      "longitude": "-70.83333333"
+      "longitude": "-70.83333333",
+      "locales": [
+         {
+            "AR": "بادري هورتادو"
+         }
+      ]
    },
    {
       "name": "Paine",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.80796000",
-      "longitude": "-70.74109000"
+      "longitude": "-70.74109000",
+      "locales": [
+         {
+            "AR": "باين"
+         }
+      ]
    },
    {
       "name": "Pedro Aguirre Cerda",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.46666667",
-      "longitude": "-70.63333333"
+      "longitude": "-70.63333333",
+      "locales": [
+         {
+            "AR": "بيدرو أغيري سيردا"
+         }
+      ]
    },
    {
       "name": "Peñaflor",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.60627000",
-      "longitude": "-70.87649000"
+      "longitude": "-70.87649000",
+      "locales": [
+         {
+            "AR": "بينيافلور"
+         }
+      ]
    },
    {
       "name": "Peñalolén",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.48333333",
-      "longitude": "-70.53333333"
+      "longitude": "-70.53333333",
+      "locales": [
+         {
+            "AR": "بينيالولين"
+         }
+      ]
    },
    {
       "name": "Pirque",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.71865000",
-      "longitude": "-70.50658000"
+      "longitude": "-70.50658000",
+      "locales": [
+         {
+            "AR": "بيرك"
+         }
+      ]
    },
    {
       "name": "Providencia",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.43333333",
-      "longitude": "-70.61666667"
+      "longitude": "-70.61666667",
+      "locales": [
+         {
+            "AR": "بروفيدنسيا"
+         }
+      ]
    },
    {
       "name": "Pudahuel",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.41883590",
-      "longitude": "-70.91463070"
+      "longitude": "-70.91463070",
+      "locales": [
+         {
+            "AR": "بوداهويل"
+         }
+      ]
    },
    {
       "name": "Puente Alto",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.61169000",
-      "longitude": "-70.57577000"
+      "longitude": "-70.57577000",
+      "locales": [
+         {
+            "AR": "بوينتي ألتو"
+         }
+      ]
    },
    {
       "name": "Quilicura",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.36666667",
-      "longitude": "-70.75000000"
+      "longitude": "-70.75000000",
+      "locales": [
+         {
+            "AR": "كويليكورا"
+         }
+      ]
    },
    {
       "name": "Quinta Normal",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.45000000",
-      "longitude": "-70.70000000"
+      "longitude": "-70.70000000",
+      "locales": [
+         {
+            "AR": "كوينتا عادي"
+         }
+      ]
    },
    {
       "name": "Recoleta",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.41666667",
-      "longitude": "-70.65000000"
+      "longitude": "-70.65000000",
+      "locales": [
+         {
+            "AR": "ريكوليتا"
+         }
+      ]
    },
    {
       "name": "Renca",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.40000000",
-      "longitude": "-70.73333333"
+      "longitude": "-70.73333333",
+      "locales": [
+         {
+            "AR": "رينكا"
+         }
+      ]
    },
    {
       "name": "San Bernardo",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.59217000",
-      "longitude": "-70.69960000"
+      "longitude": "-70.69960000",
+      "locales": [
+         {
+            "AR": "سان برناردو"
+         }
+      ]
    },
    {
       "name": "San Joaquín",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.50000000",
-      "longitude": "-70.61666667"
+      "longitude": "-70.61666667",
+      "locales": [
+         {
+            "AR": "سان خواكين"
+         }
+      ]
    },
    {
       "name": "San José de Maipo",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.63333333",
-      "longitude": "-70.36666667"
+      "longitude": "-70.36666667",
+      "locales": [
+         {
+            "AR": "سان خوسيه دي مايبو"
+         }
+      ]
    },
    {
       "name": "San Miguel",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.50000000",
-      "longitude": "-70.66666667"
+      "longitude": "-70.66666667",
+      "locales": [
+         {
+            "AR": "سان ميغيل"
+         }
+      ]
    },
    {
       "name": "San Pedro",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.90000000",
-      "longitude": "-71.46666667"
+      "longitude": "-71.46666667",
+      "locales": [
+         {
+            "AR": "سان بيدرو"
+         }
+      ]
    },
    {
       "name": "San Ramón",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.53775950",
-      "longitude": "-70.65176730"
+      "longitude": "-70.65176730",
+      "locales": [
+         {
+            "AR": "سان رامون"
+         }
+      ]
    },
    {
       "name": "Santiago",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.45694000",
-      "longitude": "-70.64827000"
+      "longitude": "-70.64827000",
+      "locales": [
+         {
+            "AR": "سانتياغو"
+         }
+      ]
    },
    {
       "name": "Talagante",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.66386000",
-      "longitude": "-70.92734000"
+      "longitude": "-70.92734000",
+      "locales": [
+         {
+            "AR": "تالاغانتي"
+         }
+      ]
    },
    {
       "name": "Tiltil",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.08333333",
-      "longitude": "-70.93333333"
+      "longitude": "-70.93333333",
+      "locales": [
+         {
+            "AR": "تيلتيل"
+         }
+      ]
    },
    {
       "name": "Vitacura",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.40000000",
-      "longitude": "-70.60000000"
+      "longitude": "-70.60000000",
+      "locales": [
+         {
+            "AR": "فيتاكورا"
+         }
+      ]
    },
    {
       "name": "Ñuñoa",
       "countryCode": "CL",
       "stateCode": "RM",
       "latitude": "-33.46666667",
-      "longitude": "-70.60000000"
+      "longitude": "-70.60000000",
+      "locales": [
+         {
+            "AR": "نونيوا"
+         }
+      ]
    }
 ]

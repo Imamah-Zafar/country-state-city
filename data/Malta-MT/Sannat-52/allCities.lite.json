@@ -2,11 +2,21 @@
    {
       "name": "San Pawl il-Baħar",
       "countryCode": "MT",
-      "stateCode": "52"
+      "stateCode": "52",
+      "locales": [
+         {
+            "AR": "سان بول البجار"
+         }
+      ]
    },
    {
       "name": "Sannat",
       "countryCode": "MT",
-      "stateCode": "52"
+      "stateCode": "52",
+      "locales": [
+         {
+            "AR": "سنات"
+         }
+      ]
    }
 ]

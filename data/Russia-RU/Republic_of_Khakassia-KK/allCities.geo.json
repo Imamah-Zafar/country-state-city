@@ -4,153 +4,263 @@
       "countryCode": "RU",
       "stateCode": "KK",
       "latitude": "53.71556000",
-      "longitude": "91.42917000"
+      "longitude": "91.42917000",
+      "locales": [
+         {
+            "AR": "أباكان"
+         }
+      ]
    },
    {
       "name": "Abakan Gorod",
       "countryCode": "RU",
       "stateCode": "KK",
       "latitude": "53.71667000",
-      "longitude": "91.43333000"
+      "longitude": "91.43333000",
+      "locales": [
+         {
+            "AR": "أباكان جورود"
+         }
+      ]
    },
    {
       "name": "Abaza",
       "countryCode": "RU",
       "stateCode": "KK",
       "latitude": "52.65500000",
-      "longitude": "90.09278000"
+      "longitude": "90.09278000",
+      "locales": [
+         {
+            "AR": "أباظة"
+         }
+      ]
    },
    {
       "name": "Altayskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KK",
       "latitude": "53.50000000",
-      "longitude": "91.50000000"
+      "longitude": "91.50000000",
+      "locales": [
+         {
+            "AR": "ألتايسكي رايون"
+         }
+      ]
    },
    {
       "name": "Askiz",
       "countryCode": "RU",
       "stateCode": "KK",
       "latitude": "53.13194000",
-      "longitude": "90.52639000"
+      "longitude": "90.52639000",
+      "locales": [
+         {
+            "AR": "أسكيز"
+         }
+      ]
    },
    {
       "name": "Belyy Yar",
       "countryCode": "RU",
       "stateCode": "KK",
       "latitude": "53.60389000",
-      "longitude": "91.39028000"
+      "longitude": "91.39028000",
+      "locales": [
+         {
+            "AR": "بيلي يار"
+         }
+      ]
    },
    {
       "name": "Beya",
       "countryCode": "RU",
       "stateCode": "KK",
       "latitude": "53.05333000",
-      "longitude": "90.91389000"
+      "longitude": "90.91389000",
+      "locales": [
+         {
+            "AR": "بيا"
+         }
+      ]
    },
    {
       "name": "Biskamzha",
       "countryCode": "RU",
       "stateCode": "KK",
       "latitude": "53.44972000",
-      "longitude": "89.52722000"
+      "longitude": "89.52722000",
+      "locales": [
+         {
+            "AR": "بيسكامزها"
+         }
+      ]
    },
    {
       "name": "Bograd",
       "countryCode": "RU",
       "stateCode": "KK",
       "latitude": "54.23444000",
-      "longitude": "90.83278000"
+      "longitude": "90.83278000",
+      "locales": [
+         {
+            "AR": "بوجراد"
+         }
+      ]
    },
    {
       "name": "Bogradskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KK",
       "latitude": "54.33333000",
-      "longitude": "91.00000000"
+      "longitude": "91.00000000",
+      "locales": [
+         {
+            "AR": "بوغرادسكي رايون"
+         }
+      ]
    },
    {
       "name": "Chernogorsk",
       "countryCode": "RU",
       "stateCode": "KK",
       "latitude": "53.82361000",
-      "longitude": "91.28417000"
+      "longitude": "91.28417000",
+      "locales": [
+         {
+            "AR": "تشيرنوجورسك"
+         }
+      ]
    },
    {
       "name": "Cherëmushki",
       "countryCode": "RU",
       "stateCode": "KK",
       "latitude": "52.85576000",
-      "longitude": "91.41672000"
+      "longitude": "91.41672000",
+      "locales": [
+         {
+            "AR": "شيريموشكي"
+         }
+      ]
    },
    {
       "name": "Kommunar",
       "countryCode": "RU",
       "stateCode": "KK",
       "latitude": "54.34835000",
-      "longitude": "89.28297000"
+      "longitude": "89.28297000",
+      "locales": [
+         {
+            "AR": "كومونار"
+         }
+      ]
    },
    {
       "name": "Mayna",
       "countryCode": "RU",
       "stateCode": "KK",
       "latitude": "53.00639000",
-      "longitude": "91.48361000"
+      "longitude": "91.48361000",
+      "locales": [
+         {
+            "AR": "ماينا"
+         }
+      ]
    },
    {
       "name": "Podsineye",
       "countryCode": "RU",
       "stateCode": "KK",
       "latitude": "53.66583000",
-      "longitude": "91.53639000"
+      "longitude": "91.53639000",
+      "locales": [
+         {
+            "AR": "بودسيني"
+         }
+      ]
    },
    {
       "name": "Sayanogorsk",
       "countryCode": "RU",
       "stateCode": "KK",
       "latitude": "53.08750000",
-      "longitude": "91.39972000"
+      "longitude": "91.39972000",
+      "locales": [
+         {
+            "AR": "سايانوجورسك"
+         }
+      ]
    },
    {
       "name": "Shira",
       "countryCode": "RU",
       "stateCode": "KK",
       "latitude": "54.49111000",
-      "longitude": "89.95306000"
+      "longitude": "89.95306000",
+      "locales": [
+         {
+            "AR": "شيرا"
+         }
+      ]
    },
    {
       "name": "Sorsk",
       "countryCode": "RU",
       "stateCode": "KK",
       "latitude": "54.00333000",
-      "longitude": "90.24667000"
+      "longitude": "90.24667000",
+      "locales": [
+         {
+            "AR": "سورسك"
+         }
+      ]
    },
    {
       "name": "Tashtyp",
       "countryCode": "RU",
       "stateCode": "KK",
       "latitude": "52.79542000",
-      "longitude": "89.89477000"
+      "longitude": "89.89477000",
+      "locales": [
+         {
+            "AR": "طاشتيب"
+         }
+      ]
    },
    {
       "name": "Tuim",
       "countryCode": "RU",
       "stateCode": "KK",
       "latitude": "54.33949000",
-      "longitude": "89.94586000"
+      "longitude": "89.94586000",
+      "locales": [
+         {
+            "AR": "تويم"
+         }
+      ]
    },
    {
       "name": "Ust’-Abakan",
       "countryCode": "RU",
       "stateCode": "KK",
       "latitude": "53.83651000",
-      "longitude": "91.39077000"
+      "longitude": "91.39077000",
+      "locales": [
+         {
+            "AR": "أوست أباكان"
+         }
+      ]
    },
    {
       "name": "Vershina Tei",
       "countryCode": "RU",
       "stateCode": "KK",
       "latitude": "53.26858000",
-      "longitude": "89.56008000"
+      "longitude": "89.56008000",
+      "locales": [
+         {
+            "AR": "فيرشينا تي"
+         }
+      ]
    }
 ]

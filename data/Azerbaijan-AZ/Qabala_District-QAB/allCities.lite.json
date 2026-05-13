@@ -2,6 +2,11 @@
    {
       "name": "Qutqashen",
       "countryCode": "AZ",
-      "stateCode": "QAB"
+      "stateCode": "QAB",
+      "locales": [
+         {
+            "AR": "قطقاسن"
+         }
+      ]
    }
 ]

@@ -2,46 +2,91 @@
    {
       "name": "Antofagasta",
       "countryCode": "CL",
-      "stateCode": "AN"
+      "stateCode": "AN",
+      "locales": [
+         {
+            "AR": "أنتوفاجاستا"
+         }
+      ]
    },
    {
       "name": "Calama",
       "countryCode": "CL",
-      "stateCode": "AN"
+      "stateCode": "AN",
+      "locales": [
+         {
+            "AR": "كالاما"
+         }
+      ]
    },
    {
       "name": "María Elena",
       "countryCode": "CL",
-      "stateCode": "AN"
+      "stateCode": "AN",
+      "locales": [
+         {
+            "AR": "ماريا ايلينا"
+         }
+      ]
    },
    {
       "name": "Mejillones",
       "countryCode": "CL",
-      "stateCode": "AN"
+      "stateCode": "AN",
+      "locales": [
+         {
+            "AR": "ميجيلونيس"
+         }
+      ]
    },
    {
       "name": "Ollagüe",
       "countryCode": "CL",
-      "stateCode": "AN"
+      "stateCode": "AN",
+      "locales": [
+         {
+            "AR": "أولاغوي"
+         }
+      ]
    },
    {
       "name": "San Pedro de Atacama",
       "countryCode": "CL",
-      "stateCode": "AN"
+      "stateCode": "AN",
+      "locales": [
+         {
+            "AR": "سان بيدرو دي أتاكاما"
+         }
+      ]
    },
    {
       "name": "Sierra Gorda",
       "countryCode": "CL",
-      "stateCode": "AN"
+      "stateCode": "AN",
+      "locales": [
+         {
+            "AR": "سييرا جوردا"
+         }
+      ]
    },
    {
       "name": "Taltal",
       "countryCode": "CL",
-      "stateCode": "AN"
+      "stateCode": "AN",
+      "locales": [
+         {
+            "AR": "تالتال"
+         }
+      ]
    },
    {
       "name": "Tocopilla",
       "countryCode": "CL",
-      "stateCode": "AN"
+      "stateCode": "AN",
+      "locales": [
+         {
+            "AR": "توكوبيلا"
+         }
+      ]
    }
 ]

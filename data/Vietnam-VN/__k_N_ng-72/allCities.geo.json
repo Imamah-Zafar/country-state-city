@@ -4,20 +4,35 @@
       "countryCode": "VN",
       "stateCode": "72",
       "latitude": "12.69591000",
-      "longitude": "107.76316000"
+      "longitude": "107.76316000",
+      "locales": [
+         {
+            "AR": "Huyện Cư Jút"
+         }
+      ]
    },
    {
       "name": "Huyện Krông Nô",
       "countryCode": "VN",
       "stateCode": "72",
       "latitude": "12.36285000",
-      "longitude": "107.83445000"
+      "longitude": "107.83445000",
+      "locales": [
+         {
+            "AR": "هوين كرونج نو"
+         }
+      ]
    },
    {
       "name": "Huyện Đắk R’Lấp",
       "countryCode": "VN",
       "stateCode": "72",
       "latitude": "11.87990000",
-      "longitude": "107.52244000"
+      "longitude": "107.52244000",
+      "locales": [
+         {
+            "AR": "Huyện Đắk R'Lấp"
+         }
+      ]
    }
 ]

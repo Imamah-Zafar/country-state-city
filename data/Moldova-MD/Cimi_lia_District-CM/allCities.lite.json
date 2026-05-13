@@ -2,6 +2,11 @@
    {
       "name": "Cimişlia",
       "countryCode": "MD",
-      "stateCode": "CM"
+      "stateCode": "CM",
+      "locales": [
+         {
+            "AR": "سيميشليا"
+         }
+      ]
    }
 ]

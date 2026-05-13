@@ -2,56 +2,111 @@
    {
       "name": "Bashkia Bulqizë",
       "countryCode": "AL",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "باشكيا بولكيز"
+         }
+      ]
    },
    {
       "name": "Bashkia Klos",
       "countryCode": "AL",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "باشكيا كلوس"
+         }
+      ]
    },
    {
       "name": "Bashkia Mat",
       "countryCode": "AL",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "باشكية مات"
+         }
+      ]
    },
    {
       "name": "Bulqizë",
       "countryCode": "AL",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "بولكيز"
+         }
+      ]
    },
    {
       "name": "Burrel",
       "countryCode": "AL",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "بوريل"
+         }
+      ]
    },
    {
       "name": "Klos",
       "countryCode": "AL",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "كلوس"
+         }
+      ]
    },
    {
       "name": "Peshkopi",
       "countryCode": "AL",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "بيشكوبي"
+         }
+      ]
    },
    {
       "name": "Rrethi i Bulqizës",
       "countryCode": "AL",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "Rrethi و Bulqizës"
+         }
+      ]
    },
    {
       "name": "Rrethi i Dibrës",
       "countryCode": "AL",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "ريثي وديبريس"
+         }
+      ]
    },
    {
       "name": "Rrethi i Matit",
       "countryCode": "AL",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "ريثي وماتيت"
+         }
+      ]
    },
    {
       "name": "Ulëz",
       "countryCode": "AL",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "أوليز"
+         }
+      ]
    }
 ]

@@ -2,16 +2,31 @@
    {
       "name": "Dib Dibba",
       "countryCode": "OM",
-      "stateCode": "MU"
+      "stateCode": "MU",
+      "locales": [
+         {
+            "AR": "ديب دبا"
+         }
+      ]
    },
    {
       "name": "Khasab",
       "countryCode": "OM",
-      "stateCode": "MU"
+      "stateCode": "MU",
+      "locales": [
+         {
+            "AR": "خصب"
+         }
+      ]
    },
    {
       "name": "Madḩā’ al Jadīdah",
       "countryCode": "OM",
-      "stateCode": "MU"
+      "stateCode": "MU",
+      "locales": [
+         {
+            "AR": "مدحاء الجديدة"
+         }
+      ]
    }
 ]

@@ -2,36 +2,71 @@
    {
       "name": "Al Ḩāmūl",
       "countryCode": "EG",
-      "stateCode": "KFS"
+      "stateCode": "KFS",
+      "locales": [
+         {
+            "AR": "الحامول"
+         }
+      ]
    },
    {
       "name": "Disūq",
       "countryCode": "EG",
-      "stateCode": "KFS"
+      "stateCode": "KFS",
+      "locales": [
+         {
+            "AR": "دسوق"
+         }
+      ]
    },
    {
       "name": "Fuwwah",
       "countryCode": "EG",
-      "stateCode": "KFS"
+      "stateCode": "KFS",
+      "locales": [
+         {
+            "AR": "فواه"
+         }
+      ]
    },
    {
       "name": "Kafr ash Shaykh",
       "countryCode": "EG",
-      "stateCode": "KFS"
+      "stateCode": "KFS",
+      "locales": [
+         {
+            "AR": "كفر الشيخ"
+         }
+      ]
    },
    {
       "name": "Markaz Disūq",
       "countryCode": "EG",
-      "stateCode": "KFS"
+      "stateCode": "KFS",
+      "locales": [
+         {
+            "AR": "مركز دسوق"
+         }
+      ]
    },
    {
       "name": "Munshāt ‘Alī Āghā",
       "countryCode": "EG",
-      "stateCode": "KFS"
+      "stateCode": "KFS",
+      "locales": [
+         {
+            "AR": "منشأة علي آغا"
+         }
+      ]
    },
    {
       "name": "Sīdī Sālim",
       "countryCode": "EG",
-      "stateCode": "KFS"
+      "stateCode": "KFS",
+      "locales": [
+         {
+            "AR": "سيدي سالم"
+         }
+      ]
    }
 ]

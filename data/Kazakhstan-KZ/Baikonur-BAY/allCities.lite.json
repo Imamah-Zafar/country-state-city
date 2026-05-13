@@ -2,6 +2,11 @@
    {
       "name": "Baikonur",
       "countryCode": "KZ",
-      "stateCode": "BAY"
+      "stateCode": "BAY",
+      "locales": [
+         {
+            "AR": "بايكونور"
+         }
+      ]
    }
 ]

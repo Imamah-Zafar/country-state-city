@@ -2,46 +2,91 @@
    {
       "name": "Arandis",
       "countryCode": "NA",
-      "stateCode": "ER"
+      "stateCode": "ER",
+      "locales": [
+         {
+            "AR": "أرانديس"
+         }
+      ]
    },
    {
       "name": "Hentiesbaai",
       "countryCode": "NA",
-      "stateCode": "ER"
+      "stateCode": "ER",
+      "locales": [
+         {
+            "AR": "هنتيسباي"
+         }
+      ]
    },
    {
       "name": "Karibib",
       "countryCode": "NA",
-      "stateCode": "ER"
+      "stateCode": "ER",
+      "locales": [
+         {
+            "AR": "كاريبيب"
+         }
+      ]
    },
    {
       "name": "Omaruru",
       "countryCode": "NA",
-      "stateCode": "ER"
+      "stateCode": "ER",
+      "locales": [
+         {
+            "AR": "أومارورو"
+         }
+      ]
    },
    {
       "name": "Otjimbingwe",
       "countryCode": "NA",
-      "stateCode": "ER"
+      "stateCode": "ER",
+      "locales": [
+         {
+            "AR": "أوتجيمبينجوي"
+         }
+      ]
    },
    {
       "name": "Swakopmund",
       "countryCode": "NA",
-      "stateCode": "ER"
+      "stateCode": "ER",
+      "locales": [
+         {
+            "AR": "سواكوبموند"
+         }
+      ]
    },
    {
       "name": "Swakopmund Constituency",
       "countryCode": "NA",
-      "stateCode": "ER"
+      "stateCode": "ER",
+      "locales": [
+         {
+            "AR": "دائرة سواكوبموند الانتخابية"
+         }
+      ]
    },
    {
       "name": "Usakos",
       "countryCode": "NA",
-      "stateCode": "ER"
+      "stateCode": "ER",
+      "locales": [
+         {
+            "AR": "أوساكوس"
+         }
+      ]
    },
    {
       "name": "Walvis Bay",
       "countryCode": "NA",
-      "stateCode": "ER"
+      "stateCode": "ER",
+      "locales": [
+         {
+            "AR": "خليج والفيس"
+         }
+      ]
    }
 ]

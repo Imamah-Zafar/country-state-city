@@ -2,6 +2,11 @@
    {
       "name": "Ağdaş",
       "countryCode": "AZ",
-      "stateCode": "AGS"
+      "stateCode": "AGS",
+      "locales": [
+         {
+            "AR": "أغداس"
+         }
+      ]
    }
 ]

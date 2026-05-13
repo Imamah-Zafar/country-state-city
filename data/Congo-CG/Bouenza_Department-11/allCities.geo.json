@@ -4,13 +4,23 @@
       "countryCode": "CG",
       "stateCode": "11",
       "latitude": "-4.20493000",
-      "longitude": "13.28608000"
+      "longitude": "13.28608000",
+      "locales": [
+         {
+            "AR": "كايس"
+         }
+      ]
    },
    {
       "name": "Madingou",
       "countryCode": "CG",
       "stateCode": "11",
       "latitude": "-4.15361000",
-      "longitude": "13.55000000"
+      "longitude": "13.55000000",
+      "locales": [
+         {
+            "AR": "مادينغو"
+         }
+      ]
    }
 ]

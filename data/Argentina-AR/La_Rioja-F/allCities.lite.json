@@ -2,51 +2,101 @@
    {
       "name": "Arauco",
       "countryCode": "AR",
-      "stateCode": "F"
+      "stateCode": "F",
+      "locales": [
+         {
+            "AR": "أراوكو"
+         }
+      ]
    },
    {
       "name": "Castro Barros",
       "countryCode": "AR",
-      "stateCode": "F"
+      "stateCode": "F",
+      "locales": [
+         {
+            "AR": "كاسترو باروس"
+         }
+      ]
    },
    {
       "name": "Chamical",
       "countryCode": "AR",
-      "stateCode": "F"
+      "stateCode": "F",
+      "locales": [
+         {
+            "AR": "كيميائي"
+         }
+      ]
    },
    {
       "name": "Chilecito",
       "countryCode": "AR",
-      "stateCode": "F"
+      "stateCode": "F",
+      "locales": [
+         {
+            "AR": "تشيلسيتو"
+         }
+      ]
    },
    {
       "name": "Departamento de Arauco",
       "countryCode": "AR",
-      "stateCode": "F"
+      "stateCode": "F",
+      "locales": [
+         {
+            "AR": "قسم أراوكو"
+         }
+      ]
    },
    {
       "name": "Departamento de General Lamadrid",
       "countryCode": "AR",
-      "stateCode": "F"
+      "stateCode": "F",
+      "locales": [
+         {
+            "AR": "إدارة الجنرال لامدريد"
+         }
+      ]
    },
    {
       "name": "Departamento de Independencia",
       "countryCode": "AR",
-      "stateCode": "F"
+      "stateCode": "F",
+      "locales": [
+         {
+            "AR": "قسم الاستقلال"
+         }
+      ]
    },
    {
       "name": "La Rioja",
       "countryCode": "AR",
-      "stateCode": "F"
+      "stateCode": "F",
+      "locales": [
+         {
+            "AR": "لاريوخا"
+         }
+      ]
    },
    {
       "name": "Villa Bustos",
       "countryCode": "AR",
-      "stateCode": "F"
+      "stateCode": "F",
+      "locales": [
+         {
+            "AR": "فيلا بوستوس"
+         }
+      ]
    },
    {
       "name": "Vinchina",
       "countryCode": "AR",
-      "stateCode": "F"
+      "stateCode": "F",
+      "locales": [
+         {
+            "AR": "فينشينا"
+         }
+      ]
    }
 ]

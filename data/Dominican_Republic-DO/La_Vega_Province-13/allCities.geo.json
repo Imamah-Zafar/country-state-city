@@ -4,48 +4,83 @@
       "countryCode": "DO",
       "stateCode": "13",
       "latitude": "19.22207000",
-      "longitude": "-70.52956000"
+      "longitude": "-70.52956000",
+      "locales": [
+         {
+            "AR": "كونسيبسيون دي لا فيجا"
+         }
+      ]
    },
    {
       "name": "Constanza",
       "countryCode": "DO",
       "stateCode": "13",
       "latitude": "18.90919000",
-      "longitude": "-70.74499000"
+      "longitude": "-70.74499000",
+      "locales": [
+         {
+            "AR": "كونستانزا"
+         }
+      ]
    },
    {
       "name": "Jarabacoa",
       "countryCode": "DO",
       "stateCode": "13",
       "latitude": "19.11683000",
-      "longitude": "-70.63595000"
+      "longitude": "-70.63595000",
+      "locales": [
+         {
+            "AR": "جاراباكو"
+         }
+      ]
    },
    {
       "name": "Jima Abajo",
       "countryCode": "DO",
       "stateCode": "13",
       "latitude": "19.13292000",
-      "longitude": "-70.37607000"
+      "longitude": "-70.37607000",
+      "locales": [
+         {
+            "AR": "جيما أباجو"
+         }
+      ]
    },
    {
       "name": "Rincón",
       "countryCode": "DO",
       "stateCode": "13",
       "latitude": "19.11938000",
-      "longitude": "-70.40632000"
+      "longitude": "-70.40632000",
+      "locales": [
+         {
+            "AR": "رينكون"
+         }
+      ]
    },
    {
       "name": "Río Verde Arriba",
       "countryCode": "DO",
       "stateCode": "13",
       "latitude": "19.31583000",
-      "longitude": "-70.56643000"
+      "longitude": "-70.56643000",
+      "locales": [
+         {
+            "AR": "ريو فيردي أريبا"
+         }
+      ]
    },
    {
       "name": "Tireo Arriba",
       "countryCode": "DO",
       "stateCode": "13",
       "latitude": "18.93537000",
-      "longitude": "-70.68850000"
+      "longitude": "-70.68850000",
+      "locales": [
+         {
+            "AR": "تيريو أريبا"
+         }
+      ]
    }
 ]

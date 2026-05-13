@@ -2,21 +2,41 @@
    {
       "name": "Amphoe Amphawa",
       "countryCode": "TH",
-      "stateCode": "75"
+      "stateCode": "75",
+      "locales": [
+         {
+            "AR": "أمفو أمفاوا"
+         }
+      ]
    },
    {
       "name": "Amphoe Bang Khonthi",
       "countryCode": "TH",
-      "stateCode": "75"
+      "stateCode": "75",
+      "locales": [
+         {
+            "AR": "أمفوي بانج خونثي"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Samut Songkhram",
       "countryCode": "TH",
-      "stateCode": "75"
+      "stateCode": "75",
+      "locales": [
+         {
+            "AR": "أمفوي موينج ساموت سونجكرام"
+         }
+      ]
    },
    {
       "name": "Samut Songkhram",
       "countryCode": "TH",
-      "stateCode": "75"
+      "stateCode": "75",
+      "locales": [
+         {
+            "AR": "ساموت سونجكرام"
+         }
+      ]
    }
 ]

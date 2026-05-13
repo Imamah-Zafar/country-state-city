@@ -2,6 +2,11 @@
    {
       "name": "Plav",
       "countryCode": "ME",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "بلاف"
+         }
+      ]
    }
 ]

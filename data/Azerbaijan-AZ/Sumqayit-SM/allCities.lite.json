@@ -2,16 +2,31 @@
    {
       "name": "Corat",
       "countryCode": "AZ",
-      "stateCode": "SM"
+      "stateCode": "SM",
+      "locales": [
+         {
+            "AR": "كورات"
+         }
+      ]
    },
    {
       "name": "Hacı Zeynalabdin",
       "countryCode": "AZ",
-      "stateCode": "SM"
+      "stateCode": "SM",
+      "locales": [
+         {
+            "AR": "الحاج زين العابدين"
+         }
+      ]
    },
    {
       "name": "Sumqayıt",
       "countryCode": "AZ",
-      "stateCode": "SM"
+      "stateCode": "SM",
+      "locales": [
+         {
+            "AR": "سومقاييت"
+         }
+      ]
    }
 ]

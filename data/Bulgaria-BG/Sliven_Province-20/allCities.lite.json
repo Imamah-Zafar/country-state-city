@@ -2,46 +2,91 @@
    {
       "name": "Kermen",
       "countryCode": "BG",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "كيرمن"
+         }
+      ]
    },
    {
       "name": "Kotel",
       "countryCode": "BG",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "كوتيل"
+         }
+      ]
    },
    {
       "name": "Nova Zagora",
       "countryCode": "BG",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "نوفا زاكورة"
+         }
+      ]
    },
    {
       "name": "Obshtina Kotel",
       "countryCode": "BG",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "اوبشتينا كوتيل"
+         }
+      ]
    },
    {
       "name": "Obshtina Nova Zagora",
       "countryCode": "BG",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "أوبشتينا نوفا زاكورة"
+         }
+      ]
    },
    {
       "name": "Obshtina Sliven",
       "countryCode": "BG",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "أوبشتينا سليفن"
+         }
+      ]
    },
    {
       "name": "Obshtina Tvarditsa",
       "countryCode": "BG",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "أوبشتينا تفارديتسا"
+         }
+      ]
    },
    {
       "name": "Sliven",
       "countryCode": "BG",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "سليفن"
+         }
+      ]
    },
    {
       "name": "Tvarditsa",
       "countryCode": "BG",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "تفارديتسا"
+         }
+      ]
    }
 ]

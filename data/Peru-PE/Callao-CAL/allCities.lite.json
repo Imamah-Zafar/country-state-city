@@ -2,6 +2,11 @@
    {
       "name": "Callao",
       "countryCode": "PE",
-      "stateCode": "CAL"
+      "stateCode": "CAL",
+      "locales": [
+         {
+            "AR": "كالاو"
+         }
+      ]
    }
 ]

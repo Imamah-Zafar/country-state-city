@@ -2,26 +2,51 @@
    {
       "name": "Ansongo",
       "countryCode": "ML",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "أنسونجو"
+         }
+      ]
    },
    {
       "name": "Cercle de Bourem",
       "countryCode": "ML",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "سيركل دي بوريم"
+         }
+      ]
    },
    {
       "name": "Gao",
       "countryCode": "ML",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "جاو"
+         }
+      ]
    },
    {
       "name": "Gao Cercle",
       "countryCode": "ML",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "دائرة جاو"
+         }
+      ]
    },
    {
       "name": "Inékar",
       "countryCode": "ML",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "إنيكار"
+         }
+      ]
    }
 ]

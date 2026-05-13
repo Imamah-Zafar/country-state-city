@@ -2,21 +2,41 @@
    {
       "name": "Khāsh",
       "countryCode": "AF",
-      "stateCode": "NIM"
+      "stateCode": "NIM",
+      "locales": [
+         {
+            "AR": "خاش"
+         }
+      ]
    },
    {
       "name": "Mīrābād",
       "countryCode": "AF",
-      "stateCode": "NIM"
+      "stateCode": "NIM",
+      "locales": [
+         {
+            "AR": "ميراباد"
+         }
+      ]
    },
    {
       "name": "Rūdbār",
       "countryCode": "AF",
-      "stateCode": "NIM"
+      "stateCode": "NIM",
+      "locales": [
+         {
+            "AR": "رودبار"
+         }
+      ]
    },
    {
       "name": "Zaranj",
       "countryCode": "AF",
-      "stateCode": "NIM"
+      "stateCode": "NIM",
+      "locales": [
+         {
+            "AR": "زرانج"
+         }
+      ]
    }
 ]

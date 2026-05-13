@@ -2,11 +2,21 @@
    {
       "name": "Rabat",
       "countryCode": "MT",
-      "stateCode": "45"
+      "stateCode": "45",
+      "locales": [
+         {
+            "AR": "الرباط"
+         }
+      ]
    },
    {
       "name": "Victoria",
       "countryCode": "MT",
-      "stateCode": "45"
+      "stateCode": "45",
+      "locales": [
+         {
+            "AR": "فيكتوريا"
+         }
+      ]
    }
 ]

@@ -2,31 +2,61 @@
    {
       "name": "Bogia",
       "countryCode": "PG",
-      "stateCode": "MPM"
+      "stateCode": "MPM",
+      "locales": [
+         {
+            "AR": "بوجيا"
+         }
+      ]
    },
    {
       "name": "Madang",
       "countryCode": "PG",
-      "stateCode": "MPM"
+      "stateCode": "MPM",
+      "locales": [
+         {
+            "AR": "مادانج"
+         }
+      ]
    },
    {
       "name": "Middle Ramu",
       "countryCode": "PG",
-      "stateCode": "MPM"
+      "stateCode": "MPM",
+      "locales": [
+         {
+            "AR": "رامو الأوسط"
+         }
+      ]
    },
    {
       "name": "Rai Coast",
       "countryCode": "PG",
-      "stateCode": "MPM"
+      "stateCode": "MPM",
+      "locales": [
+         {
+            "AR": "ساحل الراي"
+         }
+      ]
    },
    {
       "name": "Sumkar",
       "countryCode": "PG",
-      "stateCode": "MPM"
+      "stateCode": "MPM",
+      "locales": [
+         {
+            "AR": "سومكار"
+         }
+      ]
    },
    {
       "name": "Usino Bundi",
       "countryCode": "PG",
-      "stateCode": "MPM"
+      "stateCode": "MPM",
+      "locales": [
+         {
+            "AR": "يوسينو بوندي"
+         }
+      ]
    }
 ]

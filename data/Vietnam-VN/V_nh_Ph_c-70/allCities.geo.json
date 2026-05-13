@@ -4,34 +4,59 @@
       "countryCode": "VN",
       "stateCode": "70",
       "latitude": "21.30561000",
-      "longitude": "105.66225000"
+      "longitude": "105.66225000",
+      "locales": [
+         {
+            "AR": "هوين بينه شوين"
+         }
+      ]
    },
    {
       "name": "Huyện Tam Dương",
       "countryCode": "VN",
       "stateCode": "70",
       "latitude": "21.36189000",
-      "longitude": "105.55690000"
+      "longitude": "105.55690000",
+      "locales": [
+         {
+            "AR": "هوين تام دونج"
+         }
+      ]
    },
    {
       "name": "Huyện Tam Đảo",
       "countryCode": "VN",
       "stateCode": "70",
       "latitude": "21.45690000",
-      "longitude": "105.59460000"
+      "longitude": "105.59460000",
+      "locales": [
+         {
+            "AR": "هوين تام داو"
+         }
+      ]
    },
    {
       "name": "Huyện Yên Lạc",
       "countryCode": "VN",
       "stateCode": "70",
       "latitude": "21.21845000",
-      "longitude": "105.57586000"
+      "longitude": "105.57586000",
+      "locales": [
+         {
+            "AR": "هوين ين لاك"
+         }
+      ]
    },
    {
       "name": "Vĩnh Yên",
       "countryCode": "VN",
       "stateCode": "70",
       "latitude": "21.30891000",
-      "longitude": "105.60489000"
+      "longitude": "105.60489000",
+      "locales": [
+         {
+            "AR": "فينه ين"
+         }
+      ]
    }
 ]

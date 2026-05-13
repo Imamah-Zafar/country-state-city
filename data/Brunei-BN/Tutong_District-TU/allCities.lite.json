@@ -2,6 +2,11 @@
    {
       "name": "Tutong",
       "countryCode": "BN",
-      "stateCode": "TU"
+      "stateCode": "TU",
+      "locales": [
+         {
+            "AR": "توتونغ"
+         }
+      ]
    }
 ]

@@ -4,13 +4,23 @@
       "countryCode": "MU",
       "stateCode": "RO",
       "latitude": "-19.69444000",
-      "longitude": "63.40833000"
+      "longitude": "63.40833000",
+      "locales": [
+         {
+            "AR": "باي أوكس هوتريس"
+         }
+      ]
    },
    {
       "name": "Port Mathurin",
       "countryCode": "MU",
       "stateCode": "RO",
       "latitude": "-19.68333000",
-      "longitude": "63.41667000"
+      "longitude": "63.41667000",
+      "locales": [
+         {
+            "AR": "بورت ماثورين"
+         }
+      ]
    }
 ]

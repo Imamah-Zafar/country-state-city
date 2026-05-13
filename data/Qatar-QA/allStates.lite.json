@@ -2,41 +2,81 @@
    {
       "name": "Doha",
       "isoCode": "DA",
-      "countryCode": "QA"
+      "countryCode": "QA",
+      "locales": [
+         {
+            "AR": "الدوحة"
+         }
+      ]
    },
    {
       "name": "Al Khor",
       "isoCode": "KH",
-      "countryCode": "QA"
+      "countryCode": "QA",
+      "locales": [
+         {
+            "AR": "الخور"
+         }
+      ]
    },
    {
       "name": "Madinat ash Shamal",
       "isoCode": "MS",
-      "countryCode": "QA"
+      "countryCode": "QA",
+      "locales": [
+         {
+            "AR": "مدينة الشمال"
+         }
+      ]
    },
    {
       "name": "Al Rayyan Municipality",
       "isoCode": "RA",
-      "countryCode": "QA"
+      "countryCode": "QA",
+      "locales": [
+         {
+            "AR": "بلدية الريان"
+         }
+      ]
    },
    {
       "name": "Al-Shahaniya",
       "isoCode": "SH",
-      "countryCode": "QA"
+      "countryCode": "QA",
+      "locales": [
+         {
+            "AR": "الشحانية"
+         }
+      ]
    },
    {
       "name": "Umm Salal Municipality",
       "isoCode": "US",
-      "countryCode": "QA"
+      "countryCode": "QA",
+      "locales": [
+         {
+            "AR": "بلدية أم صلال"
+         }
+      ]
    },
    {
       "name": "Al Wakrah",
       "isoCode": "WA",
-      "countryCode": "QA"
+      "countryCode": "QA",
+      "locales": [
+         {
+            "AR": "الوكرة"
+         }
+      ]
    },
    {
       "name": "Al Daayen",
       "isoCode": "ZA",
-      "countryCode": "QA"
+      "countryCode": "QA",
+      "locales": [
+         {
+            "AR": "الظعاين"
+         }
+      ]
    }
 ]

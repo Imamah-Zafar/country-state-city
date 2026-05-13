@@ -4,48 +4,83 @@
       "countryCode": "EC",
       "stateCode": "E",
       "latitude": "0.95920000",
-      "longitude": "-79.65397000"
+      "longitude": "-79.65397000",
+      "locales": [
+         {
+            "AR": "إزميرالداس"
+         }
+      ]
    },
    {
       "name": "Muisne",
       "countryCode": "EC",
       "stateCode": "E",
       "latitude": "0.61129000",
-      "longitude": "-80.01863000"
+      "longitude": "-80.01863000",
+      "locales": [
+         {
+            "AR": "مويسن"
+         }
+      ]
    },
    {
       "name": "Pampanal de Bolívar",
       "countryCode": "EC",
       "stateCode": "E",
       "latitude": "1.35251000",
-      "longitude": "-78.89360000"
+      "longitude": "-78.89360000",
+      "locales": [
+         {
+            "AR": "بامبانيل دي بوليفار"
+         }
+      ]
    },
    {
       "name": "Rio Verde",
       "countryCode": "EC",
       "stateCode": "E",
       "latitude": "1.06235000",
-      "longitude": "-79.39939000"
+      "longitude": "-79.39939000",
+      "locales": [
+         {
+            "AR": "ريو فيردي"
+         }
+      ]
    },
    {
       "name": "Rosa Zarate",
       "countryCode": "EC",
       "stateCode": "E",
       "latitude": "0.32779000",
-      "longitude": "-79.47407000"
+      "longitude": "-79.47407000",
+      "locales": [
+         {
+            "AR": "روزا زاراتي"
+         }
+      ]
    },
    {
       "name": "San Lorenzo de Esmeraldas",
       "countryCode": "EC",
       "stateCode": "E",
       "latitude": "1.28626000",
-      "longitude": "-78.83514000"
+      "longitude": "-78.83514000",
+      "locales": [
+         {
+            "AR": "سان لورينزو دي إزميرالداس"
+         }
+      ]
    },
    {
       "name": "Valdez",
       "countryCode": "EC",
       "stateCode": "E",
       "latitude": "1.24917000",
-      "longitude": "-78.98306000"
+      "longitude": "-78.98306000",
+      "locales": [
+         {
+            "AR": "فالديز"
+         }
+      ]
    }
 ]

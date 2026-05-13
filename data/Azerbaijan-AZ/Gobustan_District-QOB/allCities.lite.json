@@ -2,6 +2,11 @@
    {
       "name": "Qobustan",
       "countryCode": "AZ",
-      "stateCode": "QOB"
+      "stateCode": "QOB",
+      "locales": [
+         {
+            "AR": "قبوستان"
+         }
+      ]
    }
 ]

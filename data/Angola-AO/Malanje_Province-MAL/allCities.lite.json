@@ -2,6 +2,11 @@
    {
       "name": "Malanje",
       "countryCode": "AO",
-      "stateCode": "MAL"
+      "stateCode": "MAL",
+      "locales": [
+         {
+            "AR": "مالانجي"
+         }
+      ]
    }
 ]

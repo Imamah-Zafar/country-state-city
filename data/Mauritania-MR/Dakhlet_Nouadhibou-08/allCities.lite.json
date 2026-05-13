@@ -2,6 +2,11 @@
    {
       "name": "Nouadhibou",
       "countryCode": "MR",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "نواذيبو"
+         }
+      ]
    }
 ]

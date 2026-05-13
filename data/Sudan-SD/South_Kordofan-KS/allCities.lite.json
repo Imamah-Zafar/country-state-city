@@ -2,26 +2,51 @@
    {
       "name": "Abu Jibeha",
       "countryCode": "SD",
-      "stateCode": "KS"
+      "stateCode": "KS",
+      "locales": [
+         {
+            "AR": "ابو جيبهة"
+         }
+      ]
    },
    {
       "name": "Al Fūlah",
       "countryCode": "SD",
-      "stateCode": "KS"
+      "stateCode": "KS",
+      "locales": [
+         {
+            "AR": "الفولة"
+         }
+      ]
    },
    {
       "name": "Dilling",
       "countryCode": "SD",
-      "stateCode": "KS"
+      "stateCode": "KS",
+      "locales": [
+         {
+            "AR": "الدلنج"
+         }
+      ]
    },
    {
       "name": "Kadugli",
       "countryCode": "SD",
-      "stateCode": "KS"
+      "stateCode": "KS",
+      "locales": [
+         {
+            "AR": "كادوقلي"
+         }
+      ]
    },
    {
       "name": "Talodi",
       "countryCode": "SD",
-      "stateCode": "KS"
+      "stateCode": "KS",
+      "locales": [
+         {
+            "AR": "تلودي"
+         }
+      ]
    }
 ]

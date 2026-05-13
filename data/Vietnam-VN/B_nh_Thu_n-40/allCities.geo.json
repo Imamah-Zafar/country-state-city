@@ -4,62 +4,107 @@
       "countryCode": "VN",
       "stateCode": "40",
       "latitude": "11.27571000",
-      "longitude": "108.38506000"
+      "longitude": "108.38506000",
+      "locales": [
+         {
+            "AR": "هوين بيك بينه"
+         }
+      ]
    },
    {
       "name": "Huyện Hàm Thuận Bắc",
       "countryCode": "VN",
       "stateCode": "40",
       "latitude": "11.14703000",
-      "longitude": "108.08172000"
+      "longitude": "108.08172000",
+      "locales": [
+         {
+            "AR": "Huyện Hàm Thuận Bắc"
+         }
+      ]
    },
    {
       "name": "Huyện Hàm Thuận Nam",
       "countryCode": "VN",
       "stateCode": "40",
       "latitude": "10.92101000",
-      "longitude": "107.93325000"
+      "longitude": "107.93325000",
+      "locales": [
+         {
+            "AR": "هوين هام ثوين نام"
+         }
+      ]
    },
    {
       "name": "Huyện Hàm Tân",
       "countryCode": "VN",
       "stateCode": "40",
       "latitude": "10.76856000",
-      "longitude": "107.64233000"
+      "longitude": "107.64233000",
+      "locales": [
+         {
+            "AR": "هوين هام تان"
+         }
+      ]
    },
    {
       "name": "Huyện Tuy Phong",
       "countryCode": "VN",
       "stateCode": "40",
       "latitude": "11.34746000",
-      "longitude": "108.70466000"
+      "longitude": "108.70466000",
+      "locales": [
+         {
+            "AR": "هوين توي فونج"
+         }
+      ]
    },
    {
       "name": "Huyện Tánh Linh",
       "countryCode": "VN",
       "stateCode": "40",
       "latitude": "11.11367000",
-      "longitude": "107.68427000"
+      "longitude": "107.68427000",
+      "locales": [
+         {
+            "AR": "هوين تانه لينه"
+         }
+      ]
    },
    {
       "name": "La Gi",
       "countryCode": "VN",
       "stateCode": "40",
       "latitude": "10.65993000",
-      "longitude": "107.77206000"
+      "longitude": "107.77206000",
+      "locales": [
+         {
+            "AR": "لا جي"
+         }
+      ]
    },
    {
       "name": "Phan Thiết",
       "countryCode": "VN",
       "stateCode": "40",
       "latitude": "10.92889000",
-      "longitude": "108.10208000"
+      "longitude": "108.10208000",
+      "locales": [
+         {
+            "AR": "فان ثيت"
+         }
+      ]
    },
    {
       "name": "Thành Phố Phan Thiết",
       "countryCode": "VN",
       "stateCode": "40",
       "latitude": "10.93700000",
-      "longitude": "108.15778000"
+      "longitude": "108.15778000",
+      "locales": [
+         {
+            "AR": "ثانه فو فان ثيت"
+         }
+      ]
    }
 ]

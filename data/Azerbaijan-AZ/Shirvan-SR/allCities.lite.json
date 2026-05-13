@@ -2,6 +2,11 @@
    {
       "name": "Şirvan",
       "countryCode": "AZ",
-      "stateCode": "SR"
+      "stateCode": "SR",
+      "locales": [
+         {
+            "AR": "سيرفان"
+         }
+      ]
    }
 ]

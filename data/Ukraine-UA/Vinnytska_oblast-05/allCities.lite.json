@@ -2,256 +2,511 @@
    {
       "name": "Bar",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "حاجِز"
+         }
+      ]
    },
    {
       "name": "Barskiy Rayon",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "بارسكي رايون"
+         }
+      ]
    },
    {
       "name": "Bershad",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "برشاد"
+         }
+      ]
    },
    {
       "name": "Brailiv",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "برايليف"
+         }
+      ]
    },
    {
       "name": "Bratslav",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "براتسلاف"
+         }
+      ]
    },
    {
       "name": "Chechelnyk",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "الشيشيلنيك"
+         }
+      ]
    },
    {
       "name": "Chernivets’kyy Rayon",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "تشيرنيفيتسكي رايون"
+         }
+      ]
    },
    {
       "name": "Chernivtsi",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "تشيرنيفتسي"
+         }
+      ]
    },
    {
       "name": "Dashiv",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "داشيف"
+         }
+      ]
    },
    {
       "name": "Haisyn",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "هايسين"
+         }
+      ]
    },
    {
       "name": "Illintsi",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "إلينتسي"
+         }
+      ]
    },
    {
       "name": "Kalynivka",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "كالينيفكا"
+         }
+      ]
    },
    {
       "name": "Khmilnyk",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "خميلنيك"
+         }
+      ]
    },
    {
       "name": "Klembivka",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "كلمبيفكا"
+         }
+      ]
    },
    {
       "name": "Kopayhorod",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "كوبايهورود"
+         }
+      ]
    },
    {
       "name": "Kozyatyn",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "كوزياتين"
+         }
+      ]
    },
    {
       "name": "Kryzhopil’",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "كريزهوبيل"
+         }
+      ]
    },
    {
       "name": "Ladyzhyn",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "لاديجين"
+         }
+      ]
    },
    {
       "name": "Lityn",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "ليتين"
+         }
+      ]
    },
    {
       "name": "Lityns’kyy Rayon",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "ليتينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Lypovets’kyy Rayon",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "ليبوفتسكي رايون"
+         }
+      ]
    },
    {
       "name": "Mohyliv-Podilskyi",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "موهيليف بوديلسكي"
+         }
+      ]
    },
    {
       "name": "Murafa",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "مورافا"
+         }
+      ]
    },
    {
       "name": "Murovani Kurylivtsi",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "مورفاني كوريليفتسي"
+         }
+      ]
    },
    {
       "name": "Nemyriv",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "نيميريف"
+         }
+      ]
    },
    {
       "name": "Nova Pryluka",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "نوفا بريلوكا"
+         }
+      ]
    },
    {
       "name": "Obodivka",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "أوبوديفكا"
+         }
+      ]
    },
    {
       "name": "Orativ",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "أوراتيف"
+         }
+      ]
    },
    {
       "name": "Pavlivka",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "بافليفكا"
+         }
+      ]
    },
    {
       "name": "Pohrebyshche",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "بوهربيشتشي"
+         }
+      ]
    },
    {
       "name": "Pohrebyshchens’kyy Rayon",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "بوهربيششنسكي رايون"
+         }
+      ]
    },
    {
       "name": "Serebriya",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "سيريبريا"
+         }
+      ]
    },
    {
       "name": "Sharhorod",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "شارهورود"
+         }
+      ]
    },
    {
       "name": "Sobolivka",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "سوبوليفكا"
+         }
+      ]
    },
    {
       "name": "Sutysky",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "سوتيسكي"
+         }
+      ]
    },
    {
       "name": "Teplyk",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "تيبليك"
+         }
+      ]
    },
    {
       "name": "Tomashpil’",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "توماشبيل"
+         }
+      ]
    },
    {
       "name": "Torkanivka",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "توركانيفكا"
+         }
+      ]
    },
    {
       "name": "Tsybulevka",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "تسيبوليفكا"
+         }
+      ]
    },
    {
       "name": "Tulchyn",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "تولشين"
+         }
+      ]
    },
    {
       "name": "Turbiv",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "توربيف"
+         }
+      ]
    },
    {
       "name": "Tyvriv",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "تيفريف"
+         }
+      ]
    },
    {
       "name": "Ulaniv",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "أولانيف"
+         }
+      ]
    },
    {
       "name": "Vapnyarka",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "فابنياركا"
+         }
+      ]
    },
    {
       "name": "Vendychany",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "Vendychany"
+         }
+      ]
    },
    {
       "name": "Vinnitskiy Rayon",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "فينيتسكي رايون"
+         }
+      ]
    },
    {
       "name": "Vinnytsia",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "فينيتسا"
+         }
+      ]
    },
    {
       "name": "Viytivka",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "فيتيفكا"
+         }
+      ]
    },
    {
       "name": "Voronovytsya",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "فورونوفيتسيا"
+         }
+      ]
    },
    {
       "name": "Yampil’",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "يامبيل"
+         }
+      ]
    },
    {
       "name": "Zhmerynka",
       "countryCode": "UA",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "زميرينكا"
+         }
+      ]
    }
 ]

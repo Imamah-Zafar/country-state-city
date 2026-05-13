@@ -2,6 +2,11 @@
    {
       "name": "Sonsorol Village",
       "countryCode": "PW",
-      "stateCode": "370"
+      "stateCode": "370",
+      "locales": [
+         {
+            "AR": "قرية سونسورول"
+         }
+      ]
    }
 ]

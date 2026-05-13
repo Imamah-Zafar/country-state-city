@@ -4,13 +4,23 @@
       "countryCode": "LV",
       "stateCode": "096",
       "latitude": "57.65042000",
-      "longitude": "25.75089000"
+      "longitude": "25.75089000",
+      "locales": [
+         {
+            "AR": "سيدا"
+         }
+      ]
    },
    {
       "name": "Strenči",
       "countryCode": "LV",
       "stateCode": "096",
       "latitude": "57.62574000",
-      "longitude": "25.68535000"
+      "longitude": "25.68535000",
+      "locales": [
+         {
+            "AR": "القوة"
+         }
+      ]
    }
 ]

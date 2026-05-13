@@ -2,6 +2,11 @@
    {
       "name": "Codrington",
       "countryCode": "AG",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "كودرينجتون"
+         }
+      ]
    }
 ]

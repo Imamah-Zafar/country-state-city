@@ -2,36 +2,71 @@
    {
       "name": "Bougouni",
       "countryCode": "ML",
-      "stateCode": "3"
+      "stateCode": "3",
+      "locales": [
+         {
+            "AR": "بوغوني"
+         }
+      ]
    },
    {
       "name": "Kolondiéba",
       "countryCode": "ML",
-      "stateCode": "3"
+      "stateCode": "3",
+      "locales": [
+         {
+            "AR": "كولونديبا"
+         }
+      ]
    },
    {
       "name": "Koutiala",
       "countryCode": "ML",
-      "stateCode": "3"
+      "stateCode": "3",
+      "locales": [
+         {
+            "AR": "كوتيالا"
+         }
+      ]
    },
    {
       "name": "Koutiala Cercle",
       "countryCode": "ML",
-      "stateCode": "3"
+      "stateCode": "3",
+      "locales": [
+         {
+            "AR": "دائرة كوتيالا"
+         }
+      ]
    },
    {
       "name": "Ntossoni",
       "countryCode": "ML",
-      "stateCode": "3"
+      "stateCode": "3",
+      "locales": [
+         {
+            "AR": "نتوسوني"
+         }
+      ]
    },
    {
       "name": "Sikasso",
       "countryCode": "ML",
-      "stateCode": "3"
+      "stateCode": "3",
+      "locales": [
+         {
+            "AR": "سيكاسو"
+         }
+      ]
    },
    {
       "name": "Yorosso",
       "countryCode": "ML",
-      "stateCode": "3"
+      "stateCode": "3",
+      "locales": [
+         {
+            "AR": "يوروسو"
+         }
+      ]
    }
 ]

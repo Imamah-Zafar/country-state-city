@@ -2,11 +2,21 @@
    {
       "name": "Rosso",
       "countryCode": "MR",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "روسو"
+         }
+      ]
    },
    {
       "name": "Tékane",
       "countryCode": "MR",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "تيكان"
+         }
+      ]
    }
 ]

@@ -2,66 +2,131 @@
    {
       "name": "Imatra",
       "countryCode": "FI",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "إيماترا"
+         }
+      ]
    },
    {
       "name": "Joutseno",
       "countryCode": "FI",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "جوتسينو"
+         }
+      ]
    },
    {
       "name": "Lappeenranta",
       "countryCode": "FI",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "لابينرانتا"
+         }
+      ]
    },
    {
       "name": "Lemi",
       "countryCode": "FI",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "ليمي"
+         }
+      ]
    },
    {
       "name": "Luumäki",
       "countryCode": "FI",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "لوماكي"
+         }
+      ]
    },
    {
       "name": "Nuijamaa",
       "countryCode": "FI",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "نويجاما"
+         }
+      ]
    },
    {
       "name": "Parikkala",
       "countryCode": "FI",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "باريكالا"
+         }
+      ]
    },
    {
       "name": "Rautjärvi",
       "countryCode": "FI",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "راوتجارفي"
+         }
+      ]
    },
    {
       "name": "Ruokolahti",
       "countryCode": "FI",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "روكولاهتي"
+         }
+      ]
    },
    {
       "name": "Saari",
       "countryCode": "FI",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "ساري"
+         }
+      ]
    },
    {
       "name": "Savitaipale",
       "countryCode": "FI",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "سافيتايبال"
+         }
+      ]
    },
    {
       "name": "Taipalsaari",
       "countryCode": "FI",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "تايبالساري"
+         }
+      ]
    },
    {
       "name": "Ylämaa",
       "countryCode": "FI",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "يلاما"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Gradsko",
       "countryCode": "MK",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "جرادسكو"
+         }
+      ]
    }
 ]

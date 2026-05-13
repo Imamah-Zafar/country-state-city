@@ -4,160 +4,275 @@
       "isoCode": "BA",
       "countryCode": "TD",
       "latitude": "13.93717750",
-      "longitude": "18.42760470"
+      "longitude": "18.42760470",
+      "locales": [
+         {
+            "AR": "منطقة البطحاء"
+         }
+      ]
    },
    {
       "name": "Bahr el Gazel",
       "isoCode": "BG",
       "countryCode": "TD",
       "latitude": "14.77022660",
-      "longitude": "16.91225100"
+      "longitude": "16.91225100",
+      "locales": [
+         {
+            "AR": "بحر الغزال"
+         }
+      ]
    },
    {
       "name": "Borkou",
       "isoCode": "BO",
       "countryCode": "TD",
       "latitude": "17.86888450",
-      "longitude": "18.80761950"
+      "longitude": "18.80761950",
+      "locales": [
+         {
+            "AR": "بوركو"
+         }
+      ]
    },
    {
       "name": "Ennedi-Est",
       "isoCode": "EE",
       "countryCode": "TD",
       "latitude": "16.34204960",
-      "longitude": "23.00119890"
+      "longitude": "23.00119890",
+      "locales": [
+         {
+            "AR": "إنيدي-إست"
+         }
+      ]
    },
    {
       "name": "Ennedi Region",
       "isoCode": "EN",
       "countryCode": "TD",
       "latitude": "17.54145780",
-      "longitude": "21.85685860"
+      "longitude": "21.85685860",
+      "locales": [
+         {
+            "AR": "منطقة إنيدي"
+         }
+      ]
    },
    {
       "name": "Ennedi-Ouest",
       "isoCode": "EO",
       "countryCode": "TD",
       "latitude": "18.97756300",
-      "longitude": "21.85685860"
+      "longitude": "21.85685860",
+      "locales": [
+         {
+            "AR": "إنيدي الغربية"
+         }
+      ]
    },
    {
       "name": "Guéra Region",
       "isoCode": "GR",
       "countryCode": "TD",
       "latitude": "11.12190150",
-      "longitude": "18.42760470"
+      "longitude": "18.42760470",
+      "locales": [
+         {
+            "AR": "منطقة جويرا"
+         }
+      ]
    },
    {
       "name": "Hadjer-Lamis",
       "isoCode": "HL",
       "countryCode": "TD",
       "latitude": "12.45772730",
-      "longitude": "16.72346390"
+      "longitude": "16.72346390",
+      "locales": [
+         {
+            "AR": "هاجر لميس"
+         }
+      ]
    },
    {
       "name": "Kanem Region",
       "isoCode": "KA",
       "countryCode": "TD",
       "latitude": "14.87812620",
-      "longitude": "15.40680790"
+      "longitude": "15.40680790",
+      "locales": [
+         {
+            "AR": "منطقة كانم"
+         }
+      ]
    },
    {
       "name": "Lac Region",
       "isoCode": "LC",
       "countryCode": "TD",
       "latitude": "13.69153770",
-      "longitude": "14.10013260"
+      "longitude": "14.10013260",
+      "locales": [
+         {
+            "AR": "منطقة لاك"
+         }
+      ]
    },
    {
       "name": "Logone Occidental Region",
       "isoCode": "LO",
       "countryCode": "TD",
       "latitude": "8.75967600",
-      "longitude": "15.87600400"
+      "longitude": "15.87600400",
+      "locales": [
+         {
+            "AR": "منطقة لوغون الغربية"
+         }
+      ]
    },
    {
       "name": "Logone Oriental Region",
       "isoCode": "LR",
       "countryCode": "TD",
       "latitude": "8.31499490",
-      "longitude": "16.34637910"
+      "longitude": "16.34637910",
+      "locales": [
+         {
+            "AR": "منطقة لوغون الشرقية"
+         }
+      ]
    },
    {
       "name": "Mandoul Region",
       "isoCode": "MA",
       "countryCode": "TD",
       "latitude": "8.60309100",
-      "longitude": "17.47951730"
+      "longitude": "17.47951730",
+      "locales": [
+         {
+            "AR": "منطقة مندول"
+         }
+      ]
    },
    {
       "name": "Moyen-Chari Region",
       "isoCode": "MC",
       "countryCode": "TD",
       "latitude": "9.06399980",
-      "longitude": "18.42760470"
+      "longitude": "18.42760470",
+      "locales": [
+         {
+            "AR": "منطقة موين شاري"
+         }
+      ]
    },
    {
       "name": "Mayo-Kebbi Est Region",
       "isoCode": "ME",
       "countryCode": "TD",
       "latitude": "9.40460390",
-      "longitude": "14.84546190"
+      "longitude": "14.84546190",
+      "locales": [
+         {
+            "AR": "منطقة مايو كيبي الشرقية"
+         }
+      ]
    },
    {
       "name": "Mayo-Kebbi Ouest Region",
       "isoCode": "MO",
       "countryCode": "TD",
       "latitude": "10.41130140",
-      "longitude": "15.59433880"
+      "longitude": "15.59433880",
+      "locales": [
+         {
+            "AR": "منطقة مايو كيبي الغربية"
+         }
+      ]
    },
    {
       "name": "N'Djamena",
       "isoCode": "ND",
       "countryCode": "TD",
       "latitude": "12.13484570",
-      "longitude": "15.05574150"
+      "longitude": "15.05574150",
+      "locales": [
+         {
+            "AR": "نجامينا"
+         }
+      ]
    },
    {
       "name": "Ouaddaï Region",
       "isoCode": "OD",
       "countryCode": "TD",
       "latitude": "13.74847600",
-      "longitude": "20.71224650"
+      "longitude": "20.71224650",
+      "locales": [
+         {
+            "AR": "منطقة واداي"
+         }
+      ]
    },
    {
       "name": "Salamat Region",
       "isoCode": "SA",
       "countryCode": "TD",
       "latitude": "10.96916010",
-      "longitude": "20.71224650"
+      "longitude": "20.71224650",
+      "locales": [
+         {
+            "AR": "منطقة السلامات"
+         }
+      ]
    },
    {
       "name": "Sila Region",
       "isoCode": "SI",
       "countryCode": "TD",
       "latitude": "12.13074000",
-      "longitude": "21.28450250"
+      "longitude": "21.28450250",
+      "locales": [
+         {
+            "AR": "منطقة سيلا"
+         }
+      ]
    },
    {
       "name": "Tandjilé Region",
       "isoCode": "TA",
       "countryCode": "TD",
       "latitude": "9.66257290",
-      "longitude": "16.72346390"
+      "longitude": "16.72346390",
+      "locales": [
+         {
+            "AR": "منطقة تنجيلي"
+         }
+      ]
    },
    {
       "name": "Tibesti Region",
       "isoCode": "TI",
       "countryCode": "TD",
       "latitude": "21.36500310",
-      "longitude": "16.91225100"
+      "longitude": "16.91225100",
+      "locales": [
+         {
+            "AR": "منطقة تيبستي"
+         }
+      ]
    },
    {
       "name": "Wadi Fira Region",
       "isoCode": "WF",
       "countryCode": "TD",
       "latitude": "15.08924160",
-      "longitude": "21.47528510"
+      "longitude": "21.47528510",
+      "locales": [
+         {
+            "AR": "منطقة وادي فيرا"
+         }
+      ]
    }
 ]

@@ -2,46 +2,91 @@
    {
       "name": "Chong-Alay District",
       "countryCode": "KG",
-      "stateCode": "O"
+      "stateCode": "O",
+      "locales": [
+         {
+            "AR": "منطقة تشونغ-آلاي"
+         }
+      ]
    },
    {
       "name": "Daroot-Korgon",
       "countryCode": "KG",
-      "stateCode": "O"
+      "stateCode": "O",
+      "locales": [
+         {
+            "AR": "داروت كورجون"
+         }
+      ]
    },
    {
       "name": "Kara Kulja",
       "countryCode": "KG",
-      "stateCode": "O"
+      "stateCode": "O",
+      "locales": [
+         {
+            "AR": "كارا كولجا"
+         }
+      ]
    },
    {
       "name": "Kara Suu",
       "countryCode": "KG",
-      "stateCode": "O"
+      "stateCode": "O",
+      "locales": [
+         {
+            "AR": "كارا سو"
+         }
+      ]
    },
    {
       "name": "Kyzyl-Eshme",
       "countryCode": "KG",
-      "stateCode": "O"
+      "stateCode": "O",
+      "locales": [
+         {
+            "AR": "كيزيل إشمي"
+         }
+      ]
    },
    {
       "name": "Nookat",
       "countryCode": "KG",
-      "stateCode": "O"
+      "stateCode": "O",
+      "locales": [
+         {
+            "AR": "نوكات"
+         }
+      ]
    },
    {
       "name": "Osh",
       "countryCode": "KG",
-      "stateCode": "O"
+      "stateCode": "O",
+      "locales": [
+         {
+            "AR": "أوش"
+         }
+      ]
    },
    {
       "name": "Uzgen",
       "countryCode": "KG",
-      "stateCode": "O"
+      "stateCode": "O",
+      "locales": [
+         {
+            "AR": "أوزجين"
+         }
+      ]
    },
    {
       "name": "Uzgen District",
       "countryCode": "KG",
-      "stateCode": "O"
+      "stateCode": "O",
+      "locales": [
+         {
+            "AR": "منطقة أوزجين"
+         }
+      ]
    }
 ]

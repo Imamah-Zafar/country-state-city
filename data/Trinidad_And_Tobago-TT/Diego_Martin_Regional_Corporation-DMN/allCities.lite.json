@@ -2,11 +2,21 @@
    {
       "name": "Petit Valley",
       "countryCode": "TT",
-      "stateCode": "DMN"
+      "stateCode": "DMN",
+      "locales": [
+         {
+            "AR": "وادي بيتي"
+         }
+      ]
    },
    {
       "name": "Ward of Diego Martin",
       "countryCode": "TT",
-      "stateCode": "DMN"
+      "stateCode": "DMN",
+      "locales": [
+         {
+            "AR": "جناح دييغو مارتن"
+         }
+      ]
    }
 ]

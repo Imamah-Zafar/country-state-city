@@ -2,6 +2,11 @@
    {
       "name": "Saint David’s",
       "countryCode": "GD",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "سانت ديفيد"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Melekeok Village",
       "countryCode": "PW",
-      "stateCode": "212"
+      "stateCode": "212",
+      "locales": [
+         {
+            "AR": "قرية مليكيوك"
+         }
+      ]
    }
 ]

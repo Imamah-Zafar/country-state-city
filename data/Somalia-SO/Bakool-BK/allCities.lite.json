@@ -2,21 +2,41 @@
    {
       "name": "Tayeeglow",
       "countryCode": "SO",
-      "stateCode": "BK"
+      "stateCode": "BK",
+      "locales": [
+         {
+            "AR": "تايجلو"
+         }
+      ]
    },
    {
       "name": "Waajid",
       "countryCode": "SO",
-      "stateCode": "BK"
+      "stateCode": "BK",
+      "locales": [
+         {
+            "AR": "واجد"
+         }
+      ]
    },
    {
       "name": "Xuddur",
       "countryCode": "SO",
-      "stateCode": "BK"
+      "stateCode": "BK",
+      "locales": [
+         {
+            "AR": "زودور"
+         }
+      ]
    },
    {
       "name": "Yeed",
       "countryCode": "SO",
-      "stateCode": "BK"
+      "stateCode": "BK",
+      "locales": [
+         {
+            "AR": "نعم"
+         }
+      ]
    }
 ]

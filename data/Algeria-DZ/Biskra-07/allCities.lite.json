@@ -2,31 +2,61 @@
    {
       "name": "Biskra",
       "countryCode": "DZ",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "بسكرة"
+         }
+      ]
    },
    {
       "name": "Oumache",
       "countryCode": "DZ",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "أوماتشي"
+         }
+      ]
    },
    {
       "name": "Sidi Khaled",
       "countryCode": "DZ",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "سيدي خالد"
+         }
+      ]
    },
    {
       "name": "Sidi Okba",
       "countryCode": "DZ",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "سيدي عقبة"
+         }
+      ]
    },
    {
       "name": "Tolga",
       "countryCode": "DZ",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "تولجا"
+         }
+      ]
    },
    {
       "name": "Zeribet el Oued",
       "countryCode": "DZ",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "زريبة الوادي"
+         }
+      ]
    }
 ]

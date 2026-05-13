@@ -4,195 +4,335 @@
       "isoCode": "01",
       "countryCode": "BG",
       "latitude": "42.02086140",
-      "longitude": "23.09433560"
+      "longitude": "23.09433560",
+      "locales": [
+         {
+            "AR": "مقاطعة بلاغويفغراد"
+         }
+      ]
    },
    {
       "name": "Burgas Province",
       "isoCode": "02",
       "countryCode": "BG",
       "latitude": "42.50480000",
-      "longitude": "27.46260790"
+      "longitude": "27.46260790",
+      "locales": [
+         {
+            "AR": "مقاطعة بورغاس"
+         }
+      ]
    },
    {
       "name": "Varna Province",
       "isoCode": "03",
       "countryCode": "BG",
       "latitude": "43.20464770",
-      "longitude": "27.91054880"
+      "longitude": "27.91054880",
+      "locales": [
+         {
+            "AR": "مقاطعة فارنا"
+         }
+      ]
    },
    {
       "name": "Veliko Tarnovo Province",
       "isoCode": "04",
       "countryCode": "BG",
       "latitude": "43.07565390",
-      "longitude": "25.61715000"
+      "longitude": "25.61715000",
+      "locales": [
+         {
+            "AR": "مقاطعة فيليكو تارنوفو"
+         }
+      ]
    },
    {
       "name": "Vidin Province",
       "isoCode": "05",
       "countryCode": "BG",
       "latitude": "43.99617390",
-      "longitude": "22.86795150"
+      "longitude": "22.86795150",
+      "locales": [
+         {
+            "AR": "مقاطعة فيدين"
+         }
+      ]
    },
    {
       "name": "Vratsa Province",
       "isoCode": "06",
       "countryCode": "BG",
       "latitude": "43.21018060",
-      "longitude": "23.55292100"
+      "longitude": "23.55292100",
+      "locales": [
+         {
+            "AR": "مقاطعة فراتسا"
+         }
+      ]
    },
    {
       "name": "Gabrovo Province",
       "isoCode": "07",
       "countryCode": "BG",
       "latitude": "42.86847000",
-      "longitude": "25.31688900"
+      "longitude": "25.31688900",
+      "locales": [
+         {
+            "AR": "مقاطعة غابروفو"
+         }
+      ]
    },
    {
       "name": "Dobrich Province",
       "isoCode": "08",
       "countryCode": "BG",
       "latitude": "43.57278600",
-      "longitude": "27.82728020"
+      "longitude": "27.82728020",
+      "locales": [
+         {
+            "AR": "مقاطعة دوبريتش"
+         }
+      ]
    },
    {
       "name": "Kardzhali Province",
       "isoCode": "09",
       "countryCode": "BG",
       "latitude": "41.63384160",
-      "longitude": "25.37766870"
+      "longitude": "25.37766870",
+      "locales": [
+         {
+            "AR": "مقاطعة كارجالي"
+         }
+      ]
    },
    {
       "name": "Kyustendil Province",
       "isoCode": "10",
       "countryCode": "BG",
       "latitude": "42.28687990",
-      "longitude": "22.69396350"
+      "longitude": "22.69396350",
+      "locales": [
+         {
+            "AR": "مقاطعة كيوستنديل"
+         }
+      ]
    },
    {
       "name": "Lovech Province",
       "isoCode": "11",
       "countryCode": "BG",
       "latitude": "43.13677980",
-      "longitude": "24.71393350"
+      "longitude": "24.71393350",
+      "locales": [
+         {
+            "AR": "مقاطعة لوفيتش"
+         }
+      ]
    },
    {
       "name": "Montana Province",
       "isoCode": "12",
       "countryCode": "BG",
       "latitude": "43.40851480",
-      "longitude": "23.22575890"
+      "longitude": "23.22575890",
+      "locales": [
+         {
+            "AR": "مقاطعة مونتانا"
+         }
+      ]
    },
    {
       "name": "Pazardzhik Province",
       "isoCode": "13",
       "countryCode": "BG",
       "latitude": "42.19275670",
-      "longitude": "24.33362260"
+      "longitude": "24.33362260",
+      "locales": [
+         {
+            "AR": "مقاطعة بازارجيك"
+         }
+      ]
    },
    {
       "name": "Pernik Province",
       "isoCode": "14",
       "countryCode": "BG",
       "latitude": "42.60519900",
-      "longitude": "23.03779160"
+      "longitude": "23.03779160",
+      "locales": [
+         {
+            "AR": "مقاطعة بيرنيك"
+         }
+      ]
    },
    {
       "name": "Pleven Province",
       "isoCode": "15",
       "countryCode": "BG",
       "latitude": "43.41701690",
-      "longitude": "24.60667080"
+      "longitude": "24.60667080",
+      "locales": [
+         {
+            "AR": "مقاطعة بلفن"
+         }
+      ]
    },
    {
       "name": "Plovdiv Province",
       "isoCode": "16",
       "countryCode": "BG",
       "latitude": "42.13540790",
-      "longitude": "24.74529040"
+      "longitude": "24.74529040",
+      "locales": [
+         {
+            "AR": "مقاطعة بلوفديف"
+         }
+      ]
    },
    {
       "name": "Razgrad Province",
       "isoCode": "17",
       "countryCode": "BG",
       "latitude": "43.52717050",
-      "longitude": "26.52412280"
+      "longitude": "26.52412280",
+      "locales": [
+         {
+            "AR": "مقاطعة رازجراد"
+         }
+      ]
    },
    {
       "name": "Ruse Province",
       "isoCode": "18",
       "countryCode": "BG",
       "latitude": "43.83559640",
-      "longitude": "25.96561440"
+      "longitude": "25.96561440",
+      "locales": [
+         {
+            "AR": "مقاطعة روس"
+         }
+      ]
    },
    {
       "name": "Silistra Province",
       "isoCode": "19",
       "countryCode": "BG",
       "latitude": "44.11471010",
-      "longitude": "27.26714540"
+      "longitude": "27.26714540",
+      "locales": [
+         {
+            "AR": "مقاطعة سيليسترا"
+         }
+      ]
    },
    {
       "name": "Sliven Province",
       "isoCode": "20",
       "countryCode": "BG",
       "latitude": "42.68167020",
-      "longitude": "26.32285690"
+      "longitude": "26.32285690",
+      "locales": [
+         {
+            "AR": "مقاطعة سليفن"
+         }
+      ]
    },
    {
       "name": "Smolyan Province",
       "isoCode": "21",
       "countryCode": "BG",
       "latitude": "41.57741480",
-      "longitude": "24.70108710"
+      "longitude": "24.70108710",
+      "locales": [
+         {
+            "AR": "مقاطعة سموليان"
+         }
+      ]
    },
    {
       "name": "Sofia City Province",
       "isoCode": "22",
       "countryCode": "BG",
       "latitude": "42.75701090",
-      "longitude": "23.45046830"
+      "longitude": "23.45046830",
+      "locales": [
+         {
+            "AR": "مقاطعة مدينة صوفيا"
+         }
+      ]
    },
    {
       "name": "Sofia Province",
       "isoCode": "23",
       "countryCode": "BG",
       "latitude": "42.67344000",
-      "longitude": "23.83349370"
+      "longitude": "23.83349370",
+      "locales": [
+         {
+            "AR": "مقاطعة صوفيا"
+         }
+      ]
    },
    {
       "name": "Stara Zagora Province",
       "isoCode": "24",
       "countryCode": "BG",
       "latitude": "42.42577090",
-      "longitude": "25.63448550"
+      "longitude": "25.63448550",
+      "locales": [
+         {
+            "AR": "مقاطعة ستارا زاكورة"
+         }
+      ]
    },
    {
       "name": "Targovishte Province",
       "isoCode": "25",
       "countryCode": "BG",
       "latitude": "43.24623490",
-      "longitude": "26.56912510"
+      "longitude": "26.56912510",
+      "locales": [
+         {
+            "AR": "مقاطعة تارغوفيشت"
+         }
+      ]
    },
    {
       "name": "Haskovo Province",
       "isoCode": "26",
       "countryCode": "BG",
       "latitude": "41.93441780",
-      "longitude": "25.55546720"
+      "longitude": "25.55546720",
+      "locales": [
+         {
+            "AR": "مقاطعة هاسكوفو"
+         }
+      ]
    },
    {
       "name": "Shumen",
       "isoCode": "27",
       "countryCode": "BG",
       "latitude": "43.27123980",
-      "longitude": "26.93612860"
+      "longitude": "26.93612860",
+      "locales": [
+         {
+            "AR": "شومن"
+         }
+      ]
    },
    {
       "name": "Yambol Province",
       "isoCode": "28",
       "countryCode": "BG",
       "latitude": "42.48414940",
-      "longitude": "26.50352960"
+      "longitude": "26.50352960",
+      "locales": [
+         {
+            "AR": "مقاطعة يامبول"
+         }
+      ]
    }
 ]

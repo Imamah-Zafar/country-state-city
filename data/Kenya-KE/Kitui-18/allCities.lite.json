@@ -2,11 +2,21 @@
    {
       "name": "Kitui",
       "countryCode": "KE",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "كيتوي"
+         }
+      ]
    },
    {
       "name": "Mwingi",
       "countryCode": "KE",
-      "stateCode": "18"
+      "stateCode": "18",
+      "locales": [
+         {
+            "AR": "موينجي"
+         }
+      ]
    }
 ]

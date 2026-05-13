@@ -2,11 +2,21 @@
    {
       "name": "Hithadhoo",
       "countryCode": "MV",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "هيثادهو"
+         }
+      ]
    },
    {
       "name": "Meedhoo",
       "countryCode": "MV",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "ميدهو"
+         }
+      ]
    }
 ]

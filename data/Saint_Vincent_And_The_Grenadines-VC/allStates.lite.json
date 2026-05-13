@@ -2,31 +2,61 @@
    {
       "name": "Charlotte Parish",
       "isoCode": "01",
-      "countryCode": "VC"
+      "countryCode": "VC",
+      "locales": [
+         {
+            "AR": "أبرشية شارلوت"
+         }
+      ]
    },
    {
       "name": "Saint Andrew Parish",
       "isoCode": "02",
-      "countryCode": "VC"
+      "countryCode": "VC",
+      "locales": [
+         {
+            "AR": "أبرشية القديس أندرو"
+         }
+      ]
    },
    {
       "name": "Saint David Parish",
       "isoCode": "03",
-      "countryCode": "VC"
+      "countryCode": "VC",
+      "locales": [
+         {
+            "AR": "أبرشية القديس ديفيد"
+         }
+      ]
    },
    {
       "name": "Saint George Parish",
       "isoCode": "04",
-      "countryCode": "VC"
+      "countryCode": "VC",
+      "locales": [
+         {
+            "AR": "أبرشية القديس جورج"
+         }
+      ]
    },
    {
       "name": "Saint Patrick Parish",
       "isoCode": "05",
-      "countryCode": "VC"
+      "countryCode": "VC",
+      "locales": [
+         {
+            "AR": "أبرشية القديس باتريك"
+         }
+      ]
    },
    {
       "name": "Grenadines Parish",
       "isoCode": "06",
-      "countryCode": "VC"
+      "countryCode": "VC",
+      "locales": [
+         {
+            "AR": "أبرشية غرينادين"
+         }
+      ]
    }
 ]

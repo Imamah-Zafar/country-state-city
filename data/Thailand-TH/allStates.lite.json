@@ -2,391 +2,781 @@
    {
       "name": "Bangkok",
       "isoCode": "10",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "بانكوك"
+         }
+      ]
    },
    {
       "name": "Samut Prakan",
       "isoCode": "11",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "ساموت براكان"
+         }
+      ]
    },
    {
       "name": "Nonthaburi",
       "isoCode": "12",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "نونثابوري"
+         }
+      ]
    },
    {
       "name": "Pathum Thani",
       "isoCode": "13",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "باثوم ثاني"
+         }
+      ]
    },
    {
       "name": "Phra Nakhon Si Ayutthaya",
       "isoCode": "14",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "فرا ناخون سي أيوثايا"
+         }
+      ]
    },
    {
       "name": "Ang Thong",
       "isoCode": "15",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "أنج ثونغ"
+         }
+      ]
    },
    {
       "name": "Lop Buri",
       "isoCode": "16",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "لوب بوري"
+         }
+      ]
    },
    {
       "name": "Sing Buri",
       "isoCode": "17",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "الغناء بوري"
+         }
+      ]
    },
    {
       "name": "Chai Nat",
       "isoCode": "18",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "تشاي نات"
+         }
+      ]
    },
    {
       "name": "Saraburi",
       "isoCode": "19",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "سارابوري"
+         }
+      ]
    },
    {
       "name": "Chon Buri",
       "isoCode": "20",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "تشون بوري"
+         }
+      ]
    },
    {
       "name": "Rayong",
       "isoCode": "21",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "رايونج"
+         }
+      ]
    },
    {
       "name": "Chanthaburi",
       "isoCode": "22",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "تشانثابوري"
+         }
+      ]
    },
    {
       "name": "Trat",
       "isoCode": "23",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "ترات"
+         }
+      ]
    },
    {
       "name": "Chachoengsao",
       "isoCode": "24",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "تشاشوينجساو"
+         }
+      ]
    },
    {
       "name": "Prachin Buri",
       "isoCode": "25",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "براشين بوري"
+         }
+      ]
    },
    {
       "name": "Nakhon Nayok",
       "isoCode": "26",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "ناخون نايوك"
+         }
+      ]
    },
    {
       "name": "Sa Kaeo",
       "isoCode": "27",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "سا كايو"
+         }
+      ]
    },
    {
       "name": "Nakhon Ratchasima",
       "isoCode": "30",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "ناخون راتشاسيما"
+         }
+      ]
    },
    {
       "name": "Buri Ram",
       "isoCode": "31",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "بوري رام"
+         }
+      ]
    },
    {
       "name": "Surin",
       "isoCode": "32",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "سورين"
+         }
+      ]
    },
    {
       "name": "Si Sa Ket",
       "isoCode": "33",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "سي سا كيت"
+         }
+      ]
    },
    {
       "name": "Ubon Ratchathani",
       "isoCode": "34",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "أوبون راتشاثاني"
+         }
+      ]
    },
    {
       "name": "Yasothon",
       "isoCode": "35",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "ياسوثون"
+         }
+      ]
    },
    {
       "name": "Chaiyaphum",
       "isoCode": "36",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "تشايافوم"
+         }
+      ]
    },
    {
       "name": "Amnat Charoen",
       "isoCode": "37",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "امنات شارون"
+         }
+      ]
    },
    {
       "name": "Bueng Kan",
       "isoCode": "38",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "بوينج كان"
+         }
+      ]
    },
    {
       "name": "Nong Bua Lam Phu",
       "isoCode": "39",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "نونج بوا لام فو"
+         }
+      ]
    },
    {
       "name": "Khon Kaen",
       "isoCode": "40",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "خون كاين"
+         }
+      ]
    },
    {
       "name": "Udon Thani",
       "isoCode": "41",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "أودون ثاني"
+         }
+      ]
    },
    {
       "name": "Loei",
       "isoCode": "42",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "لوي"
+         }
+      ]
    },
    {
       "name": "Nong Khai",
       "isoCode": "43",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "نونج خاي"
+         }
+      ]
    },
    {
       "name": "Maha Sarakham",
       "isoCode": "44",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "مها سارخام"
+         }
+      ]
    },
    {
       "name": "Roi Et",
       "isoCode": "45",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "روي إت"
+         }
+      ]
    },
    {
       "name": "Kalasin",
       "isoCode": "46",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "كالاسين"
+         }
+      ]
    },
    {
       "name": "Sakon Nakhon",
       "isoCode": "47",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "ساكون ناخون"
+         }
+      ]
    },
    {
       "name": "Nakhon Phanom",
       "isoCode": "48",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "ناخون فانوم"
+         }
+      ]
    },
    {
       "name": "Mukdahan",
       "isoCode": "49",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "موكداهان"
+         }
+      ]
    },
    {
       "name": "Chiang Mai",
       "isoCode": "50",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "شيانغ ماي"
+         }
+      ]
    },
    {
       "name": "Lamphun",
       "isoCode": "51",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "لامفون"
+         }
+      ]
    },
    {
       "name": "Lampang",
       "isoCode": "52",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "لامبانج"
+         }
+      ]
    },
    {
       "name": "Uttaradit",
       "isoCode": "53",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "أوتاراديت"
+         }
+      ]
    },
    {
       "name": "Phrae",
       "isoCode": "54",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "فراي"
+         }
+      ]
    },
    {
       "name": "Nan",
       "isoCode": "55",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "نان"
+         }
+      ]
    },
    {
       "name": "Phayao",
       "isoCode": "56",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "فاياو"
+         }
+      ]
    },
    {
       "name": "Chiang Rai",
       "isoCode": "57",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "شيانغ راي"
+         }
+      ]
    },
    {
       "name": "Mae Hong Son",
       "isoCode": "58",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "ماي هونغ سون"
+         }
+      ]
    },
    {
       "name": "Nakhon Sawan",
       "isoCode": "60",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "ناخون صوان"
+         }
+      ]
    },
    {
       "name": "Uthai Thani",
       "isoCode": "61",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "أوثاي ثاني"
+         }
+      ]
    },
    {
       "name": "Kamphaeng Phet",
       "isoCode": "62",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "كامفينج فيت"
+         }
+      ]
    },
    {
       "name": "Tak",
       "isoCode": "63",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "تاك"
+         }
+      ]
    },
    {
       "name": "Sukhothai",
       "isoCode": "64",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "سوخوثاي"
+         }
+      ]
    },
    {
       "name": "Phitsanulok",
       "isoCode": "65",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "فيتسانولوك"
+         }
+      ]
    },
    {
       "name": "Phichit",
       "isoCode": "66",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "فيشيت"
+         }
+      ]
    },
    {
       "name": "Phetchabun",
       "isoCode": "67",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "فيتشابون"
+         }
+      ]
    },
    {
       "name": "Ratchaburi",
       "isoCode": "70",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "راتشابوري"
+         }
+      ]
    },
    {
       "name": "Kanchanaburi",
       "isoCode": "71",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "كانشانابوري"
+         }
+      ]
    },
    {
       "name": "Suphan Buri",
       "isoCode": "72",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "سوفان بوري"
+         }
+      ]
    },
    {
       "name": "Nakhon Pathom",
       "isoCode": "73",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "ناخون باثوم"
+         }
+      ]
    },
    {
       "name": "Samut Sakhon",
       "isoCode": "74",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "ساموت ساخون"
+         }
+      ]
    },
    {
       "name": "Samut Songkhram",
       "isoCode": "75",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "ساموت سونجكرام"
+         }
+      ]
    },
    {
       "name": "Phetchaburi",
       "isoCode": "76",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "فيتشابوري"
+         }
+      ]
    },
    {
       "name": "Prachuap Khiri Khan",
       "isoCode": "77",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "براشواب خيري خان"
+         }
+      ]
    },
    {
       "name": "Nakhon Si Thammarat",
       "isoCode": "80",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "ناخون سي ثامارات"
+         }
+      ]
    },
    {
       "name": "Krabi",
       "isoCode": "81",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "كرابي"
+         }
+      ]
    },
    {
       "name": "Phangnga",
       "isoCode": "82",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "فانجنجا"
+         }
+      ]
    },
    {
       "name": "Phuket",
       "isoCode": "83",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "فوكيت"
+         }
+      ]
    },
    {
       "name": "Surat Thani",
       "isoCode": "84",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "سورات ثاني"
+         }
+      ]
    },
    {
       "name": "Ranong",
       "isoCode": "85",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "رانونج"
+         }
+      ]
    },
    {
       "name": "Chumphon",
       "isoCode": "86",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "شومفون"
+         }
+      ]
    },
    {
       "name": "Songkhla",
       "isoCode": "90",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "سونجخلا"
+         }
+      ]
    },
    {
       "name": "Satun",
       "isoCode": "91",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "ساتون"
+         }
+      ]
    },
    {
       "name": "Trang",
       "isoCode": "92",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "ترانج"
+         }
+      ]
    },
    {
       "name": "Phatthalung",
       "isoCode": "93",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "فاتثالونج"
+         }
+      ]
    },
    {
       "name": "Pattani",
       "isoCode": "94",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "باتاني"
+         }
+      ]
    },
    {
       "name": "Yala",
       "isoCode": "95",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "يالا"
+         }
+      ]
    },
    {
       "name": "Narathiwat",
       "isoCode": "96",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "ناراثيوات"
+         }
+      ]
    },
    {
       "name": "Pattaya",
       "isoCode": "S",
-      "countryCode": "TH"
+      "countryCode": "TH",
+      "locales": [
+         {
+            "AR": "باتايا"
+         }
+      ]
    }
 ]

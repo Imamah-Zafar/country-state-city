@@ -2,16 +2,31 @@
    {
       "name": "Cerrito",
       "countryCode": "PY",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "سيريتو"
+         }
+      ]
    },
    {
       "name": "General José Eduvigis Díaz",
       "countryCode": "PY",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "الجنرال خوسيه إدوفيجيس دياز"
+         }
+      ]
    },
    {
       "name": "Pilar",
       "countryCode": "PY",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "بيلار"
+         }
+      ]
    }
 ]

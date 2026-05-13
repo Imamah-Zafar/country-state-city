@@ -4,223 +4,383 @@
       "countryCode": "BW",
       "stateCode": "CE",
       "latitude": "-21.83270000",
-      "longitude": "28.72882000"
+      "longitude": "28.72882000",
+      "locales": [
+         {
+            "AR": "جوبوجانجو"
+         }
+      ]
    },
    {
       "name": "Gweta",
       "countryCode": "BW",
       "stateCode": "CE",
       "latitude": "-20.18333000",
-      "longitude": "25.23333000"
+      "longitude": "25.23333000",
+      "locales": [
+         {
+            "AR": "غويتا"
+         }
+      ]
    },
    {
       "name": "Kalamare",
       "countryCode": "BW",
       "stateCode": "CE",
       "latitude": "-22.93369000",
-      "longitude": "26.57032000"
+      "longitude": "26.57032000",
+      "locales": [
+         {
+            "AR": "كالاماري"
+         }
+      ]
    },
    {
       "name": "Letlhakane",
       "countryCode": "BW",
       "stateCode": "CE",
       "latitude": "-21.41494000",
-      "longitude": "25.59263000"
+      "longitude": "25.59263000",
+      "locales": [
+         {
+            "AR": "ليتلهاكان"
+         }
+      ]
    },
    {
       "name": "Letsheng",
       "countryCode": "BW",
       "stateCode": "CE",
       "latitude": "-22.66384000",
-      "longitude": "27.22390000"
+      "longitude": "27.22390000",
+      "locales": [
+         {
+            "AR": "ليتشينج"
+         }
+      ]
    },
    {
       "name": "Maapi",
       "countryCode": "BW",
       "stateCode": "CE",
       "latitude": "-22.75785000",
-      "longitude": "27.35001000"
+      "longitude": "27.35001000",
+      "locales": [
+         {
+            "AR": "ماابي"
+         }
+      ]
    },
    {
       "name": "Machaneng",
       "countryCode": "BW",
       "stateCode": "CE",
       "latitude": "-23.18621000",
-      "longitude": "27.48856000"
+      "longitude": "27.48856000",
+      "locales": [
+         {
+            "AR": "ماتشانينج"
+         }
+      ]
    },
    {
       "name": "Mahalapye",
       "countryCode": "BW",
       "stateCode": "CE",
       "latitude": "-23.10407000",
-      "longitude": "26.81421000"
+      "longitude": "26.81421000",
+      "locales": [
+         {
+            "AR": "ماهالابيي"
+         }
+      ]
    },
    {
       "name": "Makobeng",
       "countryCode": "BW",
       "stateCode": "CE",
       "latitude": "-22.99637000",
-      "longitude": "27.66766000"
+      "longitude": "27.66766000",
+      "locales": [
+         {
+            "AR": "ماكوبينج"
+         }
+      ]
    },
    {
       "name": "Makwata",
       "countryCode": "BW",
       "stateCode": "CE",
       "latitude": "-23.28333000",
-      "longitude": "27.30000000"
+      "longitude": "27.30000000",
+      "locales": [
+         {
+            "AR": "ماكواتا"
+         }
+      ]
    },
    {
       "name": "Mathakola",
       "countryCode": "BW",
       "stateCode": "CE",
       "latitude": "-22.72125000",
-      "longitude": "27.31057000"
+      "longitude": "27.31057000",
+      "locales": [
+         {
+            "AR": "ماثاكولا"
+         }
+      ]
    },
    {
       "name": "Mathambgwane",
       "countryCode": "BW",
       "stateCode": "CE",
       "latitude": "-20.99075000",
-      "longitude": "27.33158000"
+      "longitude": "27.33158000",
+      "locales": [
+         {
+            "AR": "ماثامبجواني"
+         }
+      ]
    },
    {
       "name": "Mathathane",
       "countryCode": "BW",
       "stateCode": "CE",
       "latitude": "-22.26875000",
-      "longitude": "28.74946000"
+      "longitude": "28.74946000",
+      "locales": [
+         {
+            "AR": "ماثاثان"
+         }
+      ]
    },
    {
       "name": "Maunatlala",
       "countryCode": "BW",
       "stateCode": "CE",
       "latitude": "-22.59701000",
-      "longitude": "27.63006000"
+      "longitude": "27.63006000",
+      "locales": [
+         {
+            "AR": "ماوناتلالا"
+         }
+      ]
    },
    {
       "name": "Mogapi",
       "countryCode": "BW",
       "stateCode": "CE",
       "latitude": "-22.32301000",
-      "longitude": "27.83492000"
+      "longitude": "27.83492000",
+      "locales": [
+         {
+            "AR": "موجابي"
+         }
+      ]
    },
    {
       "name": "Moijabana",
       "countryCode": "BW",
       "stateCode": "CE",
       "latitude": "-22.43333000",
-      "longitude": "26.41667000"
+      "longitude": "26.41667000",
+      "locales": [
+         {
+            "AR": "موجابانا"
+         }
+      ]
    },
    {
       "name": "Mookane",
       "countryCode": "BW",
       "stateCode": "CE",
       "latitude": "-23.68805000",
-      "longitude": "26.65948000"
+      "longitude": "26.65948000",
+      "locales": [
+         {
+            "AR": "موكان"
+         }
+      ]
    },
    {
       "name": "Mopipi",
       "countryCode": "BW",
       "stateCode": "CE",
       "latitude": "-21.18333000",
-      "longitude": "24.88333000"
+      "longitude": "24.88333000",
+      "locales": [
+         {
+            "AR": "موبيبي"
+         }
+      ]
    },
    {
       "name": "Mosetse",
       "countryCode": "BW",
       "stateCode": "CE",
       "latitude": "-20.75000000",
-      "longitude": "26.65000000"
+      "longitude": "26.65000000",
+      "locales": [
+         {
+            "AR": "موسيتسي"
+         }
+      ]
    },
    {
       "name": "Nata",
       "countryCode": "BW",
       "stateCode": "CE",
       "latitude": "-20.21667000",
-      "longitude": "26.18333000"
+      "longitude": "26.18333000",
+      "locales": [
+         {
+            "AR": "ناتا"
+         }
+      ]
    },
    {
       "name": "Orapa",
       "countryCode": "BW",
       "stateCode": "CE",
       "latitude": "-21.31150000",
-      "longitude": "25.37642000"
+      "longitude": "25.37642000",
+      "locales": [
+         {
+            "AR": "أورابا"
+         }
+      ]
    },
    {
       "name": "Palapye",
       "countryCode": "BW",
       "stateCode": "CE",
       "latitude": "-22.54605000",
-      "longitude": "27.12507000"
+      "longitude": "27.12507000",
+      "locales": [
+         {
+            "AR": "بالابي"
+         }
+      ]
    },
    {
       "name": "Pilikwe",
       "countryCode": "BW",
       "stateCode": "CE",
       "latitude": "-22.79904000",
-      "longitude": "27.19376000"
+      "longitude": "27.19376000",
+      "locales": [
+         {
+            "AR": "بيليكوي"
+         }
+      ]
    },
    {
       "name": "Rakops",
       "countryCode": "BW",
       "stateCode": "CE",
       "latitude": "-21.02257000",
-      "longitude": "24.36052000"
+      "longitude": "24.36052000",
+      "locales": [
+         {
+            "AR": "راكوبس"
+         }
+      ]
    },
    {
       "name": "Ramokgonami",
       "countryCode": "BW",
       "stateCode": "CE",
       "latitude": "-22.86450000",
-      "longitude": "27.42391000"
+      "longitude": "27.42391000",
+      "locales": [
+         {
+            "AR": "راموكجونامي"
+         }
+      ]
    },
    {
       "name": "Ratholo",
       "countryCode": "BW",
       "stateCode": "CE",
       "latitude": "-22.72454000",
-      "longitude": "27.57199000"
+      "longitude": "27.57199000",
+      "locales": [
+         {
+            "AR": "راثولو"
+         }
+      ]
    },
    {
       "name": "Sefophe",
       "countryCode": "BW",
       "stateCode": "CE",
       "latitude": "-22.18333000",
-      "longitude": "27.96667000"
+      "longitude": "27.96667000",
+      "locales": [
+         {
+            "AR": "سيفوفي"
+         }
+      ]
    },
    {
       "name": "Serowe",
       "countryCode": "BW",
       "stateCode": "CE",
       "latitude": "-22.38754000",
-      "longitude": "26.71077000"
+      "longitude": "26.71077000",
+      "locales": [
+         {
+            "AR": "سيروي"
+         }
+      ]
    },
    {
       "name": "Sua",
       "countryCode": "BW",
       "stateCode": "CE",
       "latitude": "-20.05000000",
-      "longitude": "26.20000000"
+      "longitude": "26.20000000",
+      "locales": [
+         {
+            "AR": "سوا"
+         }
+      ]
    },
    {
       "name": "Tamasane",
       "countryCode": "BW",
       "stateCode": "CE",
       "latitude": "-22.41840000",
-      "longitude": "27.40127000"
+      "longitude": "27.40127000",
+      "locales": [
+         {
+            "AR": "تاماسان"
+         }
+      ]
    },
    {
       "name": "Tobane",
       "countryCode": "BW",
       "stateCode": "CE",
       "latitude": "-21.95000000",
-      "longitude": "27.90000000"
+      "longitude": "27.90000000",
+      "locales": [
+         {
+            "AR": "توبان"
+         }
+      ]
    },
    {
       "name": "Tonota",
       "countryCode": "BW",
       "stateCode": "CE",
       "latitude": "-21.44236000",
-      "longitude": "27.46153000"
+      "longitude": "27.46153000",
+      "locales": [
+         {
+            "AR": "تونوتا"
+         }
+      ]
    }
 ]

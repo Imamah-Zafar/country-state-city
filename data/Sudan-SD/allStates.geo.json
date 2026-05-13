@@ -4,125 +4,215 @@
       "isoCode": "DC",
       "countryCode": "SD",
       "latitude": "14.37827470",
-      "longitude": "24.90422080"
+      "longitude": "24.90422080",
+      "locales": [
+         {
+            "AR": "وسط دارفور"
+         }
+      ]
    },
    {
       "name": "East Darfur",
       "isoCode": "DE",
       "countryCode": "SD",
       "latitude": "14.37827470",
-      "longitude": "24.90422080"
+      "longitude": "24.90422080",
+      "locales": [
+         {
+            "AR": "شرق دارفور"
+         }
+      ]
    },
    {
       "name": "North Darfur",
       "isoCode": "DN",
       "countryCode": "SD",
       "latitude": "15.76619690",
-      "longitude": "24.90422080"
+      "longitude": "24.90422080",
+      "locales": [
+         {
+            "AR": "شمال دارفور"
+         }
+      ]
    },
    {
       "name": "South Darfur",
       "isoCode": "DS",
       "countryCode": "SD",
       "latitude": "11.64886390",
-      "longitude": "24.90422080"
+      "longitude": "24.90422080",
+      "locales": [
+         {
+            "AR": "جنوب دارفور"
+         }
+      ]
    },
    {
       "name": "West Darfur",
       "isoCode": "DW",
       "countryCode": "SD",
       "latitude": "12.84635610",
-      "longitude": "23.00119890"
+      "longitude": "23.00119890",
+      "locales": [
+         {
+            "AR": "غرب دارفور"
+         }
+      ]
    },
    {
       "name": "Al Qadarif",
       "isoCode": "GD",
       "countryCode": "SD",
       "latitude": "14.02430700",
-      "longitude": "35.36856790"
+      "longitude": "35.36856790",
+      "locales": [
+         {
+            "AR": "القضارف"
+         }
+      ]
    },
    {
       "name": "West Kordofan",
       "isoCode": "GK",
       "countryCode": "SD",
       "latitude": "11.19901920",
-      "longitude": "29.41793240"
+      "longitude": "29.41793240",
+      "locales": [
+         {
+            "AR": "غرب كردفان"
+         }
+      ]
    },
    {
       "name": "Al Jazirah",
       "isoCode": "GZ",
       "countryCode": "SD",
       "latitude": "14.88596110",
-      "longitude": "33.43835300"
+      "longitude": "33.43835300",
+      "locales": [
+         {
+            "AR": "الجزيرة"
+         }
+      ]
    },
    {
       "name": "Kassala",
       "isoCode": "KA",
       "countryCode": "SD",
       "latitude": "15.45813320",
-      "longitude": "36.40396290"
+      "longitude": "36.40396290",
+      "locales": [
+         {
+            "AR": "كسلا"
+         }
+      ]
    },
    {
       "name": "Khartoum",
       "isoCode": "KH",
       "countryCode": "SD",
       "latitude": "15.50065440",
-      "longitude": "32.55989940"
+      "longitude": "32.55989940",
+      "locales": [
+         {
+            "AR": "الخرطوم"
+         }
+      ]
    },
    {
       "name": "North Kordofan",
       "isoCode": "KN",
       "countryCode": "SD",
       "latitude": "13.83064410",
-      "longitude": "29.41793240"
+      "longitude": "29.41793240",
+      "locales": [
+         {
+            "AR": "شمال كردفان"
+         }
+      ]
    },
    {
       "name": "South Kordofan",
       "isoCode": "KS",
       "countryCode": "SD",
       "latitude": "11.19901920",
-      "longitude": "29.41793240"
+      "longitude": "29.41793240",
+      "locales": [
+         {
+            "AR": "جنوب كردفان"
+         }
+      ]
    },
    {
       "name": "Blue Nile",
       "isoCode": "NB",
       "countryCode": "SD",
       "latitude": "47.59867300",
-      "longitude": "-122.33441900"
+      "longitude": "-122.33441900",
+      "locales": [
+         {
+            "AR": "النيل الأزرق"
+         }
+      ]
    },
    {
       "name": "Northern",
       "isoCode": "NO",
       "countryCode": "SD",
       "latitude": "38.06381700",
-      "longitude": "-84.46286480"
+      "longitude": "-84.46286480",
+      "locales": [
+         {
+            "AR": "شمالي"
+         }
+      ]
    },
    {
       "name": "River Nile",
       "isoCode": "NR",
       "countryCode": "SD",
       "latitude": "23.97275950",
-      "longitude": "32.87492060"
+      "longitude": "32.87492060",
+      "locales": [
+         {
+            "AR": "نهر النيل"
+         }
+      ]
    },
    {
       "name": "White Nile",
       "isoCode": "NW",
       "countryCode": "SD",
       "latitude": "9.33215160",
-      "longitude": "31.46153000"
+      "longitude": "31.46153000",
+      "locales": [
+         {
+            "AR": "النيل الأبيض"
+         }
+      ]
    },
    {
       "name": "Red Sea",
       "isoCode": "RS",
       "countryCode": "SD",
       "latitude": "20.28023200",
-      "longitude": "38.51257300"
+      "longitude": "38.51257300",
+      "locales": [
+         {
+            "AR": "البحر الأحمر"
+         }
+      ]
    },
    {
       "name": "Sennar",
       "isoCode": "SI",
       "countryCode": "SD",
       "latitude": "13.56746900",
-      "longitude": "33.56720450"
+      "longitude": "33.56720450",
+      "locales": [
+         {
+            "AR": "سنار"
+         }
+      ]
    }
 ]

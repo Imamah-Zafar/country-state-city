@@ -2,31 +2,61 @@
    {
       "name": "Ad Duraykīsh",
       "countryCode": "SY",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "الدريكيش"
+         }
+      ]
    },
    {
       "name": "Bāniyās",
       "countryCode": "SY",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "بانياس"
+         }
+      ]
    },
    {
       "name": "Kaff al-Jaa",
       "countryCode": "SY",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "كاف الجاع"
+         }
+      ]
    },
    {
       "name": "Safita District",
       "countryCode": "SY",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "منطقة صافيتا"
+         }
+      ]
    },
    {
       "name": "Satita",
       "countryCode": "SY",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "ساتيتا"
+         }
+      ]
    },
    {
       "name": "Tartouss",
       "countryCode": "SY",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "طرطوس"
+         }
+      ]
    }
 ]

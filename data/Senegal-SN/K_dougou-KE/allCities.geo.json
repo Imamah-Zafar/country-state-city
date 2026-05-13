@@ -4,27 +4,47 @@
       "countryCode": "SN",
       "stateCode": "KE",
       "latitude": "12.59971000",
-      "longitude": "-12.77619000"
+      "longitude": "-12.77619000",
+      "locales": [
+         {
+            "AR": "مقاطعة ساليماتا"
+         }
+      ]
    },
    {
       "name": "Kédougou",
       "countryCode": "SN",
       "stateCode": "KE",
       "latitude": "12.55561000",
-      "longitude": "-12.18076000"
+      "longitude": "-12.18076000",
+      "locales": [
+         {
+            "AR": "كيدوغو"
+         }
+      ]
    },
    {
       "name": "Kédougou Department",
       "countryCode": "SN",
       "stateCode": "KE",
       "latitude": "12.81716000",
-      "longitude": "-12.17834000"
+      "longitude": "-12.17834000",
+      "locales": [
+         {
+            "AR": "مديرية كيدوغو"
+         }
+      ]
    },
    {
       "name": "Saraya",
       "countryCode": "SN",
       "stateCode": "KE",
       "latitude": "13.00150000",
-      "longitude": "-11.79627000"
+      "longitude": "-11.79627000",
+      "locales": [
+         {
+            "AR": "سرايا"
+         }
+      ]
    }
 ]

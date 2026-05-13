@@ -2,11 +2,21 @@
    {
       "name": "Al Farwānīyah",
       "countryCode": "KW",
-      "stateCode": "FA"
+      "stateCode": "FA",
+      "locales": [
+         {
+            "AR": "الفروانية"
+         }
+      ]
    },
    {
       "name": "Janūb as Surrah",
       "countryCode": "KW",
-      "stateCode": "FA"
+      "stateCode": "FA",
+      "locales": [
+         {
+            "AR": "جنوب السرة"
+         }
+      ]
    }
 ]

@@ -2,16 +2,31 @@
    {
       "name": "Banikoara",
       "countryCode": "BJ",
-      "stateCode": "AL"
+      "stateCode": "AL",
+      "locales": [
+         {
+            "AR": "بانيكوارا"
+         }
+      ]
    },
    {
       "name": "Kandi",
       "countryCode": "BJ",
-      "stateCode": "AL"
+      "stateCode": "AL",
+      "locales": [
+         {
+            "AR": "كاندي"
+         }
+      ]
    },
    {
       "name": "Malanville",
       "countryCode": "BJ",
-      "stateCode": "AL"
+      "stateCode": "AL",
+      "locales": [
+         {
+            "AR": "مالانفيل"
+         }
+      ]
    }
 ]

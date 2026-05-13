@@ -4,34 +4,59 @@
       "countryCode": "BJ",
       "stateCode": "AQ",
       "latitude": "6.44852000",
-      "longitude": "2.35566000"
+      "longitude": "2.35566000",
+      "locales": [
+         {
+            "AR": "أبومي كالافي"
+         }
+      ]
    },
    {
       "name": "Allada",
       "countryCode": "BJ",
       "stateCode": "AQ",
       "latitude": "6.66547000",
-      "longitude": "2.15138000"
+      "longitude": "2.15138000",
+      "locales": [
+         {
+            "AR": "ألادا"
+         }
+      ]
    },
    {
       "name": "Hinvi",
       "countryCode": "BJ",
       "stateCode": "AQ",
       "latitude": "6.76667000",
-      "longitude": "2.16667000"
+      "longitude": "2.16667000",
+      "locales": [
+         {
+            "AR": "هينفي"
+         }
+      ]
    },
    {
       "name": "Hévié",
       "countryCode": "BJ",
       "stateCode": "AQ",
       "latitude": "6.41667000",
-      "longitude": "2.25000000"
+      "longitude": "2.25000000",
+      "locales": [
+         {
+            "AR": "هيفي"
+         }
+      ]
    },
    {
       "name": "Ouidah",
       "countryCode": "BJ",
       "stateCode": "AQ",
       "latitude": "6.36307000",
-      "longitude": "2.08506000"
+      "longitude": "2.08506000",
+      "locales": [
+         {
+            "AR": "عويدة"
+         }
+      ]
    }
 ]

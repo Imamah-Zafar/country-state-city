@@ -2,16 +2,31 @@
    {
       "name": "Beledweyne",
       "countryCode": "SO",
-      "stateCode": "HI"
+      "stateCode": "HI",
+      "locales": [
+         {
+            "AR": "بلدوين"
+         }
+      ]
    },
    {
       "name": "Buulobarde",
       "countryCode": "SO",
-      "stateCode": "HI"
+      "stateCode": "HI",
+      "locales": [
+         {
+            "AR": "بولوبارد"
+         }
+      ]
    },
    {
       "name": "Jalalaqsi",
       "countryCode": "SO",
-      "stateCode": "HI"
+      "stateCode": "HI",
+      "locales": [
+         {
+            "AR": "جلالاقسي"
+         }
+      ]
    }
 ]

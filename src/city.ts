@@ -7,8 +7,10 @@ const KEYS = [
 	"countryCode",
 	"stateCode",
 	"latitude",
-	"longitude"
-]
+	"longitude",
+];
+
+const KEYS_WITH_LOCALES = [...KEYS, 'locales'];
 
 let convertedCityList: ICity[] = [];
 // Get a list of all cities.
@@ -18,7 +20,23 @@ function getAllCities(keys: string[] = KEYS): ICity[] {
 	}
 
 	const cityJSON: string[][] = cityList;
-	convertedCityList = convertArrayToObject(keys ?? KEYS, cityJSON);
+	const effectiveKeys = cityJSON?.[0]?.length === KEYS_WITH_LOCALES.length ? KEYS_WITH_LOCALES : keys ?? KEYS;
+	convertedCityList = convertArrayToObject(effectiveKeys, cityJSON);
+	convertedCityList = convertedCityList.map((city) => {
+		const rawLocales = (city as unknown as { locales?: unknown }).locales;
+		if (typeof rawLocales !== 'string') {
+			return city;
+		}
+
+		try {
+			return {
+				...city,
+				locales: JSON.parse(rawLocales),
+			};
+		} catch (error) {
+			return city;
+		}
+	});
 	return (convertedCityList as unknown as ICity[])
 }
 

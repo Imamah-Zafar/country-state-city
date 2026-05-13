@@ -2,6 +2,11 @@
    {
       "name": "Imdina",
       "countryCode": "MT",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "إمدينا"
+         }
+      ]
    }
 ]

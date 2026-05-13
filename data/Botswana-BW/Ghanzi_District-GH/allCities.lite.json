@@ -2,11 +2,21 @@
    {
       "name": "Dekar",
       "countryCode": "BW",
-      "stateCode": "GH"
+      "stateCode": "GH",
+      "locales": [
+         {
+            "AR": "ديكار"
+         }
+      ]
    },
    {
       "name": "Ghanzi",
       "countryCode": "BW",
-      "stateCode": "GH"
+      "stateCode": "GH",
+      "locales": [
+         {
+            "AR": "غانزي"
+         }
+      ]
    }
 ]

@@ -2,46 +2,91 @@
    {
       "name": "Ampasimanolotra",
       "countryCode": "MG",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "أمباسيمانولوترا"
+         }
+      ]
    },
    {
       "name": "Andovoranto",
       "countryCode": "MG",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "أندوفورانتو"
+         }
+      ]
    },
    {
       "name": "Mahanoro",
       "countryCode": "MG",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "ماهانورو"
+         }
+      ]
    },
    {
       "name": "Mahavelona",
       "countryCode": "MG",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "ماهافيلونا"
+         }
+      ]
    },
    {
       "name": "Marolambo",
       "countryCode": "MG",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "مارولامبو"
+         }
+      ]
    },
    {
       "name": "Toamasina",
       "countryCode": "MG",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "تواماسينا"
+         }
+      ]
    },
    {
       "name": "Toamasina I",
       "countryCode": "MG",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "تواماسينا آي"
+         }
+      ]
    },
    {
       "name": "Toamasina II",
       "countryCode": "MG",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "تواماسينا الثاني"
+         }
+      ]
    },
    {
       "name": "Vohibinany",
       "countryCode": "MG",
-      "stateCode": "D"
+      "stateCode": "D",
+      "locales": [
+         {
+            "AR": "فوهيبيناني"
+         }
+      ]
    }
 ]

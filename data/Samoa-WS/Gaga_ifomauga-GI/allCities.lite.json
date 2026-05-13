@@ -2,11 +2,21 @@
    {
       "name": "Matavai",
       "countryCode": "WS",
-      "stateCode": "GI"
+      "stateCode": "GI",
+      "locales": [
+         {
+            "AR": "ماتافاي"
+         }
+      ]
    },
    {
       "name": "Safotu",
       "countryCode": "WS",
-      "stateCode": "GI"
+      "stateCode": "GI",
+      "locales": [
+         {
+            "AR": "سافوتو"
+         }
+      ]
    }
 ]

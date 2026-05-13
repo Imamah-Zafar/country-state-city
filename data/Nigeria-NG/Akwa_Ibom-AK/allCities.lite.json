@@ -2,26 +2,51 @@
    {
       "name": "Eket",
       "countryCode": "NG",
-      "stateCode": "AK"
+      "stateCode": "AK",
+      "locales": [
+         {
+            "AR": "إيكيت"
+         }
+      ]
    },
    {
       "name": "Esuk Oron",
       "countryCode": "NG",
-      "stateCode": "AK"
+      "stateCode": "AK",
+      "locales": [
+         {
+            "AR": "إسوك أورون"
+         }
+      ]
    },
    {
       "name": "Ikot Ekpene",
       "countryCode": "NG",
-      "stateCode": "AK"
+      "stateCode": "AK",
+      "locales": [
+         {
+            "AR": "إيكوت إكبين"
+         }
+      ]
    },
    {
       "name": "Itu",
       "countryCode": "NG",
-      "stateCode": "AK"
+      "stateCode": "AK",
+      "locales": [
+         {
+            "AR": "الاتحاد الدولي للاتصالات"
+         }
+      ]
    },
    {
       "name": "Uyo",
       "countryCode": "NG",
-      "stateCode": "AK"
+      "stateCode": "AK",
+      "locales": [
+         {
+            "AR": "أويو"
+         }
+      ]
    }
 ]

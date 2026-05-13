@@ -2,41 +2,81 @@
    {
       "name": "Beruniy",
       "countryCode": "UZ",
-      "stateCode": "QR"
+      "stateCode": "QR",
+      "locales": [
+         {
+            "AR": "بيروني"
+         }
+      ]
    },
    {
       "name": "Kegeyli Shahar",
       "countryCode": "UZ",
-      "stateCode": "QR"
+      "stateCode": "QR",
+      "locales": [
+         {
+            "AR": "كيجيلي شاهار"
+         }
+      ]
    },
    {
       "name": "Khŭjayli",
       "countryCode": "UZ",
-      "stateCode": "QR"
+      "stateCode": "QR",
+      "locales": [
+         {
+            "AR": "خجيلي"
+         }
+      ]
    },
    {
       "name": "Manghit",
       "countryCode": "UZ",
-      "stateCode": "QR"
+      "stateCode": "QR",
+      "locales": [
+         {
+            "AR": "مانغيت"
+         }
+      ]
    },
    {
       "name": "Mŭynoq",
       "countryCode": "UZ",
-      "stateCode": "QR"
+      "stateCode": "QR",
+      "locales": [
+         {
+            "AR": "مينوق"
+         }
+      ]
    },
    {
       "name": "Novyy Turtkul’",
       "countryCode": "UZ",
-      "stateCode": "QR"
+      "stateCode": "QR",
+      "locales": [
+         {
+            "AR": "نوفي تورتكول"
+         }
+      ]
    },
    {
       "name": "Nukus",
       "countryCode": "UZ",
-      "stateCode": "QR"
+      "stateCode": "QR",
+      "locales": [
+         {
+            "AR": "نوكوس"
+         }
+      ]
    },
    {
       "name": "Oltinko‘l",
       "countryCode": "UZ",
-      "stateCode": "QR"
+      "stateCode": "QR",
+      "locales": [
+         {
+            "AR": "أولتينكول"
+         }
+      ]
    }
 ]

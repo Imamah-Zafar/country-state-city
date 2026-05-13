@@ -4,216 +4,371 @@
       "countryCode": "YE",
       "stateCode": "HJ",
       "latitude": "16.02150000",
-      "longitude": "43.04850000"
+      "longitude": "43.04850000",
+      "locales": [
+         {
+            "AR": "القيمة المطلقة"
+         }
+      ]
    },
    {
       "name": "Aflah Al Yaman",
       "countryCode": "YE",
       "stateCode": "HJ",
       "latitude": "15.97890000",
-      "longitude": "43.41110000"
+      "longitude": "43.41110000",
+      "locales": [
+         {
+            "AR": "أفلح اليمان"
+         }
+      ]
    },
    {
       "name": "Aflah Ash Shawm",
       "countryCode": "YE",
       "stateCode": "HJ",
       "latitude": "16.05280000",
-      "longitude": "43.41200000"
+      "longitude": "43.41200000",
+      "locales": [
+         {
+            "AR": "أفلح الشوم"
+         }
+      ]
    },
    {
       "name": "Al Jamimah",
       "countryCode": "YE",
       "stateCode": "HJ",
       "latitude": "16.02840000",
-      "longitude": "43.52970000"
+      "longitude": "43.52970000",
+      "locales": [
+         {
+            "AR": "الجامعة"
+         }
+      ]
    },
    {
       "name": "Al Maghrabah",
       "countryCode": "YE",
       "stateCode": "HJ",
       "latitude": "15.89370000",
-      "longitude": "43.60910000"
+      "longitude": "43.60910000",
+      "locales": [
+         {
+            "AR": "المغربة"
+         }
+      ]
    },
    {
       "name": "Al Mahabishah",
       "countryCode": "YE",
       "stateCode": "HJ",
       "latitude": "15.92870000",
-      "longitude": "43.44800000"
+      "longitude": "43.44800000",
+      "locales": [
+         {
+            "AR": "المحبشة"
+         }
+      ]
    },
    {
       "name": "Al Miftah",
       "countryCode": "YE",
       "stateCode": "HJ",
       "latitude": "15.96100000",
-      "longitude": "43.51470000"
+      "longitude": "43.51470000",
+      "locales": [
+         {
+            "AR": "المفتاح"
+         }
+      ]
    },
    {
       "name": "Ash Shaghadirah",
       "countryCode": "YE",
       "stateCode": "HJ",
       "latitude": "15.60610000",
-      "longitude": "43.49920000"
+      "longitude": "43.49920000",
+      "locales": [
+         {
+            "AR": "الشغديرة"
+         }
+      ]
    },
    {
       "name": "Ash Shahil",
       "countryCode": "YE",
       "stateCode": "HJ",
       "latitude": "15.85530000",
-      "longitude": "43.45160000"
+      "longitude": "43.45160000",
+      "locales": [
+         {
+            "AR": "أش شهيل"
+         }
+      ]
    },
    {
       "name": "Aslem",
       "countryCode": "YE",
       "stateCode": "HJ",
       "latitude": "16.06000000",
-      "longitude": "43.29390000"
+      "longitude": "43.29390000",
+      "locales": [
+         {
+            "AR": "أسلم"
+         }
+      ]
    },
    {
       "name": "Bakil Al Mir",
       "countryCode": "YE",
       "stateCode": "HJ",
       "latitude": "16.50690000",
-      "longitude": "43.36150000"
+      "longitude": "43.36150000",
+      "locales": [
+         {
+            "AR": "بكيل المير"
+         }
+      ]
    },
    {
       "name": "Bani Al Awam",
       "countryCode": "YE",
       "stateCode": "HJ",
       "latitude": "15.58100000",
-      "longitude": "43.60790000"
+      "longitude": "43.60790000",
+      "locales": [
+         {
+            "AR": "بني العوام"
+         }
+      ]
    },
    {
       "name": "Bani Qa'is",
       "countryCode": "YE",
       "stateCode": "HJ",
       "latitude": "15.63460000",
-      "longitude": "43.33720000"
+      "longitude": "43.33720000",
+      "locales": [
+         {
+            "AR": "بني قيس"
+         }
+      ]
    },
    {
       "name": "Banī al ‘Awwām",
       "countryCode": "YE",
       "stateCode": "HJ",
       "latitude": "15.58119000",
-      "longitude": "43.58727000"
+      "longitude": "43.58727000",
+      "locales": [
+         {
+            "AR": "بني العوام"
+         }
+      ]
    },
    {
       "name": "Hajjah",
       "countryCode": "YE",
       "stateCode": "HJ",
       "latitude": "15.68160000",
-      "longitude": "43.44996000"
+      "longitude": "43.44996000",
+      "locales": [
+         {
+            "AR": "حجة"
+         }
+      ]
    },
    {
       "name": "Harad District",
       "countryCode": "YE",
       "stateCode": "HJ",
       "latitude": "16.40447000",
-      "longitude": "43.07739000"
+      "longitude": "43.07739000",
+      "locales": [
+         {
+            "AR": "منطقة حرض"
+         }
+      ]
    },
    {
       "name": "Hayran",
       "countryCode": "YE",
       "stateCode": "HJ",
       "latitude": "16.25080000",
-      "longitude": "43.05990000"
+      "longitude": "43.05990000",
+      "locales": [
+         {
+            "AR": "حيران"
+         }
+      ]
    },
    {
       "name": "Khayran Al Muharraq",
       "countryCode": "YE",
       "stateCode": "HJ",
       "latitude": "16.08964000",
-      "longitude": "43.35755000"
+      "longitude": "43.35755000",
+      "locales": [
+         {
+            "AR": "خيران المحرق"
+         }
+      ]
    },
    {
       "name": "Ku'aydinah",
       "countryCode": "YE",
       "stateCode": "HJ",
       "latitude": "15.81830000",
-      "longitude": "43.35990000"
+      "longitude": "43.35990000",
+      "locales": [
+         {
+            "AR": "كعيدينة"
+         }
+      ]
    },
    {
       "name": "Kuhlan Affar",
       "countryCode": "YE",
       "stateCode": "HJ",
       "latitude": "15.75540000",
-      "longitude": "43.69700000"
+      "longitude": "43.69700000",
+      "locales": [
+         {
+            "AR": "كوهلان عفار"
+         }
+      ]
    },
    {
       "name": "Kuhlan Ash Sharaf",
       "countryCode": "YE",
       "stateCode": "HJ",
       "latitude": "16.02310000",
-      "longitude": "43.48630000"
+      "longitude": "43.48630000",
+      "locales": [
+         {
+            "AR": "كوهلان الشرف"
+         }
+      ]
    },
    {
       "name": "Kushar",
       "countryCode": "YE",
       "stateCode": "HJ",
       "latitude": "16.17090000",
-      "longitude": "43.47200000"
+      "longitude": "43.47200000",
+      "locales": [
+         {
+            "AR": "كشر"
+         }
+      ]
    },
    {
       "name": "Mabyan",
       "countryCode": "YE",
       "stateCode": "HJ",
       "latitude": "15.77170000",
-      "longitude": "43.55100000"
+      "longitude": "43.55100000",
+      "locales": [
+         {
+            "AR": "مابيان"
+         }
+      ]
    },
    {
       "name": "Midi",
       "countryCode": "YE",
       "stateCode": "HJ",
       "latitude": "16.19202000",
-      "longitude": "42.88913000"
+      "longitude": "42.88913000",
+      "locales": [
+         {
+            "AR": "ميدي"
+         }
+      ]
    },
    {
       "name": "Mustaba",
       "countryCode": "YE",
       "stateCode": "HJ",
       "latitude": "16.27360000",
-      "longitude": "43.26850000"
+      "longitude": "43.26850000",
+      "locales": [
+         {
+            "AR": "مصطفى"
+         }
+      ]
    },
    {
       "name": "Najrah",
       "countryCode": "YE",
       "stateCode": "HJ",
       "latitude": "15.65270000",
-      "longitude": "43.54520000"
+      "longitude": "43.54520000",
+      "locales": [
+         {
+            "AR": "نجره"
+         }
+      ]
    },
    {
       "name": "Qafl Shamer",
       "countryCode": "YE",
       "stateCode": "HJ",
       "latitude": "15.90870000",
-      "longitude": "43.36400000"
+      "longitude": "43.36400000",
+      "locales": [
+         {
+            "AR": "قفل شمر"
+         }
+      ]
    },
    {
       "name": "Qarah",
       "countryCode": "YE",
       "stateCode": "HJ",
       "latitude": "16.40190000",
-      "longitude": "43.47400000"
+      "longitude": "43.47400000",
+      "locales": [
+         {
+            "AR": "قارة"
+         }
+      ]
    },
    {
       "name": "Sharas",
       "countryCode": "YE",
       "stateCode": "HJ",
       "latitude": "15.72860000",
-      "longitude": "43.65460000"
+      "longitude": "43.65460000",
+      "locales": [
+         {
+            "AR": "شاراس"
+         }
+      ]
    },
    {
       "name": "Wadhrah",
       "countryCode": "YE",
       "stateCode": "HJ",
       "latitude": "15.71420000",
-      "longitude": "43.46670000"
+      "longitude": "43.46670000",
+      "locales": [
+         {
+            "AR": "ودرة"
+         }
+      ]
    },
    {
       "name": "Washḩah",
       "countryCode": "YE",
       "stateCode": "HJ",
       "latitude": "16.32158000",
-      "longitude": "43.37555000"
+      "longitude": "43.37555000",
+      "locales": [
+         {
+            "AR": "وشحة"
+         }
+      ]
    }
 ]

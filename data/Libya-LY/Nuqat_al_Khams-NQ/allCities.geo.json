@@ -4,20 +4,35 @@
       "countryCode": "LY",
       "stateCode": "NQ",
       "latitude": "32.75718000",
-      "longitude": "12.37633000"
+      "longitude": "12.37633000",
+      "locales": [
+         {
+            "AR": "العجيلات"
+         }
+      ]
    },
    {
       "name": "Zalţan",
       "countryCode": "LY",
       "stateCode": "NQ",
       "latitude": "32.94699000",
-      "longitude": "11.86668000"
+      "longitude": "11.86668000",
+      "locales": [
+         {
+            "AR": "زالتان"
+         }
+      ]
    },
    {
       "name": "Zuwārah",
       "countryCode": "LY",
       "stateCode": "NQ",
       "latitude": "32.93120000",
-      "longitude": "12.08199000"
+      "longitude": "12.08199000",
+      "locales": [
+         {
+            "AR": "زوارة"
+         }
+      ]
    }
 ]

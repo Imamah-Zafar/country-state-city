@@ -2,6 +2,11 @@
    {
       "name": "Fonadhoo",
       "countryCode": "MV",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "فونادهو"
+         }
+      ]
    }
 ]

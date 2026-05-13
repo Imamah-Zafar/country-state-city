@@ -2,56 +2,111 @@
    {
       "name": "Ardino",
       "countryCode": "BG",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "اردينو"
+         }
+      ]
    },
    {
       "name": "Dzhebel",
       "countryCode": "BG",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "جيبل"
+         }
+      ]
    },
    {
       "name": "Kardzhali",
       "countryCode": "BG",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "كارجالي"
+         }
+      ]
    },
    {
       "name": "Kirkovo",
       "countryCode": "BG",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "كيركوفو"
+         }
+      ]
    },
    {
       "name": "Krumovgrad",
       "countryCode": "BG",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "كروموفغراد"
+         }
+      ]
    },
    {
       "name": "Obshtina Ardino",
       "countryCode": "BG",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "اوبشتينا اردينو"
+         }
+      ]
    },
    {
       "name": "Obshtina Chernoochene",
       "countryCode": "BG",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "أوبشتينا تشيرنوشين"
+         }
+      ]
    },
    {
       "name": "Obshtina Dzhebel",
       "countryCode": "BG",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "أوبشتينا دجيبيل"
+         }
+      ]
    },
    {
       "name": "Obshtina Kardzhali",
       "countryCode": "BG",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "أوبشتينا كاردجالي"
+         }
+      ]
    },
    {
       "name": "Obshtina Kirkovo",
       "countryCode": "BG",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "أوبشتينا كيركوفو"
+         }
+      ]
    },
    {
       "name": "Obshtina Momchilgrad",
       "countryCode": "BG",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "أوبشتينا مومشيلغراد"
+         }
+      ]
    }
 ]

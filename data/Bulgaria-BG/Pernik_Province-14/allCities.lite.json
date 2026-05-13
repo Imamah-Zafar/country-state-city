@@ -2,51 +2,101 @@
    {
       "name": "Batanovtsi",
       "countryCode": "BG",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "باتانوفتسي"
+         }
+      ]
    },
    {
       "name": "Breznik",
       "countryCode": "BG",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "بريزنيك"
+         }
+      ]
    },
    {
       "name": "Obshtina Kovachevtsi",
       "countryCode": "BG",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "أوبشتينا كوفاتشيفتسي"
+         }
+      ]
    },
    {
       "name": "Obshtina Pernik",
       "countryCode": "BG",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "أوبشتينا بيرنيك"
+         }
+      ]
    },
    {
       "name": "Obshtina Radomir",
       "countryCode": "BG",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "أوبشتينا رادومير"
+         }
+      ]
    },
    {
       "name": "Obshtina Zemen",
       "countryCode": "BG",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "أوبشتينا زيمين"
+         }
+      ]
    },
    {
       "name": "Pernik",
       "countryCode": "BG",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "بيرنيك"
+         }
+      ]
    },
    {
       "name": "Radomir",
       "countryCode": "BG",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "رادومير"
+         }
+      ]
    },
    {
       "name": "Tran",
       "countryCode": "BG",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "تران"
+         }
+      ]
    },
    {
       "name": "Zemen",
       "countryCode": "BG",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "زيمين"
+         }
+      ]
    }
 ]

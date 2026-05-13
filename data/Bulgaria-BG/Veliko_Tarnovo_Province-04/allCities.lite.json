@@ -2,121 +2,241 @@
    {
       "name": "Byala Cherkva",
       "countryCode": "BG",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "بيالا تشيركفا"
+         }
+      ]
    },
    {
       "name": "Debelets",
       "countryCode": "BG",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "ديبيليتس"
+         }
+      ]
    },
    {
       "name": "Elena",
       "countryCode": "BG",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "ايلينا"
+         }
+      ]
    },
    {
       "name": "Gorna Oryahovitsa",
       "countryCode": "BG",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "جورنا اورياهوفيتسا"
+         }
+      ]
    },
    {
       "name": "Kilifarevo",
       "countryCode": "BG",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "كيليفاريفو"
+         }
+      ]
    },
    {
       "name": "Lyaskovets",
       "countryCode": "BG",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "لياسكوفيتس"
+         }
+      ]
    },
    {
       "name": "Obshtina Elena",
       "countryCode": "BG",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "اوبشتينا ايلينا"
+         }
+      ]
    },
    {
       "name": "Obshtina Gorna Oryahovitsa",
       "countryCode": "BG",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "أوبشتينا جورنا أورياهوفيتسا"
+         }
+      ]
    },
    {
       "name": "Obshtina Lyaskovets",
       "countryCode": "BG",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "أوبشتينا لياسكوفيتس"
+         }
+      ]
    },
    {
       "name": "Obshtina Pavlikeni",
       "countryCode": "BG",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "أوبشتينا بافليكيني"
+         }
+      ]
    },
    {
       "name": "Obshtina Polski Trambesh",
       "countryCode": "BG",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "أوبشتينا بولسكي ترامبيش"
+         }
+      ]
    },
    {
       "name": "Obshtina Strazhitsa",
       "countryCode": "BG",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "أوبشتينا ستراجيتسا"
+         }
+      ]
    },
    {
       "name": "Obshtina Suhindol",
       "countryCode": "BG",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "اوبشتينا سوهيندول"
+         }
+      ]
    },
    {
       "name": "Obshtina Svishtov",
       "countryCode": "BG",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "أوبشتينا سفيشتوف"
+         }
+      ]
    },
    {
       "name": "Obshtina Veliko Tŭrnovo",
       "countryCode": "BG",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "أوبشتينا فيليكو ترنوفو"
+         }
+      ]
    },
    {
       "name": "Obshtina Zlataritsa",
       "countryCode": "BG",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "أوبشتينا زلاتاريتسا"
+         }
+      ]
    },
    {
       "name": "Parvomaytsi",
       "countryCode": "BG",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "بارفومايتسي"
+         }
+      ]
    },
    {
       "name": "Pavlikeni",
       "countryCode": "BG",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "بافليكيني"
+         }
+      ]
    },
    {
       "name": "Polski Trambesh",
       "countryCode": "BG",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "بولسكي ترامبيش"
+         }
+      ]
    },
    {
       "name": "Strazhitsa",
       "countryCode": "BG",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "ستراجيتسا"
+         }
+      ]
    },
    {
       "name": "Suhindol",
       "countryCode": "BG",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "سوهيندول"
+         }
+      ]
    },
    {
       "name": "Svishtov",
       "countryCode": "BG",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "سفيشتوف"
+         }
+      ]
    },
    {
       "name": "Veliko Tŭrnovo",
       "countryCode": "BG",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "فيليكو ترنوفو"
+         }
+      ]
    },
    {
       "name": "Zlataritsa",
       "countryCode": "BG",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "زلاتاريتسا"
+         }
+      ]
    }
 ]

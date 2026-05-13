@@ -4,34 +4,59 @@
       "countryCode": "MK",
       "stateCode": "75",
       "latitude": "42.10711000",
-      "longitude": "21.10810000"
+      "longitude": "21.10810000",
+      "locales": [
+         {
+            "AR": "نيراستي"
+         }
+      ]
    },
    {
       "name": "Orashac",
       "countryCode": "MK",
       "stateCode": "75",
       "latitude": "42.06250000",
-      "longitude": "21.79972000"
+      "longitude": "21.79972000",
+      "locales": [
+         {
+            "AR": "أوراشاك"
+         }
+      ]
    },
    {
       "name": "Pršovce",
       "countryCode": "MK",
       "stateCode": "75",
       "latitude": "42.08336000",
-      "longitude": "21.05994000"
+      "longitude": "21.05994000",
+      "locales": [
+         {
+            "AR": "برشوفسي"
+         }
+      ]
    },
    {
       "name": "Slatino",
       "countryCode": "MK",
       "stateCode": "75",
       "latitude": "42.06784000",
-      "longitude": "21.03902000"
+      "longitude": "21.03902000",
+      "locales": [
+         {
+            "AR": "سلاتينو"
+         }
+      ]
    },
    {
       "name": "Tearce",
       "countryCode": "MK",
       "stateCode": "75",
       "latitude": "42.07666000",
-      "longitude": "21.05310000"
+      "longitude": "21.05310000",
+      "locales": [
+         {
+            "AR": "تيريس"
+         }
+      ]
    }
 ]

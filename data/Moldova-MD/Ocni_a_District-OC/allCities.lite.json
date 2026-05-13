@@ -2,11 +2,21 @@
    {
       "name": "Ocniţa",
       "countryCode": "MD",
-      "stateCode": "OC"
+      "stateCode": "OC",
+      "locales": [
+         {
+            "AR": "أوكنيتا"
+         }
+      ]
    },
    {
       "name": "Otaci",
       "countryCode": "MD",
-      "stateCode": "OC"
+      "stateCode": "OC",
+      "locales": [
+         {
+            "AR": "أوتاسي"
+         }
+      ]
    }
 ]

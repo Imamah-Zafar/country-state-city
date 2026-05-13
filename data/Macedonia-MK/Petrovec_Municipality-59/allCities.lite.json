@@ -2,11 +2,21 @@
    {
       "name": "Sredno Konjare",
       "countryCode": "MK",
-      "stateCode": "59"
+      "stateCode": "59",
+      "locales": [
+         {
+            "AR": "سريدنو كونجاري"
+         }
+      ]
    },
    {
       "name": "Петровец",
       "countryCode": "MK",
-      "stateCode": "59"
+      "stateCode": "59",
+      "locales": [
+         {
+            "AR": "بتروفيتس"
+         }
+      ]
    }
 ]

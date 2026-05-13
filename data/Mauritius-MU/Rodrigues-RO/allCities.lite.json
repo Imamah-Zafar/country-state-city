@@ -2,11 +2,21 @@
    {
       "name": "Baie aux Huîtres",
       "countryCode": "MU",
-      "stateCode": "RO"
+      "stateCode": "RO",
+      "locales": [
+         {
+            "AR": "باي أوكس هوتريس"
+         }
+      ]
    },
    {
       "name": "Port Mathurin",
       "countryCode": "MU",
-      "stateCode": "RO"
+      "stateCode": "RO",
+      "locales": [
+         {
+            "AR": "بورت ماثورين"
+         }
+      ]
    }
 ]

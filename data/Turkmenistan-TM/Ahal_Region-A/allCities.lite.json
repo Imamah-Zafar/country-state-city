@@ -2,31 +2,61 @@
    {
       "name": "Abadan",
       "countryCode": "TM",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "عبادان"
+         }
+      ]
    },
    {
       "name": "Annau",
       "countryCode": "TM",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "أناو"
+         }
+      ]
    },
    {
       "name": "Arçabil",
       "countryCode": "TM",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "أركابيل"
+         }
+      ]
    },
    {
       "name": "Baharly",
       "countryCode": "TM",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "بحرلي"
+         }
+      ]
    },
    {
       "name": "Kaka",
       "countryCode": "TM",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "كاكا"
+         }
+      ]
    },
    {
       "name": "Tejen",
       "countryCode": "TM",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "تيجين"
+         }
+      ]
    }
 ]

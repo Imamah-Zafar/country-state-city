@@ -2,6 +2,11 @@
    {
       "name": "Kuala Lumpur",
       "countryCode": "MY",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "كوالا لمبور"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Zwedru",
       "countryCode": "LR",
-      "stateCode": "GG"
+      "stateCode": "GG",
+      "locales": [
+         {
+            "AR": "زويدرو"
+         }
+      ]
    }
 ]

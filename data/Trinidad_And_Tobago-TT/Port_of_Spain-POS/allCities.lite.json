@@ -2,11 +2,21 @@
    {
       "name": "Mucurapo",
       "countryCode": "TT",
-      "stateCode": "POS"
+      "stateCode": "POS",
+      "locales": [
+         {
+            "AR": "موكورابو"
+         }
+      ]
    },
    {
       "name": "Port of Spain",
       "countryCode": "TT",
-      "stateCode": "POS"
+      "stateCode": "POS",
+      "locales": [
+         {
+            "AR": "ميناء اسبانيا"
+         }
+      ]
    }
 ]

@@ -2,21 +2,41 @@
    {
       "name": "Ijivitari",
       "countryCode": "PG",
-      "stateCode": "NPP"
+      "stateCode": "NPP",
+      "locales": [
+         {
+            "AR": "إيجيفيتاري"
+         }
+      ]
    },
    {
       "name": "Kokoda",
       "countryCode": "PG",
-      "stateCode": "NPP"
+      "stateCode": "NPP",
+      "locales": [
+         {
+            "AR": "كوكودا"
+         }
+      ]
    },
    {
       "name": "Popondetta",
       "countryCode": "PG",
-      "stateCode": "NPP"
+      "stateCode": "NPP",
+      "locales": [
+         {
+            "AR": "بوبونديتا"
+         }
+      ]
    },
    {
       "name": "Sohe",
       "countryCode": "PG",
-      "stateCode": "NPP"
+      "stateCode": "NPP",
+      "locales": [
+         {
+            "AR": "سوهي"
+         }
+      ]
    }
 ]

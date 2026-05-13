@@ -2,16 +2,31 @@
    {
       "name": "El Fasher",
       "countryCode": "SD",
-      "stateCode": "DN"
+      "stateCode": "DN",
+      "locales": [
+         {
+            "AR": "الفاشر"
+         }
+      ]
    },
    {
       "name": "Kutum",
       "countryCode": "SD",
-      "stateCode": "DN"
+      "stateCode": "DN",
+      "locales": [
+         {
+            "AR": "كتم"
+         }
+      ]
    },
    {
       "name": "Umm Kaddadah",
       "countryCode": "SD",
-      "stateCode": "DN"
+      "stateCode": "DN",
+      "locales": [
+         {
+            "AR": "ام كدادة"
+         }
+      ]
    }
 ]

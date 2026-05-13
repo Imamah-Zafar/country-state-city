@@ -2,16 +2,31 @@
    {
       "name": "Cantemir",
       "countryCode": "MD",
-      "stateCode": "CT"
+      "stateCode": "CT",
+      "locales": [
+         {
+            "AR": "كانتيمير"
+         }
+      ]
    },
    {
       "name": "Iargara",
       "countryCode": "MD",
-      "stateCode": "CT"
+      "stateCode": "CT",
+      "locales": [
+         {
+            "AR": "يارجارا"
+         }
+      ]
    },
    {
       "name": "Vişniovca",
       "countryCode": "MD",
-      "stateCode": "CT"
+      "stateCode": "CT",
+      "locales": [
+         {
+            "AR": "فيشنيوفكا"
+         }
+      ]
    }
 ]

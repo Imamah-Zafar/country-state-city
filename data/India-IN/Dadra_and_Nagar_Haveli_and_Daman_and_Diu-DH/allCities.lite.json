@@ -2,36 +2,71 @@
    {
       "name": "Amli",
       "countryCode": "IN",
-      "stateCode": "DH"
+      "stateCode": "DH",
+      "locales": [
+         {
+            "AR": "أملي"
+         }
+      ]
    },
    {
       "name": "Dadra",
       "countryCode": "IN",
-      "stateCode": "DH"
+      "stateCode": "DH",
+      "locales": [
+         {
+            "AR": "دادرا"
+         }
+      ]
    },
    {
       "name": "Dadra & Nagar Haveli",
       "countryCode": "IN",
-      "stateCode": "DH"
+      "stateCode": "DH",
+      "locales": [
+         {
+            "AR": "دادرا ونجار هافيلي"
+         }
+      ]
    },
    {
       "name": "Daman",
       "countryCode": "IN",
-      "stateCode": "DH"
+      "stateCode": "DH",
+      "locales": [
+         {
+            "AR": "ضمان"
+         }
+      ]
    },
    {
       "name": "Daman District",
       "countryCode": "IN",
-      "stateCode": "DH"
+      "stateCode": "DH",
+      "locales": [
+         {
+            "AR": "منطقة الدمان"
+         }
+      ]
    },
    {
       "name": "Diu",
       "countryCode": "IN",
-      "stateCode": "DH"
+      "stateCode": "DH",
+      "locales": [
+         {
+            "AR": "ديو"
+         }
+      ]
    },
    {
       "name": "Silvassa",
       "countryCode": "IN",
-      "stateCode": "DH"
+      "stateCode": "DH",
+      "locales": [
+         {
+            "AR": "سيلفاسا"
+         }
+      ]
    }
 ]

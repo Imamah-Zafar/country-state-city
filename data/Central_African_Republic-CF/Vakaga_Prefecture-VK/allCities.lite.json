@@ -2,11 +2,21 @@
    {
       "name": "Birao",
       "countryCode": "CF",
-      "stateCode": "VK"
+      "stateCode": "VK",
+      "locales": [
+         {
+            "AR": "بيراو"
+         }
+      ]
    },
    {
       "name": "Ouanda-Djallé",
       "countryCode": "CF",
-      "stateCode": "VK"
+      "stateCode": "VK",
+      "locales": [
+         {
+            "AR": "أواندا جالي"
+         }
+      ]
    }
 ]

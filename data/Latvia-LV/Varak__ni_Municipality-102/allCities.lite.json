@@ -2,6 +2,11 @@
    {
       "name": "Varakļāni",
       "countryCode": "LV",
-      "stateCode": "102"
+      "stateCode": "102",
+      "locales": [
+         {
+            "AR": "فاراكاني"
+         }
+      ]
    }
 ]

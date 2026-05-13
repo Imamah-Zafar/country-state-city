@@ -2,11 +2,21 @@
    {
       "name": "Saint Joseph",
       "countryCode": "DM",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "القديس يوسف"
+         }
+      ]
    },
    {
       "name": "Salisbury",
       "countryCode": "DM",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "سالزبوري"
+         }
+      ]
    }
 ]

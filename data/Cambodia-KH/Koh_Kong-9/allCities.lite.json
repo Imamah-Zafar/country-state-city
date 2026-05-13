@@ -2,26 +2,51 @@
    {
       "name": "Koh Kong",
       "countryCode": "KH",
-      "stateCode": "9"
+      "stateCode": "9",
+      "locales": [
+         {
+            "AR": "كوه كونج"
+         }
+      ]
    },
    {
       "name": "Smach Mean Chey",
       "countryCode": "KH",
-      "stateCode": "9"
+      "stateCode": "9",
+      "locales": [
+         {
+            "AR": "سماك يعني تشي"
+         }
+      ]
    },
    {
       "name": "Srae Ambel",
       "countryCode": "KH",
-      "stateCode": "9"
+      "stateCode": "9",
+      "locales": [
+         {
+            "AR": "ساري امبل"
+         }
+      ]
    },
    {
       "name": "Srŏk Batum Sakôr",
       "countryCode": "KH",
-      "stateCode": "9"
+      "stateCode": "9",
+      "locales": [
+         {
+            "AR": "صريك باتوم ساكور"
+         }
+      ]
    },
    {
       "name": "Srŏk Môndôl Seima",
       "countryCode": "KH",
-      "stateCode": "9"
+      "stateCode": "9",
+      "locales": [
+         {
+            "AR": "سروك موندول سيما"
+         }
+      ]
    }
 ]

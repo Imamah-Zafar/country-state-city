@@ -2,31 +2,61 @@
    {
       "name": "Boma",
       "countryCode": "CD",
-      "stateCode": "BC"
+      "stateCode": "BC",
+      "locales": [
+         {
+            "AR": "بوما"
+         }
+      ]
    },
    {
       "name": "Kasangulu",
       "countryCode": "CD",
-      "stateCode": "BC"
+      "stateCode": "BC",
+      "locales": [
+         {
+            "AR": "كاسانجولو"
+         }
+      ]
    },
    {
       "name": "Matadi",
       "countryCode": "CD",
-      "stateCode": "BC"
+      "stateCode": "BC",
+      "locales": [
+         {
+            "AR": "ماتادي"
+         }
+      ]
    },
    {
       "name": "Mbanza-Ngungu",
       "countryCode": "CD",
-      "stateCode": "BC"
+      "stateCode": "BC",
+      "locales": [
+         {
+            "AR": "مبانزا نجونجو"
+         }
+      ]
    },
    {
       "name": "Moanda",
       "countryCode": "CD",
-      "stateCode": "BC"
+      "stateCode": "BC",
+      "locales": [
+         {
+            "AR": "مواندا"
+         }
+      ]
    },
    {
       "name": "Tshela",
       "countryCode": "CD",
-      "stateCode": "BC"
+      "stateCode": "BC",
+      "locales": [
+         {
+            "AR": "تشيلا"
+         }
+      ]
    }
 ]

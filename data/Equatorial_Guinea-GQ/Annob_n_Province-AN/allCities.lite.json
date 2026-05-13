@@ -2,6 +2,11 @@
    {
       "name": "San Antonio de Palé",
       "countryCode": "GQ",
-      "stateCode": "AN"
+      "stateCode": "AN",
+      "locales": [
+         {
+            "AR": "سان أنطونيو دي بالي"
+         }
+      ]
    }
 ]

@@ -4,20 +4,35 @@
       "countryCode": "MM",
       "stateCode": "17",
       "latitude": "22.93590000",
-      "longitude": "97.74980000"
+      "longitude": "97.74980000",
+      "locales": [
+         {
+            "AR": "لاشيو"
+         }
+      ]
    },
    {
       "name": "Tachilek",
       "countryCode": "MM",
       "stateCode": "17",
       "latitude": "20.44750000",
-      "longitude": "99.88083000"
+      "longitude": "99.88083000",
+      "locales": [
+         {
+            "AR": "تاتشيليك"
+         }
+      ]
    },
    {
       "name": "Taunggyi",
       "countryCode": "MM",
       "stateCode": "17",
       "latitude": "20.78919000",
-      "longitude": "97.03776000"
+      "longitude": "97.03776000",
+      "locales": [
+         {
+            "AR": "تاونجي"
+         }
+      ]
    }
 ]

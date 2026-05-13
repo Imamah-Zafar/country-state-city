@@ -2,6 +2,11 @@
    {
       "name": "Barclayville",
       "countryCode": "LR",
-      "stateCode": "GK"
+      "stateCode": "GK",
+      "locales": [
+         {
+            "AR": "باركليفيل"
+         }
+      ]
    }
 ]

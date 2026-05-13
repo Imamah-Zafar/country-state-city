@@ -2,71 +2,141 @@
    {
       "name": "Bindura",
       "countryCode": "ZW",
-      "stateCode": "MC"
+      "stateCode": "MC",
+      "locales": [
+         {
+            "AR": "بيندورا"
+         }
+      ]
    },
    {
       "name": "Bindura District",
       "countryCode": "ZW",
-      "stateCode": "MC"
+      "stateCode": "MC",
+      "locales": [
+         {
+            "AR": "منطقة بيندورا"
+         }
+      ]
    },
    {
       "name": "Centenary",
       "countryCode": "ZW",
-      "stateCode": "MC"
+      "stateCode": "MC",
+      "locales": [
+         {
+            "AR": "المئوية"
+         }
+      ]
    },
    {
       "name": "Centenary District",
       "countryCode": "ZW",
-      "stateCode": "MC"
+      "stateCode": "MC",
+      "locales": [
+         {
+            "AR": "منطقة المئوية"
+         }
+      ]
    },
    {
       "name": "Concession",
       "countryCode": "ZW",
-      "stateCode": "MC"
+      "stateCode": "MC",
+      "locales": [
+         {
+            "AR": "امتياز"
+         }
+      ]
    },
    {
       "name": "Glendale",
       "countryCode": "ZW",
-      "stateCode": "MC"
+      "stateCode": "MC",
+      "locales": [
+         {
+            "AR": "غليندال"
+         }
+      ]
    },
    {
       "name": "Guruve District",
       "countryCode": "ZW",
-      "stateCode": "MC"
+      "stateCode": "MC",
+      "locales": [
+         {
+            "AR": "منطقة جوروف"
+         }
+      ]
    },
    {
       "name": "Mazowe",
       "countryCode": "ZW",
-      "stateCode": "MC"
+      "stateCode": "MC",
+      "locales": [
+         {
+            "AR": "مازوي"
+         }
+      ]
    },
    {
       "name": "Mazowe District",
       "countryCode": "ZW",
-      "stateCode": "MC"
+      "stateCode": "MC",
+      "locales": [
+         {
+            "AR": "منطقة مازوي"
+         }
+      ]
    },
    {
       "name": "Mount Darwin",
       "countryCode": "ZW",
-      "stateCode": "MC"
+      "stateCode": "MC",
+      "locales": [
+         {
+            "AR": "جبل داروين"
+         }
+      ]
    },
    {
       "name": "Mvurwi",
       "countryCode": "ZW",
-      "stateCode": "MC"
+      "stateCode": "MC",
+      "locales": [
+         {
+            "AR": "مفوري"
+         }
+      ]
    },
    {
       "name": "Rushinga District",
       "countryCode": "ZW",
-      "stateCode": "MC"
+      "stateCode": "MC",
+      "locales": [
+         {
+            "AR": "منطقة روشينغا"
+         }
+      ]
    },
    {
       "name": "Shamva",
       "countryCode": "ZW",
-      "stateCode": "MC"
+      "stateCode": "MC",
+      "locales": [
+         {
+            "AR": "شامفا"
+         }
+      ]
    },
    {
       "name": "Shamva District",
       "countryCode": "ZW",
-      "stateCode": "MC"
+      "stateCode": "MC",
+      "locales": [
+         {
+            "AR": "منطقة شامفا"
+         }
+      ]
    }
 ]

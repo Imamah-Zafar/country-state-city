@@ -2,66 +2,131 @@
    {
       "name": "Al Ghayl",
       "countryCode": "YE",
-      "stateCode": "JA"
+      "stateCode": "JA",
+      "locales": [
+         {
+            "AR": "الغيل"
+         }
+      ]
    },
    {
       "name": "Al Hazm",
       "countryCode": "YE",
-      "stateCode": "JA"
+      "stateCode": "JA",
+      "locales": [
+         {
+            "AR": "الحزم"
+         }
+      ]
    },
    {
       "name": "Al Humaydat",
       "countryCode": "YE",
-      "stateCode": "JA"
+      "stateCode": "JA",
+      "locales": [
+         {
+            "AR": "الحميدات"
+         }
+      ]
    },
    {
       "name": "Al Khalq",
       "countryCode": "YE",
-      "stateCode": "JA"
+      "stateCode": "JA",
+      "locales": [
+         {
+            "AR": "الخلق"
+         }
+      ]
    },
    {
       "name": "Al Maslub",
       "countryCode": "YE",
-      "stateCode": "JA"
+      "stateCode": "JA",
+      "locales": [
+         {
+            "AR": "المصلوب"
+         }
+      ]
    },
    {
       "name": "Al Matammah",
       "countryCode": "YE",
-      "stateCode": "JA"
+      "stateCode": "JA",
+      "locales": [
+         {
+            "AR": "المتمة"
+         }
+      ]
    },
    {
       "name": "Al Maton",
       "countryCode": "YE",
-      "stateCode": "JA"
+      "stateCode": "JA",
+      "locales": [
+         {
+            "AR": "آل المتون"
+         }
+      ]
    },
    {
       "name": "Al ‘Inān",
       "countryCode": "YE",
-      "stateCode": "JA"
+      "stateCode": "JA",
+      "locales": [
+         {
+            "AR": "العنان"
+         }
+      ]
    },
    {
       "name": "Az Zahir",
       "countryCode": "YE",
-      "stateCode": "JA"
+      "stateCode": "JA",
+      "locales": [
+         {
+            "AR": "الظاهر"
+         }
+      ]
    },
    {
       "name": "Barţ al ‘Anān",
       "countryCode": "YE",
-      "stateCode": "JA"
+      "stateCode": "JA",
+      "locales": [
+         {
+            "AR": "برت العنان"
+         }
+      ]
    },
    {
       "name": "Khabb wa ash Sha'af",
       "countryCode": "YE",
-      "stateCode": "JA"
+      "stateCode": "JA",
+      "locales": [
+         {
+            "AR": "خب والشعف"
+         }
+      ]
    },
    {
       "name": "Kharab Al Marashi",
       "countryCode": "YE",
-      "stateCode": "JA"
+      "stateCode": "JA",
+      "locales": [
+         {
+            "AR": "خراب المرعشي"
+         }
+      ]
    },
    {
       "name": "Rajuzah",
       "countryCode": "YE",
-      "stateCode": "JA"
+      "stateCode": "JA",
+      "locales": [
+         {
+            "AR": "رجوزة"
+         }
+      ]
    }
 ]

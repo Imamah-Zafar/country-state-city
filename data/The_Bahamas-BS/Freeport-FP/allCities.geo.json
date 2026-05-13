@@ -4,13 +4,23 @@
       "countryCode": "BS",
       "stateCode": "FP",
       "latitude": "26.53333000",
-      "longitude": "-78.70000000"
+      "longitude": "-78.70000000",
+      "locales": [
+         {
+            "AR": "فريبورت"
+         }
+      ]
    },
    {
       "name": "Lucaya",
       "countryCode": "BS",
       "stateCode": "FP",
       "latitude": "26.53333000",
-      "longitude": "-78.66667000"
+      "longitude": "-78.66667000",
+      "locales": [
+         {
+            "AR": "لوكايا"
+         }
+      ]
    }
 ]

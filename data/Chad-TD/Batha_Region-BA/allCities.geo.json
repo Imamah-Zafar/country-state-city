@@ -4,13 +4,23 @@
       "countryCode": "TD",
       "stateCode": "BA",
       "latitude": "13.21540000",
-      "longitude": "18.33530000"
+      "longitude": "18.33530000",
+      "locales": [
+         {
+            "AR": "العاطي"
+         }
+      ]
    },
    {
       "name": "Oum Hadjer",
       "countryCode": "TD",
       "stateCode": "BA",
       "latitude": "13.29540000",
-      "longitude": "19.69660000"
+      "longitude": "19.69660000",
+      "locales": [
+         {
+            "AR": "ام حجر"
+         }
+      ]
    }
 ]

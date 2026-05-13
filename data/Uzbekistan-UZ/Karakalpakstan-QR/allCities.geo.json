@@ -4,55 +4,95 @@
       "countryCode": "UZ",
       "stateCode": "QR",
       "latitude": "41.69111000",
-      "longitude": "60.75250000"
+      "longitude": "60.75250000",
+      "locales": [
+         {
+            "AR": "بيروني"
+         }
+      ]
    },
    {
       "name": "Kegeyli Shahar",
       "countryCode": "UZ",
       "stateCode": "QR",
       "latitude": "42.77667000",
-      "longitude": "59.60778000"
+      "longitude": "59.60778000",
+      "locales": [
+         {
+            "AR": "كيجيلي شاهار"
+         }
+      ]
    },
    {
       "name": "Khŭjayli",
       "countryCode": "UZ",
       "stateCode": "QR",
       "latitude": "42.40043000",
-      "longitude": "59.46005000"
+      "longitude": "59.46005000",
+      "locales": [
+         {
+            "AR": "خجيلي"
+         }
+      ]
    },
    {
       "name": "Manghit",
       "countryCode": "UZ",
       "stateCode": "QR",
       "latitude": "42.11556000",
-      "longitude": "60.05972000"
+      "longitude": "60.05972000",
+      "locales": [
+         {
+            "AR": "مانغيت"
+         }
+      ]
    },
    {
       "name": "Mŭynoq",
       "countryCode": "UZ",
       "stateCode": "QR",
       "latitude": "43.76833000",
-      "longitude": "59.02139000"
+      "longitude": "59.02139000",
+      "locales": [
+         {
+            "AR": "مينوق"
+         }
+      ]
    },
    {
       "name": "Novyy Turtkul’",
       "countryCode": "UZ",
       "stateCode": "QR",
       "latitude": "41.55000000",
-      "longitude": "61.01667000"
+      "longitude": "61.01667000",
+      "locales": [
+         {
+            "AR": "نوفي تورتكول"
+         }
+      ]
    },
    {
       "name": "Nukus",
       "countryCode": "UZ",
       "stateCode": "QR",
       "latitude": "42.45306000",
-      "longitude": "59.61028000"
+      "longitude": "59.61028000",
+      "locales": [
+         {
+            "AR": "نوكوس"
+         }
+      ]
    },
    {
       "name": "Oltinko‘l",
       "countryCode": "UZ",
       "stateCode": "QR",
       "latitude": "43.06874000",
-      "longitude": "58.90372000"
+      "longitude": "58.90372000",
+      "locales": [
+         {
+            "AR": "أولتينكول"
+         }
+      ]
    }
 ]

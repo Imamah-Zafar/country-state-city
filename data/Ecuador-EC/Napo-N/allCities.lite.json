@@ -2,11 +2,21 @@
    {
       "name": "Archidona",
       "countryCode": "EC",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "أرشيدونا"
+         }
+      ]
    },
    {
       "name": "Tena",
       "countryCode": "EC",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "تينا"
+         }
+      ]
    }
 ]

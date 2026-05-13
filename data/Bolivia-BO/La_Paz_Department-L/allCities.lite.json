@@ -2,216 +2,431 @@
    {
       "name": "Achacachi",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "أشاكاتشي"
+         }
+      ]
    },
    {
       "name": "Amarete",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "أماريتا"
+         }
+      ]
    },
    {
       "name": "Batallas",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "باتالاس"
+         }
+      ]
    },
    {
       "name": "Caranavi",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "كارانافي"
+         }
+      ]
    },
    {
       "name": "Chulumani",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "تشولوماني"
+         }
+      ]
    },
    {
       "name": "Colquiri",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "كولكيري"
+         }
+      ]
    },
    {
       "name": "Coripata",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "كوريباتا"
+         }
+      ]
    },
    {
       "name": "Coroico",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "كورويكو"
+         }
+      ]
    },
    {
       "name": "Curahuara de Carangas",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "كوراهوارا دي كارانغاس"
+         }
+      ]
    },
    {
       "name": "Eucaliptus",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "شجرة الكينا"
+         }
+      ]
    },
    {
       "name": "Guanay",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "غواناي"
+         }
+      ]
    },
    {
       "name": "Huarina",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "هوارينا"
+         }
+      ]
    },
    {
       "name": "Huatajata",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "هواتاجاتا"
+         }
+      ]
    },
    {
       "name": "José Manuel Pando",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "خوسيه مانويل باندو"
+         }
+      ]
    },
    {
       "name": "La Paz",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "لاباز"
+         }
+      ]
    },
    {
       "name": "Lahuachaca",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "لاهواتشاكا"
+         }
+      ]
    },
    {
       "name": "Mapiri",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "مابيري"
+         }
+      ]
    },
    {
       "name": "Patacamaya",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "باتاكامايا"
+         }
+      ]
    },
    {
       "name": "Provincia Aroma",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "رائحة المقاطعة"
+         }
+      ]
    },
    {
       "name": "Provincia Bautista Saavedra",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "مقاطعة باوتيستا سافيدرا"
+         }
+      ]
    },
    {
       "name": "Provincia Camacho",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "مقاطعة كاماتشو"
+         }
+      ]
    },
    {
       "name": "Provincia Franz Tamayo",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "مقاطعة فرانز تامايو"
+         }
+      ]
    },
    {
       "name": "Provincia Gualberto Villarroel",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "مقاطعة جوالبرتو فيلارويل"
+         }
+      ]
    },
    {
       "name": "Provincia Ingavi",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "مقاطعة إنجافي"
+         }
+      ]
    },
    {
       "name": "Provincia Inquisivi",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "مقاطعة الاستفسار"
+         }
+      ]
    },
    {
       "name": "Provincia Iturralde",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "مقاطعة إيتورالدي"
+         }
+      ]
    },
    {
       "name": "Provincia Larecaja",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "مقاطعة لاريكاخا"
+         }
+      ]
    },
    {
       "name": "Provincia Loayza",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "مقاطعة لويزا"
+         }
+      ]
    },
    {
       "name": "Provincia Los Andes",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "مقاطعة لوس الأنديز"
+         }
+      ]
    },
    {
       "name": "Provincia Manco Kapac",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "بروفينسيا مانكو كاباك"
+         }
+      ]
    },
    {
       "name": "Provincia Murillo",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "مقاطعة موريلو"
+         }
+      ]
    },
    {
       "name": "Provincia Muñecas",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "مقاطعة مونيكاس"
+         }
+      ]
    },
    {
       "name": "Provincia Nor Yungas",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "مقاطعة نور يونغاس"
+         }
+      ]
    },
    {
       "name": "Provincia Omasuyos",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "مقاطعة أوماسويوس"
+         }
+      ]
    },
    {
       "name": "Provincia Pacajes",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "مقاطعة باكاجيس"
+         }
+      ]
    },
    {
       "name": "Provincia Sud Yungas",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "مقاطعة سود يونجاس"
+         }
+      ]
    },
    {
       "name": "Quime",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "كيم"
+         }
+      ]
    },
    {
       "name": "San Pablo",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "سان بابلو"
+         }
+      ]
    },
    {
       "name": "San Pedro",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "سان بيدرو"
+         }
+      ]
    },
    {
       "name": "Sorata",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "سوراتا"
+         }
+      ]
    },
    {
       "name": "Tiahuanaco",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "تياهواناكو"
+         }
+      ]
    },
    {
       "name": "Viloco",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "فيلوكو"
+         }
+      ]
    },
    {
       "name": "Yumani",
       "countryCode": "BO",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "يماني"
+         }
+      ]
    }
 ]

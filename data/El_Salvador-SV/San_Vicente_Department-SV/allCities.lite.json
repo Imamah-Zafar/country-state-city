@@ -2,16 +2,31 @@
    {
       "name": "Apastepeque",
       "countryCode": "SV",
-      "stateCode": "SV"
+      "stateCode": "SV",
+      "locales": [
+         {
+            "AR": "أباستيبيكي"
+         }
+      ]
    },
    {
       "name": "San Sebastián",
       "countryCode": "SV",
-      "stateCode": "SV"
+      "stateCode": "SV",
+      "locales": [
+         {
+            "AR": "سان سيباستيان"
+         }
+      ]
    },
    {
       "name": "San Vicente",
       "countryCode": "SV",
-      "stateCode": "SV"
+      "stateCode": "SV",
+      "locales": [
+         {
+            "AR": "سان فيسنتي"
+         }
+      ]
    }
 ]

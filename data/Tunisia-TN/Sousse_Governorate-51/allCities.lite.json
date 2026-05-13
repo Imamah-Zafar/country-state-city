@@ -2,41 +2,81 @@
    {
       "name": "Akouda",
       "countryCode": "TN",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "أكودا"
+         }
+      ]
    },
    {
       "name": "Hammam Sousse",
       "countryCode": "TN",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "حمام سوسة"
+         }
+      ]
    },
    {
       "name": "Harqalah",
       "countryCode": "TN",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "حرقلة"
+         }
+      ]
    },
    {
       "name": "Msaken",
       "countryCode": "TN",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "مساكن"
+         }
+      ]
    },
    {
       "name": "Port el Kantaoui",
       "countryCode": "TN",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "ميناء القنطاوي"
+         }
+      ]
    },
    {
       "name": "Sidi Bou Ali",
       "countryCode": "TN",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "سيدي بو علي"
+         }
+      ]
    },
    {
       "name": "Sidi el Hani",
       "countryCode": "TN",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "سيدي الهاني"
+         }
+      ]
    },
    {
       "name": "Sousse",
       "countryCode": "TN",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "سوسة"
+         }
+      ]
    }
 ]

@@ -2,146 +2,291 @@
    {
       "name": "Connacht",
       "isoCode": "C",
-      "countryCode": "IE"
+      "countryCode": "IE",
+      "locales": [
+         {
+            "AR": "كوناخت"
+         }
+      ]
    },
    {
       "name": "Clare",
       "isoCode": "CE",
-      "countryCode": "IE"
+      "countryCode": "IE",
+      "locales": [
+         {
+            "AR": "كلير"
+         }
+      ]
    },
    {
       "name": "Cavan",
       "isoCode": "CN",
-      "countryCode": "IE"
+      "countryCode": "IE",
+      "locales": [
+         {
+            "AR": "كافان"
+         }
+      ]
    },
    {
       "name": "Cork",
       "isoCode": "CO",
-      "countryCode": "IE"
+      "countryCode": "IE",
+      "locales": [
+         {
+            "AR": "كورك"
+         }
+      ]
    },
    {
       "name": "Carlow",
       "isoCode": "CW",
-      "countryCode": "IE"
+      "countryCode": "IE",
+      "locales": [
+         {
+            "AR": "كارلو"
+         }
+      ]
    },
    {
       "name": "Dublin",
       "isoCode": "D",
-      "countryCode": "IE"
+      "countryCode": "IE",
+      "locales": [
+         {
+            "AR": "دبلن"
+         }
+      ]
    },
    {
       "name": "Donegal",
       "isoCode": "DL",
-      "countryCode": "IE"
+      "countryCode": "IE",
+      "locales": [
+         {
+            "AR": "دونيجال"
+         }
+      ]
    },
    {
       "name": "Galway",
       "isoCode": "G",
-      "countryCode": "IE"
+      "countryCode": "IE",
+      "locales": [
+         {
+            "AR": "غالواي"
+         }
+      ]
    },
    {
       "name": "Kildare",
       "isoCode": "KE",
-      "countryCode": "IE"
+      "countryCode": "IE",
+      "locales": [
+         {
+            "AR": "كيلدير"
+         }
+      ]
    },
    {
       "name": "Kilkenny",
       "isoCode": "KK",
-      "countryCode": "IE"
+      "countryCode": "IE",
+      "locales": [
+         {
+            "AR": "كيلكيني"
+         }
+      ]
    },
    {
       "name": "Kerry",
       "isoCode": "KY",
-      "countryCode": "IE"
+      "countryCode": "IE",
+      "locales": [
+         {
+            "AR": "كيري"
+         }
+      ]
    },
    {
       "name": "Leinster",
       "isoCode": "L",
-      "countryCode": "IE"
+      "countryCode": "IE",
+      "locales": [
+         {
+            "AR": "لينستر"
+         }
+      ]
    },
    {
       "name": "Longford",
       "isoCode": "LD",
-      "countryCode": "IE"
+      "countryCode": "IE",
+      "locales": [
+         {
+            "AR": "لونجفورد"
+         }
+      ]
    },
    {
       "name": "Louth",
       "isoCode": "LH",
-      "countryCode": "IE"
+      "countryCode": "IE",
+      "locales": [
+         {
+            "AR": "لاوث"
+         }
+      ]
    },
    {
       "name": "Limerick",
       "isoCode": "LK",
-      "countryCode": "IE"
+      "countryCode": "IE",
+      "locales": [
+         {
+            "AR": "ليمريك"
+         }
+      ]
    },
    {
       "name": "Laois",
       "isoCode": "LS",
-      "countryCode": "IE"
+      "countryCode": "IE",
+      "locales": [
+         {
+            "AR": "لاويس"
+         }
+      ]
    },
    {
       "name": "Munster",
       "isoCode": "M",
-      "countryCode": "IE"
+      "countryCode": "IE",
+      "locales": [
+         {
+            "AR": "مونستر"
+         }
+      ]
    },
    {
       "name": "Meath",
       "isoCode": "MH",
-      "countryCode": "IE"
+      "countryCode": "IE",
+      "locales": [
+         {
+            "AR": "ميث"
+         }
+      ]
    },
    {
       "name": "Monaghan",
       "isoCode": "MN",
-      "countryCode": "IE"
+      "countryCode": "IE",
+      "locales": [
+         {
+            "AR": "موناغان"
+         }
+      ]
    },
    {
       "name": "Mayo",
       "isoCode": "MO",
-      "countryCode": "IE"
+      "countryCode": "IE",
+      "locales": [
+         {
+            "AR": "مايونيز"
+         }
+      ]
    },
    {
       "name": "Offaly",
       "isoCode": "OY",
-      "countryCode": "IE"
+      "countryCode": "IE",
+      "locales": [
+         {
+            "AR": "أوفالي"
+         }
+      ]
    },
    {
       "name": "Roscommon",
       "isoCode": "RN",
-      "countryCode": "IE"
+      "countryCode": "IE",
+      "locales": [
+         {
+            "AR": "روسكومون"
+         }
+      ]
    },
    {
       "name": "Sligo",
       "isoCode": "SO",
-      "countryCode": "IE"
+      "countryCode": "IE",
+      "locales": [
+         {
+            "AR": "سليجو"
+         }
+      ]
    },
    {
       "name": "Tipperary",
       "isoCode": "TA",
-      "countryCode": "IE"
+      "countryCode": "IE",
+      "locales": [
+         {
+            "AR": "تيبيراري"
+         }
+      ]
    },
    {
       "name": "Ulster",
       "isoCode": "U",
-      "countryCode": "IE"
+      "countryCode": "IE",
+      "locales": [
+         {
+            "AR": "أولستر"
+         }
+      ]
    },
    {
       "name": "Waterford",
       "isoCode": "WD",
-      "countryCode": "IE"
+      "countryCode": "IE",
+      "locales": [
+         {
+            "AR": "وترفورد"
+         }
+      ]
    },
    {
       "name": "Westmeath",
       "isoCode": "WH",
-      "countryCode": "IE"
+      "countryCode": "IE",
+      "locales": [
+         {
+            "AR": "ويستميث"
+         }
+      ]
    },
    {
       "name": "Wicklow",
       "isoCode": "WW",
-      "countryCode": "IE"
+      "countryCode": "IE",
+      "locales": [
+         {
+            "AR": "ويكلو"
+         }
+      ]
    },
    {
       "name": "Wexford",
       "isoCode": "WX",
-      "countryCode": "IE"
+      "countryCode": "IE",
+      "locales": [
+         {
+            "AR": "ويكسفورد"
+         }
+      ]
    }
 ]

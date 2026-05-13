@@ -2,46 +2,91 @@
    {
       "name": "Beshkent",
       "countryCode": "UZ",
-      "stateCode": "QA"
+      "stateCode": "QA",
+      "locales": [
+         {
+            "AR": "بشكنت"
+         }
+      ]
    },
    {
       "name": "Chiroqchi",
       "countryCode": "UZ",
-      "stateCode": "QA"
+      "stateCode": "QA",
+      "locales": [
+         {
+            "AR": "شيروكتشي"
+         }
+      ]
    },
    {
       "name": "G‘uzor",
       "countryCode": "UZ",
-      "stateCode": "QA"
+      "stateCode": "QA",
+      "locales": [
+         {
+            "AR": "جوزور"
+         }
+      ]
    },
    {
       "name": "Kitob",
       "countryCode": "UZ",
-      "stateCode": "QA"
+      "stateCode": "QA",
+      "locales": [
+         {
+            "AR": "كيتوب"
+         }
+      ]
    },
    {
       "name": "Koson",
       "countryCode": "UZ",
-      "stateCode": "QA"
+      "stateCode": "QA",
+      "locales": [
+         {
+            "AR": "كوسون"
+         }
+      ]
    },
    {
       "name": "Muborak",
       "countryCode": "UZ",
-      "stateCode": "QA"
+      "stateCode": "QA",
+      "locales": [
+         {
+            "AR": "مبارك"
+         }
+      ]
    },
    {
       "name": "Nishon Tumani",
       "countryCode": "UZ",
-      "stateCode": "QA"
+      "stateCode": "QA",
+      "locales": [
+         {
+            "AR": "نيشون توماني"
+         }
+      ]
    },
    {
       "name": "Qarshi",
       "countryCode": "UZ",
-      "stateCode": "QA"
+      "stateCode": "QA",
+      "locales": [
+         {
+            "AR": "قرشي"
+         }
+      ]
    },
    {
       "name": "Shahrisabz",
       "countryCode": "UZ",
-      "stateCode": "QA"
+      "stateCode": "QA",
+      "locales": [
+         {
+            "AR": "شهرسبز"
+         }
+      ]
    }
 ]

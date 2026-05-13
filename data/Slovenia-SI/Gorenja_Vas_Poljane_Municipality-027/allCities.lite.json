@@ -2,6 +2,11 @@
    {
       "name": "Gorenja Vas",
       "countryCode": "SI",
-      "stateCode": "027"
+      "stateCode": "027",
+      "locales": [
+         {
+            "AR": "جورينجا فاس"
+         }
+      ]
    }
 ]

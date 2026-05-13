@@ -4,27 +4,47 @@
       "countryCode": "LK",
       "stateCode": "9",
       "latitude": "7.25230000",
-      "longitude": "80.34360000"
+      "longitude": "80.34360000",
+      "locales": [
+         {
+            "AR": "كيجالي"
+         }
+      ]
    },
    {
       "name": "Kegalle District",
       "countryCode": "LK",
       "stateCode": "9",
       "latitude": "7.11670000",
-      "longitude": "80.33330000"
+      "longitude": "80.33330000",
+      "locales": [
+         {
+            "AR": "منطقة كيجالي"
+         }
+      ]
    },
    {
       "name": "Ratnapura",
       "countryCode": "LK",
       "stateCode": "9",
       "latitude": "6.68580000",
-      "longitude": "80.40360000"
+      "longitude": "80.40360000",
+      "locales": [
+         {
+            "AR": "راتنابورا"
+         }
+      ]
    },
    {
       "name": "Ratnapura District",
       "countryCode": "LK",
       "stateCode": "9",
       "latitude": "6.58310000",
-      "longitude": "80.58330000"
+      "longitude": "80.58330000",
+      "locales": [
+         {
+            "AR": "منطقة راتنابورا"
+         }
+      ]
    }
 ]

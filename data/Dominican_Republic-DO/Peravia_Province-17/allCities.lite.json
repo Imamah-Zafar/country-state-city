@@ -2,31 +2,61 @@
    {
       "name": "Baní",
       "countryCode": "DO",
-      "stateCode": "17"
+      "stateCode": "17",
+      "locales": [
+         {
+            "AR": "بني"
+         }
+      ]
    },
    {
       "name": "Matanzas",
       "countryCode": "DO",
-      "stateCode": "17"
+      "stateCode": "17",
+      "locales": [
+         {
+            "AR": "ماتانزاس"
+         }
+      ]
    },
    {
       "name": "Nizao",
       "countryCode": "DO",
-      "stateCode": "17"
+      "stateCode": "17",
+      "locales": [
+         {
+            "AR": "نيزاو"
+         }
+      ]
    },
    {
       "name": "Paya",
       "countryCode": "DO",
-      "stateCode": "17"
+      "stateCode": "17",
+      "locales": [
+         {
+            "AR": "بايا"
+         }
+      ]
    },
    {
       "name": "Pizarrete",
       "countryCode": "DO",
-      "stateCode": "17"
+      "stateCode": "17",
+      "locales": [
+         {
+            "AR": "بيزاريتي"
+         }
+      ]
    },
    {
       "name": "Sabana Buey",
       "countryCode": "DO",
-      "stateCode": "17"
+      "stateCode": "17",
+      "locales": [
+         {
+            "AR": "سابانا بوي"
+         }
+      ]
    }
 ]

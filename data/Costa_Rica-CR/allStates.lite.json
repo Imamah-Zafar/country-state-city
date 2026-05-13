@@ -2,36 +2,71 @@
    {
       "name": "Alajuela Province",
       "isoCode": "A",
-      "countryCode": "CR"
+      "countryCode": "CR",
+      "locales": [
+         {
+            "AR": "مقاطعة ألاخويلا"
+         }
+      ]
    },
    {
       "name": "Provincia de Cartago",
       "isoCode": "C",
-      "countryCode": "CR"
+      "countryCode": "CR",
+      "locales": [
+         {
+            "AR": "مقاطعة كارتاجو"
+         }
+      ]
    },
    {
       "name": "Guanacaste Province",
       "isoCode": "G",
-      "countryCode": "CR"
+      "countryCode": "CR",
+      "locales": [
+         {
+            "AR": "مقاطعة غواناكاستي"
+         }
+      ]
    },
    {
       "name": "Heredia Province",
       "isoCode": "H",
-      "countryCode": "CR"
+      "countryCode": "CR",
+      "locales": [
+         {
+            "AR": "مقاطعة هيريديا"
+         }
+      ]
    },
    {
       "name": "Limón Province",
       "isoCode": "L",
-      "countryCode": "CR"
+      "countryCode": "CR",
+      "locales": [
+         {
+            "AR": "مقاطعة ليمون"
+         }
+      ]
    },
    {
       "name": "Puntarenas Province",
       "isoCode": "P",
-      "countryCode": "CR"
+      "countryCode": "CR",
+      "locales": [
+         {
+            "AR": "مقاطعة بونتاريناس"
+         }
+      ]
    },
    {
       "name": "San José Province",
       "isoCode": "SJ",
-      "countryCode": "CR"
+      "countryCode": "CR",
+      "locales": [
+         {
+            "AR": "مقاطعة سان خوسيه"
+         }
+      ]
    }
 ]

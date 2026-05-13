@@ -2,6 +2,11 @@
    {
       "name": "Yirol",
       "countryCode": "SS",
-      "stateCode": "LK"
+      "stateCode": "LK",
+      "locales": [
+         {
+            "AR": "يرول"
+         }
+      ]
    }
 ]

@@ -4,13 +4,23 @@
       "countryCode": "MD",
       "stateCode": "DU",
       "latitude": "47.30170000",
-      "longitude": "29.11755000"
+      "longitude": "29.11755000",
+      "locales": [
+         {
+            "AR": "كوسيري"
+         }
+      ]
    },
    {
       "name": "Ustia",
       "countryCode": "MD",
       "stateCode": "DU",
       "latitude": "47.25524000",
-      "longitude": "29.12406000"
+      "longitude": "29.12406000",
+      "locales": [
+         {
+            "AR": "أوستيا"
+         }
+      ]
    }
 ]

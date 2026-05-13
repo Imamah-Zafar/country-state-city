@@ -2,6 +2,11 @@
    {
       "name": "Kandava",
       "countryCode": "LV",
-      "stateCode": "043"
+      "stateCode": "043",
+      "locales": [
+         {
+            "AR": "كاندافا"
+         }
+      ]
    }
 ]

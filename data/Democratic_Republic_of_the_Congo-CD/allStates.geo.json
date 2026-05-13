@@ -4,181 +4,311 @@
       "isoCode": "BC",
       "countryCode": "CD",
       "latitude": "-5.23656850",
-      "longitude": "13.91439900"
+      "longitude": "13.91439900",
+      "locales": [
+         {
+            "AR": "الكونغو الوسطى"
+         }
+      ]
    },
    {
       "name": "Bas-Uélé",
       "isoCode": "BU",
       "countryCode": "CD",
       "latitude": "3.99010090",
-      "longitude": "24.90422080"
+      "longitude": "24.90422080",
+      "locales": [
+         {
+            "AR": "باس أويلي"
+         }
+      ]
    },
    {
       "name": "Équateur",
       "isoCode": "EQ",
       "countryCode": "CD",
       "latitude": "-1.83123900",
-      "longitude": "-78.18340600"
+      "longitude": "-78.18340600",
+      "locales": [
+         {
+            "AR": "خط الاستواء"
+         }
+      ]
    },
    {
       "name": "Haut-Katanga",
       "isoCode": "HK",
       "countryCode": "CD",
       "latitude": "-10.41020750",
-      "longitude": "27.54958460"
+      "longitude": "27.54958460",
+      "locales": [
+         {
+            "AR": "أوت كاتانغا"
+         }
+      ]
    },
    {
       "name": "Haut-Lomami",
       "isoCode": "HL",
       "countryCode": "CD",
       "latitude": "-7.70527520",
-      "longitude": "24.90422080"
+      "longitude": "24.90422080",
+      "locales": [
+         {
+            "AR": "أوت لومامي"
+         }
+      ]
    },
    {
       "name": "Haut-Uélé",
       "isoCode": "HU",
       "countryCode": "CD",
       "latitude": "3.58451540",
-      "longitude": "28.29943500"
+      "longitude": "28.29943500",
+      "locales": [
+         {
+            "AR": "هوت أويلي"
+         }
+      ]
    },
    {
       "name": "Ituri",
       "isoCode": "IT",
       "countryCode": "CD",
       "latitude": "1.59576820",
-      "longitude": "29.41793240"
+      "longitude": "29.41793240",
+      "locales": [
+         {
+            "AR": "إيتوري"
+         }
+      ]
    },
    {
       "name": "Kasaï Central",
       "isoCode": "KC",
       "countryCode": "CD",
       "latitude": "-8.44045910",
-      "longitude": "20.41659340"
+      "longitude": "20.41659340",
+      "locales": [
+         {
+            "AR": "كاساي سنترال"
+         }
+      ]
    },
    {
       "name": "Kasaï Oriental",
       "isoCode": "KE",
       "countryCode": "CD",
       "latitude": "-6.03362300",
-      "longitude": "23.57285010"
+      "longitude": "23.57285010",
+      "locales": [
+         {
+            "AR": "كاساي الشرقية"
+         }
+      ]
    },
    {
       "name": "Kwango",
       "isoCode": "KG",
       "countryCode": "CD",
       "latitude": "-6.43374090",
-      "longitude": "17.66888700"
+      "longitude": "17.66888700",
+      "locales": [
+         {
+            "AR": "كوانجو"
+         }
+      ]
    },
    {
       "name": "Kwilu",
       "isoCode": "KL",
       "countryCode": "CD",
       "latitude": "-5.11888250",
-      "longitude": "18.42760470"
+      "longitude": "18.42760470",
+      "locales": [
+         {
+            "AR": "كويلو"
+         }
+      ]
    },
    {
       "name": "Kinshasa",
       "isoCode": "KN",
       "countryCode": "CD",
       "latitude": "-4.44193110",
-      "longitude": "15.26629310"
+      "longitude": "15.26629310",
+      "locales": [
+         {
+            "AR": "كينشاسا"
+         }
+      ]
    },
    {
       "name": "Kasaï",
       "isoCode": "KS",
       "countryCode": "CD",
       "latitude": "-5.04719790",
-      "longitude": "20.71224650"
+      "longitude": "20.71224650",
+      "locales": [
+         {
+            "AR": "كاساي"
+         }
+      ]
    },
    {
       "name": "Lomami",
       "isoCode": "LO",
       "countryCode": "CD",
       "latitude": "-6.14539310",
-      "longitude": "24.52426400"
+      "longitude": "24.52426400",
+      "locales": [
+         {
+            "AR": "لومامي"
+         }
+      ]
    },
    {
       "name": "Lualaba",
       "isoCode": "LU",
       "countryCode": "CD",
       "latitude": "-10.48086980",
-      "longitude": "25.62978160"
+      "longitude": "25.62978160",
+      "locales": [
+         {
+            "AR": "لوالابا"
+         }
+      ]
    },
    {
       "name": "Maniema",
       "isoCode": "MA",
       "countryCode": "CD",
       "latitude": "-3.07309290",
-      "longitude": "26.04138890"
+      "longitude": "26.04138890",
+      "locales": [
+         {
+            "AR": "مانيما"
+         }
+      ]
    },
    {
       "name": "Mai-Ndombe",
       "isoCode": "MN",
       "countryCode": "CD",
       "latitude": "-2.63574340",
-      "longitude": "18.42760470"
+      "longitude": "18.42760470",
+      "locales": [
+         {
+            "AR": "ماي ندومبي"
+         }
+      ]
    },
    {
       "name": "Mongala",
       "isoCode": "MO",
       "countryCode": "CD",
       "latitude": "1.99623240",
-      "longitude": "21.47528510"
+      "longitude": "21.47528510",
+      "locales": [
+         {
+            "AR": "منغالا"
+         }
+      ]
    },
    {
       "name": "Nord-Kivu",
       "isoCode": "NK",
       "countryCode": "CD",
       "latitude": "-0.79177290",
-      "longitude": "29.04599270"
+      "longitude": "29.04599270",
+      "locales": [
+         {
+            "AR": "كيفو الشمالية"
+         }
+      ]
    },
    {
       "name": "Nord-Ubangi",
       "isoCode": "NU",
       "countryCode": "CD",
       "latitude": "3.78787260",
-      "longitude": "21.47528510"
+      "longitude": "21.47528510",
+      "locales": [
+         {
+            "AR": "نورد أوبانجي"
+         }
+      ]
    },
    {
       "name": "Sankuru",
       "isoCode": "SA",
       "countryCode": "CD",
       "latitude": "-2.84374530",
-      "longitude": "23.38235450"
+      "longitude": "23.38235450",
+      "locales": [
+         {
+            "AR": "سانكورو"
+         }
+      ]
    },
    {
       "name": "Sud-Kivu",
       "isoCode": "SK",
       "countryCode": "CD",
       "latitude": "-3.01165800",
-      "longitude": "28.29943500"
+      "longitude": "28.29943500",
+      "locales": [
+         {
+            "AR": "كيفو الجنوبية"
+         }
+      ]
    },
    {
       "name": "Sud-Ubangi",
       "isoCode": "SU",
       "countryCode": "CD",
       "latitude": "3.22999420",
-      "longitude": "19.18800470"
+      "longitude": "19.18800470",
+      "locales": [
+         {
+            "AR": "سود أوبانجي"
+         }
+      ]
    },
    {
       "name": "Tanganyika",
       "isoCode": "TA",
       "countryCode": "CD",
       "latitude": "-6.27401180",
-      "longitude": "27.92490020"
+      "longitude": "27.92490020",
+      "locales": [
+         {
+            "AR": "تنجانيقا"
+         }
+      ]
    },
    {
       "name": "Tshopo",
       "isoCode": "TO",
       "countryCode": "CD",
       "latitude": "0.54554620",
-      "longitude": "24.90422080"
+      "longitude": "24.90422080",
+      "locales": [
+         {
+            "AR": "تشوبو"
+         }
+      ]
    },
    {
       "name": "Tshuapa",
       "isoCode": "TU",
       "countryCode": "CD",
       "latitude": "-0.99030230",
-      "longitude": "23.02888440"
+      "longitude": "23.02888440",
+      "locales": [
+         {
+            "AR": "تشوابا"
+         }
+      ]
    }
 ]

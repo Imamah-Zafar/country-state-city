@@ -4,55 +4,95 @@
       "countryCode": "TN",
       "stateCode": "51",
       "latitude": "35.86910000",
-      "longitude": "10.56530000"
+      "longitude": "10.56530000",
+      "locales": [
+         {
+            "AR": "أكودا"
+         }
+      ]
    },
    {
       "name": "Hammam Sousse",
       "countryCode": "TN",
       "stateCode": "51",
       "latitude": "35.86090000",
-      "longitude": "10.60313000"
+      "longitude": "10.60313000",
+      "locales": [
+         {
+            "AR": "حمام سوسة"
+         }
+      ]
    },
    {
       "name": "Harqalah",
       "countryCode": "TN",
       "stateCode": "51",
       "latitude": "36.03027000",
-      "longitude": "10.50904000"
+      "longitude": "10.50904000",
+      "locales": [
+         {
+            "AR": "حرقلة"
+         }
+      ]
    },
    {
       "name": "Msaken",
       "countryCode": "TN",
       "stateCode": "51",
       "latitude": "35.72917000",
-      "longitude": "10.58082000"
+      "longitude": "10.58082000",
+      "locales": [
+         {
+            "AR": "مساكن"
+         }
+      ]
    },
    {
       "name": "Port el Kantaoui",
       "countryCode": "TN",
       "stateCode": "51",
       "latitude": "35.89239000",
-      "longitude": "10.59434000"
+      "longitude": "10.59434000",
+      "locales": [
+         {
+            "AR": "ميناء القنطاوي"
+         }
+      ]
    },
    {
       "name": "Sidi Bou Ali",
       "countryCode": "TN",
       "stateCode": "51",
       "latitude": "35.95667000",
-      "longitude": "10.47306000"
+      "longitude": "10.47306000",
+      "locales": [
+         {
+            "AR": "سيدي بو علي"
+         }
+      ]
    },
    {
       "name": "Sidi el Hani",
       "countryCode": "TN",
       "stateCode": "51",
       "latitude": "35.67139000",
-      "longitude": "10.31583000"
+      "longitude": "10.31583000",
+      "locales": [
+         {
+            "AR": "سيدي الهاني"
+         }
+      ]
    },
    {
       "name": "Sousse",
       "countryCode": "TN",
       "stateCode": "51",
       "latitude": "35.82539000",
-      "longitude": "10.63699000"
+      "longitude": "10.63699000",
+      "locales": [
+         {
+            "AR": "سوسة"
+         }
+      ]
    }
 ]

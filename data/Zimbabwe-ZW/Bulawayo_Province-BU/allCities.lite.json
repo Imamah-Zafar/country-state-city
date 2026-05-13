@@ -2,6 +2,11 @@
    {
       "name": "Bulawayo",
       "countryCode": "ZW",
-      "stateCode": "BU"
+      "stateCode": "BU",
+      "locales": [
+         {
+            "AR": "بولاوايو"
+         }
+      ]
    }
 ]

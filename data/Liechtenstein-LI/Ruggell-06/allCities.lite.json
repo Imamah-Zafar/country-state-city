@@ -2,6 +2,11 @@
    {
       "name": "Ruggell",
       "countryCode": "LI",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "روجيل"
+         }
+      ]
    }
 ]

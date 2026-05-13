@@ -4,41 +4,71 @@
       "countryCode": "DO",
       "stateCode": "17",
       "latitude": "18.27964000",
-      "longitude": "-70.33185000"
+      "longitude": "-70.33185000",
+      "locales": [
+         {
+            "AR": "بني"
+         }
+      ]
    },
    {
       "name": "Matanzas",
       "countryCode": "DO",
       "stateCode": "17",
       "latitude": "18.24297000",
-      "longitude": "-70.41768000"
+      "longitude": "-70.41768000",
+      "locales": [
+         {
+            "AR": "ماتانزاس"
+         }
+      ]
    },
    {
       "name": "Nizao",
       "countryCode": "DO",
       "stateCode": "17",
       "latitude": "18.24697000",
-      "longitude": "-70.21053000"
+      "longitude": "-70.21053000",
+      "locales": [
+         {
+            "AR": "نيزاو"
+         }
+      ]
    },
    {
       "name": "Paya",
       "countryCode": "DO",
       "stateCode": "17",
       "latitude": "18.26196000",
-      "longitude": "-70.29560000"
+      "longitude": "-70.29560000",
+      "locales": [
+         {
+            "AR": "بايا"
+         }
+      ]
    },
    {
       "name": "Pizarrete",
       "countryCode": "DO",
       "stateCode": "17",
       "latitude": "18.29935000",
-      "longitude": "-70.22648000"
+      "longitude": "-70.22648000",
+      "locales": [
+         {
+            "AR": "بيزاريتي"
+         }
+      ]
    },
    {
       "name": "Sabana Buey",
       "countryCode": "DO",
       "stateCode": "17",
       "latitude": "18.27351000",
-      "longitude": "-70.52352000"
+      "longitude": "-70.52352000",
+      "locales": [
+         {
+            "AR": "سابانا بوي"
+         }
+      ]
    }
 ]

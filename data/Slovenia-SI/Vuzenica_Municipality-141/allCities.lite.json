@@ -2,6 +2,11 @@
    {
       "name": "Vuzenica",
       "countryCode": "SI",
-      "stateCode": "141"
+      "stateCode": "141",
+      "locales": [
+         {
+            "AR": "فوزينيكا"
+         }
+      ]
    }
 ]

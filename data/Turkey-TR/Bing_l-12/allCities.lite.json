@@ -2,46 +2,91 @@
    {
       "name": "Adaklı İlçesi",
       "countryCode": "TR",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "أداكلي إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Bingöl",
       "countryCode": "TR",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "بينجول"
+         }
+      ]
    },
    {
       "name": "Genç",
       "countryCode": "TR",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "Genç"
+         }
+      ]
    },
    {
       "name": "Karlıova",
       "countryCode": "TR",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "كارلوفا"
+         }
+      ]
    },
    {
       "name": "Kiğı İlçesi",
       "countryCode": "TR",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "كيجي إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Merkez",
       "countryCode": "TR",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "مركز"
+         }
+      ]
    },
    {
       "name": "Solhan",
       "countryCode": "TR",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "سولهان"
+         }
+      ]
    },
    {
       "name": "Yayladere",
       "countryCode": "TR",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "ييلادير"
+         }
+      ]
    },
    {
       "name": "Yedisu",
       "countryCode": "TR",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "يديسو"
+         }
+      ]
    }
 ]

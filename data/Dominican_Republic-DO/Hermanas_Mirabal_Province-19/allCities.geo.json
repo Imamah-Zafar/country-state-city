@@ -4,27 +4,47 @@
       "countryCode": "DO",
       "stateCode": "19",
       "latitude": "19.41667000",
-      "longitude": "-70.38333000"
+      "longitude": "-70.38333000",
+      "locales": [
+         {
+            "AR": "سالسيدو"
+         }
+      ]
    },
    {
       "name": "Salsipuedes",
       "countryCode": "DO",
       "stateCode": "19",
       "latitude": "19.40552000",
-      "longitude": "-70.37985000"
+      "longitude": "-70.37985000",
+      "locales": [
+         {
+            "AR": "سالسيبويديس"
+         }
+      ]
    },
    {
       "name": "Tenares",
       "countryCode": "DO",
       "stateCode": "19",
       "latitude": "19.37439000",
-      "longitude": "-70.35087000"
+      "longitude": "-70.35087000",
+      "locales": [
+         {
+            "AR": "تيناريس"
+         }
+      ]
    },
    {
       "name": "Villa Tapia",
       "countryCode": "DO",
       "stateCode": "19",
       "latitude": "19.30084000",
-      "longitude": "-70.42199000"
+      "longitude": "-70.42199000",
+      "locales": [
+         {
+            "AR": "فيلا تابيا"
+         }
+      ]
    }
 ]

@@ -4,48 +4,83 @@
       "countryCode": "KI",
       "stateCode": "L",
       "latitude": "1.98329000",
-      "longitude": "-157.36526000"
+      "longitude": "-157.36526000",
+      "locales": [
+         {
+            "AR": "قرية الموز"
+         }
+      ]
    },
    {
       "name": "Kiritimati",
       "countryCode": "KI",
       "stateCode": "L",
       "latitude": "1.94000000",
-      "longitude": "-157.47500000"
+      "longitude": "-157.47500000",
+      "locales": [
+         {
+            "AR": "كيريتيماتي"
+         }
+      ]
    },
    {
       "name": "London Village",
       "countryCode": "KI",
       "stateCode": "L",
       "latitude": "1.98487000",
-      "longitude": "-157.47502000"
+      "longitude": "-157.47502000",
+      "locales": [
+         {
+            "AR": "قرية لندن"
+         }
+      ]
    },
    {
       "name": "Napari Village",
       "countryCode": "KI",
       "stateCode": "L",
       "latitude": "3.90806000",
-      "longitude": "-159.38832000"
+      "longitude": "-159.38832000",
+      "locales": [
+         {
+            "AR": "قرية الناباري"
+         }
+      ]
    },
    {
       "name": "Tabuaeran",
       "countryCode": "KI",
       "stateCode": "L",
       "latitude": "3.86667000",
-      "longitude": "-159.33333000"
+      "longitude": "-159.33333000",
+      "locales": [
+         {
+            "AR": "تابوايران"
+         }
+      ]
    },
    {
       "name": "Tabwakea Village",
       "countryCode": "KI",
       "stateCode": "L",
       "latitude": "2.01643000",
-      "longitude": "-157.48773000"
+      "longitude": "-157.48773000",
+      "locales": [
+         {
+            "AR": "قرية تابواكيا"
+         }
+      ]
    },
    {
       "name": "Teraina",
       "countryCode": "KI",
       "stateCode": "L",
       "latitude": "4.68764000",
-      "longitude": "-160.38803000"
+      "longitude": "-160.38803000",
+      "locales": [
+         {
+            "AR": "تيرينا"
+         }
+      ]
    }
 ]

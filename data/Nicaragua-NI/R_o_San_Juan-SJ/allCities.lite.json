@@ -2,26 +2,51 @@
    {
       "name": "El Almendro",
       "countryCode": "NI",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "المندرو"
+         }
+      ]
    },
    {
       "name": "Greytown",
       "countryCode": "NI",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "جريتاون"
+         }
+      ]
    },
    {
       "name": "Morrito",
       "countryCode": "NI",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "موريتو"
+         }
+      ]
    },
    {
       "name": "San Carlos",
       "countryCode": "NI",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "سان كارلوس"
+         }
+      ]
    },
    {
       "name": "San Miguelito",
       "countryCode": "NI",
-      "stateCode": "SJ"
+      "stateCode": "SJ",
+      "locales": [
+         {
+            "AR": "سان ميغيليتو"
+         }
+      ]
    }
 ]

@@ -2,21 +2,41 @@
    {
       "name": "Huyện Sông Hinh",
       "countryCode": "VN",
-      "stateCode": "32"
+      "stateCode": "32",
+      "locales": [
+         {
+            "AR": "هوين سونغ هينه"
+         }
+      ]
    },
    {
       "name": "Huyện Sơn Hòa",
       "countryCode": "VN",
-      "stateCode": "32"
+      "stateCode": "32",
+      "locales": [
+         {
+            "AR": "هوين سون هوا"
+         }
+      ]
    },
    {
       "name": "Sông Cầu",
       "countryCode": "VN",
-      "stateCode": "32"
+      "stateCode": "32",
+      "locales": [
+         {
+            "AR": "سونغ كاو"
+         }
+      ]
    },
    {
       "name": "Tuy Hòa",
       "countryCode": "VN",
-      "stateCode": "32"
+      "stateCode": "32",
+      "locales": [
+         {
+            "AR": "توي هوا"
+         }
+      ]
    }
 ]

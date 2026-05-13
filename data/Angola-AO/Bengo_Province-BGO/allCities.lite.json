@@ -2,6 +2,11 @@
    {
       "name": "Caxito",
       "countryCode": "AO",
-      "stateCode": "BGO"
+      "stateCode": "BGO",
+      "locales": [
+         {
+            "AR": "كاكسيتو"
+         }
+      ]
    }
 ]

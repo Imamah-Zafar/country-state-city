@@ -4,20 +4,35 @@
       "countryCode": "CD",
       "stateCode": "TO",
       "latitude": "1.23909000",
-      "longitude": "23.61598000"
+      "longitude": "23.61598000",
+      "locales": [
+         {
+            "AR": "باسوكو"
+         }
+      ]
    },
    {
       "name": "Kisangani",
       "countryCode": "CD",
       "stateCode": "TO",
       "latitude": "0.51528000",
-      "longitude": "25.19099000"
+      "longitude": "25.19099000",
+      "locales": [
+         {
+            "AR": "كيسنغاني"
+         }
+      ]
    },
    {
       "name": "Yangambi",
       "countryCode": "CD",
       "stateCode": "TO",
       "latitude": "0.76755000",
-      "longitude": "24.43973000"
+      "longitude": "24.43973000",
+      "locales": [
+         {
+            "AR": "يانغامبي"
+         }
+      ]
    }
 ]

@@ -2,11 +2,21 @@
    {
       "name": "Keroka",
       "countryCode": "KE",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "كيروكا"
+         }
+      ]
    },
    {
       "name": "Nyamira",
       "countryCode": "KE",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "نياميرا"
+         }
+      ]
    }
 ]

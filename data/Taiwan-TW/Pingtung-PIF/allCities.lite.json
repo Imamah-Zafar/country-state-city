@@ -2,16 +2,31 @@
    {
       "name": "Donggang",
       "countryCode": "TW",
-      "stateCode": "PIF"
+      "stateCode": "PIF",
+      "locales": [
+         {
+            "AR": "دونغقانغ"
+         }
+      ]
    },
    {
       "name": "Hengchun",
       "countryCode": "TW",
-      "stateCode": "PIF"
+      "stateCode": "PIF",
+      "locales": [
+         {
+            "AR": "هنغتشون"
+         }
+      ]
    },
    {
       "name": "Pingtung",
       "countryCode": "TW",
-      "stateCode": "PIF"
+      "stateCode": "PIF",
+      "locales": [
+         {
+            "AR": "بينجتونج"
+         }
+      ]
    }
 ]

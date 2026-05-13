@@ -2,216 +2,431 @@
    {
       "name": "Amherst",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "امهرست"
+         }
+      ]
    },
    {
       "name": "Annapolis County",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "مقاطعة أنابوليس"
+         }
+      ]
    },
    {
       "name": "Antigonish",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "أنتيجونيش"
+         }
+      ]
    },
    {
       "name": "Berwick",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "بيرويك"
+         }
+      ]
    },
    {
       "name": "Bridgewater",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "بريدجووتر"
+         }
+      ]
    },
    {
       "name": "Cape Breton County",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "مقاطعة كيب بريتون"
+         }
+      ]
    },
    {
       "name": "Chester",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "تشيستر"
+         }
+      ]
    },
    {
       "name": "Colchester",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "كولشيستر"
+         }
+      ]
    },
    {
       "name": "Cole Harbour",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "كول هاربور"
+         }
+      ]
    },
    {
       "name": "Cow Bay",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "خليج البقرة"
+         }
+      ]
    },
    {
       "name": "Dartmouth",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "دارتموث"
+         }
+      ]
    },
    {
       "name": "Digby",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "ديجبي"
+         }
+      ]
    },
    {
       "name": "Digby County",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "مقاطعة ديجبي"
+         }
+      ]
    },
    {
       "name": "English Corner",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "ركن اللغة الإنجليزية"
+         }
+      ]
    },
    {
       "name": "Eskasoni 3",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "اسكاسوني 3"
+         }
+      ]
    },
    {
       "name": "Fall River",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "نهر الخريف"
+         }
+      ]
    },
    {
       "name": "Glace Bay",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "خليج جلايس"
+         }
+      ]
    },
    {
       "name": "Greenwood",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "غرينوود"
+         }
+      ]
    },
    {
       "name": "Halifax",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "هاليفاكس"
+         }
+      ]
    },
    {
       "name": "Hantsport",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "هانتسبورت"
+         }
+      ]
    },
    {
       "name": "Hayes Subdivision",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "تقسيم هايز"
+         }
+      ]
    },
    {
       "name": "Kentville",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "كنتفيل"
+         }
+      ]
    },
    {
       "name": "Lake Echo",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "بحيرة إيكو"
+         }
+      ]
    },
    {
       "name": "Lantz",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "لانتز"
+         }
+      ]
    },
    {
       "name": "Lower Sackville",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "ساكفيل السفلى"
+         }
+      ]
    },
    {
       "name": "Lunenburg",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "لونينبورج"
+         }
+      ]
    },
    {
       "name": "Middleton",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "ميدلتون"
+         }
+      ]
    },
    {
       "name": "New Glasgow",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "نيو جلاسكو"
+         }
+      ]
    },
    {
       "name": "Oxford",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "أكسفورد"
+         }
+      ]
    },
    {
       "name": "Parrsboro",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "بارسبورو"
+         }
+      ]
    },
    {
       "name": "Pictou",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "بيكتو"
+         }
+      ]
    },
    {
       "name": "Pictou County",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "مقاطعة بيكتو"
+         }
+      ]
    },
    {
       "name": "Port Hawkesbury",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "بورت هوكسبوري"
+         }
+      ]
    },
    {
       "name": "Port Williams",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "بورت ويليامز"
+         }
+      ]
    },
    {
       "name": "Princeville",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "برينسفيل"
+         }
+      ]
    },
    {
       "name": "Shelburne",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "شلبورن"
+         }
+      ]
    },
    {
       "name": "Springhill",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "سبرينجهيل"
+         }
+      ]
    },
    {
       "name": "Sydney",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "سيدني"
+         }
+      ]
    },
    {
       "name": "Sydney Mines",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "مناجم سيدني"
+         }
+      ]
    },
    {
       "name": "Truro",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "ترورو"
+         }
+      ]
    },
    {
       "name": "Windsor",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "وندسور"
+         }
+      ]
    },
    {
       "name": "Wolfville",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "وولففيل"
+         }
+      ]
    },
    {
       "name": "Yarmouth",
       "countryCode": "CA",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "يارموث"
+         }
+      ]
    }
 ]

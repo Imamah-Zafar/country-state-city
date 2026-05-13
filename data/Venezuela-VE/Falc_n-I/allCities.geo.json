@@ -4,48 +4,83 @@
       "countryCode": "VE",
       "stateCode": "I",
       "latitude": "10.92872000",
-      "longitude": "-68.27283000"
+      "longitude": "-68.27283000",
+      "locales": [
+         {
+            "AR": "تشيتشيريفيتش"
+         }
+      ]
    },
    {
       "name": "Coro",
       "countryCode": "VE",
       "stateCode": "I",
       "latitude": "11.40450000",
-      "longitude": "-69.67344000"
+      "longitude": "-69.67344000",
+      "locales": [
+         {
+            "AR": "كورو"
+         }
+      ]
    },
    {
       "name": "Municipio Los Taques",
       "countryCode": "VE",
       "stateCode": "I",
       "latitude": "11.82308000",
-      "longitude": "-70.25353000"
+      "longitude": "-70.25353000",
+      "locales": [
+         {
+            "AR": "مونيسيبيو لوس تاكيس"
+         }
+      ]
    },
    {
       "name": "Municipio Miranda",
       "countryCode": "VE",
       "stateCode": "I",
       "latitude": "11.31667000",
-      "longitude": "-69.86667000"
+      "longitude": "-69.86667000",
+      "locales": [
+         {
+            "AR": "مونيسيبيو ميراندا"
+         }
+      ]
    },
    {
       "name": "Punta Cardón",
       "countryCode": "VE",
       "stateCode": "I",
       "latitude": "11.65806000",
-      "longitude": "-70.21500000"
+      "longitude": "-70.21500000",
+      "locales": [
+         {
+            "AR": "بونتا كاردون"
+         }
+      ]
    },
    {
       "name": "Punto Fijo",
       "countryCode": "VE",
       "stateCode": "I",
       "latitude": "11.69152000",
-      "longitude": "-70.19918000"
+      "longitude": "-70.19918000",
+      "locales": [
+         {
+            "AR": "بونتو فيجو"
+         }
+      ]
    },
    {
       "name": "Tucacas",
       "countryCode": "VE",
       "stateCode": "I",
       "latitude": "10.79006000",
-      "longitude": "-68.32564000"
+      "longitude": "-68.32564000",
+      "locales": [
+         {
+            "AR": "توكاكاس"
+         }
+      ]
    }
 ]

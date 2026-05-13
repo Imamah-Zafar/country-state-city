@@ -2,16 +2,31 @@
    {
       "name": "Bella Vista",
       "countryCode": "PY",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "بيلا فيستا"
+         }
+      ]
    },
    {
       "name": "Capitán Bado",
       "countryCode": "PY",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "كابيتان بادو"
+         }
+      ]
    },
    {
       "name": "Pedro Juan Caballero",
       "countryCode": "PY",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "بيدرو خوان كاباليرو"
+         }
+      ]
    }
 ]

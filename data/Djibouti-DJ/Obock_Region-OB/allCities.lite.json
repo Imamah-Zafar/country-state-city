@@ -2,11 +2,21 @@
    {
       "name": "Alaïli Ḏaḏḏa‘",
       "countryCode": "DJ",
-      "stateCode": "OB"
+      "stateCode": "OB",
+      "locales": [
+         {
+            "AR": "العلايلي ضحى"
+         }
+      ]
    },
    {
       "name": "Obock",
       "countryCode": "DJ",
-      "stateCode": "OB"
+      "stateCode": "OB",
+      "locales": [
+         {
+            "AR": "أوبوك"
+         }
+      ]
    }
 ]

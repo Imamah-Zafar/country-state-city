@@ -4,83 +4,143 @@
       "countryCode": "NZ",
       "stateCode": "OTA",
       "latitude": "-44.93837000",
-      "longitude": "168.81007000"
+      "longitude": "168.81007000",
+      "locales": [
+         {
+            "AR": "أروتاون"
+         }
+      ]
    },
    {
       "name": "Balclutha",
       "countryCode": "NZ",
       "stateCode": "OTA",
       "latitude": "-46.23389000",
-      "longitude": "169.75000000"
+      "longitude": "169.75000000",
+      "locales": [
+         {
+            "AR": "بالكلوثا"
+         }
+      ]
    },
    {
       "name": "Clutha District",
       "countryCode": "NZ",
       "stateCode": "OTA",
       "latitude": "-46.03883000",
-      "longitude": "169.60617000"
+      "longitude": "169.60617000",
+      "locales": [
+         {
+            "AR": "منطقة كلوثا"
+         }
+      ]
    },
    {
       "name": "Cromwell",
       "countryCode": "NZ",
       "stateCode": "OTA",
       "latitude": "-45.03837000",
-      "longitude": "169.20008000"
+      "longitude": "169.20008000",
+      "locales": [
+         {
+            "AR": "كرومويل"
+         }
+      ]
    },
    {
       "name": "Dunedin",
       "countryCode": "NZ",
       "stateCode": "OTA",
       "latitude": "-45.87416000",
-      "longitude": "170.50361000"
+      "longitude": "170.50361000",
+      "locales": [
+         {
+            "AR": "دنيدن"
+         }
+      ]
    },
    {
       "name": "Kingston",
       "countryCode": "NZ",
       "stateCode": "OTA",
       "latitude": "-45.33288000",
-      "longitude": "168.71476000"
+      "longitude": "168.71476000",
+      "locales": [
+         {
+            "AR": "كينغستون"
+         }
+      ]
    },
    {
       "name": "Milton",
       "countryCode": "NZ",
       "stateCode": "OTA",
       "latitude": "-46.12083000",
-      "longitude": "169.96944000"
+      "longitude": "169.96944000",
+      "locales": [
+         {
+            "AR": "ميلتون"
+         }
+      ]
    },
    {
       "name": "Oamaru",
       "countryCode": "NZ",
       "stateCode": "OTA",
       "latitude": "-45.09758000",
-      "longitude": "170.97087000"
+      "longitude": "170.97087000",
+      "locales": [
+         {
+            "AR": "أومارو"
+         }
+      ]
    },
    {
       "name": "Papatowai",
       "countryCode": "NZ",
       "stateCode": "OTA",
       "latitude": "-46.56069000",
-      "longitude": "169.47068000"
+      "longitude": "169.47068000",
+      "locales": [
+         {
+            "AR": "باباتوواي"
+         }
+      ]
    },
    {
       "name": "Portobello",
       "countryCode": "NZ",
       "stateCode": "OTA",
       "latitude": "-45.85000000",
-      "longitude": "170.65000000"
+      "longitude": "170.65000000",
+      "locales": [
+         {
+            "AR": "بورتوبيللو"
+         }
+      ]
    },
    {
       "name": "Queenstown",
       "countryCode": "NZ",
       "stateCode": "OTA",
       "latitude": "-45.03023000",
-      "longitude": "168.66271000"
+      "longitude": "168.66271000",
+      "locales": [
+         {
+            "AR": "كوينزتاون"
+         }
+      ]
    },
    {
       "name": "Wanaka",
       "countryCode": "NZ",
       "stateCode": "OTA",
       "latitude": "-44.70000000",
-      "longitude": "169.15000000"
+      "longitude": "169.15000000",
+      "locales": [
+         {
+            "AR": "واناكا"
+         }
+      ]
    }
 ]

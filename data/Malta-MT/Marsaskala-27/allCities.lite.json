@@ -2,11 +2,21 @@
    {
       "name": "Kerċem",
       "countryCode": "MT",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "كريم"
+         }
+      ]
    },
    {
       "name": "Marsaskala",
       "countryCode": "MT",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "مارساسكالا"
+         }
+      ]
    }
 ]

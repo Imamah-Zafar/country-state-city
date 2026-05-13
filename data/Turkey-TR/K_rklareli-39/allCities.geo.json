@@ -4,62 +4,107 @@
       "countryCode": "TR",
       "stateCode": "39",
       "latitude": "41.43250000",
-      "longitude": "27.09306000"
+      "longitude": "27.09306000",
+      "locales": [
+         {
+            "AR": "بابايسكي"
+         }
+      ]
    },
    {
       "name": "Demirköy İlçesi",
       "countryCode": "TR",
       "stateCode": "39",
       "latitude": "41.83567000",
-      "longitude": "27.77137000"
+      "longitude": "27.77137000",
+      "locales": [
+         {
+            "AR": "ديميركوي إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Kofçaz",
       "countryCode": "TR",
       "stateCode": "39",
       "latitude": "41.94481000",
-      "longitude": "27.15829000"
+      "longitude": "27.15829000",
+      "locales": [
+         {
+            "AR": "كوفكاز"
+         }
+      ]
    },
    {
       "name": "Kırklareli",
       "countryCode": "TR",
       "stateCode": "39",
       "latitude": "41.73508000",
-      "longitude": "27.22521000"
+      "longitude": "27.22521000",
+      "locales": [
+         {
+            "AR": "كيركلاريلي"
+         }
+      ]
    },
    {
       "name": "Lüleburgaz İlçesi",
       "countryCode": "TR",
       "stateCode": "39",
       "latitude": "41.41495000",
-      "longitude": "27.37325000"
+      "longitude": "27.37325000",
+      "locales": [
+         {
+            "AR": "لوليبورجاز إلسيسي"
+         }
+      ]
    },
    {
       "name": "Pehlivanköy",
       "countryCode": "TR",
       "stateCode": "39",
       "latitude": "41.34812000",
-      "longitude": "26.92522000"
+      "longitude": "26.92522000",
+      "locales": [
+         {
+            "AR": "بهليفانكوي"
+         }
+      ]
    },
    {
       "name": "Pınarhisar",
       "countryCode": "TR",
       "stateCode": "39",
       "latitude": "41.62417000",
-      "longitude": "27.52000000"
+      "longitude": "27.52000000",
+      "locales": [
+         {
+            "AR": "بينارهيسار"
+         }
+      ]
    },
    {
       "name": "Vize",
       "countryCode": "TR",
       "stateCode": "39",
       "latitude": "41.57250000",
-      "longitude": "27.76583000"
+      "longitude": "27.76583000",
+      "locales": [
+         {
+            "AR": "فيزي"
+         }
+      ]
    },
    {
       "name": "Üsküp",
       "countryCode": "TR",
       "stateCode": "39",
       "latitude": "41.73583000",
-      "longitude": "27.40528000"
+      "longitude": "27.40528000",
+      "locales": [
+         {
+            "AR": "Üskup"
+         }
+      ]
    }
 ]

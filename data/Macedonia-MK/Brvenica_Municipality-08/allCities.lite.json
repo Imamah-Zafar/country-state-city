@@ -2,21 +2,41 @@
    {
       "name": "Brvenica",
       "countryCode": "MK",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "برفينيكا"
+         }
+      ]
    },
    {
       "name": "Gurgurnica",
       "countryCode": "MK",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "غورغورنيكا"
+         }
+      ]
    },
    {
       "name": "Miletino",
       "countryCode": "MK",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "ميليتينو"
+         }
+      ]
    },
    {
       "name": "Čelopek",
       "countryCode": "MK",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "تشيلوبك"
+         }
+      ]
    }
 ]

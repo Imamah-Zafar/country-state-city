@@ -4,41 +4,71 @@
       "countryCode": "VN",
       "stateCode": "51",
       "latitude": "9.95883000",
-      "longitude": "106.21395000"
+      "longitude": "106.21395000",
+      "locales": [
+         {
+            "AR": "هوين كانج لونج"
+         }
+      ]
    },
    {
       "name": "Huyện Cầu Kè",
       "countryCode": "VN",
       "stateCode": "51",
       "latitude": "9.86738000",
-      "longitude": "106.07916000"
+      "longitude": "106.07916000",
+      "locales": [
+         {
+            "AR": "هوين كاو كي"
+         }
+      ]
    },
    {
       "name": "Huyện Cầu Ngang",
       "countryCode": "VN",
       "stateCode": "51",
       "latitude": "9.77186000",
-      "longitude": "106.43654000"
+      "longitude": "106.43654000",
+      "locales": [
+         {
+            "AR": "هوين كاو نجانج"
+         }
+      ]
    },
    {
       "name": "Huyện Tiểu Cần",
       "countryCode": "VN",
       "stateCode": "51",
       "latitude": "9.80350000",
-      "longitude": "106.20594000"
+      "longitude": "106.20594000",
+      "locales": [
+         {
+            "AR": "هوين تيو كان"
+         }
+      ]
    },
    {
       "name": "Huyện Trà Cú",
       "countryCode": "VN",
       "stateCode": "51",
       "latitude": "9.69706000",
-      "longitude": "106.29423000"
+      "longitude": "106.29423000",
+      "locales": [
+         {
+            "AR": "هوين ترا كو"
+         }
+      ]
    },
    {
       "name": "Trà Vinh",
       "countryCode": "VN",
       "stateCode": "51",
       "latitude": "9.94719000",
-      "longitude": "106.34225000"
+      "longitude": "106.34225000",
+      "locales": [
+         {
+            "AR": "ترا فينه"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Doha",
       "countryCode": "QA",
-      "stateCode": "DA"
+      "stateCode": "DA",
+      "locales": [
+         {
+            "AR": "الدوحة"
+         }
+      ]
    }
 ]

@@ -4,118 +4,203 @@
       "countryCode": "ZW",
       "stateCode": "MA",
       "latitude": "-19.45658000",
-      "longitude": "31.93156000"
+      "longitude": "31.93156000",
+      "locales": [
+         {
+            "AR": "منطقة البحيرة"
+         }
+      ]
    },
    {
       "name": "Chimanimani",
       "countryCode": "ZW",
       "stateCode": "MA",
       "latitude": "-19.80000000",
-      "longitude": "32.86667000"
+      "longitude": "32.86667000",
+      "locales": [
+         {
+            "AR": "شيمانيماني"
+         }
+      ]
    },
    {
       "name": "Chimanimani District",
       "countryCode": "ZW",
       "stateCode": "MA",
       "latitude": "-19.78295000",
-      "longitude": "32.73338000"
+      "longitude": "32.73338000",
+      "locales": [
+         {
+            "AR": "منطقة تشيمانيماني"
+         }
+      ]
    },
    {
       "name": "Chipinge",
       "countryCode": "ZW",
       "stateCode": "MA",
       "latitude": "-20.18833000",
-      "longitude": "32.62365000"
+      "longitude": "32.62365000",
+      "locales": [
+         {
+            "AR": "تشيبينجي"
+         }
+      ]
    },
    {
       "name": "Chipinge District",
       "countryCode": "ZW",
       "stateCode": "MA",
       "latitude": "-20.54959000",
-      "longitude": "32.43110000"
+      "longitude": "32.43110000",
+      "locales": [
+         {
+            "AR": "منطقة تشيبينج"
+         }
+      ]
    },
    {
       "name": "Dorowa Mining Lease",
       "countryCode": "ZW",
       "stateCode": "MA",
       "latitude": "-19.06667000",
-      "longitude": "31.75000000"
+      "longitude": "31.75000000",
+      "locales": [
+         {
+            "AR": "استئجار التعدين دوروا"
+         }
+      ]
    },
    {
       "name": "Headlands",
       "countryCode": "ZW",
       "stateCode": "MA",
       "latitude": "-18.27733000",
-      "longitude": "32.05150000"
+      "longitude": "32.05150000",
+      "locales": [
+         {
+            "AR": "الرؤوس"
+         }
+      ]
    },
    {
       "name": "Makoni District",
       "countryCode": "ZW",
       "stateCode": "MA",
       "latitude": "-18.33550000",
-      "longitude": "32.14650000"
+      "longitude": "32.14650000",
+      "locales": [
+         {
+            "AR": "منطقة ماكوني"
+         }
+      ]
    },
    {
       "name": "Mutare",
       "countryCode": "ZW",
       "stateCode": "MA",
       "latitude": "-18.97070000",
-      "longitude": "32.67086000"
+      "longitude": "32.67086000",
+      "locales": [
+         {
+            "AR": "موتاري"
+         }
+      ]
    },
    {
       "name": "Mutare District",
       "countryCode": "ZW",
       "stateCode": "MA",
       "latitude": "-19.25512000",
-      "longitude": "32.44327000"
+      "longitude": "32.44327000",
+      "locales": [
+         {
+            "AR": "منطقة موتاري"
+         }
+      ]
    },
    {
       "name": "Mutasa District",
       "countryCode": "ZW",
       "stateCode": "MA",
       "latitude": "-18.66283000",
-      "longitude": "32.74547000"
+      "longitude": "32.74547000",
+      "locales": [
+         {
+            "AR": "منطقة المعتصمة"
+         }
+      ]
    },
    {
       "name": "Nyanga",
       "countryCode": "ZW",
       "stateCode": "MA",
       "latitude": "-18.21667000",
-      "longitude": "32.75000000"
+      "longitude": "32.75000000",
+      "locales": [
+         {
+            "AR": "نيانغا"
+         }
+      ]
    },
    {
       "name": "Nyanga District",
       "countryCode": "ZW",
       "stateCode": "MA",
       "latitude": "-17.92951000",
-      "longitude": "32.76561000"
+      "longitude": "32.76561000",
+      "locales": [
+         {
+            "AR": "منطقة نيانغا"
+         }
+      ]
    },
    {
       "name": "Nyazura",
       "countryCode": "ZW",
       "stateCode": "MA",
       "latitude": "-18.70587000",
-      "longitude": "32.16796000"
+      "longitude": "32.16796000",
+      "locales": [
+         {
+            "AR": "نيازورا"
+         }
+      ]
    },
    {
       "name": "Odzi",
       "countryCode": "ZW",
       "stateCode": "MA",
       "latitude": "-18.96167000",
-      "longitude": "32.40557000"
+      "longitude": "32.40557000",
+      "locales": [
+         {
+            "AR": "أودزي"
+         }
+      ]
    },
    {
       "name": "Penhalonga",
       "countryCode": "ZW",
       "stateCode": "MA",
       "latitude": "-18.89112000",
-      "longitude": "32.69781000"
+      "longitude": "32.69781000",
+      "locales": [
+         {
+            "AR": "بينهالونجا"
+         }
+      ]
    },
    {
       "name": "Rusape",
       "countryCode": "ZW",
       "stateCode": "MA",
       "latitude": "-18.52785000",
-      "longitude": "32.12843000"
+      "longitude": "32.12843000",
+      "locales": [
+         {
+            "AR": "روسابي"
+         }
+      ]
    }
 ]

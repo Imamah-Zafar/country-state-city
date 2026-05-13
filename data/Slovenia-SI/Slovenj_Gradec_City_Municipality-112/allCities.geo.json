@@ -4,27 +4,47 @@
       "countryCode": "SI",
       "stateCode": "112",
       "latitude": "46.50651000",
-      "longitude": "15.14424000"
+      "longitude": "15.14424000",
+      "locales": [
+         {
+            "AR": "ليجين"
+         }
+      ]
    },
    {
       "name": "Pameče",
       "countryCode": "SI",
       "stateCode": "112",
       "latitude": "46.53417000",
-      "longitude": "15.07917000"
+      "longitude": "15.07917000",
+      "locales": [
+         {
+            "AR": "باميتشي"
+         }
+      ]
    },
    {
       "name": "Slovenj Gradec",
       "countryCode": "SI",
       "stateCode": "112",
       "latitude": "46.51028000",
-      "longitude": "15.08056000"
+      "longitude": "15.08056000",
+      "locales": [
+         {
+            "AR": "سلوفينيا جراديك"
+         }
+      ]
    },
    {
       "name": "Šmartno pri Slovenj Gradcu",
       "countryCode": "SI",
       "stateCode": "112",
       "latitude": "46.48944000",
-      "longitude": "15.10667000"
+      "longitude": "15.10667000",
+      "locales": [
+         {
+            "AR": "Šmartno pri Slovenj Gradcu"
+         }
+      ]
    }
 ]

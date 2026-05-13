@@ -4,20 +4,35 @@
       "countryCode": "EC",
       "stateCode": "F",
       "latitude": "-2.73969000",
-      "longitude": "-78.84860000"
+      "longitude": "-78.84860000",
+      "locales": [
+         {
+            "AR": "أزوجيس"
+         }
+      ]
    },
    {
       "name": "Cañar",
       "countryCode": "EC",
       "stateCode": "F",
       "latitude": "-2.56062000",
-      "longitude": "-78.93940000"
+      "longitude": "-78.93940000",
+      "locales": [
+         {
+            "AR": "كانيار"
+         }
+      ]
    },
    {
       "name": "La Troncal",
       "countryCode": "EC",
       "stateCode": "F",
       "latitude": "-2.42355000",
-      "longitude": "-79.33977000"
+      "longitude": "-79.33977000",
+      "locales": [
+         {
+            "AR": "لا ترونكال"
+         }
+      ]
    }
 ]

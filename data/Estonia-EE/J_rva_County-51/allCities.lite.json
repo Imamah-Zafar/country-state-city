@@ -2,36 +2,71 @@
    {
       "name": "Järva-Jaani",
       "countryCode": "EE",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "يارفا جاني"
+         }
+      ]
    },
    {
       "name": "Koeru",
       "countryCode": "EE",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "كويرو"
+         }
+      ]
    },
    {
       "name": "Paide",
       "countryCode": "EE",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "بايد"
+         }
+      ]
    },
    {
       "name": "Paide linn",
       "countryCode": "EE",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "بايد لين"
+         }
+      ]
    },
    {
       "name": "Särevere",
       "countryCode": "EE",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "سريفير"
+         }
+      ]
    },
    {
       "name": "Türi",
       "countryCode": "EE",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "توري"
+         }
+      ]
    },
    {
       "name": "Türi vald",
       "countryCode": "EE",
-      "stateCode": "51"
+      "stateCode": "51",
+      "locales": [
+         {
+            "AR": "توري فالد"
+         }
+      ]
    }
 ]

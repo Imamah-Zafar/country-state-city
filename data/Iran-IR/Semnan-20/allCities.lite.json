@@ -2,56 +2,111 @@
    {
       "name": "Dāmghān",
       "countryCode": "IR",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "دامغان"
+         }
+      ]
    },
    {
       "name": "Mahdishahr",
       "countryCode": "IR",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "مهديشهر"
+         }
+      ]
    },
    {
       "name": "Semnan",
       "countryCode": "IR",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "سمنان"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Dāmghān",
       "countryCode": "IR",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "شهرستان دامغان"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Garmsār",
       "countryCode": "IR",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "شهرستان جارمسار"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Mayāmey",
       "countryCode": "IR",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "شهرستان ميامي"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Semnān",
       "countryCode": "IR",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "شهرستان سمنان"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Shāhrūd",
       "countryCode": "IR",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "شهرستان شهرود"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Ārādān",
       "countryCode": "IR",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "شهرستان أرادان"
+         }
+      ]
    },
    {
       "name": "Shahrud",
       "countryCode": "IR",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "شهرود"
+         }
+      ]
    },
    {
       "name": "Īstgāh-e Rāh Āhan-e Garmsār",
       "countryCode": "IR",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "Īstgāh-e Rāh Āhan-e Garmsār"
+         }
+      ]
    }
 ]

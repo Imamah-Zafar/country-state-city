@@ -2,6 +2,11 @@
    {
       "name": "Lethem",
       "countryCode": "GY",
-      "stateCode": "UT"
+      "stateCode": "UT",
+      "locales": [
+         {
+            "AR": "دعهم"
+         }
+      ]
    }
 ]

@@ -2,56 +2,111 @@
    {
       "name": "Addis Ababa",
       "isoCode": "AA",
-      "countryCode": "ET"
+      "countryCode": "ET",
+      "locales": [
+         {
+            "AR": "أديس أبابا"
+         }
+      ]
    },
    {
       "name": "Afar Region",
       "isoCode": "AF",
-      "countryCode": "ET"
+      "countryCode": "ET",
+      "locales": [
+         {
+            "AR": "منطقة عفار"
+         }
+      ]
    },
    {
       "name": "Amhara Region",
       "isoCode": "AM",
-      "countryCode": "ET"
+      "countryCode": "ET",
+      "locales": [
+         {
+            "AR": "منطقة أمهرة"
+         }
+      ]
    },
    {
       "name": "Benishangul-Gumuz Region",
       "isoCode": "BE",
-      "countryCode": "ET"
+      "countryCode": "ET",
+      "locales": [
+         {
+            "AR": "منطقة بني شنقول جوموز"
+         }
+      ]
    },
    {
       "name": "Dire Dawa",
       "isoCode": "DD",
-      "countryCode": "ET"
+      "countryCode": "ET",
+      "locales": [
+         {
+            "AR": "ديري داوا"
+         }
+      ]
    },
    {
       "name": "Gambela Region",
       "isoCode": "GA",
-      "countryCode": "ET"
+      "countryCode": "ET",
+      "locales": [
+         {
+            "AR": "منطقة غامبيلا"
+         }
+      ]
    },
    {
       "name": "Harari Region",
       "isoCode": "HA",
-      "countryCode": "ET"
+      "countryCode": "ET",
+      "locales": [
+         {
+            "AR": "منطقة هراري"
+         }
+      ]
    },
    {
       "name": "Oromia Region",
       "isoCode": "OR",
-      "countryCode": "ET"
+      "countryCode": "ET",
+      "locales": [
+         {
+            "AR": "منطقة أوروميا"
+         }
+      ]
    },
    {
       "name": "Southern Nations, Nationalities, and Peoples' Region",
       "isoCode": "SN",
-      "countryCode": "ET"
+      "countryCode": "ET",
+      "locales": [
+         {
+            "AR": "الأمم الجنوبية والقوميات ومنطقة الشعوب"
+         }
+      ]
    },
    {
       "name": "Somali Region",
       "isoCode": "SO",
-      "countryCode": "ET"
+      "countryCode": "ET",
+      "locales": [
+         {
+            "AR": "المنطقة الصومالية"
+         }
+      ]
    },
    {
       "name": "Tigray Region",
       "isoCode": "TI",
-      "countryCode": "ET"
+      "countryCode": "ET",
+      "locales": [
+         {
+            "AR": "منطقة تيغراي"
+         }
+      ]
    }
 ]

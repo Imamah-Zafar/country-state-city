@@ -2,6 +2,11 @@
    {
       "name": "São Domingos",
       "countryCode": "CV",
-      "stateCode": "SD"
+      "stateCode": "SD",
+      "locales": [
+         {
+            "AR": "ساو دومينغوس"
+         }
+      ]
    }
 ]

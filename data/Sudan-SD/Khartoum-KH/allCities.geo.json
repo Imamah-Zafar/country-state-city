@@ -4,13 +4,23 @@
       "countryCode": "SD",
       "stateCode": "KH",
       "latitude": "15.55177000",
-      "longitude": "32.53241000"
+      "longitude": "32.53241000",
+      "locales": [
+         {
+            "AR": "الخرطوم"
+         }
+      ]
    },
    {
       "name": "Omdurman",
       "countryCode": "SD",
       "stateCode": "KH",
       "latitude": "15.64453000",
-      "longitude": "32.47773000"
+      "longitude": "32.47773000",
+      "locales": [
+         {
+            "AR": "امدرمان"
+         }
+      ]
    }
 ]

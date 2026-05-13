@@ -2,61 +2,121 @@
    {
       "name": "Bengkulu",
       "countryCode": "ID",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "بنجكولو"
+         }
+      ]
    },
    {
       "name": "Curup",
       "countryCode": "ID",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "شفاء"
+         }
+      ]
    },
    {
       "name": "Kabupaten Bengkulu Selatan",
       "countryCode": "ID",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "كابوباتين بنجكولو سيلاتان"
+         }
+      ]
    },
    {
       "name": "Kabupaten Bengkulu Tengah",
       "countryCode": "ID",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "كابوباتين بنجكولو تينجاه"
+         }
+      ]
    },
    {
       "name": "Kabupaten Bengkulu Utara",
       "countryCode": "ID",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "كابوباتين بنجكولو أوتارا"
+         }
+      ]
    },
    {
       "name": "Kabupaten Kaur",
       "countryCode": "ID",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "كابوباتن كور"
+         }
+      ]
    },
    {
       "name": "Kabupaten Kepahiang",
       "countryCode": "ID",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "كابوباتين كيباهيانج"
+         }
+      ]
    },
    {
       "name": "Kabupaten Lebong",
       "countryCode": "ID",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "كابوباتن ليبونج"
+         }
+      ]
    },
    {
       "name": "Kabupaten Mukomuko",
       "countryCode": "ID",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "كابوباتين موكوموكو"
+         }
+      ]
    },
    {
       "name": "Kabupaten Rejang Lebong",
       "countryCode": "ID",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "كابوباتن ريجانج ليبونج"
+         }
+      ]
    },
    {
       "name": "Kabupaten Seluma",
       "countryCode": "ID",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "كابوباتن سيلوما"
+         }
+      ]
    },
    {
       "name": "Kota Bengkulu",
       "countryCode": "ID",
-      "stateCode": "BE"
+      "stateCode": "BE",
+      "locales": [
+         {
+            "AR": "كوتا بنجكولو"
+         }
+      ]
    }
 ]

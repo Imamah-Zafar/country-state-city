@@ -2,21 +2,41 @@
    {
       "name": "Butare",
       "countryCode": "RW",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "بوتاري"
+         }
+      ]
    },
    {
       "name": "Eglise Catholique, Centrale GIKO",
       "countryCode": "RW",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "Eglise الكاثوليكية، المركزية GIKO"
+         }
+      ]
    },
    {
       "name": "Gitarama",
       "countryCode": "RW",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "جيتاراما"
+         }
+      ]
    },
    {
       "name": "Nzega",
       "countryCode": "RW",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "نزيجا"
+         }
+      ]
    }
 ]

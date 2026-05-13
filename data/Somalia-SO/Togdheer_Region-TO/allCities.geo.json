@@ -4,20 +4,35 @@
       "countryCode": "SO",
       "stateCode": "TO",
       "latitude": "9.52213000",
-      "longitude": "45.53363000"
+      "longitude": "45.53363000",
+      "locales": [
+         {
+            "AR": "بوراو"
+         }
+      ]
    },
    {
       "name": "Ceek",
       "countryCode": "SO",
       "stateCode": "TO",
       "latitude": "8.99907000",
-      "longitude": "45.35824000"
+      "longitude": "45.35824000",
+      "locales": [
+         {
+            "AR": "سيك"
+         }
+      ]
    },
    {
       "name": "Oodweyne",
       "countryCode": "SO",
       "stateCode": "TO",
       "latitude": "9.40920000",
-      "longitude": "45.06397000"
+      "longitude": "45.06397000",
+      "locales": [
+         {
+            "AR": "أودوين"
+         }
+      ]
    }
 ]

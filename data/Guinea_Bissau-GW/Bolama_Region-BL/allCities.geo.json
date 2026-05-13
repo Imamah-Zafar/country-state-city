@@ -4,13 +4,23 @@
       "countryCode": "GW",
       "stateCode": "BL",
       "latitude": "11.57694000",
-      "longitude": "-15.47611000"
+      "longitude": "-15.47611000",
+      "locales": [
+         {
+            "AR": "بولاما"
+         }
+      ]
    },
    {
       "name": "Bubaque",
       "countryCode": "GW",
       "stateCode": "BL",
       "latitude": "11.28333000",
-      "longitude": "-15.83333000"
+      "longitude": "-15.83333000",
+      "locales": [
+         {
+            "AR": "بوباكي"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Brussels",
       "countryCode": "BE",
-      "stateCode": "BRU"
+      "stateCode": "BRU",
+      "locales": [
+         {
+            "AR": "بروكسل"
+         }
+      ]
    }
 ]

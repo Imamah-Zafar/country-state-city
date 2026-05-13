@@ -2,46 +2,91 @@
    {
       "name": "Beni Department",
       "isoCode": "B",
-      "countryCode": "BO"
+      "countryCode": "BO",
+      "locales": [
+         {
+            "AR": "قسم بني"
+         }
+      ]
    },
    {
       "name": "Cochabamba Department",
       "isoCode": "C",
-      "countryCode": "BO"
+      "countryCode": "BO",
+      "locales": [
+         {
+            "AR": "قسم كوتشابامبا"
+         }
+      ]
    },
    {
       "name": "Chuquisaca Department",
       "isoCode": "H",
-      "countryCode": "BO"
+      "countryCode": "BO",
+      "locales": [
+         {
+            "AR": "قسم تشوكيساكا"
+         }
+      ]
    },
    {
       "name": "La Paz Department",
       "isoCode": "L",
-      "countryCode": "BO"
+      "countryCode": "BO",
+      "locales": [
+         {
+            "AR": "قسم لاباز"
+         }
+      ]
    },
    {
       "name": "Pando Department",
       "isoCode": "N",
-      "countryCode": "BO"
+      "countryCode": "BO",
+      "locales": [
+         {
+            "AR": "قسم باندو"
+         }
+      ]
    },
    {
       "name": "Oruro Department",
       "isoCode": "O",
-      "countryCode": "BO"
+      "countryCode": "BO",
+      "locales": [
+         {
+            "AR": "قسم أورورو"
+         }
+      ]
    },
    {
       "name": "Potosí Department",
       "isoCode": "P",
-      "countryCode": "BO"
+      "countryCode": "BO",
+      "locales": [
+         {
+            "AR": "قسم بوتوسي"
+         }
+      ]
    },
    {
       "name": "Santa Cruz Department",
       "isoCode": "S",
-      "countryCode": "BO"
+      "countryCode": "BO",
+      "locales": [
+         {
+            "AR": "قسم سانتا كروز"
+         }
+      ]
    },
    {
       "name": "Tarija Department",
       "isoCode": "T",
-      "countryCode": "BO"
+      "countryCode": "BO",
+      "locales": [
+         {
+            "AR": "قسم تاريخا"
+         }
+      ]
    }
 ]

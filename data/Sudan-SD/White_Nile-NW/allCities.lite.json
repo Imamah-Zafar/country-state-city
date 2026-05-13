@@ -2,46 +2,91 @@
    {
       "name": "Ad Douiem",
       "countryCode": "SD",
-      "stateCode": "NW"
+      "stateCode": "NW",
+      "locales": [
+         {
+            "AR": "الدويم"
+         }
+      ]
    },
    {
       "name": "Al Kawa",
       "countryCode": "SD",
-      "stateCode": "NW"
+      "stateCode": "NW",
+      "locales": [
+         {
+            "AR": "الكاوة"
+         }
+      ]
    },
    {
       "name": "Al Qiţena",
       "countryCode": "SD",
-      "stateCode": "NW"
+      "stateCode": "NW",
+      "locales": [
+         {
+            "AR": "القطينة"
+         }
+      ]
    },
    {
       "name": "Kosti",
       "countryCode": "SD",
-      "stateCode": "NW"
+      "stateCode": "NW",
+      "locales": [
+         {
+            "AR": "كوستي"
+         }
+      ]
    },
    {
       "name": "Marabba",
       "countryCode": "SD",
-      "stateCode": "NW"
+      "stateCode": "NW",
+      "locales": [
+         {
+            "AR": "مارابا"
+         }
+      ]
    },
    {
       "name": "Rabak",
       "countryCode": "SD",
-      "stateCode": "NW"
+      "stateCode": "NW",
+      "locales": [
+         {
+            "AR": "ربك"
+         }
+      ]
    },
    {
       "name": "Tandaltī",
       "countryCode": "SD",
-      "stateCode": "NW"
+      "stateCode": "NW",
+      "locales": [
+         {
+            "AR": "تندلتي"
+         }
+      ]
    },
    {
       "name": "Um Jar Al Gharbiyya",
       "countryCode": "SD",
-      "stateCode": "NW"
+      "stateCode": "NW",
+      "locales": [
+         {
+            "AR": "ام جار الغربية"
+         }
+      ]
    },
    {
       "name": "Wad az Zāki",
       "countryCode": "SD",
-      "stateCode": "NW"
+      "stateCode": "NW",
+      "locales": [
+         {
+            "AR": "ود الزاكي"
+         }
+      ]
    }
 ]

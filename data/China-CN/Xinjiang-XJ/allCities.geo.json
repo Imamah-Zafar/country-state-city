@@ -4,258 +4,443 @@
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "43.90845000",
-      "longitude": "81.33299000"
+      "longitude": "81.33299000",
+      "locales": [
+         {
+            "AR": "إيلان موباج"
+         }
+      ]
    },
    {
       "name": "Aksu",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "41.18418000",
-      "longitude": "80.27921000"
+      "longitude": "80.27921000",
+      "locales": [
+         {
+            "AR": "اكسو"
+         }
+      ]
    },
    {
       "name": "Aksu Diqu",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "40.55689000",
-      "longitude": "81.84629000"
+      "longitude": "81.84629000",
+      "locales": [
+         {
+            "AR": "اكسو ديكو"
+         }
+      ]
    },
    {
       "name": "Altay",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "47.84864000",
-      "longitude": "88.13361000"
+      "longitude": "88.13361000",
+      "locales": [
+         {
+            "AR": "ألتاي"
+         }
+      ]
    },
    {
       "name": "Altay Diqu",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "47.86667000",
-      "longitude": "88.11667000"
+      "longitude": "88.11667000",
+      "locales": [
+         {
+            "AR": "ألتاي ديكو"
+         }
+      ]
    },
    {
       "name": "Aral",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "40.54184000",
-      "longitude": "81.26566000"
+      "longitude": "81.26566000",
+      "locales": [
+         {
+            "AR": "آرال"
+         }
+      ]
    },
    {
       "name": "Aykol",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "40.95759000",
-      "longitude": "80.13574000"
+      "longitude": "80.13574000",
+      "locales": [
+         {
+            "AR": "ايكول"
+         }
+      ]
    },
    {
       "name": "Baijiantan",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "45.69298000",
-      "longitude": "85.13942000"
+      "longitude": "85.13942000",
+      "locales": [
+         {
+            "AR": "بيجيانتان"
+         }
+      ]
    },
    {
       "name": "Baluntaicun",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "42.66842000",
-      "longitude": "86.32424000"
+      "longitude": "86.32424000",
+      "locales": [
+         {
+            "AR": "بالونتيكون"
+         }
+      ]
    },
    {
       "name": "Bayingolin Mongol Zizhizhou",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "41.73333000",
-      "longitude": "86.15000000"
+      "longitude": "86.15000000",
+      "locales": [
+         {
+            "AR": "بايينجولين مونغول زيزهيتشو"
+         }
+      ]
    },
    {
       "name": "Changji",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "44.00782000",
-      "longitude": "87.30461000"
+      "longitude": "87.30461000",
+      "locales": [
+         {
+            "AR": "تشانغجي"
+         }
+      ]
    },
    {
       "name": "Changji Huizu Zizhizhou",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "44.01667000",
-      "longitude": "87.31667000"
+      "longitude": "87.31667000",
+      "locales": [
+         {
+            "AR": "تشانغجي هويزو زيزهيتشو"
+         }
+      ]
    },
    {
       "name": "Fukang",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "44.15874000",
-      "longitude": "87.97418000"
+      "longitude": "87.97418000",
+      "locales": [
+         {
+            "AR": "فوكانغ"
+         }
+      ]
    },
    {
       "name": "Hami",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "42.83393000",
-      "longitude": "93.50601000"
+      "longitude": "93.50601000",
+      "locales": [
+         {
+            "AR": "هامي"
+         }
+      ]
    },
    {
       "name": "Hotan",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "37.10750000",
-      "longitude": "79.93548000"
+      "longitude": "79.93548000",
+      "locales": [
+         {
+            "AR": "هوتان"
+         }
+      ]
    },
    {
       "name": "Hoxtolgay",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "46.51872000",
-      "longitude": "86.00214000"
+      "longitude": "86.00214000",
+      "locales": [
+         {
+            "AR": "هوكستولجاي"
+         }
+      ]
    },
    {
       "name": "Huocheng",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "44.05305000",
-      "longitude": "80.87173000"
+      "longitude": "80.87173000",
+      "locales": [
+         {
+            "AR": "هوتشنغ"
+         }
+      ]
    },
    {
       "name": "Ili Kazak Zizhizhou",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "43.31211000",
-      "longitude": "82.27102000"
+      "longitude": "82.27102000",
+      "locales": [
+         {
+            "AR": "إيلي كازاك زيزهيتشو"
+         }
+      ]
    },
    {
       "name": "Karamay",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "45.58473000",
-      "longitude": "84.88724000"
+      "longitude": "84.88724000",
+      "locales": [
+         {
+            "AR": "كاراماي"
+         }
+      ]
    },
    {
       "name": "Karamay Shi",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "45.49989000",
-      "longitude": "84.91683000"
+      "longitude": "84.91683000",
+      "locales": [
+         {
+            "AR": "كاراماي شي"
+         }
+      ]
    },
    {
       "name": "Kashgar",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "39.47066000",
-      "longitude": "75.98951000"
+      "longitude": "75.98951000",
+      "locales": [
+         {
+            "AR": "كاشغر"
+         }
+      ]
    },
    {
       "name": "Kaxgar Diqu",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "39.47543000",
-      "longitude": "75.98968000"
+      "longitude": "75.98968000",
+      "locales": [
+         {
+            "AR": "كاكسغار ديكو"
+         }
+      ]
    },
    {
       "name": "Korla",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "41.76055000",
-      "longitude": "86.15231000"
+      "longitude": "86.15231000",
+      "locales": [
+         {
+            "AR": "كورلا"
+         }
+      ]
    },
    {
       "name": "Kuqa",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "41.71707000",
-      "longitude": "82.93064000"
+      "longitude": "82.93064000",
+      "locales": [
+         {
+            "AR": "كوكا"
+         }
+      ]
    },
    {
       "name": "Kuytun",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "44.42707000",
-      "longitude": "84.90069000"
+      "longitude": "84.90069000",
+      "locales": [
+         {
+            "AR": "كويتون"
+         }
+      ]
    },
    {
       "name": "Qapqal",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "43.80194000",
-      "longitude": "81.08722000"
+      "longitude": "81.08722000",
+      "locales": [
+         {
+            "AR": "ققال"
+         }
+      ]
    },
    {
       "name": "Shache",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "38.41667000",
-      "longitude": "77.24056000"
+      "longitude": "77.24056000",
+      "locales": [
+         {
+            "AR": "شاش"
+         }
+      ]
    },
    {
       "name": "Shihezi",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "44.30230000",
-      "longitude": "86.03694000"
+      "longitude": "86.03694000",
+      "locales": [
+         {
+            "AR": "شيهيزي"
+         }
+      ]
    },
    {
       "name": "Sishilichengzi",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "41.96194000",
-      "longitude": "86.47667000"
+      "longitude": "86.47667000",
+      "locales": [
+         {
+            "AR": "سيشيليتشينزي"
+         }
+      ]
    },
    {
       "name": "Tacheng",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "46.74535000",
-      "longitude": "82.95847000"
+      "longitude": "82.95847000",
+      "locales": [
+         {
+            "AR": "تاتشنغ"
+         }
+      ]
    },
    {
       "name": "Tacheng Diqu",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "46.75000000",
-      "longitude": "82.95000000"
+      "longitude": "82.95000000",
+      "locales": [
+         {
+            "AR": "تاتشنغ ديكو"
+         }
+      ]
    },
    {
       "name": "Turpan",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "42.94769000",
-      "longitude": "89.17886000"
+      "longitude": "89.17886000",
+      "locales": [
+         {
+            "AR": "توربان"
+         }
+      ]
    },
    {
       "name": "Turpan Diqu",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "42.93333000",
-      "longitude": "89.16667000"
+      "longitude": "89.16667000",
+      "locales": [
+         {
+            "AR": "توربان ديكو"
+         }
+      ]
    },
    {
       "name": "Urumqi Shi",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "43.80000000",
-      "longitude": "87.58333000"
+      "longitude": "87.58333000",
+      "locales": [
+         {
+            "AR": "اورومتشي شي"
+         }
+      ]
    },
    {
       "name": "Xinyuan",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "43.42649000",
-      "longitude": "83.24959000"
+      "longitude": "83.24959000",
+      "locales": [
+         {
+            "AR": "شينيوان"
+         }
+      ]
    },
    {
       "name": "Zangguy",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "37.28333000",
-      "longitude": "78.76667000"
+      "longitude": "78.76667000",
+      "locales": [
+         {
+            "AR": "زانغوي"
+         }
+      ]
    },
    {
       "name": "Ürümqi",
       "countryCode": "CN",
       "stateCode": "XJ",
       "latitude": "43.80096000",
-      "longitude": "87.60046000"
+      "longitude": "87.60046000",
+      "locales": [
+         {
+            "AR": "أورومتشي"
+         }
+      ]
    }
 ]

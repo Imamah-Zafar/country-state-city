@@ -2,36 +2,71 @@
    {
       "name": "El Estor",
       "countryCode": "GT",
-      "stateCode": "IZ"
+      "stateCode": "IZ",
+      "locales": [
+         {
+            "AR": "الاستور"
+         }
+      ]
    },
    {
       "name": "Los Amates",
       "countryCode": "GT",
-      "stateCode": "IZ"
+      "stateCode": "IZ",
+      "locales": [
+         {
+            "AR": "لوس أماتس"
+         }
+      ]
    },
    {
       "name": "Lívingston",
       "countryCode": "GT",
-      "stateCode": "IZ"
+      "stateCode": "IZ",
+      "locales": [
+         {
+            "AR": "ليفينغستون"
+         }
+      ]
    },
    {
       "name": "Morales",
       "countryCode": "GT",
-      "stateCode": "IZ"
+      "stateCode": "IZ",
+      "locales": [
+         {
+            "AR": "موراليس"
+         }
+      ]
    },
    {
       "name": "Municipio de Morales",
       "countryCode": "GT",
-      "stateCode": "IZ"
+      "stateCode": "IZ",
+      "locales": [
+         {
+            "AR": "بلدية موراليس"
+         }
+      ]
    },
    {
       "name": "Municipio de Puerto Barrios",
       "countryCode": "GT",
-      "stateCode": "IZ"
+      "stateCode": "IZ",
+      "locales": [
+         {
+            "AR": "بلدية بويرتو باريوس"
+         }
+      ]
    },
    {
       "name": "Puerto Barrios",
       "countryCode": "GT",
-      "stateCode": "IZ"
+      "stateCode": "IZ",
+      "locales": [
+         {
+            "AR": "بويرتو باريوس"
+         }
+      ]
    }
 ]

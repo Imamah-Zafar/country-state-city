@@ -2,11 +2,21 @@
    {
       "name": "Goudomp Department",
       "countryCode": "SN",
-      "stateCode": "SE"
+      "stateCode": "SE",
+      "locales": [
+         {
+            "AR": "قسم جودومب"
+         }
+      ]
    },
    {
       "name": "Sédhiou",
       "countryCode": "SN",
-      "stateCode": "SE"
+      "stateCode": "SE",
+      "locales": [
+         {
+            "AR": "سيديو"
+         }
+      ]
    }
 ]

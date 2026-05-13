@@ -2,31 +2,61 @@
    {
       "name": "Aïn Beïda",
       "countryCode": "DZ",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "عين البيضاء"
+         }
+      ]
    },
    {
       "name": "Aïn Fakroun",
       "countryCode": "DZ",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "عين فكرون"
+         }
+      ]
    },
    {
       "name": "Aïn Kercha",
       "countryCode": "DZ",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "عين قرشة"
+         }
+      ]
    },
    {
       "name": "El Aouinet",
       "countryCode": "DZ",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "العوينات"
+         }
+      ]
    },
    {
       "name": "Meskiana",
       "countryCode": "DZ",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "مسكيانا"
+         }
+      ]
    },
    {
       "name": "Oum el Bouaghi",
       "countryCode": "DZ",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "ام البواقي"
+         }
+      ]
    }
 ]

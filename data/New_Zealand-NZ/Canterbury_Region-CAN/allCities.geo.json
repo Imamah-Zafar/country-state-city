@@ -4,167 +4,287 @@
       "countryCode": "NZ",
       "stateCode": "CAN",
       "latitude": "-43.15589000",
-      "longitude": "172.72975000"
+      "longitude": "172.72975000",
+      "locales": [
+         {
+            "AR": "أمبرلي"
+         }
+      ]
    },
    {
       "name": "Ashburton",
       "countryCode": "NZ",
       "stateCode": "CAN",
       "latitude": "-43.89834000",
-      "longitude": "171.73011000"
+      "longitude": "171.73011000",
+      "locales": [
+         {
+            "AR": "اشبورتون"
+         }
+      ]
    },
    {
       "name": "Ashburton District",
       "countryCode": "NZ",
       "stateCode": "CAN",
       "latitude": "-43.90000000",
-      "longitude": "171.75000000"
+      "longitude": "171.75000000",
+      "locales": [
+         {
+            "AR": "منطقة اشبورتون"
+         }
+      ]
    },
    {
       "name": "Burnham",
       "countryCode": "NZ",
       "stateCode": "CAN",
       "latitude": "-43.61667000",
-      "longitude": "172.31667000"
+      "longitude": "172.31667000",
+      "locales": [
+         {
+            "AR": "بورنهام"
+         }
+      ]
    },
    {
       "name": "Christchurch",
       "countryCode": "NZ",
       "stateCode": "CAN",
       "latitude": "-43.53333000",
-      "longitude": "172.63333000"
+      "longitude": "172.63333000",
+      "locales": [
+         {
+            "AR": "كرايستشيرش"
+         }
+      ]
    },
    {
       "name": "Christchurch City",
       "countryCode": "NZ",
       "stateCode": "CAN",
       "latitude": "-43.64578000",
-      "longitude": "172.74586000"
+      "longitude": "172.74586000",
+      "locales": [
+         {
+            "AR": "مدينة كرايستشيرش"
+         }
+      ]
    },
    {
       "name": "Darfield",
       "countryCode": "NZ",
       "stateCode": "CAN",
       "latitude": "-43.48333000",
-      "longitude": "172.11667000"
+      "longitude": "172.11667000",
+      "locales": [
+         {
+            "AR": "دارفيلد"
+         }
+      ]
    },
    {
       "name": "Geraldine",
       "countryCode": "NZ",
       "stateCode": "CAN",
       "latitude": "-44.09061000",
-      "longitude": "171.24458000"
+      "longitude": "171.24458000",
+      "locales": [
+         {
+            "AR": "جيرالدين"
+         }
+      ]
    },
    {
       "name": "Kaiapoi",
       "countryCode": "NZ",
       "stateCode": "CAN",
       "latitude": "-43.37832000",
-      "longitude": "172.64013000"
+      "longitude": "172.64013000",
+      "locales": [
+         {
+            "AR": "كايابوي"
+         }
+      ]
    },
    {
       "name": "Leeston",
       "countryCode": "NZ",
       "stateCode": "CAN",
       "latitude": "-43.76667000",
-      "longitude": "172.30000000"
+      "longitude": "172.30000000",
+      "locales": [
+         {
+            "AR": "ليستون"
+         }
+      ]
    },
    {
       "name": "Lincoln",
       "countryCode": "NZ",
       "stateCode": "CAN",
       "latitude": "-43.65000000",
-      "longitude": "172.48333000"
+      "longitude": "172.48333000",
+      "locales": [
+         {
+            "AR": "لينكولن"
+         }
+      ]
    },
    {
       "name": "Mackenzie District",
       "countryCode": "NZ",
       "stateCode": "CAN",
       "latitude": "-43.93987000",
-      "longitude": "170.51913000"
+      "longitude": "170.51913000",
+      "locales": [
+         {
+            "AR": "منطقة ماكنزي"
+         }
+      ]
    },
    {
       "name": "Methven",
       "countryCode": "NZ",
       "stateCode": "CAN",
       "latitude": "-43.63333000",
-      "longitude": "171.65000000"
+      "longitude": "171.65000000",
+      "locales": [
+         {
+            "AR": "ميثفين"
+         }
+      ]
    },
    {
       "name": "Oxford",
       "countryCode": "NZ",
       "stateCode": "CAN",
       "latitude": "-43.30000000",
-      "longitude": "172.18333000"
+      "longitude": "172.18333000",
+      "locales": [
+         {
+            "AR": "أكسفورد"
+         }
+      ]
    },
    {
       "name": "Pleasant Point",
       "countryCode": "NZ",
       "stateCode": "CAN",
       "latitude": "-44.26667000",
-      "longitude": "171.13333000"
+      "longitude": "171.13333000",
+      "locales": [
+         {
+            "AR": "نقطة ممتعة"
+         }
+      ]
    },
    {
       "name": "Prebbleton",
       "countryCode": "NZ",
       "stateCode": "CAN",
       "latitude": "-43.58333000",
-      "longitude": "172.51667000"
+      "longitude": "172.51667000",
+      "locales": [
+         {
+            "AR": "بريبلتون"
+         }
+      ]
    },
    {
       "name": "Rakaia",
       "countryCode": "NZ",
       "stateCode": "CAN",
       "latitude": "-43.75000000",
-      "longitude": "172.01667000"
+      "longitude": "172.01667000",
+      "locales": [
+         {
+            "AR": "ركايا"
+         }
+      ]
    },
    {
       "name": "Rolleston",
       "countryCode": "NZ",
       "stateCode": "CAN",
       "latitude": "-43.58333000",
-      "longitude": "172.38333000"
+      "longitude": "172.38333000",
+      "locales": [
+         {
+            "AR": "روليستون"
+         }
+      ]
    },
    {
       "name": "Selwyn District",
       "countryCode": "NZ",
       "stateCode": "CAN",
       "latitude": "-43.32226000",
-      "longitude": "171.87064000"
+      "longitude": "171.87064000",
+      "locales": [
+         {
+            "AR": "منطقة سلوين"
+         }
+      ]
    },
    {
       "name": "Timaru",
       "countryCode": "NZ",
       "stateCode": "CAN",
       "latitude": "-44.39672000",
-      "longitude": "171.25364000"
+      "longitude": "171.25364000",
+      "locales": [
+         {
+            "AR": "تيمارو"
+         }
+      ]
    },
    {
       "name": "Timaru District",
       "countryCode": "NZ",
       "stateCode": "CAN",
       "latitude": "-44.40000000",
-      "longitude": "171.21667000"
+      "longitude": "171.21667000",
+      "locales": [
+         {
+            "AR": "منطقة تيمارو"
+         }
+      ]
    },
    {
       "name": "Tinwald",
       "countryCode": "NZ",
       "stateCode": "CAN",
       "latitude": "-43.91667000",
-      "longitude": "171.71667000"
+      "longitude": "171.71667000",
+      "locales": [
+         {
+            "AR": "تينوالد"
+         }
+      ]
    },
    {
       "name": "Waimakariri District",
       "countryCode": "NZ",
       "stateCode": "CAN",
       "latitude": "-43.20750000",
-      "longitude": "172.33286000"
+      "longitude": "172.33286000",
+      "locales": [
+         {
+            "AR": "منطقة وايماكاريري"
+         }
+      ]
    },
    {
       "name": "Woodend",
       "countryCode": "NZ",
       "stateCode": "CAN",
       "latitude": "-43.31667000",
-      "longitude": "172.66667000"
+      "longitude": "172.66667000",
+      "locales": [
+         {
+            "AR": "وودند"
+         }
+      ]
    }
 ]

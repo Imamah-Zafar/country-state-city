@@ -4,76 +4,131 @@
       "countryCode": "ZM",
       "stateCode": "08",
       "latitude": "-12.63247000",
-      "longitude": "28.05367000"
+      "longitude": "28.05367000",
+      "locales": [
+         {
+            "AR": "تشامبيشي"
+         }
+      ]
    },
    {
       "name": "Chililabombwe",
       "countryCode": "ZM",
       "stateCode": "08",
       "latitude": "-12.36475000",
-      "longitude": "27.82286000"
+      "longitude": "27.82286000",
+      "locales": [
+         {
+            "AR": "تشيليلابومبوي"
+         }
+      ]
    },
    {
       "name": "Chingola",
       "countryCode": "ZM",
       "stateCode": "08",
       "latitude": "-12.52897000",
-      "longitude": "27.88382000"
+      "longitude": "27.88382000",
+      "locales": [
+         {
+            "AR": "شينغولا"
+         }
+      ]
    },
    {
       "name": "Chingola District",
       "countryCode": "ZM",
       "stateCode": "08",
       "latitude": "-12.48478000",
-      "longitude": "27.66313000"
+      "longitude": "27.66313000",
+      "locales": [
+         {
+            "AR": "منطقة شينغولا"
+         }
+      ]
    },
    {
       "name": "Kalulushi",
       "countryCode": "ZM",
       "stateCode": "08",
       "latitude": "-12.84151000",
-      "longitude": "28.09479000"
+      "longitude": "28.09479000",
+      "locales": [
+         {
+            "AR": "كالولوشي"
+         }
+      ]
    },
    {
       "name": "Kataba",
       "countryCode": "ZM",
       "stateCode": "08",
       "latitude": "-11.88333000",
-      "longitude": "29.78333000"
+      "longitude": "29.78333000",
+      "locales": [
+         {
+            "AR": "كتبة"
+         }
+      ]
    },
    {
       "name": "Kitwe",
       "countryCode": "ZM",
       "stateCode": "08",
       "latitude": "-12.80243000",
-      "longitude": "28.21323000"
+      "longitude": "28.21323000",
+      "locales": [
+         {
+            "AR": "كيتوي"
+         }
+      ]
    },
    {
       "name": "Luanshya",
       "countryCode": "ZM",
       "stateCode": "08",
       "latitude": "-13.13667000",
-      "longitude": "28.41661000"
+      "longitude": "28.41661000",
+      "locales": [
+         {
+            "AR": "لوانشيا"
+         }
+      ]
    },
    {
       "name": "Mpongwe",
       "countryCode": "ZM",
       "stateCode": "08",
       "latitude": "-13.50914000",
-      "longitude": "28.15504000"
+      "longitude": "28.15504000",
+      "locales": [
+         {
+            "AR": "مبونجوي"
+         }
+      ]
    },
    {
       "name": "Mufulira",
       "countryCode": "ZM",
       "stateCode": "08",
       "latitude": "-12.54982000",
-      "longitude": "28.24071000"
+      "longitude": "28.24071000",
+      "locales": [
+         {
+            "AR": "موفوليرا"
+         }
+      ]
    },
    {
       "name": "Ndola",
       "countryCode": "ZM",
       "stateCode": "08",
       "latitude": "-12.95867000",
-      "longitude": "28.63659000"
+      "longitude": "28.63659000",
+      "locales": [
+         {
+            "AR": "ندولا"
+         }
+      ]
    }
 ]

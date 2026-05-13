@@ -2,6 +2,11 @@
    {
       "name": "Tanrake Village",
       "countryCode": "TV",
-      "stateCode": "NUI"
+      "stateCode": "NUI",
+      "locales": [
+         {
+            "AR": "قرية تانريك"
+         }
+      ]
    }
 ]

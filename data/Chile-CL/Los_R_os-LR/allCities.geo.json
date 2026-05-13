@@ -4,83 +4,143 @@
       "countryCode": "CL",
       "stateCode": "LR",
       "latitude": "-39.88730000",
-      "longitude": "-73.43101000"
+      "longitude": "-73.43101000",
+      "locales": [
+         {
+            "AR": "زريبة"
+         }
+      ]
    },
    {
       "name": "Futrono",
       "countryCode": "CL",
       "stateCode": "LR",
       "latitude": "-40.13333333",
-      "longitude": "-72.40000000"
+      "longitude": "-72.40000000",
+      "locales": [
+         {
+            "AR": "فوترونو"
+         }
+      ]
    },
    {
       "name": "La Unión",
       "countryCode": "CL",
       "stateCode": "LR",
       "latitude": "-40.29313000",
-      "longitude": "-73.08167000"
+      "longitude": "-73.08167000",
+      "locales": [
+         {
+            "AR": "لا يونيون"
+         }
+      ]
    },
    {
       "name": "Lago Ranco",
       "countryCode": "CL",
       "stateCode": "LR",
       "latitude": "-40.31666667",
-      "longitude": "-72.50000000"
+      "longitude": "-72.50000000",
+      "locales": [
+         {
+            "AR": "لاجو رانكو"
+         }
+      ]
    },
    {
       "name": "Lanco",
       "countryCode": "CL",
       "stateCode": "LR",
       "latitude": "-39.45246000",
-      "longitude": "-72.77117000"
+      "longitude": "-72.77117000",
+      "locales": [
+         {
+            "AR": "لانكو"
+         }
+      ]
    },
    {
       "name": "Los Lagos",
       "countryCode": "CL",
       "stateCode": "LR",
       "latitude": "-39.85000000",
-      "longitude": "-72.83333333"
+      "longitude": "-72.83333333",
+      "locales": [
+         {
+            "AR": "لوس لاغوس"
+         }
+      ]
    },
    {
       "name": "Mariquina",
       "countryCode": "CL",
       "stateCode": "LR",
       "latitude": "-39.51666667",
-      "longitude": "-72.96666667"
+      "longitude": "-72.96666667",
+      "locales": [
+         {
+            "AR": "ماريكينا"
+         }
+      ]
    },
    {
       "name": "Máfil",
       "countryCode": "CL",
       "stateCode": "LR",
       "latitude": "-39.65000000",
-      "longitude": "-72.95000000"
+      "longitude": "-72.95000000",
+      "locales": [
+         {
+            "AR": "مافيل"
+         }
+      ]
    },
    {
       "name": "Paillaco",
       "countryCode": "CL",
       "stateCode": "LR",
       "latitude": "-40.07060000",
-      "longitude": "-72.87270000"
+      "longitude": "-72.87270000",
+      "locales": [
+         {
+            "AR": "باياكو"
+         }
+      ]
    },
    {
       "name": "Panguipulli",
       "countryCode": "CL",
       "stateCode": "LR",
       "latitude": "-39.64355000",
-      "longitude": "-72.33269000"
+      "longitude": "-72.33269000",
+      "locales": [
+         {
+            "AR": "بانجيبولي"
+         }
+      ]
    },
    {
       "name": "Río Bueno",
       "countryCode": "CL",
       "stateCode": "LR",
       "latitude": "-40.33494000",
-      "longitude": "-72.95564000"
+      "longitude": "-72.95564000",
+      "locales": [
+         {
+            "AR": "ريو بوينو"
+         }
+      ]
    },
    {
       "name": "Valdivia",
       "countryCode": "CL",
       "stateCode": "LR",
       "latitude": "-39.81422000",
-      "longitude": "-73.24589000"
+      "longitude": "-73.24589000",
+      "locales": [
+         {
+            "AR": "فالديفيا"
+         }
+      ]
    }
 ]

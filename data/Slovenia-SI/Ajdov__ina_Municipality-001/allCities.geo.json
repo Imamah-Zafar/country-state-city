@@ -4,20 +4,35 @@
       "countryCode": "SI",
       "stateCode": "001",
       "latitude": "45.88601000",
-      "longitude": "13.90946000"
+      "longitude": "13.90946000",
+      "locales": [
+         {
+            "AR": "أجدوفشتينا"
+         }
+      ]
    },
    {
       "name": "Cirkulane",
       "countryCode": "SI",
       "stateCode": "001",
       "latitude": "46.34408000",
-      "longitude": "15.99472000"
+      "longitude": "15.99472000",
+      "locales": [
+         {
+            "AR": "سيركولان"
+         }
+      ]
    },
    {
       "name": "Lokavec",
       "countryCode": "SI",
       "stateCode": "001",
       "latitude": "45.90167000",
-      "longitude": "13.87972000"
+      "longitude": "13.87972000",
+      "locales": [
+         {
+            "AR": "لوكافيك"
+         }
+      ]
    }
 ]

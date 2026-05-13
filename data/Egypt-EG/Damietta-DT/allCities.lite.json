@@ -2,16 +2,31 @@
    {
       "name": "Az Zarqā",
       "countryCode": "EG",
-      "stateCode": "DT"
+      "stateCode": "DT",
+      "locales": [
+         {
+            "AR": "الزرقاء"
+         }
+      ]
    },
    {
       "name": "Damietta",
       "countryCode": "EG",
-      "stateCode": "DT"
+      "stateCode": "DT",
+      "locales": [
+         {
+            "AR": "دمياط"
+         }
+      ]
    },
    {
       "name": "Fāraskūr",
       "countryCode": "EG",
-      "stateCode": "DT"
+      "stateCode": "DT",
+      "locales": [
+         {
+            "AR": "فارسكور"
+         }
+      ]
    }
 ]

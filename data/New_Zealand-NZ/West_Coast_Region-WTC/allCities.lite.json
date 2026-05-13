@@ -2,16 +2,31 @@
    {
       "name": "Greymouth",
       "countryCode": "NZ",
-      "stateCode": "WTC"
+      "stateCode": "WTC",
+      "locales": [
+         {
+            "AR": "جريماوث"
+         }
+      ]
    },
    {
       "name": "Hokitika",
       "countryCode": "NZ",
-      "stateCode": "WTC"
+      "stateCode": "WTC",
+      "locales": [
+         {
+            "AR": "هوكيتيكا"
+         }
+      ]
    },
    {
       "name": "Westport",
       "countryCode": "NZ",
-      "stateCode": "WTC"
+      "stateCode": "WTC",
+      "locales": [
+         {
+            "AR": "ويستبورت"
+         }
+      ]
    }
 ]

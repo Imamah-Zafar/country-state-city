@@ -2,11 +2,21 @@
    {
       "name": "Luganville",
       "countryCode": "VU",
-      "stateCode": "SAM"
+      "stateCode": "SAM",
+      "locales": [
+         {
+            "AR": "لوجنفيل"
+         }
+      ]
    },
    {
       "name": "Port-Olry",
       "countryCode": "VU",
-      "stateCode": "SAM"
+      "stateCode": "SAM",
+      "locales": [
+         {
+            "AR": "بورت أولري"
+         }
+      ]
    }
 ]

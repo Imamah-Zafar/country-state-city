@@ -2,91 +2,181 @@
    {
       "name": "Central Darfur",
       "isoCode": "DC",
-      "countryCode": "SD"
+      "countryCode": "SD",
+      "locales": [
+         {
+            "AR": "وسط دارفور"
+         }
+      ]
    },
    {
       "name": "East Darfur",
       "isoCode": "DE",
-      "countryCode": "SD"
+      "countryCode": "SD",
+      "locales": [
+         {
+            "AR": "شرق دارفور"
+         }
+      ]
    },
    {
       "name": "North Darfur",
       "isoCode": "DN",
-      "countryCode": "SD"
+      "countryCode": "SD",
+      "locales": [
+         {
+            "AR": "شمال دارفور"
+         }
+      ]
    },
    {
       "name": "South Darfur",
       "isoCode": "DS",
-      "countryCode": "SD"
+      "countryCode": "SD",
+      "locales": [
+         {
+            "AR": "جنوب دارفور"
+         }
+      ]
    },
    {
       "name": "West Darfur",
       "isoCode": "DW",
-      "countryCode": "SD"
+      "countryCode": "SD",
+      "locales": [
+         {
+            "AR": "غرب دارفور"
+         }
+      ]
    },
    {
       "name": "Al Qadarif",
       "isoCode": "GD",
-      "countryCode": "SD"
+      "countryCode": "SD",
+      "locales": [
+         {
+            "AR": "القضارف"
+         }
+      ]
    },
    {
       "name": "West Kordofan",
       "isoCode": "GK",
-      "countryCode": "SD"
+      "countryCode": "SD",
+      "locales": [
+         {
+            "AR": "غرب كردفان"
+         }
+      ]
    },
    {
       "name": "Al Jazirah",
       "isoCode": "GZ",
-      "countryCode": "SD"
+      "countryCode": "SD",
+      "locales": [
+         {
+            "AR": "الجزيرة"
+         }
+      ]
    },
    {
       "name": "Kassala",
       "isoCode": "KA",
-      "countryCode": "SD"
+      "countryCode": "SD",
+      "locales": [
+         {
+            "AR": "كسلا"
+         }
+      ]
    },
    {
       "name": "Khartoum",
       "isoCode": "KH",
-      "countryCode": "SD"
+      "countryCode": "SD",
+      "locales": [
+         {
+            "AR": "الخرطوم"
+         }
+      ]
    },
    {
       "name": "North Kordofan",
       "isoCode": "KN",
-      "countryCode": "SD"
+      "countryCode": "SD",
+      "locales": [
+         {
+            "AR": "شمال كردفان"
+         }
+      ]
    },
    {
       "name": "South Kordofan",
       "isoCode": "KS",
-      "countryCode": "SD"
+      "countryCode": "SD",
+      "locales": [
+         {
+            "AR": "جنوب كردفان"
+         }
+      ]
    },
    {
       "name": "Blue Nile",
       "isoCode": "NB",
-      "countryCode": "SD"
+      "countryCode": "SD",
+      "locales": [
+         {
+            "AR": "النيل الأزرق"
+         }
+      ]
    },
    {
       "name": "Northern",
       "isoCode": "NO",
-      "countryCode": "SD"
+      "countryCode": "SD",
+      "locales": [
+         {
+            "AR": "شمالي"
+         }
+      ]
    },
    {
       "name": "River Nile",
       "isoCode": "NR",
-      "countryCode": "SD"
+      "countryCode": "SD",
+      "locales": [
+         {
+            "AR": "نهر النيل"
+         }
+      ]
    },
    {
       "name": "White Nile",
       "isoCode": "NW",
-      "countryCode": "SD"
+      "countryCode": "SD",
+      "locales": [
+         {
+            "AR": "النيل الأبيض"
+         }
+      ]
    },
    {
       "name": "Red Sea",
       "isoCode": "RS",
-      "countryCode": "SD"
+      "countryCode": "SD",
+      "locales": [
+         {
+            "AR": "البحر الأحمر"
+         }
+      ]
    },
    {
       "name": "Sennar",
       "isoCode": "SI",
-      "countryCode": "SD"
+      "countryCode": "SD",
+      "locales": [
+         {
+            "AR": "سنار"
+         }
+      ]
    }
 ]

@@ -2,51 +2,101 @@
    {
       "name": "Bulawayo Province",
       "isoCode": "BU",
-      "countryCode": "ZW"
+      "countryCode": "ZW",
+      "locales": [
+         {
+            "AR": "مقاطعة بولاوايو"
+         }
+      ]
    },
    {
       "name": "Harare Province",
       "isoCode": "HA",
-      "countryCode": "ZW"
+      "countryCode": "ZW",
+      "locales": [
+         {
+            "AR": "مقاطعة هراري"
+         }
+      ]
    },
    {
       "name": "Manicaland",
       "isoCode": "MA",
-      "countryCode": "ZW"
+      "countryCode": "ZW",
+      "locales": [
+         {
+            "AR": "مانيكالاند"
+         }
+      ]
    },
    {
       "name": "Mashonaland Central Province",
       "isoCode": "MC",
-      "countryCode": "ZW"
+      "countryCode": "ZW",
+      "locales": [
+         {
+            "AR": "مقاطعة ماشونالاند الوسطى"
+         }
+      ]
    },
    {
       "name": "Mashonaland East Province",
       "isoCode": "ME",
-      "countryCode": "ZW"
+      "countryCode": "ZW",
+      "locales": [
+         {
+            "AR": "(مقاطعة ماشونالاند الشرقية)."
+         }
+      ]
    },
    {
       "name": "Midlands Province",
       "isoCode": "MI",
-      "countryCode": "ZW"
+      "countryCode": "ZW",
+      "locales": [
+         {
+            "AR": "مقاطعة ميدلاندز"
+         }
+      ]
    },
    {
       "name": "Matabeleland North Province",
       "isoCode": "MN",
-      "countryCode": "ZW"
+      "countryCode": "ZW",
+      "locales": [
+         {
+            "AR": "مقاطعة ماتابيليلاند الشمالية"
+         }
+      ]
    },
    {
       "name": "Matabeleland South Province",
       "isoCode": "MS",
-      "countryCode": "ZW"
+      "countryCode": "ZW",
+      "locales": [
+         {
+            "AR": "(مقاطعة ماتابيليلاند الجنوبية)."
+         }
+      ]
    },
    {
       "name": "Masvingo Province",
       "isoCode": "MV",
-      "countryCode": "ZW"
+      "countryCode": "ZW",
+      "locales": [
+         {
+            "AR": "مقاطعة ماسفينغو"
+         }
+      ]
    },
    {
       "name": "Mashonaland West Province",
       "isoCode": "MW",
-      "countryCode": "ZW"
+      "countryCode": "ZW",
+      "locales": [
+         {
+            "AR": "(مقاطعة ماشونالاند الغربية)."
+         }
+      ]
    }
 ]

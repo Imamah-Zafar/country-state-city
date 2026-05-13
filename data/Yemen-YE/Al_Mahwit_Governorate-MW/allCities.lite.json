@@ -2,46 +2,91 @@
    {
       "name": "Al Khabt",
       "countryCode": "YE",
-      "stateCode": "MW"
+      "stateCode": "MW",
+      "locales": [
+         {
+            "AR": "الخبط"
+         }
+      ]
    },
    {
       "name": "Al Mahwait",
       "countryCode": "YE",
-      "stateCode": "MW"
+      "stateCode": "MW",
+      "locales": [
+         {
+            "AR": "المحويت"
+         }
+      ]
    },
    {
       "name": "Al Maḩwīt",
       "countryCode": "YE",
-      "stateCode": "MW"
+      "stateCode": "MW",
+      "locales": [
+         {
+            "AR": "المحويت"
+         }
+      ]
    },
    {
       "name": "Ar Rujum",
       "countryCode": "YE",
-      "stateCode": "MW"
+      "stateCode": "MW",
+      "locales": [
+         {
+            "AR": "الرجم"
+         }
+      ]
    },
    {
       "name": "Aţ Ţawīlah",
       "countryCode": "YE",
-      "stateCode": "MW"
+      "stateCode": "MW",
+      "locales": [
+         {
+            "AR": "الطويلة"
+         }
+      ]
    },
    {
       "name": "Bani Sa'd",
       "countryCode": "YE",
-      "stateCode": "MW"
+      "stateCode": "MW",
+      "locales": [
+         {
+            "AR": "بني سعد"
+         }
+      ]
    },
    {
       "name": "Hufash",
       "countryCode": "YE",
-      "stateCode": "MW"
+      "stateCode": "MW",
+      "locales": [
+         {
+            "AR": "حفاش"
+         }
+      ]
    },
    {
       "name": "Milhan",
       "countryCode": "YE",
-      "stateCode": "MW"
+      "stateCode": "MW",
+      "locales": [
+         {
+            "AR": "ميلهان"
+         }
+      ]
    },
    {
       "name": "Shibām Kawkabān",
       "countryCode": "YE",
-      "stateCode": "MW"
+      "stateCode": "MW",
+      "locales": [
+         {
+            "AR": "شبام كوكبان"
+         }
+      ]
    }
 ]

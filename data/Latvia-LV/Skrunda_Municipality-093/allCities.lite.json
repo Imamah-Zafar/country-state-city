@@ -2,6 +2,11 @@
    {
       "name": "Skrunda",
       "countryCode": "LV",
-      "stateCode": "093"
+      "stateCode": "093",
+      "locales": [
+         {
+            "AR": "سكروندا"
+         }
+      ]
    }
 ]

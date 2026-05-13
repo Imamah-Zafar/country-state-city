@@ -2,6 +2,11 @@
    {
       "name": "Planken",
       "countryCode": "LI",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "لوح خشبي"
+         }
+      ]
    }
 ]

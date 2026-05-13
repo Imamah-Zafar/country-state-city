@@ -2,56 +2,111 @@
    {
       "name": "Bashkia Kavajë",
       "countryCode": "AL",
-      "stateCode": "TR"
+      "stateCode": "TR",
+      "locales": [
+         {
+            "AR": "باشكيا كافاجي"
+         }
+      ]
    },
    {
       "name": "Bashkia Vorë",
       "countryCode": "AL",
-      "stateCode": "TR"
+      "stateCode": "TR",
+      "locales": [
+         {
+            "AR": "باشكيا فوري"
+         }
+      ]
    },
    {
       "name": "Kamëz",
       "countryCode": "AL",
-      "stateCode": "TR"
+      "stateCode": "TR",
+      "locales": [
+         {
+            "AR": "كاميز"
+         }
+      ]
    },
    {
       "name": "Kavajë",
       "countryCode": "AL",
-      "stateCode": "TR"
+      "stateCode": "TR",
+      "locales": [
+         {
+            "AR": "كافاجي"
+         }
+      ]
    },
    {
       "name": "Krrabë",
       "countryCode": "AL",
-      "stateCode": "TR"
+      "stateCode": "TR",
+      "locales": [
+         {
+            "AR": "كرابي"
+         }
+      ]
    },
    {
       "name": "Rrethi i Kavajës",
       "countryCode": "AL",
-      "stateCode": "TR"
+      "stateCode": "TR",
+      "locales": [
+         {
+            "AR": "ريثي وكافاجيس"
+         }
+      ]
    },
    {
       "name": "Rrethi i Tiranës",
       "countryCode": "AL",
-      "stateCode": "TR"
+      "stateCode": "TR",
+      "locales": [
+         {
+            "AR": "ريثي وتيرانيس"
+         }
+      ]
    },
    {
       "name": "Rrogozhinë",
       "countryCode": "AL",
-      "stateCode": "TR"
+      "stateCode": "TR",
+      "locales": [
+         {
+            "AR": "روجوجيني"
+         }
+      ]
    },
    {
       "name": "Sinaballaj",
       "countryCode": "AL",
-      "stateCode": "TR"
+      "stateCode": "TR",
+      "locales": [
+         {
+            "AR": "سينابالاج"
+         }
+      ]
    },
    {
       "name": "Tirana",
       "countryCode": "AL",
-      "stateCode": "TR"
+      "stateCode": "TR",
+      "locales": [
+         {
+            "AR": "تيرانا"
+         }
+      ]
    },
    {
       "name": "Vorë",
       "countryCode": "AL",
-      "stateCode": "TR"
+      "stateCode": "TR",
+      "locales": [
+         {
+            "AR": "مرة أخرى"
+         }
+      ]
    }
 ]

@@ -2,36 +2,71 @@
    {
       "name": "Sangkom Thmei",
       "countryCode": "KH",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "سانجكوم ثمي"
+         }
+      ]
    },
    {
       "name": "Srŏk Chhêb",
       "countryCode": "KH",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "صروق شهب"
+         }
+      ]
    },
    {
       "name": "Srŏk Ch’êh Sên",
       "countryCode": "KH",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "سروك تشيه سين"
+         }
+      ]
    },
    {
       "name": "Srŏk Kulén",
       "countryCode": "KH",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "صريك كولين"
+         }
+      ]
    },
    {
       "name": "Srŏk Rôviĕng",
       "countryCode": "KH",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "سروك روفينج"
+         }
+      ]
    },
    {
       "name": "Srŏk Tbêng Méanchey",
       "countryCode": "KH",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "سروك توبينج مينشي"
+         }
+      ]
    },
    {
       "name": "Tbeng Meanchey",
       "countryCode": "KH",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "تبنج مينتشي"
+         }
+      ]
    }
 ]

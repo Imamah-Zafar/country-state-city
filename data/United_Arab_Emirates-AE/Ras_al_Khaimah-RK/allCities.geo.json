@@ -4,13 +4,23 @@
       "countryCode": "AE",
       "stateCode": "RK",
       "latitude": "25.46116000",
-      "longitude": "56.04058000"
+      "longitude": "56.04058000",
+      "locales": [
+         {
+            "AR": "رأس الخيمة"
+         }
+      ]
    },
    {
       "name": "Ras Al Khaimah City",
       "countryCode": "AE",
       "stateCode": "RK",
       "latitude": "25.78953000",
-      "longitude": "55.94320000"
+      "longitude": "55.94320000",
+      "locales": [
+         {
+            "AR": "مدينة رأس الخيمة"
+         }
+      ]
    }
 ]

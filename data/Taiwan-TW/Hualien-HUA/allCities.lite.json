@@ -2,11 +2,21 @@
    {
       "name": "Hualien",
       "countryCode": "TW",
-      "stateCode": "HUA"
+      "stateCode": "HUA",
+      "locales": [
+         {
+            "AR": "هوالين"
+         }
+      ]
    },
    {
       "name": "Hualien City",
       "countryCode": "TW",
-      "stateCode": "HUA"
+      "stateCode": "HUA",
+      "locales": [
+         {
+            "AR": "مدينة هوالين"
+         }
+      ]
    }
 ]

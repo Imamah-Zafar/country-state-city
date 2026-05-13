@@ -2,51 +2,101 @@
    {
       "name": "Amphoe Bang Bo",
       "countryCode": "TH",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "أمفو بانج بو"
+         }
+      ]
    },
    {
       "name": "Amphoe Bang Phli",
       "countryCode": "TH",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "أمفوي بانج فلي"
+         }
+      ]
    },
    {
       "name": "Amphoe Bang Sao Thong",
       "countryCode": "TH",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "أمفوي بانج ساو ثونغ"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Samut Prakan",
       "countryCode": "TH",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "أمفوي موينج ساموت براكان"
+         }
+      ]
    },
    {
       "name": "Amphoe Phra Pradaeng",
       "countryCode": "TH",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "أمفو فرا برادينج"
+         }
+      ]
    },
    {
       "name": "Amphoe Phra Samut Chedi",
       "countryCode": "TH",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "أمفو فرا ساموت تشيدي"
+         }
+      ]
    },
    {
       "name": "Ban Khlong Bang Sao Thong",
       "countryCode": "TH",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "بان خلونج بانج ساو ثونج"
+         }
+      ]
    },
    {
       "name": "Bang Bo District",
       "countryCode": "TH",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "منطقة بانج بو"
+         }
+      ]
    },
    {
       "name": "Phra Pradaeng",
       "countryCode": "TH",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "فرا برادينج"
+         }
+      ]
    },
    {
       "name": "Samut Prakan",
       "countryCode": "TH",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "ساموت براكان"
+         }
+      ]
    }
 ]

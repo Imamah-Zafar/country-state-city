@@ -2,6 +2,11 @@
    {
       "name": "Shtip",
       "countryCode": "MK",
-      "stateCode": "83"
+      "stateCode": "83",
+      "locales": [
+         {
+            "AR": "شتيب"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Markovci",
       "countryCode": "SI",
-      "stateCode": "168"
+      "stateCode": "168",
+      "locales": [
+         {
+            "AR": "ماركوفيسي"
+         }
+      ]
    }
 ]

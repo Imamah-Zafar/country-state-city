@@ -2,16 +2,31 @@
    {
       "name": "Sokodé",
       "countryCode": "TG",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "سوكودي"
+         }
+      ]
    },
    {
       "name": "Sotouboua",
       "countryCode": "TG",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "سوتوبوا"
+         }
+      ]
    },
    {
       "name": "Tchamba",
       "countryCode": "TG",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "تشامبا"
+         }
+      ]
    }
 ]

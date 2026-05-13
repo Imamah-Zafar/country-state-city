@@ -2,36 +2,71 @@
    {
       "name": "Alto Hospicio",
       "countryCode": "CL",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "ألتو هوسبيسيو"
+         }
+      ]
    },
    {
       "name": "Camiña",
       "countryCode": "CL",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "كامينيا"
+         }
+      ]
    },
    {
       "name": "Colchane",
       "countryCode": "CL",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "كولشان"
+         }
+      ]
    },
    {
       "name": "Huara",
       "countryCode": "CL",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "هوارا"
+         }
+      ]
    },
    {
       "name": "Iquique",
       "countryCode": "CL",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "إكيكي"
+         }
+      ]
    },
    {
       "name": "Pica",
       "countryCode": "CL",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "بيكا"
+         }
+      ]
    },
    {
       "name": "Pozo Almonte",
       "countryCode": "CL",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "بوزو ألمونتي"
+         }
+      ]
    }
 ]

@@ -2,46 +2,91 @@
    {
       "name": "Bayaguana",
       "countryCode": "DO",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "باياجوانا"
+         }
+      ]
    },
    {
       "name": "Don Juan",
       "countryCode": "DO",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "دون جوان"
+         }
+      ]
    },
    {
       "name": "Esperalvillo",
       "countryCode": "DO",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "إسبيرالفيلو"
+         }
+      ]
    },
    {
       "name": "Gonzalo",
       "countryCode": "DO",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "جونزالو"
+         }
+      ]
    },
    {
       "name": "Los Botados",
       "countryCode": "DO",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "لوس بوتادوس"
+         }
+      ]
    },
    {
       "name": "Majagual",
       "countryCode": "DO",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "ماجاجوال"
+         }
+      ]
    },
    {
       "name": "Monte Plata",
       "countryCode": "DO",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "مونتي بلاتا"
+         }
+      ]
    },
    {
       "name": "Sabana Grande de Boyá",
       "countryCode": "DO",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "سابانا غراندي دي بويا"
+         }
+      ]
    },
    {
       "name": "Yamasá",
       "countryCode": "DO",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "ياماسا"
+         }
+      ]
    }
 ]

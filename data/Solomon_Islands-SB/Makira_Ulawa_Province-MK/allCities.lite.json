@@ -2,6 +2,11 @@
    {
       "name": "Kirakira",
       "countryCode": "SB",
-      "stateCode": "MK"
+      "stateCode": "MK",
+      "locales": [
+         {
+            "AR": "كيراكيرا"
+         }
+      ]
    }
 ]

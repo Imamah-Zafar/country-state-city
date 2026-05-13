@@ -2,16 +2,31 @@
    {
       "name": "Izlake",
       "countryCode": "SI",
-      "stateCode": "142"
+      "stateCode": "142",
+      "locales": [
+         {
+            "AR": "إيزلايك"
+         }
+      ]
    },
    {
       "name": "Kisovec",
       "countryCode": "SI",
-      "stateCode": "142"
+      "stateCode": "142",
+      "locales": [
+         {
+            "AR": "كيسوفيتش"
+         }
+      ]
    },
    {
       "name": "Zagorje ob Savi",
       "countryCode": "SI",
-      "stateCode": "142"
+      "stateCode": "142",
+      "locales": [
+         {
+            "AR": "زاجورجي أوب سافي"
+         }
+      ]
    }
 ]

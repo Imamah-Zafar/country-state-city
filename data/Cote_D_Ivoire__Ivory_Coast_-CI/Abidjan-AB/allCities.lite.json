@@ -2,21 +2,41 @@
    {
       "name": "Abidjan",
       "countryCode": "CI",
-      "stateCode": "AB"
+      "stateCode": "AB",
+      "locales": [
+         {
+            "AR": "أبيدجان"
+         }
+      ]
    },
    {
       "name": "Abobo",
       "countryCode": "CI",
-      "stateCode": "AB"
+      "stateCode": "AB",
+      "locales": [
+         {
+            "AR": "أبوبو"
+         }
+      ]
    },
    {
       "name": "Anyama",
       "countryCode": "CI",
-      "stateCode": "AB"
+      "stateCode": "AB",
+      "locales": [
+         {
+            "AR": "أنياما"
+         }
+      ]
    },
    {
       "name": "Bingerville",
       "countryCode": "CI",
-      "stateCode": "AB"
+      "stateCode": "AB",
+      "locales": [
+         {
+            "AR": "بينجيرفيل"
+         }
+      ]
    }
 ]

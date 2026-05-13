@@ -4,34 +4,59 @@
       "countryCode": "GA",
       "stateCode": "4",
       "latitude": "-1.21544000",
-      "longitude": "10.58378000"
+      "longitude": "10.58378000",
+      "locales": [
+         {
+            "AR": "فوجامو"
+         }
+      ]
    },
    {
       "name": "Mbigou",
       "countryCode": "GA",
       "stateCode": "4",
       "latitude": "-1.90046000",
-      "longitude": "11.90600000"
+      "longitude": "11.90600000",
+      "locales": [
+         {
+            "AR": "مبيجو"
+         }
+      ]
    },
    {
       "name": "Mimongo",
       "countryCode": "GA",
       "stateCode": "4",
       "latitude": "-1.61952000",
-      "longitude": "11.60675000"
+      "longitude": "11.60675000",
+      "locales": [
+         {
+            "AR": "ميمونجو"
+         }
+      ]
    },
    {
       "name": "Mouila",
       "countryCode": "GA",
       "stateCode": "4",
       "latitude": "-1.86846000",
-      "longitude": "11.05594000"
+      "longitude": "11.05594000",
+      "locales": [
+         {
+            "AR": "مويلا"
+         }
+      ]
    },
    {
       "name": "Ndendé",
       "countryCode": "GA",
       "stateCode": "4",
       "latitude": "-2.40077000",
-      "longitude": "11.35813000"
+      "longitude": "11.35813000",
+      "locales": [
+         {
+            "AR": "نديندي"
+         }
+      ]
    }
 ]

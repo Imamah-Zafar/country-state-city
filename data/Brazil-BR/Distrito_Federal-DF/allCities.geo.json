@@ -4,13 +4,23 @@
       "countryCode": "BR",
       "stateCode": "DF",
       "latitude": "-15.77972000",
-      "longitude": "-47.92972000"
+      "longitude": "-47.92972000",
+      "locales": [
+         {
+            "AR": "برازيليا"
+         }
+      ]
    },
    {
       "name": "Planaltina",
       "countryCode": "BR",
       "stateCode": "DF",
       "latitude": "-15.61791000",
-      "longitude": "-47.64874000"
+      "longitude": "-47.64874000",
+      "locales": [
+         {
+            "AR": "بلانالتينا"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Mogadishu",
       "countryCode": "SO",
-      "stateCode": "BN"
+      "stateCode": "BN",
+      "locales": [
+         {
+            "AR": "مقديشو"
+         }
+      ]
    }
 ]

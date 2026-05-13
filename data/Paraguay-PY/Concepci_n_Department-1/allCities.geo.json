@@ -4,20 +4,35 @@
       "countryCode": "PY",
       "stateCode": "1",
       "latitude": "-23.46611000",
-      "longitude": "-57.26194000"
+      "longitude": "-57.26194000",
+      "locales": [
+         {
+            "AR": "بيلين"
+         }
+      ]
    },
    {
       "name": "Concepción",
       "countryCode": "PY",
       "stateCode": "1",
       "latitude": "-23.39985000",
-      "longitude": "-57.43236000"
+      "longitude": "-57.43236000",
+      "locales": [
+         {
+            "AR": "كونسيبسيون"
+         }
+      ]
    },
    {
       "name": "Horqueta",
       "countryCode": "PY",
       "stateCode": "1",
       "latitude": "-23.34278000",
-      "longitude": "-57.05972000"
+      "longitude": "-57.05972000",
+      "locales": [
+         {
+            "AR": "هوركيتا"
+         }
+      ]
    }
 ]

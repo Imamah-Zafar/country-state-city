@@ -2,41 +2,81 @@
    {
       "name": "Cabimas",
       "countryCode": "VE",
-      "stateCode": "V"
+      "stateCode": "V",
+      "locales": [
+         {
+            "AR": "كابيماس"
+         }
+      ]
    },
    {
       "name": "Ciudad Ojeda",
       "countryCode": "VE",
-      "stateCode": "V"
+      "stateCode": "V",
+      "locales": [
+         {
+            "AR": "سيوداد أوخيدا"
+         }
+      ]
    },
    {
       "name": "La Villa del Rosario",
       "countryCode": "VE",
-      "stateCode": "V"
+      "stateCode": "V",
+      "locales": [
+         {
+            "AR": "لا فيلا ديل روزاريو"
+         }
+      ]
    },
    {
       "name": "Lagunillas",
       "countryCode": "VE",
-      "stateCode": "V"
+      "stateCode": "V",
+      "locales": [
+         {
+            "AR": "لاجونيلا"
+         }
+      ]
    },
    {
       "name": "Machiques",
       "countryCode": "VE",
-      "stateCode": "V"
+      "stateCode": "V",
+      "locales": [
+         {
+            "AR": "آلات"
+         }
+      ]
    },
    {
       "name": "Maracaibo",
       "countryCode": "VE",
-      "stateCode": "V"
+      "stateCode": "V",
+      "locales": [
+         {
+            "AR": "ماراكايبو"
+         }
+      ]
    },
    {
       "name": "San Carlos del Zulia",
       "countryCode": "VE",
-      "stateCode": "V"
+      "stateCode": "V",
+      "locales": [
+         {
+            "AR": "سان كارلوس ديل زوليا"
+         }
+      ]
    },
    {
       "name": "Santa Rita",
       "countryCode": "VE",
-      "stateCode": "V"
+      "stateCode": "V",
+      "locales": [
+         {
+            "AR": "سانتا ريتا"
+         }
+      ]
    }
 ]

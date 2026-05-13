@@ -4,13 +4,23 @@
       "countryCode": "AF",
       "stateCode": "KNR",
       "latitude": "34.87311000",
-      "longitude": "71.14697000"
+      "longitude": "71.14697000",
+      "locales": [
+         {
+            "AR": "أسد أباد"
+         }
+      ]
    },
    {
       "name": "Āsmār",
       "countryCode": "AF",
       "stateCode": "KNR",
       "latitude": "35.03333000",
-      "longitude": "71.35809000"
+      "longitude": "71.35809000",
+      "locales": [
+         {
+            "AR": "أسمر"
+         }
+      ]
    }
 ]

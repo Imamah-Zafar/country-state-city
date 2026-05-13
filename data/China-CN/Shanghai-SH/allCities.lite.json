@@ -2,21 +2,41 @@
    {
       "name": "Shanghai",
       "countryCode": "CN",
-      "stateCode": "SH"
+      "stateCode": "SH",
+      "locales": [
+         {
+            "AR": "شنغهاي"
+         }
+      ]
    },
    {
       "name": "Songjiang",
       "countryCode": "CN",
-      "stateCode": "SH"
+      "stateCode": "SH",
+      "locales": [
+         {
+            "AR": "سونغجيانغ"
+         }
+      ]
    },
    {
       "name": "Zhabei",
       "countryCode": "CN",
-      "stateCode": "SH"
+      "stateCode": "SH",
+      "locales": [
+         {
+            "AR": "زابي"
+         }
+      ]
    },
    {
       "name": "Zhujiajiao",
       "countryCode": "CN",
-      "stateCode": "SH"
+      "stateCode": "SH",
+      "locales": [
+         {
+            "AR": "زوجياجياو"
+         }
+      ]
    }
 ]

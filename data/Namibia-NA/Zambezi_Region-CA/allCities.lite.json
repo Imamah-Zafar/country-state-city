@@ -2,11 +2,21 @@
    {
       "name": "Bagani",
       "countryCode": "NA",
-      "stateCode": "CA"
+      "stateCode": "CA",
+      "locales": [
+         {
+            "AR": "باجاني"
+         }
+      ]
    },
    {
       "name": "Katima Mulilo",
       "countryCode": "NA",
-      "stateCode": "CA"
+      "stateCode": "CA",
+      "locales": [
+         {
+            "AR": "كاتيما موليلو"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Nazarje",
       "countryCode": "SI",
-      "stateCode": "083"
+      "stateCode": "083",
+      "locales": [
+         {
+            "AR": "نزارجي"
+         }
+      ]
    }
 ]

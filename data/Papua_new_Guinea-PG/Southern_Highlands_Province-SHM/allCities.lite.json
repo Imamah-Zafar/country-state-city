@@ -2,31 +2,61 @@
    {
       "name": "Ialibu",
       "countryCode": "PG",
-      "stateCode": "SHM"
+      "stateCode": "SHM",
+      "locales": [
+         {
+            "AR": "يااليبو"
+         }
+      ]
    },
    {
       "name": "Ialibu Pangia",
       "countryCode": "PG",
-      "stateCode": "SHM"
+      "stateCode": "SHM",
+      "locales": [
+         {
+            "AR": "الياليبو بانجيا"
+         }
+      ]
    },
    {
       "name": "Imbonggu",
       "countryCode": "PG",
-      "stateCode": "SHM"
+      "stateCode": "SHM",
+      "locales": [
+         {
+            "AR": "إمبونغو"
+         }
+      ]
    },
    {
       "name": "Kagua Erave",
       "countryCode": "PG",
-      "stateCode": "SHM"
+      "stateCode": "SHM",
+      "locales": [
+         {
+            "AR": "كاغوا ايريف"
+         }
+      ]
    },
    {
       "name": "Mendi",
       "countryCode": "PG",
-      "stateCode": "SHM"
+      "stateCode": "SHM",
+      "locales": [
+         {
+            "AR": "مندي"
+         }
+      ]
    },
    {
       "name": "Nipa Kutubu",
       "countryCode": "PG",
-      "stateCode": "SHM"
+      "stateCode": "SHM",
+      "locales": [
+         {
+            "AR": "نيبا كوتوبو"
+         }
+      ]
    }
 ]

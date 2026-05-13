@@ -2,11 +2,21 @@
    {
       "name": "Muang Thakhèk",
       "countryCode": "LA",
-      "stateCode": "KH"
+      "stateCode": "KH",
+      "locales": [
+         {
+            "AR": "موانج ثاكيك"
+         }
+      ]
    },
    {
       "name": "Thakhèk",
       "countryCode": "LA",
-      "stateCode": "KH"
+      "stateCode": "KH",
+      "locales": [
+         {
+            "AR": "ثاكيك"
+         }
+      ]
    }
 ]

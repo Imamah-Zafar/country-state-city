@@ -2,116 +2,231 @@
    {
       "name": "Batha Region",
       "isoCode": "BA",
-      "countryCode": "TD"
+      "countryCode": "TD",
+      "locales": [
+         {
+            "AR": "منطقة البطحاء"
+         }
+      ]
    },
    {
       "name": "Bahr el Gazel",
       "isoCode": "BG",
-      "countryCode": "TD"
+      "countryCode": "TD",
+      "locales": [
+         {
+            "AR": "بحر الغزال"
+         }
+      ]
    },
    {
       "name": "Borkou",
       "isoCode": "BO",
-      "countryCode": "TD"
+      "countryCode": "TD",
+      "locales": [
+         {
+            "AR": "بوركو"
+         }
+      ]
    },
    {
       "name": "Ennedi-Est",
       "isoCode": "EE",
-      "countryCode": "TD"
+      "countryCode": "TD",
+      "locales": [
+         {
+            "AR": "إنيدي-إست"
+         }
+      ]
    },
    {
       "name": "Ennedi Region",
       "isoCode": "EN",
-      "countryCode": "TD"
+      "countryCode": "TD",
+      "locales": [
+         {
+            "AR": "منطقة إنيدي"
+         }
+      ]
    },
    {
       "name": "Ennedi-Ouest",
       "isoCode": "EO",
-      "countryCode": "TD"
+      "countryCode": "TD",
+      "locales": [
+         {
+            "AR": "إنيدي الغربية"
+         }
+      ]
    },
    {
       "name": "Guéra Region",
       "isoCode": "GR",
-      "countryCode": "TD"
+      "countryCode": "TD",
+      "locales": [
+         {
+            "AR": "منطقة جويرا"
+         }
+      ]
    },
    {
       "name": "Hadjer-Lamis",
       "isoCode": "HL",
-      "countryCode": "TD"
+      "countryCode": "TD",
+      "locales": [
+         {
+            "AR": "هاجر لميس"
+         }
+      ]
    },
    {
       "name": "Kanem Region",
       "isoCode": "KA",
-      "countryCode": "TD"
+      "countryCode": "TD",
+      "locales": [
+         {
+            "AR": "منطقة كانم"
+         }
+      ]
    },
    {
       "name": "Lac Region",
       "isoCode": "LC",
-      "countryCode": "TD"
+      "countryCode": "TD",
+      "locales": [
+         {
+            "AR": "منطقة لاك"
+         }
+      ]
    },
    {
       "name": "Logone Occidental Region",
       "isoCode": "LO",
-      "countryCode": "TD"
+      "countryCode": "TD",
+      "locales": [
+         {
+            "AR": "منطقة لوغون الغربية"
+         }
+      ]
    },
    {
       "name": "Logone Oriental Region",
       "isoCode": "LR",
-      "countryCode": "TD"
+      "countryCode": "TD",
+      "locales": [
+         {
+            "AR": "منطقة لوغون الشرقية"
+         }
+      ]
    },
    {
       "name": "Mandoul Region",
       "isoCode": "MA",
-      "countryCode": "TD"
+      "countryCode": "TD",
+      "locales": [
+         {
+            "AR": "منطقة مندول"
+         }
+      ]
    },
    {
       "name": "Moyen-Chari Region",
       "isoCode": "MC",
-      "countryCode": "TD"
+      "countryCode": "TD",
+      "locales": [
+         {
+            "AR": "منطقة موين شاري"
+         }
+      ]
    },
    {
       "name": "Mayo-Kebbi Est Region",
       "isoCode": "ME",
-      "countryCode": "TD"
+      "countryCode": "TD",
+      "locales": [
+         {
+            "AR": "منطقة مايو كيبي الشرقية"
+         }
+      ]
    },
    {
       "name": "Mayo-Kebbi Ouest Region",
       "isoCode": "MO",
-      "countryCode": "TD"
+      "countryCode": "TD",
+      "locales": [
+         {
+            "AR": "منطقة مايو كيبي الغربية"
+         }
+      ]
    },
    {
       "name": "N'Djamena",
       "isoCode": "ND",
-      "countryCode": "TD"
+      "countryCode": "TD",
+      "locales": [
+         {
+            "AR": "نجامينا"
+         }
+      ]
    },
    {
       "name": "Ouaddaï Region",
       "isoCode": "OD",
-      "countryCode": "TD"
+      "countryCode": "TD",
+      "locales": [
+         {
+            "AR": "منطقة واداي"
+         }
+      ]
    },
    {
       "name": "Salamat Region",
       "isoCode": "SA",
-      "countryCode": "TD"
+      "countryCode": "TD",
+      "locales": [
+         {
+            "AR": "منطقة السلامات"
+         }
+      ]
    },
    {
       "name": "Sila Region",
       "isoCode": "SI",
-      "countryCode": "TD"
+      "countryCode": "TD",
+      "locales": [
+         {
+            "AR": "منطقة سيلا"
+         }
+      ]
    },
    {
       "name": "Tandjilé Region",
       "isoCode": "TA",
-      "countryCode": "TD"
+      "countryCode": "TD",
+      "locales": [
+         {
+            "AR": "منطقة تنجيلي"
+         }
+      ]
    },
    {
       "name": "Tibesti Region",
       "isoCode": "TI",
-      "countryCode": "TD"
+      "countryCode": "TD",
+      "locales": [
+         {
+            "AR": "منطقة تيبستي"
+         }
+      ]
    },
    {
       "name": "Wadi Fira Region",
       "isoCode": "WF",
-      "countryCode": "TD"
+      "countryCode": "TD",
+      "locales": [
+         {
+            "AR": "منطقة وادي فيرا"
+         }
+      ]
    }
 ]

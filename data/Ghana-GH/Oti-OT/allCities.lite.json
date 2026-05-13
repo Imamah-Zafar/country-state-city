@@ -2,41 +2,81 @@
    {
       "name": "Biakoye",
       "countryCode": "GH",
-      "stateCode": "OT"
+      "stateCode": "OT",
+      "locales": [
+         {
+            "AR": "بياكوي"
+         }
+      ]
    },
    {
       "name": "Jasikan",
       "countryCode": "GH",
-      "stateCode": "OT"
+      "stateCode": "OT",
+      "locales": [
+         {
+            "AR": "جاسيكان"
+         }
+      ]
    },
    {
       "name": "Kadjebi",
       "countryCode": "GH",
-      "stateCode": "OT"
+      "stateCode": "OT",
+      "locales": [
+         {
+            "AR": "كادجيبي"
+         }
+      ]
    },
    {
       "name": "Krachi East",
       "countryCode": "GH",
-      "stateCode": "OT"
+      "stateCode": "OT",
+      "locales": [
+         {
+            "AR": "شرق كراتشي"
+         }
+      ]
    },
    {
       "name": "Krachi Nchumuru",
       "countryCode": "GH",
-      "stateCode": "OT"
+      "stateCode": "OT",
+      "locales": [
+         {
+            "AR": "كراتشي نتشومورو"
+         }
+      ]
    },
    {
       "name": "Krachi West",
       "countryCode": "GH",
-      "stateCode": "OT"
+      "stateCode": "OT",
+      "locales": [
+         {
+            "AR": "كراتشي الغربية"
+         }
+      ]
    },
    {
       "name": "Nkwanta North",
       "countryCode": "GH",
-      "stateCode": "OT"
+      "stateCode": "OT",
+      "locales": [
+         {
+            "AR": "نكوانتا الشمالية"
+         }
+      ]
    },
    {
       "name": "Nkwanta South",
       "countryCode": "GH",
-      "stateCode": "OT"
+      "stateCode": "OT",
+      "locales": [
+         {
+            "AR": "نكوانتا الجنوبية"
+         }
+      ]
    }
 ]

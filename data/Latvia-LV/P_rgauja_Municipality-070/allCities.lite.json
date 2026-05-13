@@ -2,6 +2,11 @@
    {
       "name": "Stalbe",
       "countryCode": "LV",
-      "stateCode": "070"
+      "stateCode": "070",
+      "locales": [
+         {
+            "AR": "ستالب"
+         }
+      ]
    }
 ]

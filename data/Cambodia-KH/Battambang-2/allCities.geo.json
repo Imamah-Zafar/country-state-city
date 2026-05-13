@@ -4,34 +4,59 @@
       "countryCode": "KH",
       "stateCode": "2",
       "latitude": "13.10271000",
-      "longitude": "103.19822000"
+      "longitude": "103.19822000",
+      "locales": [
+         {
+            "AR": "باتامبانغ"
+         }
+      ]
    },
    {
       "name": "Srŏk Banăn",
       "countryCode": "KH",
       "stateCode": "2",
       "latitude": "12.97067000",
-      "longitude": "103.04742000"
+      "longitude": "103.04742000",
+      "locales": [
+         {
+            "AR": "صريك بانان"
+         }
+      ]
    },
    {
       "name": "Srŏk Bâvĭl",
       "countryCode": "KH",
       "stateCode": "2",
       "latitude": "13.23601000",
-      "longitude": "102.82910000"
+      "longitude": "102.82910000",
+      "locales": [
+         {
+            "AR": "سروك بافيل"
+         }
+      ]
    },
    {
       "name": "Srŏk Rotanak Mondol",
       "countryCode": "KH",
       "stateCode": "2",
       "latitude": "12.84048000",
-      "longitude": "102.88700000"
+      "longitude": "102.88700000",
+      "locales": [
+         {
+            "AR": "سروك روتاناك موندول"
+         }
+      ]
    },
    {
       "name": "Srŏk Âk Phnŭm",
       "countryCode": "KH",
       "stateCode": "2",
       "latitude": "13.23621000",
-      "longitude": "103.45894000"
+      "longitude": "103.45894000",
+      "locales": [
+         {
+            "AR": "سروك آك بنوم"
+         }
+      ]
    }
 ]

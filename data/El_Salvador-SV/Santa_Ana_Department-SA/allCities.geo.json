@@ -4,48 +4,83 @@
       "countryCode": "SV",
       "stateCode": "SA",
       "latitude": "14.11667000",
-      "longitude": "-89.65000000"
+      "longitude": "-89.65000000",
+      "locales": [
+         {
+            "AR": "كانديلاريا دي لا فرونتيرا"
+         }
+      ]
    },
    {
       "name": "Chalchuapa",
       "countryCode": "SV",
       "stateCode": "SA",
       "latitude": "13.98667000",
-      "longitude": "-89.68111000"
+      "longitude": "-89.68111000",
+      "locales": [
+         {
+            "AR": "تشالتشوابا"
+         }
+      ]
    },
    {
       "name": "Coatepeque",
       "countryCode": "SV",
       "stateCode": "SA",
       "latitude": "13.92861000",
-      "longitude": "-89.50417000"
+      "longitude": "-89.50417000",
+      "locales": [
+         {
+            "AR": "كواتيبيكي"
+         }
+      ]
    },
    {
       "name": "El Congo",
       "countryCode": "SV",
       "stateCode": "SA",
       "latitude": "13.90889000",
-      "longitude": "-89.49583000"
+      "longitude": "-89.49583000",
+      "locales": [
+         {
+            "AR": "الكونغو"
+         }
+      ]
    },
    {
       "name": "Metapán",
       "countryCode": "SV",
       "stateCode": "SA",
       "latitude": "14.33333000",
-      "longitude": "-89.45000000"
+      "longitude": "-89.45000000",
+      "locales": [
+         {
+            "AR": "ميتابان"
+         }
+      ]
    },
    {
       "name": "Santa Ana",
       "countryCode": "SV",
       "stateCode": "SA",
       "latitude": "13.99417000",
-      "longitude": "-89.55972000"
+      "longitude": "-89.55972000",
+      "locales": [
+         {
+            "AR": "سانتا آنا"
+         }
+      ]
    },
    {
       "name": "Texistepeque",
       "countryCode": "SV",
       "stateCode": "SA",
       "latitude": "14.13333000",
-      "longitude": "-89.50000000"
+      "longitude": "-89.50000000",
+      "locales": [
+         {
+            "AR": "تيكستيبيكيو"
+         }
+      ]
    }
 ]

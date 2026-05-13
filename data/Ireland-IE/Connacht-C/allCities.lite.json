@@ -2,211 +2,421 @@
    {
       "name": "Athenry",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "أثينري"
+         }
+      ]
    },
    {
       "name": "Ballaghaderreen",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "بالاجادرين"
+         }
+      ]
    },
    {
       "name": "Ballina",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "بالينا"
+         }
+      ]
    },
    {
       "name": "Ballinasloe",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "بالينسلو"
+         }
+      ]
    },
    {
       "name": "Ballinrobe",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "بالينروب"
+         }
+      ]
    },
    {
       "name": "Ballisodare",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "باليسوداري"
+         }
+      ]
    },
    {
       "name": "Ballyhaunis",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "باليهونيس"
+         }
+      ]
    },
    {
       "name": "Ballymote",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "باليموت"
+         }
+      ]
    },
    {
       "name": "Bearna",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "بيرنا"
+         }
+      ]
    },
    {
       "name": "Belmullet",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "بيلموليت"
+         }
+      ]
    },
    {
       "name": "Boyle",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "بويل"
+         }
+      ]
    },
    {
       "name": "Carrick-on-Shannon",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "كاريك أون شانون"
+         }
+      ]
    },
    {
       "name": "Castlebar",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "كاسلبار"
+         }
+      ]
    },
    {
       "name": "Castlerea",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "كاستلريا"
+         }
+      ]
    },
    {
       "name": "Claregalway",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "كلاريجالواي"
+         }
+      ]
    },
    {
       "name": "Claremorris",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "كلاريموريس"
+         }
+      ]
    },
    {
       "name": "Clifden",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "كليفدين"
+         }
+      ]
    },
    {
       "name": "Collooney",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "كولوني"
+         }
+      ]
    },
    {
       "name": "County Galway",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "مقاطعة غالواي"
+         }
+      ]
    },
    {
       "name": "County Leitrim",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "مقاطعة ليتريم"
+         }
+      ]
    },
    {
       "name": "Crossmolina",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "كروسمولينا"
+         }
+      ]
    },
    {
       "name": "Foxford",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "فوكسفورد"
+         }
+      ]
    },
    {
       "name": "Gaillimh",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "جيليمه"
+         }
+      ]
    },
    {
       "name": "Galway City",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "مدينة غالواي"
+         }
+      ]
    },
    {
       "name": "Gort",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "جورت"
+         }
+      ]
    },
    {
       "name": "Inishcrone",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "إنيشكرون"
+         }
+      ]
    },
    {
       "name": "Kiltamagh",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "كيلتاماغ"
+         }
+      ]
    },
    {
       "name": "Kinlough",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "كينلو"
+         }
+      ]
    },
    {
       "name": "Loughrea",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "لوجريا"
+         }
+      ]
    },
    {
       "name": "Manorhamilton",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "مانورهاميلتون"
+         }
+      ]
    },
    {
       "name": "Mayo County",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "مقاطعة مايو"
+         }
+      ]
    },
    {
       "name": "Moycullen",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "مويكولين"
+         }
+      ]
    },
    {
       "name": "Oranmore",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "أورانمور"
+         }
+      ]
    },
    {
       "name": "Oughterard",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "أوتيرارد"
+         }
+      ]
    },
    {
       "name": "Portumna",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "بورتومنا"
+         }
+      ]
    },
    {
       "name": "Roscommon",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "روسكومون"
+         }
+      ]
    },
    {
       "name": "Sligo",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "سليجو"
+         }
+      ]
    },
    {
       "name": "Strandhill",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "ستراندهيل"
+         }
+      ]
    },
    {
       "name": "Swinford",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "سوينفورد"
+         }
+      ]
    },
    {
       "name": "Tobercurry",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "توبيركري"
+         }
+      ]
    },
    {
       "name": "Tuam",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "توام"
+         }
+      ]
    },
    {
       "name": "Westport",
       "countryCode": "IE",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "ويستبورت"
+         }
+      ]
    }
 ]

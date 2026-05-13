@@ -2,56 +2,111 @@
    {
       "name": "Kayes Region",
       "isoCode": "1",
-      "countryCode": "ML"
+      "countryCode": "ML",
+      "locales": [
+         {
+            "AR": "منطقة كايس"
+         }
+      ]
    },
    {
       "name": "Taoudénit Region",
       "isoCode": "10",
-      "countryCode": "ML"
+      "countryCode": "ML",
+      "locales": [
+         {
+            "AR": "منطقة تاودينيت"
+         }
+      ]
    },
    {
       "name": "Koulikoro Region",
       "isoCode": "2",
-      "countryCode": "ML"
+      "countryCode": "ML",
+      "locales": [
+         {
+            "AR": "منطقة كوليكورو"
+         }
+      ]
    },
    {
       "name": "Sikasso Region",
       "isoCode": "3",
-      "countryCode": "ML"
+      "countryCode": "ML",
+      "locales": [
+         {
+            "AR": "منطقة سيكاسو"
+         }
+      ]
    },
    {
       "name": "Ségou Region",
       "isoCode": "4",
-      "countryCode": "ML"
+      "countryCode": "ML",
+      "locales": [
+         {
+            "AR": "منطقة سيجو"
+         }
+      ]
    },
    {
       "name": "Mopti Region",
       "isoCode": "5",
-      "countryCode": "ML"
+      "countryCode": "ML",
+      "locales": [
+         {
+            "AR": "منطقة موبتي"
+         }
+      ]
    },
    {
       "name": "Tombouctou Region",
       "isoCode": "6",
-      "countryCode": "ML"
+      "countryCode": "ML",
+      "locales": [
+         {
+            "AR": "منطقة تمبكتو"
+         }
+      ]
    },
    {
       "name": "Gao Region",
       "isoCode": "7",
-      "countryCode": "ML"
+      "countryCode": "ML",
+      "locales": [
+         {
+            "AR": "منطقة جاو"
+         }
+      ]
    },
    {
       "name": "Kidal Region",
       "isoCode": "8",
-      "countryCode": "ML"
+      "countryCode": "ML",
+      "locales": [
+         {
+            "AR": "منطقة كيدال"
+         }
+      ]
    },
    {
       "name": "Ménaka Region",
       "isoCode": "9",
-      "countryCode": "ML"
+      "countryCode": "ML",
+      "locales": [
+         {
+            "AR": "منطقة ميناكا"
+         }
+      ]
    },
    {
       "name": "Bamako",
       "isoCode": "BKO",
-      "countryCode": "ML"
+      "countryCode": "ML",
+      "locales": [
+         {
+            "AR": "باماكو"
+         }
+      ]
    }
 ]

@@ -2,51 +2,101 @@
    {
       "name": "Western Province",
       "isoCode": "01",
-      "countryCode": "ZM"
+      "countryCode": "ZM",
+      "locales": [
+         {
+            "AR": "المنطقة الغربية"
+         }
+      ]
    },
    {
       "name": "Central Province",
       "isoCode": "02",
-      "countryCode": "ZM"
+      "countryCode": "ZM",
+      "locales": [
+         {
+            "AR": "المحافظة الوسطى"
+         }
+      ]
    },
    {
       "name": "Eastern Province",
       "isoCode": "03",
-      "countryCode": "ZM"
+      "countryCode": "ZM",
+      "locales": [
+         {
+            "AR": "المنطقة الشرقية"
+         }
+      ]
    },
    {
       "name": "Luapula Province",
       "isoCode": "04",
-      "countryCode": "ZM"
+      "countryCode": "ZM",
+      "locales": [
+         {
+            "AR": "مقاطعة لوابولا"
+         }
+      ]
    },
    {
       "name": "Northern Province",
       "isoCode": "05",
-      "countryCode": "ZM"
+      "countryCode": "ZM",
+      "locales": [
+         {
+            "AR": "المحافظة الشمالية"
+         }
+      ]
    },
    {
       "name": "Northwestern Province",
       "isoCode": "06",
-      "countryCode": "ZM"
+      "countryCode": "ZM",
+      "locales": [
+         {
+            "AR": "المقاطعة الشمالية الغربية"
+         }
+      ]
    },
    {
       "name": "Southern Province",
       "isoCode": "07",
-      "countryCode": "ZM"
+      "countryCode": "ZM",
+      "locales": [
+         {
+            "AR": "المحافظة الجنوبية"
+         }
+      ]
    },
    {
       "name": "Copperbelt Province",
       "isoCode": "08",
-      "countryCode": "ZM"
+      "countryCode": "ZM",
+      "locales": [
+         {
+            "AR": "مقاطعة كوبربيلت"
+         }
+      ]
    },
    {
       "name": "Lusaka Province",
       "isoCode": "09",
-      "countryCode": "ZM"
+      "countryCode": "ZM",
+      "locales": [
+         {
+            "AR": "مقاطعة لوساكا"
+         }
+      ]
    },
    {
       "name": "Muchinga Province",
       "isoCode": "10",
-      "countryCode": "ZM"
+      "countryCode": "ZM",
+      "locales": [
+         {
+            "AR": "مقاطعة موتشينجا"
+         }
+      ]
    }
 ]

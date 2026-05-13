@@ -4,20 +4,35 @@
       "countryCode": "KE",
       "stateCode": "10",
       "latitude": "-1.85238000",
-      "longitude": "36.77683000"
+      "longitude": "36.77683000",
+      "locales": [
+         {
+            "AR": "كاجيادو"
+         }
+      ]
    },
    {
       "name": "Magadi",
       "countryCode": "KE",
       "stateCode": "10",
       "latitude": "-1.90122000",
-      "longitude": "36.28700000"
+      "longitude": "36.28700000",
+      "locales": [
+         {
+            "AR": "مجدي"
+         }
+      ]
    },
    {
       "name": "Ngong",
       "countryCode": "KE",
       "stateCode": "10",
       "latitude": "-1.35270000",
-      "longitude": "36.66990000"
+      "longitude": "36.66990000",
+      "locales": [
+         {
+            "AR": "نغونغ"
+         }
+      ]
    }
 ]

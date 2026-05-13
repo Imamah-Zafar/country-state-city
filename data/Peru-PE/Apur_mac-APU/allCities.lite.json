@@ -2,51 +2,101 @@
    {
       "name": "Abancay",
       "countryCode": "PE",
-      "stateCode": "APU"
+      "stateCode": "APU",
+      "locales": [
+         {
+            "AR": "أبانكاي"
+         }
+      ]
    },
    {
       "name": "Andahuaylas",
       "countryCode": "PE",
-      "stateCode": "APU"
+      "stateCode": "APU",
+      "locales": [
+         {
+            "AR": "أنداهوايلاس"
+         }
+      ]
    },
    {
       "name": "Provincia de Abancay",
       "countryCode": "PE",
-      "stateCode": "APU"
+      "stateCode": "APU",
+      "locales": [
+         {
+            "AR": "مقاطعة أبانكاي"
+         }
+      ]
    },
    {
       "name": "Provincia de Andahuaylas",
       "countryCode": "PE",
-      "stateCode": "APU"
+      "stateCode": "APU",
+      "locales": [
+         {
+            "AR": "مقاطعة أنداهوايلاس"
+         }
+      ]
    },
    {
       "name": "Provincia de Antabamba",
       "countryCode": "PE",
-      "stateCode": "APU"
+      "stateCode": "APU",
+      "locales": [
+         {
+            "AR": "مقاطعة أنتابامبا"
+         }
+      ]
    },
    {
       "name": "Provincia de Aymaraes",
       "countryCode": "PE",
-      "stateCode": "APU"
+      "stateCode": "APU",
+      "locales": [
+         {
+            "AR": "مقاطعة أيمارايش"
+         }
+      ]
    },
    {
       "name": "Provincia de Cotabambas",
       "countryCode": "PE",
-      "stateCode": "APU"
+      "stateCode": "APU",
+      "locales": [
+         {
+            "AR": "مقاطعة كوتابامباس"
+         }
+      ]
    },
    {
       "name": "Provincia de Grau",
       "countryCode": "PE",
-      "stateCode": "APU"
+      "stateCode": "APU",
+      "locales": [
+         {
+            "AR": "مقاطعة دي غراو"
+         }
+      ]
    },
    {
       "name": "San Jerónimo",
       "countryCode": "PE",
-      "stateCode": "APU"
+      "stateCode": "APU",
+      "locales": [
+         {
+            "AR": "سان جيرونيمو"
+         }
+      ]
    },
    {
       "name": "Talavera",
       "countryCode": "PE",
-      "stateCode": "APU"
+      "stateCode": "APU",
+      "locales": [
+         {
+            "AR": "تالافيرا"
+         }
+      ]
    }
 ]

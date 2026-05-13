@@ -2,21 +2,41 @@
    {
       "name": "Barkā’",
       "countryCode": "OM",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "بركاء"
+         }
+      ]
    },
    {
       "name": "Bayt al ‘Awābī",
       "countryCode": "OM",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "بيت العوابي"
+         }
+      ]
    },
    {
       "name": "Oman Smart Future City",
       "countryCode": "OM",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "عمان مدينة المستقبل الذكية"
+         }
+      ]
    },
    {
       "name": "Rustaq",
       "countryCode": "OM",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "الرستاق"
+         }
+      ]
    }
 ]

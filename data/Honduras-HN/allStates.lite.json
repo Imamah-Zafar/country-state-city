@@ -2,91 +2,181 @@
    {
       "name": "Atlántida Department",
       "isoCode": "AT",
-      "countryCode": "HN"
+      "countryCode": "HN",
+      "locales": [
+         {
+            "AR": "قسم أتلانتيدا"
+         }
+      ]
    },
    {
       "name": "Choluteca Department",
       "isoCode": "CH",
-      "countryCode": "HN"
+      "countryCode": "HN",
+      "locales": [
+         {
+            "AR": "قسم تشولوتيكا"
+         }
+      ]
    },
    {
       "name": "Colón Department",
       "isoCode": "CL",
-      "countryCode": "HN"
+      "countryCode": "HN",
+      "locales": [
+         {
+            "AR": "قسم كولون"
+         }
+      ]
    },
    {
       "name": "Comayagua Department",
       "isoCode": "CM",
-      "countryCode": "HN"
+      "countryCode": "HN",
+      "locales": [
+         {
+            "AR": "قسم كوماياغوا"
+         }
+      ]
    },
    {
       "name": "Copán Department",
       "isoCode": "CP",
-      "countryCode": "HN"
+      "countryCode": "HN",
+      "locales": [
+         {
+            "AR": "قسم كوبان"
+         }
+      ]
    },
    {
       "name": "Cortés Department",
       "isoCode": "CR",
-      "countryCode": "HN"
+      "countryCode": "HN",
+      "locales": [
+         {
+            "AR": "قسم كورتيس"
+         }
+      ]
    },
    {
       "name": "El Paraíso Department",
       "isoCode": "EP",
-      "countryCode": "HN"
+      "countryCode": "HN",
+      "locales": [
+         {
+            "AR": "قسم إل بارايسو"
+         }
+      ]
    },
    {
       "name": "Francisco Morazán Department",
       "isoCode": "FM",
-      "countryCode": "HN"
+      "countryCode": "HN",
+      "locales": [
+         {
+            "AR": "قسم فرانسيسكو مورازان"
+         }
+      ]
    },
    {
       "name": "Gracias a Dios Department",
       "isoCode": "GD",
-      "countryCode": "HN"
+      "countryCode": "HN",
+      "locales": [
+         {
+            "AR": "غراسياس قسم ديوس"
+         }
+      ]
    },
    {
       "name": "Bay Islands Department",
       "isoCode": "IB",
-      "countryCode": "HN"
+      "countryCode": "HN",
+      "locales": [
+         {
+            "AR": "قسم جزر باي"
+         }
+      ]
    },
    {
       "name": "Intibucá Department",
       "isoCode": "IN",
-      "countryCode": "HN"
+      "countryCode": "HN",
+      "locales": [
+         {
+            "AR": "قسم انتيبوكا"
+         }
+      ]
    },
    {
       "name": "Lempira Department",
       "isoCode": "LE",
-      "countryCode": "HN"
+      "countryCode": "HN",
+      "locales": [
+         {
+            "AR": "قسم لمبيرا"
+         }
+      ]
    },
    {
       "name": "La Paz Department",
       "isoCode": "LP",
-      "countryCode": "HN"
+      "countryCode": "HN",
+      "locales": [
+         {
+            "AR": "قسم لاباز"
+         }
+      ]
    },
    {
       "name": "Ocotepeque Department",
       "isoCode": "OC",
-      "countryCode": "HN"
+      "countryCode": "HN",
+      "locales": [
+         {
+            "AR": "قسم أوكوتيبيك"
+         }
+      ]
    },
    {
       "name": "Olancho Department",
       "isoCode": "OL",
-      "countryCode": "HN"
+      "countryCode": "HN",
+      "locales": [
+         {
+            "AR": "قسم أولانشو"
+         }
+      ]
    },
    {
       "name": "Santa Bárbara Department",
       "isoCode": "SB",
-      "countryCode": "HN"
+      "countryCode": "HN",
+      "locales": [
+         {
+            "AR": "قسم سانتا باربرا"
+         }
+      ]
    },
    {
       "name": "Valle Department",
       "isoCode": "VA",
-      "countryCode": "HN"
+      "countryCode": "HN",
+      "locales": [
+         {
+            "AR": "قسم فالي"
+         }
+      ]
    },
    {
       "name": "Yoro Department",
       "isoCode": "YO",
-      "countryCode": "HN"
+      "countryCode": "HN",
+      "locales": [
+         {
+            "AR": "قسم اليورو"
+         }
+      ]
    }
 ]

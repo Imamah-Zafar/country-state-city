@@ -2,51 +2,101 @@
    {
       "name": "Cedrales",
       "countryCode": "PY",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "سيدراليس"
+         }
+      ]
    },
    {
       "name": "Ciudad del Este",
       "countryCode": "PY",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "سيوداد ديل إستي"
+         }
+      ]
    },
    {
       "name": "Colonia Minga Porá",
       "countryCode": "PY",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "كولونيا مينجا بورا"
+         }
+      ]
    },
    {
       "name": "Doctor Juan León Mallorquín",
       "countryCode": "PY",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "دكتور خوان ليون مايوركين"
+         }
+      ]
    },
    {
       "name": "Itakyry",
       "countryCode": "PY",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "إيتاكيري"
+         }
+      ]
    },
    {
       "name": "Naranjal",
       "countryCode": "PY",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "نارانجال"
+         }
+      ]
    },
    {
       "name": "Presidente Franco",
       "countryCode": "PY",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "الرئيس فرانكو"
+         }
+      ]
    },
    {
       "name": "San Alberto",
       "countryCode": "PY",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "سان ألبرتو"
+         }
+      ]
    },
    {
       "name": "Santa Rita",
       "countryCode": "PY",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "سانتا ريتا"
+         }
+      ]
    },
    {
       "name": "Yguazú",
       "countryCode": "PY",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "يجوازو"
+         }
+      ]
    }
 ]

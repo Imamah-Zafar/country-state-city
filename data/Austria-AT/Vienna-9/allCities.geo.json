@@ -4,69 +4,119 @@
       "countryCode": "AT",
       "stateCode": "9",
       "latitude": "48.23330000",
-      "longitude": "16.46002000"
+      "longitude": "16.46002000",
+      "locales": [
+         {
+            "AR": "دوناوستادت"
+         }
+      ]
    },
    {
       "name": "Favoriten",
       "countryCode": "AT",
       "stateCode": "9",
       "latitude": "48.16116000",
-      "longitude": "16.38233000"
+      "longitude": "16.38233000",
+      "locales": [
+         {
+            "AR": "مفضل"
+         }
+      ]
    },
    {
       "name": "Floridsdorf",
       "countryCode": "AT",
       "stateCode": "9",
       "latitude": "48.25000000",
-      "longitude": "16.40000000"
+      "longitude": "16.40000000",
+      "locales": [
+         {
+            "AR": "فلوريدسدورف"
+         }
+      ]
    },
    {
       "name": "Hernals",
       "countryCode": "AT",
       "stateCode": "9",
       "latitude": "48.23333000",
-      "longitude": "16.26667000"
+      "longitude": "16.26667000",
+      "locales": [
+         {
+            "AR": "هيرنالز"
+         }
+      ]
    },
    {
       "name": "Hietzing",
       "countryCode": "AT",
       "stateCode": "9",
       "latitude": "48.18623000",
-      "longitude": "16.29650000"
+      "longitude": "16.29650000",
+      "locales": [
+         {
+            "AR": "هيتزينج"
+         }
+      ]
    },
    {
       "name": "Innere Stadt",
       "countryCode": "AT",
       "stateCode": "9",
       "latitude": "48.20906000",
-      "longitude": "16.37135000"
+      "longitude": "16.37135000",
+      "locales": [
+         {
+            "AR": "إينير شتات"
+         }
+      ]
    },
    {
       "name": "Meidling",
       "countryCode": "AT",
       "stateCode": "9",
       "latitude": "48.16667000",
-      "longitude": "16.33333000"
+      "longitude": "16.33333000",
+      "locales": [
+         {
+            "AR": "ميدلينج"
+         }
+      ]
    },
    {
       "name": "Ottakring",
       "countryCode": "AT",
       "stateCode": "9",
       "latitude": "48.21667000",
-      "longitude": "16.30000000"
+      "longitude": "16.30000000",
+      "locales": [
+         {
+            "AR": "أوتاكرينج"
+         }
+      ]
    },
    {
       "name": "Simmering",
       "countryCode": "AT",
       "stateCode": "9",
       "latitude": "48.18333000",
-      "longitude": "16.43333000"
+      "longitude": "16.43333000",
+      "locales": [
+         {
+            "AR": "يغلي"
+         }
+      ]
    },
    {
       "name": "Vienna",
       "countryCode": "AT",
       "stateCode": "9",
       "latitude": "48.20849000",
-      "longitude": "16.37208000"
+      "longitude": "16.37208000",
+      "locales": [
+         {
+            "AR": "فيينا"
+         }
+      ]
    }
 ]

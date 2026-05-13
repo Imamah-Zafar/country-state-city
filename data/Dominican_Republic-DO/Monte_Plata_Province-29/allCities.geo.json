@@ -4,62 +4,107 @@
       "countryCode": "DO",
       "stateCode": "29",
       "latitude": "18.78333000",
-      "longitude": "-69.60000000"
+      "longitude": "-69.60000000",
+      "locales": [
+         {
+            "AR": "باياجوانا"
+         }
+      ]
    },
    {
       "name": "Don Juan",
       "countryCode": "DO",
       "stateCode": "29",
       "latitude": "18.82774000",
-      "longitude": "-69.94629000"
+      "longitude": "-69.94629000",
+      "locales": [
+         {
+            "AR": "دون جوان"
+         }
+      ]
    },
    {
       "name": "Esperalvillo",
       "countryCode": "DO",
       "stateCode": "29",
       "latitude": "18.81509000",
-      "longitude": "-70.03557000"
+      "longitude": "-70.03557000",
+      "locales": [
+         {
+            "AR": "إسبيرالفيلو"
+         }
+      ]
    },
    {
       "name": "Gonzalo",
       "countryCode": "DO",
       "stateCode": "29",
       "latitude": "18.95147000",
-      "longitude": "-69.75114000"
+      "longitude": "-69.75114000",
+      "locales": [
+         {
+            "AR": "جونزالو"
+         }
+      ]
    },
    {
       "name": "Los Botados",
       "countryCode": "DO",
       "stateCode": "29",
       "latitude": "18.73226000",
-      "longitude": "-69.99536000"
+      "longitude": "-69.99536000",
+      "locales": [
+         {
+            "AR": "لوس بوتادوس"
+         }
+      ]
    },
    {
       "name": "Majagual",
       "countryCode": "DO",
       "stateCode": "29",
       "latitude": "19.04134000",
-      "longitude": "-69.83616000"
+      "longitude": "-69.83616000",
+      "locales": [
+         {
+            "AR": "ماجاجوال"
+         }
+      ]
    },
    {
       "name": "Monte Plata",
       "countryCode": "DO",
       "stateCode": "29",
       "latitude": "18.80700000",
-      "longitude": "-69.78399000"
+      "longitude": "-69.78399000",
+      "locales": [
+         {
+            "AR": "مونتي بلاتا"
+         }
+      ]
    },
    {
       "name": "Sabana Grande de Boyá",
       "countryCode": "DO",
       "stateCode": "29",
       "latitude": "18.94498000",
-      "longitude": "-69.79331000"
+      "longitude": "-69.79331000",
+      "locales": [
+         {
+            "AR": "سابانا غراندي دي بويا"
+         }
+      ]
    },
    {
       "name": "Yamasá",
       "countryCode": "DO",
       "stateCode": "29",
       "latitude": "18.77315000",
-      "longitude": "-70.02583000"
+      "longitude": "-70.02583000",
+      "locales": [
+         {
+            "AR": "ياماسا"
+         }
+      ]
    }
 ]

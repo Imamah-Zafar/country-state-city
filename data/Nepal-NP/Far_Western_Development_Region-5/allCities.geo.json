@@ -4,34 +4,59 @@
       "countryCode": "NP",
       "stateCode": "5",
       "latitude": "29.29842000",
-      "longitude": "80.58059000"
+      "longitude": "80.58059000",
+      "locales": [
+         {
+            "AR": "دادلدورا"
+         }
+      ]
    },
    {
       "name": "Dhangaḍhi̇̄",
       "countryCode": "NP",
       "stateCode": "5",
       "latitude": "28.70137000",
-      "longitude": "80.58975000"
+      "longitude": "80.58975000",
+      "locales": [
+         {
+            "AR": "Dhangaḍhi̇̄"
+         }
+      ]
    },
    {
       "name": "Dipayal",
       "countryCode": "NP",
       "stateCode": "5",
       "latitude": "29.26083000",
-      "longitude": "80.94000000"
+      "longitude": "80.94000000",
+      "locales": [
+         {
+            "AR": "ديبايال"
+         }
+      ]
    },
    {
       "name": "Mahendranagar",
       "countryCode": "NP",
       "stateCode": "5",
       "latitude": "28.96399000",
-      "longitude": "80.17715000"
+      "longitude": "80.17715000",
+      "locales": [
+         {
+            "AR": "ماهيندراناجار"
+         }
+      ]
    },
    {
       "name": "Ṭikāpur",
       "countryCode": "NP",
       "stateCode": "5",
       "latitude": "28.52823000",
-      "longitude": "81.11798000"
+      "longitude": "81.11798000",
+      "locales": [
+         {
+            "AR": "تيكابور"
+         }
+      ]
    }
 ]

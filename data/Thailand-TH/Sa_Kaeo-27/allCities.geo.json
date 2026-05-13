@@ -4,83 +4,143 @@
       "countryCode": "TH",
       "stateCode": "27",
       "latitude": "13.69086000",
-      "longitude": "102.47693000"
+      "longitude": "102.47693000",
+      "locales": [
+         {
+            "AR": "أمفو أرانيابراتيت"
+         }
+      ]
    },
    {
       "name": "Amphoe Khao Chakan",
       "countryCode": "TH",
       "stateCode": "27",
       "latitude": "13.62293000",
-      "longitude": "102.02665000"
+      "longitude": "102.02665000",
+      "locales": [
+         {
+            "AR": "أمفوي خاو تشاكان"
+         }
+      ]
    },
    {
       "name": "Amphoe Khlong Hat",
       "countryCode": "TH",
       "stateCode": "27",
       "latitude": "13.47396000",
-      "longitude": "102.27604000"
+      "longitude": "102.27604000",
+      "locales": [
+         {
+            "AR": "قبعة أمفوي خلونج"
+         }
+      ]
    },
    {
       "name": "Amphoe Khok Sung",
       "countryCode": "TH",
       "stateCode": "27",
       "latitude": "13.87388000",
-      "longitude": "102.66075000"
+      "longitude": "102.66075000",
+      "locales": [
+         {
+            "AR": "أمفوي خوك سونج"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Sa Kaeo",
       "countryCode": "TH",
       "stateCode": "27",
       "latitude": "13.92969000",
-      "longitude": "102.10626000"
+      "longitude": "102.10626000",
+      "locales": [
+         {
+            "AR": "أمفوي موينج سا كايو"
+         }
+      ]
    },
    {
       "name": "Amphoe Ta Phraya",
       "countryCode": "TH",
       "stateCode": "27",
       "latitude": "14.06272000",
-      "longitude": "102.72601000"
+      "longitude": "102.72601000",
+      "locales": [
+         {
+            "AR": "أمفو تا فرايا"
+         }
+      ]
    },
    {
       "name": "Amphoe Wang Nam Yen",
       "countryCode": "TH",
       "stateCode": "27",
       "latitude": "13.51900000",
-      "longitude": "102.08718000"
+      "longitude": "102.08718000",
+      "locales": [
+         {
+            "AR": "أمفوي وانغ نام ين"
+         }
+      ]
    },
    {
       "name": "Amphoe Wang Sombun",
       "countryCode": "TH",
       "stateCode": "27",
       "latitude": "13.36112000",
-      "longitude": "102.12490000"
+      "longitude": "102.12490000",
+      "locales": [
+         {
+            "AR": "أمفوي وانغ سومبون"
+         }
+      ]
    },
    {
       "name": "Amphoe Watthana Nakhon",
       "countryCode": "TH",
       "stateCode": "27",
       "latitude": "13.88582000",
-      "longitude": "102.35652000"
+      "longitude": "102.35652000",
+      "locales": [
+         {
+            "AR": "أمفوي واتانا ناخون"
+         }
+      ]
    },
    {
       "name": "Aranyaprathet",
       "countryCode": "TH",
       "stateCode": "27",
       "latitude": "13.69276000",
-      "longitude": "102.50128000"
+      "longitude": "102.50128000",
+      "locales": [
+         {
+            "AR": "أرانيابراتيت"
+         }
+      ]
    },
    {
       "name": "Sa Kaeo",
       "countryCode": "TH",
       "stateCode": "27",
       "latitude": "13.81411000",
-      "longitude": "102.07222000"
+      "longitude": "102.07222000",
+      "locales": [
+         {
+            "AR": "سا كايو"
+         }
+      ]
    },
    {
       "name": "Wang Nam Yen",
       "countryCode": "TH",
       "stateCode": "27",
       "latitude": "13.50325000",
-      "longitude": "102.18115000"
+      "longitude": "102.18115000",
+      "locales": [
+         {
+            "AR": "وانغ نام ين"
+         }
+      ]
    }
 ]

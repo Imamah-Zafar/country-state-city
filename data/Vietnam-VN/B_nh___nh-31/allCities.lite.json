@@ -2,36 +2,71 @@
    {
       "name": "Huyện An Lão",
       "countryCode": "VN",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "هوين آن لاو"
+         }
+      ]
    },
    {
       "name": "Huyện Hoài Nhơn",
       "countryCode": "VN",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "هوين هواي نون"
+         }
+      ]
    },
    {
       "name": "Huyện Phù Mỹ",
       "countryCode": "VN",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "هوين فو مو"
+         }
+      ]
    },
    {
       "name": "Huyện Tuy Phước",
       "countryCode": "VN",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "هوين توي Phước"
+         }
+      ]
    },
    {
       "name": "Huyện Tây Sơn",
       "countryCode": "VN",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "هوين تاي سين"
+         }
+      ]
    },
    {
       "name": "Huyện Vĩnh Thạnh",
       "countryCode": "VN",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "هوين فينه ثانه"
+         }
+      ]
    },
    {
       "name": "Qui Nhon",
       "countryCode": "VN",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "كوي نهون"
+         }
+      ]
    }
 ]

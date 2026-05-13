@@ -4,13 +4,23 @@
       "countryCode": "CD",
       "stateCode": "LO",
       "latitude": "-5.38771000",
-      "longitude": "25.74885000"
+      "longitude": "25.74885000",
+      "locales": [
+         {
+            "AR": "لوباو"
+         }
+      ]
    },
    {
       "name": "Mwene-Ditu",
       "countryCode": "CD",
       "stateCode": "LO",
       "latitude": "-7.00906000",
-      "longitude": "23.45278000"
+      "longitude": "23.45278000",
+      "locales": [
+         {
+            "AR": "مويني ديتو"
+         }
+      ]
    }
 ]

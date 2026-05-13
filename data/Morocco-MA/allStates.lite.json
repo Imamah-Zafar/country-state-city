@@ -2,436 +2,871 @@
    {
       "name": "Tanger-Tétouan-Al Hoceïma",
       "isoCode": "01",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "طنجة-تطوان-الحسيمة"
+         }
+      ]
    },
    {
       "name": "L'Oriental",
       "isoCode": "02",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "لورينتال"
+         }
+      ]
    },
    {
       "name": "Fès-Meknès",
       "isoCode": "03",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "فاس-مكناس"
+         }
+      ]
    },
    {
       "name": "Rabat-Salé-Kénitra",
       "isoCode": "04",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "الرباط سلا القنيطرة"
+         }
+      ]
    },
    {
       "name": "Béni Mellal-Khénifra",
       "isoCode": "05",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "بني ملال خنيفرة"
+         }
+      ]
    },
    {
       "name": "Casablanca-Settat",
       "isoCode": "06",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "الدار البيضاء-سطات"
+         }
+      ]
    },
    {
       "name": "Marrakesh-Safi",
       "isoCode": "07",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "مراكش آسفي"
+         }
+      ]
    },
    {
       "name": "Drâa-Tafilalet",
       "isoCode": "08",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "درعة تافيلالت"
+         }
+      ]
    },
    {
       "name": "Souss-Massa",
       "isoCode": "09",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "سوس ماسة"
+         }
+      ]
    },
    {
       "name": "Guelmim-Oued Noun (EH-partial)",
       "isoCode": "10",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "كلميم-واد نون (EH-جزئي)"
+         }
+      ]
    },
    {
       "name": "Laâyoune-Sakia El Hamra (EH-partial)",
       "isoCode": "11",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "العيون- الساقية الحمراء (EH-جزئي)"
+         }
+      ]
    },
    {
       "name": "Dakhla-Oued Ed-Dahab (EH)",
       "isoCode": "12",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "الداخلة - وادي الذهب (EH)"
+         }
+      ]
    },
    {
       "name": "Agadir-Ida-Ou-Tanane",
       "isoCode": "AGD",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "أكادير-إيدا-وتنان"
+         }
+      ]
    },
    {
       "name": "Aousserd (EH)",
       "isoCode": "AOU",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "أوسرد (EH)"
+         }
+      ]
    },
    {
       "name": "Assa-Zag (EH-partial)",
       "isoCode": "ASZ",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "آسا-الزاك (EH-جزئي)"
+         }
+      ]
    },
    {
       "name": "Azilal",
       "isoCode": "AZI",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "أزيلال"
+         }
+      ]
    },
    {
       "name": "Béni Mellal",
       "isoCode": "BEM",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "بني ملال"
+         }
+      ]
    },
    {
       "name": "Berkane",
       "isoCode": "BER",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "بركان"
+         }
+      ]
    },
    {
       "name": "Benslimane",
       "isoCode": "BES",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "بنسليمان"
+         }
+      ]
    },
    {
       "name": "Boujdour (EH)",
       "isoCode": "BOD",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "بوجدور (EH)"
+         }
+      ]
    },
    {
       "name": "Boulemane",
       "isoCode": "BOM",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "بولمان"
+         }
+      ]
    },
    {
       "name": "Berrechid",
       "isoCode": "BRR",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "برشيد"
+         }
+      ]
    },
    {
       "name": "Casablanca",
       "isoCode": "CAS",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "الدار البيضاء"
+         }
+      ]
    },
    {
       "name": "Chefchaouen",
       "isoCode": "CHE",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "شفشاون"
+         }
+      ]
    },
    {
       "name": "Chichaoua",
       "isoCode": "CHI",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "شيشاوة"
+         }
+      ]
    },
    {
       "name": "Chtouka-Ait Baha",
       "isoCode": "CHT",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "شتوكة - آيت باها"
+         }
+      ]
    },
    {
       "name": "Driouch",
       "isoCode": "DRI",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "الدريوش"
+         }
+      ]
    },
    {
       "name": "Errachidia",
       "isoCode": "ERR",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "الرشيدية"
+         }
+      ]
    },
    {
       "name": "Essaouira",
       "isoCode": "ESI",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "الصويرة"
+         }
+      ]
    },
    {
       "name": "Es-Semara (EH-partial)",
       "isoCode": "ESM",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "السمارة (EH-جزئي)"
+         }
+      ]
    },
    {
       "name": "Fahs-Anjra",
       "isoCode": "FAH",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "الفحص أنجرا"
+         }
+      ]
    },
    {
       "name": "Fès",
       "isoCode": "FES",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "فاس"
+         }
+      ]
    },
    {
       "name": "Figuig",
       "isoCode": "FIG",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "فكيك"
+         }
+      ]
    },
    {
       "name": "Fquih Ben Salah",
       "isoCode": "FQH",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "الفقيه بن صلاح"
+         }
+      ]
    },
    {
       "name": "Guelmim",
       "isoCode": "GUE",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "كلميم"
+         }
+      ]
    },
    {
       "name": "Guercif",
       "isoCode": "GUF",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "جرسيف"
+         }
+      ]
    },
    {
       "name": "El Hajeb",
       "isoCode": "HAJ",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "الحاجب"
+         }
+      ]
    },
    {
       "name": "Al Haouz",
       "isoCode": "HAO",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "الحوز"
+         }
+      ]
    },
    {
       "name": "Al Hoceïma",
       "isoCode": "HOC",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "الحسيمة"
+         }
+      ]
    },
    {
       "name": "Ifrane",
       "isoCode": "IFR",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "إفران"
+         }
+      ]
    },
    {
       "name": "Inezgane-Ait Melloul",
       "isoCode": "INE",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "إنزكان - آيت ملول"
+         }
+      ]
    },
    {
       "name": "El Jadida",
       "isoCode": "JDI",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "الجديدة"
+         }
+      ]
    },
    {
       "name": "Jerada",
       "isoCode": "JRA",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "جرادة"
+         }
+      ]
    },
    {
       "name": "Kénitra",
       "isoCode": "KEN",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "القنيطرة"
+         }
+      ]
    },
    {
       "name": "El Kelâa des Sraghna",
       "isoCode": "KES",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "قلعة السراغنة"
+         }
+      ]
    },
    {
       "name": "Khémisset",
       "isoCode": "KHE",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "الخميسات"
+         }
+      ]
    },
    {
       "name": "Khénifra",
       "isoCode": "KHN",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "خنيفرة"
+         }
+      ]
    },
    {
       "name": "Khouribga",
       "isoCode": "KHO",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "خريبكة"
+         }
+      ]
    },
    {
       "name": "Laâyoune (EH)",
       "isoCode": "LAA",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "العيون (EH)"
+         }
+      ]
    },
    {
       "name": "Larache",
       "isoCode": "LAR",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "العرائش"
+         }
+      ]
    },
    {
       "name": "Marrakech",
       "isoCode": "MAR",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "مراكش"
+         }
+      ]
    },
    {
       "name": "M’diq-Fnideq",
       "isoCode": "MDF",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "مضيق الفنيدق"
+         }
+      ]
    },
    {
       "name": "Médiouna",
       "isoCode": "MED",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "مديونة"
+         }
+      ]
    },
    {
       "name": "Meknès",
       "isoCode": "MEK",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "مكناس"
+         }
+      ]
    },
    {
       "name": "Midelt",
       "isoCode": "MID",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "ميدلت"
+         }
+      ]
    },
    {
       "name": "Mohammadia",
       "isoCode": "MOH",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "المحمدية"
+         }
+      ]
    },
    {
       "name": "Moulay Yacoub",
       "isoCode": "MOU",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "مولاي يعقوب"
+         }
+      ]
    },
    {
       "name": "Nador",
       "isoCode": "NAD",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "الناظور"
+         }
+      ]
    },
    {
       "name": "Nouaceur",
       "isoCode": "NOU",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "النواصر"
+         }
+      ]
    },
    {
       "name": "Ouarzazate",
       "isoCode": "OUA",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "ورزازات"
+         }
+      ]
    },
    {
       "name": "Oued Ed-Dahab (EH)",
       "isoCode": "OUD",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "وادي الذهب (EH)"
+         }
+      ]
    },
    {
       "name": "Oujda-Angad",
       "isoCode": "OUJ",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "وجدة أنجاد"
+         }
+      ]
    },
    {
       "name": "Ouezzane",
       "isoCode": "OUZ",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "وزان"
+         }
+      ]
    },
    {
       "name": "Rabat",
       "isoCode": "RAB",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "الرباط"
+         }
+      ]
    },
    {
       "name": "Rehamna",
       "isoCode": "REH",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "الرحامنة"
+         }
+      ]
    },
    {
       "name": "Safi",
       "isoCode": "SAF",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "آسفي"
+         }
+      ]
    },
    {
       "name": "Salé",
       "isoCode": "SAL",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "أُوكَازيُون"
+         }
+      ]
    },
    {
       "name": "Sefrou",
       "isoCode": "SEF",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "صفرو"
+         }
+      ]
    },
    {
       "name": "Settat",
       "isoCode": "SET",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "سطات"
+         }
+      ]
    },
    {
       "name": "Sidi Bennour",
       "isoCode": "SIB",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "سيدي بنور"
+         }
+      ]
    },
    {
       "name": "Sidi Ifni",
       "isoCode": "SIF",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "سيدي افني"
+         }
+      ]
    },
    {
       "name": "Sidi Kacem",
       "isoCode": "SIK",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "سيدي قاسم"
+         }
+      ]
    },
    {
       "name": "Sidi Slimane",
       "isoCode": "SIL",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "سيدي سليمان"
+         }
+      ]
    },
    {
       "name": "Skhirate-Témara",
       "isoCode": "SKH",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "الصخيرات - تمارة"
+         }
+      ]
    },
    {
       "name": "Tarfaya (EH-partial)",
       "isoCode": "TAF",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "طرفاية (EH-جزئي)"
+         }
+      ]
    },
    {
       "name": "Taourirt",
       "isoCode": "TAI",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "تاوريرت"
+         }
+      ]
    },
    {
       "name": "Taounate",
       "isoCode": "TAO",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "تاونات"
+         }
+      ]
    },
    {
       "name": "Taroudannt",
       "isoCode": "TAR",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "تارودانت"
+         }
+      ]
    },
    {
       "name": "Tata",
       "isoCode": "TAT",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "تاتا"
+         }
+      ]
    },
    {
       "name": "Taza",
       "isoCode": "TAZ",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "تازة"
+         }
+      ]
    },
    {
       "name": "Tétouan",
       "isoCode": "TET",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "تطوان"
+         }
+      ]
    },
    {
       "name": "Tinghir",
       "isoCode": "TIN",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "تنغير"
+         }
+      ]
    },
    {
       "name": "Tiznit",
       "isoCode": "TIZ",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "تزنيت"
+         }
+      ]
    },
    {
       "name": "Tanger-Assilah",
       "isoCode": "TNG",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "طنجة-أصيلة"
+         }
+      ]
    },
    {
       "name": "Tan-Tan (EH-partial)",
       "isoCode": "TNT",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "طانطان (EH-جزئي)"
+         }
+      ]
    },
    {
       "name": "Youssoufia",
       "isoCode": "YUS",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "اليوسفية"
+         }
+      ]
    },
    {
       "name": "Zagora",
       "isoCode": "ZAG",
-      "countryCode": "MA"
+      "countryCode": "MA",
+      "locales": [
+         {
+            "AR": "زاكورة"
+         }
+      ]
    }
 ]

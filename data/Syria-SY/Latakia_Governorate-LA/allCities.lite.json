@@ -2,41 +2,81 @@
    {
       "name": "Al-Haffah District",
       "countryCode": "SY",
-      "stateCode": "LA"
+      "stateCode": "LA",
+      "locales": [
+         {
+            "AR": "حي الحفة"
+         }
+      ]
    },
    {
       "name": "Jablah",
       "countryCode": "SY",
-      "stateCode": "LA"
+      "stateCode": "LA",
+      "locales": [
+         {
+            "AR": "جبلة"
+         }
+      ]
    },
    {
       "name": "Jableh District",
       "countryCode": "SY",
-      "stateCode": "LA"
+      "stateCode": "LA",
+      "locales": [
+         {
+            "AR": "منطقة جبلة"
+         }
+      ]
    },
    {
       "name": "Kassab",
       "countryCode": "SY",
-      "stateCode": "LA"
+      "stateCode": "LA",
+      "locales": [
+         {
+            "AR": "قصاب"
+         }
+      ]
    },
    {
       "name": "Latakia",
       "countryCode": "SY",
-      "stateCode": "LA"
+      "stateCode": "LA",
+      "locales": [
+         {
+            "AR": "اللاذقية"
+         }
+      ]
    },
    {
       "name": "Latakia District",
       "countryCode": "SY",
-      "stateCode": "LA"
+      "stateCode": "LA",
+      "locales": [
+         {
+            "AR": "منطقة اللاذقية"
+         }
+      ]
    },
    {
       "name": "Qardaha District",
       "countryCode": "SY",
-      "stateCode": "LA"
+      "stateCode": "LA",
+      "locales": [
+         {
+            "AR": "منطقة القرداحة"
+         }
+      ]
    },
    {
       "name": "Şlinfah",
       "countryCode": "SY",
-      "stateCode": "LA"
+      "stateCode": "LA",
+      "locales": [
+         {
+            "AR": "شلينفاه"
+         }
+      ]
    }
 ]

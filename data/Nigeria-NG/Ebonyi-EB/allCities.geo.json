@@ -4,34 +4,59 @@
       "countryCode": "NG",
       "stateCode": "EB",
       "latitude": "6.32485000",
-      "longitude": "8.11368000"
+      "longitude": "8.11368000",
+      "locales": [
+         {
+            "AR": "أباكاليكي"
+         }
+      ]
    },
    {
       "name": "Afikpo",
       "countryCode": "NG",
       "stateCode": "EB",
       "latitude": "5.89258000",
-      "longitude": "7.93534000"
+      "longitude": "7.93534000",
+      "locales": [
+         {
+            "AR": "أفيكبو"
+         }
+      ]
    },
    {
       "name": "Effium",
       "countryCode": "NG",
       "stateCode": "EB",
       "latitude": "6.63105000",
-      "longitude": "8.05814000"
+      "longitude": "8.05814000",
+      "locales": [
+         {
+            "AR": "افيوم"
+         }
+      ]
    },
    {
       "name": "Ezza-Ohu",
       "countryCode": "NG",
       "stateCode": "EB",
       "latitude": "6.44094000",
-      "longitude": "8.08432000"
+      "longitude": "8.08432000",
+      "locales": [
+         {
+            "AR": "عزة أوهو"
+         }
+      ]
    },
    {
       "name": "Isieke",
       "countryCode": "NG",
       "stateCode": "EB",
       "latitude": "6.38186000",
-      "longitude": "8.03736000"
+      "longitude": "8.03736000",
+      "locales": [
+         {
+            "AR": "إيسييكي"
+         }
+      ]
    }
 ]

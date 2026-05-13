@@ -4,27 +4,47 @@
       "countryCode": "ME",
       "stateCode": "02",
       "latitude": "42.09306000",
-      "longitude": "19.10028000"
+      "longitude": "19.10028000",
+      "locales": [
+         {
+            "AR": "حاجِز"
+         }
+      ]
    },
    {
       "name": "Stari Bar",
       "countryCode": "ME",
       "stateCode": "02",
       "latitude": "42.09700000",
-      "longitude": "19.13600000"
+      "longitude": "19.13600000",
+      "locales": [
+         {
+            "AR": "ستاري بار"
+         }
+      ]
    },
    {
       "name": "Sutomore",
       "countryCode": "ME",
       "stateCode": "02",
       "latitude": "42.14278000",
-      "longitude": "19.04667000"
+      "longitude": "19.04667000",
+      "locales": [
+         {
+            "AR": "سوتومور"
+         }
+      ]
    },
    {
       "name": "Šušanj",
       "countryCode": "ME",
       "stateCode": "02",
       "latitude": "42.11556000",
-      "longitude": "19.08833000"
+      "longitude": "19.08833000",
+      "locales": [
+         {
+            "AR": "شوشانج"
+         }
+      ]
    }
 ]

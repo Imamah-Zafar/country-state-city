@@ -4,146 +4,251 @@
       "isoCode": "CPK",
       "countryCode": "PG",
       "latitude": "-6.30876820",
-      "longitude": "144.87312190"
+      "longitude": "144.87312190",
+      "locales": [
+         {
+            "AR": "مقاطعة شيمبو"
+         }
+      ]
    },
    {
       "name": "Central Province",
       "isoCode": "CPM",
       "countryCode": "PG",
       "latitude": null,
-      "longitude": null
+      "longitude": null,
+      "locales": [
+         {
+            "AR": "المحافظة الوسطى"
+         }
+      ]
    },
    {
       "name": "East New Britain",
       "isoCode": "EBR",
       "countryCode": "PG",
       "latitude": "-4.61289430",
-      "longitude": "151.88773210"
+      "longitude": "151.88773210",
+      "locales": [
+         {
+            "AR": "شرق بريطانيا الجديدة"
+         }
+      ]
    },
    {
       "name": "Eastern Highlands Province",
       "isoCode": "EHG",
       "countryCode": "PG",
       "latitude": "-6.58616740",
-      "longitude": "145.66896360"
+      "longitude": "145.66896360",
+      "locales": [
+         {
+            "AR": "محافظة المرتفعات الشرقية"
+         }
+      ]
    },
    {
       "name": "Enga Province",
       "isoCode": "EPW",
       "countryCode": "PG",
       "latitude": "-5.30058490",
-      "longitude": "143.56356370"
+      "longitude": "143.56356370",
+      "locales": [
+         {
+            "AR": "مقاطعة إنجا"
+         }
+      ]
    },
    {
       "name": "Gulf",
       "isoCode": "GPK",
       "countryCode": "PG",
       "latitude": "37.05483150",
-      "longitude": "-94.43704190"
+      "longitude": "-94.43704190",
+      "locales": [
+         {
+            "AR": "الخليج"
+         }
+      ]
    },
    {
       "name": "Hela",
       "isoCode": "HLA",
       "countryCode": "PG",
       "latitude": "42.33295160",
-      "longitude": "-83.04826180"
+      "longitude": "-83.04826180",
+      "locales": [
+         {
+            "AR": "هيلا"
+         }
+      ]
    },
    {
       "name": "Jiwaka Province",
       "isoCode": "JWK",
       "countryCode": "PG",
       "latitude": "-5.86911540",
-      "longitude": "144.69727740"
+      "longitude": "144.69727740",
+      "locales": [
+         {
+            "AR": "مقاطعة جيواكا"
+         }
+      ]
    },
    {
       "name": "Milne Bay Province",
       "isoCode": "MBA",
       "countryCode": "PG",
       "latitude": "-9.52214510",
-      "longitude": "150.67496530"
+      "longitude": "150.67496530",
+      "locales": [
+         {
+            "AR": "مقاطعة ميلن باي"
+         }
+      ]
    },
    {
       "name": "Morobe Province",
       "isoCode": "MPL",
       "countryCode": "PG",
       "latitude": "-6.80137370",
-      "longitude": "146.56164700"
+      "longitude": "146.56164700",
+      "locales": [
+         {
+            "AR": "مقاطعة موروبي"
+         }
+      ]
    },
    {
       "name": "Madang Province",
       "isoCode": "MPM",
       "countryCode": "PG",
       "latitude": "-4.98497330",
-      "longitude": "145.13758340"
+      "longitude": "145.13758340",
+      "locales": [
+         {
+            "AR": "مقاطعة مادانج"
+         }
+      ]
    },
    {
       "name": "Manus Province",
       "isoCode": "MRL",
       "countryCode": "PG",
       "latitude": "-2.09411690",
-      "longitude": "146.87609510"
+      "longitude": "146.87609510",
+      "locales": [
+         {
+            "AR": "مقاطعة مانوس"
+         }
+      ]
    },
    {
       "name": "Port Moresby",
       "isoCode": "NCD",
       "countryCode": "PG",
       "latitude": "-9.44380040",
-      "longitude": "147.18026710"
+      "longitude": "147.18026710",
+      "locales": [
+         {
+            "AR": "بورت مورسبي"
+         }
+      ]
    },
    {
       "name": "New Ireland Province",
       "isoCode": "NIK",
       "countryCode": "PG",
       "latitude": "-4.28532560",
-      "longitude": "152.92059180"
+      "longitude": "152.92059180",
+      "locales": [
+         {
+            "AR": "مقاطعة أيرلندا الجديدة"
+         }
+      ]
    },
    {
       "name": "Oro Province",
       "isoCode": "NPP",
       "countryCode": "PG",
       "latitude": "-8.89880630",
-      "longitude": "148.18929210"
+      "longitude": "148.18929210",
+      "locales": [
+         {
+            "AR": "مقاطعة أورو"
+         }
+      ]
    },
    {
       "name": "Bougainville",
       "isoCode": "NSB",
       "countryCode": "PG",
       "latitude": "-6.37539190",
-      "longitude": "155.38071010"
+      "longitude": "155.38071010",
+      "locales": [
+         {
+            "AR": "بوغانفيل"
+         }
+      ]
    },
    {
       "name": "Sandaun Province",
       "isoCode": "SAN",
       "countryCode": "PG",
       "latitude": "-3.71261790",
-      "longitude": "141.68342750"
+      "longitude": "141.68342750",
+      "locales": [
+         {
+            "AR": "ولاية سندون"
+         }
+      ]
    },
    {
       "name": "Southern Highlands Province",
       "isoCode": "SHM",
       "countryCode": "PG",
       "latitude": "-6.41790830",
-      "longitude": "143.56356370"
+      "longitude": "143.56356370",
+      "locales": [
+         {
+            "AR": "مقاطعة المرتفعات الجنوبية"
+         }
+      ]
    },
    {
       "name": "West New Britain Province",
       "isoCode": "WBK",
       "countryCode": "PG",
       "latitude": "-5.70474320",
-      "longitude": "150.02594660"
+      "longitude": "150.02594660",
+      "locales": [
+         {
+            "AR": "مقاطعة غرب بريطانيا الجديدة"
+         }
+      ]
    },
    {
       "name": "Western Highlands Province",
       "isoCode": "WHM",
       "countryCode": "PG",
       "latitude": "-5.62681280",
-      "longitude": "144.25931180"
+      "longitude": "144.25931180",
+      "locales": [
+         {
+            "AR": "مقاطعة المرتفعات الغربية"
+         }
+      ]
    },
    {
       "name": "Western Province",
       "isoCode": "WPD",
       "countryCode": "PG",
       "latitude": null,
-      "longitude": null
+      "longitude": null,
+      "locales": [
+         {
+            "AR": "المنطقة الغربية"
+         }
+      ]
    }
 ]

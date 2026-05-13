@@ -2,66 +2,131 @@
    {
       "name": "Bocas del Toro Province",
       "isoCode": "1",
-      "countryCode": "PA"
+      "countryCode": "PA",
+      "locales": [
+         {
+            "AR": "مقاطعة بوكاس ديل تورو"
+         }
+      ]
    },
    {
       "name": "Panamá Oeste Province",
       "isoCode": "10",
-      "countryCode": "PA"
+      "countryCode": "PA",
+      "locales": [
+         {
+            "AR": "مقاطعة بنما أويستي"
+         }
+      ]
    },
    {
       "name": "Coclé Province",
       "isoCode": "2",
-      "countryCode": "PA"
+      "countryCode": "PA",
+      "locales": [
+         {
+            "AR": "مقاطعة كوكلي"
+         }
+      ]
    },
    {
       "name": "Colón Province",
       "isoCode": "3",
-      "countryCode": "PA"
+      "countryCode": "PA",
+      "locales": [
+         {
+            "AR": "مقاطعة كولون"
+         }
+      ]
    },
    {
       "name": "Chiriquí Province",
       "isoCode": "4",
-      "countryCode": "PA"
+      "countryCode": "PA",
+      "locales": [
+         {
+            "AR": "مقاطعة شيريكي"
+         }
+      ]
    },
    {
       "name": "Darién Province",
       "isoCode": "5",
-      "countryCode": "PA"
+      "countryCode": "PA",
+      "locales": [
+         {
+            "AR": "مقاطعة دارين"
+         }
+      ]
    },
    {
       "name": "Herrera Province",
       "isoCode": "6",
-      "countryCode": "PA"
+      "countryCode": "PA",
+      "locales": [
+         {
+            "AR": "مقاطعة هيريرا"
+         }
+      ]
    },
    {
       "name": "Los Santos Province",
       "isoCode": "7",
-      "countryCode": "PA"
+      "countryCode": "PA",
+      "locales": [
+         {
+            "AR": "مقاطعة لوس سانتوس"
+         }
+      ]
    },
    {
       "name": "Panamá Province",
       "isoCode": "8",
-      "countryCode": "PA"
+      "countryCode": "PA",
+      "locales": [
+         {
+            "AR": "مقاطعة بنما"
+         }
+      ]
    },
    {
       "name": "Veraguas Province",
       "isoCode": "9",
-      "countryCode": "PA"
+      "countryCode": "PA",
+      "locales": [
+         {
+            "AR": "مقاطعة فيراجواس"
+         }
+      ]
    },
    {
       "name": "Emberá-Wounaan Comarca",
       "isoCode": "EM",
-      "countryCode": "PA"
+      "countryCode": "PA",
+      "locales": [
+         {
+            "AR": "إمبيرا وونان كوماركا"
+         }
+      ]
    },
    {
       "name": "Guna Yala",
       "isoCode": "KY",
-      "countryCode": "PA"
+      "countryCode": "PA",
+      "locales": [
+         {
+            "AR": "جونا يالا"
+         }
+      ]
    },
    {
       "name": "Ngöbe-Buglé Comarca",
       "isoCode": "NB",
-      "countryCode": "PA"
+      "countryCode": "PA",
+      "locales": [
+         {
+            "AR": "نغوبي بوجلي كوماركا"
+         }
+      ]
    }
 ]

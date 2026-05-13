@@ -4,34 +4,59 @@
       "countryCode": "TL",
       "stateCode": "ER",
       "latitude": "-8.75222000",
-      "longitude": "125.39694000"
+      "longitude": "125.39694000",
+      "locales": [
+         {
+            "AR": "فيلا إرميرا"
+         }
+      ]
    },
    {
       "name": "Gleno",
       "countryCode": "TL",
       "stateCode": "ER",
       "latitude": "-8.72389000",
-      "longitude": "125.43611000"
+      "longitude": "125.43611000",
+      "locales": [
+         {
+            "AR": "جلينو"
+         }
+      ]
    },
    {
       "name": "Hatulia",
       "countryCode": "TL",
       "stateCode": "ER",
       "latitude": "-8.81667000",
-      "longitude": "125.31667000"
+      "longitude": "125.31667000",
+      "locales": [
+         {
+            "AR": "هاتوليا"
+         }
+      ]
    },
    {
       "name": "Letefoho",
       "countryCode": "TL",
       "stateCode": "ER",
       "latitude": "-8.83444000",
-      "longitude": "125.42639000"
+      "longitude": "125.42639000",
+      "locales": [
+         {
+            "AR": "ليتفوهو"
+         }
+      ]
    },
    {
       "name": "Railaco",
       "countryCode": "TL",
       "stateCode": "ER",
       "latitude": "-8.67237000",
-      "longitude": "125.42546000"
+      "longitude": "125.42546000",
+      "locales": [
+         {
+            "AR": "رايلاكو"
+         }
+      ]
    }
 ]

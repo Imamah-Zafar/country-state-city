@@ -2,41 +2,81 @@
    {
       "name": "Ammi Moussa",
       "countryCode": "DZ",
-      "stateCode": "48"
+      "stateCode": "48",
+      "locales": [
+         {
+            "AR": "امي موسى"
+         }
+      ]
    },
    {
       "name": "Djidiouia",
       "countryCode": "DZ",
-      "stateCode": "48"
+      "stateCode": "48",
+      "locales": [
+         {
+            "AR": "الجديوية"
+         }
+      ]
    },
    {
       "name": "Mazouna",
       "countryCode": "DZ",
-      "stateCode": "48"
+      "stateCode": "48",
+      "locales": [
+         {
+            "AR": "مازونة"
+         }
+      ]
    },
    {
       "name": "Oued Rhiou",
       "countryCode": "DZ",
-      "stateCode": "48"
+      "stateCode": "48",
+      "locales": [
+         {
+            "AR": "واد ريو"
+         }
+      ]
    },
    {
       "name": "Relizane",
       "countryCode": "DZ",
-      "stateCode": "48"
+      "stateCode": "48",
+      "locales": [
+         {
+            "AR": "غليزان"
+         }
+      ]
    },
    {
       "name": "Smala",
       "countryCode": "DZ",
-      "stateCode": "48"
+      "stateCode": "48",
+      "locales": [
+         {
+            "AR": "سمالا"
+         }
+      ]
    },
    {
       "name": "Zemoura",
       "countryCode": "DZ",
-      "stateCode": "48"
+      "stateCode": "48",
+      "locales": [
+         {
+            "AR": "زيمورا"
+         }
+      ]
    },
    {
       "name": "’Aïn Merane",
       "countryCode": "DZ",
-      "stateCode": "48"
+      "stateCode": "48",
+      "locales": [
+         {
+            "AR": "عين ميران"
+         }
+      ]
    }
 ]

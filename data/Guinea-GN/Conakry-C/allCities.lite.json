@@ -2,11 +2,21 @@
    {
       "name": "Camayenne",
       "countryCode": "GN",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "كامايين"
+         }
+      ]
    },
    {
       "name": "Conakry",
       "countryCode": "GN",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "كوناكري"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Kayanza",
       "countryCode": "BI",
-      "stateCode": "KY"
+      "stateCode": "KY",
+      "locales": [
+         {
+            "AR": "كايانزا"
+         }
+      ]
    }
 ]

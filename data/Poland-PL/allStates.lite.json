@@ -2,81 +2,161 @@
    {
       "name": "Lower Silesian Voivodeship",
       "isoCode": "DS",
-      "countryCode": "PL"
+      "countryCode": "PL",
+      "locales": [
+         {
+            "AR": "محافظة سيليزيا السفلى"
+         }
+      ]
    },
    {
       "name": "Kuyavian-Pomeranian Voivodeship",
       "isoCode": "KP",
-      "countryCode": "PL"
+      "countryCode": "PL",
+      "locales": [
+         {
+            "AR": "محافظة كويافيان-بوميرانيا"
+         }
+      ]
    },
    {
       "name": "Lubusz Voivodeship",
       "isoCode": "LB",
-      "countryCode": "PL"
+      "countryCode": "PL",
+      "locales": [
+         {
+            "AR": "محافظة لوبوش"
+         }
+      ]
    },
    {
       "name": "Łódź Voivodeship",
       "isoCode": "LD",
-      "countryCode": "PL"
+      "countryCode": "PL",
+      "locales": [
+         {
+            "AR": "محافظة لودز"
+         }
+      ]
    },
    {
       "name": "Lublin Voivodeship",
       "isoCode": "LU",
-      "countryCode": "PL"
+      "countryCode": "PL",
+      "locales": [
+         {
+            "AR": "محافظة لوبلين"
+         }
+      ]
    },
    {
       "name": "Lesser Poland Voivodeship",
       "isoCode": "MA",
-      "countryCode": "PL"
+      "countryCode": "PL",
+      "locales": [
+         {
+            "AR": "محافظة بولندا الصغرى"
+         }
+      ]
    },
    {
       "name": "Masovian Voivodeship",
       "isoCode": "MZ",
-      "countryCode": "PL"
+      "countryCode": "PL",
+      "locales": [
+         {
+            "AR": "محافظة مازوفيا"
+         }
+      ]
    },
    {
       "name": "Opole Voivodeship",
       "isoCode": "OP",
-      "countryCode": "PL"
+      "countryCode": "PL",
+      "locales": [
+         {
+            "AR": "محافظة أوبولي"
+         }
+      ]
    },
    {
       "name": "Podlaskie Voivodeship",
       "isoCode": "PD",
-      "countryCode": "PL"
+      "countryCode": "PL",
+      "locales": [
+         {
+            "AR": "محافظة بودلاسكي"
+         }
+      ]
    },
    {
       "name": "Podkarpackie Voivodeship",
       "isoCode": "PK",
-      "countryCode": "PL"
+      "countryCode": "PL",
+      "locales": [
+         {
+            "AR": "محافظة بودكارباتسكي"
+         }
+      ]
    },
    {
       "name": "Pomeranian Voivodeship",
       "isoCode": "PM",
-      "countryCode": "PL"
+      "countryCode": "PL",
+      "locales": [
+         {
+            "AR": "محافظة كلب صغير طويل الشعر"
+         }
+      ]
    },
    {
       "name": "Świętokrzyskie Voivodeship",
       "isoCode": "SK",
-      "countryCode": "PL"
+      "countryCode": "PL",
+      "locales": [
+         {
+            "AR": "محافظة سفيتوكشيسكي"
+         }
+      ]
    },
    {
       "name": "Silesian Voivodeship",
       "isoCode": "SL",
-      "countryCode": "PL"
+      "countryCode": "PL",
+      "locales": [
+         {
+            "AR": "محافظة سيليزيا"
+         }
+      ]
    },
    {
       "name": "Warmian-Masurian Voivodeship",
       "isoCode": "WN",
-      "countryCode": "PL"
+      "countryCode": "PL",
+      "locales": [
+         {
+            "AR": "محافظة فارميان-ماسوريا"
+         }
+      ]
    },
    {
       "name": "Greater Poland Voivodeship",
       "isoCode": "WP",
-      "countryCode": "PL"
+      "countryCode": "PL",
+      "locales": [
+         {
+            "AR": "محافظة بولندا الكبرى"
+         }
+      ]
    },
    {
       "name": "West Pomeranian Voivodeship",
       "isoCode": "ZP",
-      "countryCode": "PL"
+      "countryCode": "PL",
+      "locales": [
+         {
+            "AR": "محافظة غرب كلب صغير طويل الشعر"
+         }
+      ]
    }
 ]

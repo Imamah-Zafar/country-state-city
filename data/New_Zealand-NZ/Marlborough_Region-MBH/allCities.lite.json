@@ -2,11 +2,21 @@
    {
       "name": "Blenheim",
       "countryCode": "NZ",
-      "stateCode": "MBH"
+      "stateCode": "MBH",
+      "locales": [
+         {
+            "AR": "بلينهايم"
+         }
+      ]
    },
    {
       "name": "Picton",
       "countryCode": "NZ",
-      "stateCode": "MBH"
+      "stateCode": "MBH",
+      "locales": [
+         {
+            "AR": "بيكتون"
+         }
+      ]
    }
 ]

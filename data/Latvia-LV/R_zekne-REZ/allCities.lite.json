@@ -2,6 +2,11 @@
    {
       "name": "Rēzekne",
       "countryCode": "LV",
-      "stateCode": "REZ"
+      "stateCode": "REZ",
+      "locales": [
+         {
+            "AR": "ريزكن"
+         }
+      ]
    }
 ]

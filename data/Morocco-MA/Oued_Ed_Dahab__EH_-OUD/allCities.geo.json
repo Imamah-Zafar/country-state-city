@@ -4,20 +4,35 @@
       "countryCode": "MA",
       "stateCode": "OUD",
       "latitude": "21.91977000",
-      "longitude": "-15.02068000"
+      "longitude": "-15.02068000",
+      "locales": [
+         {
+            "AR": "أوسرد"
+         }
+      ]
    },
    {
       "name": "Imlili",
       "countryCode": "MA",
       "stateCode": "OUD",
       "latitude": "22.65580000",
-      "longitude": "-15.60719000"
+      "longitude": "-15.60719000",
+      "locales": [
+         {
+            "AR": "إمليلي"
+         }
+      ]
    },
    {
       "name": "Oued-Ed-Dahab",
       "countryCode": "MA",
       "stateCode": "OUD",
       "latitude": "23.64201000",
-      "longitude": "-14.44934000"
+      "longitude": "-14.44934000",
+      "locales": [
+         {
+            "AR": "وادي الذهب"
+         }
+      ]
    }
 ]

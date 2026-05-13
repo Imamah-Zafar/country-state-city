@@ -2,11 +2,21 @@
    {
       "name": "Al Khārijah",
       "countryCode": "EG",
-      "stateCode": "WAD"
+      "stateCode": "WAD",
+      "locales": [
+         {
+            "AR": "الخرجة"
+         }
+      ]
    },
    {
       "name": "Qaşr al Farāfirah",
       "countryCode": "EG",
-      "stateCode": "WAD"
+      "stateCode": "WAD",
+      "locales": [
+         {
+            "AR": "قصر الفرافرة"
+         }
+      ]
    }
 ]

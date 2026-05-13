@@ -4,27 +4,47 @@
       "countryCode": "AF",
       "stateCode": "JOW",
       "latitude": "35.97744000",
-      "longitude": "65.37828000"
+      "longitude": "65.37828000",
+      "locales": [
+         {
+            "AR": "درزاب"
+         }
+      ]
    },
    {
       "name": "Qarqīn",
       "countryCode": "AF",
       "stateCode": "JOW",
       "latitude": "37.41853000",
-      "longitude": "66.04358000"
+      "longitude": "66.04358000",
+      "locales": [
+         {
+            "AR": "قرقين"
+         }
+      ]
    },
    {
       "name": "Shibirghān",
       "countryCode": "AF",
       "stateCode": "JOW",
       "latitude": "36.66757000",
-      "longitude": "65.75290000"
+      "longitude": "65.75290000",
+      "locales": [
+         {
+            "AR": "شيبرغان"
+         }
+      ]
    },
    {
       "name": "Āqchah",
       "countryCode": "AF",
       "stateCode": "JOW",
       "latitude": "36.90500000",
-      "longitude": "66.18341000"
+      "longitude": "66.18341000",
+      "locales": [
+         {
+            "AR": "اقشاه"
+         }
+      ]
    }
 ]

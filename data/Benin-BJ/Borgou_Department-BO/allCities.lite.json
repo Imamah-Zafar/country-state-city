@@ -2,26 +2,51 @@
    {
       "name": "Bembèrèkè",
       "countryCode": "BJ",
-      "stateCode": "BO"
+      "stateCode": "BO",
+      "locales": [
+         {
+            "AR": "بيمبريكي"
+         }
+      ]
    },
    {
       "name": "Bétérou",
       "countryCode": "BJ",
-      "stateCode": "BO"
+      "stateCode": "BO",
+      "locales": [
+         {
+            "AR": "بيتيرو"
+         }
+      ]
    },
    {
       "name": "Nikki",
       "countryCode": "BJ",
-      "stateCode": "BO"
+      "stateCode": "BO",
+      "locales": [
+         {
+            "AR": "نيكي"
+         }
+      ]
    },
    {
       "name": "Parakou",
       "countryCode": "BJ",
-      "stateCode": "BO"
+      "stateCode": "BO",
+      "locales": [
+         {
+            "AR": "باراكو"
+         }
+      ]
    },
    {
       "name": "Tchaourou",
       "countryCode": "BJ",
-      "stateCode": "BO"
+      "stateCode": "BO",
+      "locales": [
+         {
+            "AR": "تشاورو"
+         }
+      ]
    }
 ]

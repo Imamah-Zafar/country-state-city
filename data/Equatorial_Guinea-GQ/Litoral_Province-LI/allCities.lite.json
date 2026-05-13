@@ -2,31 +2,61 @@
    {
       "name": "Bata",
       "countryCode": "GQ",
-      "stateCode": "LI"
+      "stateCode": "LI",
+      "locales": [
+         {
+            "AR": "باتا"
+         }
+      ]
    },
    {
       "name": "Bitica",
       "countryCode": "GQ",
-      "stateCode": "LI"
+      "stateCode": "LI",
+      "locales": [
+         {
+            "AR": "بيتيكا"
+         }
+      ]
    },
    {
       "name": "Cogo",
       "countryCode": "GQ",
-      "stateCode": "LI"
+      "stateCode": "LI",
+      "locales": [
+         {
+            "AR": "كوجو"
+         }
+      ]
    },
    {
       "name": "Machinda",
       "countryCode": "GQ",
-      "stateCode": "LI"
+      "stateCode": "LI",
+      "locales": [
+         {
+            "AR": "ماكيندا"
+         }
+      ]
    },
    {
       "name": "Mbini",
       "countryCode": "GQ",
-      "stateCode": "LI"
+      "stateCode": "LI",
+      "locales": [
+         {
+            "AR": "مبيني"
+         }
+      ]
    },
    {
       "name": "Río Campo",
       "countryCode": "GQ",
-      "stateCode": "LI"
+      "stateCode": "LI",
+      "locales": [
+         {
+            "AR": "ريو كامبو"
+         }
+      ]
    }
 ]

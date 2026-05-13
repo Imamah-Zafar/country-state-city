@@ -2,16 +2,31 @@
    {
       "name": "Arouca",
       "countryCode": "TT",
-      "stateCode": "TUP"
+      "stateCode": "TUP",
+      "locales": [
+         {
+            "AR": "اروكا"
+         }
+      ]
    },
    {
       "name": "Paradise",
       "countryCode": "TT",
-      "stateCode": "TUP"
+      "stateCode": "TUP",
+      "locales": [
+         {
+            "AR": "جَنَّة"
+         }
+      ]
    },
    {
       "name": "Tunapuna",
       "countryCode": "TT",
-      "stateCode": "TUP"
+      "stateCode": "TUP",
+      "locales": [
+         {
+            "AR": "تونابونا"
+         }
+      ]
    }
 ]

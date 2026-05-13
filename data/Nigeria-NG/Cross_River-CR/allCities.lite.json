@@ -2,26 +2,51 @@
    {
       "name": "Akankpa",
       "countryCode": "NG",
-      "stateCode": "CR"
+      "stateCode": "CR",
+      "locales": [
+         {
+            "AR": "أكانكبا"
+         }
+      ]
    },
    {
       "name": "Calabar",
       "countryCode": "NG",
-      "stateCode": "CR"
+      "stateCode": "CR",
+      "locales": [
+         {
+            "AR": "كالابار"
+         }
+      ]
    },
    {
       "name": "Gakem",
       "countryCode": "NG",
-      "stateCode": "CR"
+      "stateCode": "CR",
+      "locales": [
+         {
+            "AR": "غاكم"
+         }
+      ]
    },
    {
       "name": "Ikang",
       "countryCode": "NG",
-      "stateCode": "CR"
+      "stateCode": "CR",
+      "locales": [
+         {
+            "AR": "إيكانج"
+         }
+      ]
    },
    {
       "name": "Ugep",
       "countryCode": "NG",
-      "stateCode": "CR"
+      "stateCode": "CR",
+      "locales": [
+         {
+            "AR": "يوجيب"
+         }
+      ]
    }
 ]

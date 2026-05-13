@@ -4,55 +4,95 @@
       "countryCode": "MM",
       "stateCode": "03",
       "latitude": "20.89921000",
-      "longitude": "94.81784000"
+      "longitude": "94.81784000",
+      "locales": [
+         {
+            "AR": "تشوك"
+         }
+      ]
    },
    {
       "name": "Magway",
       "countryCode": "MM",
       "stateCode": "03",
       "latitude": "20.14956000",
-      "longitude": "94.93246000"
+      "longitude": "94.93246000",
+      "locales": [
+         {
+            "AR": "ماغواي"
+         }
+      ]
    },
    {
       "name": "Minbu",
       "countryCode": "MM",
       "stateCode": "03",
       "latitude": "20.18059000",
-      "longitude": "94.87595000"
+      "longitude": "94.87595000",
+      "locales": [
+         {
+            "AR": "مينبو"
+         }
+      ]
    },
    {
       "name": "Myaydo",
       "countryCode": "MM",
       "stateCode": "03",
       "latitude": "19.36838000",
-      "longitude": "95.21512000"
+      "longitude": "95.21512000",
+      "locales": [
+         {
+            "AR": "ميايدو"
+         }
+      ]
    },
    {
       "name": "Pakokku",
       "countryCode": "MM",
       "stateCode": "03",
       "latitude": "21.33489000",
-      "longitude": "95.08438000"
+      "longitude": "95.08438000",
+      "locales": [
+         {
+            "AR": "باكوكو"
+         }
+      ]
    },
    {
       "name": "Taungdwingyi",
       "countryCode": "MM",
       "stateCode": "03",
       "latitude": "20.00650000",
-      "longitude": "95.54531000"
+      "longitude": "95.54531000",
+      "locales": [
+         {
+            "AR": "تاونجدوينجي"
+         }
+      ]
    },
    {
       "name": "Thayetmyo",
       "countryCode": "MM",
       "stateCode": "03",
       "latitude": "19.32076000",
-      "longitude": "95.18272000"
+      "longitude": "95.18272000",
+      "locales": [
+         {
+            "AR": "ثيتميو"
+         }
+      ]
    },
    {
       "name": "Yenangyaung",
       "countryCode": "MM",
       "stateCode": "03",
       "latitude": "20.46504000",
-      "longitude": "94.87120000"
+      "longitude": "94.87120000",
+      "locales": [
+         {
+            "AR": "ينانجياونج"
+         }
+      ]
    }
 ]

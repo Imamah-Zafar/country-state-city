@@ -2,106 +2,211 @@
    {
       "name": "Benghazi",
       "isoCode": "BA",
-      "countryCode": "LY"
+      "countryCode": "LY",
+      "locales": [
+         {
+            "AR": "بنغازي"
+         }
+      ]
    },
    {
       "name": "Derna District",
       "isoCode": "DR",
-      "countryCode": "LY"
+      "countryCode": "LY",
+      "locales": [
+         {
+            "AR": "منطقة درنة"
+         }
+      ]
    },
    {
       "name": "Ghat District",
       "isoCode": "GT",
-      "countryCode": "LY"
+      "countryCode": "LY",
+      "locales": [
+         {
+            "AR": "منطقة غات"
+         }
+      ]
    },
    {
       "name": "Jabal al Akhdar",
       "isoCode": "JA",
-      "countryCode": "LY"
+      "countryCode": "LY",
+      "locales": [
+         {
+            "AR": "الجبل الأخضر"
+         }
+      ]
    },
    {
       "name": "Jabal al Gharbi District",
       "isoCode": "JG",
-      "countryCode": "LY"
+      "countryCode": "LY",
+      "locales": [
+         {
+            "AR": "منطقة الجبل الغربي"
+         }
+      ]
    },
    {
       "name": "Jafara",
       "isoCode": "JI",
-      "countryCode": "LY"
+      "countryCode": "LY",
+      "locales": [
+         {
+            "AR": "جعفارة"
+         }
+      ]
    },
    {
       "name": "Jufra",
       "isoCode": "JU",
-      "countryCode": "LY"
+      "countryCode": "LY",
+      "locales": [
+         {
+            "AR": "الجفرة"
+         }
+      ]
    },
    {
       "name": "Kufra District",
       "isoCode": "KF",
-      "countryCode": "LY"
+      "countryCode": "LY",
+      "locales": [
+         {
+            "AR": "منطقة الكفرة"
+         }
+      ]
    },
    {
       "name": "Murqub",
       "isoCode": "MB",
-      "countryCode": "LY"
+      "countryCode": "LY",
+      "locales": [
+         {
+            "AR": "مرقب"
+         }
+      ]
    },
    {
       "name": "Misrata District",
       "isoCode": "MI",
-      "countryCode": "LY"
+      "countryCode": "LY",
+      "locales": [
+         {
+            "AR": "منطقة مصراتة"
+         }
+      ]
    },
    {
       "name": "Marj District",
       "isoCode": "MJ",
-      "countryCode": "LY"
+      "countryCode": "LY",
+      "locales": [
+         {
+            "AR": "منطقة المرج"
+         }
+      ]
    },
    {
       "name": "Murzuq District",
       "isoCode": "MQ",
-      "countryCode": "LY"
+      "countryCode": "LY",
+      "locales": [
+         {
+            "AR": "منطقة مرزق"
+         }
+      ]
    },
    {
       "name": "Nalut District",
       "isoCode": "NL",
-      "countryCode": "LY"
+      "countryCode": "LY",
+      "locales": [
+         {
+            "AR": "منطقة نالوت"
+         }
+      ]
    },
    {
       "name": "Nuqat al Khams",
       "isoCode": "NQ",
-      "countryCode": "LY"
+      "countryCode": "LY",
+      "locales": [
+         {
+            "AR": "نقطة الخمس"
+         }
+      ]
    },
    {
       "name": "Sabha District",
       "isoCode": "SB",
-      "countryCode": "LY"
+      "countryCode": "LY",
+      "locales": [
+         {
+            "AR": "منطقة سبها"
+         }
+      ]
    },
    {
       "name": "Sirte District",
       "isoCode": "SR",
-      "countryCode": "LY"
+      "countryCode": "LY",
+      "locales": [
+         {
+            "AR": "منطقة سرت"
+         }
+      ]
    },
    {
       "name": "Tripoli District",
       "isoCode": "TB",
-      "countryCode": "LY"
+      "countryCode": "LY",
+      "locales": [
+         {
+            "AR": "منطقة طرابلس"
+         }
+      ]
    },
    {
       "name": "Al Wahat District",
       "isoCode": "WA",
-      "countryCode": "LY"
+      "countryCode": "LY",
+      "locales": [
+         {
+            "AR": "حي الواحات"
+         }
+      ]
    },
    {
       "name": "Wadi al Hayaa District",
       "isoCode": "WD",
-      "countryCode": "LY"
+      "countryCode": "LY",
+      "locales": [
+         {
+            "AR": "منطقة وادي الحياة"
+         }
+      ]
    },
    {
       "name": "Wadi al Shatii District",
       "isoCode": "WS",
-      "countryCode": "LY"
+      "countryCode": "LY",
+      "locales": [
+         {
+            "AR": "منطقة وادي الشاطئ"
+         }
+      ]
    },
    {
       "name": "Zawiya District",
       "isoCode": "ZA",
-      "countryCode": "LY"
+      "countryCode": "LY",
+      "locales": [
+         {
+            "AR": "حي الزاوية"
+         }
+      ]
    }
 ]

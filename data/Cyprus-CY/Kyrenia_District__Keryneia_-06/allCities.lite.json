@@ -2,16 +2,31 @@
    {
       "name": "Kyrenia",
       "countryCode": "CY",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "كيرينيا"
+         }
+      ]
    },
    {
       "name": "Kyrenia Municipality",
       "countryCode": "CY",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "بلدية كيرينيا"
+         }
+      ]
    },
    {
       "name": "Lápithos",
       "countryCode": "CY",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "لابيثوس"
+         }
+      ]
    }
 ]

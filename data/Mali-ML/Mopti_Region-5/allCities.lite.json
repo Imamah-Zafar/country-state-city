@@ -2,31 +2,61 @@
    {
       "name": "Bandiagara",
       "countryCode": "ML",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "باندياجارا"
+         }
+      ]
    },
    {
       "name": "Djénné",
       "countryCode": "ML",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "جينيه"
+         }
+      ]
    },
    {
       "name": "Douentza",
       "countryCode": "ML",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "دوينتزا"
+         }
+      ]
    },
    {
       "name": "Douentza Cercle",
       "countryCode": "ML",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "دائرة دوينتزا"
+         }
+      ]
    },
    {
       "name": "Mopti",
       "countryCode": "ML",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "موبتي"
+         }
+      ]
    },
    {
       "name": "Ténenkou",
       "countryCode": "ML",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "تينينكو"
+         }
+      ]
    }
 ]

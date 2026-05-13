@@ -4,27 +4,47 @@
       "countryCode": "AO",
       "stateCode": "BIE",
       "latitude": "-12.01667000",
-      "longitude": "17.48333000"
+      "longitude": "17.48333000",
+      "locales": [
+         {
+            "AR": "كاماكوبا"
+         }
+      ]
    },
    {
       "name": "Catabola",
       "countryCode": "AO",
       "stateCode": "BIE",
       "latitude": "-12.15000000",
-      "longitude": "17.28333000"
+      "longitude": "17.28333000",
+      "locales": [
+         {
+            "AR": "كاتابولا"
+         }
+      ]
    },
    {
       "name": "Chissamba",
       "countryCode": "AO",
       "stateCode": "BIE",
       "latitude": "-12.16667000",
-      "longitude": "17.33333000"
+      "longitude": "17.33333000",
+      "locales": [
+         {
+            "AR": "تشيسامبا"
+         }
+      ]
    },
    {
       "name": "Cuito",
       "countryCode": "AO",
       "stateCode": "BIE",
       "latitude": "-12.38333000",
-      "longitude": "16.93333000"
+      "longitude": "16.93333000",
+      "locales": [
+         {
+            "AR": "كويتو"
+         }
+      ]
    }
 ]

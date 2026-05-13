@@ -2,16 +2,31 @@
    {
       "name": "Alausí",
       "countryCode": "EC",
-      "stateCode": "H"
+      "stateCode": "H",
+      "locales": [
+         {
+            "AR": "ألاوسي"
+         }
+      ]
    },
    {
       "name": "Guano",
       "countryCode": "EC",
-      "stateCode": "H"
+      "stateCode": "H",
+      "locales": [
+         {
+            "AR": "ذرق الطائر"
+         }
+      ]
    },
    {
       "name": "Riobamba",
       "countryCode": "EC",
-      "stateCode": "H"
+      "stateCode": "H",
+      "locales": [
+         {
+            "AR": "ريوبامبا"
+         }
+      ]
    }
 ]

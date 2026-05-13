@@ -2,16 +2,31 @@
    {
       "name": "Bosobolo",
       "countryCode": "CD",
-      "stateCode": "NU"
+      "stateCode": "NU",
+      "locales": [
+         {
+            "AR": "بوسوبولو"
+         }
+      ]
    },
    {
       "name": "Businga",
       "countryCode": "CD",
-      "stateCode": "NU"
+      "stateCode": "NU",
+      "locales": [
+         {
+            "AR": "بوسينغا"
+         }
+      ]
    },
    {
       "name": "Gbadolite",
       "countryCode": "CD",
-      "stateCode": "NU"
+      "stateCode": "NU",
+      "locales": [
+         {
+            "AR": "جبادوليت"
+         }
+      ]
    }
 ]

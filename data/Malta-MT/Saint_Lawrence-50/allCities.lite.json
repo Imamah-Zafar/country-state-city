@@ -2,6 +2,11 @@
    {
       "name": "San Lawrenz",
       "countryCode": "MT",
-      "stateCode": "50"
+      "stateCode": "50",
+      "locales": [
+         {
+            "AR": "سان لورينز"
+         }
+      ]
    }
 ]

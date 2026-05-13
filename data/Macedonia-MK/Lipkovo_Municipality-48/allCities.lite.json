@@ -2,36 +2,71 @@
    {
       "name": "Izvor",
       "countryCode": "MK",
-      "stateCode": "48"
+      "stateCode": "48",
+      "locales": [
+         {
+            "AR": "إزفور"
+         }
+      ]
    },
    {
       "name": "Lipkovo",
       "countryCode": "MK",
-      "stateCode": "48"
+      "stateCode": "48",
+      "locales": [
+         {
+            "AR": "ليبكوفو"
+         }
+      ]
    },
    {
       "name": "Lojane",
       "countryCode": "MK",
-      "stateCode": "48"
+      "stateCode": "48",
+      "locales": [
+         {
+            "AR": "لوجان"
+         }
+      ]
    },
    {
       "name": "Matejce",
       "countryCode": "MK",
-      "stateCode": "48"
+      "stateCode": "48",
+      "locales": [
+         {
+            "AR": "ماتيسي"
+         }
+      ]
    },
    {
       "name": "Otlja",
       "countryCode": "MK",
-      "stateCode": "48"
+      "stateCode": "48",
+      "locales": [
+         {
+            "AR": "أتلجا"
+         }
+      ]
    },
    {
       "name": "Vaksince",
       "countryCode": "MK",
-      "stateCode": "48"
+      "stateCode": "48",
+      "locales": [
+         {
+            "AR": "فاكسينس"
+         }
+      ]
    },
    {
       "name": "Слупчане",
       "countryCode": "MK",
-      "stateCode": "48"
+      "stateCode": "48",
+      "locales": [
+         {
+            "AR": "شكرا"
+         }
+      ]
    }
 ]

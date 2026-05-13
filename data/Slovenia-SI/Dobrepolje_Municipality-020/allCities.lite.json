@@ -2,6 +2,11 @@
    {
       "name": "Videm",
       "countryCode": "SI",
-      "stateCode": "020"
+      "stateCode": "020",
+      "locales": [
+         {
+            "AR": "فيديم"
+         }
+      ]
    }
 ]

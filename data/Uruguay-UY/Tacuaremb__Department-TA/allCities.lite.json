@@ -2,16 +2,31 @@
    {
       "name": "Curtina",
       "countryCode": "UY",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "كورتينا"
+         }
+      ]
    },
    {
       "name": "Paso de los Toros",
       "countryCode": "UY",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "باسو دي لوس توروس"
+         }
+      ]
    },
    {
       "name": "Tacuarembó",
       "countryCode": "UY",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "تاكواريمبو"
+         }
+      ]
    }
 ]

@@ -4,13 +4,23 @@
       "countryCode": "VN",
       "stateCode": "57",
       "latitude": "10.90682000",
-      "longitude": "106.76940000"
+      "longitude": "106.76940000",
+      "locales": [
+         {
+            "AR": "دي آن"
+         }
+      ]
    },
    {
       "name": "Thủ Dầu Một",
       "countryCode": "VN",
       "stateCode": "57",
       "latitude": "10.98040000",
-      "longitude": "106.65190000"
+      "longitude": "106.65190000",
+      "locales": [
+         {
+            "AR": "ثو داو موت"
+         }
+      ]
    }
 ]

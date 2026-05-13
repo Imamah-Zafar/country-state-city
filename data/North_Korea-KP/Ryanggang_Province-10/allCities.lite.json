@@ -2,21 +2,41 @@
    {
       "name": "Hyesan",
       "countryCode": "KP",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "هيسان"
+         }
+      ]
    },
    {
       "name": "Hyesan-dong",
       "countryCode": "KP",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "هيسان دونغ"
+         }
+      ]
    },
    {
       "name": "Kapsan-ŭp",
       "countryCode": "KP",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "كابسان ŭp"
+         }
+      ]
    },
    {
       "name": "Sŭngjibaegam",
       "countryCode": "KP",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "ŭngjibaegam"
+         }
+      ]
    }
 ]

@@ -4,20 +4,35 @@
       "countryCode": "SO",
       "stateCode": "GE",
       "latitude": "2.34464000",
-      "longitude": "42.27644000"
+      "longitude": "42.27644000",
+      "locales": [
+         {
+            "AR": "بارديري"
+         }
+      ]
    },
    {
       "name": "Garbahaarrey",
       "countryCode": "SO",
       "stateCode": "GE",
       "latitude": "3.32892000",
-      "longitude": "42.22091000"
+      "longitude": "42.22091000",
+      "locales": [
+         {
+            "AR": "جارباهاري"
+         }
+      ]
    },
    {
       "name": "Luuq",
       "countryCode": "SO",
       "stateCode": "GE",
       "latitude": "3.80315000",
-      "longitude": "42.54417000"
+      "longitude": "42.54417000",
+      "locales": [
+         {
+            "AR": "لوق"
+         }
+      ]
    }
 ]

@@ -4,13 +4,23 @@
       "countryCode": "BW",
       "stateCode": "GH",
       "latitude": "-21.53333000",
-      "longitude": "21.93333000"
+      "longitude": "21.93333000",
+      "locales": [
+         {
+            "AR": "ديكار"
+         }
+      ]
    },
    {
       "name": "Ghanzi",
       "countryCode": "BW",
       "stateCode": "GH",
       "latitude": "-21.69785000",
-      "longitude": "21.64581000"
+      "longitude": "21.64581000",
+      "locales": [
+         {
+            "AR": "غانزي"
+         }
+      ]
    }
 ]

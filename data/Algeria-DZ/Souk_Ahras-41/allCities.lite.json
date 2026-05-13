@@ -2,11 +2,21 @@
    {
       "name": "Sedrata",
       "countryCode": "DZ",
-      "stateCode": "41"
+      "stateCode": "41",
+      "locales": [
+         {
+            "AR": "سدراتة"
+         }
+      ]
    },
    {
       "name": "Souk Ahras",
       "countryCode": "DZ",
-      "stateCode": "41"
+      "stateCode": "41",
+      "locales": [
+         {
+            "AR": "سوق أهراس"
+         }
+      ]
    }
 ]

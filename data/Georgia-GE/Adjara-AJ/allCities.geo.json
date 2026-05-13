@@ -4,76 +4,131 @@
       "countryCode": "GE",
       "stateCode": "AJ",
       "latitude": "41.65395000",
-      "longitude": "42.15163000"
+      "longitude": "42.15163000",
+      "locales": [
+         {
+            "AR": "أخالدابا"
+         }
+      ]
    },
    {
       "name": "Batumi",
       "countryCode": "GE",
       "stateCode": "AJ",
       "latitude": "41.64228000",
-      "longitude": "41.63392000"
+      "longitude": "41.63392000",
+      "locales": [
+         {
+            "AR": "باتومي"
+         }
+      ]
    },
    {
       "name": "Chakvi",
       "countryCode": "GE",
       "stateCode": "AJ",
       "latitude": "41.72528000",
-      "longitude": "41.73278000"
+      "longitude": "41.73278000",
+      "locales": [
+         {
+            "AR": "تشاكفي"
+         }
+      ]
    },
    {
       "name": "Dioknisi",
       "countryCode": "GE",
       "stateCode": "AJ",
       "latitude": "41.62933000",
-      "longitude": "42.39171000"
+      "longitude": "42.39171000",
+      "locales": [
+         {
+            "AR": "ديوكنيسي"
+         }
+      ]
    },
    {
       "name": "Khelvachauri",
       "countryCode": "GE",
       "stateCode": "AJ",
       "latitude": "41.58556000",
-      "longitude": "41.66889000"
+      "longitude": "41.66889000",
+      "locales": [
+         {
+            "AR": "خيلفاشوري"
+         }
+      ]
    },
    {
       "name": "Khulo",
       "countryCode": "GE",
       "stateCode": "AJ",
       "latitude": "41.64353000",
-      "longitude": "42.30397000"
+      "longitude": "42.30397000",
+      "locales": [
+         {
+            "AR": "خولو"
+         }
+      ]
    },
    {
       "name": "Kobuleti",
       "countryCode": "GE",
       "stateCode": "AJ",
       "latitude": "41.82143000",
-      "longitude": "41.77921000"
+      "longitude": "41.77921000",
+      "locales": [
+         {
+            "AR": "كوبوليتي"
+         }
+      ]
    },
    {
       "name": "Makhinjauri",
       "countryCode": "GE",
       "stateCode": "AJ",
       "latitude": "41.67385000",
-      "longitude": "41.69401000"
+      "longitude": "41.69401000",
+      "locales": [
+         {
+            "AR": "ماكينجوري"
+         }
+      ]
    },
    {
       "name": "Ochkhamuri",
       "countryCode": "GE",
       "stateCode": "AJ",
       "latitude": "41.85975000",
-      "longitude": "41.85309000"
+      "longitude": "41.85309000",
+      "locales": [
+         {
+            "AR": "أوخاموري"
+         }
+      ]
    },
    {
       "name": "Shuakhevi",
       "countryCode": "GE",
       "stateCode": "AJ",
       "latitude": "41.63000000",
-      "longitude": "42.19083000"
+      "longitude": "42.19083000",
+      "locales": [
+         {
+            "AR": "شواكيفي"
+         }
+      ]
    },
    {
       "name": "Tsikhisdziri",
       "countryCode": "GE",
       "stateCode": "AJ",
       "latitude": "41.76659000",
-      "longitude": "41.75517000"
+      "longitude": "41.75517000",
+      "locales": [
+         {
+            "AR": "تسيخيسدزيري"
+         }
+      ]
    }
 ]

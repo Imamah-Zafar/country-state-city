@@ -4,111 +4,191 @@
       "isoCode": "AW",
       "countryCode": "SO",
       "latitude": "10.63342850",
-      "longitude": "43.32946600"
+      "longitude": "43.32946600",
+      "locales": [
+         {
+            "AR": "منطقة اودال"
+         }
+      ]
    },
    {
       "name": "Bakool",
       "isoCode": "BK",
       "countryCode": "SO",
       "latitude": "4.36572210",
-      "longitude": "44.09603110"
+      "longitude": "44.09603110",
+      "locales": [
+         {
+            "AR": "باكول"
+         }
+      ]
    },
    {
       "name": "Banaadir",
       "isoCode": "BN",
       "countryCode": "SO",
       "latitude": "2.11873750",
-      "longitude": "45.33694590"
+      "longitude": "45.33694590",
+      "locales": [
+         {
+            "AR": "بنادير"
+         }
+      ]
    },
    {
       "name": "Bari",
       "isoCode": "BR",
       "countryCode": "SO",
       "latitude": "41.11714320",
-      "longitude": "16.87187150"
+      "longitude": "16.87187150",
+      "locales": [
+         {
+            "AR": "باري"
+         }
+      ]
    },
    {
       "name": "Bay",
       "isoCode": "BY",
       "countryCode": "SO",
       "latitude": "37.03655340",
-      "longitude": "-95.61747670"
+      "longitude": "-95.61747670",
+      "locales": [
+         {
+            "AR": "خليج"
+         }
+      ]
    },
    {
       "name": "Galguduud",
       "isoCode": "GA",
       "countryCode": "SO",
       "latitude": "5.18501280",
-      "longitude": "46.82528380"
+      "longitude": "46.82528380",
+      "locales": [
+         {
+            "AR": "جالجودود"
+         }
+      ]
    },
    {
       "name": "Gedo",
       "isoCode": "GE",
       "countryCode": "SO",
       "latitude": "3.50392270",
-      "longitude": "42.23624350"
+      "longitude": "42.23624350",
+      "locales": [
+         {
+            "AR": "جيدو"
+         }
+      ]
    },
    {
       "name": "Hiran",
       "isoCode": "HI",
       "countryCode": "SO",
       "latitude": "4.32101500",
-      "longitude": "45.29938620"
+      "longitude": "45.29938620",
+      "locales": [
+         {
+            "AR": "حيران"
+         }
+      ]
    },
    {
       "name": "Middle Juba",
       "isoCode": "JD",
       "countryCode": "SO",
       "latitude": "2.07804880",
-      "longitude": "41.60118140"
+      "longitude": "41.60118140",
+      "locales": [
+         {
+            "AR": "جوبا الوسطى"
+         }
+      ]
    },
    {
       "name": "Lower Juba",
       "isoCode": "JH",
       "countryCode": "SO",
       "latitude": "0.22402100",
-      "longitude": "41.60118140"
+      "longitude": "41.60118140",
+      "locales": [
+         {
+            "AR": "جوبا السفلى"
+         }
+      ]
    },
    {
       "name": "Mudug",
       "isoCode": "MU",
       "countryCode": "SO",
       "latitude": "6.56567260",
-      "longitude": "47.76375650"
+      "longitude": "47.76375650",
+      "locales": [
+         {
+            "AR": "مدق"
+         }
+      ]
    },
    {
       "name": "Nugal",
       "isoCode": "NU",
       "countryCode": "SO",
       "latitude": "43.27938610",
-      "longitude": "17.03392050"
+      "longitude": "17.03392050",
+      "locales": [
+         {
+            "AR": "نوجال"
+         }
+      ]
    },
    {
       "name": "Sanaag Region",
       "isoCode": "SA",
       "countryCode": "SO",
       "latitude": "10.39382180",
-      "longitude": "47.76375650"
+      "longitude": "47.76375650",
+      "locales": [
+         {
+            "AR": "منطقة سناج"
+         }
+      ]
    },
    {
       "name": "Middle Shebelle",
       "isoCode": "SD",
       "countryCode": "SO",
       "latitude": "2.92502470",
-      "longitude": "45.90396890"
+      "longitude": "45.90396890",
+      "locales": [
+         {
+            "AR": "شبيلي الوسطى"
+         }
+      ]
    },
    {
       "name": "Lower Shebelle",
       "isoCode": "SH",
       "countryCode": "SO",
       "latitude": "1.87664580",
-      "longitude": "44.24790150"
+      "longitude": "44.24790150",
+      "locales": [
+         {
+            "AR": "شبيلي السفلى"
+         }
+      ]
    },
    {
       "name": "Togdheer Region",
       "isoCode": "TO",
       "countryCode": "SO",
       "latitude": "9.44605870",
-      "longitude": "45.29938620"
+      "longitude": "45.29938620",
+      "locales": [
+         {
+            "AR": "منطقة تجدهير"
+         }
+      ]
    }
 ]

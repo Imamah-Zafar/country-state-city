@@ -4,55 +4,95 @@
       "countryCode": "SZ",
       "stateCode": "LU",
       "latitude": "-26.81667000",
-      "longitude": "31.93333000"
+      "longitude": "31.93333000",
+      "locales": [
+         {
+            "AR": "بيج بيند"
+         }
+      ]
    },
    {
       "name": "Dvokodvweni Inkhundla",
       "countryCode": "SZ",
       "stateCode": "LU",
       "latitude": "-26.45398000",
-      "longitude": "31.76456000"
+      "longitude": "31.76456000",
+      "locales": [
+         {
+            "AR": "دفوكودفويني إنخوندلا"
+         }
+      ]
    },
    {
       "name": "Lomashasha",
       "countryCode": "SZ",
       "stateCode": "LU",
       "latitude": "-26.06644000",
-      "longitude": "32.00768000"
+      "longitude": "32.00768000",
+      "locales": [
+         {
+            "AR": "لوماشاشا"
+         }
+      ]
    },
    {
       "name": "Mhlume",
       "countryCode": "SZ",
       "stateCode": "LU",
       "latitude": "-26.03333000",
-      "longitude": "31.85000000"
+      "longitude": "31.85000000",
+      "locales": [
+         {
+            "AR": "محلومي"
+         }
+      ]
    },
    {
       "name": "Nsoko",
       "countryCode": "SZ",
       "stateCode": "LU",
       "latitude": "-27.03333000",
-      "longitude": "31.95000000"
+      "longitude": "31.95000000",
+      "locales": [
+         {
+            "AR": "نسوكو"
+         }
+      ]
    },
    {
       "name": "Siteki",
       "countryCode": "SZ",
       "stateCode": "LU",
       "latitude": "-26.45250000",
-      "longitude": "31.94722000"
+      "longitude": "31.94722000",
+      "locales": [
+         {
+            "AR": "سيتيكي"
+         }
+      ]
    },
    {
       "name": "Tshaneni",
       "countryCode": "SZ",
       "stateCode": "LU",
       "latitude": "-25.98333000",
-      "longitude": "31.71667000"
+      "longitude": "31.71667000",
+      "locales": [
+         {
+            "AR": "تشانيني"
+         }
+      ]
    },
    {
       "name": "Vuvulane",
       "countryCode": "SZ",
       "stateCode": "LU",
       "latitude": "-26.07427000",
-      "longitude": "31.87672000"
+      "longitude": "31.87672000",
+      "locales": [
+         {
+            "AR": "فوفولان"
+         }
+      ]
    }
 ]

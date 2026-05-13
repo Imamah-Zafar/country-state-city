@@ -2,56 +2,111 @@
    {
       "name": "Amphoe Chaiyo",
       "countryCode": "TH",
-      "stateCode": "15"
+      "stateCode": "15",
+      "locales": [
+         {
+            "AR": "أمفو تشايو"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Ang Thong",
       "countryCode": "TH",
-      "stateCode": "15"
+      "stateCode": "15",
+      "locales": [
+         {
+            "AR": "أمفوي موينج أنج ثونج"
+         }
+      ]
    },
    {
       "name": "Amphoe Pa Mok",
       "countryCode": "TH",
-      "stateCode": "15"
+      "stateCode": "15",
+      "locales": [
+         {
+            "AR": "أمفو با موك"
+         }
+      ]
    },
    {
       "name": "Amphoe Pho Thong",
       "countryCode": "TH",
-      "stateCode": "15"
+      "stateCode": "15",
+      "locales": [
+         {
+            "AR": "أمفوي فو ثونغ"
+         }
+      ]
    },
    {
       "name": "Amphoe Sawaeng Ha",
       "countryCode": "TH",
-      "stateCode": "15"
+      "stateCode": "15",
+      "locales": [
+         {
+            "AR": "أمفو ساواينج ها"
+         }
+      ]
    },
    {
       "name": "Amphoe Wiset Chai Chan",
       "countryCode": "TH",
-      "stateCode": "15"
+      "stateCode": "15",
+      "locales": [
+         {
+            "AR": "أمفو ويسيت تشاي تشان"
+         }
+      ]
    },
    {
       "name": "Ang Thong",
       "countryCode": "TH",
-      "stateCode": "15"
+      "stateCode": "15",
+      "locales": [
+         {
+            "AR": "أنج ثونغ"
+         }
+      ]
    },
    {
       "name": "Ban Thai Tan",
       "countryCode": "TH",
-      "stateCode": "15"
+      "stateCode": "15",
+      "locales": [
+         {
+            "AR": "بان تاي تان"
+         }
+      ]
    },
    {
       "name": "Chaiyo",
       "countryCode": "TH",
-      "stateCode": "15"
+      "stateCode": "15",
+      "locales": [
+         {
+            "AR": "تشايو"
+         }
+      ]
    },
    {
       "name": "Pho Thong",
       "countryCode": "TH",
-      "stateCode": "15"
+      "stateCode": "15",
+      "locales": [
+         {
+            "AR": "فو ثونغ"
+         }
+      ]
    },
    {
       "name": "Wiset Chaichan",
       "countryCode": "TH",
-      "stateCode": "15"
+      "stateCode": "15",
+      "locales": [
+         {
+            "AR": "ويسيت تشيشان"
+         }
+      ]
    }
 ]

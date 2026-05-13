@@ -4,41 +4,71 @@
       "countryCode": "MM",
       "stateCode": "15",
       "latitude": "16.07686000",
-      "longitude": "97.56388000"
+      "longitude": "97.56388000",
+      "locales": [
+         {
+            "AR": "كيايكامي"
+         }
+      ]
    },
    {
       "name": "Kyaikto",
       "countryCode": "MM",
       "stateCode": "15",
       "latitude": "17.30858000",
-      "longitude": "97.01124000"
+      "longitude": "97.01124000",
+      "locales": [
+         {
+            "AR": "كيايكتو"
+         }
+      ]
    },
    {
       "name": "Martaban",
       "countryCode": "MM",
       "stateCode": "15",
       "latitude": "16.52834000",
-      "longitude": "97.61570000"
+      "longitude": "97.61570000",
+      "locales": [
+         {
+            "AR": "مارتابان"
+         }
+      ]
    },
    {
       "name": "Mawlamyine",
       "countryCode": "MM",
       "stateCode": "15",
       "latitude": "16.49051000",
-      "longitude": "97.62825000"
+      "longitude": "97.62825000",
+      "locales": [
+         {
+            "AR": "ماولامين"
+         }
+      ]
    },
    {
       "name": "Mudon",
       "countryCode": "MM",
       "stateCode": "15",
       "latitude": "16.25624000",
-      "longitude": "97.72460000"
+      "longitude": "97.72460000",
+      "locales": [
+         {
+            "AR": "مدن"
+         }
+      ]
    },
    {
       "name": "Thaton",
       "countryCode": "MM",
       "stateCode": "15",
       "latitude": "16.91867000",
-      "longitude": "97.37001000"
+      "longitude": "97.37001000",
+      "locales": [
+         {
+            "AR": "ثاتون"
+         }
+      ]
    }
 ]

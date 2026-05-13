@@ -2,746 +2,1491 @@
    {
       "name": "Abony",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "أبوني"
+         }
+      ]
    },
    {
       "name": "Acsa",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "أكسا"
+         }
+      ]
    },
    {
       "name": "Albertirsa",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "ألبرتيرسا"
+         }
+      ]
    },
    {
       "name": "Alsónémedi",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "ألسونيميدي"
+         }
+      ]
    },
    {
       "name": "Aszód",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "أزود"
+         }
+      ]
    },
    {
       "name": "Aszódi Járás",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "أسزودي ياراس"
+         }
+      ]
    },
    {
       "name": "Bag",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "شنطة"
+         }
+      ]
    },
    {
       "name": "Biatorbágy",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "بياتورباغي"
+         }
+      ]
    },
    {
       "name": "Budakalász",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "بوداكالاش"
+         }
+      ]
    },
    {
       "name": "Budakeszi",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "بوداكيزي"
+         }
+      ]
    },
    {
       "name": "Budakeszi Járás",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "بوداكسي ياراس"
+         }
+      ]
    },
    {
       "name": "Budaörs",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "بوداورس"
+         }
+      ]
    },
    {
       "name": "Bugyi",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "بوجي"
+         }
+      ]
    },
    {
       "name": "Cegléd",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "سيجليد"
+         }
+      ]
    },
    {
       "name": "Ceglédbercel",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "سيجليدبيرسيل"
+         }
+      ]
    },
    {
       "name": "Ceglédi Járás",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "سيجليدي ياراس"
+         }
+      ]
    },
    {
       "name": "Csemő",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "Csemő"
+         }
+      ]
    },
    {
       "name": "Csobánka",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "كسوبانكا"
+         }
+      ]
    },
    {
       "name": "Csömör",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "كسومور"
+         }
+      ]
    },
    {
       "name": "Dabas",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "دباس"
+         }
+      ]
    },
    {
       "name": "Dabasi Járás",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "داباسي جاراس"
+         }
+      ]
    },
    {
       "name": "Diósd",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "ديوسد"
+         }
+      ]
    },
    {
       "name": "Domony",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "دوموني"
+         }
+      ]
    },
    {
       "name": "Dunabogdány",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "دونابوجداني"
+         }
+      ]
    },
    {
       "name": "Dunaharaszti",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "دوناهاراسزتي"
+         }
+      ]
    },
    {
       "name": "Dunakeszi",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "دوناكيزي"
+         }
+      ]
    },
    {
       "name": "Dunakeszi Járás",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "دوناكيزي جاراس"
+         }
+      ]
    },
    {
       "name": "Dunavarsány",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "دونافارساني"
+         }
+      ]
    },
    {
       "name": "Dánszentmiklós",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "دانزينتميكلوس"
+         }
+      ]
    },
    {
       "name": "Dány",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "داني"
+         }
+      ]
    },
    {
       "name": "Délegyháza",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "ديليجيهازا"
+         }
+      ]
    },
    {
       "name": "Dömsöd",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "دومسود"
+         }
+      ]
    },
    {
       "name": "Ecser",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "إكسر"
+         }
+      ]
    },
    {
       "name": "Erdőkertes",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "اردكيرتس"
+         }
+      ]
    },
    {
       "name": "Farmos",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "فارموس"
+         }
+      ]
    },
    {
       "name": "Felsőpakony",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "فيلسوباكوني"
+         }
+      ]
    },
    {
       "name": "Forrópuszta",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "فوروبوشتا"
+         }
+      ]
    },
    {
       "name": "Fót",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "قدم"
+         }
+      ]
    },
    {
       "name": "Galgahévíz",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "جالغاهيفيز"
+         }
+      ]
    },
    {
       "name": "Galgamácsa",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "جالغاماكسا"
+         }
+      ]
    },
    {
       "name": "Gomba",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "جومبا"
+         }
+      ]
    },
    {
       "name": "Gyál",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "جيال"
+         }
+      ]
    },
    {
       "name": "Gyáli Járás",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "جيالي جاراس"
+         }
+      ]
    },
    {
       "name": "Gyömrő",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "جيومرو"
+         }
+      ]
    },
    {
       "name": "Göd",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "إله"
+         }
+      ]
    },
    {
       "name": "Gödöllő",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "جودولو"
+         }
+      ]
    },
    {
       "name": "Gödöllői Járás",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "جودولي ياراس"
+         }
+      ]
    },
    {
       "name": "Halásztelek",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "هالاسزتيليك"
+         }
+      ]
    },
    {
       "name": "Hernád",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "هيرناد"
+         }
+      ]
    },
    {
       "name": "Hévízgyörk",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "هيفيزجيورك"
+         }
+      ]
    },
    {
       "name": "Iklad",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "إكلاد"
+         }
+      ]
    },
    {
       "name": "Inárcs",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "ايناركس"
+         }
+      ]
    },
    {
       "name": "Isaszeg",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "إساسزيج"
+         }
+      ]
    },
    {
       "name": "Jászkarajenő",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "جاسزكاراجينو"
+         }
+      ]
    },
    {
       "name": "Kakucs",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "كاكوكس"
+         }
+      ]
    },
    {
       "name": "Kartal",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "كارتال"
+         }
+      ]
    },
    {
       "name": "Kerepes",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "كيريبيس"
+         }
+      ]
    },
    {
       "name": "Kiskunlacháza",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "كيسكونلاتشازا"
+         }
+      ]
    },
    {
       "name": "Kismaros",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "كيسماروس"
+         }
+      ]
    },
    {
       "name": "Kistarcsa",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "كيستاركسا"
+         }
+      ]
    },
    {
       "name": "Kocsér",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "كوسير"
+         }
+      ]
    },
    {
       "name": "Kosd",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "كوسد"
+         }
+      ]
    },
    {
       "name": "Kóka",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "كوكا"
+         }
+      ]
    },
    {
       "name": "Leányfalu",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "ليانيفالو"
+         }
+      ]
    },
    {
       "name": "Maglód",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "ماجلود"
+         }
+      ]
    },
    {
       "name": "Mende",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "ميندي"
+         }
+      ]
    },
    {
       "name": "Mogyoród",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "موغيرود"
+         }
+      ]
    },
    {
       "name": "Monor",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "مونور"
+         }
+      ]
    },
    {
       "name": "Monori Járás",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "مونوري جاراس"
+         }
+      ]
    },
    {
       "name": "Nagykovácsi",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "ناجيكوفاتشي"
+         }
+      ]
    },
    {
       "name": "Nagykáta",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "ناجيكاتا"
+         }
+      ]
    },
    {
       "name": "Nagykátai Járás",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "ناجيكاتاي جاراس"
+         }
+      ]
    },
    {
       "name": "Nagykőrös",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "ناجيكوروس"
+         }
+      ]
    },
    {
       "name": "Nagykőrösi Járás",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "Nagykőrösi Járás"
+         }
+      ]
    },
    {
       "name": "Nagymaros",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "ناجيماروس"
+         }
+      ]
    },
    {
       "name": "Nagytarcsa",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "ناجيتاركسا"
+         }
+      ]
    },
    {
       "name": "Nyáregyháza",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "نياريجيهازا"
+         }
+      ]
    },
    {
       "name": "Perbál",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "بيربال"
+         }
+      ]
    },
    {
       "name": "Pilis",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "بيليس"
+         }
+      ]
    },
    {
       "name": "Pilisborosjenő",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "بيلسبوروسجيني"
+         }
+      ]
    },
    {
       "name": "Piliscsaba",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "بيليكسابا"
+         }
+      ]
    },
    {
       "name": "Pilisszentiván",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "بيليسينتيفان"
+         }
+      ]
    },
    {
       "name": "Pilisszentkereszt",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "Pilisszentkereszt"
+         }
+      ]
    },
    {
       "name": "Pilisszántó",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "بيليسانتو"
+         }
+      ]
    },
    {
       "name": "Pilisvörösvár",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "Pilisvörösvár"
+         }
+      ]
    },
    {
       "name": "Pilisvörösvári Járás",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "Pilisvörösvári Járás"
+         }
+      ]
    },
    {
       "name": "Pomáz",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "بوماس"
+         }
+      ]
    },
    {
       "name": "Pánd",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "باند"
+         }
+      ]
    },
    {
       "name": "Páty",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "باتي"
+         }
+      ]
    },
    {
       "name": "Pécel",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "بيسيل"
+         }
+      ]
    },
    {
       "name": "Péteri",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "بيتري"
+         }
+      ]
    },
    {
       "name": "Ráckeve",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "راكيف"
+         }
+      ]
    },
    {
       "name": "Ráckevei Járás",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "راكيفي جاراس"
+         }
+      ]
    },
    {
       "name": "Solymár",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "سوليمار"
+         }
+      ]
    },
    {
       "name": "Szada",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "زادا"
+         }
+      ]
    },
    {
       "name": "Szentendre",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "سينتيندري"
+         }
+      ]
    },
    {
       "name": "Szentendrei Járás",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "سينتيندري جاراس"
+         }
+      ]
    },
    {
       "name": "Szentlőrinckáta",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "سينتلرينكاتا"
+         }
+      ]
    },
    {
       "name": "Szentmártonkáta",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "سينتمارتونكاتا"
+         }
+      ]
    },
    {
       "name": "Szigetcsép",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "سيجيتكسيب"
+         }
+      ]
    },
    {
       "name": "Szigethalom",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "سيجيثالوم"
+         }
+      ]
    },
    {
       "name": "Szigetszentmiklós",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "Szigetszentmiklós"
+         }
+      ]
    },
    {
       "name": "Szigetszentmiklósi Járás",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "Szigetszentmiklósi Járás"
+         }
+      ]
    },
    {
       "name": "Szigetújfalu",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "سيجيتوجفالو"
+         }
+      ]
    },
    {
       "name": "Szob",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "سزوب"
+         }
+      ]
    },
    {
       "name": "Szobi Járás",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "سزوبي ياراس"
+         }
+      ]
    },
    {
       "name": "Százhalombatta",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "سزازالومباتا"
+         }
+      ]
    },
    {
       "name": "Sződ",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "سزود"
+         }
+      ]
    },
    {
       "name": "Sződliget",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "زودليجيت"
+         }
+      ]
    },
    {
       "name": "Sóskút",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "سوسكوت"
+         }
+      ]
    },
    {
       "name": "Sülysáp",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "سوليساب"
+         }
+      ]
    },
    {
       "name": "Tahitótfalu",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "تاهيتوتفالو"
+         }
+      ]
    },
    {
       "name": "Taksony",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "تاكسوني"
+         }
+      ]
    },
    {
       "name": "Telki",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "تيلكي"
+         }
+      ]
    },
    {
       "name": "Tura",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "تورا"
+         }
+      ]
    },
    {
       "name": "Táborfalva",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "تابورفالفا"
+         }
+      ]
    },
    {
       "name": "Tápióbicske",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "تابيوبيسكي"
+         }
+      ]
    },
    {
       "name": "Tápiógyörgye",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "تابيوجيورجي"
+         }
+      ]
    },
    {
       "name": "Tápiószecső",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "Tápiószecső"
+         }
+      ]
    },
    {
       "name": "Tápiószele",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "تابيوزيل"
+         }
+      ]
    },
    {
       "name": "Tápiószentmárton",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "تابيوزينتمارتون"
+         }
+      ]
    },
    {
       "name": "Tápiószőlős",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "تابيوزولوس"
+         }
+      ]
    },
    {
       "name": "Tápióság",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "تابيوساك"
+         }
+      ]
    },
    {
       "name": "Tárnok",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "تارنوك"
+         }
+      ]
    },
    {
       "name": "Tóalmás",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "تولماس"
+         }
+      ]
    },
    {
       "name": "Tököl",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "توكول"
+         }
+      ]
    },
    {
       "name": "Törtel",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "تورتل"
+         }
+      ]
    },
    {
       "name": "Törökbálint",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "توروكبالينت"
+         }
+      ]
    },
    {
       "name": "Valkó",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "فالكو"
+         }
+      ]
    },
    {
       "name": "Vecsés",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "فيكسيس"
+         }
+      ]
    },
    {
       "name": "Vecsési Járás",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "فيكسيسي جاراس"
+         }
+      ]
    },
    {
       "name": "Veresegyház",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "فيريسيجيهاز"
+         }
+      ]
    },
    {
       "name": "Verőce",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "فيرس"
+         }
+      ]
    },
    {
       "name": "Visegrád",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "فيسيغراد"
+         }
+      ]
    },
    {
       "name": "Vác",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "بطالة"
+         }
+      ]
    },
    {
       "name": "Váci Járás",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "فاسي ياراس"
+         }
+      ]
    },
    {
       "name": "Vácszentlászló",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "Vácszentlászló"
+         }
+      ]
    },
    {
       "name": "Zsámbok",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "زسامبوك"
+         }
+      ]
    },
    {
       "name": "Zsámbék",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "زسامبيك"
+         }
+      ]
    },
    {
       "name": "Érd",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "إرد"
+         }
+      ]
    },
    {
       "name": "Érdi Járás",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "إردي جاراس"
+         }
+      ]
    },
    {
       "name": "Ócsa",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "Ócsa"
+         }
+      ]
    },
    {
       "name": "Örkény",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "أوركيني"
+         }
+      ]
    },
    {
       "name": "Újhartyán",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "اجارتيان"
+         }
+      ]
    },
    {
       "name": "Újszilvás",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "Újszilvás"
+         }
+      ]
    },
    {
       "name": "Úri",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "أوري"
+         }
+      ]
    },
    {
       "name": "Üllő",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "أولو"
+         }
+      ]
    },
    {
       "name": "Üröm",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "أوروم"
+         }
+      ]
    },
    {
       "name": "Őrbottyán",
       "countryCode": "HU",
-      "stateCode": "PE"
+      "stateCode": "PE",
+      "locales": [
+         {
+            "AR": "ربوتيان"
+         }
+      ]
    }
 ]

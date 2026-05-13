@@ -4,34 +4,59 @@
       "countryCode": "SE",
       "stateCode": "I",
       "latitude": "57.50000000",
-      "longitude": "18.50000000"
+      "longitude": "18.50000000",
+      "locales": [
+         {
+            "AR": "جوتلاند"
+         }
+      ]
    },
    {
       "name": "Hemse",
       "countryCode": "SE",
       "stateCode": "I",
       "latitude": "57.23788000",
-      "longitude": "18.37443000"
+      "longitude": "18.37443000",
+      "locales": [
+         {
+            "AR": "هيمس"
+         }
+      ]
    },
    {
       "name": "Klintehamn",
       "countryCode": "SE",
       "stateCode": "I",
       "latitude": "57.38667000",
-      "longitude": "18.20371000"
+      "longitude": "18.20371000",
+      "locales": [
+         {
+            "AR": "كلينتيهامن"
+         }
+      ]
    },
    {
       "name": "Vibble",
       "countryCode": "SE",
       "stateCode": "I",
       "latitude": "57.60452000",
-      "longitude": "18.25601000"
+      "longitude": "18.25601000",
+      "locales": [
+         {
+            "AR": "اهتزاز"
+         }
+      ]
    },
    {
       "name": "Visby",
       "countryCode": "SE",
       "stateCode": "I",
       "latitude": "57.64089000",
-      "longitude": "18.29602000"
+      "longitude": "18.29602000",
+      "locales": [
+         {
+            "AR": "فيسبي"
+         }
+      ]
    }
 ]

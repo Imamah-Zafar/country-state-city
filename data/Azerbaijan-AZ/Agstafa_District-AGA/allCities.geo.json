@@ -4,20 +4,35 @@
       "countryCode": "AZ",
       "stateCode": "AGA",
       "latitude": "41.11889000",
-      "longitude": "45.45389000"
+      "longitude": "45.45389000",
+      "locales": [
+         {
+            "AR": "أغستافا"
+         }
+      ]
    },
    {
       "name": "Saloğlu",
       "countryCode": "AZ",
       "stateCode": "AGA",
       "latitude": "41.27524000",
-      "longitude": "45.35293000"
+      "longitude": "45.35293000",
+      "locales": [
+         {
+            "AR": "سالوغلو"
+         }
+      ]
    },
    {
       "name": "Vurğun",
       "countryCode": "AZ",
       "stateCode": "AGA",
       "latitude": "41.09524000",
-      "longitude": "45.47111000"
+      "longitude": "45.47111000",
+      "locales": [
+         {
+            "AR": "فورجون"
+         }
+      ]
    }
 ]

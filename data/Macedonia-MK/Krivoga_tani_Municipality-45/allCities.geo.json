@@ -4,20 +4,35 @@
       "countryCode": "MK",
       "stateCode": "45",
       "latitude": "41.33611000",
-      "longitude": "21.33306000"
+      "longitude": "21.33306000",
+      "locales": [
+         {
+            "AR": "كريفوغاشتاني"
+         }
+      ]
    },
    {
       "name": "Obršani",
       "countryCode": "MK",
       "stateCode": "45",
       "latitude": "41.28168000",
-      "longitude": "21.36150000"
+      "longitude": "21.36150000",
+      "locales": [
+         {
+            "AR": "أوبرشاني"
+         }
+      ]
    },
    {
       "name": "Клечовце",
       "countryCode": "MK",
       "stateCode": "45",
       "latitude": "42.11611000",
-      "longitude": "21.85722000"
+      "longitude": "21.85722000",
+      "locales": [
+         {
+            "AR": "المفاتيح"
+         }
+      ]
    }
 ]

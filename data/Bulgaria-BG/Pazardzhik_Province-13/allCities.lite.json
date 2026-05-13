@@ -2,121 +2,241 @@
    {
       "name": "Batak",
       "countryCode": "BG",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "باتاك"
+         }
+      ]
    },
    {
       "name": "Belovo",
       "countryCode": "BG",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "بيلوفو"
+         }
+      ]
    },
    {
       "name": "Bratsigovo",
       "countryCode": "BG",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "براتسيجوفو"
+         }
+      ]
    },
    {
       "name": "Lesichovo",
       "countryCode": "BG",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "ليسيتشوفو"
+         }
+      ]
    },
    {
       "name": "Obshtina Batak",
       "countryCode": "BG",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "أوبشتينا باتاك"
+         }
+      ]
    },
    {
       "name": "Obshtina Belovo",
       "countryCode": "BG",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "أوبشتينا بيلوفو"
+         }
+      ]
    },
    {
       "name": "Obshtina Bratsigovo",
       "countryCode": "BG",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "أوبشتينا براتسيجوفو"
+         }
+      ]
    },
    {
       "name": "Obshtina Lesichovo",
       "countryCode": "BG",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "أوبشتينا ليسيتشوفو"
+         }
+      ]
    },
    {
       "name": "Obshtina Panagyurishte",
       "countryCode": "BG",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "أوبشتينا باناجيوريشتي"
+         }
+      ]
    },
    {
       "name": "Obshtina Pazardzhik",
       "countryCode": "BG",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "أوبشتينا بازارجيك"
+         }
+      ]
    },
    {
       "name": "Obshtina Peshtera",
       "countryCode": "BG",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "أوبشتينا بيشتيرا"
+         }
+      ]
    },
    {
       "name": "Obshtina Rakitovo",
       "countryCode": "BG",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "أوبشتينا راكيتوفو"
+         }
+      ]
    },
    {
       "name": "Obshtina Septemvri",
       "countryCode": "BG",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "أوبشتينا سبتمفري"
+         }
+      ]
    },
    {
       "name": "Obshtina Strelcha",
       "countryCode": "BG",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "أوبشتينا ستريلشا"
+         }
+      ]
    },
    {
       "name": "Obshtina Velingrad",
       "countryCode": "BG",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "أوبشتينا فيلينجراد"
+         }
+      ]
    },
    {
       "name": "Panagyurishte",
       "countryCode": "BG",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "باناجيوريشتي"
+         }
+      ]
    },
    {
       "name": "Pazardzhik",
       "countryCode": "BG",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "بازارجيك"
+         }
+      ]
    },
    {
       "name": "Peshtera",
       "countryCode": "BG",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "البيشتيرا"
+         }
+      ]
    },
    {
       "name": "Rakitovo",
       "countryCode": "BG",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "راكيتوفو"
+         }
+      ]
    },
    {
       "name": "Sarnitsa",
       "countryCode": "BG",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "سارنيتسا"
+         }
+      ]
    },
    {
       "name": "Sarnitsa Obshtina",
       "countryCode": "BG",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "سارنيتسا أوبشتينا"
+         }
+      ]
    },
    {
       "name": "Septemvri",
       "countryCode": "BG",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "سبتمبر"
+         }
+      ]
    },
    {
       "name": "Strelcha",
       "countryCode": "BG",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "ستريلشا"
+         }
+      ]
    },
    {
       "name": "Velingrad",
       "countryCode": "BG",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "فيلينغراد"
+         }
+      ]
    }
 ]

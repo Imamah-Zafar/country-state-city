@@ -2,6 +2,11 @@
    {
       "name": "Chuka",
       "countryCode": "KE",
-      "stateCode": "41"
+      "stateCode": "41",
+      "locales": [
+         {
+            "AR": "تشوكا"
+         }
+      ]
    }
 ]

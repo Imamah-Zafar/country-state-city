@@ -2,41 +2,81 @@
    {
       "name": "Cho Dok",
       "countryCode": "VN",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "تشو دوك"
+         }
+      ]
    },
    {
       "name": "Huyện An Phú",
       "countryCode": "VN",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "هوين آن فو"
+         }
+      ]
    },
    {
       "name": "Huyện Châu Phú",
       "countryCode": "VN",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "هوين تشاو فو"
+         }
+      ]
    },
    {
       "name": "Huyện Chợ Mới",
       "countryCode": "VN",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "هوين تشو مي"
+         }
+      ]
    },
    {
       "name": "Huyện Phú Tân",
       "countryCode": "VN",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "هوين فو تان"
+         }
+      ]
    },
    {
       "name": "Huyện Tri Tôn",
       "countryCode": "VN",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "هوين تري تون"
+         }
+      ]
    },
    {
       "name": "Long Xuyên",
       "countryCode": "VN",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "لونغ شوين"
+         }
+      ]
    },
    {
       "name": "Long Xuyên City",
       "countryCode": "VN",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "مدينة لونغ شوين"
+         }
+      ]
    }
 ]

@@ -2,11 +2,21 @@
    {
       "name": "Chiayi",
       "countryCode": "TW",
-      "stateCode": "CYI"
+      "stateCode": "CYI",
+      "locales": [
+         {
+            "AR": "تشيايي"
+         }
+      ]
    },
    {
       "name": "Pizitou",
       "countryCode": "TW",
-      "stateCode": "CYI"
+      "stateCode": "CYI",
+      "locales": [
+         {
+            "AR": "بيزيتو"
+         }
+      ]
    }
 ]

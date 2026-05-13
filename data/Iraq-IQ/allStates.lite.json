@@ -2,91 +2,181 @@
    {
       "name": "Al Anbar Governorate",
       "isoCode": "AN",
-      "countryCode": "IQ"
+      "countryCode": "IQ",
+      "locales": [
+         {
+            "AR": "محافظة الانبار"
+         }
+      ]
    },
    {
       "name": "Erbil Governorate",
       "isoCode": "AR",
-      "countryCode": "IQ"
+      "countryCode": "IQ",
+      "locales": [
+         {
+            "AR": "محافظة اربيل"
+         }
+      ]
    },
    {
       "name": "Basra Governorate",
       "isoCode": "BA",
-      "countryCode": "IQ"
+      "countryCode": "IQ",
+      "locales": [
+         {
+            "AR": "محافظة البصرة"
+         }
+      ]
    },
    {
       "name": "Babylon Governorate",
       "isoCode": "BB",
-      "countryCode": "IQ"
+      "countryCode": "IQ",
+      "locales": [
+         {
+            "AR": "محافظة بابل"
+         }
+      ]
    },
    {
       "name": "Baghdad Governorate",
       "isoCode": "BG",
-      "countryCode": "IQ"
+      "countryCode": "IQ",
+      "locales": [
+         {
+            "AR": "محافظة بغداد"
+         }
+      ]
    },
    {
       "name": "Dohuk Governorate",
       "isoCode": "DA",
-      "countryCode": "IQ"
+      "countryCode": "IQ",
+      "locales": [
+         {
+            "AR": "محافظة دهوك"
+         }
+      ]
    },
    {
       "name": "Diyala Governorate",
       "isoCode": "DI",
-      "countryCode": "IQ"
+      "countryCode": "IQ",
+      "locales": [
+         {
+            "AR": "محافظة ديالى"
+         }
+      ]
    },
    {
       "name": "Dhi Qar Governorate",
       "isoCode": "DQ",
-      "countryCode": "IQ"
+      "countryCode": "IQ",
+      "locales": [
+         {
+            "AR": "محافظة ذي قار"
+         }
+      ]
    },
    {
       "name": "Karbala Governorate",
       "isoCode": "KA",
-      "countryCode": "IQ"
+      "countryCode": "IQ",
+      "locales": [
+         {
+            "AR": "محافظة كربلاء"
+         }
+      ]
    },
    {
       "name": "Kirkuk Governorate",
       "isoCode": "KI",
-      "countryCode": "IQ"
+      "countryCode": "IQ",
+      "locales": [
+         {
+            "AR": "محافظة كركوك"
+         }
+      ]
    },
    {
       "name": "Maysan Governorate",
       "isoCode": "MA",
-      "countryCode": "IQ"
+      "countryCode": "IQ",
+      "locales": [
+         {
+            "AR": "محافظة ميسان"
+         }
+      ]
    },
    {
       "name": "Al Muthanna Governorate",
       "isoCode": "MU",
-      "countryCode": "IQ"
+      "countryCode": "IQ",
+      "locales": [
+         {
+            "AR": "محافظة المثنى"
+         }
+      ]
    },
    {
       "name": "Najaf Governorate",
       "isoCode": "NA",
-      "countryCode": "IQ"
+      "countryCode": "IQ",
+      "locales": [
+         {
+            "AR": "محافظة النجف"
+         }
+      ]
    },
    {
       "name": "Nineveh Governorate",
       "isoCode": "NI",
-      "countryCode": "IQ"
+      "countryCode": "IQ",
+      "locales": [
+         {
+            "AR": "محافظة نينوى"
+         }
+      ]
    },
    {
       "name": "Al-Qādisiyyah Governorate",
       "isoCode": "QA",
-      "countryCode": "IQ"
+      "countryCode": "IQ",
+      "locales": [
+         {
+            "AR": "محافظة القادسية"
+         }
+      ]
    },
    {
       "name": "Saladin Governorate",
       "isoCode": "SD",
-      "countryCode": "IQ"
+      "countryCode": "IQ",
+      "locales": [
+         {
+            "AR": "محافظة صلاح الدين"
+         }
+      ]
    },
    {
       "name": "Sulaymaniyah Governorate",
       "isoCode": "SU",
-      "countryCode": "IQ"
+      "countryCode": "IQ",
+      "locales": [
+         {
+            "AR": "محافظة السليمانية"
+         }
+      ]
    },
    {
       "name": "Wasit Governorate",
       "isoCode": "WA",
-      "countryCode": "IQ"
+      "countryCode": "IQ",
+      "locales": [
+         {
+            "AR": "محافظة واسط"
+         }
+      ]
    }
 ]

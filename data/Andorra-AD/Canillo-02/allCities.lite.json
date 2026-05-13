@@ -2,11 +2,21 @@
    {
       "name": "Canillo",
       "countryCode": "AD",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "كانيلو"
+         }
+      ]
    },
    {
       "name": "El Tarter",
       "countryCode": "AD",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "التارتر"
+         }
+      ]
    }
 ]

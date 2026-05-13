@@ -4,20 +4,35 @@
       "countryCode": "MK",
       "stateCode": "58",
       "latitude": "41.17444000",
-      "longitude": "20.83556000"
+      "longitude": "20.83556000",
+      "locales": [
+         {
+            "AR": "كوسيل"
+         }
+      ]
    },
    {
       "name": "Ohrid",
       "countryCode": "MK",
       "stateCode": "58",
       "latitude": "41.11722000",
-      "longitude": "20.80194000"
+      "longitude": "20.80194000",
+      "locales": [
+         {
+            "AR": "أوهريد"
+         }
+      ]
    },
    {
       "name": "Ohrid Opština",
       "countryCode": "MK",
       "stateCode": "58",
       "latitude": "41.16667000",
-      "longitude": "20.83333000"
+      "longitude": "20.83333000",
+      "locales": [
+         {
+            "AR": "أوهريد أوبشتينا"
+         }
+      ]
    }
 ]

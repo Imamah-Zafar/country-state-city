@@ -2,11 +2,21 @@
    {
       "name": "Belize City",
       "countryCode": "BZ",
-      "stateCode": "BZ"
+      "stateCode": "BZ",
+      "locales": [
+         {
+            "AR": "مدينة بليز"
+         }
+      ]
    },
    {
       "name": "San Pedro",
       "countryCode": "BZ",
-      "stateCode": "BZ"
+      "stateCode": "BZ",
+      "locales": [
+         {
+            "AR": "سان بيدرو"
+         }
+      ]
    }
 ]

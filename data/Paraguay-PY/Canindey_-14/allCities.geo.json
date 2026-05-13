@@ -4,48 +4,83 @@
       "countryCode": "PY",
       "stateCode": "14",
       "latitude": "-24.13333000",
-      "longitude": "-54.61667000"
+      "longitude": "-54.61667000",
+      "locales": [
+         {
+            "AR": "كولونيا كاتويت"
+         }
+      ]
    },
    {
       "name": "Corpus Christi",
       "countryCode": "PY",
       "stateCode": "14",
       "latitude": "-24.08040000",
-      "longitude": "-54.93933000"
+      "longitude": "-54.93933000",
+      "locales": [
+         {
+            "AR": "كوربوس كريستي"
+         }
+      ]
    },
    {
       "name": "La Paloma",
       "countryCode": "PY",
       "stateCode": "14",
       "latitude": "-24.12957000",
-      "longitude": "-54.61376000"
+      "longitude": "-54.61376000",
+      "locales": [
+         {
+            "AR": "لا بالوما"
+         }
+      ]
    },
    {
       "name": "Nueva Esperanza",
       "countryCode": "PY",
       "stateCode": "14",
       "latitude": "-24.50760000",
-      "longitude": "-54.85510000"
+      "longitude": "-54.85510000",
+      "locales": [
+         {
+            "AR": "نويفا اسبيرانزا"
+         }
+      ]
    },
    {
       "name": "Salto del Guairá",
       "countryCode": "PY",
       "stateCode": "14",
       "latitude": "-24.06250000",
-      "longitude": "-54.30694000"
+      "longitude": "-54.30694000",
+      "locales": [
+         {
+            "AR": "سالتو ديل جويرا"
+         }
+      ]
    },
    {
       "name": "San Isidro de Curuguaty",
       "countryCode": "PY",
       "stateCode": "14",
       "latitude": "-24.47184000",
-      "longitude": "-55.69227000"
+      "longitude": "-55.69227000",
+      "locales": [
+         {
+            "AR": "سان إيسيدرو دي كوروغواتي"
+         }
+      ]
    },
    {
       "name": "Ygatimi",
       "countryCode": "PY",
       "stateCode": "14",
       "latitude": "-24.12371000",
-      "longitude": "-55.64418000"
+      "longitude": "-55.64418000",
+      "locales": [
+         {
+            "AR": "يغاتيمي"
+         }
+      ]
    }
 ]

@@ -2,96 +2,191 @@
    {
       "name": "Attapeu Province",
       "isoCode": "AT",
-      "countryCode": "LA"
+      "countryCode": "LA",
+      "locales": [
+         {
+            "AR": "مقاطعة أتابو"
+         }
+      ]
    },
    {
       "name": "Bokeo Province",
       "isoCode": "BK",
-      "countryCode": "LA"
+      "countryCode": "LA",
+      "locales": [
+         {
+            "AR": "مقاطعة بوكيو"
+         }
+      ]
    },
    {
       "name": "Bolikhamsai Province",
       "isoCode": "BL",
-      "countryCode": "LA"
+      "countryCode": "LA",
+      "locales": [
+         {
+            "AR": "مقاطعة بوليخامساي"
+         }
+      ]
    },
    {
       "name": "Champasak Province",
       "isoCode": "CH",
-      "countryCode": "LA"
+      "countryCode": "LA",
+      "locales": [
+         {
+            "AR": "مقاطعة تشامباساك"
+         }
+      ]
    },
    {
       "name": "Houaphanh Province",
       "isoCode": "HO",
-      "countryCode": "LA"
+      "countryCode": "LA",
+      "locales": [
+         {
+            "AR": "مقاطعة هوافانه"
+         }
+      ]
    },
    {
       "name": "Khammouane Province",
       "isoCode": "KH",
-      "countryCode": "LA"
+      "countryCode": "LA",
+      "locales": [
+         {
+            "AR": "إقليم خاموان"
+         }
+      ]
    },
    {
       "name": "Luang Namtha Province",
       "isoCode": "LM",
-      "countryCode": "LA"
+      "countryCode": "LA",
+      "locales": [
+         {
+            "AR": "مقاطعة لوانغ نامثا"
+         }
+      ]
    },
    {
       "name": "Luang Prabang Province",
       "isoCode": "LP",
-      "countryCode": "LA"
+      "countryCode": "LA",
+      "locales": [
+         {
+            "AR": "مقاطعة لوانغ برابانغ"
+         }
+      ]
    },
    {
       "name": "Oudomxay Province",
       "isoCode": "OU",
-      "countryCode": "LA"
+      "countryCode": "LA",
+      "locales": [
+         {
+            "AR": "مقاطعة أودومكساي"
+         }
+      ]
    },
    {
       "name": "Phongsaly Province",
       "isoCode": "PH",
-      "countryCode": "LA"
+      "countryCode": "LA",
+      "locales": [
+         {
+            "AR": "مقاطعة فونجسالي"
+         }
+      ]
    },
    {
       "name": "Salavan Province",
       "isoCode": "SL",
-      "countryCode": "LA"
+      "countryCode": "LA",
+      "locales": [
+         {
+            "AR": "محافظة صلفان"
+         }
+      ]
    },
    {
       "name": "Savannakhet Province",
       "isoCode": "SV",
-      "countryCode": "LA"
+      "countryCode": "LA",
+      "locales": [
+         {
+            "AR": "مقاطعة سافانخت"
+         }
+      ]
    },
    {
       "name": "Vientiane Province",
       "isoCode": "VI",
-      "countryCode": "LA"
+      "countryCode": "LA",
+      "locales": [
+         {
+            "AR": "مقاطعة فينتيان"
+         }
+      ]
    },
    {
       "name": "Vientiane Prefecture",
       "isoCode": "VT",
-      "countryCode": "LA"
+      "countryCode": "LA",
+      "locales": [
+         {
+            "AR": "ولاية فينتيان"
+         }
+      ]
    },
    {
       "name": "Sainyabuli Province",
       "isoCode": "XA",
-      "countryCode": "LA"
+      "countryCode": "LA",
+      "locales": [
+         {
+            "AR": "مقاطعة سينيابولي"
+         }
+      ]
    },
    {
       "name": "Sekong Province",
       "isoCode": "XE",
-      "countryCode": "LA"
+      "countryCode": "LA",
+      "locales": [
+         {
+            "AR": "مقاطعة سيكونج"
+         }
+      ]
    },
    {
       "name": "Xiangkhouang Province",
       "isoCode": "XI",
-      "countryCode": "LA"
+      "countryCode": "LA",
+      "locales": [
+         {
+            "AR": "مقاطعة شيانغخوانغ"
+         }
+      ]
    },
    {
       "name": "Xaisomboun",
       "isoCode": "XN",
-      "countryCode": "LA"
+      "countryCode": "LA",
+      "locales": [
+         {
+            "AR": "زيسومبون"
+         }
+      ]
    },
    {
       "name": "Xaisomboun Province",
       "isoCode": "XS",
-      "countryCode": "LA"
+      "countryCode": "LA",
+      "locales": [
+         {
+            "AR": "مقاطعة شيسومبون"
+         }
+      ]
    }
 ]

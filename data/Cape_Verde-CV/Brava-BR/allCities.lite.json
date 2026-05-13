@@ -2,6 +2,11 @@
    {
       "name": "Nova Sintra",
       "countryCode": "CV",
-      "stateCode": "BR"
+      "stateCode": "BR",
+      "locales": [
+         {
+            "AR": "نوفا سينترا"
+         }
+      ]
    }
 ]

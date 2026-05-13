@@ -2,41 +2,81 @@
    {
       "name": "Dryanovo",
       "countryCode": "BG",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "دريانوفو"
+         }
+      ]
    },
    {
       "name": "Gabrovo",
       "countryCode": "BG",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "غابروفو"
+         }
+      ]
    },
    {
       "name": "Obshtina Dryanovo",
       "countryCode": "BG",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "أوبشتينا دريانوفو"
+         }
+      ]
    },
    {
       "name": "Obshtina Gabrovo",
       "countryCode": "BG",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "أوبشتينا غابروفو"
+         }
+      ]
    },
    {
       "name": "Obshtina Sevlievo",
       "countryCode": "BG",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "أوبشتينا سيفلييفو"
+         }
+      ]
    },
    {
       "name": "Obshtina Tryavna",
       "countryCode": "BG",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "اوبشتينا تريافنا"
+         }
+      ]
    },
    {
       "name": "Sevlievo",
       "countryCode": "BG",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "سيفلييفو"
+         }
+      ]
    },
    {
       "name": "Tryavna",
       "countryCode": "BG",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "تريافنا"
+         }
+      ]
    }
 ]

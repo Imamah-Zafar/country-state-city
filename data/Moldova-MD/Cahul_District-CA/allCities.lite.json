@@ -2,11 +2,21 @@
    {
       "name": "Cahul",
       "countryCode": "MD",
-      "stateCode": "CA"
+      "stateCode": "CA",
+      "locales": [
+         {
+            "AR": "كاهول"
+         }
+      ]
    },
    {
       "name": "Giurgiuleşti",
       "countryCode": "MD",
-      "stateCode": "CA"
+      "stateCode": "CA",
+      "locales": [
+         {
+            "AR": "جورجيوليستي"
+         }
+      ]
    }
 ]

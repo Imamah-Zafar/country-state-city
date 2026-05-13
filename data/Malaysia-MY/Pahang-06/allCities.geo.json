@@ -4,76 +4,131 @@
       "countryCode": "MY",
       "stateCode": "06",
       "latitude": "3.52229000",
-      "longitude": "101.90866000"
+      "longitude": "101.90866000",
+      "locales": [
+         {
+            "AR": "مدينة بينتونج"
+         }
+      ]
    },
    {
       "name": "Jerantut",
       "countryCode": "MY",
       "stateCode": "06",
       "latitude": "3.93600000",
-      "longitude": "102.36260000"
+      "longitude": "102.36260000",
+      "locales": [
+         {
+            "AR": "جيرانتوت"
+         }
+      ]
    },
    {
       "name": "Kampung Bukit Tinggi, Bentong",
       "countryCode": "MY",
       "stateCode": "06",
       "latitude": "3.34944000",
-      "longitude": "101.82631000"
+      "longitude": "101.82631000",
+      "locales": [
+         {
+            "AR": "كامبونج بوكيت تينجي، بينتونج"
+         }
+      ]
    },
    {
       "name": "Kampung Tekek",
       "countryCode": "MY",
       "stateCode": "06",
       "latitude": "2.81470000",
-      "longitude": "104.15920000"
+      "longitude": "104.15920000",
+      "locales": [
+         {
+            "AR": "كامبونج تيكيك"
+         }
+      ]
    },
    {
       "name": "Kuala Lipis",
       "countryCode": "MY",
       "stateCode": "06",
       "latitude": "4.18420000",
-      "longitude": "102.04680000"
+      "longitude": "102.04680000",
+      "locales": [
+         {
+            "AR": "كوالا ليبيس"
+         }
+      ]
    },
    {
       "name": "Kuantan",
       "countryCode": "MY",
       "stateCode": "06",
       "latitude": "3.80770000",
-      "longitude": "103.32600000"
+      "longitude": "103.32600000",
+      "locales": [
+         {
+            "AR": "كوانتان"
+         }
+      ]
    },
    {
       "name": "Mentekab",
       "countryCode": "MY",
       "stateCode": "06",
       "latitude": "3.48540000",
-      "longitude": "102.34840000"
+      "longitude": "102.34840000",
+      "locales": [
+         {
+            "AR": "منتكاب"
+         }
+      ]
    },
    {
       "name": "Pekan",
       "countryCode": "MY",
       "stateCode": "06",
       "latitude": "3.48360000",
-      "longitude": "103.39960000"
+      "longitude": "103.39960000",
+      "locales": [
+         {
+            "AR": "بيكان"
+         }
+      ]
    },
    {
       "name": "Raub",
       "countryCode": "MY",
       "stateCode": "06",
       "latitude": "3.78990000",
-      "longitude": "101.85700000"
+      "longitude": "101.85700000",
+      "locales": [
+         {
+            "AR": "راوب"
+         }
+      ]
    },
    {
       "name": "Tanah Rata",
       "countryCode": "MY",
       "stateCode": "06",
       "latitude": "4.46361000",
-      "longitude": "101.37630000"
+      "longitude": "101.37630000",
+      "locales": [
+         {
+            "AR": "تاناه راتا"
+         }
+      ]
    },
    {
       "name": "Temerluh",
       "countryCode": "MY",
       "stateCode": "06",
       "latitude": "3.45060000",
-      "longitude": "102.41760000"
+      "longitude": "102.41760000",
+      "locales": [
+         {
+            "AR": "تيميرلوه"
+         }
+      ]
    }
 ]

@@ -2,46 +2,91 @@
    {
       "name": "Albion",
       "countryCode": "MU",
-      "stateCode": "BL"
+      "stateCode": "BL",
+      "locales": [
+         {
+            "AR": "ألبيون"
+         }
+      ]
    },
    {
       "name": "Bambous",
       "countryCode": "MU",
-      "stateCode": "BL"
+      "stateCode": "BL",
+      "locales": [
+         {
+            "AR": "بامبوس"
+         }
+      ]
    },
    {
       "name": "Cascavelle",
       "countryCode": "MU",
-      "stateCode": "BL"
+      "stateCode": "BL",
+      "locales": [
+         {
+            "AR": "كاسكافيل"
+         }
+      ]
    },
    {
       "name": "Flic en Flac",
       "countryCode": "MU",
-      "stateCode": "BL"
+      "stateCode": "BL",
+      "locales": [
+         {
+            "AR": "فليك إن فلاك"
+         }
+      ]
    },
    {
       "name": "Grande Rivière Noire",
       "countryCode": "MU",
-      "stateCode": "BL"
+      "stateCode": "BL",
+      "locales": [
+         {
+            "AR": "غراند ريفيير نوار"
+         }
+      ]
    },
    {
       "name": "Gros Cailloux",
       "countryCode": "MU",
-      "stateCode": "BL"
+      "stateCode": "BL",
+      "locales": [
+         {
+            "AR": "جروس كايلو"
+         }
+      ]
    },
    {
       "name": "Petite Case Noyale",
       "countryCode": "MU",
-      "stateCode": "BL"
+      "stateCode": "BL",
+      "locales": [
+         {
+            "AR": "قضية صغيرة نويل"
+         }
+      ]
    },
    {
       "name": "Petite Rivière",
       "countryCode": "MU",
-      "stateCode": "BL"
+      "stateCode": "BL",
+      "locales": [
+         {
+            "AR": "ريفيير الصغير"
+         }
+      ]
    },
    {
       "name": "Tamarin",
       "countryCode": "MU",
-      "stateCode": "BL"
+      "stateCode": "BL",
+      "locales": [
+         {
+            "AR": "تمارين"
+         }
+      ]
    }
 ]

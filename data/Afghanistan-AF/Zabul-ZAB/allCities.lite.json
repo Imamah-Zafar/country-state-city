@@ -2,6 +2,11 @@
    {
       "name": "Qalāt",
       "countryCode": "AF",
-      "stateCode": "ZAB"
+      "stateCode": "ZAB",
+      "locales": [
+         {
+            "AR": "قلعة"
+         }
+      ]
    }
 ]

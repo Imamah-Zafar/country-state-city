@@ -2,6 +2,11 @@
    {
       "name": "Sarpang",
       "countryCode": "BT",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "ساربانج"
+         }
+      ]
    }
 ]

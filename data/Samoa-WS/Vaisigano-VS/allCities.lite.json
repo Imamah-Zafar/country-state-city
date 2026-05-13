@@ -2,6 +2,11 @@
    {
       "name": "Asau",
       "countryCode": "WS",
-      "stateCode": "VS"
+      "stateCode": "VS",
+      "locales": [
+         {
+            "AR": "أساو"
+         }
+      ]
    }
 ]

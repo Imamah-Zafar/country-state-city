@@ -2,16 +2,31 @@
    {
       "name": "Kampene",
       "countryCode": "CD",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "كامبيني"
+         }
+      ]
    },
    {
       "name": "Kasongo",
       "countryCode": "CD",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "كاسونجو"
+         }
+      ]
    },
    {
       "name": "Kindu",
       "countryCode": "CD",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "كيندو"
+         }
+      ]
    }
 ]

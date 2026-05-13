@@ -2,6 +2,11 @@
    {
       "name": "Eldoret",
       "countryCode": "KE",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "إلدوريت"
+         }
+      ]
    }
 ]

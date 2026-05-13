@@ -4,118 +4,203 @@
       "countryCode": "ID",
       "stateCode": "KS",
       "latitude": "-2.41773000",
-      "longitude": "115.24941000"
+      "longitude": "115.24941000",
+      "locales": [
+         {
+            "AR": "أمونتاي"
+         }
+      ]
    },
    {
       "name": "Banjarmasin",
       "countryCode": "ID",
       "stateCode": "KS",
       "latitude": "-3.31987000",
-      "longitude": "114.59075000"
+      "longitude": "114.59075000",
+      "locales": [
+         {
+            "AR": "بانجارماسين"
+         }
+      ]
    },
    {
       "name": "Barabai",
       "countryCode": "ID",
       "stateCode": "KS",
       "latitude": "-2.58333000",
-      "longitude": "115.38333000"
+      "longitude": "115.38333000",
+      "locales": [
+         {
+            "AR": "باراباي"
+         }
+      ]
    },
    {
       "name": "Kabupaten Balangan",
       "countryCode": "ID",
       "stateCode": "KS",
       "latitude": "-2.32314000",
-      "longitude": "115.62922000"
+      "longitude": "115.62922000",
+      "locales": [
+         {
+            "AR": "كابوباتين بالانجان"
+         }
+      ]
    },
    {
       "name": "Kabupaten Banjar",
       "countryCode": "ID",
       "stateCode": "KS",
       "latitude": "-3.31667000",
-      "longitude": "115.08333000"
+      "longitude": "115.08333000",
+      "locales": [
+         {
+            "AR": "كابوباتن بنجار"
+         }
+      ]
    },
    {
       "name": "Kabupaten Barito Kuala",
       "countryCode": "ID",
       "stateCode": "KS",
       "latitude": "-3.08333000",
-      "longitude": "114.61667000"
+      "longitude": "114.61667000",
+      "locales": [
+         {
+            "AR": "كابوباتن باريتو كوالا"
+         }
+      ]
    },
    {
       "name": "Kabupaten Hulu Sungai Selatan",
       "countryCode": "ID",
       "stateCode": "KS",
       "latitude": "-2.75000000",
-      "longitude": "115.20000000"
+      "longitude": "115.20000000",
+      "locales": [
+         {
+            "AR": "كابوباتن هولو سونجاي سيلاتان"
+         }
+      ]
    },
    {
       "name": "Kabupaten Hulu Sungai Tengah",
       "countryCode": "ID",
       "stateCode": "KS",
       "latitude": "-2.61667000",
-      "longitude": "115.41667000"
+      "longitude": "115.41667000",
+      "locales": [
+         {
+            "AR": "كابوباتن هولو سونجاي تينجا"
+         }
+      ]
    },
    {
       "name": "Kabupaten Hulu Sungai Utara",
       "countryCode": "ID",
       "stateCode": "KS",
       "latitude": "-2.45000000",
-      "longitude": "115.13333000"
+      "longitude": "115.13333000",
+      "locales": [
+         {
+            "AR": "كابوباتن هولو سونجاي أوتارا"
+         }
+      ]
    },
    {
       "name": "Kabupaten Kota Baru",
       "countryCode": "ID",
       "stateCode": "KS",
       "latitude": "-3.00000000",
-      "longitude": "116.00000000"
+      "longitude": "116.00000000",
+      "locales": [
+         {
+            "AR": "كابوباتين كوتا بارو"
+         }
+      ]
    },
    {
       "name": "Kabupaten Tabalong",
       "countryCode": "ID",
       "stateCode": "KS",
       "latitude": "-1.88333000",
-      "longitude": "115.50000000"
+      "longitude": "115.50000000",
+      "locales": [
+         {
+            "AR": "كابوباتين تابالونج"
+         }
+      ]
    },
    {
       "name": "Kabupaten Tanah Bumbu",
       "countryCode": "ID",
       "stateCode": "KS",
       "latitude": "-3.45413000",
-      "longitude": "115.70372000"
+      "longitude": "115.70372000",
+      "locales": [
+         {
+            "AR": "كابوباتن تاناه بومبو"
+         }
+      ]
    },
    {
       "name": "Kabupaten Tanah Laut",
       "countryCode": "ID",
       "stateCode": "KS",
       "latitude": "-3.88333000",
-      "longitude": "114.86667000"
+      "longitude": "114.86667000",
+      "locales": [
+         {
+            "AR": "كابوباتن تاناه لاوت"
+         }
+      ]
    },
    {
       "name": "Kabupaten Tapin",
       "countryCode": "ID",
       "stateCode": "KS",
       "latitude": "-2.91667000",
-      "longitude": "115.03333000"
+      "longitude": "115.03333000",
+      "locales": [
+         {
+            "AR": "كابوباتين تابين"
+         }
+      ]
    },
    {
       "name": "Kota Banjar Baru",
       "countryCode": "ID",
       "stateCode": "KS",
       "latitude": "-3.41667000",
-      "longitude": "114.83333000"
+      "longitude": "114.83333000",
+      "locales": [
+         {
+            "AR": "كوتا بانجار بارو"
+         }
+      ]
    },
    {
       "name": "Kota Banjarmasin",
       "countryCode": "ID",
       "stateCode": "KS",
       "latitude": "-3.32444000",
-      "longitude": "114.59102000"
+      "longitude": "114.59102000",
+      "locales": [
+         {
+            "AR": "كوتا بانجارماسين"
+         }
+      ]
    },
    {
       "name": "Martapura",
       "countryCode": "ID",
       "stateCode": "KS",
       "latitude": "-3.41090000",
-      "longitude": "114.86420000"
+      "longitude": "114.86420000",
+      "locales": [
+         {
+            "AR": "مارتابورا"
+         }
+      ]
    }
 ]

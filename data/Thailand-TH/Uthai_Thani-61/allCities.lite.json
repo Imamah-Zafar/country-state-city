@@ -2,61 +2,121 @@
    {
       "name": "Amphoe Ban Rai",
       "countryCode": "TH",
-      "stateCode": "61"
+      "stateCode": "61",
+      "locales": [
+         {
+            "AR": "أمفوي بان راي"
+         }
+      ]
    },
    {
       "name": "Amphoe Huai Khot",
       "countryCode": "TH",
-      "stateCode": "61"
+      "stateCode": "61",
+      "locales": [
+         {
+            "AR": "أمفو هواي خوت"
+         }
+      ]
    },
    {
       "name": "Amphoe Lan Sak",
       "countryCode": "TH",
-      "stateCode": "61"
+      "stateCode": "61",
+      "locales": [
+         {
+            "AR": "أمفوي لان ساك"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Uthai Thani",
       "countryCode": "TH",
-      "stateCode": "61"
+      "stateCode": "61",
+      "locales": [
+         {
+            "AR": "أمفوي موينج أوثاي ثاني"
+         }
+      ]
    },
    {
       "name": "Amphoe Nong Chang",
       "countryCode": "TH",
-      "stateCode": "61"
+      "stateCode": "61",
+      "locales": [
+         {
+            "AR": "أمفو نونج تشانغ"
+         }
+      ]
    },
    {
       "name": "Amphoe Nong Khayang",
       "countryCode": "TH",
-      "stateCode": "61"
+      "stateCode": "61",
+      "locales": [
+         {
+            "AR": "أمفو نونج خيانج"
+         }
+      ]
    },
    {
       "name": "Amphoe Sawang Arom",
       "countryCode": "TH",
-      "stateCode": "61"
+      "stateCode": "61",
+      "locales": [
+         {
+            "AR": "أمفوي ساوانج أروم"
+         }
+      ]
    },
    {
       "name": "Amphoe Thap Than",
       "countryCode": "TH",
-      "stateCode": "61"
+      "stateCode": "61",
+      "locales": [
+         {
+            "AR": "أمفو ثاب ثان"
+         }
+      ]
    },
    {
       "name": "Huai Khot",
       "countryCode": "TH",
-      "stateCode": "61"
+      "stateCode": "61",
+      "locales": [
+         {
+            "AR": "هواي خوت"
+         }
+      ]
    },
    {
       "name": "Lan Sak",
       "countryCode": "TH",
-      "stateCode": "61"
+      "stateCode": "61",
+      "locales": [
+         {
+            "AR": "لان ساك"
+         }
+      ]
    },
    {
       "name": "Thap Than",
       "countryCode": "TH",
-      "stateCode": "61"
+      "stateCode": "61",
+      "locales": [
+         {
+            "AR": "ثاب ثان"
+         }
+      ]
    },
    {
       "name": "Uthai Thani",
       "countryCode": "TH",
-      "stateCode": "61"
+      "stateCode": "61",
+      "locales": [
+         {
+            "AR": "أوثاي ثاني"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Cidade Velha",
       "countryCode": "CV",
-      "stateCode": "RS"
+      "stateCode": "RS",
+      "locales": [
+         {
+            "AR": "سيداد فيلها"
+         }
+      ]
    }
 ]

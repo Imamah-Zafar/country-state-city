@@ -2,46 +2,91 @@
    {
       "name": "Amasya",
       "countryCode": "TR",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "أماسيا"
+         }
+      ]
    },
    {
       "name": "Dedeköy",
       "countryCode": "TR",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "ديديكوي"
+         }
+      ]
    },
    {
       "name": "Göynücek",
       "countryCode": "TR",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "جوينوتشيك"
+         }
+      ]
    },
    {
       "name": "Gümüşhacıköy",
       "countryCode": "TR",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "جوموشاجيكوي"
+         }
+      ]
    },
    {
       "name": "Hamamözü İlçesi",
       "countryCode": "TR",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "هاماموزو إلسيسي"
+         }
+      ]
    },
    {
       "name": "Merkez",
       "countryCode": "TR",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "مركز"
+         }
+      ]
    },
    {
       "name": "Merzifon İlçesi",
       "countryCode": "TR",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "ميرزيفون إلسيسي"
+         }
+      ]
    },
    {
       "name": "Suluova",
       "countryCode": "TR",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "سولوفا"
+         }
+      ]
    },
    {
       "name": "Taşova",
       "countryCode": "TR",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "تاشوفا"
+         }
+      ]
    }
 ]

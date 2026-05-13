@@ -2,6 +2,11 @@
    {
       "name": "Pointe Michel",
       "countryCode": "DM",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "بوانت ميشيل"
+         }
+      ]
    }
 ]

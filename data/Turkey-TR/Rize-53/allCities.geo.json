@@ -4,76 +4,131 @@
       "countryCode": "TR",
       "stateCode": "53",
       "latitude": "41.19111000",
-      "longitude": "40.98750000"
+      "longitude": "40.98750000",
+      "locales": [
+         {
+            "AR": "أرديسن"
+         }
+      ]
    },
    {
       "name": "Fındıklı",
       "countryCode": "TR",
       "stateCode": "53",
       "latitude": "41.27110000",
-      "longitude": "41.14449000"
+      "longitude": "41.14449000",
+      "locales": [
+         {
+            "AR": "فينديكلي"
+         }
+      ]
    },
    {
       "name": "Güneysu",
       "countryCode": "TR",
       "stateCode": "53",
       "latitude": "40.98130000",
-      "longitude": "40.60465000"
+      "longitude": "40.60465000",
+      "locales": [
+         {
+            "AR": "غونيسو"
+         }
+      ]
    },
    {
       "name": "Hemşin İlçesi",
       "countryCode": "TR",
       "stateCode": "53",
       "latitude": "41.05922000",
-      "longitude": "40.90140000"
+      "longitude": "40.90140000",
+      "locales": [
+         {
+            "AR": "همشين إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Kalkandere",
       "countryCode": "TR",
       "stateCode": "53",
       "latitude": "40.92143000",
-      "longitude": "40.43999000"
+      "longitude": "40.43999000",
+      "locales": [
+         {
+            "AR": "كالكانديري"
+         }
+      ]
    },
    {
       "name": "Nurluca",
       "countryCode": "TR",
       "stateCode": "53",
       "latitude": "41.03519000",
-      "longitude": "40.90584000"
+      "longitude": "40.90584000",
+      "locales": [
+         {
+            "AR": "نورلوكا"
+         }
+      ]
    },
    {
       "name": "Pazar",
       "countryCode": "TR",
       "stateCode": "53",
       "latitude": "41.17917000",
-      "longitude": "40.88417000"
+      "longitude": "40.88417000",
+      "locales": [
+         {
+            "AR": "بازار"
+         }
+      ]
    },
    {
       "name": "Rize",
       "countryCode": "TR",
       "stateCode": "53",
       "latitude": "41.02083000",
-      "longitude": "40.52194000"
+      "longitude": "40.52194000",
+      "locales": [
+         {
+            "AR": "ريزي"
+         }
+      ]
    },
    {
       "name": "Çayeli",
       "countryCode": "TR",
       "stateCode": "53",
       "latitude": "41.08941000",
-      "longitude": "40.73696000"
+      "longitude": "40.73696000",
+      "locales": [
+         {
+            "AR": "شايلي"
+         }
+      ]
    },
    {
       "name": "İkizdere İlçesi",
       "countryCode": "TR",
       "stateCode": "53",
       "latitude": "40.77713000",
-      "longitude": "40.56076000"
+      "longitude": "40.56076000",
+      "locales": [
+         {
+            "AR": "إكيزديري إلتشيسي"
+         }
+      ]
    },
    {
       "name": "İyidere",
       "countryCode": "TR",
       "stateCode": "53",
       "latitude": "41.00905000",
-      "longitude": "40.37776000"
+      "longitude": "40.37776000",
+      "locales": [
+         {
+            "AR": "إييدير"
+         }
+      ]
    }
 ]

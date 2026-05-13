@@ -4,20 +4,35 @@
       "countryCode": "AO",
       "stateCode": "ZAI",
       "latitude": "-6.26703000",
-      "longitude": "14.24010000"
+      "longitude": "14.24010000",
+      "locales": [
+         {
+            "AR": "مبانزا الكونغو"
+         }
+      ]
    },
    {
       "name": "N'zeto",
       "countryCode": "AO",
       "stateCode": "ZAI",
       "latitude": "-7.23116000",
-      "longitude": "12.86660000"
+      "longitude": "12.86660000",
+      "locales": [
+         {
+            "AR": "نزيتو"
+         }
+      ]
    },
    {
       "name": "Soio",
       "countryCode": "AO",
       "stateCode": "ZAI",
       "latitude": "-6.13490000",
-      "longitude": "12.36894000"
+      "longitude": "12.36894000",
+      "locales": [
+         {
+            "AR": "سويو"
+         }
+      ]
    }
 ]

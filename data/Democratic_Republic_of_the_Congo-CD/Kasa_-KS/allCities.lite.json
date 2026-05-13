@@ -2,21 +2,41 @@
    {
       "name": "Ilebo",
       "countryCode": "CD",
-      "stateCode": "KS"
+      "stateCode": "KS",
+      "locales": [
+         {
+            "AR": "إليبو"
+         }
+      ]
    },
    {
       "name": "Luebo",
       "countryCode": "CD",
-      "stateCode": "KS"
+      "stateCode": "KS",
+      "locales": [
+         {
+            "AR": "لويبو"
+         }
+      ]
    },
    {
       "name": "Mweka",
       "countryCode": "CD",
-      "stateCode": "KS"
+      "stateCode": "KS",
+      "locales": [
+         {
+            "AR": "مويكا"
+         }
+      ]
    },
    {
       "name": "Tshikapa",
       "countryCode": "CD",
-      "stateCode": "KS"
+      "stateCode": "KS",
+      "locales": [
+         {
+            "AR": "تشيكابا"
+         }
+      ]
    }
 ]

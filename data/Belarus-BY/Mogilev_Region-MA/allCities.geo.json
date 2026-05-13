@@ -4,328 +4,563 @@
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.30110000",
-      "longitude": "28.63860000"
+      "longitude": "28.63860000",
+      "locales": [
+         {
+            "AR": "أسيبوفيتشي"
+         }
+      ]
    },
    {
       "name": "Asipovitski Rayon",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.33333000",
-      "longitude": "28.75000000"
+      "longitude": "28.75000000",
+      "locales": [
+         {
+            "AR": "أسيبوفيتسكي رايون"
+         }
+      ]
    },
    {
       "name": "Babruysk",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.13840000",
-      "longitude": "29.22140000"
+      "longitude": "29.22140000",
+      "locales": [
+         {
+            "AR": "بابرويسك"
+         }
+      ]
    },
    {
       "name": "Babruyski Rayon",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.08333000",
-      "longitude": "29.16667000"
+      "longitude": "29.16667000",
+      "locales": [
+         {
+            "AR": "بابرويسكي رايون"
+         }
+      ]
    },
    {
       "name": "Buynichy",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.85360000",
-      "longitude": "30.26710000"
+      "longitude": "30.26710000",
+      "locales": [
+         {
+            "AR": "بوينيتشي"
+         }
+      ]
    },
    {
       "name": "Byalynichy",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.99940000",
-      "longitude": "29.71410000"
+      "longitude": "29.71410000",
+      "locales": [
+         {
+            "AR": "بيالينيتشي"
+         }
+      ]
    },
    {
       "name": "Byalynitski Rayon",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "54.00000000",
-      "longitude": "29.75000000"
+      "longitude": "29.75000000",
+      "locales": [
+         {
+            "AR": "بيالينيتسكي رايون"
+         }
+      ]
    },
    {
       "name": "Bykhaw",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.52100000",
-      "longitude": "30.24540000"
+      "longitude": "30.24540000",
+      "locales": [
+         {
+            "AR": "بيخاو"
+         }
+      ]
    },
    {
       "name": "Chavuski Rayon",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.83333000",
-      "longitude": "30.91667000"
+      "longitude": "30.91667000",
+      "locales": [
+         {
+            "AR": "تشافوسكي رايون"
+         }
+      ]
    },
    {
       "name": "Chavusy",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.80980000",
-      "longitude": "30.97170000"
+      "longitude": "30.97170000",
+      "locales": [
+         {
+            "AR": "تشافوسي"
+         }
+      ]
    },
    {
       "name": "Cherykaw",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.56890000",
-      "longitude": "31.38310000"
+      "longitude": "31.38310000",
+      "locales": [
+         {
+            "AR": "شيريكاو"
+         }
+      ]
    },
    {
       "name": "Cherykawski Rayon",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.66667000",
-      "longitude": "31.33333000"
+      "longitude": "31.33333000",
+      "locales": [
+         {
+            "AR": "تشيريكوسكي رايون"
+         }
+      ]
    },
    {
       "name": "Dashkawka",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.73520000",
-      "longitude": "30.26250000"
+      "longitude": "30.26250000",
+      "locales": [
+         {
+            "AR": "داشكوكا"
+         }
+      ]
    },
    {
       "name": "Drybin",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "54.11920000",
-      "longitude": "31.09390000"
+      "longitude": "31.09390000",
+      "locales": [
+         {
+            "AR": "دريبن"
+         }
+      ]
    },
    {
       "name": "Drybinski Rayon",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "54.08333000",
-      "longitude": "31.00000000"
+      "longitude": "31.00000000",
+      "locales": [
+         {
+            "AR": "دريبنسكي رايون"
+         }
+      ]
    },
    {
       "name": "Hlusha",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.08680000",
-      "longitude": "28.85670000"
+      "longitude": "28.85670000",
+      "locales": [
+         {
+            "AR": "هلوشا"
+         }
+      ]
    },
    {
       "name": "Hlusk",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "52.90300000",
-      "longitude": "28.68450000"
+      "longitude": "28.68450000",
+      "locales": [
+         {
+            "AR": "هلوسك"
+         }
+      ]
    },
    {
       "name": "Horatski Rayon",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "54.33333000",
-      "longitude": "31.00000000"
+      "longitude": "31.00000000",
+      "locales": [
+         {
+            "AR": "هوراتسكي رايون"
+         }
+      ]
    },
    {
       "name": "Horki",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "54.28620000",
-      "longitude": "30.98630000"
+      "longitude": "30.98630000",
+      "locales": [
+         {
+            "AR": "هوركي"
+         }
+      ]
    },
    {
       "name": "Kadino",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.88389000",
-      "longitude": "30.52028000"
+      "longitude": "30.52028000",
+      "locales": [
+         {
+            "AR": "كادينو"
+         }
+      ]
    },
    {
       "name": "Kamyennyya Lavy",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "54.08980000",
-      "longitude": "30.29620000"
+      "longitude": "30.29620000",
+      "locales": [
+         {
+            "AR": "كامينيا لافي"
+         }
+      ]
    },
    {
       "name": "Kastsyukovichy",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.35250000",
-      "longitude": "32.05140000"
+      "longitude": "32.05140000",
+      "locales": [
+         {
+            "AR": "كاستسيوكوفيتشي"
+         }
+      ]
    },
    {
       "name": "Khodasy",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.92660000",
-      "longitude": "31.47790000"
+      "longitude": "31.47790000",
+      "locales": [
+         {
+            "AR": "خوداسي"
+         }
+      ]
    },
    {
       "name": "Khotsimsk",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.40860000",
-      "longitude": "32.57800000"
+      "longitude": "32.57800000",
+      "locales": [
+         {
+            "AR": "خوتسيمسك"
+         }
+      ]
    },
    {
       "name": "Khotsimski Rayon",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.41667000",
-      "longitude": "32.50000000"
+      "longitude": "32.50000000",
+      "locales": [
+         {
+            "AR": "خوتسيمسكي رايون"
+         }
+      ]
    },
    {
       "name": "Kirawsk",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.26930000",
-      "longitude": "29.47520000"
+      "longitude": "29.47520000",
+      "locales": [
+         {
+            "AR": "كيراوسك"
+         }
+      ]
    },
    {
       "name": "Klichaw",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.49230000",
-      "longitude": "29.33560000"
+      "longitude": "29.33560000",
+      "locales": [
+         {
+            "AR": "كليتشاو"
+         }
+      ]
    },
    {
       "name": "Klimavichy",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.60790000",
-      "longitude": "31.95860000"
+      "longitude": "31.95860000",
+      "locales": [
+         {
+            "AR": "كليمافيتشي"
+         }
+      ]
    },
    {
       "name": "Krasnapollye",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.33530000",
-      "longitude": "31.39990000"
+      "longitude": "31.39990000",
+      "locales": [
+         {
+            "AR": "كراسنابولي"
+         }
+      ]
    },
    {
       "name": "Krasnapol’ski Rayon",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.33333000",
-      "longitude": "31.41667000"
+      "longitude": "31.41667000",
+      "locales": [
+         {
+            "AR": "كراسنابولسكي رايون"
+         }
+      ]
    },
    {
       "name": "Krasnyy Bereg",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.32910000",
-      "longitude": "30.19290000"
+      "longitude": "30.19290000",
+      "locales": [
+         {
+            "AR": "كراسني بيريج"
+         }
+      ]
    },
    {
       "name": "Kruhlaye",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "54.24970000",
-      "longitude": "29.79680000"
+      "longitude": "29.79680000",
+      "locales": [
+         {
+            "AR": "كروهلاي"
+         }
+      ]
    },
    {
       "name": "Krychaw",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.71250000",
-      "longitude": "31.71700000"
+      "longitude": "31.71700000",
+      "locales": [
+         {
+            "AR": "كريشو"
+         }
+      ]
    },
    {
       "name": "Mahilyow",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.91680000",
-      "longitude": "30.34490000"
+      "longitude": "30.34490000",
+      "locales": [
+         {
+            "AR": "ماهيلو"
+         }
+      ]
    },
    {
       "name": "Mahilyowski Rayon",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.83333000",
-      "longitude": "30.25000000"
+      "longitude": "30.25000000",
+      "locales": [
+         {
+            "AR": "ماهيليوفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Mstsislaw",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "54.01850000",
-      "longitude": "31.72170000"
+      "longitude": "31.72170000",
+      "locales": [
+         {
+            "AR": "مستسيسلاو"
+         }
+      ]
    },
    {
       "name": "Myazhysyatki",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.77760000",
-      "longitude": "30.17650000"
+      "longitude": "30.17650000",
+      "locales": [
+         {
+            "AR": "ميازيزياتكي"
+         }
+      ]
    },
    {
       "name": "Myshkavichy",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.21720000",
-      "longitude": "29.51200000"
+      "longitude": "29.51200000",
+      "locales": [
+         {
+            "AR": "ميشكافيتشي"
+         }
+      ]
    },
    {
       "name": "Palykavichy Pyershyya",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.98540000",
-      "longitude": "30.36000000"
+      "longitude": "30.36000000",
+      "locales": [
+         {
+            "AR": "باليكافيتشي بيرشيا"
+         }
+      ]
    },
    {
       "name": "Posëlok Voskhod",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.77660000",
-      "longitude": "30.34970000"
+      "longitude": "30.34970000",
+      "locales": [
+         {
+            "AR": "بوسيلوك فوسخود"
+         }
+      ]
    },
    {
       "name": "Ramanavichy",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.86530000",
-      "longitude": "30.55970000"
+      "longitude": "30.55970000",
+      "locales": [
+         {
+            "AR": "رامانافيتشي"
+         }
+      ]
    },
    {
       "name": "Shklow",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "54.21310000",
-      "longitude": "30.28770000"
+      "longitude": "30.28770000",
+      "locales": [
+         {
+            "AR": "شكلو"
+         }
+      ]
    },
    {
       "name": "Shklowski Rayon",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "54.16667000",
-      "longitude": "30.33333000"
+      "longitude": "30.33333000",
+      "locales": [
+         {
+            "AR": "شكلوفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Slawharad",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.44290000",
-      "longitude": "31.00140000"
+      "longitude": "31.00140000",
+      "locales": [
+         {
+            "AR": "سلافهاراد"
+         }
+      ]
    },
    {
       "name": "Veyno",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.83333000",
-      "longitude": "30.38333000"
+      "longitude": "30.38333000",
+      "locales": [
+         {
+            "AR": "فينو"
+         }
+      ]
    },
    {
       "name": "Vishow",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.98050000",
-      "longitude": "29.99250000"
+      "longitude": "29.99250000",
+      "locales": [
+         {
+            "AR": "فيشو"
+         }
+      ]
    },
    {
       "name": "Yalizava",
       "countryCode": "BY",
       "stateCode": "MA",
       "latitude": "53.39940000",
-      "longitude": "29.00480000"
+      "longitude": "29.00480000",
+      "locales": [
+         {
+            "AR": "ياليزافا"
+         }
+      ]
    }
 ]

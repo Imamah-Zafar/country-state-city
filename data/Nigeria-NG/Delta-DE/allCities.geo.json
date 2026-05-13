@@ -4,97 +4,167 @@
       "countryCode": "NG",
       "stateCode": "DE",
       "latitude": "5.79023000",
-      "longitude": "6.10473000"
+      "longitude": "6.10473000",
+      "locales": [
+         {
+            "AR": "أبركا"
+         }
+      ]
    },
    {
       "name": "Agbor",
       "countryCode": "NG",
       "stateCode": "DE",
       "latitude": "6.25375000",
-      "longitude": "6.19420000"
+      "longitude": "6.19420000",
+      "locales": [
+         {
+            "AR": "أغبور"
+         }
+      ]
    },
    {
       "name": "Asaba",
       "countryCode": "NG",
       "stateCode": "DE",
       "latitude": "6.19824000",
-      "longitude": "6.73187000"
+      "longitude": "6.73187000",
+      "locales": [
+         {
+            "AR": "اسابا"
+         }
+      ]
    },
    {
       "name": "Bomadi",
       "countryCode": "NG",
       "stateCode": "DE",
       "latitude": "5.16073000",
-      "longitude": "5.92375000"
+      "longitude": "5.92375000",
+      "locales": [
+         {
+            "AR": "بومادي"
+         }
+      ]
    },
    {
       "name": "Burutu",
       "countryCode": "NG",
       "stateCode": "DE",
       "latitude": "5.35328000",
-      "longitude": "5.50826000"
+      "longitude": "5.50826000",
+      "locales": [
+         {
+            "AR": "بوروتو"
+         }
+      ]
    },
    {
       "name": "Kwale",
       "countryCode": "NG",
       "stateCode": "DE",
       "latitude": "5.70773000",
-      "longitude": "6.43402000"
+      "longitude": "6.43402000",
+      "locales": [
+         {
+            "AR": "كوالي"
+         }
+      ]
    },
    {
       "name": "Obiaruku",
       "countryCode": "NG",
       "stateCode": "DE",
       "latitude": "5.84672000",
-      "longitude": "6.15290000"
+      "longitude": "6.15290000",
+      "locales": [
+         {
+            "AR": "أوبياروكو"
+         }
+      ]
    },
    {
       "name": "Ogwashi-Uku",
       "countryCode": "NG",
       "stateCode": "DE",
       "latitude": "6.17811000",
-      "longitude": "6.52461000"
+      "longitude": "6.52461000",
+      "locales": [
+         {
+            "AR": "أوجواشي أوكو"
+         }
+      ]
    },
    {
       "name": "Orerokpe",
       "countryCode": "NG",
       "stateCode": "DE",
       "latitude": "5.63747000",
-      "longitude": "5.89013000"
+      "longitude": "5.89013000",
+      "locales": [
+         {
+            "AR": "أوريروكبي"
+         }
+      ]
    },
    {
       "name": "Patani",
       "countryCode": "NG",
       "stateCode": "DE",
       "latitude": "5.22885000",
-      "longitude": "6.19139000"
+      "longitude": "6.19139000",
+      "locales": [
+         {
+            "AR": "باتاني"
+         }
+      ]
    },
    {
       "name": "Sapele",
       "countryCode": "NG",
       "stateCode": "DE",
       "latitude": "5.89405000",
-      "longitude": "5.67666000"
+      "longitude": "5.67666000",
+      "locales": [
+         {
+            "AR": "سبيلي"
+         }
+      ]
    },
    {
       "name": "Ughelli",
       "countryCode": "NG",
       "stateCode": "DE",
       "latitude": "5.48956000",
-      "longitude": "6.00407000"
+      "longitude": "6.00407000",
+      "locales": [
+         {
+            "AR": "أوغيلي"
+         }
+      ]
    },
    {
       "name": "Umunede",
       "countryCode": "NG",
       "stateCode": "DE",
       "latitude": "6.26549000",
-      "longitude": "6.30962000"
+      "longitude": "6.30962000",
+      "locales": [
+         {
+            "AR": "أوموندي"
+         }
+      ]
    },
    {
       "name": "Warri",
       "countryCode": "NG",
       "stateCode": "DE",
       "latitude": "5.51737000",
-      "longitude": "5.75006000"
+      "longitude": "5.75006000",
+      "locales": [
+         {
+            "AR": "واري"
+         }
+      ]
    }
 ]

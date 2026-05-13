@@ -2,21 +2,41 @@
    {
       "name": "Al Musayyib",
       "countryCode": "IQ",
-      "stateCode": "BB"
+      "stateCode": "BB",
+      "locales": [
+         {
+            "AR": "المسيب"
+         }
+      ]
    },
    {
       "name": "Al Ḩillah",
       "countryCode": "IQ",
-      "stateCode": "BB"
+      "stateCode": "BB",
+      "locales": [
+         {
+            "AR": "الحلة"
+         }
+      ]
    },
    {
       "name": "Imam Qasim",
       "countryCode": "IQ",
-      "stateCode": "BB"
+      "stateCode": "BB",
+      "locales": [
+         {
+            "AR": "امام قاسم"
+         }
+      ]
    },
    {
       "name": "Nāḩīyat Saddat al Hindīyah",
       "countryCode": "IQ",
-      "stateCode": "BB"
+      "stateCode": "BB",
+      "locales": [
+         {
+            "AR": "ناحية السادات الهندية"
+         }
+      ]
    }
 ]

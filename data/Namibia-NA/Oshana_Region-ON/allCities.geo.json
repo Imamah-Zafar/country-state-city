@@ -4,20 +4,35 @@
       "countryCode": "NA",
       "stateCode": "ON",
       "latitude": "-17.91667000",
-      "longitude": "15.95000000"
+      "longitude": "15.95000000",
+      "locales": [
+         {
+            "AR": "أوندانجوا"
+         }
+      ]
    },
    {
       "name": "Ongwediva",
       "countryCode": "NA",
       "stateCode": "ON",
       "latitude": "-17.78333000",
-      "longitude": "15.76667000"
+      "longitude": "15.76667000",
+      "locales": [
+         {
+            "AR": "أونجويديفا"
+         }
+      ]
    },
    {
       "name": "Oshakati",
       "countryCode": "NA",
       "stateCode": "ON",
       "latitude": "-17.78833000",
-      "longitude": "15.70436000"
+      "longitude": "15.70436000",
+      "locales": [
+         {
+            "AR": "أوشاكاتي"
+         }
+      ]
    }
 ]

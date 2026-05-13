@@ -2,11 +2,21 @@
    {
       "name": "Makedonski Brod",
       "countryCode": "MK",
-      "stateCode": "52"
+      "stateCode": "52",
+      "locales": [
+         {
+            "AR": "ماكدونسكي برود"
+         }
+      ]
    },
    {
       "name": "Samokov",
       "countryCode": "MK",
-      "stateCode": "52"
+      "stateCode": "52",
+      "locales": [
+         {
+            "AR": "ساموكوف"
+         }
+      ]
    }
 ]

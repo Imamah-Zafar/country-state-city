@@ -2,16 +2,31 @@
    {
       "name": "Al Wakrah",
       "countryCode": "QA",
-      "stateCode": "WA"
+      "stateCode": "WA",
+      "locales": [
+         {
+            "AR": "الوكرة"
+         }
+      ]
    },
    {
       "name": "Al Wukayr",
       "countryCode": "QA",
-      "stateCode": "WA"
+      "stateCode": "WA",
+      "locales": [
+         {
+            "AR": "الوكير"
+         }
+      ]
    },
    {
       "name": "Musay‘īd",
       "countryCode": "QA",
-      "stateCode": "WA"
+      "stateCode": "WA",
+      "locales": [
+         {
+            "AR": "مسعيد"
+         }
+      ]
    }
 ]

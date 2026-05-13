@@ -4,20 +4,35 @@
       "countryCode": "DZ",
       "stateCode": "47",
       "latitude": "32.82648000",
-      "longitude": "3.76689000"
+      "longitude": "3.76689000",
+      "locales": [
+         {
+            "AR": "بيرياني"
+         }
+      ]
    },
    {
       "name": "Ghardaïa",
       "countryCode": "DZ",
       "stateCode": "47",
       "latitude": "32.49094000",
-      "longitude": "3.67347000"
+      "longitude": "3.67347000",
+      "locales": [
+         {
+            "AR": "غرداية"
+         }
+      ]
    },
    {
       "name": "Metlili Chaamba",
       "countryCode": "DZ",
       "stateCode": "47",
       "latitude": "32.26667000",
-      "longitude": "3.63333000"
+      "longitude": "3.63333000",
+      "locales": [
+         {
+            "AR": "ميتليلي تشامبا"
+         }
+      ]
    }
 ]

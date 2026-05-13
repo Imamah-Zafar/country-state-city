@@ -2,31 +2,61 @@
    {
       "name": "Agadez",
       "countryCode": "NE",
-      "stateCode": "1"
+      "stateCode": "1",
+      "locales": [
+         {
+            "AR": "أغاديز"
+         }
+      ]
    },
    {
       "name": "Alaghsas",
       "countryCode": "NE",
-      "stateCode": "1"
+      "stateCode": "1",
+      "locales": [
+         {
+            "AR": "الأغصاص"
+         }
+      ]
    },
    {
       "name": "Arlit",
       "countryCode": "NE",
-      "stateCode": "1"
+      "stateCode": "1",
+      "locales": [
+         {
+            "AR": "ارليت"
+         }
+      ]
    },
    {
       "name": "Bilma",
       "countryCode": "NE",
-      "stateCode": "1"
+      "stateCode": "1",
+      "locales": [
+         {
+            "AR": "بيلما"
+         }
+      ]
    },
    {
       "name": "Département de Bilma",
       "countryCode": "NE",
-      "stateCode": "1"
+      "stateCode": "1",
+      "locales": [
+         {
+            "AR": "قسم دي بيلما"
+         }
+      ]
    },
    {
       "name": "Département de Tchirozérine",
       "countryCode": "NE",
-      "stateCode": "1"
+      "stateCode": "1",
+      "locales": [
+         {
+            "AR": "مديرية تشيروزيرين"
+         }
+      ]
    }
 ]

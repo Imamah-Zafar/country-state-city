@@ -2,51 +2,101 @@
    {
       "name": "Amphoe Mueang Nong Bua Lamphu",
       "countryCode": "TH",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "أمفوي موينج نونج بوا لامفو"
+         }
+      ]
    },
    {
       "name": "Amphoe Na Klang",
       "countryCode": "TH",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "أمفو نا كلانج"
+         }
+      ]
    },
    {
       "name": "Amphoe Na Wang",
       "countryCode": "TH",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "أمفو نا وانغ"
+         }
+      ]
    },
    {
       "name": "Amphoe Non Sang",
       "countryCode": "TH",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "أمفو نون سانغ"
+         }
+      ]
    },
    {
       "name": "Amphoe Si Bun Rueang",
       "countryCode": "TH",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "أمفوي سي بون روينج"
+         }
+      ]
    },
    {
       "name": "Amphoe Suwannakhuha",
       "countryCode": "TH",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "أمفو سواناخوها"
+         }
+      ]
    },
    {
       "name": "Na Klang",
       "countryCode": "TH",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "نا كلانج"
+         }
+      ]
    },
    {
       "name": "Non Sang",
       "countryCode": "TH",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "غير سانغ"
+         }
+      ]
    },
    {
       "name": "Nong Bua Lamphu",
       "countryCode": "TH",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "نونج بوا لامفو"
+         }
+      ]
    },
    {
       "name": "Si Bun Rueang",
       "countryCode": "TH",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "سي بون روانج"
+         }
+      ]
    }
 ]

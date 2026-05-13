@@ -4,62 +4,107 @@
       "countryCode": "BY",
       "stateCode": "HM",
       "latitude": "53.90056000",
-      "longitude": "27.49500000"
+      "longitude": "27.49500000",
+      "locales": [
+         {
+            "AR": "فرونزينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Kastrychnitski Rayon",
       "countryCode": "BY",
       "stateCode": "HM",
       "latitude": "53.85667000",
-      "longitude": "27.54139000"
+      "longitude": "27.54139000",
+      "locales": [
+         {
+            "AR": "كاستريشنيتسكي رايون"
+         }
+      ]
    },
    {
       "name": "Lyeninski Rayon",
       "countryCode": "BY",
       "stateCode": "HM",
       "latitude": "53.85944000",
-      "longitude": "27.58778000"
+      "longitude": "27.58778000",
+      "locales": [
+         {
+            "AR": "لينينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Maskowski Rayon",
       "countryCode": "BY",
       "stateCode": "HM",
       "latitude": "53.87417000",
-      "longitude": "27.50278000"
+      "longitude": "27.50278000",
+      "locales": [
+         {
+            "AR": "ماسكوفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Minsk",
       "countryCode": "BY",
       "stateCode": "HM",
       "latitude": "53.90000000",
-      "longitude": "27.56667000"
+      "longitude": "27.56667000",
+      "locales": [
+         {
+            "AR": "مينسك"
+         }
+      ]
    },
    {
       "name": "Partyzanski Rayon",
       "countryCode": "BY",
       "stateCode": "HM",
       "latitude": "53.88028000",
-      "longitude": "27.67000000"
+      "longitude": "27.67000000",
+      "locales": [
+         {
+            "AR": "بارتيزانسكي رايون"
+         }
+      ]
    },
    {
       "name": "Savyetski Rayon",
       "countryCode": "BY",
       "stateCode": "HM",
       "latitude": "53.91778000",
-      "longitude": "27.59417000"
+      "longitude": "27.59417000",
+      "locales": [
+         {
+            "AR": "سافيتسكي رايون"
+         }
+      ]
    },
    {
       "name": "Tsentral’ny Rayon",
       "countryCode": "BY",
       "stateCode": "HM",
       "latitude": "53.91778000",
-      "longitude": "27.56333000"
+      "longitude": "27.56333000",
+      "locales": [
+         {
+            "AR": "تسينترالني رايون"
+         }
+      ]
    },
    {
       "name": "Zavodski Rayon",
       "countryCode": "BY",
       "stateCode": "HM",
       "latitude": "53.86194000",
-      "longitude": "27.66222000"
+      "longitude": "27.66222000",
+      "locales": [
+         {
+            "AR": "زافودسكي رايون"
+         }
+      ]
    }
 ]

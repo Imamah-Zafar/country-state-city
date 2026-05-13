@@ -2,21 +2,41 @@
    {
       "name": "Chiure",
       "countryCode": "MZ",
-      "stateCode": "P"
+      "stateCode": "P",
+      "locales": [
+         {
+            "AR": "شيوري"
+         }
+      ]
    },
    {
       "name": "Mocímboa",
       "countryCode": "MZ",
-      "stateCode": "P"
+      "stateCode": "P",
+      "locales": [
+         {
+            "AR": "موسيمبوا"
+         }
+      ]
    },
    {
       "name": "Montepuez",
       "countryCode": "MZ",
-      "stateCode": "P"
+      "stateCode": "P",
+      "locales": [
+         {
+            "AR": "مونتيبويز"
+         }
+      ]
    },
    {
       "name": "Pemba",
       "countryCode": "MZ",
-      "stateCode": "P"
+      "stateCode": "P",
+      "locales": [
+         {
+            "AR": "بيمبا"
+         }
+      ]
    }
 ]

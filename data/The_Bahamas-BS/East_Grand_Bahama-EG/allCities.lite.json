@@ -2,6 +2,11 @@
    {
       "name": "High Rock",
       "countryCode": "BS",
-      "stateCode": "EG"
+      "stateCode": "EG",
+      "locales": [
+         {
+            "AR": "هاي روك"
+         }
+      ]
    }
 ]

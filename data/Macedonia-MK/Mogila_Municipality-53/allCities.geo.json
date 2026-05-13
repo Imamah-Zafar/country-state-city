@@ -4,27 +4,47 @@
       "countryCode": "MK",
       "stateCode": "53",
       "latitude": "41.15969000",
-      "longitude": "21.35963000"
+      "longitude": "21.35963000",
+      "locales": [
+         {
+            "AR": "بيرانسي"
+         }
+      ]
    },
    {
       "name": "Dobruševo",
       "countryCode": "MK",
       "stateCode": "53",
       "latitude": "41.16861000",
-      "longitude": "21.48250000"
+      "longitude": "21.48250000",
+      "locales": [
+         {
+            "AR": "دوبروشيفو"
+         }
+      ]
    },
    {
       "name": "Dolno Srpci",
       "countryCode": "MK",
       "stateCode": "53",
       "latitude": "41.17480000",
-      "longitude": "21.36464000"
+      "longitude": "21.36464000",
+      "locales": [
+         {
+            "AR": "دولنو سربسي"
+         }
+      ]
    },
    {
       "name": "Mogila",
       "countryCode": "MK",
       "stateCode": "53",
       "latitude": "41.10833000",
-      "longitude": "21.37861000"
+      "longitude": "21.37861000",
+      "locales": [
+         {
+            "AR": "موغيلا"
+         }
+      ]
    }
 ]

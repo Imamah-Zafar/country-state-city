@@ -2,6 +2,11 @@
    {
       "name": "Gitega",
       "countryCode": "BI",
-      "stateCode": "GI"
+      "stateCode": "GI",
+      "locales": [
+         {
+            "AR": "جيتيجا"
+         }
+      ]
    }
 ]

@@ -2,66 +2,131 @@
    {
       "name": "Al Batinah Region",
       "isoCode": "BA",
-      "countryCode": "OM"
+      "countryCode": "OM",
+      "locales": [
+         {
+            "AR": "منطقة الباطنة"
+         }
+      ]
    },
    {
       "name": "Al Batinah South Governorate",
       "isoCode": "BJ",
-      "countryCode": "OM"
+      "countryCode": "OM",
+      "locales": [
+         {
+            "AR": "محافظة جنوب الباطنة"
+         }
+      ]
    },
    {
       "name": "Al Batinah North Governorate",
       "isoCode": "BS",
-      "countryCode": "OM"
+      "countryCode": "OM",
+      "locales": [
+         {
+            "AR": "الباطنة محافظة الشمال"
+         }
+      ]
    },
    {
       "name": "Al Buraimi Governorate",
       "isoCode": "BU",
-      "countryCode": "OM"
+      "countryCode": "OM",
+      "locales": [
+         {
+            "AR": "محافظة البريمي"
+         }
+      ]
    },
    {
       "name": "Ad Dakhiliyah Governorate",
       "isoCode": "DA",
-      "countryCode": "OM"
+      "countryCode": "OM",
+      "locales": [
+         {
+            "AR": "محافظة الداخلية"
+         }
+      ]
    },
    {
       "name": "Muscat Governorate",
       "isoCode": "MA",
-      "countryCode": "OM"
+      "countryCode": "OM",
+      "locales": [
+         {
+            "AR": "محافظة مسقط"
+         }
+      ]
    },
    {
       "name": "Musandam Governorate",
       "isoCode": "MU",
-      "countryCode": "OM"
+      "countryCode": "OM",
+      "locales": [
+         {
+            "AR": "محافظة مسندم"
+         }
+      ]
    },
    {
       "name": "Ash Sharqiyah Region",
       "isoCode": "SH",
-      "countryCode": "OM"
+      "countryCode": "OM",
+      "locales": [
+         {
+            "AR": "المنطقة الشرقية"
+         }
+      ]
    },
    {
       "name": "Ash Sharqiyah South Governorate",
       "isoCode": "SJ",
-      "countryCode": "OM"
+      "countryCode": "OM",
+      "locales": [
+         {
+            "AR": "محافظة جنوب الشرقية"
+         }
+      ]
    },
    {
       "name": "Ash Sharqiyah North Governorate",
       "isoCode": "SS",
-      "countryCode": "OM"
+      "countryCode": "OM",
+      "locales": [
+         {
+            "AR": "محافظة شمال الشرقية"
+         }
+      ]
    },
    {
       "name": "Al Wusta Governorate",
       "isoCode": "WU",
-      "countryCode": "OM"
+      "countryCode": "OM",
+      "locales": [
+         {
+            "AR": "محافظة الوسطى"
+         }
+      ]
    },
    {
       "name": "Ad Dhahirah Governorate",
       "isoCode": "ZA",
-      "countryCode": "OM"
+      "countryCode": "OM",
+      "locales": [
+         {
+            "AR": "محافظة الظاهرة"
+         }
+      ]
    },
    {
       "name": "Dhofar Governorate",
       "isoCode": "ZU",
-      "countryCode": "OM"
+      "countryCode": "OM",
+      "locales": [
+         {
+            "AR": "محافظة ظفار"
+         }
+      ]
    }
 ]

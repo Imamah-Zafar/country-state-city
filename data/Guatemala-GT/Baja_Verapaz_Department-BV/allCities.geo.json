@@ -4,55 +4,95 @@
       "countryCode": "GT",
       "stateCode": "BV",
       "latitude": "15.10452000",
-      "longitude": "-90.62871000"
+      "longitude": "-90.62871000",
+      "locales": [
+         {
+            "AR": "كوبولكو"
+         }
+      ]
    },
    {
       "name": "El Chol",
       "countryCode": "GT",
       "stateCode": "BV",
       "latitude": "14.96055000",
-      "longitude": "-90.48799000"
+      "longitude": "-90.48799000",
+      "locales": [
+         {
+            "AR": "الشول"
+         }
+      ]
    },
    {
       "name": "Granados",
       "countryCode": "GT",
       "stateCode": "BV",
       "latitude": "14.91649000",
-      "longitude": "-90.52292000"
+      "longitude": "-90.52292000",
+      "locales": [
+         {
+            "AR": "غرانادوس"
+         }
+      ]
    },
    {
       "name": "Purulhá",
       "countryCode": "GT",
       "stateCode": "BV",
       "latitude": "15.26667000",
-      "longitude": "-90.20000000"
+      "longitude": "-90.20000000",
+      "locales": [
+         {
+            "AR": "بورولاها"
+         }
+      ]
    },
    {
       "name": "Rabinal",
       "countryCode": "GT",
       "stateCode": "BV",
       "latitude": "15.08530000",
-      "longitude": "-90.49255000"
+      "longitude": "-90.49255000",
+      "locales": [
+         {
+            "AR": "رابينال"
+         }
+      ]
    },
    {
       "name": "Salamá",
       "countryCode": "GT",
       "stateCode": "BV",
       "latitude": "15.10278000",
-      "longitude": "-90.31806000"
+      "longitude": "-90.31806000",
+      "locales": [
+         {
+            "AR": "سلامة"
+         }
+      ]
    },
    {
       "name": "San Jerónimo",
       "countryCode": "GT",
       "stateCode": "BV",
       "latitude": "15.06032000",
-      "longitude": "-90.24050000"
+      "longitude": "-90.24050000",
+      "locales": [
+         {
+            "AR": "سان جيرونيمو"
+         }
+      ]
    },
    {
       "name": "San Miguel Chicaj",
       "countryCode": "GT",
       "stateCode": "BV",
       "latitude": "15.09472000",
-      "longitude": "-90.39442000"
+      "longitude": "-90.39442000",
+      "locales": [
+         {
+            "AR": "سان ميغيل تشيكاج"
+         }
+      ]
    }
 ]

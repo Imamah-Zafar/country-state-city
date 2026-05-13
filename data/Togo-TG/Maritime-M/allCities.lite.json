@@ -2,26 +2,51 @@
    {
       "name": "Aného",
       "countryCode": "TG",
-      "stateCode": "M"
+      "stateCode": "M",
+      "locales": [
+         {
+            "AR": "أنيهو"
+         }
+      ]
    },
    {
       "name": "Lomé",
       "countryCode": "TG",
-      "stateCode": "M"
+      "stateCode": "M",
+      "locales": [
+         {
+            "AR": "لومي"
+         }
+      ]
    },
    {
       "name": "Tabligbo",
       "countryCode": "TG",
-      "stateCode": "M"
+      "stateCode": "M",
+      "locales": [
+         {
+            "AR": "تابليجبو"
+         }
+      ]
    },
    {
       "name": "Tsévié",
       "countryCode": "TG",
-      "stateCode": "M"
+      "stateCode": "M",
+      "locales": [
+         {
+            "AR": "تسفييه"
+         }
+      ]
    },
    {
       "name": "Vogan",
       "countryCode": "TG",
-      "stateCode": "M"
+      "stateCode": "M",
+      "locales": [
+         {
+            "AR": "فوغان"
+         }
+      ]
    }
 ]

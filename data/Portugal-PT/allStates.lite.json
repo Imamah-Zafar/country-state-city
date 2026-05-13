@@ -2,101 +2,201 @@
    {
       "name": "Aveiro",
       "isoCode": "01",
-      "countryCode": "PT"
+      "countryCode": "PT",
+      "locales": [
+         {
+            "AR": "افيرو"
+         }
+      ]
    },
    {
       "name": "Beja",
       "isoCode": "02",
-      "countryCode": "PT"
+      "countryCode": "PT",
+      "locales": [
+         {
+            "AR": "باجة"
+         }
+      ]
    },
    {
       "name": "Braga",
       "isoCode": "03",
-      "countryCode": "PT"
+      "countryCode": "PT",
+      "locales": [
+         {
+            "AR": "براغا"
+         }
+      ]
    },
    {
       "name": "Bragança",
       "isoCode": "04",
-      "countryCode": "PT"
+      "countryCode": "PT",
+      "locales": [
+         {
+            "AR": "براغانسا"
+         }
+      ]
    },
    {
       "name": "Castelo Branco",
       "isoCode": "05",
-      "countryCode": "PT"
+      "countryCode": "PT",
+      "locales": [
+         {
+            "AR": "كاستيلو برانكو"
+         }
+      ]
    },
    {
       "name": "Coimbra",
       "isoCode": "06",
-      "countryCode": "PT"
+      "countryCode": "PT",
+      "locales": [
+         {
+            "AR": "كويمبرا"
+         }
+      ]
    },
    {
       "name": "Évora",
       "isoCode": "07",
-      "countryCode": "PT"
+      "countryCode": "PT",
+      "locales": [
+         {
+            "AR": "إيفورا"
+         }
+      ]
    },
    {
       "name": "Faro",
       "isoCode": "08",
-      "countryCode": "PT"
+      "countryCode": "PT",
+      "locales": [
+         {
+            "AR": "فارو"
+         }
+      ]
    },
    {
       "name": "Guarda",
       "isoCode": "09",
-      "countryCode": "PT"
+      "countryCode": "PT",
+      "locales": [
+         {
+            "AR": "جواردا"
+         }
+      ]
    },
    {
       "name": "Leiria",
       "isoCode": "10",
-      "countryCode": "PT"
+      "countryCode": "PT",
+      "locales": [
+         {
+            "AR": "ليريا"
+         }
+      ]
    },
    {
       "name": "Lisbon",
       "isoCode": "11",
-      "countryCode": "PT"
+      "countryCode": "PT",
+      "locales": [
+         {
+            "AR": "لشبونة"
+         }
+      ]
    },
    {
       "name": "Portalegre",
       "isoCode": "12",
-      "countryCode": "PT"
+      "countryCode": "PT",
+      "locales": [
+         {
+            "AR": "بورتاليجري"
+         }
+      ]
    },
    {
       "name": "Porto",
       "isoCode": "13",
-      "countryCode": "PT"
+      "countryCode": "PT",
+      "locales": [
+         {
+            "AR": "بورتو"
+         }
+      ]
    },
    {
       "name": "Santarém",
       "isoCode": "14",
-      "countryCode": "PT"
+      "countryCode": "PT",
+      "locales": [
+         {
+            "AR": "سانتاريم"
+         }
+      ]
    },
    {
       "name": "Setúbal",
       "isoCode": "15",
-      "countryCode": "PT"
+      "countryCode": "PT",
+      "locales": [
+         {
+            "AR": "سيتوبال"
+         }
+      ]
    },
    {
       "name": "Viana do Castelo",
       "isoCode": "16",
-      "countryCode": "PT"
+      "countryCode": "PT",
+      "locales": [
+         {
+            "AR": "فيانا دو كاستيلو"
+         }
+      ]
    },
    {
       "name": "Vila Real",
       "isoCode": "17",
-      "countryCode": "PT"
+      "countryCode": "PT",
+      "locales": [
+         {
+            "AR": "فيلا ريال"
+         }
+      ]
    },
    {
       "name": "Viseu",
       "isoCode": "18",
-      "countryCode": "PT"
+      "countryCode": "PT",
+      "locales": [
+         {
+            "AR": "فيسيو"
+         }
+      ]
    },
    {
       "name": "Açores",
       "isoCode": "20",
-      "countryCode": "PT"
+      "countryCode": "PT",
+      "locales": [
+         {
+            "AR": "Açores"
+         }
+      ]
    },
    {
       "name": "Madeira",
       "isoCode": "30",
-      "countryCode": "PT"
+      "countryCode": "PT",
+      "locales": [
+         {
+            "AR": "ماديرا"
+         }
+      ]
    }
 ]

@@ -4,62 +4,107 @@
       "countryCode": "CL",
       "stateCode": "AN",
       "latitude": "-23.65236000",
-      "longitude": "-70.39540000"
+      "longitude": "-70.39540000",
+      "locales": [
+         {
+            "AR": "أنتوفاجاستا"
+         }
+      ]
    },
    {
       "name": "Calama",
       "countryCode": "CL",
       "stateCode": "AN",
       "latitude": "-22.45667000",
-      "longitude": "-68.92371000"
+      "longitude": "-68.92371000",
+      "locales": [
+         {
+            "AR": "كالاما"
+         }
+      ]
    },
    {
       "name": "María Elena",
       "countryCode": "CL",
       "stateCode": "AN",
       "latitude": "-22.35000000",
-      "longitude": "-69.66666667"
+      "longitude": "-69.66666667",
+      "locales": [
+         {
+            "AR": "ماريا ايلينا"
+         }
+      ]
    },
    {
       "name": "Mejillones",
       "countryCode": "CL",
       "stateCode": "AN",
       "latitude": "-23.10000000",
-      "longitude": "-70.45000000"
+      "longitude": "-70.45000000",
+      "locales": [
+         {
+            "AR": "ميجيلونيس"
+         }
+      ]
    },
    {
       "name": "Ollagüe",
       "countryCode": "CL",
       "stateCode": "AN",
       "latitude": "-21.22496000",
-      "longitude": "-68.25352000"
+      "longitude": "-68.25352000",
+      "locales": [
+         {
+            "AR": "أولاغوي"
+         }
+      ]
    },
    {
       "name": "San Pedro de Atacama",
       "countryCode": "CL",
       "stateCode": "AN",
       "latitude": "-22.91110000",
-      "longitude": "-68.20113000"
+      "longitude": "-68.20113000",
+      "locales": [
+         {
+            "AR": "سان بيدرو دي أتاكاما"
+         }
+      ]
    },
    {
       "name": "Sierra Gorda",
       "countryCode": "CL",
       "stateCode": "AN",
       "latitude": "-22.88333333",
-      "longitude": "-69.31666667"
+      "longitude": "-69.31666667",
+      "locales": [
+         {
+            "AR": "سييرا جوردا"
+         }
+      ]
    },
    {
       "name": "Taltal",
       "countryCode": "CL",
       "stateCode": "AN",
       "latitude": "-25.40713000",
-      "longitude": "-70.48554000"
+      "longitude": "-70.48554000",
+      "locales": [
+         {
+            "AR": "تالتال"
+         }
+      ]
    },
    {
       "name": "Tocopilla",
       "countryCode": "CL",
       "stateCode": "AN",
       "latitude": "-22.09198000",
-      "longitude": "-70.19792000"
+      "longitude": "-70.19792000",
+      "locales": [
+         {
+            "AR": "توكوبيلا"
+         }
+      ]
    }
 ]

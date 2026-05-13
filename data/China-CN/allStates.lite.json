@@ -2,171 +2,341 @@
    {
       "name": "Anhui",
       "isoCode": "AH",
-      "countryCode": "CN"
+      "countryCode": "CN",
+      "locales": [
+         {
+            "AR": "انهوى"
+         }
+      ]
    },
    {
       "name": "Beijing",
       "isoCode": "BJ",
-      "countryCode": "CN"
+      "countryCode": "CN",
+      "locales": [
+         {
+            "AR": "بكين"
+         }
+      ]
    },
    {
       "name": "Chongqing",
       "isoCode": "CQ",
-      "countryCode": "CN"
+      "countryCode": "CN",
+      "locales": [
+         {
+            "AR": "تشونغتشينغ"
+         }
+      ]
    },
    {
       "name": "Fujian",
       "isoCode": "FJ",
-      "countryCode": "CN"
+      "countryCode": "CN",
+      "locales": [
+         {
+            "AR": "فوجيان"
+         }
+      ]
    },
    {
       "name": "Guangdong",
       "isoCode": "GD",
-      "countryCode": "CN"
+      "countryCode": "CN",
+      "locales": [
+         {
+            "AR": "قوانغدونغ"
+         }
+      ]
    },
    {
       "name": "Gansu",
       "isoCode": "GS",
-      "countryCode": "CN"
+      "countryCode": "CN",
+      "locales": [
+         {
+            "AR": "قانسو"
+         }
+      ]
    },
    {
       "name": "Guangxi Zhuang",
       "isoCode": "GX",
-      "countryCode": "CN"
+      "countryCode": "CN",
+      "locales": [
+         {
+            "AR": "قوانغشى تشوانغ"
+         }
+      ]
    },
    {
       "name": "Guizhou",
       "isoCode": "GZ",
-      "countryCode": "CN"
+      "countryCode": "CN",
+      "locales": [
+         {
+            "AR": "قويتشو"
+         }
+      ]
    },
    {
       "name": "Henan",
       "isoCode": "HA",
-      "countryCode": "CN"
+      "countryCode": "CN",
+      "locales": [
+         {
+            "AR": "خنان"
+         }
+      ]
    },
    {
       "name": "Hubei",
       "isoCode": "HB",
-      "countryCode": "CN"
+      "countryCode": "CN",
+      "locales": [
+         {
+            "AR": "هوبى"
+         }
+      ]
    },
    {
       "name": "Hebei",
       "isoCode": "HE",
-      "countryCode": "CN"
+      "countryCode": "CN",
+      "locales": [
+         {
+            "AR": "خبي"
+         }
+      ]
    },
    {
       "name": "Hainan",
       "isoCode": "HI",
-      "countryCode": "CN"
+      "countryCode": "CN",
+      "locales": [
+         {
+            "AR": "هاينان"
+         }
+      ]
    },
    {
       "name": "Hong Kong SAR",
       "isoCode": "HK",
-      "countryCode": "CN"
+      "countryCode": "CN",
+      "locales": [
+         {
+            "AR": "منطقة هونغ كونغ الإدارية الخاصة"
+         }
+      ]
    },
    {
       "name": "Heilongjiang",
       "isoCode": "HL",
-      "countryCode": "CN"
+      "countryCode": "CN",
+      "locales": [
+         {
+            "AR": "هيلونغجيانغ"
+         }
+      ]
    },
    {
       "name": "Hunan",
       "isoCode": "HN",
-      "countryCode": "CN"
+      "countryCode": "CN",
+      "locales": [
+         {
+            "AR": "هونان"
+         }
+      ]
    },
    {
       "name": "Jilin",
       "isoCode": "JL",
-      "countryCode": "CN"
+      "countryCode": "CN",
+      "locales": [
+         {
+            "AR": "جيلين"
+         }
+      ]
    },
    {
       "name": "Jiangsu",
       "isoCode": "JS",
-      "countryCode": "CN"
+      "countryCode": "CN",
+      "locales": [
+         {
+            "AR": "جيانغسو"
+         }
+      ]
    },
    {
       "name": "Jiangxi",
       "isoCode": "JX",
-      "countryCode": "CN"
+      "countryCode": "CN",
+      "locales": [
+         {
+            "AR": "جيانغشي"
+         }
+      ]
    },
    {
       "name": "Liaoning",
       "isoCode": "LN",
-      "countryCode": "CN"
+      "countryCode": "CN",
+      "locales": [
+         {
+            "AR": "لياونينغ"
+         }
+      ]
    },
    {
       "name": "Macau SAR",
       "isoCode": "MO",
-      "countryCode": "CN"
+      "countryCode": "CN",
+      "locales": [
+         {
+            "AR": "منطقة ماكاو الإدارية الخاصة"
+         }
+      ]
    },
    {
       "name": "Inner Mongolia",
       "isoCode": "NM",
-      "countryCode": "CN"
+      "countryCode": "CN",
+      "locales": [
+         {
+            "AR": "منغوليا الداخلية"
+         }
+      ]
    },
    {
       "name": "Ningxia Huizu",
       "isoCode": "NX",
-      "countryCode": "CN"
+      "countryCode": "CN",
+      "locales": [
+         {
+            "AR": "نينغشيا هويزو"
+         }
+      ]
    },
    {
       "name": "Qinghai",
       "isoCode": "QH",
-      "countryCode": "CN"
+      "countryCode": "CN",
+      "locales": [
+         {
+            "AR": "تشينغهاى"
+         }
+      ]
    },
    {
       "name": "Sichuan",
       "isoCode": "SC",
-      "countryCode": "CN"
+      "countryCode": "CN",
+      "locales": [
+         {
+            "AR": "سيتشوان"
+         }
+      ]
    },
    {
       "name": "Shandong",
       "isoCode": "SD",
-      "countryCode": "CN"
+      "countryCode": "CN",
+      "locales": [
+         {
+            "AR": "شاندونغ"
+         }
+      ]
    },
    {
       "name": "Shanghai",
       "isoCode": "SH",
-      "countryCode": "CN"
+      "countryCode": "CN",
+      "locales": [
+         {
+            "AR": "شنغهاي"
+         }
+      ]
    },
    {
       "name": "Shaanxi",
       "isoCode": "SN",
-      "countryCode": "CN"
+      "countryCode": "CN",
+      "locales": [
+         {
+            "AR": "شنشي"
+         }
+      ]
    },
    {
       "name": "Shanxi",
       "isoCode": "SX",
-      "countryCode": "CN"
+      "countryCode": "CN",
+      "locales": [
+         {
+            "AR": "شانشي"
+         }
+      ]
    },
    {
       "name": "Tianjin",
       "isoCode": "TJ",
-      "countryCode": "CN"
+      "countryCode": "CN",
+      "locales": [
+         {
+            "AR": "تيانجين"
+         }
+      ]
    },
    {
       "name": "Taiwan",
       "isoCode": "TW",
-      "countryCode": "CN"
+      "countryCode": "CN",
+      "locales": [
+         {
+            "AR": "تايوان"
+         }
+      ]
    },
    {
       "name": "Xinjiang",
       "isoCode": "XJ",
-      "countryCode": "CN"
+      "countryCode": "CN",
+      "locales": [
+         {
+            "AR": "شينجيانغ"
+         }
+      ]
    },
    {
       "name": "Xizang",
       "isoCode": "XZ",
-      "countryCode": "CN"
+      "countryCode": "CN",
+      "locales": [
+         {
+            "AR": "شيزانغ"
+         }
+      ]
    },
    {
       "name": "Yunnan",
       "isoCode": "YN",
-      "countryCode": "CN"
+      "countryCode": "CN",
+      "locales": [
+         {
+            "AR": "يوننان"
+         }
+      ]
    },
    {
       "name": "Zhejiang",
       "isoCode": "ZJ",
-      "countryCode": "CN"
+      "countryCode": "CN",
+      "locales": [
+         {
+            "AR": "تشجيانغ"
+         }
+      ]
    }
 ]

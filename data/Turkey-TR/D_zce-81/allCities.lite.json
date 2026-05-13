@@ -2,41 +2,81 @@
    {
       "name": "Akçakoca",
       "countryCode": "TR",
-      "stateCode": "81"
+      "stateCode": "81",
+      "locales": [
+         {
+            "AR": "أكشاكوكا"
+         }
+      ]
    },
    {
       "name": "Cumayeri İlçesi",
       "countryCode": "TR",
-      "stateCode": "81"
+      "stateCode": "81",
+      "locales": [
+         {
+            "AR": "كومايري إلسيسي"
+         }
+      ]
    },
    {
       "name": "Düzce",
       "countryCode": "TR",
-      "stateCode": "81"
+      "stateCode": "81",
+      "locales": [
+         {
+            "AR": "دوزجي"
+         }
+      ]
    },
    {
       "name": "Gölyaka İlçesi",
       "countryCode": "TR",
-      "stateCode": "81"
+      "stateCode": "81",
+      "locales": [
+         {
+            "AR": "جولياكا إلسيسي"
+         }
+      ]
    },
    {
       "name": "Gümüşova İlçesi",
       "countryCode": "TR",
-      "stateCode": "81"
+      "stateCode": "81",
+      "locales": [
+         {
+            "AR": "جوموسوفا إلسيسي"
+         }
+      ]
    },
    {
       "name": "Kaynaşlı İlçesi",
       "countryCode": "TR",
-      "stateCode": "81"
+      "stateCode": "81",
+      "locales": [
+         {
+            "AR": "Kaynaşlı ılçesi"
+         }
+      ]
    },
    {
       "name": "Yığılca İlçesi",
       "countryCode": "TR",
-      "stateCode": "81"
+      "stateCode": "81",
+      "locales": [
+         {
+            "AR": "يجيلكا إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Çilimli İlçesi",
       "countryCode": "TR",
-      "stateCode": "81"
+      "stateCode": "81",
+      "locales": [
+         {
+            "AR": "جيليملي إلتشيسي"
+         }
+      ]
    }
 ]

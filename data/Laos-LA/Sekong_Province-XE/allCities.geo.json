@@ -4,41 +4,71 @@
       "countryCode": "LA",
       "stateCode": "XE",
       "latitude": "15.43317000",
-      "longitude": "106.38272000"
+      "longitude": "106.38272000",
+      "locales": [
+         {
+            "AR": "بان ثاتينج"
+         }
+      ]
    },
    {
       "name": "Lamam",
       "countryCode": "LA",
       "stateCode": "XE",
       "latitude": "15.41705000",
-      "longitude": "106.69461000"
+      "longitude": "106.69461000",
+      "locales": [
+         {
+            "AR": "لمام"
+         }
+      ]
    },
    {
       "name": "Muang Dakchung",
       "countryCode": "LA",
       "stateCode": "XE",
       "latitude": "15.38199000",
-      "longitude": "107.31847000"
+      "longitude": "107.31847000",
+      "locales": [
+         {
+            "AR": "موانج داكشونج"
+         }
+      ]
    },
    {
       "name": "Muang Khaleum",
       "countryCode": "LA",
       "stateCode": "XE",
       "latitude": "15.79886000",
-      "longitude": "107.04529000"
+      "longitude": "107.04529000",
+      "locales": [
+         {
+            "AR": "موانج خاليوم"
+         }
+      ]
    },
    {
       "name": "Muang Laman",
       "countryCode": "LA",
       "stateCode": "XE",
       "latitude": "15.41273000",
-      "longitude": "106.81706000"
+      "longitude": "106.81706000",
+      "locales": [
+         {
+            "AR": "موانج لامان"
+         }
+      ]
    },
    {
       "name": "Muang Thatèng",
       "countryCode": "LA",
       "stateCode": "XE",
       "latitude": "15.42745000",
-      "longitude": "106.48149000"
+      "longitude": "106.48149000",
+      "locales": [
+         {
+            "AR": "موانج ثاتينج"
+         }
+      ]
    }
 ]

@@ -2,11 +2,21 @@
    {
       "name": "Haftoni",
       "countryCode": "AZ",
-      "stateCode": "LA"
+      "stateCode": "LA",
+      "locales": [
+         {
+            "AR": "هافتوني"
+         }
+      ]
    },
    {
       "name": "Lankaran",
       "countryCode": "AZ",
-      "stateCode": "LA"
+      "stateCode": "LA",
+      "locales": [
+         {
+            "AR": "لانكاران"
+         }
+      ]
    }
 ]

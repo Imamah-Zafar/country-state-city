@@ -2,26 +2,51 @@
    {
       "name": "Gereshk",
       "countryCode": "AF",
-      "stateCode": "HEL"
+      "stateCode": "HEL",
+      "locales": [
+         {
+            "AR": "غيرشك"
+         }
+      ]
    },
    {
       "name": "Lashkar Gāh",
       "countryCode": "AF",
-      "stateCode": "HEL"
+      "stateCode": "HEL",
+      "locales": [
+         {
+            "AR": "لشكر جاه"
+         }
+      ]
    },
    {
       "name": "Markaz-e Ḩukūmat-e Darwēshān",
       "countryCode": "AF",
-      "stateCode": "HEL"
+      "stateCode": "HEL",
+      "locales": [
+         {
+            "AR": "مركز حكومات درويشان"
+         }
+      ]
    },
    {
       "name": "Sangīn",
       "countryCode": "AF",
-      "stateCode": "HEL"
+      "stateCode": "HEL",
+      "locales": [
+         {
+            "AR": "سانجين"
+         }
+      ]
    },
    {
       "name": "‘Alāqahdārī Dīshū",
       "countryCode": "AF",
-      "stateCode": "HEL"
+      "stateCode": "HEL",
+      "locales": [
+         {
+            "AR": "\"الأحضري ديشو\"."
+         }
+      ]
    }
 ]

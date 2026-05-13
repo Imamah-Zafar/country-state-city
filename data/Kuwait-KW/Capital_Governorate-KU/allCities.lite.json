@@ -2,26 +2,51 @@
    {
       "name": "Ad Dasmah",
       "countryCode": "KW",
-      "stateCode": "KU"
+      "stateCode": "KU",
+      "locales": [
+         {
+            "AR": "الدسمة"
+         }
+      ]
    },
    {
       "name": "Ar Rābiyah",
       "countryCode": "KW",
-      "stateCode": "KU"
+      "stateCode": "KU",
+      "locales": [
+         {
+            "AR": "الرابية"
+         }
+      ]
    },
    {
       "name": "Ash Shāmīyah",
       "countryCode": "KW",
-      "stateCode": "KU"
+      "stateCode": "KU",
+      "locales": [
+         {
+            "AR": "الشامية"
+         }
+      ]
    },
    {
       "name": "Az Zawr",
       "countryCode": "KW",
-      "stateCode": "KU"
+      "stateCode": "KU",
+      "locales": [
+         {
+            "AR": "الزور"
+         }
+      ]
    },
    {
       "name": "Kuwait City",
       "countryCode": "KW",
-      "stateCode": "KU"
+      "stateCode": "KU",
+      "locales": [
+         {
+            "AR": "مدينة الكويت"
+         }
+      ]
    }
 ]

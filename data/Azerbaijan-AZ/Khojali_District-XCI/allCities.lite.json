@@ -2,11 +2,21 @@
    {
       "name": "Askyaran",
       "countryCode": "AZ",
-      "stateCode": "XCI"
+      "stateCode": "XCI",
+      "locales": [
+         {
+            "AR": "أسكياران"
+         }
+      ]
    },
    {
       "name": "Xocalı",
       "countryCode": "AZ",
-      "stateCode": "XCI"
+      "stateCode": "XCI",
+      "locales": [
+         {
+            "AR": "Xocalı"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Newcastle",
       "countryCode": "KN",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "نيوكاسل"
+         }
+      ]
    }
 ]

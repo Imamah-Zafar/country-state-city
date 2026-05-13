@@ -2,6 +2,11 @@
    {
       "name": "Bel Ombre",
       "countryCode": "SC",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "بيل أومبير"
+         }
+      ]
    }
 ]

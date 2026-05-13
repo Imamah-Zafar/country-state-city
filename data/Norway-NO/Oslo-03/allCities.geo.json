@@ -4,13 +4,23 @@
       "countryCode": "NO",
       "stateCode": "03",
       "latitude": "59.91273000",
-      "longitude": "10.74609000"
+      "longitude": "10.74609000",
+      "locales": [
+         {
+            "AR": "أوسلو"
+         }
+      ]
    },
    {
       "name": "Sjølyststranda",
       "countryCode": "NO",
       "stateCode": "03",
       "latitude": "59.92105000",
-      "longitude": "10.68017000"
+      "longitude": "10.68017000",
+      "locales": [
+         {
+            "AR": "سجوليستستراندا"
+         }
+      ]
    }
 ]

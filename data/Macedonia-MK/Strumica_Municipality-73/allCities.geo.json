@@ -4,27 +4,47 @@
       "countryCode": "MK",
       "stateCode": "73",
       "latitude": "41.40528000",
-      "longitude": "22.66528000"
+      "longitude": "22.66528000",
+      "locales": [
+         {
+            "AR": "كوكليس"
+         }
+      ]
    },
    {
       "name": "Murtino",
       "countryCode": "MK",
       "stateCode": "73",
       "latitude": "41.41537000",
-      "longitude": "22.72589000"
+      "longitude": "22.72589000",
+      "locales": [
+         {
+            "AR": "مورتينو"
+         }
+      ]
    },
    {
       "name": "Strumica",
       "countryCode": "MK",
       "stateCode": "73",
       "latitude": "41.43750000",
-      "longitude": "22.64333000"
+      "longitude": "22.64333000",
+      "locales": [
+         {
+            "AR": "ستروميكا"
+         }
+      ]
    },
    {
       "name": "Veljusa",
       "countryCode": "MK",
       "stateCode": "73",
       "latitude": "41.47611000",
-      "longitude": "22.56750000"
+      "longitude": "22.56750000",
+      "locales": [
+         {
+            "AR": "فيلجوسا"
+         }
+      ]
    }
 ]

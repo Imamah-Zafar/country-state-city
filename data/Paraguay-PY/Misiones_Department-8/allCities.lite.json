@@ -2,41 +2,81 @@
    {
       "name": "Juan de Ayolas",
       "countryCode": "PY",
-      "stateCode": "8"
+      "stateCode": "8",
+      "locales": [
+         {
+            "AR": "خوان دي أيولاس"
+         }
+      ]
    },
    {
       "name": "San Juan Bautista",
       "countryCode": "PY",
-      "stateCode": "8"
+      "stateCode": "8",
+      "locales": [
+         {
+            "AR": "سان خوان باوتيستا"
+         }
+      ]
    },
    {
       "name": "San Miguel",
       "countryCode": "PY",
-      "stateCode": "8"
+      "stateCode": "8",
+      "locales": [
+         {
+            "AR": "سان ميغيل"
+         }
+      ]
    },
    {
       "name": "San Patricio",
       "countryCode": "PY",
-      "stateCode": "8"
+      "stateCode": "8",
+      "locales": [
+         {
+            "AR": "سان باتريسيو"
+         }
+      ]
    },
    {
       "name": "Santa María",
       "countryCode": "PY",
-      "stateCode": "8"
+      "stateCode": "8",
+      "locales": [
+         {
+            "AR": "سانتا ماريا"
+         }
+      ]
    },
    {
       "name": "Santa Rosa Misiones",
       "countryCode": "PY",
-      "stateCode": "8"
+      "stateCode": "8",
+      "locales": [
+         {
+            "AR": "سانتا روزا ميسيونس"
+         }
+      ]
    },
    {
       "name": "Santiago",
       "countryCode": "PY",
-      "stateCode": "8"
+      "stateCode": "8",
+      "locales": [
+         {
+            "AR": "سانتياغو"
+         }
+      ]
    },
    {
       "name": "Villa Florida",
       "countryCode": "PY",
-      "stateCode": "8"
+      "stateCode": "8",
+      "locales": [
+         {
+            "AR": "فيلا فلوريدا"
+         }
+      ]
    }
 ]

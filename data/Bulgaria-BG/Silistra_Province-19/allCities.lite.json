@@ -2,71 +2,141 @@
    {
       "name": "Alfatar",
       "countryCode": "BG",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "الفطار"
+         }
+      ]
    },
    {
       "name": "Dulovo",
       "countryCode": "BG",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "دولوفو"
+         }
+      ]
    },
    {
       "name": "Glavinitsa",
       "countryCode": "BG",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "جلافينيتسا"
+         }
+      ]
    },
    {
       "name": "Kaynardzha",
       "countryCode": "BG",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "كايناردزا"
+         }
+      ]
    },
    {
       "name": "Obshtina Alfatar",
       "countryCode": "BG",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "أوبشتينا الفطار"
+         }
+      ]
    },
    {
       "name": "Obshtina Dulovo",
       "countryCode": "BG",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "أوبشتينا دولوفو"
+         }
+      ]
    },
    {
       "name": "Obshtina Glavinitsa",
       "countryCode": "BG",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "أوبشتينا جلافينيتسا"
+         }
+      ]
    },
    {
       "name": "Obshtina Kaynardzha",
       "countryCode": "BG",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "أوبشتينا كايناردزا"
+         }
+      ]
    },
    {
       "name": "Obshtina Silistra",
       "countryCode": "BG",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "اوبشتينا سيليسترا"
+         }
+      ]
    },
    {
       "name": "Obshtina Sitovo",
       "countryCode": "BG",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "أوبشتينا سيتوفو"
+         }
+      ]
    },
    {
       "name": "Obshtina Tutrakan",
       "countryCode": "BG",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "اوبشتينا توتراكان"
+         }
+      ]
    },
    {
       "name": "Silistra",
       "countryCode": "BG",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "سيليسترا"
+         }
+      ]
    },
    {
       "name": "Sitovo",
       "countryCode": "BG",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "سيتوفو"
+         }
+      ]
    },
    {
       "name": "Tutrakan",
       "countryCode": "BG",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "توتراكان"
+         }
+      ]
    }
 ]

@@ -4,34 +4,59 @@
       "countryCode": "KH",
       "stateCode": "17",
       "latitude": "13.36179000",
-      "longitude": "103.86056000"
+      "longitude": "103.86056000",
+      "locales": [
+         {
+            "AR": "سييم ريب"
+         }
+      ]
    },
    {
       "name": "Srŏk Prasat Bakong",
       "countryCode": "KH",
       "stateCode": "17",
       "latitude": "13.21031000",
-      "longitude": "103.97689000"
+      "longitude": "103.97689000",
+      "locales": [
+         {
+            "AR": "سروك براسات باكونج"
+         }
+      ]
    },
    {
       "name": "Srŏk Ângkôr Thum",
       "countryCode": "KH",
       "stateCode": "17",
       "latitude": "13.57881000",
-      "longitude": "103.85645000"
+      "longitude": "103.85645000",
+      "locales": [
+         {
+            "AR": "سروك أنجكور ثوم"
+         }
+      ]
    },
    {
       "name": "Svay Leu",
       "countryCode": "KH",
       "stateCode": "17",
       "latitude": "13.69168000",
-      "longitude": "104.27446000"
+      "longitude": "104.27446000",
+      "locales": [
+         {
+            "AR": "سفاي ليو"
+         }
+      ]
    },
    {
       "name": "Varin",
       "countryCode": "KH",
       "stateCode": "17",
       "latitude": "13.83574000",
-      "longitude": "103.89968000"
+      "longitude": "103.89968000",
+      "locales": [
+         {
+            "AR": "فارين"
+         }
+      ]
    }
 ]

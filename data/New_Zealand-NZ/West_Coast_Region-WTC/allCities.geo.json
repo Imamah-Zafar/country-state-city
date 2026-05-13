@@ -4,20 +4,35 @@
       "countryCode": "NZ",
       "stateCode": "WTC",
       "latitude": "-42.46667000",
-      "longitude": "171.20000000"
+      "longitude": "171.20000000",
+      "locales": [
+         {
+            "AR": "جريماوث"
+         }
+      ]
    },
    {
       "name": "Hokitika",
       "countryCode": "NZ",
       "stateCode": "WTC",
       "latitude": "-42.71667000",
-      "longitude": "170.96667000"
+      "longitude": "170.96667000",
+      "locales": [
+         {
+            "AR": "هوكيتيكا"
+         }
+      ]
    },
    {
       "name": "Westport",
       "countryCode": "NZ",
       "stateCode": "WTC",
       "latitude": "-41.75262000",
-      "longitude": "171.60370000"
+      "longitude": "171.60370000",
+      "locales": [
+         {
+            "AR": "ويستبورت"
+         }
+      ]
    }
 ]

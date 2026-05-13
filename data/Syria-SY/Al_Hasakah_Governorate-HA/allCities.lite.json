@@ -2,31 +2,61 @@
    {
       "name": "Ad Darbāsīyah",
       "countryCode": "SY",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "الدرباسية"
+         }
+      ]
    },
    {
       "name": "Al Mālikīyah",
       "countryCode": "SY",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "المالكية"
+         }
+      ]
    },
    {
       "name": "Al Qāmishlī",
       "countryCode": "SY",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "القامشلي"
+         }
+      ]
    },
    {
       "name": "Al Ḩasakah",
       "countryCode": "SY",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "الحسكة"
+         }
+      ]
    },
    {
       "name": "Al-Malikiyah District",
       "countryCode": "SY",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "حي المالكية"
+         }
+      ]
    },
    {
       "name": "Amude",
       "countryCode": "SY",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "عامود"
+         }
+      ]
    }
 ]

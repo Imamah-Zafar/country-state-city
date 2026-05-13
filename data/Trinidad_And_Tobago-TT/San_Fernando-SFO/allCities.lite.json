@@ -2,16 +2,31 @@
    {
       "name": "Marabella",
       "countryCode": "TT",
-      "stateCode": "SFO"
+      "stateCode": "SFO",
+      "locales": [
+         {
+            "AR": "مارابيلا"
+         }
+      ]
    },
    {
       "name": "Mon Repos",
       "countryCode": "TT",
-      "stateCode": "SFO"
+      "stateCode": "SFO",
+      "locales": [
+         {
+            "AR": "مون ريبوس"
+         }
+      ]
    },
    {
       "name": "San Fernando",
       "countryCode": "TT",
-      "stateCode": "SFO"
+      "stateCode": "SFO",
+      "locales": [
+         {
+            "AR": "سان فرناندو"
+         }
+      ]
    }
 ]

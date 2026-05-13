@@ -2,16 +2,31 @@
    {
       "name": "Ondangwa",
       "countryCode": "NA",
-      "stateCode": "ON"
+      "stateCode": "ON",
+      "locales": [
+         {
+            "AR": "أوندانجوا"
+         }
+      ]
    },
    {
       "name": "Ongwediva",
       "countryCode": "NA",
-      "stateCode": "ON"
+      "stateCode": "ON",
+      "locales": [
+         {
+            "AR": "أونجويديفا"
+         }
+      ]
    },
    {
       "name": "Oshakati",
       "countryCode": "NA",
-      "stateCode": "ON"
+      "stateCode": "ON",
+      "locales": [
+         {
+            "AR": "أوشاكاتي"
+         }
+      ]
    }
 ]

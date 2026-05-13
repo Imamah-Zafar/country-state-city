@@ -4,48 +4,83 @@
       "countryCode": "NP",
       "stateCode": "2",
       "latitude": "27.93565000",
-      "longitude": "81.77555000"
+      "longitude": "81.77555000",
+      "locales": [
+         {
+            "AR": "بوجبور"
+         }
+      ]
    },
    {
       "name": "Birendranagar",
       "countryCode": "NP",
       "stateCode": "2",
       "latitude": "28.60194000",
-      "longitude": "81.63389000"
+      "longitude": "81.63389000",
+      "locales": [
+         {
+            "AR": "بيرندراناجار"
+         }
+      ]
    },
    {
       "name": "Dailekh",
       "countryCode": "NP",
       "stateCode": "2",
       "latitude": "28.84434000",
-      "longitude": "81.71011000"
+      "longitude": "81.71011000",
+      "locales": [
+         {
+            "AR": "دايلخ"
+         }
+      ]
    },
    {
       "name": "Gulariyā",
       "countryCode": "NP",
       "stateCode": "2",
       "latitude": "28.20580000",
-      "longitude": "81.34532000"
+      "longitude": "81.34532000",
+      "locales": [
+         {
+            "AR": "جلاريا"
+         }
+      ]
    },
    {
       "name": "Jumla",
       "countryCode": "NP",
       "stateCode": "2",
       "latitude": "29.27472000",
-      "longitude": "82.18383000"
+      "longitude": "82.18383000",
+      "locales": [
+         {
+            "AR": "جملة"
+         }
+      ]
    },
    {
       "name": "Nepalgunj",
       "countryCode": "NP",
       "stateCode": "2",
       "latitude": "28.05000000",
-      "longitude": "81.61667000"
+      "longitude": "81.61667000",
+      "locales": [
+         {
+            "AR": "نيبالجونج"
+         }
+      ]
    },
    {
       "name": "Tulsīpur",
       "countryCode": "NP",
       "stateCode": "2",
       "latitude": "28.13099000",
-      "longitude": "82.29726000"
+      "longitude": "82.29726000",
+      "locales": [
+         {
+            "AR": "تولسيبور"
+         }
+      ]
    }
 ]

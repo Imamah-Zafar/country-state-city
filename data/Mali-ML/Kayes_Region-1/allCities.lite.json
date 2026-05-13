@@ -2,26 +2,51 @@
    {
       "name": "Bafoulabé",
       "countryCode": "ML",
-      "stateCode": "1"
+      "stateCode": "1",
+      "locales": [
+         {
+            "AR": "بافولابي"
+         }
+      ]
    },
    {
       "name": "Kayes",
       "countryCode": "ML",
-      "stateCode": "1"
+      "stateCode": "1",
+      "locales": [
+         {
+            "AR": "كايس"
+         }
+      ]
    },
    {
       "name": "Kita",
       "countryCode": "ML",
-      "stateCode": "1"
+      "stateCode": "1",
+      "locales": [
+         {
+            "AR": "كيتا"
+         }
+      ]
    },
    {
       "name": "Kokofata",
       "countryCode": "ML",
-      "stateCode": "1"
+      "stateCode": "1",
+      "locales": [
+         {
+            "AR": "كوكوفاتا"
+         }
+      ]
    },
    {
       "name": "Sagalo",
       "countryCode": "ML",
-      "stateCode": "1"
+      "stateCode": "1",
+      "locales": [
+         {
+            "AR": "ساجالو"
+         }
+      ]
    }
 ]

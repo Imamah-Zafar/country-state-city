@@ -2,61 +2,121 @@
    {
       "name": "Beitbridge",
       "countryCode": "ZW",
-      "stateCode": "MS"
+      "stateCode": "MS",
+      "locales": [
+         {
+            "AR": "بيتبريدج"
+         }
+      ]
    },
    {
       "name": "Beitbridge District",
       "countryCode": "ZW",
-      "stateCode": "MS"
+      "stateCode": "MS",
+      "locales": [
+         {
+            "AR": "منطقة بيتبريدج"
+         }
+      ]
    },
    {
       "name": "Esigodini",
       "countryCode": "ZW",
-      "stateCode": "MS"
+      "stateCode": "MS",
+      "locales": [
+         {
+            "AR": "إسيجوديني"
+         }
+      ]
    },
    {
       "name": "Filabusi",
       "countryCode": "ZW",
-      "stateCode": "MS"
+      "stateCode": "MS",
+      "locales": [
+         {
+            "AR": "فيلابوسي"
+         }
+      ]
    },
    {
       "name": "Gwanda",
       "countryCode": "ZW",
-      "stateCode": "MS"
+      "stateCode": "MS",
+      "locales": [
+         {
+            "AR": "غواندا"
+         }
+      ]
    },
    {
       "name": "Gwanda District",
       "countryCode": "ZW",
-      "stateCode": "MS"
+      "stateCode": "MS",
+      "locales": [
+         {
+            "AR": "منطقة جواندا"
+         }
+      ]
    },
    {
       "name": "Insiza",
       "countryCode": "ZW",
-      "stateCode": "MS"
+      "stateCode": "MS",
+      "locales": [
+         {
+            "AR": "انسيزا"
+         }
+      ]
    },
    {
       "name": "Insiza District",
       "countryCode": "ZW",
-      "stateCode": "MS"
+      "stateCode": "MS",
+      "locales": [
+         {
+            "AR": "منطقة إنسيزا"
+         }
+      ]
    },
    {
       "name": "Mangwe District",
       "countryCode": "ZW",
-      "stateCode": "MS"
+      "stateCode": "MS",
+      "locales": [
+         {
+            "AR": "منطقة مانجوي"
+         }
+      ]
    },
    {
       "name": "Matobo",
       "countryCode": "ZW",
-      "stateCode": "MS"
+      "stateCode": "MS",
+      "locales": [
+         {
+            "AR": "ماتوبو"
+         }
+      ]
    },
    {
       "name": "Plumtree",
       "countryCode": "ZW",
-      "stateCode": "MS"
+      "stateCode": "MS",
+      "locales": [
+         {
+            "AR": "بلومتري"
+         }
+      ]
    },
    {
       "name": "Umzingwane District",
       "countryCode": "ZW",
-      "stateCode": "MS"
+      "stateCode": "MS",
+      "locales": [
+         {
+            "AR": "منطقة أمزينجوان"
+         }
+      ]
    }
 ]

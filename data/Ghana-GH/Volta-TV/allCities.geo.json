@@ -4,48 +4,83 @@
       "countryCode": "GH",
       "stateCode": "TV",
       "latitude": "6.11982000",
-      "longitude": "1.19012000"
+      "longitude": "1.19012000",
+      "locales": [
+         {
+            "AR": "أفلاو"
+         }
+      ]
    },
    {
       "name": "Anloga",
       "countryCode": "GH",
       "stateCode": "TV",
       "latitude": "5.79473000",
-      "longitude": "0.89728000"
+      "longitude": "0.89728000",
+      "locales": [
+         {
+            "AR": "أنلوجا"
+         }
+      ]
    },
    {
       "name": "Ho",
       "countryCode": "GH",
       "stateCode": "TV",
       "latitude": "6.60084000",
-      "longitude": "0.47130000"
+      "longitude": "0.47130000",
+      "locales": [
+         {
+            "AR": "هو"
+         }
+      ]
    },
    {
       "name": "Hohoe",
       "countryCode": "GH",
       "stateCode": "TV",
       "latitude": "7.15181000",
-      "longitude": "0.47362000"
+      "longitude": "0.47362000",
+      "locales": [
+         {
+            "AR": "هوهو"
+         }
+      ]
    },
    {
       "name": "Keta",
       "countryCode": "GH",
       "stateCode": "TV",
       "latitude": "5.91793000",
-      "longitude": "0.98789000"
+      "longitude": "0.98789000",
+      "locales": [
+         {
+            "AR": "كيتا"
+         }
+      ]
    },
    {
       "name": "Kete Krachi",
       "countryCode": "GH",
       "stateCode": "TV",
       "latitude": "7.79391000",
-      "longitude": "-0.04980000"
+      "longitude": "-0.04980000",
+      "locales": [
+         {
+            "AR": "كيتي كراتشي"
+         }
+      ]
    },
    {
       "name": "Kpandu",
       "countryCode": "GH",
       "stateCode": "TV",
       "latitude": "6.99536000",
-      "longitude": "0.29306000"
+      "longitude": "0.29306000",
+      "locales": [
+         {
+            "AR": "كباندو"
+         }
+      ]
    }
 ]

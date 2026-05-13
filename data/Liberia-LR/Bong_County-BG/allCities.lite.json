@@ -2,6 +2,11 @@
    {
       "name": "Gbarnga",
       "countryCode": "LR",
-      "stateCode": "BG"
+      "stateCode": "BG",
+      "locales": [
+         {
+            "AR": "غبارنغا"
+         }
+      ]
    }
 ]

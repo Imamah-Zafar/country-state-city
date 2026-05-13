@@ -2,41 +2,81 @@
    {
       "name": "Ayang-ni",
       "countryCode": "KP",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "أيانج ني"
+         }
+      ]
    },
    {
       "name": "Chaeryŏng-ŭp",
       "countryCode": "KP",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "Chaeryŏng-ŭp"
+         }
+      ]
    },
    {
       "name": "Changyŏn",
       "countryCode": "KP",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "تشانغين"
+         }
+      ]
    },
    {
       "name": "Haeju",
       "countryCode": "KP",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "هايجو"
+         }
+      ]
    },
    {
       "name": "Kaesŏng",
       "countryCode": "KP",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "كايسونج"
+         }
+      ]
    },
    {
       "name": "Ongjin",
       "countryCode": "KP",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "أونججين"
+         }
+      ]
    },
    {
       "name": "Pyŏksŏng-ŭp",
       "countryCode": "KP",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "بيوكسونج-ŭp"
+         }
+      ]
    },
    {
       "name": "Yŏnan-ŭp",
       "countryCode": "KP",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "يونان-يب"
+         }
+      ]
    }
 ]

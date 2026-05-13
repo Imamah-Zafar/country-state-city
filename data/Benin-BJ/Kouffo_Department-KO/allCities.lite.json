@@ -2,11 +2,21 @@
    {
       "name": "Djakotomey",
       "countryCode": "BJ",
-      "stateCode": "KO"
+      "stateCode": "KO",
+      "locales": [
+         {
+            "AR": "جاكوتومي"
+         }
+      ]
    },
    {
       "name": "Dogbo",
       "countryCode": "BJ",
-      "stateCode": "KO"
+      "stateCode": "KO",
+      "locales": [
+         {
+            "AR": "دوجبو"
+         }
+      ]
    }
 ]

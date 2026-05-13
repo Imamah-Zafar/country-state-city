@@ -2,26 +2,51 @@
    {
       "name": "Chepareria",
       "countryCode": "KE",
-      "stateCode": "47"
+      "stateCode": "47",
+      "locales": [
+         {
+            "AR": "تشيباريريا"
+         }
+      ]
    },
    {
       "name": "Kapenguria",
       "countryCode": "KE",
-      "stateCode": "47"
+      "stateCode": "47",
+      "locales": [
+         {
+            "AR": "كابينجوريا"
+         }
+      ]
    },
    {
       "name": "Taveta",
       "countryCode": "KE",
-      "stateCode": "47"
+      "stateCode": "47",
+      "locales": [
+         {
+            "AR": "تافيتا"
+         }
+      ]
    },
    {
       "name": "Voi",
       "countryCode": "KE",
-      "stateCode": "47"
+      "stateCode": "47",
+      "locales": [
+         {
+            "AR": "فوي"
+         }
+      ]
    },
    {
       "name": "Wundanyi",
       "countryCode": "KE",
-      "stateCode": "47"
+      "stateCode": "47",
+      "locales": [
+         {
+            "AR": "وونداني"
+         }
+      ]
    }
 ]

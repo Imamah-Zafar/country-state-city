@@ -2,6 +2,11 @@
    {
       "name": "Victoria",
       "countryCode": "SC",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "فيكتوريا"
+         }
+      ]
    }
 ]

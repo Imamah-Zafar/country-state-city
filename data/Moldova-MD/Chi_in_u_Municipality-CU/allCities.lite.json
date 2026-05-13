@@ -2,36 +2,71 @@
    {
       "name": "Chisinau",
       "countryCode": "MD",
-      "stateCode": "CU"
+      "stateCode": "CU",
+      "locales": [
+         {
+            "AR": "تشيسيناو"
+         }
+      ]
    },
    {
       "name": "Ciorescu",
       "countryCode": "MD",
-      "stateCode": "CU"
+      "stateCode": "CU",
+      "locales": [
+         {
+            "AR": "سيوريسكو"
+         }
+      ]
    },
    {
       "name": "Cricova",
       "countryCode": "MD",
-      "stateCode": "CU"
+      "stateCode": "CU",
+      "locales": [
+         {
+            "AR": "كريكوفا"
+         }
+      ]
    },
    {
       "name": "Stăuceni",
       "countryCode": "MD",
-      "stateCode": "CU"
+      "stateCode": "CU",
+      "locales": [
+         {
+            "AR": "ستوسيني"
+         }
+      ]
    },
    {
       "name": "Sîngera",
       "countryCode": "MD",
-      "stateCode": "CU"
+      "stateCode": "CU",
+      "locales": [
+         {
+            "AR": "سينجيرا"
+         }
+      ]
    },
    {
       "name": "Vadul lui Vodă",
       "countryCode": "MD",
-      "stateCode": "CU"
+      "stateCode": "CU",
+      "locales": [
+         {
+            "AR": "فادول لوي فودا"
+         }
+      ]
    },
    {
       "name": "Vatra",
       "countryCode": "MD",
-      "stateCode": "CU"
+      "stateCode": "CU",
+      "locales": [
+         {
+            "AR": "فاترا"
+         }
+      ]
    }
 ]

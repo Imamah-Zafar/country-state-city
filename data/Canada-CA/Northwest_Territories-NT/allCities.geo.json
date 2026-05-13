@@ -4,48 +4,83 @@
       "countryCode": "CA",
       "stateCode": "NT",
       "latitude": "62.80250000",
-      "longitude": "-116.04639000"
+      "longitude": "-116.04639000",
+      "locales": [
+         {
+            "AR": "بهشوك ̀"
+         }
+      ]
    },
    {
       "name": "Fort McPherson",
       "countryCode": "CA",
       "stateCode": "NT",
       "latitude": "67.43863000",
-      "longitude": "-134.88543000"
+      "longitude": "-134.88543000",
+      "locales": [
+         {
+            "AR": "فورت ماكفرسون"
+         }
+      ]
    },
    {
       "name": "Fort Smith",
       "countryCode": "CA",
       "stateCode": "NT",
       "latitude": "60.00439000",
-      "longitude": "-111.88871000"
+      "longitude": "-111.88871000",
+      "locales": [
+         {
+            "AR": "فورت سميث"
+         }
+      ]
    },
    {
       "name": "Hay River",
       "countryCode": "CA",
       "stateCode": "NT",
       "latitude": "60.81555000",
-      "longitude": "-115.79993000"
+      "longitude": "-115.79993000",
+      "locales": [
+         {
+            "AR": "نهر هاي"
+         }
+      ]
    },
    {
       "name": "Inuvik",
       "countryCode": "CA",
       "stateCode": "NT",
       "latitude": "68.34986000",
-      "longitude": "-133.72181000"
+      "longitude": "-133.72181000",
+      "locales": [
+         {
+            "AR": "اينوفيك"
+         }
+      ]
    },
    {
       "name": "Norman Wells",
       "countryCode": "CA",
       "stateCode": "NT",
       "latitude": "65.28201000",
-      "longitude": "-126.83290000"
+      "longitude": "-126.83290000",
+      "locales": [
+         {
+            "AR": "نورمان ويلز"
+         }
+      ]
    },
    {
       "name": "Yellowknife",
       "countryCode": "CA",
       "stateCode": "NT",
       "latitude": "62.45411000",
-      "longitude": "-114.37248000"
+      "longitude": "-114.37248000",
+      "locales": [
+         {
+            "AR": "يلونايف"
+         }
+      ]
    }
 ]

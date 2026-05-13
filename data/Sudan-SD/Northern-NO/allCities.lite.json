@@ -2,31 +2,61 @@
    {
       "name": "Ad Dabbah",
       "countryCode": "SD",
-      "stateCode": "NO"
+      "stateCode": "NO",
+      "locales": [
+         {
+            "AR": "الضبة"
+         }
+      ]
    },
    {
       "name": "Argo",
       "countryCode": "SD",
-      "stateCode": "NO"
+      "stateCode": "NO",
+      "locales": [
+         {
+            "AR": "أرغو"
+         }
+      ]
    },
    {
       "name": "Dongola",
       "countryCode": "SD",
-      "stateCode": "NO"
+      "stateCode": "NO",
+      "locales": [
+         {
+            "AR": "دنقلا"
+         }
+      ]
    },
    {
       "name": "Karmah an Nuzul",
       "countryCode": "SD",
-      "stateCode": "NO"
+      "stateCode": "NO",
+      "locales": [
+         {
+            "AR": "كرمة النزول"
+         }
+      ]
    },
    {
       "name": "Kuraymah",
       "countryCode": "SD",
-      "stateCode": "NO"
+      "stateCode": "NO",
+      "locales": [
+         {
+            "AR": "كريمة"
+         }
+      ]
    },
    {
       "name": "Merowe",
       "countryCode": "SD",
-      "stateCode": "NO"
+      "stateCode": "NO",
+      "locales": [
+         {
+            "AR": "مروي"
+         }
+      ]
    }
 ]

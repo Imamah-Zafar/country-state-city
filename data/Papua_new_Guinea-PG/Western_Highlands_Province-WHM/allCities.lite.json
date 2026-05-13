@@ -2,26 +2,51 @@
    {
       "name": "Baiyer Mul",
       "countryCode": "PG",
-      "stateCode": "WHM"
+      "stateCode": "WHM",
+      "locales": [
+         {
+            "AR": "باير مول"
+         }
+      ]
    },
    {
       "name": "Dei",
       "countryCode": "PG",
-      "stateCode": "WHM"
+      "stateCode": "WHM",
+      "locales": [
+         {
+            "AR": "داي"
+         }
+      ]
    },
    {
       "name": "Hagen",
       "countryCode": "PG",
-      "stateCode": "WHM"
+      "stateCode": "WHM",
+      "locales": [
+         {
+            "AR": "هاغن"
+         }
+      ]
    },
    {
       "name": "Mount Hagen",
       "countryCode": "PG",
-      "stateCode": "WHM"
+      "stateCode": "WHM",
+      "locales": [
+         {
+            "AR": "جبل هاجن"
+         }
+      ]
    },
    {
       "name": "Tambul Nebilyer",
       "countryCode": "PG",
-      "stateCode": "WHM"
+      "stateCode": "WHM",
+      "locales": [
+         {
+            "AR": "تامبول نيبيلر"
+         }
+      ]
    }
 ]

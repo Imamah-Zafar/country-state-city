@@ -4,13 +4,23 @@
       "countryCode": "AF",
       "stateCode": "GHO",
       "latitude": "34.51952000",
-      "longitude": "65.25093000"
+      "longitude": "65.25093000",
+      "locales": [
+         {
+            "AR": "فيروز كوه"
+         }
+      ]
    },
    {
       "name": "Shahrak",
       "countryCode": "AF",
       "stateCode": "GHO",
       "latitude": "34.10737000",
-      "longitude": "64.30520000"
+      "longitude": "64.30520000",
+      "locales": [
+         {
+            "AR": "شهرك"
+         }
+      ]
    }
 ]

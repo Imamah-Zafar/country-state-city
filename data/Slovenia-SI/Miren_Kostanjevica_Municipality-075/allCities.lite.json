@@ -2,11 +2,21 @@
    {
       "name": "Bilje",
       "countryCode": "SI",
-      "stateCode": "075"
+      "stateCode": "075",
+      "locales": [
+         {
+            "AR": "بيلجي"
+         }
+      ]
    },
    {
       "name": "Miren",
       "countryCode": "SI",
-      "stateCode": "075"
+      "stateCode": "075",
+      "locales": [
+         {
+            "AR": "ميرين"
+         }
+      ]
    }
 ]

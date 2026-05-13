@@ -2,6 +2,11 @@
    {
       "name": "Tarxien",
       "countryCode": "MT",
-      "stateCode": "59"
+      "stateCode": "59",
+      "locales": [
+         {
+            "AR": "تاركسين"
+         }
+      ]
    }
 ]

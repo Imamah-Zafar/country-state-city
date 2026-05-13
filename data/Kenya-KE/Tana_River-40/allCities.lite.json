@@ -2,11 +2,21 @@
    {
       "name": "Hola",
       "countryCode": "KE",
-      "stateCode": "40"
+      "stateCode": "40",
+      "locales": [
+         {
+            "AR": "مرحبا"
+         }
+      ]
    },
    {
       "name": "Kipini",
       "countryCode": "KE",
-      "stateCode": "40"
+      "stateCode": "40",
+      "locales": [
+         {
+            "AR": "كيبيني"
+         }
+      ]
    }
 ]

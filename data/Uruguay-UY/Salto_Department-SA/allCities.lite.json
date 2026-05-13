@@ -2,16 +2,31 @@
    {
       "name": "Belén",
       "countryCode": "UY",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "بيلين"
+         }
+      ]
    },
    {
       "name": "Salto",
       "countryCode": "UY",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "سالتو"
+         }
+      ]
    },
    {
       "name": "Villa Constitución",
       "countryCode": "UY",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "فيلا كونستيتسيون"
+         }
+      ]
    }
 ]

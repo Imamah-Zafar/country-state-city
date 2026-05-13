@@ -4,97 +4,167 @@
       "isoCode": "AH",
       "countryCode": "SV",
       "latitude": "13.82161480",
-      "longitude": "-89.92532330"
+      "longitude": "-89.92532330",
+      "locales": [
+         {
+            "AR": "قسم أهواتشابان"
+         }
+      ]
    },
    {
       "name": "Cabañas Department",
       "isoCode": "CA",
       "countryCode": "SV",
       "latitude": "13.86482880",
-      "longitude": "-88.74939980"
+      "longitude": "-88.74939980",
+      "locales": [
+         {
+            "AR": "قسم كابانياس"
+         }
+      ]
    },
    {
       "name": "Chalatenango Department",
       "isoCode": "CH",
       "countryCode": "SV",
       "latitude": "14.19166480",
-      "longitude": "-89.17059980"
+      "longitude": "-89.17059980",
+      "locales": [
+         {
+            "AR": "قسم تشالاتينانغو"
+         }
+      ]
    },
    {
       "name": "Cuscatlán Department",
       "isoCode": "CU",
       "countryCode": "SV",
       "latitude": "13.86619570",
-      "longitude": "-89.05615320"
+      "longitude": "-89.05615320",
+      "locales": [
+         {
+            "AR": "قسم كوسكاتلان"
+         }
+      ]
    },
    {
       "name": "La Libertad Department",
       "isoCode": "LI",
       "countryCode": "SV",
       "latitude": "13.68176610",
-      "longitude": "-89.36062980"
+      "longitude": "-89.36062980",
+      "locales": [
+         {
+            "AR": "قسم لا ليبرتاد"
+         }
+      ]
    },
    {
       "name": "Morazán Department",
       "isoCode": "MO",
       "countryCode": "SV",
       "latitude": "13.76820000",
-      "longitude": "-88.12913870"
+      "longitude": "-88.12913870",
+      "locales": [
+         {
+            "AR": "قسم مورازان"
+         }
+      ]
    },
    {
       "name": "La Paz Department",
       "isoCode": "PA",
       "countryCode": "SV",
       "latitude": null,
-      "longitude": null
+      "longitude": null,
+      "locales": [
+         {
+            "AR": "قسم لاباز"
+         }
+      ]
    },
    {
       "name": "Santa Ana Department",
       "isoCode": "SA",
       "countryCode": "SV",
       "latitude": "14.14611210",
-      "longitude": "-89.51200840"
+      "longitude": "-89.51200840",
+      "locales": [
+         {
+            "AR": "قسم سانتا آنا"
+         }
+      ]
    },
    {
       "name": "San Miguel Department",
       "isoCode": "SM",
       "countryCode": "SV",
       "latitude": "13.44510410",
-      "longitude": "-88.24611830"
+      "longitude": "-88.24611830",
+      "locales": [
+         {
+            "AR": "قسم سان ميغيل"
+         }
+      ]
    },
    {
       "name": "Sonsonate Department",
       "isoCode": "SO",
       "countryCode": "SV",
       "latitude": "13.68235800",
-      "longitude": "-89.66281110"
+      "longitude": "-89.66281110",
+      "locales": [
+         {
+            "AR": "قسم سونسونات"
+         }
+      ]
    },
    {
       "name": "San Salvador Department",
       "isoCode": "SS",
       "countryCode": "SV",
       "latitude": "13.77399970",
-      "longitude": "-89.20867730"
+      "longitude": "-89.20867730",
+      "locales": [
+         {
+            "AR": "قسم سان سلفادور"
+         }
+      ]
    },
    {
       "name": "San Vicente Department",
       "isoCode": "SV",
       "countryCode": "SV",
       "latitude": "13.58685610",
-      "longitude": "-88.74939980"
+      "longitude": "-88.74939980",
+      "locales": [
+         {
+            "AR": "قسم سان فيسينتي"
+         }
+      ]
    },
    {
       "name": "La Unión Department",
       "isoCode": "UN",
       "countryCode": "SV",
       "latitude": "13.48864430",
-      "longitude": "-87.89424510"
+      "longitude": "-87.89424510",
+      "locales": [
+         {
+            "AR": "قسم لا يونيون"
+         }
+      ]
    },
    {
       "name": "Usulután Department",
       "isoCode": "US",
       "countryCode": "SV",
       "latitude": "13.44706340",
-      "longitude": "-88.55653100"
+      "longitude": "-88.55653100",
+      "locales": [
+         {
+            "AR": "قسم أوسولوتان"
+         }
+      ]
    }
 ]

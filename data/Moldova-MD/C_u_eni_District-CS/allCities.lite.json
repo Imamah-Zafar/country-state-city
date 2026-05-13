@@ -2,11 +2,21 @@
    {
       "name": "Chiţcani",
       "countryCode": "MD",
-      "stateCode": "CS"
+      "stateCode": "CS",
+      "locales": [
+         {
+            "AR": "شيتشاني"
+         }
+      ]
    },
    {
       "name": "Căuşeni",
       "countryCode": "MD",
-      "stateCode": "CS"
+      "stateCode": "CS",
+      "locales": [
+         {
+            "AR": "المطبخ"
+         }
+      ]
    }
 ]

@@ -2,26 +2,51 @@
    {
       "name": "La Maná",
       "countryCode": "EC",
-      "stateCode": "X"
+      "stateCode": "X",
+      "locales": [
+         {
+            "AR": "لا مانا"
+         }
+      ]
    },
    {
       "name": "Latacunga",
       "countryCode": "EC",
-      "stateCode": "X"
+      "stateCode": "X",
+      "locales": [
+         {
+            "AR": "لاتاكونجا"
+         }
+      ]
    },
    {
       "name": "Pujilí",
       "countryCode": "EC",
-      "stateCode": "X"
+      "stateCode": "X",
+      "locales": [
+         {
+            "AR": "بوجيلي"
+         }
+      ]
    },
    {
       "name": "San Miguel de Salcedo",
       "countryCode": "EC",
-      "stateCode": "X"
+      "stateCode": "X",
+      "locales": [
+         {
+            "AR": "سان ميغيل دي سالسيدو"
+         }
+      ]
    },
    {
       "name": "Saquisilí",
       "countryCode": "EC",
-      "stateCode": "X"
+      "stateCode": "X",
+      "locales": [
+         {
+            "AR": "ساكيسيلي"
+         }
+      ]
    }
 ]

@@ -2,11 +2,21 @@
    {
       "name": "Lakatoro",
       "countryCode": "VU",
-      "stateCode": "MAP"
+      "stateCode": "MAP",
+      "locales": [
+         {
+            "AR": "لاكاتورو"
+         }
+      ]
    },
    {
       "name": "Norsup",
       "countryCode": "VU",
-      "stateCode": "MAP"
+      "stateCode": "MAP",
+      "locales": [
+         {
+            "AR": "نورسوب"
+         }
+      ]
    }
 ]

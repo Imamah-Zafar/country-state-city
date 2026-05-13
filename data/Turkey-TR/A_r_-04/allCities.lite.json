@@ -2,41 +2,81 @@
    {
       "name": "Ağrı",
       "countryCode": "TR",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "أغري"
+         }
+      ]
    },
    {
       "name": "Diyadin",
       "countryCode": "TR",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "ديادين"
+         }
+      ]
    },
    {
       "name": "Doğubayazıt",
       "countryCode": "TR",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "دوغوبايزيد"
+         }
+      ]
    },
    {
       "name": "Eleşkirt",
       "countryCode": "TR",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "إليسكيرت"
+         }
+      ]
    },
    {
       "name": "Hamur",
       "countryCode": "TR",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "هامور"
+         }
+      ]
    },
    {
       "name": "Patnos",
       "countryCode": "TR",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "باتنوس"
+         }
+      ]
    },
    {
       "name": "Taşlıçay",
       "countryCode": "TR",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "تاسليكاي"
+         }
+      ]
    },
    {
       "name": "Tutak İlçesi",
       "countryCode": "TR",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "توتاك إلسيسي"
+         }
+      ]
    }
 ]

@@ -2,36 +2,71 @@
    {
       "name": "Canillo",
       "isoCode": "02",
-      "countryCode": "AD"
+      "countryCode": "AD",
+      "locales": [
+         {
+            "AR": "كانيلو"
+         }
+      ]
    },
    {
       "name": "Encamp",
       "isoCode": "03",
-      "countryCode": "AD"
+      "countryCode": "AD",
+      "locales": [
+         {
+            "AR": "انكامب"
+         }
+      ]
    },
    {
       "name": "La Massana",
       "isoCode": "04",
-      "countryCode": "AD"
+      "countryCode": "AD",
+      "locales": [
+         {
+            "AR": "لا ماسانا"
+         }
+      ]
    },
    {
       "name": "Ordino",
       "isoCode": "05",
-      "countryCode": "AD"
+      "countryCode": "AD",
+      "locales": [
+         {
+            "AR": "أوردينو"
+         }
+      ]
    },
    {
       "name": "Sant Julià de Lòria",
       "isoCode": "06",
-      "countryCode": "AD"
+      "countryCode": "AD",
+      "locales": [
+         {
+            "AR": "سانت جوليا دي لوريا"
+         }
+      ]
    },
    {
       "name": "Andorra la Vella",
       "isoCode": "07",
-      "countryCode": "AD"
+      "countryCode": "AD",
+      "locales": [
+         {
+            "AR": "أندورا لا فيلا"
+         }
+      ]
    },
    {
       "name": "Escaldes-Engordany",
       "isoCode": "08",
-      "countryCode": "AD"
+      "countryCode": "AD",
+      "locales": [
+         {
+            "AR": "إسكالديس-إنجورداني"
+         }
+      ]
    }
 ]

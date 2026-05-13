@@ -2,6 +2,11 @@
    {
       "name": "Aglona",
       "countryCode": "LV",
-      "stateCode": "001"
+      "stateCode": "001",
+      "locales": [
+         {
+            "AR": "أجلونا"
+         }
+      ]
    }
 ]

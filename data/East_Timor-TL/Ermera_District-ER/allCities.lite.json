@@ -2,26 +2,51 @@
    {
       "name": "Ermera Villa",
       "countryCode": "TL",
-      "stateCode": "ER"
+      "stateCode": "ER",
+      "locales": [
+         {
+            "AR": "فيلا إرميرا"
+         }
+      ]
    },
    {
       "name": "Gleno",
       "countryCode": "TL",
-      "stateCode": "ER"
+      "stateCode": "ER",
+      "locales": [
+         {
+            "AR": "جلينو"
+         }
+      ]
    },
    {
       "name": "Hatulia",
       "countryCode": "TL",
-      "stateCode": "ER"
+      "stateCode": "ER",
+      "locales": [
+         {
+            "AR": "هاتوليا"
+         }
+      ]
    },
    {
       "name": "Letefoho",
       "countryCode": "TL",
-      "stateCode": "ER"
+      "stateCode": "ER",
+      "locales": [
+         {
+            "AR": "ليتفوهو"
+         }
+      ]
    },
    {
       "name": "Railaco",
       "countryCode": "TL",
-      "stateCode": "ER"
+      "stateCode": "ER",
+      "locales": [
+         {
+            "AR": "رايلاكو"
+         }
+      ]
    }
 ]

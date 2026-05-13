@@ -4,13 +4,23 @@
       "countryCode": "TW",
       "stateCode": "CHA",
       "latitude": "23.95361000",
-      "longitude": "120.49083000"
+      "longitude": "120.49083000",
+      "locales": [
+         {
+            "AR": "تشانغهوا"
+         }
+      ]
    },
    {
       "name": "Yuanlin",
       "countryCode": "TW",
       "stateCode": "CHA",
       "latitude": "23.95671000",
-      "longitude": "120.57608000"
+      "longitude": "120.57608000",
+      "locales": [
+         {
+            "AR": "يوانلين"
+         }
+      ]
    }
 ]

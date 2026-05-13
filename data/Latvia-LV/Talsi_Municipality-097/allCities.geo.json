@@ -4,27 +4,47 @@
       "countryCode": "LV",
       "stateCode": "097",
       "latitude": "57.04577000",
-      "longitude": "22.57261000"
+      "longitude": "22.57261000",
+      "locales": [
+         {
+            "AR": "سابيل"
+         }
+      ]
    },
    {
       "name": "Stende",
       "countryCode": "LV",
       "stateCode": "097",
       "latitude": "57.14497000",
-      "longitude": "22.53482000"
+      "longitude": "22.53482000",
+      "locales": [
+         {
+            "AR": "ستندي"
+         }
+      ]
    },
    {
       "name": "Talsi",
       "countryCode": "LV",
       "stateCode": "097",
       "latitude": "57.24562000",
-      "longitude": "22.58137000"
+      "longitude": "22.58137000",
+      "locales": [
+         {
+            "AR": "تالسي"
+         }
+      ]
    },
    {
       "name": "Valdemārpils",
       "countryCode": "LV",
       "stateCode": "097",
       "latitude": "57.37068000",
-      "longitude": "22.59188000"
+      "longitude": "22.59188000",
+      "locales": [
+         {
+            "AR": "فالديماربيلس"
+         }
+      ]
    }
 ]

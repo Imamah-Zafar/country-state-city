@@ -2,11 +2,21 @@
    {
       "name": "Brka",
       "countryCode": "BA",
-      "stateCode": "BRC"
+      "stateCode": "BRC",
+      "locales": [
+         {
+            "AR": "بركا"
+         }
+      ]
    },
    {
       "name": "Brčko",
       "countryCode": "BA",
-      "stateCode": "BRC"
+      "stateCode": "BRC",
+      "locales": [
+         {
+            "AR": "برتشكو"
+         }
+      ]
    }
 ]

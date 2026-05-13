@@ -4,34 +4,59 @@
       "countryCode": "JP",
       "stateCode": "31",
       "latitude": "35.39110000",
-      "longitude": "133.74577000"
+      "longitude": "133.74577000",
+      "locales": [
+         {
+            "AR": "كورايوشي شي"
+         }
+      ]
    },
    {
       "name": "Sakaiminato",
       "countryCode": "JP",
       "stateCode": "31",
       "latitude": "35.53774000",
-      "longitude": "133.23094000"
+      "longitude": "133.23094000",
+      "locales": [
+         {
+            "AR": "ساكايميناتو"
+         }
+      ]
    },
    {
       "name": "Sakaiminato Shi",
       "countryCode": "JP",
       "stateCode": "31",
       "latitude": "35.52034000",
-      "longitude": "133.22704000"
+      "longitude": "133.22704000",
+      "locales": [
+         {
+            "AR": "ساكايميناتو شي"
+         }
+      ]
    },
    {
       "name": "Tottori-shi",
       "countryCode": "JP",
       "stateCode": "31",
       "latitude": "35.43255000",
-      "longitude": "134.15576000"
+      "longitude": "134.15576000",
+      "locales": [
+         {
+            "AR": "توتوري شي"
+         }
+      ]
    },
    {
       "name": "Yonago Shi",
       "countryCode": "JP",
       "stateCode": "31",
       "latitude": "35.43486000",
-      "longitude": "133.35873000"
+      "longitude": "133.35873000",
+      "locales": [
+         {
+            "AR": "يوناغو شي"
+         }
+      ]
    }
 ]

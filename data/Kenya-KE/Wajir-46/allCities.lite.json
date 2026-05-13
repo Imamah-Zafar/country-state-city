@@ -2,6 +2,11 @@
    {
       "name": "Wajir",
       "countryCode": "KE",
-      "stateCode": "46"
+      "stateCode": "46",
+      "locales": [
+         {
+            "AR": "واجير"
+         }
+      ]
    }
 ]

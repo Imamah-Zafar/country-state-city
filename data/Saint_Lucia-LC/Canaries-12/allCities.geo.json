@@ -4,55 +4,95 @@
       "countryCode": "LC",
       "stateCode": "12",
       "latitude": "13.92261000",
-      "longitude": "-61.05250000"
+      "longitude": "-61.05250000",
+      "locales": [
+         {
+            "AR": "آنس كوشون"
+         }
+      ]
    },
    {
       "name": "Anse Galet",
       "countryCode": "LC",
       "stateCode": "12",
       "latitude": "13.93221000",
-      "longitude": "-61.04290000"
+      "longitude": "-61.04290000",
+      "locales": [
+         {
+            "AR": "آنس جاليت"
+         }
+      ]
    },
    {
       "name": "Anse La Verdue",
       "countryCode": "LC",
       "stateCode": "12",
       "latitude": "13.90964000",
-      "longitude": "-61.04755000"
+      "longitude": "-61.04755000",
+      "locales": [
+         {
+            "AR": "آنس لا فيردو"
+         }
+      ]
    },
    {
       "name": "Belvedere",
       "countryCode": "LC",
       "stateCode": "12",
       "latitude": "13.89122000",
-      "longitude": "-61.05550000"
+      "longitude": "-61.05550000",
+      "locales": [
+         {
+            "AR": "بلفيدير"
+         }
+      ]
    },
    {
       "name": "Chalon",
       "countryCode": "LC",
       "stateCode": "12",
       "latitude": "13.92018000",
-      "longitude": "-61.04412000"
+      "longitude": "-61.04412000",
+      "locales": [
+         {
+            "AR": "شالون"
+         }
+      ]
    },
    {
       "name": "Riverside Road",
       "countryCode": "LC",
       "stateCode": "12",
       "latitude": "13.89408000",
-      "longitude": "-61.04989000"
+      "longitude": "-61.04989000",
+      "locales": [
+         {
+            "AR": "طريق ريفرسايد"
+         }
+      ]
    },
    {
       "name": "Theodrine",
       "countryCode": "LC",
       "stateCode": "12",
       "latitude": "13.92878000",
-      "longitude": "-61.04972000"
+      "longitude": "-61.04972000",
+      "locales": [
+         {
+            "AR": "ثيودرين"
+         }
+      ]
    },
    {
       "name": "Village",
       "countryCode": "LC",
       "stateCode": "12",
       "latitude": "13.90526000",
-      "longitude": "-61.06108000"
+      "longitude": "-61.06108000",
+      "locales": [
+         {
+            "AR": "قرية"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Ērgļi",
       "countryCode": "LV",
-      "stateCode": "030"
+      "stateCode": "030",
+      "locales": [
+         {
+            "AR": "ergļi"
+         }
+      ]
    }
 ]

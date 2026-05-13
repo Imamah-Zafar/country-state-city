@@ -4,34 +4,59 @@
       "countryCode": "TG",
       "stateCode": "P",
       "latitude": "7.46667000",
-      "longitude": "0.90000000"
+      "longitude": "0.90000000",
+      "locales": [
+         {
+            "AR": "أملامي"
+         }
+      ]
    },
    {
       "name": "Atakpamé",
       "countryCode": "TG",
       "stateCode": "P",
       "latitude": "7.53333000",
-      "longitude": "1.13333000"
+      "longitude": "1.13333000",
+      "locales": [
+         {
+            "AR": "اتكابامي"
+         }
+      ]
    },
    {
       "name": "Badou",
       "countryCode": "TG",
       "stateCode": "P",
       "latitude": "7.58333000",
-      "longitude": "0.60000000"
+      "longitude": "0.60000000",
+      "locales": [
+         {
+            "AR": "بادو"
+         }
+      ]
    },
    {
       "name": "Kpalimé",
       "countryCode": "TG",
       "stateCode": "P",
       "latitude": "6.90000000",
-      "longitude": "0.63333000"
+      "longitude": "0.63333000",
+      "locales": [
+         {
+            "AR": "كباليمي"
+         }
+      ]
    },
    {
       "name": "Notsé",
       "countryCode": "TG",
       "stateCode": "P",
       "latitude": "6.95000000",
-      "longitude": "1.16667000"
+      "longitude": "1.16667000",
+      "locales": [
+         {
+            "AR": "ليس كذلك"
+         }
+      ]
    }
 ]

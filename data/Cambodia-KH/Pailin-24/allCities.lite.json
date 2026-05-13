@@ -2,11 +2,21 @@
    {
       "name": "Khan Sala Krau",
       "countryCode": "KH",
-      "stateCode": "24"
+      "stateCode": "24",
+      "locales": [
+         {
+            "AR": "خان سالا كرو"
+         }
+      ]
    },
    {
       "name": "Pailin",
       "countryCode": "KH",
-      "stateCode": "24"
+      "stateCode": "24",
+      "locales": [
+         {
+            "AR": "بايلين"
+         }
+      ]
    }
 ]

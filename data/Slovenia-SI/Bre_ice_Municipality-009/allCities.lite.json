@@ -2,11 +2,21 @@
    {
       "name": "Brežice",
       "countryCode": "SI",
-      "stateCode": "009"
+      "stateCode": "009",
+      "locales": [
+         {
+            "AR": "بريزيتسي"
+         }
+      ]
    },
    {
       "name": "Poljčane",
       "countryCode": "SI",
-      "stateCode": "009"
+      "stateCode": "009",
+      "locales": [
+         {
+            "AR": "بوليجاني"
+         }
+      ]
    }
 ]

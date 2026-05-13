@@ -2,21 +2,41 @@
    {
       "name": "Ishqoshim",
       "countryCode": "TJ",
-      "stateCode": "GB"
+      "stateCode": "GB",
+      "locales": [
+         {
+            "AR": "اشكوشيم"
+         }
+      ]
    },
    {
       "name": "Khorugh",
       "countryCode": "TJ",
-      "stateCode": "GB"
+      "stateCode": "GB",
+      "locales": [
+         {
+            "AR": "خروج"
+         }
+      ]
    },
    {
       "name": "Murghob",
       "countryCode": "TJ",
-      "stateCode": "GB"
+      "stateCode": "GB",
+      "locales": [
+         {
+            "AR": "مرغوب"
+         }
+      ]
    },
    {
       "name": "Nohiyai Shughnon",
       "countryCode": "TJ",
-      "stateCode": "GB"
+      "stateCode": "GB",
+      "locales": [
+         {
+            "AR": "نوهيي شوغنون"
+         }
+      ]
    }
 ]

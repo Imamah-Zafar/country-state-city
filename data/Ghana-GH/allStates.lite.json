@@ -2,81 +2,161 @@
    {
       "name": "Greater Accra",
       "isoCode": "AA",
-      "countryCode": "GH"
+      "countryCode": "GH",
+      "locales": [
+         {
+            "AR": "أكرا الكبرى"
+         }
+      ]
    },
    {
       "name": "Ahafo",
       "isoCode": "AF",
-      "countryCode": "GH"
+      "countryCode": "GH",
+      "locales": [
+         {
+            "AR": "أهافو"
+         }
+      ]
    },
    {
       "name": "Ashanti",
       "isoCode": "AH",
-      "countryCode": "GH"
+      "countryCode": "GH",
+      "locales": [
+         {
+            "AR": "أشانتي"
+         }
+      ]
    },
    {
       "name": "Bono East",
       "isoCode": "BE",
-      "countryCode": "GH"
+      "countryCode": "GH",
+      "locales": [
+         {
+            "AR": "بونو الشرق"
+         }
+      ]
    },
    {
       "name": "Bono",
       "isoCode": "BO",
-      "countryCode": "GH"
+      "countryCode": "GH",
+      "locales": [
+         {
+            "AR": "بونو"
+         }
+      ]
    },
    {
       "name": "Central",
       "isoCode": "CP",
-      "countryCode": "GH"
+      "countryCode": "GH",
+      "locales": [
+         {
+            "AR": "المركزية"
+         }
+      ]
    },
    {
       "name": "Eastern",
       "isoCode": "EP",
-      "countryCode": "GH"
+      "countryCode": "GH",
+      "locales": [
+         {
+            "AR": "الشرقية"
+         }
+      ]
    },
    {
       "name": "North East",
       "isoCode": "NE",
-      "countryCode": "GH"
+      "countryCode": "GH",
+      "locales": [
+         {
+            "AR": "الشمال الشرقي"
+         }
+      ]
    },
    {
       "name": "Northern",
       "isoCode": "NP",
-      "countryCode": "GH"
+      "countryCode": "GH",
+      "locales": [
+         {
+            "AR": "شمالي"
+         }
+      ]
    },
    {
       "name": "Oti",
       "isoCode": "OT",
-      "countryCode": "GH"
+      "countryCode": "GH",
+      "locales": [
+         {
+            "AR": "أوتي"
+         }
+      ]
    },
    {
       "name": "Savannah",
       "isoCode": "SV",
-      "countryCode": "GH"
+      "countryCode": "GH",
+      "locales": [
+         {
+            "AR": "السافانا"
+         }
+      ]
    },
    {
       "name": "Volta",
       "isoCode": "TV",
-      "countryCode": "GH"
+      "countryCode": "GH",
+      "locales": [
+         {
+            "AR": "فولتا"
+         }
+      ]
    },
    {
       "name": "Upper East",
       "isoCode": "UE",
-      "countryCode": "GH"
+      "countryCode": "GH",
+      "locales": [
+         {
+            "AR": "الشرق العلوي"
+         }
+      ]
    },
    {
       "name": "Upper West",
       "isoCode": "UW",
-      "countryCode": "GH"
+      "countryCode": "GH",
+      "locales": [
+         {
+            "AR": "الغرب العلوي"
+         }
+      ]
    },
    {
       "name": "Western North",
       "isoCode": "WN",
-      "countryCode": "GH"
+      "countryCode": "GH",
+      "locales": [
+         {
+            "AR": "الشمال الغربي"
+         }
+      ]
    },
    {
       "name": "Western",
       "isoCode": "WP",
-      "countryCode": "GH"
+      "countryCode": "GH",
+      "locales": [
+         {
+            "AR": "الغربي"
+         }
+      ]
    }
 ]

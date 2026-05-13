@@ -2,16 +2,31 @@
    {
       "name": "Oraovica",
       "countryCode": "MK",
-      "stateCode": "64"
+      "stateCode": "64",
+      "locales": [
+         {
+            "AR": "أورافيكا"
+         }
+      ]
    },
    {
       "name": "Podareš",
       "countryCode": "MK",
-      "stateCode": "64"
+      "stateCode": "64",
+      "locales": [
+         {
+            "AR": "بوداريش"
+         }
+      ]
    },
    {
       "name": "Radovis",
       "countryCode": "MK",
-      "stateCode": "64"
+      "stateCode": "64",
+      "locales": [
+         {
+            "AR": "رادوفيس"
+         }
+      ]
    }
 ]

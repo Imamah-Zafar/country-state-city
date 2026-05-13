@@ -2,11 +2,21 @@
    {
       "name": "Mengeš",
       "countryCode": "SI",
-      "stateCode": "072"
+      "stateCode": "072",
+      "locales": [
+         {
+            "AR": "منجيس"
+         }
+      ]
    },
    {
       "name": "Preserje pri Radomljah",
       "countryCode": "SI",
-      "stateCode": "072"
+      "stateCode": "072",
+      "locales": [
+         {
+            "AR": "Preserje pri Radomljah"
+         }
+      ]
    }
 ]

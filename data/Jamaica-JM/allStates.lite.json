@@ -2,71 +2,141 @@
    {
       "name": "Kingston Parish",
       "isoCode": "01",
-      "countryCode": "JM"
+      "countryCode": "JM",
+      "locales": [
+         {
+            "AR": "أبرشية كينغستون"
+         }
+      ]
    },
    {
       "name": "Saint Andrew",
       "isoCode": "02",
-      "countryCode": "JM"
+      "countryCode": "JM",
+      "locales": [
+         {
+            "AR": "القديس أندرو"
+         }
+      ]
    },
    {
       "name": "Saint Thomas Parish",
       "isoCode": "03",
-      "countryCode": "JM"
+      "countryCode": "JM",
+      "locales": [
+         {
+            "AR": "أبرشية القديس توماس"
+         }
+      ]
    },
    {
       "name": "Portland Parish",
       "isoCode": "04",
-      "countryCode": "JM"
+      "countryCode": "JM",
+      "locales": [
+         {
+            "AR": "أبرشية بورتلاند"
+         }
+      ]
    },
    {
       "name": "Saint Mary Parish",
       "isoCode": "05",
-      "countryCode": "JM"
+      "countryCode": "JM",
+      "locales": [
+         {
+            "AR": "أبرشية سانت ماري"
+         }
+      ]
    },
    {
       "name": "Saint Ann Parish",
       "isoCode": "06",
-      "countryCode": "JM"
+      "countryCode": "JM",
+      "locales": [
+         {
+            "AR": "أبرشية سانت آن"
+         }
+      ]
    },
    {
       "name": "Trelawny Parish",
       "isoCode": "07",
-      "countryCode": "JM"
+      "countryCode": "JM",
+      "locales": [
+         {
+            "AR": "أبرشية تريلاوني"
+         }
+      ]
    },
    {
       "name": "Saint James Parish",
       "isoCode": "08",
-      "countryCode": "JM"
+      "countryCode": "JM",
+      "locales": [
+         {
+            "AR": "أبرشية سانت جيمس"
+         }
+      ]
    },
    {
       "name": "Hanover Parish",
       "isoCode": "09",
-      "countryCode": "JM"
+      "countryCode": "JM",
+      "locales": [
+         {
+            "AR": "أبرشية هانوفر"
+         }
+      ]
    },
    {
       "name": "Westmoreland Parish",
       "isoCode": "10",
-      "countryCode": "JM"
+      "countryCode": "JM",
+      "locales": [
+         {
+            "AR": "أبرشية ويستمورلاند"
+         }
+      ]
    },
    {
       "name": "Saint Elizabeth Parish",
       "isoCode": "11",
-      "countryCode": "JM"
+      "countryCode": "JM",
+      "locales": [
+         {
+            "AR": "أبرشية القديسة إليزابيث"
+         }
+      ]
    },
    {
       "name": "Manchester Parish",
       "isoCode": "12",
-      "countryCode": "JM"
+      "countryCode": "JM",
+      "locales": [
+         {
+            "AR": "أبرشية مانشستر"
+         }
+      ]
    },
    {
       "name": "Clarendon Parish",
       "isoCode": "13",
-      "countryCode": "JM"
+      "countryCode": "JM",
+      "locales": [
+         {
+            "AR": "أبرشية كلارندون"
+         }
+      ]
    },
    {
       "name": "Saint Catherine Parish",
       "isoCode": "14",
-      "countryCode": "JM"
+      "countryCode": "JM",
+      "locales": [
+         {
+            "AR": "أبرشية سانت كاترين"
+         }
+      ]
    }
 ]

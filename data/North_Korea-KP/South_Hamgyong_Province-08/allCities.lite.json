@@ -2,46 +2,91 @@
    {
       "name": "Hamhŭng",
       "countryCode": "KP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "هامهنج"
+         }
+      ]
    },
    {
       "name": "Hongwŏn",
       "countryCode": "KP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "هونغوين"
+         }
+      ]
    },
    {
       "name": "Hŭngnam",
       "countryCode": "KP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "هونجنام"
+         }
+      ]
    },
    {
       "name": "Iwŏn-ŭp",
       "countryCode": "KP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "إيون-يب"
+         }
+      ]
    },
    {
       "name": "Kowŏn-ŭp",
       "countryCode": "KP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "كوون-يب"
+         }
+      ]
    },
    {
       "name": "Samho-rodongjagu",
       "countryCode": "KP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "سامهو رودونججاجو"
+         }
+      ]
    },
    {
       "name": "Sinsang-ni",
       "countryCode": "KP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "سينسانغ ني"
+         }
+      ]
    },
    {
       "name": "Yuktae-dong",
       "countryCode": "KP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "يوكتاي دونغ"
+         }
+      ]
    },
    {
       "name": "Yŏnggwang-ŭp",
       "countryCode": "KP",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "يونغوانغ-ŭp"
+         }
+      ]
    }
 ]

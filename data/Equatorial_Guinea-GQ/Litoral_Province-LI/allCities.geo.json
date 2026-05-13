@@ -4,41 +4,71 @@
       "countryCode": "GQ",
       "stateCode": "LI",
       "latitude": "1.86391000",
-      "longitude": "9.76582000"
+      "longitude": "9.76582000",
+      "locales": [
+         {
+            "AR": "باتا"
+         }
+      ]
    },
    {
       "name": "Bitica",
       "countryCode": "GQ",
       "stateCode": "LI",
       "latitude": "1.42610000",
-      "longitude": "9.62316000"
+      "longitude": "9.62316000",
+      "locales": [
+         {
+            "AR": "بيتيكا"
+         }
+      ]
    },
    {
       "name": "Cogo",
       "countryCode": "GQ",
       "stateCode": "LI",
       "latitude": "1.08425000",
-      "longitude": "9.69300000"
+      "longitude": "9.69300000",
+      "locales": [
+         {
+            "AR": "كوجو"
+         }
+      ]
    },
    {
       "name": "Machinda",
       "countryCode": "GQ",
       "stateCode": "LI",
       "latitude": "1.88262000",
-      "longitude": "9.95133000"
+      "longitude": "9.95133000",
+      "locales": [
+         {
+            "AR": "ماكيندا"
+         }
+      ]
    },
    {
       "name": "Mbini",
       "countryCode": "GQ",
       "stateCode": "LI",
       "latitude": "1.58267000",
-      "longitude": "9.61478000"
+      "longitude": "9.61478000",
+      "locales": [
+         {
+            "AR": "مبيني"
+         }
+      ]
    },
    {
       "name": "Río Campo",
       "countryCode": "GQ",
       "stateCode": "LI",
       "latitude": "2.33812000",
-      "longitude": "9.82212000"
+      "longitude": "9.82212000",
+      "locales": [
+         {
+            "AR": "ريو كامبو"
+         }
+      ]
    }
 ]

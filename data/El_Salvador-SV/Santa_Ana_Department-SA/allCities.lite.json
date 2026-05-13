@@ -2,36 +2,71 @@
    {
       "name": "Candelaria de La Frontera",
       "countryCode": "SV",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "كانديلاريا دي لا فرونتيرا"
+         }
+      ]
    },
    {
       "name": "Chalchuapa",
       "countryCode": "SV",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "تشالتشوابا"
+         }
+      ]
    },
    {
       "name": "Coatepeque",
       "countryCode": "SV",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "كواتيبيكي"
+         }
+      ]
    },
    {
       "name": "El Congo",
       "countryCode": "SV",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "الكونغو"
+         }
+      ]
    },
    {
       "name": "Metapán",
       "countryCode": "SV",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "ميتابان"
+         }
+      ]
    },
    {
       "name": "Santa Ana",
       "countryCode": "SV",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "سانتا آنا"
+         }
+      ]
    },
    {
       "name": "Texistepeque",
       "countryCode": "SV",
-      "stateCode": "SA"
+      "stateCode": "SA",
+      "locales": [
+         {
+            "AR": "تيكستيبيكيو"
+         }
+      ]
    }
 ]

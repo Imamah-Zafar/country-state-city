@@ -4,13 +4,23 @@
       "countryCode": "DZ",
       "stateCode": "41",
       "latitude": "36.12868000",
-      "longitude": "7.53376000"
+      "longitude": "7.53376000",
+      "locales": [
+         {
+            "AR": "سدراتة"
+         }
+      ]
    },
    {
       "name": "Souk Ahras",
       "countryCode": "DZ",
       "stateCode": "41",
       "latitude": "36.28639000",
-      "longitude": "7.95111000"
+      "longitude": "7.95111000",
+      "locales": [
+         {
+            "AR": "سوق أهراس"
+         }
+      ]
    }
 ]

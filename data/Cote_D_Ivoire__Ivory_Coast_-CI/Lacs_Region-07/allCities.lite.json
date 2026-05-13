@@ -2,56 +2,111 @@
    {
       "name": "Arrah",
       "countryCode": "CI",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "آراه"
+         }
+      ]
    },
    {
       "name": "Bocanda",
       "countryCode": "CI",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "بوكاندا"
+         }
+      ]
    },
    {
       "name": "Bongouanou",
       "countryCode": "CI",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "بونجوانو"
+         }
+      ]
    },
    {
       "name": "Bélier",
       "countryCode": "CI",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "بيلييه"
+         }
+      ]
    },
    {
       "name": "Daoukro",
       "countryCode": "CI",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "داوكرو"
+         }
+      ]
    },
    {
       "name": "Dimbokro",
       "countryCode": "CI",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "ديمبوكرو"
+         }
+      ]
    },
    {
       "name": "Iffou",
       "countryCode": "CI",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "ايفو"
+         }
+      ]
    },
    {
       "name": "Moronou",
       "countryCode": "CI",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "مورونو"
+         }
+      ]
    },
    {
       "name": "N'Zi",
       "countryCode": "CI",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "نزي"
+         }
+      ]
    },
    {
       "name": "Toumodi",
       "countryCode": "CI",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "تومودي"
+         }
+      ]
    },
    {
       "name": "Yamoussoukro",
       "countryCode": "CI",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "ياموسوكرو"
+         }
+      ]
    }
 ]

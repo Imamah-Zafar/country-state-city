@@ -2,6 +2,11 @@
    {
       "name": "Kayangel",
       "countryCode": "PW",
-      "stateCode": "100"
+      "stateCode": "100",
+      "locales": [
+         {
+            "AR": "كايانجيل"
+         }
+      ]
    }
 ]

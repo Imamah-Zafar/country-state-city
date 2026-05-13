@@ -4,20 +4,35 @@
       "countryCode": "TD",
       "stateCode": "HL",
       "latitude": "12.37813000",
-      "longitude": "17.05876000"
+      "longitude": "17.05876000",
+      "locales": [
+         {
+            "AR": "بوكورو"
+         }
+      ]
    },
    {
       "name": "Massaguet",
       "countryCode": "TD",
       "stateCode": "HL",
       "latitude": "12.47554000",
-      "longitude": "15.43647000"
+      "longitude": "15.43647000",
+      "locales": [
+         {
+            "AR": "ماساجيت"
+         }
+      ]
    },
    {
       "name": "Massakory",
       "countryCode": "TD",
       "stateCode": "HL",
       "latitude": "12.99600000",
-      "longitude": "15.72927000"
+      "longitude": "15.72927000",
+      "locales": [
+         {
+            "AR": "ماساكوري"
+         }
+      ]
    }
 ]

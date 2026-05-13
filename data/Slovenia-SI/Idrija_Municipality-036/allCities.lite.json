@@ -2,11 +2,21 @@
    {
       "name": "Idrija",
       "countryCode": "SI",
-      "stateCode": "036"
+      "stateCode": "036",
+      "locales": [
+         {
+            "AR": "إدريجا"
+         }
+      ]
    },
    {
       "name": "Spodnja Idrija",
       "countryCode": "SI",
-      "stateCode": "036"
+      "stateCode": "036",
+      "locales": [
+         {
+            "AR": "سبودنجا إيدريجا"
+         }
+      ]
    }
 ]

@@ -4,13 +4,23 @@
       "countryCode": "RW",
       "stateCode": "02",
       "latitude": "-2.15970000",
-      "longitude": "30.54270000"
+      "longitude": "30.54270000",
+      "locales": [
+         {
+            "AR": "كيبونغو"
+         }
+      ]
    },
    {
       "name": "Rwamagana",
       "countryCode": "RW",
       "stateCode": "02",
       "latitude": "-1.94870000",
-      "longitude": "30.43470000"
+      "longitude": "30.43470000",
+      "locales": [
+         {
+            "AR": "رواماجانا"
+         }
+      ]
    }
 ]

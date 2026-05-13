@@ -2,6 +2,11 @@
    {
       "name": "Toga Village",
       "countryCode": "TV",
-      "stateCode": "NMG"
+      "stateCode": "NMG",
+      "locales": [
+         {
+            "AR": "قرية توجا"
+         }
+      ]
    }
 ]

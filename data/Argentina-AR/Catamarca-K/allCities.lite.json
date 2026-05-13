@@ -2,176 +2,351 @@
    {
       "name": "Ancasti",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "أنكاستي"
+         }
+      ]
    },
    {
       "name": "Andalgalá",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "الأندلس"
+         }
+      ]
    },
    {
       "name": "Antofagasta de la Sierra",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "أنتوفاجاستا دي لا سييرا"
+         }
+      ]
    },
    {
       "name": "Capayán",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "كابايان"
+         }
+      ]
    },
    {
       "name": "Departamento de Ambato",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "قسم دي أمباتو"
+         }
+      ]
    },
    {
       "name": "Departamento de Ancasti",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "قسم أنكاستي"
+         }
+      ]
    },
    {
       "name": "Departamento de Andalgalá",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "قسم الأندلس"
+         }
+      ]
    },
    {
       "name": "Departamento de Antofagasta de la Sierra",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "قسم أنتوفاجاستا دي لا سييرا"
+         }
+      ]
    },
    {
       "name": "Departamento de Capayán",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "قسم كابايان"
+         }
+      ]
    },
    {
       "name": "Departamento de Capital",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "قسم رأس المال"
+         }
+      ]
    },
    {
       "name": "Departamento de El Alto",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "قسم إل ألتو"
+         }
+      ]
    },
    {
       "name": "Departamento de Fray Mamerto Esquiú",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "Departamento de Fray Mamerto Esquiú"
+         }
+      ]
    },
    {
       "name": "Departamento de La Paz",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "قسم دي لاباز"
+         }
+      ]
    },
    {
       "name": "Departamento de Pomán",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "قسم دي بومان"
+         }
+      ]
    },
    {
       "name": "Departamento de Santa María",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "قسم سانتا ماريا"
+         }
+      ]
    },
    {
       "name": "Departamento de Santa Rosa",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "قسم سانتا روزا"
+         }
+      ]
    },
    {
       "name": "Departamento de Tinogasta",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "قسم تينوغاستا"
+         }
+      ]
    },
    {
       "name": "Departamento de Valle Viejo",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "قسم دي فالي فيجو"
+         }
+      ]
    },
    {
       "name": "El Rodeo",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "الروديو"
+         }
+      ]
    },
    {
       "name": "Fiambalá",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "فيامبالا"
+         }
+      ]
    },
    {
       "name": "Hualfín",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "هوالفين"
+         }
+      ]
    },
    {
       "name": "Huillapima",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "هويلابيما"
+         }
+      ]
    },
    {
       "name": "Icaño",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "إكانو"
+         }
+      ]
    },
    {
       "name": "La Puerta de San José",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "لا بويرتا دي سان خوسيه"
+         }
+      ]
    },
    {
       "name": "Londres",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "لندن"
+         }
+      ]
    },
    {
       "name": "Los Altos",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "لوس ألتوس"
+         }
+      ]
    },
    {
       "name": "Los Varela",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "لوس فاريلا"
+         }
+      ]
    },
    {
       "name": "Mutquín",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "موتكين"
+         }
+      ]
    },
    {
       "name": "Pomán",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "بومان"
+         }
+      ]
    },
    {
       "name": "Puerta de Corral Quemado",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "بويرتا دي كورال كويمادو"
+         }
+      ]
    },
    {
       "name": "Recreo",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "ريكريو"
+         }
+      ]
    },
    {
       "name": "San Antonio",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "سان أنطونيو"
+         }
+      ]
    },
    {
       "name": "San Fernando del Valle de Catamarca",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "سان فرناندو ديل فالي دي كاتاماركا"
+         }
+      ]
    },
    {
       "name": "Santa María",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "سانتا ماريا"
+         }
+      ]
    },
    {
       "name": "Tinogasta",
       "countryCode": "AR",
-      "stateCode": "K"
+      "stateCode": "K",
+      "locales": [
+         {
+            "AR": "تينوغاستا"
+         }
+      ]
    }
 ]

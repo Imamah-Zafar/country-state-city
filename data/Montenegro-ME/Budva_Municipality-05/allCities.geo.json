@@ -4,13 +4,23 @@
       "countryCode": "ME",
       "stateCode": "05",
       "latitude": "42.28639000",
-      "longitude": "18.84000000"
+      "longitude": "18.84000000",
+      "locales": [
+         {
+            "AR": "بودفا"
+         }
+      ]
    },
    {
       "name": "Petrovac na Moru",
       "countryCode": "ME",
       "stateCode": "05",
       "latitude": "42.20556000",
-      "longitude": "18.94250000"
+      "longitude": "18.94250000",
+      "locales": [
+         {
+            "AR": "بتروفاك نا مورو"
+         }
+      ]
    }
 ]

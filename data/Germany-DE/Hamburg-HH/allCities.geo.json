@@ -4,258 +4,443 @@
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.61083000",
-      "longitude": "10.01306000"
+      "longitude": "10.01306000",
+      "locales": [
+         {
+            "AR": "ألستردورف"
+         }
+      ]
    },
    {
       "name": "Altona",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.55000000",
-      "longitude": "9.93333000"
+      "longitude": "9.93333000",
+      "locales": [
+         {
+            "AR": "التونا"
+         }
+      ]
    },
    {
       "name": "Barmbek-Nord",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.60520000",
-      "longitude": "10.03988000"
+      "longitude": "10.03988000",
+      "locales": [
+         {
+            "AR": "بارمبيك نورد"
+         }
+      ]
    },
    {
       "name": "Bergedorf",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.48462000",
-      "longitude": "10.22904000"
+      "longitude": "10.22904000",
+      "locales": [
+         {
+            "AR": "بيرجيدورف"
+         }
+      ]
    },
    {
       "name": "Bergstedt",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.67111000",
-      "longitude": "10.12694000"
+      "longitude": "10.12694000",
+      "locales": [
+         {
+            "AR": "بيرجستيدت"
+         }
+      ]
    },
    {
       "name": "Borgfelde",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.55475000",
-      "longitude": "10.03447000"
+      "longitude": "10.03447000",
+      "locales": [
+         {
+            "AR": "بورفيلدي"
+         }
+      ]
    },
    {
       "name": "Duvenstedt",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.70806000",
-      "longitude": "10.10444000"
+      "longitude": "10.10444000",
+      "locales": [
+         {
+            "AR": "دوفنستيدت"
+         }
+      ]
    },
    {
       "name": "Eidelstedt",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.60697000",
-      "longitude": "9.90538000"
+      "longitude": "9.90538000",
+      "locales": [
+         {
+            "AR": "إيديلستيدت"
+         }
+      ]
    },
    {
       "name": "Eimsbüttel",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.57416000",
-      "longitude": "9.95679000"
+      "longitude": "9.95679000",
+      "locales": [
+         {
+            "AR": "ايمسبوتل"
+         }
+      ]
    },
    {
       "name": "Farmsen-Berne",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.60639000",
-      "longitude": "10.11972000"
+      "longitude": "10.11972000",
+      "locales": [
+         {
+            "AR": "فارمسين بيرن"
+         }
+      ]
    },
    {
       "name": "Fuhlsbüttel",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.63459000",
-      "longitude": "10.01608000"
+      "longitude": "10.01608000",
+      "locales": [
+         {
+            "AR": "فوهلسبوتيل"
+         }
+      ]
    },
    {
       "name": "Hamburg",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.57532000",
-      "longitude": "10.01534000"
+      "longitude": "10.01534000",
+      "locales": [
+         {
+            "AR": "هامبورغ"
+         }
+      ]
    },
    {
       "name": "Hamburg-Altstadt",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.55000000",
-      "longitude": "10.00000000"
+      "longitude": "10.00000000",
+      "locales": [
+         {
+            "AR": "هامبورغ-ألتشتات"
+         }
+      ]
    },
    {
       "name": "Hamburg-Mitte",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.55000000",
-      "longitude": "10.01667000"
+      "longitude": "10.01667000",
+      "locales": [
+         {
+            "AR": "هامبورغ ميتي"
+         }
+      ]
    },
    {
       "name": "Hamburg-Nord",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.58935000",
-      "longitude": "9.98400000"
+      "longitude": "9.98400000",
+      "locales": [
+         {
+            "AR": "هامبورغ نورد"
+         }
+      ]
    },
    {
       "name": "Hammerbrook",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.54527000",
-      "longitude": "10.03042000"
+      "longitude": "10.03042000",
+      "locales": [
+         {
+            "AR": "هامربروك"
+         }
+      ]
    },
    {
       "name": "Harburg",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.46057000",
-      "longitude": "9.98388000"
+      "longitude": "9.98388000",
+      "locales": [
+         {
+            "AR": "هاربورغ"
+         }
+      ]
    },
    {
       "name": "Hummelsbüttel",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.64773000",
-      "longitude": "10.04149000"
+      "longitude": "10.04149000",
+      "locales": [
+         {
+            "AR": "هاملسبوتل"
+         }
+      ]
    },
    {
       "name": "Kleiner Grasbrook",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.53111000",
-      "longitude": "9.99361000"
+      "longitude": "9.99361000",
+      "locales": [
+         {
+            "AR": "كلاينر جراسبروك"
+         }
+      ]
    },
    {
       "name": "Langenhorn",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.66667000",
-      "longitude": "10.01667000"
+      "longitude": "10.01667000",
+      "locales": [
+         {
+            "AR": "لانجينهورن"
+         }
+      ]
    },
    {
       "name": "Lemsahl-Mellingstedt",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.68998000",
-      "longitude": "10.09648000"
+      "longitude": "10.09648000",
+      "locales": [
+         {
+            "AR": "ليمسال ميلينجستيدت"
+         }
+      ]
    },
    {
       "name": "Lurup",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.59266000",
-      "longitude": "9.87697000"
+      "longitude": "9.87697000",
+      "locales": [
+         {
+            "AR": "لوروب"
+         }
+      ]
    },
    {
       "name": "Marienthal",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.56667000",
-      "longitude": "10.08333000"
+      "longitude": "10.08333000",
+      "locales": [
+         {
+            "AR": "مارينثال"
+         }
+      ]
    },
    {
       "name": "Neustadt",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.55196000",
-      "longitude": "9.98558000"
+      "longitude": "9.98558000",
+      "locales": [
+         {
+            "AR": "نيوستادت"
+         }
+      ]
    },
    {
       "name": "Ohlsdorf",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.62594000",
-      "longitude": "10.03145000"
+      "longitude": "10.03145000",
+      "locales": [
+         {
+            "AR": "اولسدورف"
+         }
+      ]
    },
    {
       "name": "Ottensen",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.55000000",
-      "longitude": "9.91667000"
+      "longitude": "9.91667000",
+      "locales": [
+         {
+            "AR": "اوتنسن"
+         }
+      ]
    },
    {
       "name": "Poppenbüttel",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.65917000",
-      "longitude": "10.08472000"
+      "longitude": "10.08472000",
+      "locales": [
+         {
+            "AR": "بوبنبوتل"
+         }
+      ]
    },
    {
       "name": "Rothenburgsort",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.53500000",
-      "longitude": "10.04082000"
+      "longitude": "10.04082000",
+      "locales": [
+         {
+            "AR": "روتنبورغسورت"
+         }
+      ]
    },
    {
       "name": "Sasel",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.65385000",
-      "longitude": "10.11184000"
+      "longitude": "10.11184000",
+      "locales": [
+         {
+            "AR": "ساسيل"
+         }
+      ]
    },
    {
       "name": "St. Georg",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.55513000",
-      "longitude": "10.01231000"
+      "longitude": "10.01231000",
+      "locales": [
+         {
+            "AR": "سانت جورج"
+         }
+      ]
    },
    {
       "name": "St. Pauli",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.55700000",
-      "longitude": "9.96400000"
+      "longitude": "9.96400000",
+      "locales": [
+         {
+            "AR": "سانت باولي"
+         }
+      ]
    },
    {
       "name": "Steilshoop",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.61028000",
-      "longitude": "10.05917000"
+      "longitude": "10.05917000",
+      "locales": [
+         {
+            "AR": "ستيلشوب"
+         }
+      ]
    },
    {
       "name": "Stellingen",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.59220000",
-      "longitude": "9.92870000"
+      "longitude": "9.92870000",
+      "locales": [
+         {
+            "AR": "ستيلينجن"
+         }
+      ]
    },
    {
       "name": "Wandsbek",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.58334000",
-      "longitude": "10.08305000"
+      "longitude": "10.08305000",
+      "locales": [
+         {
+            "AR": "واندسبيك"
+         }
+      ]
    },
    {
       "name": "Wellingsbüttel",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.64104000",
-      "longitude": "10.07980000"
+      "longitude": "10.07980000",
+      "locales": [
+         {
+            "AR": "Wellingsbüttel"
+         }
+      ]
    },
    {
       "name": "Winterhude",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.60000000",
-      "longitude": "10.00000000"
+      "longitude": "10.00000000",
+      "locales": [
+         {
+            "AR": "وينترهود"
+         }
+      ]
    },
    {
       "name": "Wohldorf-Ohlstedt",
       "countryCode": "DE",
       "stateCode": "HH",
       "latitude": "53.69282000",
-      "longitude": "10.13117000"
+      "longitude": "10.13117000",
+      "locales": [
+         {
+            "AR": "فولدورف-أولستيدت"
+         }
+      ]
    }
 ]

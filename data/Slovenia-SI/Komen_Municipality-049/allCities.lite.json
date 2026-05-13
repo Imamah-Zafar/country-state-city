@@ -2,6 +2,11 @@
    {
       "name": "Komen",
       "countryCode": "SI",
-      "stateCode": "049"
+      "stateCode": "049",
+      "locales": [
+         {
+            "AR": "كومين"
+         }
+      ]
    }
 ]

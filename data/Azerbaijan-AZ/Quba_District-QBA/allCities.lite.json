@@ -2,11 +2,21 @@
    {
       "name": "Hacıhüseynli",
       "countryCode": "AZ",
-      "stateCode": "QBA"
+      "stateCode": "QBA",
+      "locales": [
+         {
+            "AR": "حاج حسينلي"
+         }
+      ]
    },
    {
       "name": "Quba",
       "countryCode": "AZ",
-      "stateCode": "QBA"
+      "stateCode": "QBA",
+      "locales": [
+         {
+            "AR": "قباء"
+         }
+      ]
    }
 ]

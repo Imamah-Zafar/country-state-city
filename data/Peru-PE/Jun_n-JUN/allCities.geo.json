@@ -4,216 +4,371 @@
       "countryCode": "PE",
       "stateCode": "JUN",
       "latitude": "-11.73193000",
-      "longitude": "-75.54634000"
+      "longitude": "-75.54634000",
+      "locales": [
+         {
+            "AR": "أكولا"
+         }
+      ]
    },
    {
       "name": "Carhuamayo",
       "countryCode": "PE",
       "stateCode": "JUN",
       "latitude": "-10.91667000",
-      "longitude": "-76.03333000"
+      "longitude": "-76.03333000",
+      "locales": [
+         {
+            "AR": "كارهوامايو"
+         }
+      ]
    },
    {
       "name": "Chanchamayo",
       "countryCode": "PE",
       "stateCode": "JUN",
       "latitude": "-11.05000000",
-      "longitude": "-75.31667000"
+      "longitude": "-75.31667000",
+      "locales": [
+         {
+            "AR": "تشانشاميو"
+         }
+      ]
    },
    {
       "name": "Chupaca",
       "countryCode": "PE",
       "stateCode": "JUN",
       "latitude": "-12.06667000",
-      "longitude": "-75.28333000"
+      "longitude": "-75.28333000",
+      "locales": [
+         {
+            "AR": "تشوباكا"
+         }
+      ]
    },
    {
       "name": "Concepción",
       "countryCode": "PE",
       "stateCode": "JUN",
       "latitude": "-11.91762000",
-      "longitude": "-75.31401000"
+      "longitude": "-75.31401000",
+      "locales": [
+         {
+            "AR": "كونسيبسيون"
+         }
+      ]
    },
    {
       "name": "Huancayo",
       "countryCode": "PE",
       "stateCode": "JUN",
       "latitude": "-12.06513000",
-      "longitude": "-75.20486000"
+      "longitude": "-75.20486000",
+      "locales": [
+         {
+            "AR": "هوانكايو"
+         }
+      ]
    },
    {
       "name": "Huasahuasi",
       "countryCode": "PE",
       "stateCode": "JUN",
       "latitude": "-11.26527000",
-      "longitude": "-75.64722000"
+      "longitude": "-75.64722000",
+      "locales": [
+         {
+            "AR": "هواساهواسي"
+         }
+      ]
    },
    {
       "name": "Huayucachi",
       "countryCode": "PE",
       "stateCode": "JUN",
       "latitude": "-12.13333000",
-      "longitude": "-75.23333000"
+      "longitude": "-75.23333000",
+      "locales": [
+         {
+            "AR": "هوايوكاتشي"
+         }
+      ]
    },
    {
       "name": "Jauja",
       "countryCode": "PE",
       "stateCode": "JUN",
       "latitude": "-11.77584000",
-      "longitude": "-75.49656000"
+      "longitude": "-75.49656000",
+      "locales": [
+         {
+            "AR": "جوجا"
+         }
+      ]
    },
    {
       "name": "Junín",
       "countryCode": "PE",
       "stateCode": "JUN",
       "latitude": "-11.15895000",
-      "longitude": "-75.99304000"
+      "longitude": "-75.99304000",
+      "locales": [
+         {
+            "AR": "جونين"
+         }
+      ]
    },
    {
       "name": "La Oroya",
       "countryCode": "PE",
       "stateCode": "JUN",
       "latitude": "-11.51893000",
-      "longitude": "-75.89935000"
+      "longitude": "-75.89935000",
+      "locales": [
+         {
+            "AR": "لا أورويا"
+         }
+      ]
    },
    {
       "name": "Mazamari",
       "countryCode": "PE",
       "stateCode": "JUN",
       "latitude": "-11.32583000",
-      "longitude": "-74.53083000"
+      "longitude": "-74.53083000",
+      "locales": [
+         {
+            "AR": "مزماري"
+         }
+      ]
    },
    {
       "name": "Morococha",
       "countryCode": "PE",
       "stateCode": "JUN",
       "latitude": "-11.59972000",
-      "longitude": "-76.14111000"
+      "longitude": "-76.14111000",
+      "locales": [
+         {
+            "AR": "موروكوشا"
+         }
+      ]
    },
    {
       "name": "Orcotuna",
       "countryCode": "PE",
       "stateCode": "JUN",
       "latitude": "-11.96886000",
-      "longitude": "-75.30780000"
+      "longitude": "-75.30780000",
+      "locales": [
+         {
+            "AR": "أوركوتونا"
+         }
+      ]
    },
    {
       "name": "Perené",
       "countryCode": "PE",
       "stateCode": "JUN",
       "latitude": "-10.94510000",
-      "longitude": "-75.22394000"
+      "longitude": "-75.22394000",
+      "locales": [
+         {
+            "AR": "بيريني"
+         }
+      ]
    },
    {
       "name": "Pilcomay",
       "countryCode": "PE",
       "stateCode": "JUN",
       "latitude": "-12.04722000",
-      "longitude": "-75.24931000"
+      "longitude": "-75.24931000",
+      "locales": [
+         {
+            "AR": "بيلكوماي"
+         }
+      ]
    },
    {
       "name": "Provincia de Chupaca",
       "countryCode": "PE",
       "stateCode": "JUN",
       "latitude": "-12.30000000",
-      "longitude": "-75.43300000"
+      "longitude": "-75.43300000",
+      "locales": [
+         {
+            "AR": "مقاطعة دي تشوباكا"
+         }
+      ]
    },
    {
       "name": "Provincia de Concepción",
       "countryCode": "PE",
       "stateCode": "JUN",
       "latitude": "-11.75000000",
-      "longitude": "-75.00000000"
+      "longitude": "-75.00000000",
+      "locales": [
+         {
+            "AR": "مقاطعة كونسيبسيون"
+         }
+      ]
    },
    {
       "name": "Provincia de Huancayo",
       "countryCode": "PE",
       "stateCode": "JUN",
       "latitude": "-12.17319000",
-      "longitude": "-75.16169000"
+      "longitude": "-75.16169000",
+      "locales": [
+         {
+            "AR": "مقاطعة هوانكايو"
+         }
+      ]
    },
    {
       "name": "Provincia de Jauja",
       "countryCode": "PE",
       "stateCode": "JUN",
       "latitude": "-11.72600000",
-      "longitude": "-75.54700000"
+      "longitude": "-75.54700000",
+      "locales": [
+         {
+            "AR": "مقاطعة دي خاوجا"
+         }
+      ]
    },
    {
       "name": "Provincia de Junín",
       "countryCode": "PE",
       "stateCode": "JUN",
       "latitude": "-11.08333000",
-      "longitude": "-76.00000000"
+      "longitude": "-76.00000000",
+      "locales": [
+         {
+            "AR": "مقاطعة دي جونين"
+         }
+      ]
    },
    {
       "name": "Provincia de Satipo",
       "countryCode": "PE",
       "stateCode": "JUN",
       "latitude": "-11.50000000",
-      "longitude": "-74.25000000"
+      "longitude": "-74.25000000",
+      "locales": [
+         {
+            "AR": "مقاطعة دي ساتيبو"
+         }
+      ]
    },
    {
       "name": "Provincia de Tarma",
       "countryCode": "PE",
       "stateCode": "JUN",
       "latitude": "-11.40562000",
-      "longitude": "-75.69129000"
+      "longitude": "-75.69129000",
+      "locales": [
+         {
+            "AR": "مقاطعة دي تارما"
+         }
+      ]
    },
    {
       "name": "Provincia de Yauli",
       "countryCode": "PE",
       "stateCode": "JUN",
       "latitude": "-11.66667000",
-      "longitude": "-76.16667000"
+      "longitude": "-76.16667000",
+      "locales": [
+         {
+            "AR": "مقاطعة دي ياولي"
+         }
+      ]
    },
    {
       "name": "San Agustin",
       "countryCode": "PE",
       "stateCode": "JUN",
       "latitude": "-11.97195000",
-      "longitude": "-75.25562000"
+      "longitude": "-75.25562000",
+      "locales": [
+         {
+            "AR": "سان أوجستين"
+         }
+      ]
    },
    {
       "name": "San Jerónimo",
       "countryCode": "PE",
       "stateCode": "JUN",
       "latitude": "-11.95591000",
-      "longitude": "-75.28411000"
+      "longitude": "-75.28411000",
+      "locales": [
+         {
+            "AR": "سان جيرونيمو"
+         }
+      ]
    },
    {
       "name": "San Pedro de Cajas",
       "countryCode": "PE",
       "stateCode": "JUN",
       "latitude": "-11.25061000",
-      "longitude": "-75.86116000"
+      "longitude": "-75.86116000",
+      "locales": [
+         {
+            "AR": "سان بيدرو دي كاجاس"
+         }
+      ]
    },
    {
       "name": "San Ramón",
       "countryCode": "PE",
       "stateCode": "JUN",
       "latitude": "-11.12417000",
-      "longitude": "-75.35733000"
+      "longitude": "-75.35733000",
+      "locales": [
+         {
+            "AR": "سان رامون"
+         }
+      ]
    },
    {
       "name": "Satipo",
       "countryCode": "PE",
       "stateCode": "JUN",
       "latitude": "-11.25222000",
-      "longitude": "-74.63861000"
+      "longitude": "-74.63861000",
+      "locales": [
+         {
+            "AR": "ساتيبو"
+         }
+      ]
    },
    {
       "name": "Sicaya",
       "countryCode": "PE",
       "stateCode": "JUN",
       "latitude": "-12.03333000",
-      "longitude": "-75.28333000"
+      "longitude": "-75.28333000",
+      "locales": [
+         {
+            "AR": "سيكايا"
+         }
+      ]
    },
    {
       "name": "Tarma",
       "countryCode": "PE",
       "stateCode": "JUN",
       "latitude": "-11.41899000",
-      "longitude": "-75.68992000"
+      "longitude": "-75.68992000",
+      "locales": [
+         {
+            "AR": "تارما"
+         }
+      ]
    }
 ]

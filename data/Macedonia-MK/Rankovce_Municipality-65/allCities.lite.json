@@ -2,6 +2,11 @@
    {
       "name": "Ранковце",
       "countryCode": "MK",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "رانكوفيتش"
+         }
+      ]
    }
 ]

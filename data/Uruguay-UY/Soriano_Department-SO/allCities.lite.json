@@ -2,36 +2,71 @@
    {
       "name": "Cardona",
       "countryCode": "UY",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "كاردونا"
+         }
+      ]
    },
    {
       "name": "Dolores",
       "countryCode": "UY",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "دولوريس"
+         }
+      ]
    },
    {
       "name": "José Enrique Rodó",
       "countryCode": "UY",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "خوسيه إنريكي رودو"
+         }
+      ]
    },
    {
       "name": "Mercedes",
       "countryCode": "UY",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "مرسيدس"
+         }
+      ]
    },
    {
       "name": "Palmitas",
       "countryCode": "UY",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "بالميتاس"
+         }
+      ]
    },
    {
       "name": "Santa Catalina",
       "countryCode": "UY",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "سانتا كاتالينا"
+         }
+      ]
    },
    {
       "name": "Villa Soriano",
       "countryCode": "UY",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "فيلا سوريانو"
+         }
+      ]
    }
 ]

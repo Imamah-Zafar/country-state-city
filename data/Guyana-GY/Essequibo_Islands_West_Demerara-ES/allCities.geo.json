@@ -4,13 +4,23 @@
       "countryCode": "GY",
       "stateCode": "ES",
       "latitude": "6.83712000",
-      "longitude": "-58.42941000"
+      "longitude": "-58.42941000",
+      "locales": [
+         {
+            "AR": "باريكا"
+         }
+      ]
    },
    {
       "name": "Vreed-en-Hoop",
       "countryCode": "GY",
       "stateCode": "ES",
       "latitude": "6.80927000",
-      "longitude": "-58.19798000"
+      "longitude": "-58.19798000",
+      "locales": [
+         {
+            "AR": "فريد أون هوب"
+         }
+      ]
    }
 ]

@@ -2,11 +2,21 @@
    {
       "name": "Bensonville",
       "countryCode": "LR",
-      "stateCode": "MO"
+      "stateCode": "MO",
+      "locales": [
+         {
+            "AR": "بينسونفيل"
+         }
+      ]
    },
    {
       "name": "Monrovia",
       "countryCode": "LR",
-      "stateCode": "MO"
+      "stateCode": "MO",
+      "locales": [
+         {
+            "AR": "مونروفيا"
+         }
+      ]
    }
 ]

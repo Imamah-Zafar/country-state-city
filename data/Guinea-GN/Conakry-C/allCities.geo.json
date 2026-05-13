@@ -4,13 +4,23 @@
       "countryCode": "GN",
       "stateCode": "C",
       "latitude": "9.53500000",
-      "longitude": "-13.68778000"
+      "longitude": "-13.68778000",
+      "locales": [
+         {
+            "AR": "كامايين"
+         }
+      ]
    },
    {
       "name": "Conakry",
       "countryCode": "GN",
       "stateCode": "C",
       "latitude": "9.53795000",
-      "longitude": "-13.67729000"
+      "longitude": "-13.67729000",
+      "locales": [
+         {
+            "AR": "كوناكري"
+         }
+      ]
    }
 ]

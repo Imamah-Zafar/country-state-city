@@ -2,51 +2,101 @@
    {
       "name": "Bogandé",
       "countryCode": "BF",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "بوغاندي"
+         }
+      ]
    },
    {
       "name": "Diapaga",
       "countryCode": "BF",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "دياباجا"
+         }
+      ]
    },
    {
       "name": "Fada N'gourma",
       "countryCode": "BF",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "فادا نجورما"
+         }
+      ]
    },
    {
       "name": "Gayéri",
       "countryCode": "BF",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "غايري"
+         }
+      ]
    },
    {
       "name": "Gnagna Province",
       "countryCode": "BF",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "مقاطعة غنانا"
+         }
+      ]
    },
    {
       "name": "Pama",
       "countryCode": "BF",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "باما"
+         }
+      ]
    },
    {
       "name": "Province de la Komandjoari",
       "countryCode": "BF",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "مقاطعة دي لا كوماندجوري"
+         }
+      ]
    },
    {
       "name": "Province de la Kompienga",
       "countryCode": "BF",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "مقاطعة دي لا كومبينجا"
+         }
+      ]
    },
    {
       "name": "Province de la Tapoa",
       "countryCode": "BF",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "مقاطعة دي لا تابوا"
+         }
+      ]
    },
    {
       "name": "Province du Gourma",
       "countryCode": "BF",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "مقاطعة دو جورما"
+         }
+      ]
    }
 ]

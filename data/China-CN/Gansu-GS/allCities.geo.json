@@ -4,139 +4,239 @@
       "countryCode": "CN",
       "stateCode": "GS",
       "latitude": "36.54696000",
-      "longitude": "104.17023000"
+      "longitude": "104.17023000",
+      "locales": [
+         {
+            "AR": "بايين"
+         }
+      ]
    },
    {
       "name": "Beidao",
       "countryCode": "CN",
       "stateCode": "GS",
       "latitude": "34.56861000",
-      "longitude": "105.89333000"
+      "longitude": "105.89333000",
+      "locales": [
+         {
+            "AR": "بيداو"
+         }
+      ]
    },
    {
       "name": "Dingxi Shi",
       "countryCode": "CN",
       "stateCode": "GS",
       "latitude": "35.03710000",
-      "longitude": "104.38623000"
+      "longitude": "104.38623000",
+      "locales": [
+         {
+            "AR": "دينغشي شي"
+         }
+      ]
    },
    {
       "name": "Hezuo",
       "countryCode": "CN",
       "stateCode": "GS",
       "latitude": "34.98556000",
-      "longitude": "102.90944000"
+      "longitude": "102.90944000",
+      "locales": [
+         {
+            "AR": "هيزو"
+         }
+      ]
    },
    {
       "name": "Jiayuguan",
       "countryCode": "CN",
       "stateCode": "GS",
       "latitude": "39.81121000",
-      "longitude": "98.28618000"
+      "longitude": "98.28618000",
+      "locales": [
+         {
+            "AR": "جيايوقوان"
+         }
+      ]
    },
    {
       "name": "Jinchang",
       "countryCode": "CN",
       "stateCode": "GS",
       "latitude": "38.50062000",
-      "longitude": "102.19379000"
+      "longitude": "102.19379000",
+      "locales": [
+         {
+            "AR": "جينتشانغ"
+         }
+      ]
    },
    {
       "name": "Jiuquan",
       "countryCode": "CN",
       "stateCode": "GS",
       "latitude": "39.74318000",
-      "longitude": "98.51736000"
+      "longitude": "98.51736000",
+      "locales": [
+         {
+            "AR": "جيوتشيوان"
+         }
+      ]
    },
    {
       "name": "Lanzhou",
       "countryCode": "CN",
       "stateCode": "GS",
       "latitude": "36.05701000",
-      "longitude": "103.83987000"
+      "longitude": "103.83987000",
+      "locales": [
+         {
+            "AR": "لانتشو"
+         }
+      ]
    },
    {
       "name": "Laojunmiao",
       "countryCode": "CN",
       "stateCode": "GS",
       "latitude": "39.83333000",
-      "longitude": "97.73333000"
+      "longitude": "97.73333000",
+      "locales": [
+         {
+            "AR": "لاوجونمياو"
+         }
+      ]
    },
    {
       "name": "Linxia Chengguanzhen",
       "countryCode": "CN",
       "stateCode": "GS",
       "latitude": "35.60028000",
-      "longitude": "103.20639000"
+      "longitude": "103.20639000",
+      "locales": [
+         {
+            "AR": "لينكسيا تشينغقوانزين"
+         }
+      ]
    },
    {
       "name": "Linxia Huizu Zizhizhou",
       "countryCode": "CN",
       "stateCode": "GS",
       "latitude": "35.66597000",
-      "longitude": "103.24080000"
+      "longitude": "103.24080000",
+      "locales": [
+         {
+            "AR": "لينشيا هويزو زيزهيتشو"
+         }
+      ]
    },
    {
       "name": "Longnan Shi",
       "countryCode": "CN",
       "stateCode": "GS",
       "latitude": "33.53451000",
-      "longitude": "105.34947000"
+      "longitude": "105.34947000",
+      "locales": [
+         {
+            "AR": "لوننان شي"
+         }
+      ]
    },
    {
       "name": "Mawu",
       "countryCode": "CN",
       "stateCode": "GS",
       "latitude": "34.42639000",
-      "longitude": "104.91472000"
+      "longitude": "104.91472000",
+      "locales": [
+         {
+            "AR": "ماو"
+         }
+      ]
    },
    {
       "name": "Pingliang",
       "countryCode": "CN",
       "stateCode": "GS",
       "latitude": "35.53917000",
-      "longitude": "106.68611000"
+      "longitude": "106.68611000",
+      "locales": [
+         {
+            "AR": "بينجليانج"
+         }
+      ]
    },
    {
       "name": "Qincheng",
       "countryCode": "CN",
       "stateCode": "GS",
       "latitude": "34.58028000",
-      "longitude": "105.72722000"
+      "longitude": "105.72722000",
+      "locales": [
+         {
+            "AR": "تشينتشنغ"
+         }
+      ]
    },
    {
       "name": "Qingyang Shi",
       "countryCode": "CN",
       "stateCode": "GS",
       "latitude": "36.23598000",
-      "longitude": "107.58113000"
+      "longitude": "107.58113000",
+      "locales": [
+         {
+            "AR": "تشينغيانغ شي"
+         }
+      ]
    },
    {
       "name": "Tianshui",
       "countryCode": "CN",
       "stateCode": "GS",
       "latitude": "34.57952000",
-      "longitude": "105.74238000"
+      "longitude": "105.74238000",
+      "locales": [
+         {
+            "AR": "تيانشوي"
+         }
+      ]
    },
    {
       "name": "Wuwei",
       "countryCode": "CN",
       "stateCode": "GS",
       "latitude": "37.92672000",
-      "longitude": "102.63202000"
+      "longitude": "102.63202000",
+      "locales": [
+         {
+            "AR": "ووي"
+         }
+      ]
    },
    {
       "name": "Zhangye",
       "countryCode": "CN",
       "stateCode": "GS",
       "latitude": "38.93417000",
-      "longitude": "100.45167000"
+      "longitude": "100.45167000",
+      "locales": [
+         {
+            "AR": "تشانغي"
+         }
+      ]
    },
    {
       "name": "Zhangye Shi",
       "countryCode": "CN",
       "stateCode": "GS",
       "latitude": "39.12183000",
-      "longitude": "99.92495000"
+      "longitude": "99.92495000",
+      "locales": [
+         {
+            "AR": "تشانغي شي"
+         }
+      ]
    }
 ]

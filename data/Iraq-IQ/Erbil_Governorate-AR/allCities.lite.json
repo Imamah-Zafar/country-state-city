@@ -2,31 +2,61 @@
    {
       "name": "Arbil",
       "countryCode": "IQ",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "اربيل"
+         }
+      ]
    },
    {
       "name": "Erbil",
       "countryCode": "IQ",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "اربيل"
+         }
+      ]
    },
    {
       "name": "Koysinceq",
       "countryCode": "IQ",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "كويسينسك"
+         }
+      ]
    },
    {
       "name": "Ruwāndiz",
       "countryCode": "IQ",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "روانديز"
+         }
+      ]
    },
    {
       "name": "Shaqlāwah",
       "countryCode": "IQ",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "شقلاوة"
+         }
+      ]
    },
    {
       "name": "Soran",
       "countryCode": "IQ",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "سوران"
+         }
+      ]
    }
 ]

@@ -2,66 +2,131 @@
    {
       "name": "Brussels-Capital Region",
       "isoCode": "BRU",
-      "countryCode": "BE"
+      "countryCode": "BE",
+      "locales": [
+         {
+            "AR": "منطقة العاصمة بروكسل"
+         }
+      ]
    },
    {
       "name": "Antwerp",
       "isoCode": "VAN",
-      "countryCode": "BE"
+      "countryCode": "BE",
+      "locales": [
+         {
+            "AR": "أنتويرب"
+         }
+      ]
    },
    {
       "name": "Flemish Brabant",
       "isoCode": "VBR",
-      "countryCode": "BE"
+      "countryCode": "BE",
+      "locales": [
+         {
+            "AR": "الفلمنكية برابانت"
+         }
+      ]
    },
    {
       "name": "Flanders",
       "isoCode": "VLG",
-      "countryCode": "BE"
+      "countryCode": "BE",
+      "locales": [
+         {
+            "AR": "فلاندرز"
+         }
+      ]
    },
    {
       "name": "Limburg",
       "isoCode": "VLI",
-      "countryCode": "BE"
+      "countryCode": "BE",
+      "locales": [
+         {
+            "AR": "ليمبورغ"
+         }
+      ]
    },
    {
       "name": "East Flanders",
       "isoCode": "VOV",
-      "countryCode": "BE"
+      "countryCode": "BE",
+      "locales": [
+         {
+            "AR": "فلاندرز الشرقية"
+         }
+      ]
    },
    {
       "name": "West Flanders",
       "isoCode": "VWV",
-      "countryCode": "BE"
+      "countryCode": "BE",
+      "locales": [
+         {
+            "AR": "فلاندرز الغربية"
+         }
+      ]
    },
    {
       "name": "Wallonia",
       "isoCode": "WAL",
-      "countryCode": "BE"
+      "countryCode": "BE",
+      "locales": [
+         {
+            "AR": "والونيا"
+         }
+      ]
    },
    {
       "name": "Walloon Brabant",
       "isoCode": "WBR",
-      "countryCode": "BE"
+      "countryCode": "BE",
+      "locales": [
+         {
+            "AR": "والون برابانت"
+         }
+      ]
    },
    {
       "name": "Hainaut",
       "isoCode": "WHT",
-      "countryCode": "BE"
+      "countryCode": "BE",
+      "locales": [
+         {
+            "AR": "هينو"
+         }
+      ]
    },
    {
       "name": "Liège",
       "isoCode": "WLG",
-      "countryCode": "BE"
+      "countryCode": "BE",
+      "locales": [
+         {
+            "AR": "لييج"
+         }
+      ]
    },
    {
       "name": "Luxembourg",
       "isoCode": "WLX",
-      "countryCode": "BE"
+      "countryCode": "BE",
+      "locales": [
+         {
+            "AR": "لوكسمبورغ"
+         }
+      ]
    },
    {
       "name": "Namur",
       "isoCode": "WNA",
-      "countryCode": "BE"
+      "countryCode": "BE",
+      "locales": [
+         {
+            "AR": "نامور"
+         }
+      ]
    }
 ]

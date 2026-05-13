@@ -2,41 +2,81 @@
    {
       "name": "Australian Capital Territory",
       "isoCode": "ACT",
-      "countryCode": "AU"
+      "countryCode": "AU",
+      "locales": [
+         {
+            "AR": "إقليم العاصمة الأسترالية"
+         }
+      ]
    },
    {
       "name": "New South Wales",
       "isoCode": "NSW",
-      "countryCode": "AU"
+      "countryCode": "AU",
+      "locales": [
+         {
+            "AR": "نيو ساوث ويلز"
+         }
+      ]
    },
    {
       "name": "Northern Territory",
       "isoCode": "NT",
-      "countryCode": "AU"
+      "countryCode": "AU",
+      "locales": [
+         {
+            "AR": "الإقليم الشمالي"
+         }
+      ]
    },
    {
       "name": "Queensland",
       "isoCode": "QLD",
-      "countryCode": "AU"
+      "countryCode": "AU",
+      "locales": [
+         {
+            "AR": "كوينزلاند"
+         }
+      ]
    },
    {
       "name": "South Australia",
       "isoCode": "SA",
-      "countryCode": "AU"
+      "countryCode": "AU",
+      "locales": [
+         {
+            "AR": "جنوب أستراليا"
+         }
+      ]
    },
    {
       "name": "Tasmania",
       "isoCode": "TAS",
-      "countryCode": "AU"
+      "countryCode": "AU",
+      "locales": [
+         {
+            "AR": "تسمانيا"
+         }
+      ]
    },
    {
       "name": "Victoria",
       "isoCode": "VIC",
-      "countryCode": "AU"
+      "countryCode": "AU",
+      "locales": [
+         {
+            "AR": "فيكتوريا"
+         }
+      ]
    },
    {
       "name": "Western Australia",
       "isoCode": "WA",
-      "countryCode": "AU"
+      "countryCode": "AU",
+      "locales": [
+         {
+            "AR": "أستراليا الغربية"
+         }
+      ]
    }
 ]

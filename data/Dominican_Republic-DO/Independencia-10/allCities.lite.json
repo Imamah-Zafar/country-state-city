@@ -2,36 +2,71 @@
    {
       "name": "Cristóbal",
       "countryCode": "DO",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "كريستوبال"
+         }
+      ]
    },
    {
       "name": "Duvergé",
       "countryCode": "DO",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "دوفيرجي"
+         }
+      ]
    },
    {
       "name": "Guayabal",
       "countryCode": "DO",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "غوايابال"
+         }
+      ]
    },
    {
       "name": "Jimaní",
       "countryCode": "DO",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "جيماني"
+         }
+      ]
    },
    {
       "name": "La Descubierta",
       "countryCode": "DO",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "لا ديسكوبيرتا"
+         }
+      ]
    },
    {
       "name": "Mella",
       "countryCode": "DO",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "ميلا"
+         }
+      ]
    },
    {
       "name": "Postrer Río",
       "countryCode": "DO",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "بوسترير ريو"
+         }
+      ]
    }
 ]

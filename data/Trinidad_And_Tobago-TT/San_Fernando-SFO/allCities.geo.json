@@ -4,20 +4,35 @@
       "countryCode": "TT",
       "stateCode": "SFO",
       "latitude": "10.30618000",
-      "longitude": "-61.44671000"
+      "longitude": "-61.44671000",
+      "locales": [
+         {
+            "AR": "مارابيلا"
+         }
+      ]
    },
    {
       "name": "Mon Repos",
       "countryCode": "TT",
       "stateCode": "SFO",
       "latitude": "10.27979000",
-      "longitude": "-61.44590000"
+      "longitude": "-61.44590000",
+      "locales": [
+         {
+            "AR": "مون ريبوس"
+         }
+      ]
    },
    {
       "name": "San Fernando",
       "countryCode": "TT",
       "stateCode": "SFO",
       "latitude": "10.27969000",
-      "longitude": "-61.46835000"
+      "longitude": "-61.46835000",
+      "locales": [
+         {
+            "AR": "سان فرناندو"
+         }
+      ]
    }
 ]

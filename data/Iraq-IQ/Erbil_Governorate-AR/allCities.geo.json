@@ -4,41 +4,71 @@
       "countryCode": "IQ",
       "stateCode": "AR",
       "latitude": "36.19070000",
-      "longitude": "44.00947000"
+      "longitude": "44.00947000",
+      "locales": [
+         {
+            "AR": "اربيل"
+         }
+      ]
    },
    {
       "name": "Erbil",
       "countryCode": "IQ",
       "stateCode": "AR",
       "latitude": "36.18333000",
-      "longitude": "44.01193000"
+      "longitude": "44.01193000",
+      "locales": [
+         {
+            "AR": "اربيل"
+         }
+      ]
    },
    {
       "name": "Koysinceq",
       "countryCode": "IQ",
       "stateCode": "AR",
       "latitude": "36.08289000",
-      "longitude": "44.62873000"
+      "longitude": "44.62873000",
+      "locales": [
+         {
+            "AR": "كويسينسك"
+         }
+      ]
    },
    {
       "name": "Ruwāndiz",
       "countryCode": "IQ",
       "stateCode": "AR",
       "latitude": "36.61207000",
-      "longitude": "44.52372000"
+      "longitude": "44.52372000",
+      "locales": [
+         {
+            "AR": "روانديز"
+         }
+      ]
    },
    {
       "name": "Shaqlāwah",
       "countryCode": "IQ",
       "stateCode": "AR",
       "latitude": "36.40422000",
-      "longitude": "44.32563000"
+      "longitude": "44.32563000",
+      "locales": [
+         {
+            "AR": "شقلاوة"
+         }
+      ]
    },
    {
       "name": "Soran",
       "countryCode": "IQ",
       "stateCode": "AR",
       "latitude": "36.65320000",
-      "longitude": "44.54407000"
+      "longitude": "44.54407000",
+      "locales": [
+         {
+            "AR": "سوران"
+         }
+      ]
    }
 ]

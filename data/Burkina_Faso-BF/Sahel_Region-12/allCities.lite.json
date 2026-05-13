@@ -2,36 +2,71 @@
    {
       "name": "Djibo",
       "countryCode": "BF",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "جيبو"
+         }
+      ]
    },
    {
       "name": "Dori",
       "countryCode": "BF",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "دوري"
+         }
+      ]
    },
    {
       "name": "Gorom-Gorom",
       "countryCode": "BF",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "جوروم جوروم"
+         }
+      ]
    },
    {
       "name": "Province de l’Oudalan",
       "countryCode": "BF",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "مقاطعة دي لودالان"
+         }
+      ]
    },
    {
       "name": "Province du Soum",
       "countryCode": "BF",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "مقاطعة دو سوم"
+         }
+      ]
    },
    {
       "name": "Province du Séno",
       "countryCode": "BF",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "مقاطعة دو سينو"
+         }
+      ]
    },
    {
       "name": "Province du Yagha",
       "countryCode": "BF",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "مقاطعة دو ياغا"
+         }
+      ]
    }
 ]

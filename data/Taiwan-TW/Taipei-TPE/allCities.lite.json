@@ -2,21 +2,41 @@
    {
       "name": "Banqiao",
       "countryCode": "TW",
-      "stateCode": "TPE"
+      "stateCode": "TPE",
+      "locales": [
+         {
+            "AR": "بانكياو"
+         }
+      ]
    },
    {
       "name": "Jiufen",
       "countryCode": "TW",
-      "stateCode": "TPE"
+      "stateCode": "TPE",
+      "locales": [
+         {
+            "AR": "جوفين"
+         }
+      ]
    },
    {
       "name": "Taipei",
       "countryCode": "TW",
-      "stateCode": "TPE"
+      "stateCode": "TPE",
+      "locales": [
+         {
+            "AR": "تايبيه"
+         }
+      ]
    },
    {
       "name": "Taipei City",
       "countryCode": "TW",
-      "stateCode": "TPE"
+      "stateCode": "TPE",
+      "locales": [
+         {
+            "AR": "مدينة تايبيه"
+         }
+      ]
    }
 ]

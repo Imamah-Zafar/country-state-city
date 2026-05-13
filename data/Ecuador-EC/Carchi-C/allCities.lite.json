@@ -2,16 +2,31 @@
    {
       "name": "El Ángel",
       "countryCode": "EC",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "الملاك"
+         }
+      ]
    },
    {
       "name": "San Gabriel",
       "countryCode": "EC",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "سان غابرييل"
+         }
+      ]
    },
    {
       "name": "Tulcán",
       "countryCode": "EC",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "تولكان"
+         }
+      ]
    }
 ]

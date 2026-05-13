@@ -2,56 +2,111 @@
    {
       "name": "Aragatsotn Region",
       "isoCode": "AG",
-      "countryCode": "AM"
+      "countryCode": "AM",
+      "locales": [
+         {
+            "AR": "منطقة أراغاتسوتن"
+         }
+      ]
    },
    {
       "name": "Ararat Province",
       "isoCode": "AR",
-      "countryCode": "AM"
+      "countryCode": "AM",
+      "locales": [
+         {
+            "AR": "محافظة أرارات"
+         }
+      ]
    },
    {
       "name": "Armavir Region",
       "isoCode": "AV",
-      "countryCode": "AM"
+      "countryCode": "AM",
+      "locales": [
+         {
+            "AR": "منطقة أرمافير"
+         }
+      ]
    },
    {
       "name": "Yerevan",
       "isoCode": "ER",
-      "countryCode": "AM"
+      "countryCode": "AM",
+      "locales": [
+         {
+            "AR": "يريفان"
+         }
+      ]
    },
    {
       "name": "Gegharkunik Province",
       "isoCode": "GR",
-      "countryCode": "AM"
+      "countryCode": "AM",
+      "locales": [
+         {
+            "AR": "مقاطعة جيجاركونيك"
+         }
+      ]
    },
    {
       "name": "Kotayk Region",
       "isoCode": "KT",
-      "countryCode": "AM"
+      "countryCode": "AM",
+      "locales": [
+         {
+            "AR": "منطقة كوتايك"
+         }
+      ]
    },
    {
       "name": "Lori Region",
       "isoCode": "LO",
-      "countryCode": "AM"
+      "countryCode": "AM",
+      "locales": [
+         {
+            "AR": "منطقة لوري"
+         }
+      ]
    },
    {
       "name": "Shirak Region",
       "isoCode": "SH",
-      "countryCode": "AM"
+      "countryCode": "AM",
+      "locales": [
+         {
+            "AR": "منطقة شيراك"
+         }
+      ]
    },
    {
       "name": "Syunik Province",
       "isoCode": "SU",
-      "countryCode": "AM"
+      "countryCode": "AM",
+      "locales": [
+         {
+            "AR": "مقاطعة سيونيك"
+         }
+      ]
    },
    {
       "name": "Tavush Region",
       "isoCode": "TV",
-      "countryCode": "AM"
+      "countryCode": "AM",
+      "locales": [
+         {
+            "AR": "منطقة تافوش"
+         }
+      ]
    },
    {
       "name": "Vayots Dzor Region",
       "isoCode": "VD",
-      "countryCode": "AM"
+      "countryCode": "AM",
+      "locales": [
+         {
+            "AR": "منطقة فايوتس دزور"
+         }
+      ]
    }
 ]

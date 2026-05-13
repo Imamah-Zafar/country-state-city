@@ -4,41 +4,71 @@
       "countryCode": "CI",
       "stateCode": "ZZ",
       "latitude": "8.04020000",
-      "longitude": "-2.80003000"
+      "longitude": "-2.80003000",
+      "locales": [
+         {
+            "AR": "بوندوكو"
+         }
+      ]
    },
    {
       "name": "Bouna",
       "countryCode": "CI",
       "stateCode": "ZZ",
       "latitude": "9.26927000",
-      "longitude": "-2.99510000"
+      "longitude": "-2.99510000",
+      "locales": [
+         {
+            "AR": "بونا"
+         }
+      ]
    },
    {
       "name": "Bounkani",
       "countryCode": "CI",
       "stateCode": "ZZ",
       "latitude": "9.47841000",
-      "longitude": "-3.31238000"
+      "longitude": "-3.31238000",
+      "locales": [
+         {
+            "AR": "بونكاني"
+         }
+      ]
    },
    {
       "name": "Gontougo",
       "countryCode": "CI",
       "stateCode": "ZZ",
       "latitude": "7.87132000",
-      "longitude": "-3.07068000"
+      "longitude": "-3.07068000",
+      "locales": [
+         {
+            "AR": "جونتوغو"
+         }
+      ]
    },
    {
       "name": "Sinfra",
       "countryCode": "CI",
       "stateCode": "ZZ",
       "latitude": "6.62103000",
-      "longitude": "-5.91144000"
+      "longitude": "-5.91144000",
+      "locales": [
+         {
+            "AR": "سينفرا"
+         }
+      ]
    },
    {
       "name": "Tanda",
       "countryCode": "CI",
       "stateCode": "ZZ",
       "latitude": "7.80335000",
-      "longitude": "-3.16832000"
+      "longitude": "-3.16832000",
+      "locales": [
+         {
+            "AR": "تاندا"
+         }
+      ]
    }
 ]

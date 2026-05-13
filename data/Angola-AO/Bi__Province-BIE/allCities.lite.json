@@ -2,21 +2,41 @@
    {
       "name": "Camacupa",
       "countryCode": "AO",
-      "stateCode": "BIE"
+      "stateCode": "BIE",
+      "locales": [
+         {
+            "AR": "كاماكوبا"
+         }
+      ]
    },
    {
       "name": "Catabola",
       "countryCode": "AO",
-      "stateCode": "BIE"
+      "stateCode": "BIE",
+      "locales": [
+         {
+            "AR": "كاتابولا"
+         }
+      ]
    },
    {
       "name": "Chissamba",
       "countryCode": "AO",
-      "stateCode": "BIE"
+      "stateCode": "BIE",
+      "locales": [
+         {
+            "AR": "تشيسامبا"
+         }
+      ]
    },
    {
       "name": "Cuito",
       "countryCode": "AO",
-      "stateCode": "BIE"
+      "stateCode": "BIE",
+      "locales": [
+         {
+            "AR": "كويتو"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Addis Ababa",
       "countryCode": "ET",
-      "stateCode": "AA"
+      "stateCode": "AA",
+      "locales": [
+         {
+            "AR": "أديس أبابا"
+         }
+      ]
    }
 ]

@@ -4,20 +4,35 @@
       "countryCode": "MY",
       "stateCode": "09",
       "latitude": "6.44140000",
-      "longitude": "100.19862000"
+      "longitude": "100.19862000",
+      "locales": [
+         {
+            "AR": "كانجار"
+         }
+      ]
    },
    {
       "name": "Kuala Perlis",
       "countryCode": "MY",
       "stateCode": "09",
       "latitude": "6.40000000",
-      "longitude": "100.13333000"
+      "longitude": "100.13333000",
+      "locales": [
+         {
+            "AR": "كوالا بيرليس"
+         }
+      ]
    },
    {
       "name": "Pantai Cenang",
       "countryCode": "MY",
       "stateCode": "09",
       "latitude": "6.29369000",
-      "longitude": "99.72786000"
+      "longitude": "99.72786000",
+      "locales": [
+         {
+            "AR": "بانتاي سينانج"
+         }
+      ]
    }
 ]

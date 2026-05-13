@@ -4,55 +4,95 @@
       "isoCode": "1",
       "countryCode": "IS",
       "latitude": "38.56569570",
-      "longitude": "-92.18169490"
+      "longitude": "-92.18169490",
+      "locales": [
+         {
+            "AR": "منطقة العاصمة"
+         }
+      ]
    },
    {
       "name": "Southern Peninsula Region",
       "isoCode": "2",
       "countryCode": "IS",
       "latitude": "63.91548030",
-      "longitude": "-22.36496670"
+      "longitude": "-22.36496670",
+      "locales": [
+         {
+            "AR": "منطقة شبه الجزيرة الجنوبية"
+         }
+      ]
    },
    {
       "name": "Western Region",
       "isoCode": "3",
       "countryCode": "IS",
       "latitude": null,
-      "longitude": null
+      "longitude": null,
+      "locales": [
+         {
+            "AR": "المنطقة الغربية"
+         }
+      ]
    },
    {
       "name": "Westfjords",
       "isoCode": "4",
       "countryCode": "IS",
       "latitude": "65.91961500",
-      "longitude": "-21.88117640"
+      "longitude": "-21.88117640",
+      "locales": [
+         {
+            "AR": "المضايق الغربية"
+         }
+      ]
    },
    {
       "name": "Northwestern Region",
       "isoCode": "5",
       "countryCode": "IS",
       "latitude": "41.91339320",
-      "longitude": "-73.04716880"
+      "longitude": "-73.04716880",
+      "locales": [
+         {
+            "AR": "المنطقة الشمالية الغربية"
+         }
+      ]
    },
    {
       "name": "Northeastern Region",
       "isoCode": "6",
       "countryCode": "IS",
       "latitude": "43.29942850",
-      "longitude": "-74.21793260"
+      "longitude": "-74.21793260",
+      "locales": [
+         {
+            "AR": "المنطقة الشمالية الشرقية"
+         }
+      ]
    },
    {
       "name": "Eastern Region",
       "isoCode": "7",
       "countryCode": "IS",
       "latitude": null,
-      "longitude": null
+      "longitude": null,
+      "locales": [
+         {
+            "AR": "المنطقة الشرقية"
+         }
+      ]
    },
    {
       "name": "Southern Region",
       "isoCode": "8",
       "countryCode": "IS",
       "latitude": null,
-      "longitude": null
+      "longitude": null,
+      "locales": [
+         {
+            "AR": "المنطقة الجنوبية"
+         }
+      ]
    }
 ]

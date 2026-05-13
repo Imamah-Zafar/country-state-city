@@ -2,26 +2,51 @@
    {
       "name": "Koani",
       "countryCode": "TZ",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "كوني"
+         }
+      ]
    },
    {
       "name": "Koani Ndogo",
       "countryCode": "TZ",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "كواني ندوغو"
+         }
+      ]
    },
    {
       "name": "Mahonda",
       "countryCode": "TZ",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "ماهوندا"
+         }
+      ]
    },
    {
       "name": "Nganane",
       "countryCode": "TZ",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "نجاناني"
+         }
+      ]
    },
    {
       "name": "Sokoni",
       "countryCode": "TZ",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "سوكوني"
+         }
+      ]
    }
 ]

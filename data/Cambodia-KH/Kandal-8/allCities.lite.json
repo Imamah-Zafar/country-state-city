@@ -2,16 +2,31 @@
    {
       "name": "Krŏng Ta Khmau",
       "countryCode": "KH",
-      "stateCode": "8"
+      "stateCode": "8",
+      "locales": [
+         {
+            "AR": "كرونج تا خامو"
+         }
+      ]
    },
    {
       "name": "Srŏk Khsăch Kândal",
       "countryCode": "KH",
-      "stateCode": "8"
+      "stateCode": "8",
+      "locales": [
+         {
+            "AR": "سروك خساش كاندال"
+         }
+      ]
    },
    {
       "name": "Ta Khmau",
       "countryCode": "KH",
-      "stateCode": "8"
+      "stateCode": "8",
+      "locales": [
+         {
+            "AR": "تاخماو"
+         }
+      ]
    }
 ]

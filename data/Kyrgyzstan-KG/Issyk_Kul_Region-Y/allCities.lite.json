@@ -2,36 +2,71 @@
    {
       "name": "Ak-Suu",
       "countryCode": "KG",
-      "stateCode": "Y"
+      "stateCode": "Y",
+      "locales": [
+         {
+            "AR": "آك سو"
+         }
+      ]
    },
    {
       "name": "Balykchy",
       "countryCode": "KG",
-      "stateCode": "Y"
+      "stateCode": "Y",
+      "locales": [
+         {
+            "AR": "باليكتشي"
+         }
+      ]
    },
    {
       "name": "Cholpon-Ata",
       "countryCode": "KG",
-      "stateCode": "Y"
+      "stateCode": "Y",
+      "locales": [
+         {
+            "AR": "شولبون آتا"
+         }
+      ]
    },
    {
       "name": "Kadzhi-Say",
       "countryCode": "KG",
-      "stateCode": "Y"
+      "stateCode": "Y",
+      "locales": [
+         {
+            "AR": "كادجي قل"
+         }
+      ]
    },
    {
       "name": "Karakol",
       "countryCode": "KG",
-      "stateCode": "Y"
+      "stateCode": "Y",
+      "locales": [
+         {
+            "AR": "كاراكول"
+         }
+      ]
    },
    {
       "name": "Kyzyl-Suu",
       "countryCode": "KG",
-      "stateCode": "Y"
+      "stateCode": "Y",
+      "locales": [
+         {
+            "AR": "كيزيل سو"
+         }
+      ]
    },
    {
       "name": "Tyup",
       "countryCode": "KG",
-      "stateCode": "Y"
+      "stateCode": "Y",
+      "locales": [
+         {
+            "AR": "نوع"
+         }
+      ]
    }
 ]

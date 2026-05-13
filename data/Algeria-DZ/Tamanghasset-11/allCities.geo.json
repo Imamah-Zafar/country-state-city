@@ -4,13 +4,23 @@
       "countryCode": "DZ",
       "stateCode": "11",
       "latitude": "27.19351000",
-      "longitude": "2.46069000"
+      "longitude": "2.46069000",
+      "locales": [
+         {
+            "AR": "اين صلاح"
+         }
+      ]
    },
    {
       "name": "Tamanrasset",
       "countryCode": "DZ",
       "stateCode": "11",
       "latitude": "22.78500000",
-      "longitude": "5.52278000"
+      "longitude": "5.52278000",
+      "locales": [
+         {
+            "AR": "تمنراست"
+         }
+      ]
    }
 ]

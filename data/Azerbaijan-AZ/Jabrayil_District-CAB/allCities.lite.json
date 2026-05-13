@@ -2,6 +2,11 @@
    {
       "name": "Jebrail",
       "countryCode": "AZ",
-      "stateCode": "CAB"
+      "stateCode": "CAB",
+      "locales": [
+         {
+            "AR": "جبرائيل"
+         }
+      ]
    }
 ]

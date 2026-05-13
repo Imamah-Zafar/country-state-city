@@ -2,71 +2,141 @@
    {
       "name": "Amphoe Chiang Kham",
       "countryCode": "TH",
-      "stateCode": "56"
+      "stateCode": "56",
+      "locales": [
+         {
+            "AR": "أمفو شيانج خام"
+         }
+      ]
    },
    {
       "name": "Amphoe Chiang Muan",
       "countryCode": "TH",
-      "stateCode": "56"
+      "stateCode": "56",
+      "locales": [
+         {
+            "AR": "أمفوي شيانج موان"
+         }
+      ]
    },
    {
       "name": "Amphoe Chun",
       "countryCode": "TH",
-      "stateCode": "56"
+      "stateCode": "56",
+      "locales": [
+         {
+            "AR": "أمفو تشون"
+         }
+      ]
    },
    {
       "name": "Amphoe Dok Kham Tai",
       "countryCode": "TH",
-      "stateCode": "56"
+      "stateCode": "56",
+      "locales": [
+         {
+            "AR": "أمفو دوك خام تاي"
+         }
+      ]
    },
    {
       "name": "Amphoe Mae Chai",
       "countryCode": "TH",
-      "stateCode": "56"
+      "stateCode": "56",
+      "locales": [
+         {
+            "AR": "أمفو ماي تشاي"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Phayao",
       "countryCode": "TH",
-      "stateCode": "56"
+      "stateCode": "56",
+      "locales": [
+         {
+            "AR": "أمفوي موينج فاياو"
+         }
+      ]
    },
    {
       "name": "Amphoe Phu Kam Yao",
       "countryCode": "TH",
-      "stateCode": "56"
+      "stateCode": "56",
+      "locales": [
+         {
+            "AR": "أمفوي فو كام ياو"
+         }
+      ]
    },
    {
       "name": "Amphoe Phu Sang",
       "countryCode": "TH",
-      "stateCode": "56"
+      "stateCode": "56",
+      "locales": [
+         {
+            "AR": "أمفوي فو سانغ"
+         }
+      ]
    },
    {
       "name": "Amphoe Pong",
       "countryCode": "TH",
-      "stateCode": "56"
+      "stateCode": "56",
+      "locales": [
+         {
+            "AR": "أمفو بونج"
+         }
+      ]
    },
    {
       "name": "Chiang Kham",
       "countryCode": "TH",
-      "stateCode": "56"
+      "stateCode": "56",
+      "locales": [
+         {
+            "AR": "شيانغ خام"
+         }
+      ]
    },
    {
       "name": "Dok Kham Tai",
       "countryCode": "TH",
-      "stateCode": "56"
+      "stateCode": "56",
+      "locales": [
+         {
+            "AR": "دوك خام تاي"
+         }
+      ]
    },
    {
       "name": "Mae Chai",
       "countryCode": "TH",
-      "stateCode": "56"
+      "stateCode": "56",
+      "locales": [
+         {
+            "AR": "ماي تشاي"
+         }
+      ]
    },
    {
       "name": "Phayao",
       "countryCode": "TH",
-      "stateCode": "56"
+      "stateCode": "56",
+      "locales": [
+         {
+            "AR": "فاياو"
+         }
+      ]
    },
    {
       "name": "Pong",
       "countryCode": "TH",
-      "stateCode": "56"
+      "stateCode": "56",
+      "locales": [
+         {
+            "AR": "بونغ"
+         }
+      ]
    }
 ]

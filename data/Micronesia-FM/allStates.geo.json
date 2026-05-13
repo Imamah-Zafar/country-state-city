@@ -4,27 +4,47 @@
       "isoCode": "KSA",
       "countryCode": "FM",
       "latitude": "5.30956180",
-      "longitude": "162.98148770"
+      "longitude": "162.98148770",
+      "locales": [
+         {
+            "AR": "ولاية كوسراي"
+         }
+      ]
    },
    {
       "name": "Pohnpei State",
       "isoCode": "PNI",
       "countryCode": "FM",
       "latitude": "6.85412540",
-      "longitude": "158.26238220"
+      "longitude": "158.26238220",
+      "locales": [
+         {
+            "AR": "ولاية بوهنباي"
+         }
+      ]
    },
    {
       "name": "Chuuk State",
       "isoCode": "TRK",
       "countryCode": "FM",
       "latitude": "7.13867590",
-      "longitude": "151.55930650"
+      "longitude": "151.55930650",
+      "locales": [
+         {
+            "AR": "ولاية تشوك"
+         }
+      ]
    },
    {
       "name": "Yap State",
       "isoCode": "YAP",
       "countryCode": "FM",
       "latitude": "8.67164900",
-      "longitude": "142.84393350"
+      "longitude": "142.84393350",
+      "locales": [
+         {
+            "AR": "ولاية ياب"
+         }
+      ]
    }
 ]

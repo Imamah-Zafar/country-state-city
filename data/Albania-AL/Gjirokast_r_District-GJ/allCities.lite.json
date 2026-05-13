@@ -2,71 +2,141 @@
    {
       "name": "Bashkia Dropull",
       "countryCode": "AL",
-      "stateCode": "GJ"
+      "stateCode": "GJ",
+      "locales": [
+         {
+            "AR": "باشكيا دروبول"
+         }
+      ]
    },
    {
       "name": "Bashkia Kelcyrë",
       "countryCode": "AL",
-      "stateCode": "GJ"
+      "stateCode": "GJ",
+      "locales": [
+         {
+            "AR": "باشكيا كيلسيري"
+         }
+      ]
    },
    {
       "name": "Bashkia Libohovë",
       "countryCode": "AL",
-      "stateCode": "GJ"
+      "stateCode": "GJ",
+      "locales": [
+         {
+            "AR": "باشكيا ليبوهوفي"
+         }
+      ]
    },
    {
       "name": "Bashkia Memaliaj",
       "countryCode": "AL",
-      "stateCode": "GJ"
+      "stateCode": "GJ",
+      "locales": [
+         {
+            "AR": "باشكيا ميمالياج"
+         }
+      ]
    },
    {
       "name": "Bashkia Përmet",
       "countryCode": "AL",
-      "stateCode": "GJ"
+      "stateCode": "GJ",
+      "locales": [
+         {
+            "AR": "باشكيا بيرميت"
+         }
+      ]
    },
    {
       "name": "Bashkia Tepelenë",
       "countryCode": "AL",
-      "stateCode": "GJ"
+      "stateCode": "GJ",
+      "locales": [
+         {
+            "AR": "باشكيا تيبيليني"
+         }
+      ]
    },
    {
       "name": "Gjinkar",
       "countryCode": "AL",
-      "stateCode": "GJ"
+      "stateCode": "GJ",
+      "locales": [
+         {
+            "AR": "جينكار"
+         }
+      ]
    },
    {
       "name": "Gjirokastër",
       "countryCode": "AL",
-      "stateCode": "GJ"
+      "stateCode": "GJ",
+      "locales": [
+         {
+            "AR": "جيروكاستر"
+         }
+      ]
    },
    {
       "name": "Këlcyrë",
       "countryCode": "AL",
-      "stateCode": "GJ"
+      "stateCode": "GJ",
+      "locales": [
+         {
+            "AR": "كيلسيري"
+         }
+      ]
    },
    {
       "name": "Lazarat",
       "countryCode": "AL",
-      "stateCode": "GJ"
+      "stateCode": "GJ",
+      "locales": [
+         {
+            "AR": "لازارات"
+         }
+      ]
    },
    {
       "name": "Libohovë",
       "countryCode": "AL",
-      "stateCode": "GJ"
+      "stateCode": "GJ",
+      "locales": [
+         {
+            "AR": "ليبوهوفي"
+         }
+      ]
    },
    {
       "name": "Memaliaj",
       "countryCode": "AL",
-      "stateCode": "GJ"
+      "stateCode": "GJ",
+      "locales": [
+         {
+            "AR": "ميمالياج"
+         }
+      ]
    },
    {
       "name": "Përmet",
       "countryCode": "AL",
-      "stateCode": "GJ"
+      "stateCode": "GJ",
+      "locales": [
+         {
+            "AR": "بيرميت"
+         }
+      ]
    },
    {
       "name": "Tepelenë",
       "countryCode": "AL",
-      "stateCode": "GJ"
+      "stateCode": "GJ",
+      "locales": [
+         {
+            "AR": "تيبيليني"
+         }
+      ]
    }
 ]

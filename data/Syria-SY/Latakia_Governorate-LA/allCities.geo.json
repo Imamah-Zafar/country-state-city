@@ -4,55 +4,95 @@
       "countryCode": "SY",
       "stateCode": "LA",
       "latitude": "35.59687000",
-      "longitude": "36.11198000"
+      "longitude": "36.11198000",
+      "locales": [
+         {
+            "AR": "حي الحفة"
+         }
+      ]
    },
    {
       "name": "Jablah",
       "countryCode": "SY",
       "stateCode": "LA",
       "latitude": "35.36211000",
-      "longitude": "35.92759000"
+      "longitude": "35.92759000",
+      "locales": [
+         {
+            "AR": "جبلة"
+         }
+      ]
    },
    {
       "name": "Jableh District",
       "countryCode": "SY",
       "stateCode": "LA",
       "latitude": "35.29048000",
-      "longitude": "36.04490000"
+      "longitude": "36.04490000",
+      "locales": [
+         {
+            "AR": "منطقة جبلة"
+         }
+      ]
    },
    {
       "name": "Kassab",
       "countryCode": "SY",
       "stateCode": "LA",
       "latitude": "35.92639000",
-      "longitude": "35.98970000"
+      "longitude": "35.98970000",
+      "locales": [
+         {
+            "AR": "قصاب"
+         }
+      ]
    },
    {
       "name": "Latakia",
       "countryCode": "SY",
       "stateCode": "LA",
       "latitude": "35.53168000",
-      "longitude": "35.79011000"
+      "longitude": "35.79011000",
+      "locales": [
+         {
+            "AR": "اللاذقية"
+         }
+      ]
    },
    {
       "name": "Latakia District",
       "countryCode": "SY",
       "stateCode": "LA",
       "latitude": "35.72426000",
-      "longitude": "35.94150000"
+      "longitude": "35.94150000",
+      "locales": [
+         {
+            "AR": "منطقة اللاذقية"
+         }
+      ]
    },
    {
       "name": "Qardaha District",
       "countryCode": "SY",
       "stateCode": "LA",
       "latitude": "35.39593000",
-      "longitude": "36.08603000"
+      "longitude": "36.08603000",
+      "locales": [
+         {
+            "AR": "منطقة القرداحة"
+         }
+      ]
    },
    {
       "name": "Şlinfah",
       "countryCode": "SY",
       "stateCode": "LA",
       "latitude": "35.59822000",
-      "longitude": "36.18770000"
+      "longitude": "36.18770000",
+      "locales": [
+         {
+            "AR": "شلينفاه"
+         }
+      ]
    }
 ]

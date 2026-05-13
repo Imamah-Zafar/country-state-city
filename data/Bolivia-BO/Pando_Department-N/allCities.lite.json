@@ -2,31 +2,61 @@
    {
       "name": "Cobija",
       "countryCode": "BO",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "كوبيجا"
+         }
+      ]
    },
    {
       "name": "Provincia Abuná",
       "countryCode": "BO",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "مقاطعة أبونا"
+         }
+      ]
    },
    {
       "name": "Provincia General Federico Román",
       "countryCode": "BO",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "المقاطعة العامة فيديريكو رومان"
+         }
+      ]
    },
    {
       "name": "Provincia Madre de Dios",
       "countryCode": "BO",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "مقاطعة مادري دي ديوس"
+         }
+      ]
    },
    {
       "name": "Provincia Manuripi",
       "countryCode": "BO",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "مقاطعة مانوريبي"
+         }
+      ]
    },
    {
       "name": "Provincia Nicolás Suárez",
       "countryCode": "BO",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "مقاطعة نيكولاس سواريز"
+         }
+      ]
    }
 ]

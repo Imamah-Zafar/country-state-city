@@ -2,26 +2,51 @@
    {
       "name": "Şakhrah",
       "countryCode": "JO",
-      "stateCode": "AJ"
+      "stateCode": "AJ",
+      "locales": [
+         {
+            "AR": "شاخرة"
+         }
+      ]
    },
    {
       "name": "Ḩalāwah",
       "countryCode": "JO",
-      "stateCode": "AJ"
+      "stateCode": "AJ",
+      "locales": [
+         {
+            "AR": "حلاوة"
+         }
+      ]
    },
    {
       "name": "‘Ajlūn",
       "countryCode": "JO",
-      "stateCode": "AJ"
+      "stateCode": "AJ",
+      "locales": [
+         {
+            "AR": "عجلون"
+         }
+      ]
    },
    {
       "name": "‘Anjarah",
       "countryCode": "JO",
-      "stateCode": "AJ"
+      "stateCode": "AJ",
+      "locales": [
+         {
+            "AR": "عنجارة"
+         }
+      ]
    },
    {
       "name": "‘Ayn Jannah",
       "countryCode": "JO",
-      "stateCode": "AJ"
+      "stateCode": "AJ",
+      "locales": [
+         {
+            "AR": "\"عين الجنة.\""
+         }
+      ]
    }
 ]

@@ -4,20 +4,35 @@
       "countryCode": "DO",
       "stateCode": "24",
       "latitude": "19.00449000",
-      "longitude": "-69.97896000"
+      "longitude": "-69.97896000",
+      "locales": [
+         {
+            "AR": "سيفيكو"
+         }
+      ]
    },
    {
       "name": "Cotuí",
       "countryCode": "DO",
       "stateCode": "24",
       "latitude": "19.05272000",
-      "longitude": "-70.14939000"
+      "longitude": "-70.14939000",
+      "locales": [
+         {
+            "AR": "كوتوي"
+         }
+      ]
    },
    {
       "name": "Fantino",
       "countryCode": "DO",
       "stateCode": "24",
       "latitude": "19.11667000",
-      "longitude": "-70.30000000"
+      "longitude": "-70.30000000",
+      "locales": [
+         {
+            "AR": "فانتينو"
+         }
+      ]
    }
 ]

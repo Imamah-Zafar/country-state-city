@@ -2,16 +2,31 @@
    {
       "name": "Ajdovščina",
       "countryCode": "SI",
-      "stateCode": "001"
+      "stateCode": "001",
+      "locales": [
+         {
+            "AR": "أجدوفشتينا"
+         }
+      ]
    },
    {
       "name": "Cirkulane",
       "countryCode": "SI",
-      "stateCode": "001"
+      "stateCode": "001",
+      "locales": [
+         {
+            "AR": "سيركولان"
+         }
+      ]
    },
    {
       "name": "Lokavec",
       "countryCode": "SI",
-      "stateCode": "001"
+      "stateCode": "001",
+      "locales": [
+         {
+            "AR": "لوكافيك"
+         }
+      ]
    }
 ]

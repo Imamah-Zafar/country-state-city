@@ -2,71 +2,141 @@
    {
       "name": "Aiwo District",
       "isoCode": "01",
-      "countryCode": "NR"
+      "countryCode": "NR",
+      "locales": [
+         {
+            "AR": "منطقة ايوو"
+         }
+      ]
    },
    {
       "name": "Anabar District",
       "isoCode": "02",
-      "countryCode": "NR"
+      "countryCode": "NR",
+      "locales": [
+         {
+            "AR": "منطقة عنبر"
+         }
+      ]
    },
    {
       "name": "Anetan District",
       "isoCode": "03",
-      "countryCode": "NR"
+      "countryCode": "NR",
+      "locales": [
+         {
+            "AR": "منطقة أنيتان"
+         }
+      ]
    },
    {
       "name": "Anibare District",
       "isoCode": "04",
-      "countryCode": "NR"
+      "countryCode": "NR",
+      "locales": [
+         {
+            "AR": "منطقة أنيبار"
+         }
+      ]
    },
    {
       "name": "Baiti District",
       "isoCode": "05",
-      "countryCode": "NR"
+      "countryCode": "NR",
+      "locales": [
+         {
+            "AR": "منطقة بيتي"
+         }
+      ]
    },
    {
       "name": "Boe District",
       "isoCode": "06",
-      "countryCode": "NR"
+      "countryCode": "NR",
+      "locales": [
+         {
+            "AR": "منطقة بو"
+         }
+      ]
    },
    {
       "name": "Buada District",
       "isoCode": "07",
-      "countryCode": "NR"
+      "countryCode": "NR",
+      "locales": [
+         {
+            "AR": "منطقة بوادا"
+         }
+      ]
    },
    {
       "name": "Denigomodu District",
       "isoCode": "08",
-      "countryCode": "NR"
+      "countryCode": "NR",
+      "locales": [
+         {
+            "AR": "منطقة دينيجومودو"
+         }
+      ]
    },
    {
       "name": "Ewa District",
       "isoCode": "09",
-      "countryCode": "NR"
+      "countryCode": "NR",
+      "locales": [
+         {
+            "AR": "منطقة إيوا"
+         }
+      ]
    },
    {
       "name": "Ijuw District",
       "isoCode": "10",
-      "countryCode": "NR"
+      "countryCode": "NR",
+      "locales": [
+         {
+            "AR": "منطقة إيجو"
+         }
+      ]
    },
    {
       "name": "Meneng District",
       "isoCode": "11",
-      "countryCode": "NR"
+      "countryCode": "NR",
+      "locales": [
+         {
+            "AR": "منطقة منينج"
+         }
+      ]
    },
    {
       "name": "Nibok District",
       "isoCode": "12",
-      "countryCode": "NR"
+      "countryCode": "NR",
+      "locales": [
+         {
+            "AR": "منطقة نيبوك"
+         }
+      ]
    },
    {
       "name": "Uaboe District",
       "isoCode": "13",
-      "countryCode": "NR"
+      "countryCode": "NR",
+      "locales": [
+         {
+            "AR": "منطقة أوبو"
+         }
+      ]
    },
    {
       "name": "Yaren District",
       "isoCode": "14",
-      "countryCode": "NR"
+      "countryCode": "NR",
+      "locales": [
+         {
+            "AR": "منطقة يارين"
+         }
+      ]
    }
 ]

@@ -2,11 +2,21 @@
    {
       "name": "San Carlos",
       "countryCode": "VE",
-      "stateCode": "H"
+      "stateCode": "H",
+      "locales": [
+         {
+            "AR": "سان كارلوس"
+         }
+      ]
    },
    {
       "name": "Tinaquillo",
       "countryCode": "VE",
-      "stateCode": "H"
+      "stateCode": "H",
+      "locales": [
+         {
+            "AR": "تيناكويلو"
+         }
+      ]
    }
 ]

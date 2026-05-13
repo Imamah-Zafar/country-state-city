@@ -2,36 +2,71 @@
    {
       "name": "Akhfennir",
       "countryCode": "MA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "أخفنير"
+         }
+      ]
    },
    {
       "name": "Boujdour",
       "countryCode": "MA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "بوجدور"
+         }
+      ]
    },
    {
       "name": "Es-Semara",
       "countryCode": "MA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "السمارة"
+         }
+      ]
    },
    {
       "name": "Gueltat Zemmour",
       "countryCode": "MA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "جلتات زمور"
+         }
+      ]
    },
    {
       "name": "Laayoune",
       "countryCode": "MA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "العيون"
+         }
+      ]
    },
    {
       "name": "Smara",
       "countryCode": "MA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "السمارة"
+         }
+      ]
    },
    {
       "name": "Tarfaya",
       "countryCode": "MA",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "طرفاية"
+         }
+      ]
    }
 ]

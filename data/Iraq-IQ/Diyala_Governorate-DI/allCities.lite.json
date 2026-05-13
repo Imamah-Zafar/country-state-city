@@ -2,36 +2,71 @@
    {
       "name": "Al Miqdādīyah",
       "countryCode": "IQ",
-      "stateCode": "DI"
+      "stateCode": "DI",
+      "locales": [
+         {
+            "AR": "المقدادية"
+         }
+      ]
    },
    {
       "name": "Baladrūz",
       "countryCode": "IQ",
-      "stateCode": "DI"
+      "stateCode": "DI",
+      "locales": [
+         {
+            "AR": "بلدروز"
+         }
+      ]
    },
    {
       "name": "Baqubah",
       "countryCode": "IQ",
-      "stateCode": "DI"
+      "stateCode": "DI",
+      "locales": [
+         {
+            "AR": "بعقوبة"
+         }
+      ]
    },
    {
       "name": "Khāliş",
       "countryCode": "IQ",
-      "stateCode": "DI"
+      "stateCode": "DI",
+      "locales": [
+         {
+            "AR": "خالص"
+         }
+      ]
    },
    {
       "name": "Kifrī",
       "countryCode": "IQ",
-      "stateCode": "DI"
+      "stateCode": "DI",
+      "locales": [
+         {
+            "AR": "كفري"
+         }
+      ]
    },
    {
       "name": "Mandalī",
       "countryCode": "IQ",
-      "stateCode": "DI"
+      "stateCode": "DI",
+      "locales": [
+         {
+            "AR": "مندلي"
+         }
+      ]
    },
    {
       "name": "Qaḑā’ Kifrī",
       "countryCode": "IQ",
-      "stateCode": "DI"
+      "stateCode": "DI",
+      "locales": [
+         {
+            "AR": "قضاء كفري"
+         }
+      ]
    }
 ]

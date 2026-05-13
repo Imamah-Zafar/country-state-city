@@ -2,6 +2,11 @@
    {
       "name": "Mqabba",
       "countryCode": "MT",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "مقابة"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Turnišče",
       "countryCode": "SI",
-      "stateCode": "132"
+      "stateCode": "132",
+      "locales": [
+         {
+            "AR": "Turnišče"
+         }
+      ]
    }
 ]

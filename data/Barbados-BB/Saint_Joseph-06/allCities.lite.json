@@ -2,6 +2,11 @@
    {
       "name": "Bathsheba",
       "countryCode": "BB",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "بثشبع"
+         }
+      ]
    }
 ]

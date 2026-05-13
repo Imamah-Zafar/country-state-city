@@ -4,90 +4,155 @@
       "isoCode": "AB",
       "countryCode": "CA",
       "latitude": "53.93327060",
-      "longitude": "-116.57650350"
+      "longitude": "-116.57650350",
+      "locales": [
+         {
+            "AR": "ألبرتا"
+         }
+      ]
    },
    {
       "name": "British Columbia",
       "isoCode": "BC",
       "countryCode": "CA",
       "latitude": "53.72666830",
-      "longitude": "-127.64762050"
+      "longitude": "-127.64762050",
+      "locales": [
+         {
+            "AR": "كولومبيا البريطانية"
+         }
+      ]
    },
    {
       "name": "Manitoba",
       "isoCode": "MB",
       "countryCode": "CA",
       "latitude": "53.76086080",
-      "longitude": "-98.81387620"
+      "longitude": "-98.81387620",
+      "locales": [
+         {
+            "AR": "مانيتوبا"
+         }
+      ]
    },
    {
       "name": "New Brunswick",
       "isoCode": "NB",
       "countryCode": "CA",
       "latitude": "46.56531630",
-      "longitude": "-66.46191640"
+      "longitude": "-66.46191640",
+      "locales": [
+         {
+            "AR": "نيو برونزويك"
+         }
+      ]
    },
    {
       "name": "Newfoundland and Labrador",
       "isoCode": "NL",
       "countryCode": "CA",
       "latitude": "53.13550910",
-      "longitude": "-57.66043640"
+      "longitude": "-57.66043640",
+      "locales": [
+         {
+            "AR": "نيوفاوندلاند ولابرادور"
+         }
+      ]
    },
    {
       "name": "Nova Scotia",
       "isoCode": "NS",
       "countryCode": "CA",
       "latitude": "44.68198660",
-      "longitude": "-63.74431100"
+      "longitude": "-63.74431100",
+      "locales": [
+         {
+            "AR": "نوفا سكوتيا"
+         }
+      ]
    },
    {
       "name": "Northwest Territories",
       "isoCode": "NT",
       "countryCode": "CA",
       "latitude": "64.82554410",
-      "longitude": "-124.84573340"
+      "longitude": "-124.84573340",
+      "locales": [
+         {
+            "AR": "الأقاليم الشمالية الغربية"
+         }
+      ]
    },
    {
       "name": "Nunavut",
       "isoCode": "NU",
       "countryCode": "CA",
       "latitude": "70.29977110",
-      "longitude": "-83.10757700"
+      "longitude": "-83.10757700",
+      "locales": [
+         {
+            "AR": "نونافوت"
+         }
+      ]
    },
    {
       "name": "Ontario",
       "isoCode": "ON",
       "countryCode": "CA",
       "latitude": "51.25377500",
-      "longitude": "-85.32321400"
+      "longitude": "-85.32321400",
+      "locales": [
+         {
+            "AR": "أونتاريو"
+         }
+      ]
    },
    {
       "name": "Prince Edward Island",
       "isoCode": "PE",
       "countryCode": "CA",
       "latitude": "46.51071200",
-      "longitude": "-63.41681360"
+      "longitude": "-63.41681360",
+      "locales": [
+         {
+            "AR": "جزيرة الأمير إدوارد"
+         }
+      ]
    },
    {
       "name": "Quebec",
       "isoCode": "QC",
       "countryCode": "CA",
       "latitude": "52.93991590",
-      "longitude": "-73.54913610"
+      "longitude": "-73.54913610",
+      "locales": [
+         {
+            "AR": "كيبيك"
+         }
+      ]
    },
    {
       "name": "Saskatchewan",
       "isoCode": "SK",
       "countryCode": "CA",
       "latitude": "52.93991590",
-      "longitude": "-106.45086390"
+      "longitude": "-106.45086390",
+      "locales": [
+         {
+            "AR": "ساسكاتشوان"
+         }
+      ]
    },
    {
       "name": "Yukon",
       "isoCode": "YT",
       "countryCode": "CA",
       "latitude": "35.50672150",
-      "longitude": "-97.76254410"
+      "longitude": "-97.76254410",
+      "locales": [
+         {
+            "AR": "يوكون"
+         }
+      ]
    }
 ]

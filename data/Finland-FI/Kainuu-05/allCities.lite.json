@@ -2,56 +2,111 @@
    {
       "name": "Hyrynsalmi",
       "countryCode": "FI",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "هيرينسالمي"
+         }
+      ]
    },
    {
       "name": "Kajaani",
       "countryCode": "FI",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "كاجاني"
+         }
+      ]
    },
    {
       "name": "Kuhmo",
       "countryCode": "FI",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "كوهمو"
+         }
+      ]
    },
    {
       "name": "Paltamo",
       "countryCode": "FI",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "بالتامو"
+         }
+      ]
    },
    {
       "name": "Puolanka",
       "countryCode": "FI",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "بولانكا"
+         }
+      ]
    },
    {
       "name": "Ristijärvi",
       "countryCode": "FI",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "ريستيجارفي"
+         }
+      ]
    },
    {
       "name": "Sotkamo",
       "countryCode": "FI",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "سوتكامو"
+         }
+      ]
    },
    {
       "name": "Suomussalmi",
       "countryCode": "FI",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "سوموسالمي"
+         }
+      ]
    },
    {
       "name": "Vaala",
       "countryCode": "FI",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "فالا"
+         }
+      ]
    },
    {
       "name": "Vuokatti",
       "countryCode": "FI",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "فوكاتي"
+         }
+      ]
    },
    {
       "name": "Vuolijoki",
       "countryCode": "FI",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "فووليجوكي"
+         }
+      ]
    }
 ]

@@ -2,11 +2,21 @@
    {
       "name": "Krong Kep",
       "countryCode": "KH",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "كرونج كيب"
+         }
+      ]
    },
    {
       "name": "Srŏk Dâmnăk Châng’aeur",
       "countryCode": "KH",
-      "stateCode": "23"
+      "stateCode": "23",
+      "locales": [
+         {
+            "AR": "سروك دامناك تشانجيور"
+         }
+      ]
    }
 ]

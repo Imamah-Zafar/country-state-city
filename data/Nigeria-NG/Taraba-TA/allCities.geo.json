@@ -4,69 +4,119 @@
       "countryCode": "NG",
       "stateCode": "TA",
       "latitude": "7.23087000",
-      "longitude": "10.62444000"
+      "longitude": "10.62444000",
+      "locales": [
+         {
+            "AR": "بيسة"
+         }
+      ]
    },
    {
       "name": "Beli",
       "countryCode": "NG",
       "stateCode": "TA",
       "latitude": "7.85868000",
-      "longitude": "10.97187000"
+      "longitude": "10.97187000",
+      "locales": [
+         {
+            "AR": "بيلي"
+         }
+      ]
    },
    {
       "name": "Gassol",
       "countryCode": "NG",
       "stateCode": "TA",
       "latitude": "8.53535000",
-      "longitude": "10.44615000"
+      "longitude": "10.44615000",
+      "locales": [
+         {
+            "AR": "جاسول"
+         }
+      ]
    },
    {
       "name": "Gembu",
       "countryCode": "NG",
       "stateCode": "TA",
       "latitude": "6.72556000",
-      "longitude": "11.25652000"
+      "longitude": "11.25652000",
+      "locales": [
+         {
+            "AR": "جيمبو"
+         }
+      ]
    },
    {
       "name": "Ibi",
       "countryCode": "NG",
       "stateCode": "TA",
       "latitude": "8.18122000",
-      "longitude": "9.74431000"
+      "longitude": "9.74431000",
+      "locales": [
+         {
+            "AR": "إيبي"
+         }
+      ]
    },
    {
       "name": "Jalingo",
       "countryCode": "NG",
       "stateCode": "TA",
       "latitude": "8.89367000",
-      "longitude": "11.35960000"
+      "longitude": "11.35960000",
+      "locales": [
+         {
+            "AR": "جالينجو"
+         }
+      ]
    },
    {
       "name": "Lau",
       "countryCode": "NG",
       "stateCode": "TA",
       "latitude": "9.20827000",
-      "longitude": "11.27541000"
+      "longitude": "11.27541000",
+      "locales": [
+         {
+            "AR": "لاو"
+         }
+      ]
    },
    {
       "name": "Mutum Biyu",
       "countryCode": "NG",
       "stateCode": "TA",
       "latitude": "8.64138000",
-      "longitude": "10.77355000"
+      "longitude": "10.77355000",
+      "locales": [
+         {
+            "AR": "موتوم بيو"
+         }
+      ]
    },
    {
       "name": "Riti",
       "countryCode": "NG",
       "stateCode": "TA",
       "latitude": "7.90844000",
-      "longitude": "9.61688000"
+      "longitude": "9.61688000",
+      "locales": [
+         {
+            "AR": "ريتي"
+         }
+      ]
    },
    {
       "name": "Wukari",
       "countryCode": "NG",
       "stateCode": "TA",
       "latitude": "7.87139000",
-      "longitude": "9.77786000"
+      "longitude": "9.77786000",
+      "locales": [
+         {
+            "AR": "ووكاري"
+         }
+      ]
    }
 ]

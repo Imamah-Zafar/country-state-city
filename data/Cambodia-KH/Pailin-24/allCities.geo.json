@@ -4,13 +4,23 @@
       "countryCode": "KH",
       "stateCode": "24",
       "latitude": "12.97984000",
-      "longitude": "102.63957000"
+      "longitude": "102.63957000",
+      "locales": [
+         {
+            "AR": "خان سالا كرو"
+         }
+      ]
    },
    {
       "name": "Pailin",
       "countryCode": "KH",
       "stateCode": "24",
       "latitude": "12.84895000",
-      "longitude": "102.60928000"
+      "longitude": "102.60928000",
+      "locales": [
+         {
+            "AR": "بايلين"
+         }
+      ]
    }
 ]

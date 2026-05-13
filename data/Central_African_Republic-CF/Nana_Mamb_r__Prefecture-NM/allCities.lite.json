@@ -2,11 +2,21 @@
    {
       "name": "Baoro",
       "countryCode": "CF",
-      "stateCode": "NM"
+      "stateCode": "NM",
+      "locales": [
+         {
+            "AR": "باورو"
+         }
+      ]
    },
    {
       "name": "Bouar",
       "countryCode": "CF",
-      "stateCode": "NM"
+      "stateCode": "NM",
+      "locales": [
+         {
+            "AR": "بوار"
+         }
+      ]
    }
 ]

@@ -2,121 +2,241 @@
    {
       "name": "Salta",
       "isoCode": "A",
-      "countryCode": "AR"
+      "countryCode": "AR",
+      "locales": [
+         {
+            "AR": "سالتا"
+         }
+      ]
    },
    {
       "name": "Buenos Aires",
       "isoCode": "B",
-      "countryCode": "AR"
+      "countryCode": "AR",
+      "locales": [
+         {
+            "AR": "بوينس آيرس"
+         }
+      ]
    },
    {
       "name": "Ciudad Autónoma de Buenos Aires",
       "isoCode": "C",
-      "countryCode": "AR"
+      "countryCode": "AR",
+      "locales": [
+         {
+            "AR": "مدينة بوينس آيرس المستقلة"
+         }
+      ]
    },
    {
       "name": "San Luis",
       "isoCode": "D",
-      "countryCode": "AR"
+      "countryCode": "AR",
+      "locales": [
+         {
+            "AR": "سان لويس"
+         }
+      ]
    },
    {
       "name": "Entre Ríos",
       "isoCode": "E",
-      "countryCode": "AR"
+      "countryCode": "AR",
+      "locales": [
+         {
+            "AR": "انتري ريوس"
+         }
+      ]
    },
    {
       "name": "La Rioja",
       "isoCode": "F",
-      "countryCode": "AR"
+      "countryCode": "AR",
+      "locales": [
+         {
+            "AR": "لاريوخا"
+         }
+      ]
    },
    {
       "name": "Santiago del Estero",
       "isoCode": "G",
-      "countryCode": "AR"
+      "countryCode": "AR",
+      "locales": [
+         {
+            "AR": "سانتياغو ديل استيرو"
+         }
+      ]
    },
    {
       "name": "Chaco",
       "isoCode": "H",
-      "countryCode": "AR"
+      "countryCode": "AR",
+      "locales": [
+         {
+            "AR": "شاكو"
+         }
+      ]
    },
    {
       "name": "San Juan",
       "isoCode": "J",
-      "countryCode": "AR"
+      "countryCode": "AR",
+      "locales": [
+         {
+            "AR": "سان خوان"
+         }
+      ]
    },
    {
       "name": "Catamarca",
       "isoCode": "K",
-      "countryCode": "AR"
+      "countryCode": "AR",
+      "locales": [
+         {
+            "AR": "كاتاماركا"
+         }
+      ]
    },
    {
       "name": "La Pampa",
       "isoCode": "L",
-      "countryCode": "AR"
+      "countryCode": "AR",
+      "locales": [
+         {
+            "AR": "لا بامبا"
+         }
+      ]
    },
    {
       "name": "Mendoza",
       "isoCode": "M",
-      "countryCode": "AR"
+      "countryCode": "AR",
+      "locales": [
+         {
+            "AR": "ميندوزا"
+         }
+      ]
    },
    {
       "name": "Misiones",
       "isoCode": "N",
-      "countryCode": "AR"
+      "countryCode": "AR",
+      "locales": [
+         {
+            "AR": "ميسيونس"
+         }
+      ]
    },
    {
       "name": "Formosa",
       "isoCode": "P",
-      "countryCode": "AR"
+      "countryCode": "AR",
+      "locales": [
+         {
+            "AR": "فورموزا"
+         }
+      ]
    },
    {
       "name": "Neuquén",
       "isoCode": "Q",
-      "countryCode": "AR"
+      "countryCode": "AR",
+      "locales": [
+         {
+            "AR": "نيوكوين"
+         }
+      ]
    },
    {
       "name": "Río Negro",
       "isoCode": "R",
-      "countryCode": "AR"
+      "countryCode": "AR",
+      "locales": [
+         {
+            "AR": "ريو نيغرو"
+         }
+      ]
    },
    {
       "name": "Santa Fe",
       "isoCode": "S",
-      "countryCode": "AR"
+      "countryCode": "AR",
+      "locales": [
+         {
+            "AR": "سانتا في"
+         }
+      ]
    },
    {
       "name": "Tucumán",
       "isoCode": "T",
-      "countryCode": "AR"
+      "countryCode": "AR",
+      "locales": [
+         {
+            "AR": "توكومان"
+         }
+      ]
    },
    {
       "name": "Chubut",
       "isoCode": "U",
-      "countryCode": "AR"
+      "countryCode": "AR",
+      "locales": [
+         {
+            "AR": "تشوبوت"
+         }
+      ]
    },
    {
       "name": "Tierra del Fuego",
       "isoCode": "V",
-      "countryCode": "AR"
+      "countryCode": "AR",
+      "locales": [
+         {
+            "AR": "تييرا ديل فويغو"
+         }
+      ]
    },
    {
       "name": "Corrientes",
       "isoCode": "W",
-      "countryCode": "AR"
+      "countryCode": "AR",
+      "locales": [
+         {
+            "AR": "كورينتس"
+         }
+      ]
    },
    {
       "name": "Córdoba",
       "isoCode": "X",
-      "countryCode": "AR"
+      "countryCode": "AR",
+      "locales": [
+         {
+            "AR": "قرطبة"
+         }
+      ]
    },
    {
       "name": "Jujuy",
       "isoCode": "Y",
-      "countryCode": "AR"
+      "countryCode": "AR",
+      "locales": [
+         {
+            "AR": "خوخوي"
+         }
+      ]
    },
    {
       "name": "Santa Cruz",
       "isoCode": "Z",
-      "countryCode": "AR"
+      "countryCode": "AR",
+      "locales": [
+         {
+            "AR": "سانتا كروز"
+         }
+      ]
    }
 ]

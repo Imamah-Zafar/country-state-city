@@ -2,41 +2,81 @@
    {
       "name": "Alizai",
       "countryCode": "PK",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "اليزاي"
+         }
+      ]
    },
    {
       "name": "Gulishah Kach",
       "countryCode": "PK",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "جوليشاه كاخ"
+         }
+      ]
    },
    {
       "name": "Landi Kotal",
       "countryCode": "PK",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "لاندي كوتال"
+         }
+      ]
    },
    {
       "name": "Miran Shah",
       "countryCode": "PK",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "ميران شاه"
+         }
+      ]
    },
    {
       "name": "North Wazīristān Agency",
       "countryCode": "PK",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "وكالة شمال وزيرستان"
+         }
+      ]
    },
    {
       "name": "Shinpokh",
       "countryCode": "PK",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "شينبوخ"
+         }
+      ]
    },
    {
       "name": "South Wazīristān Agency",
       "countryCode": "PK",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "وكالة جنوب وزيرستان"
+         }
+      ]
    },
    {
       "name": "Wana",
       "countryCode": "PK",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "وانا"
+         }
+      ]
    }
 ]

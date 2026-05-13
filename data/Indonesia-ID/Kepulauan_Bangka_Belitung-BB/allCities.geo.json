@@ -4,83 +4,143 @@
       "countryCode": "ID",
       "stateCode": "BB",
       "latitude": "-1.91667000",
-      "longitude": "105.93333000"
+      "longitude": "105.93333000",
+      "locales": [
+         {
+            "AR": "كابوباتين بانجكا"
+         }
+      ]
    },
    {
       "name": "Kabupaten Bangka Barat",
       "countryCode": "ID",
       "stateCode": "BB",
       "latitude": "-1.95839000",
-      "longitude": "105.53741000"
+      "longitude": "105.53741000",
+      "locales": [
+         {
+            "AR": "كابوباتن بانجكا بارات"
+         }
+      ]
    },
    {
       "name": "Kabupaten Bangka Selatan",
       "countryCode": "ID",
       "stateCode": "BB",
       "latitude": "-2.66803000",
-      "longitude": "106.01257000"
+      "longitude": "106.01257000",
+      "locales": [
+         {
+            "AR": "كابوباتين بانجكا سيلاتان"
+         }
+      ]
    },
    {
       "name": "Kabupaten Bangka Tengah",
       "countryCode": "ID",
       "stateCode": "BB",
       "latitude": "-2.33989000",
-      "longitude": "106.11420000"
+      "longitude": "106.11420000",
+      "locales": [
+         {
+            "AR": "كابوباتين بانجكا تينجاه"
+         }
+      ]
    },
    {
       "name": "Kabupaten Belitung",
       "countryCode": "ID",
       "stateCode": "BB",
       "latitude": "-2.86667000",
-      "longitude": "107.70000000"
+      "longitude": "107.70000000",
+      "locales": [
+         {
+            "AR": "كابوباتين بيليتونج"
+         }
+      ]
    },
    {
       "name": "Kabupaten Belitung Timur",
       "countryCode": "ID",
       "stateCode": "BB",
       "latitude": "-2.96270000",
-      "longitude": "108.15216000"
+      "longitude": "108.15216000",
+      "locales": [
+         {
+            "AR": "كابوباتن بيليتونج تيمور"
+         }
+      ]
    },
    {
       "name": "Kota Pangkal Pinang",
       "countryCode": "ID",
       "stateCode": "BB",
       "latitude": "-2.13333000",
-      "longitude": "106.13333000"
+      "longitude": "106.13333000",
+      "locales": [
+         {
+            "AR": "كوتا بانكال بينانج"
+         }
+      ]
    },
    {
       "name": "Manggar",
       "countryCode": "ID",
       "stateCode": "BB",
       "latitude": "-2.88333000",
-      "longitude": "108.26667000"
+      "longitude": "108.26667000",
+      "locales": [
+         {
+            "AR": "مانجار"
+         }
+      ]
    },
    {
       "name": "Muntok",
       "countryCode": "ID",
       "stateCode": "BB",
       "latitude": "-2.06719000",
-      "longitude": "105.16228000"
+      "longitude": "105.16228000",
+      "locales": [
+         {
+            "AR": "مونتوك"
+         }
+      ]
    },
    {
       "name": "Pangkalpinang",
       "countryCode": "ID",
       "stateCode": "BB",
       "latitude": "-2.12914000",
-      "longitude": "106.11377000"
+      "longitude": "106.11377000",
+      "locales": [
+         {
+            "AR": "بانجكالبينانج"
+         }
+      ]
    },
    {
       "name": "Sungailiat",
       "countryCode": "ID",
       "stateCode": "BB",
       "latitude": "-1.85442000",
-      "longitude": "106.12215000"
+      "longitude": "106.12215000",
+      "locales": [
+         {
+            "AR": "سنجيليات"
+         }
+      ]
    },
    {
       "name": "Tanjung Pandan",
       "countryCode": "ID",
       "stateCode": "BB",
       "latitude": "-2.73353000",
-      "longitude": "107.63477000"
+      "longitude": "107.63477000",
+      "locales": [
+         {
+            "AR": "تانجونج باندان"
+         }
+      ]
    }
 ]

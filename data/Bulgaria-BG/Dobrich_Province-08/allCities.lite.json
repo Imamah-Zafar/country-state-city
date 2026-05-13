@@ -2,76 +2,151 @@
    {
       "name": "Balchik",
       "countryCode": "BG",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "بالتشيك"
+         }
+      ]
    },
    {
       "name": "Dobrich",
       "countryCode": "BG",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "دوبريتش"
+         }
+      ]
    },
    {
       "name": "General Toshevo",
       "countryCode": "BG",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "الجنرال توشيفو"
+         }
+      ]
    },
    {
       "name": "Kavarna",
       "countryCode": "BG",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "كافارنا"
+         }
+      ]
    },
    {
       "name": "Krushari",
       "countryCode": "BG",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "كروشاري"
+         }
+      ]
    },
    {
       "name": "Obshtina Balchik",
       "countryCode": "BG",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "أوبشتينا بالتشيك"
+         }
+      ]
    },
    {
       "name": "Obshtina Dobrich",
       "countryCode": "BG",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "أوبشتينا دوبريتش"
+         }
+      ]
    },
    {
       "name": "Obshtina Dobrich-Selska",
       "countryCode": "BG",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "أوبشتينا دوبريش سيلسكا"
+         }
+      ]
    },
    {
       "name": "Obshtina General Toshevo",
       "countryCode": "BG",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "أوبشتينا الجنرال توشيفو"
+         }
+      ]
    },
    {
       "name": "Obshtina Kavarna",
       "countryCode": "BG",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "أوبشتينا كافارنا"
+         }
+      ]
    },
    {
       "name": "Obshtina Krushari",
       "countryCode": "BG",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "أوبشتينا كروشاري"
+         }
+      ]
    },
    {
       "name": "Obshtina Shabla",
       "countryCode": "BG",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "أوبشتينا شابلا"
+         }
+      ]
    },
    {
       "name": "Obshtina Tervel",
       "countryCode": "BG",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "أوبشتينا تيرفيل"
+         }
+      ]
    },
    {
       "name": "Shabla",
       "countryCode": "BG",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "شابلا"
+         }
+      ]
    },
    {
       "name": "Tervel",
       "countryCode": "BG",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "تيرفيل"
+         }
+      ]
    }
 ]

@@ -4,55 +4,95 @@
       "countryCode": "NZ",
       "stateCode": "MWT",
       "latitude": "-40.17487000",
-      "longitude": "175.38463000"
+      "longitude": "175.38463000",
+      "locales": [
+         {
+            "AR": "الثيران"
+         }
+      ]
    },
    {
       "name": "Foxton",
       "countryCode": "NZ",
       "stateCode": "MWT",
       "latitude": "-40.46667000",
-      "longitude": "175.30000000"
+      "longitude": "175.30000000",
+      "locales": [
+         {
+            "AR": "فوكستون"
+         }
+      ]
    },
    {
       "name": "Horowhenua District",
       "countryCode": "NZ",
       "stateCode": "MWT",
       "latitude": "-40.57733000",
-      "longitude": "175.38071000"
+      "longitude": "175.38071000",
+      "locales": [
+         {
+            "AR": "منطقة هوروهينوا"
+         }
+      ]
    },
    {
       "name": "Levin",
       "countryCode": "NZ",
       "stateCode": "MWT",
       "latitude": "-40.63333000",
-      "longitude": "175.27500000"
+      "longitude": "175.27500000",
+      "locales": [
+         {
+            "AR": "ليفين"
+         }
+      ]
    },
    {
       "name": "Manawatu District",
       "countryCode": "NZ",
       "stateCode": "MWT",
       "latitude": "-40.11979000",
-      "longitude": "175.67426000"
+      "longitude": "175.67426000",
+      "locales": [
+         {
+            "AR": "منطقة ماناواتو"
+         }
+      ]
    },
    {
       "name": "Palmerston North",
       "countryCode": "NZ",
       "stateCode": "MWT",
       "latitude": "-40.35636000",
-      "longitude": "175.61113000"
+      "longitude": "175.61113000",
+      "locales": [
+         {
+            "AR": "بالمرستون نورث"
+         }
+      ]
    },
    {
       "name": "Waiouru",
       "countryCode": "NZ",
       "stateCode": "MWT",
       "latitude": "-39.47753000",
-      "longitude": "175.66834000"
+      "longitude": "175.66834000",
+      "locales": [
+         {
+            "AR": "وايورو"
+         }
+      ]
    },
    {
       "name": "Wanganui",
       "countryCode": "NZ",
       "stateCode": "MWT",
       "latitude": "-39.93333000",
-      "longitude": "175.05000000"
+      "longitude": "175.05000000",
+      "locales": [
+         {
+            "AR": "وانجانوي"
+         }
+      ]
    }
 ]

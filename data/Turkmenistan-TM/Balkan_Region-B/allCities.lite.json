@@ -2,31 +2,61 @@
    {
       "name": "Balkanabat",
       "countryCode": "TM",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "بلخناباد"
+         }
+      ]
    },
    {
       "name": "Bereket",
       "countryCode": "TM",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "بركيت"
+         }
+      ]
    },
    {
       "name": "Gumdag",
       "countryCode": "TM",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "جومداج"
+         }
+      ]
    },
    {
       "name": "Magtymguly",
       "countryCode": "TM",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "ماجتيمجولي"
+         }
+      ]
    },
    {
       "name": "Serdar",
       "countryCode": "TM",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "سردار"
+         }
+      ]
    },
    {
       "name": "Türkmenbaşy",
       "countryCode": "TM",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "تركمنباشي"
+         }
+      ]
    }
 ]

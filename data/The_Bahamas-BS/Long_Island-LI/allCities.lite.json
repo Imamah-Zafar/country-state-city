@@ -2,6 +2,11 @@
    {
       "name": "Clarence Town",
       "countryCode": "BS",
-      "stateCode": "LI"
+      "stateCode": "LI",
+      "locales": [
+         {
+            "AR": "كلارنس تاون"
+         }
+      ]
    }
 ]

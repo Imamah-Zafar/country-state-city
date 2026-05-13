@@ -2,11 +2,21 @@
    {
       "name": "Cerknica",
       "countryCode": "SI",
-      "stateCode": "013"
+      "stateCode": "013",
+      "locales": [
+         {
+            "AR": "سيركنيكا"
+         }
+      ]
    },
    {
       "name": "Rakek",
       "countryCode": "SI",
-      "stateCode": "013"
+      "stateCode": "013",
+      "locales": [
+         {
+            "AR": "راكيك"
+         }
+      ]
    }
 ]

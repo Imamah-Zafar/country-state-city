@@ -2,61 +2,121 @@
    {
       "name": "Amphoe Ban Laem",
       "countryCode": "TH",
-      "stateCode": "76"
+      "stateCode": "76",
+      "locales": [
+         {
+            "AR": "أمفوي بان لايم"
+         }
+      ]
    },
    {
       "name": "Amphoe Ban Lat",
       "countryCode": "TH",
-      "stateCode": "76"
+      "stateCode": "76",
+      "locales": [
+         {
+            "AR": "أمفو بان لات"
+         }
+      ]
    },
    {
       "name": "Amphoe Cha-am",
       "countryCode": "TH",
-      "stateCode": "76"
+      "stateCode": "76",
+      "locales": [
+         {
+            "AR": "أمفو تشا آم"
+         }
+      ]
    },
    {
       "name": "Amphoe Kaeng Krachan",
       "countryCode": "TH",
-      "stateCode": "76"
+      "stateCode": "76",
+      "locales": [
+         {
+            "AR": "أمفو كاينج كراتشان"
+         }
+      ]
    },
    {
       "name": "Amphoe Khao Yoi",
       "countryCode": "TH",
-      "stateCode": "76"
+      "stateCode": "76",
+      "locales": [
+         {
+            "AR": "أمفو خاو يوي"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Phetchaburi",
       "countryCode": "TH",
-      "stateCode": "76"
+      "stateCode": "76",
+      "locales": [
+         {
+            "AR": "أمفوي موينج فيتشابوري"
+         }
+      ]
    },
    {
       "name": "Amphoe Nong Ya Plong",
       "countryCode": "TH",
-      "stateCode": "76"
+      "stateCode": "76",
+      "locales": [
+         {
+            "AR": "أمفو نونج يا بلونج"
+         }
+      ]
    },
    {
       "name": "Amphoe Tha Yang",
       "countryCode": "TH",
-      "stateCode": "76"
+      "stateCode": "76",
+      "locales": [
+         {
+            "AR": "أمفو ثا يانغ"
+         }
+      ]
    },
    {
       "name": "Cha-am",
       "countryCode": "TH",
-      "stateCode": "76"
+      "stateCode": "76",
+      "locales": [
+         {
+            "AR": "تشا آم"
+         }
+      ]
    },
    {
       "name": "Khao Yoi",
       "countryCode": "TH",
-      "stateCode": "76"
+      "stateCode": "76",
+      "locales": [
+         {
+            "AR": "خاو يوي"
+         }
+      ]
    },
    {
       "name": "Phetchaburi",
       "countryCode": "TH",
-      "stateCode": "76"
+      "stateCode": "76",
+      "locales": [
+         {
+            "AR": "فيتشابوري"
+         }
+      ]
    },
    {
       "name": "Tha Yang",
       "countryCode": "TH",
-      "stateCode": "76"
+      "stateCode": "76",
+      "locales": [
+         {
+            "AR": "ثا يانغ"
+         }
+      ]
    }
 ]

@@ -2,36 +2,71 @@
    {
       "name": "Ayrancı İlçesi",
       "countryCode": "TR",
-      "stateCode": "70"
+      "stateCode": "70",
+      "locales": [
+         {
+            "AR": "إيرانجي إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Başyayla",
       "countryCode": "TR",
-      "stateCode": "70"
+      "stateCode": "70",
+      "locales": [
+         {
+            "AR": "بشيايلا"
+         }
+      ]
    },
    {
       "name": "Ermenek",
       "countryCode": "TR",
-      "stateCode": "70"
+      "stateCode": "70",
+      "locales": [
+         {
+            "AR": "إرمينيك"
+         }
+      ]
    },
    {
       "name": "Karaman",
       "countryCode": "TR",
-      "stateCode": "70"
+      "stateCode": "70",
+      "locales": [
+         {
+            "AR": "كارامان"
+         }
+      ]
    },
    {
       "name": "Kazımkarabekir",
       "countryCode": "TR",
-      "stateCode": "70"
+      "stateCode": "70",
+      "locales": [
+         {
+            "AR": "كاظم كارابكر"
+         }
+      ]
    },
    {
       "name": "Sarıveliler",
       "countryCode": "TR",
-      "stateCode": "70"
+      "stateCode": "70",
+      "locales": [
+         {
+            "AR": "ساريفيللر"
+         }
+      ]
    },
    {
       "name": "İnönü",
       "countryCode": "TR",
-      "stateCode": "70"
+      "stateCode": "70",
+      "locales": [
+         {
+            "AR": "إينونو"
+         }
+      ]
    }
 ]

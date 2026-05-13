@@ -4,55 +4,95 @@
       "countryCode": "KH",
       "stateCode": "12",
       "latitude": "11.56254000",
-      "longitude": "104.91405000"
+      "longitude": "104.91405000",
+      "locales": [
+         {
+            "AR": "خان 7 مكارة"
+         }
+      ]
    },
    {
       "name": "Khan Châmkar Mon",
       "countryCode": "KH",
       "stateCode": "12",
       "latitude": "11.54390000",
-      "longitude": "104.92175000"
+      "longitude": "104.92175000",
+      "locales": [
+         {
+            "AR": "خان شامكار مون"
+         }
+      ]
    },
    {
       "name": "Khan Duŏn Pénh",
       "countryCode": "KH",
       "stateCode": "12",
       "latitude": "11.57561000",
-      "longitude": "104.92025000"
+      "longitude": "104.92025000",
+      "locales": [
+         {
+            "AR": "خان دوين بنه"
+         }
+      ]
    },
    {
       "name": "Khan Dângkaô",
       "countryCode": "KH",
       "stateCode": "12",
       "latitude": "11.52457000",
-      "longitude": "104.83944000"
+      "longitude": "104.83944000",
+      "locales": [
+         {
+            "AR": "خان دانجكاو"
+         }
+      ]
    },
    {
       "name": "Khan Méan Chey",
       "countryCode": "KH",
       "stateCode": "12",
       "latitude": "11.51976000",
-      "longitude": "104.95467000"
+      "longitude": "104.95467000",
+      "locales": [
+         {
+            "AR": "خان ميان تشي"
+         }
+      ]
    },
    {
       "name": "Khan Russey Keo",
       "countryCode": "KH",
       "stateCode": "12",
       "latitude": "11.61946000",
-      "longitude": "104.90990000"
+      "longitude": "104.90990000",
+      "locales": [
+         {
+            "AR": "خان روسي كيو"
+         }
+      ]
    },
    {
       "name": "Khan Saen Sokh",
       "countryCode": "KH",
       "stateCode": "12",
       "latitude": "11.61289000",
-      "longitude": "104.86078000"
+      "longitude": "104.86078000",
+      "locales": [
+         {
+            "AR": "خان ساين سوخ"
+         }
+      ]
    },
    {
       "name": "Phnom Penh",
       "countryCode": "KH",
       "stateCode": "12",
       "latitude": "11.56245000",
-      "longitude": "104.91601000"
+      "longitude": "104.91601000",
+      "locales": [
+         {
+            "AR": "بنوم بنه"
+         }
+      ]
    }
 ]

@@ -2,26 +2,51 @@
    {
       "name": "Ha'il",
       "countryCode": "SA",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "يشيد"
+         }
+      ]
    },
    {
       "name": "Jubbah",
       "countryCode": "SA",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "جبة"
+         }
+      ]
    },
    {
       "name": "Mawqaq",
       "countryCode": "SA",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "موقق"
+         }
+      ]
    },
    {
       "name": "Qufar",
       "countryCode": "SA",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "قفار"
+         }
+      ]
    },
    {
       "name": "Simira",
       "countryCode": "SA",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "سميرا"
+         }
+      ]
    }
 ]

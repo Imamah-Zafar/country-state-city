@@ -4,279 +4,479 @@
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "50.23685000",
-      "longitude": "136.88136000"
+      "longitude": "136.88136000",
+      "locales": [
+         {
+            "AR": "امورسك"
+         }
+      ]
    },
    {
       "name": "Ayan",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "56.46314000",
-      "longitude": "138.17777000"
+      "longitude": "138.17777000",
+      "locales": [
+         {
+            "AR": "ايان"
+         }
+      ]
    },
    {
       "name": "Berëzovyy",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "51.66897000",
-      "longitude": "135.66584000"
+      "longitude": "135.66584000",
+      "locales": [
+         {
+            "AR": "بيريزوفيي"
+         }
+      ]
    },
    {
       "name": "Bikin",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "46.81293000",
-      "longitude": "134.25012000"
+      "longitude": "134.25012000",
+      "locales": [
+         {
+            "AR": "بيكيني"
+         }
+      ]
    },
    {
       "name": "Bikinskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "47.00000000",
-      "longitude": "134.25000000"
+      "longitude": "134.25000000",
+      "locales": [
+         {
+            "AR": "بيكينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Bogorodskoye",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "52.37397000",
-      "longitude": "140.43579000"
+      "longitude": "140.43579000",
+      "locales": [
+         {
+            "AR": "بوجورودسكوي"
+         }
+      ]
    },
    {
       "name": "Chegdomyn",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "51.12853000",
-      "longitude": "133.00827000"
+      "longitude": "133.00827000",
+      "locales": [
+         {
+            "AR": "شيجدومين"
+         }
+      ]
    },
    {
       "name": "Chumikan",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "54.71857000",
-      "longitude": "135.31630000"
+      "longitude": "135.31630000",
+      "locales": [
+         {
+            "AR": "تشوميكان"
+         }
+      ]
    },
    {
       "name": "De-Kastri",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "51.47543000",
-      "longitude": "140.76986000"
+      "longitude": "140.76986000",
+      "locales": [
+         {
+            "AR": "دي كاستري"
+         }
+      ]
    },
    {
       "name": "Gorin",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "51.19861000",
-      "longitude": "136.66216000"
+      "longitude": "136.66216000",
+      "locales": [
+         {
+            "AR": "جورين"
+         }
+      ]
    },
    {
       "name": "Gornyy",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "50.76344000",
-      "longitude": "136.44951000"
+      "longitude": "136.44951000",
+      "locales": [
+         {
+            "AR": "جورني"
+         }
+      ]
    },
    {
       "name": "Imeni Poliny Osipenko",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "52.42270000",
-      "longitude": "136.48692000"
+      "longitude": "136.48692000",
+      "locales": [
+         {
+            "AR": "إيميني بوليني أوسيبينكو"
+         }
+      ]
    },
    {
       "name": "Khabarovsk",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "48.48271000",
-      "longitude": "135.08379000"
+      "longitude": "135.08379000",
+      "locales": [
+         {
+            "AR": "خاباروفسك"
+         }
+      ]
    },
    {
       "name": "Khabarovsk Vtoroy",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "48.43776000",
-      "longitude": "135.13329000"
+      "longitude": "135.13329000",
+      "locales": [
+         {
+            "AR": "خاباروفسك فتوري"
+         }
+      ]
    },
    {
       "name": "Khor",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "47.88696000",
-      "longitude": "134.94630000"
+      "longitude": "134.94630000",
+      "locales": [
+         {
+            "AR": "خور"
+         }
+      ]
    },
    {
       "name": "Khurba",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "50.40657000",
-      "longitude": "136.88276000"
+      "longitude": "136.88276000",
+      "locales": [
+         {
+            "AR": "خربة"
+         }
+      ]
    },
    {
       "name": "Knyaze-Volkonskoye",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "48.46547000",
-      "longitude": "135.45582000"
+      "longitude": "135.45582000",
+      "locales": [
+         {
+            "AR": "كنيز-فولكونسكوي"
+         }
+      ]
    },
    {
       "name": "Komsomolsk-on-Amur",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "50.55034000",
-      "longitude": "137.00995000"
+      "longitude": "137.00995000",
+      "locales": [
+         {
+            "AR": "كومسومولسك أون أمور"
+         }
+      ]
    },
    {
       "name": "Korfovskiy",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "48.22259000",
-      "longitude": "135.05966000"
+      "longitude": "135.05966000",
+      "locales": [
+         {
+            "AR": "كورفوفسكي"
+         }
+      ]
    },
    {
       "name": "Lazarev",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "52.22307000",
-      "longitude": "141.51265000"
+      "longitude": "141.51265000",
+      "locales": [
+         {
+            "AR": "لازاريف"
+         }
+      ]
    },
    {
       "name": "Lermontovka",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "47.14795000",
-      "longitude": "134.33477000"
+      "longitude": "134.33477000",
+      "locales": [
+         {
+            "AR": "ليرمونتوفكا"
+         }
+      ]
    },
    {
       "name": "Litovko",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "49.23754000",
-      "longitude": "135.17401000"
+      "longitude": "135.17401000",
+      "locales": [
+         {
+            "AR": "ليتوفكو"
+         }
+      ]
    },
    {
       "name": "Lososina",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "48.99652000",
-      "longitude": "140.31462000"
+      "longitude": "140.31462000",
+      "locales": [
+         {
+            "AR": "لوسوسينا"
+         }
+      ]
    },
    {
       "name": "Mago",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "53.25851000",
-      "longitude": "140.18269000"
+      "longitude": "140.18269000",
+      "locales": [
+         {
+            "AR": "ماجو"
+         }
+      ]
    },
    {
       "name": "Mayskiy",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "48.99887000",
-      "longitude": "140.20976000"
+      "longitude": "140.20976000",
+      "locales": [
+         {
+            "AR": "مايسكي"
+         }
+      ]
    },
    {
       "name": "Mnogovershinnyy",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "53.93345000",
-      "longitude": "139.92740000"
+      "longitude": "139.92740000",
+      "locales": [
+         {
+            "AR": "كثيرون"
+         }
+      ]
    },
    {
       "name": "Mukhen",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "48.19672000",
-      "longitude": "136.12691000"
+      "longitude": "136.12691000",
+      "locales": [
+         {
+            "AR": "موخين"
+         }
+      ]
    },
    {
       "name": "Nekrasovka",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "48.35208000",
-      "longitude": "135.23221000"
+      "longitude": "135.23221000",
+      "locales": [
+         {
+            "AR": "نيكراسوفكا"
+         }
+      ]
    },
    {
       "name": "Nikolayevsk-on-Amure",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "53.14657000",
-      "longitude": "140.72287000"
+      "longitude": "140.72287000",
+      "locales": [
+         {
+            "AR": "نيكولايفسك أون أموري"
+         }
+      ]
    },
    {
       "name": "Novyy Urgal",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "51.07089000",
-      "longitude": "132.60075000"
+      "longitude": "132.60075000",
+      "locales": [
+         {
+            "AR": "نوفي أورجال"
+         }
+      ]
    },
    {
       "name": "Okhotsk",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "59.36200000",
-      "longitude": "143.21468000"
+      "longitude": "143.21468000",
+      "locales": [
+         {
+            "AR": "أوخوتسك"
+         }
+      ]
    },
    {
       "name": "Selikhino",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "50.36832000",
-      "longitude": "137.50163000"
+      "longitude": "137.50163000",
+      "locales": [
+         {
+            "AR": "سيليكينو"
+         }
+      ]
    },
    {
       "name": "Solnechnyy",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "50.72367000",
-      "longitude": "136.63831000"
+      "longitude": "136.63831000",
+      "locales": [
+         {
+            "AR": "سولنيتشني"
+         }
+      ]
    },
    {
       "name": "Sovetskaya Gavan’",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "48.97215000",
-      "longitude": "140.28919000"
+      "longitude": "140.28919000",
+      "locales": [
+         {
+            "AR": "سوفيتسكايا جافان"
+         }
+      ]
    },
    {
       "name": "Topolëvo",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "48.50264000",
-      "longitude": "135.17611000"
+      "longitude": "135.17611000",
+      "locales": [
+         {
+            "AR": "توبوليفو"
+         }
+      ]
    },
    {
       "name": "Tyrma",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "50.04770000",
-      "longitude": "132.15011000"
+      "longitude": "132.15011000",
+      "locales": [
+         {
+            "AR": "تيرما"
+         }
+      ]
    },
    {
       "name": "Vanino",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "49.09848000",
-      "longitude": "140.25313000"
+      "longitude": "140.25313000",
+      "locales": [
+         {
+            "AR": "فانينو"
+         }
+      ]
    },
    {
       "name": "Vyazemskiy",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "47.53757000",
-      "longitude": "134.75556000"
+      "longitude": "134.75556000",
+      "locales": [
+         {
+            "AR": "فيازيمسكي"
+         }
+      ]
    },
    {
       "name": "Vysokogornyy",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "50.09885000",
-      "longitude": "139.12284000"
+      "longitude": "139.12284000",
+      "locales": [
+         {
+            "AR": "فيسوكوجورنيي"
+         }
+      ]
    },
    {
       "name": "Zavety Il’icha",
       "countryCode": "RU",
       "stateCode": "KHA",
       "latitude": "49.03737000",
-      "longitude": "140.26989000"
+      "longitude": "140.26989000",
+      "locales": [
+         {
+            "AR": "زافيتي إليشا"
+         }
+      ]
    }
 ]

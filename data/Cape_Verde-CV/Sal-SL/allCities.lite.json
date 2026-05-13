@@ -2,11 +2,21 @@
    {
       "name": "Espargos",
       "countryCode": "CV",
-      "stateCode": "SL"
+      "stateCode": "SL",
+      "locales": [
+         {
+            "AR": "اسبارجوس"
+         }
+      ]
    },
    {
       "name": "Santa Maria",
       "countryCode": "CV",
-      "stateCode": "SL"
+      "stateCode": "SL",
+      "locales": [
+         {
+            "AR": "سانتا ماريا"
+         }
+      ]
    }
 ]

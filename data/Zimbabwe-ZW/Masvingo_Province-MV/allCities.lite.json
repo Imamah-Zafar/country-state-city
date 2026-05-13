@@ -2,51 +2,101 @@
    {
       "name": "Bikita District",
       "countryCode": "ZW",
-      "stateCode": "MV"
+      "stateCode": "MV",
+      "locales": [
+         {
+            "AR": "منطقة بيكيتا"
+         }
+      ]
    },
    {
       "name": "Chiredzi",
       "countryCode": "ZW",
-      "stateCode": "MV"
+      "stateCode": "MV",
+      "locales": [
+         {
+            "AR": "شيريدزي"
+         }
+      ]
    },
    {
       "name": "Chiredzi District",
       "countryCode": "ZW",
-      "stateCode": "MV"
+      "stateCode": "MV",
+      "locales": [
+         {
+            "AR": "منطقة شيريدزي"
+         }
+      ]
    },
    {
       "name": "Chivi District",
       "countryCode": "ZW",
-      "stateCode": "MV"
+      "stateCode": "MV",
+      "locales": [
+         {
+            "AR": "منطقة تشيفي"
+         }
+      ]
    },
    {
       "name": "Gutu District",
       "countryCode": "ZW",
-      "stateCode": "MV"
+      "stateCode": "MV",
+      "locales": [
+         {
+            "AR": "منطقة جوتو"
+         }
+      ]
    },
    {
       "name": "Mashava",
       "countryCode": "ZW",
-      "stateCode": "MV"
+      "stateCode": "MV",
+      "locales": [
+         {
+            "AR": "ماشافا"
+         }
+      ]
    },
    {
       "name": "Masvingo",
       "countryCode": "ZW",
-      "stateCode": "MV"
+      "stateCode": "MV",
+      "locales": [
+         {
+            "AR": "ماسفينغو"
+         }
+      ]
    },
    {
       "name": "Masvingo District",
       "countryCode": "ZW",
-      "stateCode": "MV"
+      "stateCode": "MV",
+      "locales": [
+         {
+            "AR": "منطقة ماسفينغو"
+         }
+      ]
    },
    {
       "name": "Mwenezi District",
       "countryCode": "ZW",
-      "stateCode": "MV"
+      "stateCode": "MV",
+      "locales": [
+         {
+            "AR": "منطقة موينيزى"
+         }
+      ]
    },
    {
       "name": "Zvishavane",
       "countryCode": "ZW",
-      "stateCode": "MV"
+      "stateCode": "MV",
+      "locales": [
+         {
+            "AR": "زفيشافان"
+         }
+      ]
    }
 ]

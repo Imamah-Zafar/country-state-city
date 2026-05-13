@@ -4,286 +4,491 @@
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-27.75431000",
-      "longitude": "26.64382000"
+      "longitude": "26.64382000",
+      "locales": [
+         {
+            "AR": "الانريدج"
+         }
+      ]
    },
    {
       "name": "Bethlehem",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-28.23078000",
-      "longitude": "28.30707000"
+      "longitude": "28.30707000",
+      "locales": [
+         {
+            "AR": "بيت لحم"
+         }
+      ]
    },
    {
       "name": "Bloemfontein",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-29.12107000",
-      "longitude": "26.21400000"
+      "longitude": "26.21400000",
+      "locales": [
+         {
+            "AR": "بلومفونتين"
+         }
+      ]
    },
    {
       "name": "Bothaville",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-27.38870000",
-      "longitude": "26.61701000"
+      "longitude": "26.61701000",
+      "locales": [
+         {
+            "AR": "بوتافيل"
+         }
+      ]
    },
    {
       "name": "Botshabelo",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-29.26737000",
-      "longitude": "26.72595000"
+      "longitude": "26.72595000",
+      "locales": [
+         {
+            "AR": "بوتشابيلو"
+         }
+      ]
    },
    {
       "name": "Brandfort",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-28.70008000",
-      "longitude": "26.45968000"
+      "longitude": "26.45968000",
+      "locales": [
+         {
+            "AR": "براندفورت"
+         }
+      ]
    },
    {
       "name": "Clocolan",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-28.91367000",
-      "longitude": "27.56555000"
+      "longitude": "27.56555000",
+      "locales": [
+         {
+            "AR": "كلوكولان"
+         }
+      ]
    },
    {
       "name": "Deneysville",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-26.89080000",
-      "longitude": "28.09707000"
+      "longitude": "28.09707000",
+      "locales": [
+         {
+            "AR": "دينيسفيل"
+         }
+      ]
    },
    {
       "name": "Fezile Dabi District Municipality",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-27.33918000",
-      "longitude": "27.71927000"
+      "longitude": "27.71927000",
+      "locales": [
+         {
+            "AR": "بلدية منطقة فيزيل دابي"
+         }
+      ]
    },
    {
       "name": "Frankfort",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-27.27888000",
-      "longitude": "28.49696000"
+      "longitude": "28.49696000",
+      "locales": [
+         {
+            "AR": "فرانكفورت"
+         }
+      ]
    },
    {
       "name": "Harrismith",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-28.27276000",
-      "longitude": "29.12946000"
+      "longitude": "29.12946000",
+      "locales": [
+         {
+            "AR": "هاريسميث"
+         }
+      ]
    },
    {
       "name": "Heilbron",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-27.28115000",
-      "longitude": "27.97090000"
+      "longitude": "27.97090000",
+      "locales": [
+         {
+            "AR": "هايلبرون"
+         }
+      ]
    },
    {
       "name": "Hennenman",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-27.97654000",
-      "longitude": "27.02423000"
+      "longitude": "27.02423000",
+      "locales": [
+         {
+            "AR": "هينينمان"
+         }
+      ]
    },
    {
       "name": "Hoopstad",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-27.83273000",
-      "longitude": "25.90833000"
+      "longitude": "25.90833000",
+      "locales": [
+         {
+            "AR": "هوبستاد"
+         }
+      ]
    },
    {
       "name": "Koppies",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-27.24179000",
-      "longitude": "27.57422000"
+      "longitude": "27.57422000",
+      "locales": [
+         {
+            "AR": "كوبيز"
+         }
+      ]
    },
    {
       "name": "Kroonstad",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-27.65036000",
-      "longitude": "27.23488000"
+      "longitude": "27.23488000",
+      "locales": [
+         {
+            "AR": "كرونستاد"
+         }
+      ]
    },
    {
       "name": "Kutloanong",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-27.83333000",
-      "longitude": "26.75000000"
+      "longitude": "26.75000000",
+      "locales": [
+         {
+            "AR": "كوتلوانونج"
+         }
+      ]
    },
    {
       "name": "Ladybrand",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-29.19448000",
-      "longitude": "27.45739000"
+      "longitude": "27.45739000",
+      "locales": [
+         {
+            "AR": "لاديبراند"
+         }
+      ]
    },
    {
       "name": "Lejweleputswa District Municipality",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-28.23982000",
-      "longitude": "26.12649000"
+      "longitude": "26.12649000",
+      "locales": [
+         {
+            "AR": "بلدية منطقة ليجويليبوتسوا"
+         }
+      ]
    },
    {
       "name": "Lindley",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-27.87910000",
-      "longitude": "27.91348000"
+      "longitude": "27.91348000",
+      "locales": [
+         {
+            "AR": "ليندلي"
+         }
+      ]
    },
    {
       "name": "Mangaung Metropolitan Municipality",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-29.15627000",
-      "longitude": "26.35116000"
+      "longitude": "26.35116000",
+      "locales": [
+         {
+            "AR": "بلدية مانجونج متروبوليتان"
+         }
+      ]
    },
    {
       "name": "Marquard",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-28.66449000",
-      "longitude": "27.43048000"
+      "longitude": "27.43048000",
+      "locales": [
+         {
+            "AR": "ماركوارد"
+         }
+      ]
    },
    {
       "name": "Parys",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-26.90330000",
-      "longitude": "27.45727000"
+      "longitude": "27.45727000",
+      "locales": [
+         {
+            "AR": "باريز"
+         }
+      ]
    },
    {
       "name": "Phuthaditjhaba",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-28.52423000",
-      "longitude": "28.81582000"
+      "longitude": "28.81582000",
+      "locales": [
+         {
+            "AR": "فوثاديتجابا"
+         }
+      ]
    },
    {
       "name": "Reitz",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-27.80138000",
-      "longitude": "28.42726000"
+      "longitude": "28.42726000",
+      "locales": [
+         {
+            "AR": "ريتز"
+         }
+      ]
    },
    {
       "name": "Sasolburg",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-26.81358000",
-      "longitude": "27.81695000"
+      "longitude": "27.81695000",
+      "locales": [
+         {
+            "AR": "ساسولبرج"
+         }
+      ]
    },
    {
       "name": "Senekal",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-28.31971000",
-      "longitude": "27.62082000"
+      "longitude": "27.62082000",
+      "locales": [
+         {
+            "AR": "سينيكال"
+         }
+      ]
    },
    {
       "name": "Thaba Nchu",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-29.20932000",
-      "longitude": "26.83898000"
+      "longitude": "26.83898000",
+      "locales": [
+         {
+            "AR": "ثابا نشو"
+         }
+      ]
    },
    {
       "name": "Thabo Mofutsanyana District Municipality",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-28.24378000",
-      "longitude": "28.34077000"
+      "longitude": "28.34077000",
+      "locales": [
+         {
+            "AR": "بلدية منطقة ثابو موفوتسانيانا"
+         }
+      ]
    },
    {
       "name": "Theunissen",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-28.41098000",
-      "longitude": "26.70107000"
+      "longitude": "26.70107000",
+      "locales": [
+         {
+            "AR": "ثيونيسن"
+         }
+      ]
    },
    {
       "name": "Ventersburg",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-28.08561000",
-      "longitude": "27.13814000"
+      "longitude": "27.13814000",
+      "locales": [
+         {
+            "AR": "فينترسبورج"
+         }
+      ]
    },
    {
       "name": "Viljoenskroon",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-27.20841000",
-      "longitude": "26.94855000"
+      "longitude": "26.94855000",
+      "locales": [
+         {
+            "AR": "فيلجونسكرون"
+         }
+      ]
    },
    {
       "name": "Villiers",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-27.03026000",
-      "longitude": "28.60061000"
+      "longitude": "28.60061000",
+      "locales": [
+         {
+            "AR": "فيلييه"
+         }
+      ]
    },
    {
       "name": "Virginia",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-28.10391000",
-      "longitude": "26.86593000"
+      "longitude": "26.86593000",
+      "locales": [
+         {
+            "AR": "فرجينيا"
+         }
+      ]
    },
    {
       "name": "Vrede",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-27.42573000",
-      "longitude": "29.16585000"
+      "longitude": "29.16585000",
+      "locales": [
+         {
+            "AR": "فريدي"
+         }
+      ]
    },
    {
       "name": "Vredefort",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-27.00805000",
-      "longitude": "27.36460000"
+      "longitude": "27.36460000",
+      "locales": [
+         {
+            "AR": "فريديفورت"
+         }
+      ]
    },
    {
       "name": "Welkom",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-27.97742000",
-      "longitude": "26.73506000"
+      "longitude": "26.73506000",
+      "locales": [
+         {
+            "AR": "مرحبا بكم"
+         }
+      ]
    },
    {
       "name": "Wesselsbron",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-27.85490000",
-      "longitude": "26.36583000"
+      "longitude": "26.36583000",
+      "locales": [
+         {
+            "AR": "ويسيلسبرون"
+         }
+      ]
    },
    {
       "name": "Winburg",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-28.51805000",
-      "longitude": "27.00933000"
+      "longitude": "27.00933000",
+      "locales": [
+         {
+            "AR": "وينبورغ"
+         }
+      ]
    },
    {
       "name": "Xhariep District Municipality",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-29.84311000",
-      "longitude": "25.83286000"
+      "longitude": "25.83286000",
+      "locales": [
+         {
+            "AR": "بلدية منطقة Xhariep"
+         }
+      ]
    },
    {
       "name": "Zastron",
       "countryCode": "ZA",
       "stateCode": "FS",
       "latitude": "-30.30225000",
-      "longitude": "27.08395000"
+      "longitude": "27.08395000",
+      "locales": [
+         {
+            "AR": "زاسترون"
+         }
+      ]
    }
 ]

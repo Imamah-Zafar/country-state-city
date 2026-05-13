@@ -2,41 +2,81 @@
    {
       "name": "Daulo",
       "countryCode": "PG",
-      "stateCode": "EHG"
+      "stateCode": "EHG",
+      "locales": [
+         {
+            "AR": "داولو"
+         }
+      ]
    },
    {
       "name": "Goroka",
       "countryCode": "PG",
-      "stateCode": "EHG"
+      "stateCode": "EHG",
+      "locales": [
+         {
+            "AR": "جوروكا"
+         }
+      ]
    },
    {
       "name": "Henganofi",
       "countryCode": "PG",
-      "stateCode": "EHG"
+      "stateCode": "EHG",
+      "locales": [
+         {
+            "AR": "هينجانوفي"
+         }
+      ]
    },
    {
       "name": "Kainantu",
       "countryCode": "PG",
-      "stateCode": "EHG"
+      "stateCode": "EHG",
+      "locales": [
+         {
+            "AR": "كاينانتو"
+         }
+      ]
    },
    {
       "name": "Lufa",
       "countryCode": "PG",
-      "stateCode": "EHG"
+      "stateCode": "EHG",
+      "locales": [
+         {
+            "AR": "لوفا"
+         }
+      ]
    },
    {
       "name": "Obura Wonenara",
       "countryCode": "PG",
-      "stateCode": "EHG"
+      "stateCode": "EHG",
+      "locales": [
+         {
+            "AR": "أوبورا ونينارا"
+         }
+      ]
    },
    {
       "name": "Okapa",
       "countryCode": "PG",
-      "stateCode": "EHG"
+      "stateCode": "EHG",
+      "locales": [
+         {
+            "AR": "اوكابا"
+         }
+      ]
    },
    {
       "name": "Unggai Bena",
       "countryCode": "PG",
-      "stateCode": "EHG"
+      "stateCode": "EHG",
+      "locales": [
+         {
+            "AR": "أونغاي بينا"
+         }
+      ]
    }
 ]

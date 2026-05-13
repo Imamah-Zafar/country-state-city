@@ -4,13 +4,23 @@
       "countryCode": "GW",
       "stateCode": "CA",
       "latitude": "12.27444000",
-      "longitude": "-16.16528000"
+      "longitude": "-16.16528000",
+      "locales": [
+         {
+            "AR": "كاشيو"
+         }
+      ]
    },
    {
       "name": "Canchungo",
       "countryCode": "GW",
       "stateCode": "CA",
       "latitude": "12.06722000",
-      "longitude": "-16.03333000"
+      "longitude": "-16.03333000",
+      "locales": [
+         {
+            "AR": "كانشونغو"
+         }
+      ]
    }
 ]

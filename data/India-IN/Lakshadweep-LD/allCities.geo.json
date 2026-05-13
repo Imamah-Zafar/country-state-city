@@ -4,13 +4,23 @@
       "countryCode": "IN",
       "stateCode": "LD",
       "latitude": "10.56688000",
-      "longitude": "72.64203000"
+      "longitude": "72.64203000",
+      "locales": [
+         {
+            "AR": "كافاراتي"
+         }
+      ]
    },
    {
       "name": "Lakshadweep",
       "countryCode": "IN",
       "stateCode": "LD",
       "latitude": "11.27333000",
-      "longitude": "74.04582000"
+      "longitude": "74.04582000",
+      "locales": [
+         {
+            "AR": "لاكشادويب"
+         }
+      ]
    }
 ]

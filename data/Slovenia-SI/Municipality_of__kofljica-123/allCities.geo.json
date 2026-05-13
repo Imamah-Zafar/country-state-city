@@ -4,13 +4,23 @@
       "countryCode": "SI",
       "stateCode": "123",
       "latitude": "46.00002000",
-      "longitude": "14.55730000"
+      "longitude": "14.55730000",
+      "locales": [
+         {
+            "AR": "لافريكا"
+         }
+      ]
    },
    {
       "name": "Škofljica",
       "countryCode": "SI",
       "stateCode": "123",
       "latitude": "45.98333000",
-      "longitude": "14.57667000"
+      "longitude": "14.57667000",
+      "locales": [
+         {
+            "AR": "سكوفلجيكا"
+         }
+      ]
    }
 ]

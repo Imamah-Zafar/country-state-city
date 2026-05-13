@@ -4,13 +4,23 @@
       "countryCode": "AZ",
       "stateCode": "ZAN",
       "latitude": "39.03023000",
-      "longitude": "46.72329000"
+      "longitude": "46.72329000",
+      "locales": [
+         {
+            "AR": "مينسيفان"
+         }
+      ]
    },
    {
       "name": "Zangilan",
       "countryCode": "AZ",
       "stateCode": "ZAN",
       "latitude": "39.08371000",
-      "longitude": "46.65988000"
+      "longitude": "46.65988000",
+      "locales": [
+         {
+            "AR": "زنجيلان"
+         }
+      ]
    }
 ]

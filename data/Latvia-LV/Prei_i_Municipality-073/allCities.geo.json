@@ -4,13 +4,23 @@
       "countryCode": "LV",
       "stateCode": "073",
       "latitude": "56.16066000",
-      "longitude": "27.00714000"
+      "longitude": "27.00714000",
+      "locales": [
+         {
+            "AR": "جوناجلونا"
+         }
+      ]
    },
    {
       "name": "Preiļi",
       "countryCode": "LV",
       "stateCode": "073",
       "latitude": "56.29444000",
-      "longitude": "26.72459000"
+      "longitude": "26.72459000",
+      "locales": [
+         {
+            "AR": "سريع"
+         }
+      ]
    }
 ]

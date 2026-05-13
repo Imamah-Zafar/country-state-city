@@ -4,69 +4,119 @@
       "isoCode": "BA",
       "countryCode": "GY",
       "latitude": "7.48824190",
-      "longitude": "-59.65644940"
+      "longitude": "-59.65644940",
+      "locales": [
+         {
+            "AR": "باريما وايني"
+         }
+      ]
    },
    {
       "name": "Cuyuni-Mazaruni",
       "isoCode": "CU",
       "countryCode": "GY",
       "latitude": "6.46421410",
-      "longitude": "-60.21107520"
+      "longitude": "-60.21107520",
+      "locales": [
+         {
+            "AR": "كويوني مازاروني"
+         }
+      ]
    },
    {
       "name": "Demerara-Mahaica",
       "isoCode": "DE",
       "countryCode": "GY",
       "latitude": "6.54642600",
-      "longitude": "-58.09820460"
+      "longitude": "-58.09820460",
+      "locales": [
+         {
+            "AR": "ديميرارا ماهايكا"
+         }
+      ]
    },
    {
       "name": "East Berbice-Corentyne",
       "isoCode": "EB",
       "countryCode": "GY",
       "latitude": "2.74779220",
-      "longitude": "-57.46272590"
+      "longitude": "-57.46272590",
+      "locales": [
+         {
+            "AR": "شرق بيربيس-كورنتين"
+         }
+      ]
    },
    {
       "name": "Essequibo Islands-West Demerara",
       "isoCode": "ES",
       "countryCode": "GY",
       "latitude": "6.57201320",
-      "longitude": "-58.46299970"
+      "longitude": "-58.46299970",
+      "locales": [
+         {
+            "AR": "جزر إيسيكويبو-غرب ديميرارا"
+         }
+      ]
    },
    {
       "name": "Mahaica-Berbice",
       "isoCode": "MA",
       "countryCode": "GY",
       "latitude": "6.23849600",
-      "longitude": "-57.91625550"
+      "longitude": "-57.91625550",
+      "locales": [
+         {
+            "AR": "ماهايكا-بيربيس"
+         }
+      ]
    },
    {
       "name": "Pomeroon-Supenaam",
       "isoCode": "PM",
       "countryCode": "GY",
       "latitude": "7.12941660",
-      "longitude": "-58.92062950"
+      "longitude": "-58.92062950",
+      "locales": [
+         {
+            "AR": "بوميرون-سوبينام"
+         }
+      ]
    },
    {
       "name": "Potaro-Siparuni",
       "isoCode": "PT",
       "countryCode": "GY",
       "latitude": "4.78558530",
-      "longitude": "-59.28799770"
+      "longitude": "-59.28799770",
+      "locales": [
+         {
+            "AR": "بوتارو سيباروني"
+         }
+      ]
    },
    {
       "name": "Upper Demerara-Berbice",
       "isoCode": "UD",
       "countryCode": "GY",
       "latitude": "5.30648790",
-      "longitude": "-58.18929210"
+      "longitude": "-58.18929210",
+      "locales": [
+         {
+            "AR": "ديميرارا-بيربيس العليا"
+         }
+      ]
    },
    {
       "name": "Upper Takutu-Upper Essequibo",
       "isoCode": "UT",
       "countryCode": "GY",
       "latitude": "2.92395950",
-      "longitude": "-58.73736340"
+      "longitude": "-58.73736340",
+      "locales": [
+         {
+            "AR": "تاكوتو العليا-إيسيكويبو العليا"
+         }
+      ]
    }
 ]

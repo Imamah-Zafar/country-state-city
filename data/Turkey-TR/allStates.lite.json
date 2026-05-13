@@ -2,406 +2,811 @@
    {
       "name": "Adana",
       "isoCode": "01",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "أضنة"
+         }
+      ]
    },
    {
       "name": "Adıyaman",
       "isoCode": "02",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "أديامان"
+         }
+      ]
    },
    {
       "name": "Afyonkarahisar",
       "isoCode": "03",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "أفيون قره حصار"
+         }
+      ]
    },
    {
       "name": "Ağrı",
       "isoCode": "04",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "أغري"
+         }
+      ]
    },
    {
       "name": "Amasya",
       "isoCode": "05",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "أماسيا"
+         }
+      ]
    },
    {
       "name": "Ankara",
       "isoCode": "06",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "أنقرة"
+         }
+      ]
    },
    {
       "name": "Antalya",
       "isoCode": "07",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "أنطاليا"
+         }
+      ]
    },
    {
       "name": "Artvin",
       "isoCode": "08",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "آرتفين"
+         }
+      ]
    },
    {
       "name": "Aydın",
       "isoCode": "09",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "أيدين"
+         }
+      ]
    },
    {
       "name": "Balıkesir",
       "isoCode": "10",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "باليكسير"
+         }
+      ]
    },
    {
       "name": "Bilecik",
       "isoCode": "11",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "بيلجيك"
+         }
+      ]
    },
    {
       "name": "Bingöl",
       "isoCode": "12",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "بينجول"
+         }
+      ]
    },
    {
       "name": "Bitlis",
       "isoCode": "13",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "بيتليس"
+         }
+      ]
    },
    {
       "name": "Bolu",
       "isoCode": "14",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "بولو"
+         }
+      ]
    },
    {
       "name": "Burdur",
       "isoCode": "15",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "بوردور"
+         }
+      ]
    },
    {
       "name": "Bursa",
       "isoCode": "16",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "بورصة"
+         }
+      ]
    },
    {
       "name": "Çanakkale",
       "isoCode": "17",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "تشاناكالي"
+         }
+      ]
    },
    {
       "name": "Çankırı",
       "isoCode": "18",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "تشانكيري"
+         }
+      ]
    },
    {
       "name": "Çorum",
       "isoCode": "19",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "كوروم"
+         }
+      ]
    },
    {
       "name": "Denizli",
       "isoCode": "20",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "دنيزلي"
+         }
+      ]
    },
    {
       "name": "Diyarbakır",
       "isoCode": "21",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "ديار بكر"
+         }
+      ]
    },
    {
       "name": "Edirne",
       "isoCode": "22",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "أدرنة"
+         }
+      ]
    },
    {
       "name": "Elazığ",
       "isoCode": "23",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "إيلازيغ"
+         }
+      ]
    },
    {
       "name": "Erzincan",
       "isoCode": "24",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "ارزينجان"
+         }
+      ]
    },
    {
       "name": "Erzurum",
       "isoCode": "25",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "أرضروم"
+         }
+      ]
    },
    {
       "name": "Eskişehir",
       "isoCode": "26",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "اسكيشهير"
+         }
+      ]
    },
    {
       "name": "Gaziantep",
       "isoCode": "27",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "غازي عنتاب"
+         }
+      ]
    },
    {
       "name": "Giresun",
       "isoCode": "28",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "غيرسون"
+         }
+      ]
    },
    {
       "name": "Gümüşhane",
       "isoCode": "29",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "جوموشان"
+         }
+      ]
    },
    {
       "name": "Hakkâri",
       "isoCode": "30",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "هكاري"
+         }
+      ]
    },
    {
       "name": "Hatay",
       "isoCode": "31",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "هاتاي"
+         }
+      ]
    },
    {
       "name": "Isparta",
       "isoCode": "32",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "إسبرطة"
+         }
+      ]
    },
    {
       "name": "Mersin",
       "isoCode": "33",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "مرسين"
+         }
+      ]
    },
    {
       "name": "Istanbul",
       "isoCode": "34",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "اسطنبول"
+         }
+      ]
    },
    {
       "name": "İzmir",
       "isoCode": "35",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "إزمير"
+         }
+      ]
    },
    {
       "name": "Kars",
       "isoCode": "36",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "كارس"
+         }
+      ]
    },
    {
       "name": "Kastamonu",
       "isoCode": "37",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "كاستامونو"
+         }
+      ]
    },
    {
       "name": "Kayseri",
       "isoCode": "38",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "قيصري"
+         }
+      ]
    },
    {
       "name": "Kırklareli",
       "isoCode": "39",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "كيركلاريلي"
+         }
+      ]
    },
    {
       "name": "Kırşehir",
       "isoCode": "40",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "كيرشهير"
+         }
+      ]
    },
    {
       "name": "Kocaeli",
       "isoCode": "41",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "كوجالي"
+         }
+      ]
    },
    {
       "name": "Konya",
       "isoCode": "42",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "قونية"
+         }
+      ]
    },
    {
       "name": "Kütahya",
       "isoCode": "43",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "كوتاهيا"
+         }
+      ]
    },
    {
       "name": "Malatya",
       "isoCode": "44",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "ملاطية"
+         }
+      ]
    },
    {
       "name": "Manisa",
       "isoCode": "45",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "مانيسا"
+         }
+      ]
    },
    {
       "name": "Kahramanmaraş",
       "isoCode": "46",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "كهرمان مرعش"
+         }
+      ]
    },
    {
       "name": "Mardin",
       "isoCode": "47",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "ماردين"
+         }
+      ]
    },
    {
       "name": "Muğla",
       "isoCode": "48",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "موغلا"
+         }
+      ]
    },
    {
       "name": "Muş",
       "isoCode": "49",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "كثير"
+         }
+      ]
    },
    {
       "name": "Nevşehir",
       "isoCode": "50",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "نفسهير"
+         }
+      ]
    },
    {
       "name": "Niğde",
       "isoCode": "51",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "نيغدة"
+         }
+      ]
    },
    {
       "name": "Ordu",
       "isoCode": "52",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "أوردو"
+         }
+      ]
    },
    {
       "name": "Rize",
       "isoCode": "53",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "ريزي"
+         }
+      ]
    },
    {
       "name": "Sakarya",
       "isoCode": "54",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "سكاريا"
+         }
+      ]
    },
    {
       "name": "Samsun",
       "isoCode": "55",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "سامسون"
+         }
+      ]
    },
    {
       "name": "Siirt",
       "isoCode": "56",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "سيرت"
+         }
+      ]
    },
    {
       "name": "Sinop",
       "isoCode": "57",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "سينوب"
+         }
+      ]
    },
    {
       "name": "Sivas",
       "isoCode": "58",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "سيفاس"
+         }
+      ]
    },
    {
       "name": "Tekirdağ",
       "isoCode": "59",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "تيكيرداغ"
+         }
+      ]
    },
    {
       "name": "Tokat",
       "isoCode": "60",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "توكات"
+         }
+      ]
    },
    {
       "name": "Trabzon",
       "isoCode": "61",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "طرابزون"
+         }
+      ]
    },
    {
       "name": "Tunceli",
       "isoCode": "62",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "تونجلي"
+         }
+      ]
    },
    {
       "name": "Şanlıurfa",
       "isoCode": "63",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "شانلي أورفا"
+         }
+      ]
    },
    {
       "name": "Uşak",
       "isoCode": "64",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "أوشاك"
+         }
+      ]
    },
    {
       "name": "Van",
       "isoCode": "65",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "فان"
+         }
+      ]
    },
    {
       "name": "Yozgat",
       "isoCode": "66",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "يوزغات"
+         }
+      ]
    },
    {
       "name": "Zonguldak",
       "isoCode": "67",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "زونجولداك"
+         }
+      ]
    },
    {
       "name": "Aksaray",
       "isoCode": "68",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "أكساراي"
+         }
+      ]
    },
    {
       "name": "Bayburt",
       "isoCode": "69",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "بايبورت"
+         }
+      ]
    },
    {
       "name": "Karaman",
       "isoCode": "70",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "كارامان"
+         }
+      ]
    },
    {
       "name": "Kırıkkale",
       "isoCode": "71",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "كيريكالي"
+         }
+      ]
    },
    {
       "name": "Batman",
       "isoCode": "72",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "باتمان"
+         }
+      ]
    },
    {
       "name": "Şırnak",
       "isoCode": "73",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "شرناق"
+         }
+      ]
    },
    {
       "name": "Bartın",
       "isoCode": "74",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "بارتين"
+         }
+      ]
    },
    {
       "name": "Ardahan",
       "isoCode": "75",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "أردهان"
+         }
+      ]
    },
    {
       "name": "Iğdır",
       "isoCode": "76",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "إغدير"
+         }
+      ]
    },
    {
       "name": "Yalova",
       "isoCode": "77",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "يالوفا"
+         }
+      ]
    },
    {
       "name": "Karabük",
       "isoCode": "78",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "كارابوك"
+         }
+      ]
    },
    {
       "name": "Kilis",
       "isoCode": "79",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "كيليس"
+         }
+      ]
    },
    {
       "name": "Osmaniye",
       "isoCode": "80",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "عثمانية"
+         }
+      ]
    },
    {
       "name": "Düzce",
       "isoCode": "81",
-      "countryCode": "TR"
+      "countryCode": "TR",
+      "locales": [
+         {
+            "AR": "دوزجي"
+         }
+      ]
    }
 ]

@@ -4,55 +4,95 @@
       "countryCode": "PY",
       "stateCode": "4",
       "latitude": "-25.56667000",
-      "longitude": "-56.28333000"
+      "longitude": "-56.28333000",
+      "locales": [
+         {
+            "AR": "كولونيا موريسيو خوسيه تروش"
+         }
+      ]
    },
    {
       "name": "Coronel Martínez",
       "countryCode": "PY",
       "stateCode": "4",
       "latitude": "-25.75862000",
-      "longitude": "-56.61677000"
+      "longitude": "-56.61677000",
+      "locales": [
+         {
+            "AR": "كورونيل مارتينيز"
+         }
+      ]
    },
    {
       "name": "Independencia",
       "countryCode": "PY",
       "stateCode": "4",
       "latitude": "-25.69100000",
-      "longitude": "-56.26781000"
+      "longitude": "-56.26781000",
+      "locales": [
+         {
+            "AR": "الاستقلال"
+         }
+      ]
    },
    {
       "name": "Itapé",
       "countryCode": "PY",
       "stateCode": "4",
       "latitude": "-25.85172000",
-      "longitude": "-56.61385000"
+      "longitude": "-56.61385000",
+      "locales": [
+         {
+            "AR": "إيتابي"
+         }
+      ]
    },
    {
       "name": "Iturbe",
       "countryCode": "PY",
       "stateCode": "4",
       "latitude": "-26.05508000",
-      "longitude": "-56.48463000"
+      "longitude": "-56.48463000",
+      "locales": [
+         {
+            "AR": "إيتوربي"
+         }
+      ]
    },
    {
       "name": "Mbocayaty",
       "countryCode": "PY",
       "stateCode": "4",
       "latitude": "-25.71938000",
-      "longitude": "-56.42179000"
+      "longitude": "-56.42179000",
+      "locales": [
+         {
+            "AR": "مبوكياتي"
+         }
+      ]
    },
    {
       "name": "Natalicio Talavera",
       "countryCode": "PY",
       "stateCode": "4",
       "latitude": "-25.63333000",
-      "longitude": "-56.30000000"
+      "longitude": "-56.30000000",
+      "locales": [
+         {
+            "AR": "ناتاليسيو تالافيرا"
+         }
+      ]
    },
    {
       "name": "Villarrica",
       "countryCode": "PY",
       "stateCode": "4",
       "latitude": "-25.74946000",
-      "longitude": "-56.43518000"
+      "longitude": "-56.43518000",
+      "locales": [
+         {
+            "AR": "فيلاريكا"
+         }
+      ]
    }
 ]

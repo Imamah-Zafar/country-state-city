@@ -2,16 +2,31 @@
    {
       "name": "Pragersko",
       "countryCode": "SI",
-      "stateCode": "113"
+      "stateCode": "113",
+      "locales": [
+         {
+            "AR": "براجرسكو"
+         }
+      ]
    },
    {
       "name": "Slovenska Bistrica",
       "countryCode": "SI",
-      "stateCode": "113"
+      "stateCode": "113",
+      "locales": [
+         {
+            "AR": "سلوفينسكا بيستريكا"
+         }
+      ]
    },
    {
       "name": "Zgornja Polskava",
       "countryCode": "SI",
-      "stateCode": "113"
+      "stateCode": "113",
+      "locales": [
+         {
+            "AR": "زجورنيا بولسكافا"
+         }
+      ]
    }
 ]

@@ -2,36 +2,71 @@
    {
       "name": "Abou el Hassan",
       "countryCode": "DZ",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "ابو الحسن"
+         }
+      ]
    },
    {
       "name": "Boukadir",
       "countryCode": "DZ",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "بوكادير"
+         }
+      ]
    },
    {
       "name": "Chlef",
       "countryCode": "DZ",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "الشلف"
+         }
+      ]
    },
    {
       "name": "Ech Chettia",
       "countryCode": "DZ",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "إتش تشيتيا"
+         }
+      ]
    },
    {
       "name": "Oued Fodda",
       "countryCode": "DZ",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "واد فودة"
+         }
+      ]
    },
    {
       "name": "Oued Sly",
       "countryCode": "DZ",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "واد سلي"
+         }
+      ]
    },
    {
       "name": "Sidi Akkacha",
       "countryCode": "DZ",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "سيدي عكاشة"
+         }
+      ]
    }
 ]

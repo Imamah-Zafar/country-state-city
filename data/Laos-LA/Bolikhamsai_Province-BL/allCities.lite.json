@@ -2,11 +2,21 @@
    {
       "name": "Ban Nahin",
       "countryCode": "LA",
-      "stateCode": "BL"
+      "stateCode": "BL",
+      "locales": [
+         {
+            "AR": "بان ناهين"
+         }
+      ]
    },
    {
       "name": "Pakxan",
       "countryCode": "LA",
-      "stateCode": "BL"
+      "stateCode": "BL",
+      "locales": [
+         {
+            "AR": "باكسان"
+         }
+      ]
    }
 ]

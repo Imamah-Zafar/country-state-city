@@ -2,21 +2,41 @@
    {
       "name": "Belmopan",
       "countryCode": "BZ",
-      "stateCode": "CY"
+      "stateCode": "CY",
+      "locales": [
+         {
+            "AR": "بلموبان"
+         }
+      ]
    },
    {
       "name": "Benque Viejo el Carmen",
       "countryCode": "BZ",
-      "stateCode": "CY"
+      "stateCode": "CY",
+      "locales": [
+         {
+            "AR": "بينكي فيجو إل كارمن"
+         }
+      ]
    },
    {
       "name": "San Ignacio",
       "countryCode": "BZ",
-      "stateCode": "CY"
+      "stateCode": "CY",
+      "locales": [
+         {
+            "AR": "سان إجناسيو"
+         }
+      ]
    },
    {
       "name": "Valley of Peace",
       "countryCode": "BZ",
-      "stateCode": "CY"
+      "stateCode": "CY",
+      "locales": [
+         {
+            "AR": "وادي السلام"
+         }
+      ]
    }
 ]

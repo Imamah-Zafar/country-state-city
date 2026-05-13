@@ -2,21 +2,41 @@
    {
       "name": "Legen",
       "countryCode": "SI",
-      "stateCode": "112"
+      "stateCode": "112",
+      "locales": [
+         {
+            "AR": "ليجين"
+         }
+      ]
    },
    {
       "name": "Pameče",
       "countryCode": "SI",
-      "stateCode": "112"
+      "stateCode": "112",
+      "locales": [
+         {
+            "AR": "باميتشي"
+         }
+      ]
    },
    {
       "name": "Slovenj Gradec",
       "countryCode": "SI",
-      "stateCode": "112"
+      "stateCode": "112",
+      "locales": [
+         {
+            "AR": "سلوفينيا جراديك"
+         }
+      ]
    },
    {
       "name": "Šmartno pri Slovenj Gradcu",
       "countryCode": "SI",
-      "stateCode": "112"
+      "stateCode": "112",
+      "locales": [
+         {
+            "AR": "Šmartno pri Slovenj Gradcu"
+         }
+      ]
    }
 ]

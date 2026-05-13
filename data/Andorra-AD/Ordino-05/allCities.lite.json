@@ -2,6 +2,11 @@
    {
       "name": "Ordino",
       "countryCode": "AD",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "أوردينو"
+         }
+      ]
    }
 ]

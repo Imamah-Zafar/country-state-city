@@ -2,61 +2,121 @@
    {
       "name": "Binga",
       "countryCode": "ZW",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "بينجا"
+         }
+      ]
    },
    {
       "name": "Binga District",
       "countryCode": "ZW",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "منطقة بينجا"
+         }
+      ]
    },
    {
       "name": "Bubi District",
       "countryCode": "ZW",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "منطقة بوبي"
+         }
+      ]
    },
    {
       "name": "Dete",
       "countryCode": "ZW",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "ديت"
+         }
+      ]
    },
    {
       "name": "Hwange",
       "countryCode": "ZW",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "هوانج"
+         }
+      ]
    },
    {
       "name": "Hwange District",
       "countryCode": "ZW",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "منطقة هوانج"
+         }
+      ]
    },
    {
       "name": "Inyati",
       "countryCode": "ZW",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "إنياتي"
+         }
+      ]
    },
    {
       "name": "Kamativi Mine",
       "countryCode": "ZW",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "منجم كاماتيفي"
+         }
+      ]
    },
    {
       "name": "Lupane",
       "countryCode": "ZW",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "الترمس"
+         }
+      ]
    },
    {
       "name": "Lupane District",
       "countryCode": "ZW",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "منطقة لوبان"
+         }
+      ]
    },
    {
       "name": "Nkayi District",
       "countryCode": "ZW",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "منطقة نكايي"
+         }
+      ]
    },
    {
       "name": "Victoria Falls",
       "countryCode": "ZW",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "شلالات فيكتوريا"
+         }
+      ]
    }
 ]

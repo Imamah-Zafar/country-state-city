@@ -2,26 +2,51 @@
    {
       "name": "Kijabe",
       "countryCode": "KE",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "كيجابي"
+         }
+      ]
    },
    {
       "name": "Molo",
       "countryCode": "KE",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "مولو"
+         }
+      ]
    },
    {
       "name": "Naivasha",
       "countryCode": "KE",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "نيفاشا"
+         }
+      ]
    },
    {
       "name": "Nakuru",
       "countryCode": "KE",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "ناكورو"
+         }
+      ]
    },
    {
       "name": "Rongai",
       "countryCode": "KE",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "رونجاي"
+         }
+      ]
    }
 ]

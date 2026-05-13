@@ -2,66 +2,131 @@
    {
       "name": "Amphoe Ao Luek",
       "countryCode": "TH",
-      "stateCode": "81"
+      "stateCode": "81",
+      "locales": [
+         {
+            "AR": "أمفوي آو لوك"
+         }
+      ]
    },
    {
       "name": "Amphoe Khao Phanom",
       "countryCode": "TH",
-      "stateCode": "81"
+      "stateCode": "81",
+      "locales": [
+         {
+            "AR": "أمفو خاو فانوم"
+         }
+      ]
    },
    {
       "name": "Amphoe Khlong Thom",
       "countryCode": "TH",
-      "stateCode": "81"
+      "stateCode": "81",
+      "locales": [
+         {
+            "AR": "أمفوي خلونج توم"
+         }
+      ]
    },
    {
       "name": "Amphoe Ko Lanta",
       "countryCode": "TH",
-      "stateCode": "81"
+      "stateCode": "81",
+      "locales": [
+         {
+            "AR": "أمفوي كو لانتا"
+         }
+      ]
    },
    {
       "name": "Amphoe Lam Thap",
       "countryCode": "TH",
-      "stateCode": "81"
+      "stateCode": "81",
+      "locales": [
+         {
+            "AR": "أمفوي لام ثاب"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Krabi",
       "countryCode": "TH",
-      "stateCode": "81"
+      "stateCode": "81",
+      "locales": [
+         {
+            "AR": "أمفو موينج كرابي"
+         }
+      ]
    },
    {
       "name": "Amphoe Nuea Khlong",
       "countryCode": "TH",
-      "stateCode": "81"
+      "stateCode": "81",
+      "locales": [
+         {
+            "AR": "أمفو نويا خلونج"
+         }
+      ]
    },
    {
       "name": "Amphoe Plai Phraya",
       "countryCode": "TH",
-      "stateCode": "81"
+      "stateCode": "81",
+      "locales": [
+         {
+            "AR": "أمفو بلاي فرايا"
+         }
+      ]
    },
    {
       "name": "Ao Luek",
       "countryCode": "TH",
-      "stateCode": "81"
+      "stateCode": "81",
+      "locales": [
+         {
+            "AR": "آو لوك"
+         }
+      ]
    },
    {
       "name": "Ko Lanta",
       "countryCode": "TH",
-      "stateCode": "81"
+      "stateCode": "81",
+      "locales": [
+         {
+            "AR": "كو لانتا"
+         }
+      ]
    },
    {
       "name": "Krabi",
       "countryCode": "TH",
-      "stateCode": "81"
+      "stateCode": "81",
+      "locales": [
+         {
+            "AR": "كرابي"
+         }
+      ]
    },
    {
       "name": "Nuea Khlong",
       "countryCode": "TH",
-      "stateCode": "81"
+      "stateCode": "81",
+      "locales": [
+         {
+            "AR": "نويا خلونج"
+         }
+      ]
    },
    {
       "name": "Saladan",
       "countryCode": "TH",
-      "stateCode": "81"
+      "stateCode": "81",
+      "locales": [
+         {
+            "AR": "سالادان"
+         }
+      ]
    }
 ]

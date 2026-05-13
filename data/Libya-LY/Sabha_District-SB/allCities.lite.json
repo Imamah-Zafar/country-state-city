@@ -2,11 +2,21 @@
    {
       "name": "Al Jadīd",
       "countryCode": "LY",
-      "stateCode": "SB"
+      "stateCode": "SB",
+      "locales": [
+         {
+            "AR": "الجديد"
+         }
+      ]
    },
    {
       "name": "Sabhā",
       "countryCode": "LY",
-      "stateCode": "SB"
+      "stateCode": "SB",
+      "locales": [
+         {
+            "AR": "سبها"
+         }
+      ]
    }
 ]

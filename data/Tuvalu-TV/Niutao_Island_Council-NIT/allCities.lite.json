@@ -2,11 +2,21 @@
    {
       "name": "Kulia Village",
       "countryCode": "TV",
-      "stateCode": "NIT"
+      "stateCode": "NIT",
+      "locales": [
+         {
+            "AR": "قرية كوليا"
+         }
+      ]
    },
    {
       "name": "Niulakita",
       "countryCode": "TV",
-      "stateCode": "NIT"
+      "stateCode": "NIT",
+      "locales": [
+         {
+            "AR": "نيولاكيتا"
+         }
+      ]
    }
 ]

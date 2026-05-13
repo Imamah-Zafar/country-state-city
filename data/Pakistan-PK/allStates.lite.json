@@ -2,41 +2,81 @@
    {
       "name": "Balochistan",
       "isoCode": "BA",
-      "countryCode": "PK"
+      "countryCode": "PK",
+      "locales": [
+         {
+            "AR": "بلوشستان"
+         }
+      ]
    },
    {
       "name": "Gilgit-Baltistan",
       "isoCode": "GB",
-      "countryCode": "PK"
+      "countryCode": "PK",
+      "locales": [
+         {
+            "AR": "جيلجيت بالتستان"
+         }
+      ]
    },
    {
       "name": "Islamabad Capital Territory",
       "isoCode": "IS",
-      "countryCode": "PK"
+      "countryCode": "PK",
+      "locales": [
+         {
+            "AR": "إقليم العاصمة إسلام آباد"
+         }
+      ]
    },
    {
       "name": "Azad Kashmir",
       "isoCode": "JK",
-      "countryCode": "PK"
+      "countryCode": "PK",
+      "locales": [
+         {
+            "AR": "ازاد كشمير"
+         }
+      ]
    },
    {
       "name": "Khyber Pakhtunkhwa",
       "isoCode": "KP",
-      "countryCode": "PK"
+      "countryCode": "PK",
+      "locales": [
+         {
+            "AR": "خيبر بختونخوا"
+         }
+      ]
    },
    {
       "name": "Punjab",
       "isoCode": "PB",
-      "countryCode": "PK"
+      "countryCode": "PK",
+      "locales": [
+         {
+            "AR": "البنجاب"
+         }
+      ]
    },
    {
       "name": "Sindh",
       "isoCode": "SD",
-      "countryCode": "PK"
+      "countryCode": "PK",
+      "locales": [
+         {
+            "AR": "السند"
+         }
+      ]
    },
    {
       "name": "Federally Administered Tribal Areas",
       "isoCode": "TA",
-      "countryCode": "PK"
+      "countryCode": "PK",
+      "locales": [
+         {
+            "AR": "المناطق القبلية الخاضعة للإدارة الفيدرالية"
+         }
+      ]
    }
 ]

@@ -4,48 +4,83 @@
       "countryCode": "CU",
       "stateCode": "10",
       "latitude": "20.81914000",
-      "longitude": "-77.57958000"
+      "longitude": "-77.57958000",
+      "locales": [
+         {
+            "AR": "أمانسيو"
+         }
+      ]
    },
    {
       "name": "Colombia",
       "countryCode": "CU",
       "stateCode": "10",
       "latitude": "20.98812000",
-      "longitude": "-77.42598000"
+      "longitude": "-77.42598000",
+      "locales": [
+         {
+            "AR": "كولومبيا"
+         }
+      ]
    },
    {
       "name": "Jesús Menéndez",
       "countryCode": "CU",
       "stateCode": "10",
       "latitude": "21.16139000",
-      "longitude": "-76.47919000"
+      "longitude": "-76.47919000",
+      "locales": [
+         {
+            "AR": "خيسوس مينينديز"
+         }
+      ]
    },
    {
       "name": "Jobabo",
       "countryCode": "CU",
       "stateCode": "10",
       "latitude": "20.90748000",
-      "longitude": "-77.28194000"
+      "longitude": "-77.28194000",
+      "locales": [
+         {
+            "AR": "جوبابو"
+         }
+      ]
    },
    {
       "name": "Las Tunas",
       "countryCode": "CU",
       "stateCode": "10",
       "latitude": "20.96167000",
-      "longitude": "-76.95111000"
+      "longitude": "-76.95111000",
+      "locales": [
+         {
+            "AR": "لاس توناس"
+         }
+      ]
    },
    {
       "name": "Manatí",
       "countryCode": "CU",
       "stateCode": "10",
       "latitude": "21.31070000",
-      "longitude": "-76.93403000"
+      "longitude": "-76.93403000",
+      "locales": [
+         {
+            "AR": "ماناتي"
+         }
+      ]
    },
    {
       "name": "Puerto Padre",
       "countryCode": "CU",
       "stateCode": "10",
       "latitude": "21.19517000",
-      "longitude": "-76.60358000"
+      "longitude": "-76.60358000",
+      "locales": [
+         {
+            "AR": "بويرتو بادري"
+         }
+      ]
    }
 ]

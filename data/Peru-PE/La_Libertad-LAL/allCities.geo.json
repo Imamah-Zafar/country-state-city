@@ -4,209 +4,359 @@
       "countryCode": "PE",
       "stateCode": "LAL",
       "latitude": "-7.71444000",
-      "longitude": "-79.10778000"
+      "longitude": "-79.10778000",
+      "locales": [
+         {
+            "AR": "أسكوب"
+         }
+      ]
    },
    {
       "name": "Cascas",
       "countryCode": "PE",
       "stateCode": "LAL",
       "latitude": "-7.48333000",
-      "longitude": "-78.81667000"
+      "longitude": "-78.81667000",
+      "locales": [
+         {
+            "AR": "كاسكاس"
+         }
+      ]
    },
    {
       "name": "Chepen",
       "countryCode": "PE",
       "stateCode": "LAL",
       "latitude": "-7.14367000",
-      "longitude": "-79.45674000"
+      "longitude": "-79.45674000",
+      "locales": [
+         {
+            "AR": "تشيبن"
+         }
+      ]
    },
    {
       "name": "Chicama",
       "countryCode": "PE",
       "stateCode": "LAL",
       "latitude": "-7.84472000",
-      "longitude": "-79.14694000"
+      "longitude": "-79.14694000",
+      "locales": [
+         {
+            "AR": "تشيكاما"
+         }
+      ]
    },
    {
       "name": "Chocope",
       "countryCode": "PE",
       "stateCode": "LAL",
       "latitude": "-7.79139000",
-      "longitude": "-79.22167000"
+      "longitude": "-79.22167000",
+      "locales": [
+         {
+            "AR": "تشوكوب"
+         }
+      ]
    },
    {
       "name": "Gran Chimu",
       "countryCode": "PE",
       "stateCode": "LAL",
       "latitude": "-7.57976000",
-      "longitude": "-78.64718000"
+      "longitude": "-78.64718000",
+      "locales": [
+         {
+            "AR": "جران شيمو"
+         }
+      ]
    },
    {
       "name": "Guadalupe",
       "countryCode": "PE",
       "stateCode": "LAL",
       "latitude": "-7.25000000",
-      "longitude": "-79.48333000"
+      "longitude": "-79.48333000",
+      "locales": [
+         {
+            "AR": "غوادالوبي"
+         }
+      ]
    },
    {
       "name": "Huamachuco",
       "countryCode": "PE",
       "stateCode": "LAL",
       "latitude": "-7.80000000",
-      "longitude": "-78.06667000"
+      "longitude": "-78.06667000",
+      "locales": [
+         {
+            "AR": "هواماتشوكو"
+         }
+      ]
    },
    {
       "name": "Julcan",
       "countryCode": "PE",
       "stateCode": "LAL",
       "latitude": "-8.17238000",
-      "longitude": "-78.46356000"
+      "longitude": "-78.46356000",
+      "locales": [
+         {
+            "AR": "جولكان"
+         }
+      ]
    },
    {
       "name": "Laredo",
       "countryCode": "PE",
       "stateCode": "LAL",
       "latitude": "-8.08965000",
-      "longitude": "-78.96020000"
+      "longitude": "-78.96020000",
+      "locales": [
+         {
+            "AR": "لاريدو"
+         }
+      ]
    },
    {
       "name": "Moche",
       "countryCode": "PE",
       "stateCode": "LAL",
       "latitude": "-8.17111000",
-      "longitude": "-79.00917000"
+      "longitude": "-79.00917000",
+      "locales": [
+         {
+            "AR": "موتشي"
+         }
+      ]
    },
    {
       "name": "Otuzco",
       "countryCode": "PE",
       "stateCode": "LAL",
       "latitude": "-7.90000000",
-      "longitude": "-78.58333000"
+      "longitude": "-78.58333000",
+      "locales": [
+         {
+            "AR": "أوتوزكو"
+         }
+      ]
    },
    {
       "name": "Pacanga",
       "countryCode": "PE",
       "stateCode": "LAL",
       "latitude": "-7.16667000",
-      "longitude": "-79.50000000"
+      "longitude": "-79.50000000",
+      "locales": [
+         {
+            "AR": "باكانغا"
+         }
+      ]
    },
    {
       "name": "Pacasmayo",
       "countryCode": "PE",
       "stateCode": "LAL",
       "latitude": "-7.40056000",
-      "longitude": "-79.57139000"
+      "longitude": "-79.57139000",
+      "locales": [
+         {
+            "AR": "باكامايو"
+         }
+      ]
    },
    {
       "name": "Paiján",
       "countryCode": "PE",
       "stateCode": "LAL",
       "latitude": "-7.73291000",
-      "longitude": "-79.30150000"
+      "longitude": "-79.30150000",
+      "locales": [
+         {
+            "AR": "بايجان"
+         }
+      ]
    },
    {
       "name": "Provincia de Bolívar",
       "countryCode": "PE",
       "stateCode": "LAL",
       "latitude": "-7.33333000",
-      "longitude": "-77.75000000"
+      "longitude": "-77.75000000",
+      "locales": [
+         {
+            "AR": "مقاطعة بوليفار"
+         }
+      ]
    },
    {
       "name": "Provincia de Otuzco",
       "countryCode": "PE",
       "stateCode": "LAL",
       "latitude": "-7.90457000",
-      "longitude": "-78.56362000"
+      "longitude": "-78.56362000",
+      "locales": [
+         {
+            "AR": "مقاطعة أوتوزكو"
+         }
+      ]
    },
    {
       "name": "Provincia de Pacasmayo",
       "countryCode": "PE",
       "stateCode": "LAL",
       "latitude": "-7.25000000",
-      "longitude": "-79.50000000"
+      "longitude": "-79.50000000",
+      "locales": [
+         {
+            "AR": "مقاطعة باكامايو"
+         }
+      ]
    },
    {
       "name": "Provincia de Pataz",
       "countryCode": "PE",
       "stateCode": "LAL",
       "latitude": "-8.25000000",
-      "longitude": "-77.33333000"
+      "longitude": "-77.33333000",
+      "locales": [
+         {
+            "AR": "مقاطعة باتاز"
+         }
+      ]
    },
    {
       "name": "Provincia de Santiago de Chuco",
       "countryCode": "PE",
       "stateCode": "LAL",
       "latitude": "-8.33333000",
-      "longitude": "-78.25000000"
+      "longitude": "-78.25000000",
+      "locales": [
+         {
+            "AR": "مقاطعة سانتياغو دي تشوكو"
+         }
+      ]
    },
    {
       "name": "Provincia de Trujillo",
       "countryCode": "PE",
       "stateCode": "LAL",
       "latitude": "-8.08333000",
-      "longitude": "-78.91667000"
+      "longitude": "-78.91667000",
+      "locales": [
+         {
+            "AR": "مقاطعة تروخيو"
+         }
+      ]
    },
    {
       "name": "Pueblo Nuevo",
       "countryCode": "PE",
       "stateCode": "LAL",
       "latitude": "-7.18806000",
-      "longitude": "-79.51528000"
+      "longitude": "-79.51528000",
+      "locales": [
+         {
+            "AR": "بويبلو نويفو"
+         }
+      ]
    },
    {
       "name": "Quiruvilca",
       "countryCode": "PE",
       "stateCode": "LAL",
       "latitude": "-7.96667000",
-      "longitude": "-78.20000000"
+      "longitude": "-78.20000000",
+      "locales": [
+         {
+            "AR": "كيروفيلكا"
+         }
+      ]
    },
    {
       "name": "Salaverry",
       "countryCode": "PE",
       "stateCode": "LAL",
       "latitude": "-8.22100000",
-      "longitude": "-78.97698000"
+      "longitude": "-78.97698000",
+      "locales": [
+         {
+            "AR": "الرفاهية"
+         }
+      ]
    },
    {
       "name": "San Pedro de Lloc",
       "countryCode": "PE",
       "stateCode": "LAL",
       "latitude": "-7.42890000",
-      "longitude": "-79.50416000"
+      "longitude": "-79.50416000",
+      "locales": [
+         {
+            "AR": "سان بيدرو دي لوك"
+         }
+      ]
    },
    {
       "name": "Sanchez Carrion",
       "countryCode": "PE",
       "stateCode": "LAL",
       "latitude": "-7.78538000",
-      "longitude": "-77.92586000"
+      "longitude": "-77.92586000",
+      "locales": [
+         {
+            "AR": "سانشيز كاريون"
+         }
+      ]
    },
    {
       "name": "Santiago de Cao",
       "countryCode": "PE",
       "stateCode": "LAL",
       "latitude": "-7.95889000",
-      "longitude": "-79.23917000"
+      "longitude": "-79.23917000",
+      "locales": [
+         {
+            "AR": "سانتياغو دي كاو"
+         }
+      ]
    },
    {
       "name": "Santiago de Chuco",
       "countryCode": "PE",
       "stateCode": "LAL",
       "latitude": "-8.14099000",
-      "longitude": "-78.17329000"
+      "longitude": "-78.17329000",
+      "locales": [
+         {
+            "AR": "سانتياغو دي تشوكو"
+         }
+      ]
    },
    {
       "name": "Trujillo",
       "countryCode": "PE",
       "stateCode": "LAL",
       "latitude": "-8.11599000",
-      "longitude": "-79.02998000"
+      "longitude": "-79.02998000",
+      "locales": [
+         {
+            "AR": "تروخيو"
+         }
+      ]
    },
    {
       "name": "Viru",
       "countryCode": "PE",
       "stateCode": "LAL",
       "latitude": "-8.52199000",
-      "longitude": "-78.60355000"
+      "longitude": "-78.60355000",
+      "locales": [
+         {
+            "AR": "فيروس"
+         }
+      ]
    }
 ]

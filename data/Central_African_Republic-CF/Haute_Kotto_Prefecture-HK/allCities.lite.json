@@ -2,11 +2,21 @@
    {
       "name": "Bria",
       "countryCode": "CF",
-      "stateCode": "HK"
+      "stateCode": "HK",
+      "locales": [
+         {
+            "AR": "بريا"
+         }
+      ]
    },
    {
       "name": "Ouadda",
       "countryCode": "CF",
-      "stateCode": "HK"
+      "stateCode": "HK",
+      "locales": [
+         {
+            "AR": "وادا"
+         }
+      ]
    }
 ]

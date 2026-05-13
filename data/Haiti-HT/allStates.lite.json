@@ -2,51 +2,101 @@
    {
       "name": "Artibonite",
       "isoCode": "AR",
-      "countryCode": "HT"
+      "countryCode": "HT",
+      "locales": [
+         {
+            "AR": "أرتيبونيت"
+         }
+      ]
    },
    {
       "name": "Centre",
       "isoCode": "CE",
-      "countryCode": "HT"
+      "countryCode": "HT",
+      "locales": [
+         {
+            "AR": "مركز"
+         }
+      ]
    },
    {
       "name": "Grand'Anse",
       "isoCode": "GA",
-      "countryCode": "HT"
+      "countryCode": "HT",
+      "locales": [
+         {
+            "AR": "غراند آنس"
+         }
+      ]
    },
    {
       "name": "Nord",
       "isoCode": "ND",
-      "countryCode": "HT"
+      "countryCode": "HT",
+      "locales": [
+         {
+            "AR": "نورد"
+         }
+      ]
    },
    {
       "name": "Nord-Est",
       "isoCode": "NE",
-      "countryCode": "HT"
+      "countryCode": "HT",
+      "locales": [
+         {
+            "AR": "شمال شرق"
+         }
+      ]
    },
    {
       "name": "Nippes",
       "isoCode": "NI",
-      "countryCode": "HT"
+      "countryCode": "HT",
+      "locales": [
+         {
+            "AR": "حلمات"
+         }
+      ]
    },
    {
       "name": "Nord-Ouest",
       "isoCode": "NO",
-      "countryCode": "HT"
+      "countryCode": "HT",
+      "locales": [
+         {
+            "AR": "الشمال الغربي"
+         }
+      ]
    },
    {
       "name": "Ouest",
       "isoCode": "OU",
-      "countryCode": "HT"
+      "countryCode": "HT",
+      "locales": [
+         {
+            "AR": "الغرب"
+         }
+      ]
    },
    {
       "name": "Sud",
       "isoCode": "SD",
-      "countryCode": "HT"
+      "countryCode": "HT",
+      "locales": [
+         {
+            "AR": "سود"
+         }
+      ]
    },
    {
       "name": "Sud-Est",
       "isoCode": "SE",
-      "countryCode": "HT"
+      "countryCode": "HT",
+      "locales": [
+         {
+            "AR": "الجنوب الشرقي"
+         }
+      ]
    }
 ]

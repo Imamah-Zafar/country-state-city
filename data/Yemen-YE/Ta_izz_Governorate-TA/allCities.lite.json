@@ -2,126 +2,251 @@
    {
       "name": "Al Ma'afer",
       "countryCode": "YE",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "المعافر"
+         }
+      ]
    },
    {
       "name": "Al Mawasit",
       "countryCode": "YE",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "المواسط"
+         }
+      ]
    },
    {
       "name": "Al Misrakh",
       "countryCode": "YE",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "المسراخ"
+         }
+      ]
    },
    {
       "name": "Al Mudhaffar",
       "countryCode": "YE",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "المظفر"
+         }
+      ]
    },
    {
       "name": "Al Mukhā’",
       "countryCode": "YE",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "المخا"
+         }
+      ]
    },
    {
       "name": "Al Qahirah",
       "countryCode": "YE",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "القاهره"
+         }
+      ]
    },
    {
       "name": "Al Wazi'iyah",
       "countryCode": "YE",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "الوازعية"
+         }
+      ]
    },
    {
       "name": "As Silw",
       "countryCode": "YE",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "كما سيلو"
+         }
+      ]
    },
    {
       "name": "Ash Shamayatayn",
       "countryCode": "YE",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "الشمايتين"
+         }
+      ]
    },
    {
       "name": "At Ta‘izzīyah",
       "countryCode": "YE",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "في التعزية"
+         }
+      ]
    },
    {
       "name": "Dhubab",
       "countryCode": "YE",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "ذوباب"
+         }
+      ]
    },
    {
       "name": "Dimnat Khadir",
       "countryCode": "YE",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "دمنة خضير"
+         }
+      ]
    },
    {
       "name": "Hayfan",
       "countryCode": "YE",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "حيفان"
+         }
+      ]
    },
    {
       "name": "Jabal Habashy",
       "countryCode": "YE",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "جبل حبشي"
+         }
+      ]
    },
    {
       "name": "Maqbanah",
       "countryCode": "YE",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "مقبنة"
+         }
+      ]
    },
    {
       "name": "Mashra'a Wa Hadnan",
       "countryCode": "YE",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "مشرعة وحدنان"
+         }
+      ]
    },
    {
       "name": "Mawza",
       "countryCode": "YE",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "موزع"
+         }
+      ]
    },
    {
       "name": "Māwīyah",
       "countryCode": "YE",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "ماوية"
+         }
+      ]
    },
    {
       "name": "Sabir Al Mawadim",
       "countryCode": "YE",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "صابر الموادم"
+         }
+      ]
    },
    {
       "name": "Salh",
       "countryCode": "YE",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "صالح"
+         }
+      ]
    },
    {
       "name": "Sama",
       "countryCode": "YE",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "سما"
+         }
+      ]
    },
    {
       "name": "Shara'b Ar Rawnah",
       "countryCode": "YE",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "شراب الرونة"
+         }
+      ]
    },
    {
       "name": "Shara'b As Salam",
       "countryCode": "YE",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "شراب السلام"
+         }
+      ]
    },
    {
       "name": "Ta‘izz",
       "countryCode": "YE",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "تعز"
+         }
+      ]
    },
    {
       "name": "Village of ALAMRAH",
       "countryCode": "YE",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "قرية العمرة"
+         }
+      ]
    }
 ]

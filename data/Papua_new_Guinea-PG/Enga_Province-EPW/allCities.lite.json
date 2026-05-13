@@ -2,31 +2,61 @@
    {
       "name": "Kandep",
       "countryCode": "PG",
-      "stateCode": "EPW"
+      "stateCode": "EPW",
+      "locales": [
+         {
+            "AR": "كانديب"
+         }
+      ]
    },
    {
       "name": "Kompiam Ambum",
       "countryCode": "PG",
-      "stateCode": "EPW"
+      "stateCode": "EPW",
+      "locales": [
+         {
+            "AR": "كومبيام أمبوم"
+         }
+      ]
    },
    {
       "name": "Lagaip Porgera",
       "countryCode": "PG",
-      "stateCode": "EPW"
+      "stateCode": "EPW",
+      "locales": [
+         {
+            "AR": "لاجيب بورجيرا"
+         }
+      ]
    },
    {
       "name": "Porgera",
       "countryCode": "PG",
-      "stateCode": "EPW"
+      "stateCode": "EPW",
+      "locales": [
+         {
+            "AR": "بورجيرا"
+         }
+      ]
    },
    {
       "name": "Wabag",
       "countryCode": "PG",
-      "stateCode": "EPW"
+      "stateCode": "EPW",
+      "locales": [
+         {
+            "AR": "واباج"
+         }
+      ]
    },
    {
       "name": "Wapenamanda",
       "countryCode": "PG",
-      "stateCode": "EPW"
+      "stateCode": "EPW",
+      "locales": [
+         {
+            "AR": "وابيناماندا"
+         }
+      ]
    }
 ]

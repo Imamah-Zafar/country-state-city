@@ -4,13 +4,23 @@
       "countryCode": "AZ",
       "stateCode": "SAL",
       "latitude": "39.81614000",
-      "longitude": "48.93792000"
+      "longitude": "48.93792000",
+      "locales": [
+         {
+            "AR": "كاراكالا"
+         }
+      ]
    },
    {
       "name": "Salyan",
       "countryCode": "AZ",
       "stateCode": "SAL",
       "latitude": "39.59621000",
-      "longitude": "48.98479000"
+      "longitude": "48.98479000",
+      "locales": [
+         {
+            "AR": "ساليان"
+         }
+      ]
    }
 ]

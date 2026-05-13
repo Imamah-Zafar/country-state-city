@@ -2,21 +2,41 @@
    {
       "name": "Eastern Province",
       "isoCode": "E",
-      "countryCode": "SL"
+      "countryCode": "SL",
+      "locales": [
+         {
+            "AR": "المنطقة الشرقية"
+         }
+      ]
    },
    {
       "name": "Northern Province",
       "isoCode": "N",
-      "countryCode": "SL"
+      "countryCode": "SL",
+      "locales": [
+         {
+            "AR": "المحافظة الشمالية"
+         }
+      ]
    },
    {
       "name": "Southern Province",
       "isoCode": "S",
-      "countryCode": "SL"
+      "countryCode": "SL",
+      "locales": [
+         {
+            "AR": "المحافظة الجنوبية"
+         }
+      ]
    },
    {
       "name": "Western Area",
       "isoCode": "W",
-      "countryCode": "SL"
+      "countryCode": "SL",
+      "locales": [
+         {
+            "AR": "المنطقة الغربية"
+         }
+      ]
    }
 ]

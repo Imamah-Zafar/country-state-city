@@ -2,26 +2,51 @@
    {
       "name": "Huyện Bình Xuyên",
       "countryCode": "VN",
-      "stateCode": "70"
+      "stateCode": "70",
+      "locales": [
+         {
+            "AR": "هوين بينه شوين"
+         }
+      ]
    },
    {
       "name": "Huyện Tam Dương",
       "countryCode": "VN",
-      "stateCode": "70"
+      "stateCode": "70",
+      "locales": [
+         {
+            "AR": "هوين تام دونج"
+         }
+      ]
    },
    {
       "name": "Huyện Tam Đảo",
       "countryCode": "VN",
-      "stateCode": "70"
+      "stateCode": "70",
+      "locales": [
+         {
+            "AR": "هوين تام داو"
+         }
+      ]
    },
    {
       "name": "Huyện Yên Lạc",
       "countryCode": "VN",
-      "stateCode": "70"
+      "stateCode": "70",
+      "locales": [
+         {
+            "AR": "هوين ين لاك"
+         }
+      ]
    },
    {
       "name": "Vĩnh Yên",
       "countryCode": "VN",
-      "stateCode": "70"
+      "stateCode": "70",
+      "locales": [
+         {
+            "AR": "فينه ين"
+         }
+      ]
    }
 ]

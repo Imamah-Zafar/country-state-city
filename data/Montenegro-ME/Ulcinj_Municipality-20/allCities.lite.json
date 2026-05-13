@@ -2,6 +2,11 @@
    {
       "name": "Ulcinj",
       "countryCode": "ME",
-      "stateCode": "20"
+      "stateCode": "20",
+      "locales": [
+         {
+            "AR": "أولسيني"
+         }
+      ]
    }
 ]

@@ -2,46 +2,91 @@
    {
       "name": "Amphoe Ban Sang",
       "countryCode": "TH",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "أمفوي بان سانغ"
+         }
+      ]
    },
    {
       "name": "Amphoe Kabin Buri",
       "countryCode": "TH",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "أمفو كابين بوري"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Prachin Buri",
       "countryCode": "TH",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "أمفوي موينج براشين بوري"
+         }
+      ]
    },
    {
       "name": "Amphoe Na Di",
       "countryCode": "TH",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "أمفو نا دي"
+         }
+      ]
    },
    {
       "name": "Amphoe Prachantakham",
       "countryCode": "TH",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "أمفو براتشانتاخام"
+         }
+      ]
    },
    {
       "name": "Amphoe Si Maha Phot",
       "countryCode": "TH",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "أمفوي سي مها فوت"
+         }
+      ]
    },
    {
       "name": "Amphoe Si Mahosot",
       "countryCode": "TH",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "أمفوي سي ماهوسوت"
+         }
+      ]
    },
    {
       "name": "Kabin Buri",
       "countryCode": "TH",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "كابين بوري"
+         }
+      ]
    },
    {
       "name": "Prachin Buri",
       "countryCode": "TH",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "براشين بوري"
+         }
+      ]
    }
 ]

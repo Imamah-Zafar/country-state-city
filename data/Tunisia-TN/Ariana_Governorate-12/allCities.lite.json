@@ -2,11 +2,21 @@
    {
       "name": "Ariana",
       "countryCode": "TN",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "أريانة"
+         }
+      ]
    },
    {
       "name": "Galaat el Andeless",
       "countryCode": "TN",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "غلطة الأندلس"
+         }
+      ]
    }
 ]

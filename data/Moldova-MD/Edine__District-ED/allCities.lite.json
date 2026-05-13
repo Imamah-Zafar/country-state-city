@@ -2,6 +2,11 @@
    {
       "name": "Edineţ",
       "countryCode": "MD",
-      "stateCode": "ED"
+      "stateCode": "ED",
+      "locales": [
+         {
+            "AR": "إدينيت"
+         }
+      ]
    }
 ]

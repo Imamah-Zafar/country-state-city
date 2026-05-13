@@ -2,31 +2,61 @@
    {
       "name": "Al Fujairah City",
       "countryCode": "AE",
-      "stateCode": "FU"
+      "stateCode": "FU",
+      "locales": [
+         {
+            "AR": "مدينة الفجيرة"
+         }
+      ]
    },
    {
       "name": "Al Fujairah Municipality",
       "countryCode": "AE",
-      "stateCode": "FU"
+      "stateCode": "FU",
+      "locales": [
+         {
+            "AR": "بلدية الفجيرة"
+         }
+      ]
    },
    {
       "name": "Dibba Al Fujairah Municipality",
       "countryCode": "AE",
-      "stateCode": "FU"
+      "stateCode": "FU",
+      "locales": [
+         {
+            "AR": "بلدية دبا الفجيرة"
+         }
+      ]
    },
    {
       "name": "Dibba Al-Fujairah",
       "countryCode": "AE",
-      "stateCode": "FU"
+      "stateCode": "FU",
+      "locales": [
+         {
+            "AR": "دبا الفجيرة"
+         }
+      ]
    },
    {
       "name": "Dibba Al-Hisn",
       "countryCode": "AE",
-      "stateCode": "FU"
+      "stateCode": "FU",
+      "locales": [
+         {
+            "AR": "دبا الحصن"
+         }
+      ]
    },
    {
       "name": "Reef Al Fujairah City",
       "countryCode": "AE",
-      "stateCode": "FU"
+      "stateCode": "FU",
+      "locales": [
+         {
+            "AR": "مدينة ريف الفجيرة"
+         }
+      ]
    }
 ]

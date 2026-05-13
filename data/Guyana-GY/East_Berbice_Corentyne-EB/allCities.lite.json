@@ -2,11 +2,21 @@
    {
       "name": "New Amsterdam",
       "countryCode": "GY",
-      "stateCode": "EB"
+      "stateCode": "EB",
+      "locales": [
+         {
+            "AR": "نيو أمستردام"
+         }
+      ]
    },
    {
       "name": "Skeldon",
       "countryCode": "GY",
-      "stateCode": "EB"
+      "stateCode": "EB",
+      "locales": [
+         {
+            "AR": "سكيلدون"
+         }
+      ]
    }
 ]

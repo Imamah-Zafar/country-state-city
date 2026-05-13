@@ -2,31 +2,61 @@
    {
       "name": "Ashkāsham",
       "countryCode": "AF",
-      "stateCode": "BDS"
+      "stateCode": "BDS",
+      "locales": [
+         {
+            "AR": "اششام"
+         }
+      ]
    },
    {
       "name": "Fayzabad",
       "countryCode": "AF",
-      "stateCode": "BDS"
+      "stateCode": "BDS",
+      "locales": [
+         {
+            "AR": "فايز آباد"
+         }
+      ]
    },
    {
       "name": "Jurm",
       "countryCode": "AF",
-      "stateCode": "BDS"
+      "stateCode": "BDS",
+      "locales": [
+         {
+            "AR": "جورم"
+         }
+      ]
    },
    {
       "name": "Khandūd",
       "countryCode": "AF",
-      "stateCode": "BDS"
+      "stateCode": "BDS",
+      "locales": [
+         {
+            "AR": "خندود"
+         }
+      ]
    },
    {
       "name": "Rāghistān",
       "countryCode": "AF",
-      "stateCode": "BDS"
+      "stateCode": "BDS",
+      "locales": [
+         {
+            "AR": "راجستان"
+         }
+      ]
    },
    {
       "name": "Wākhān",
       "countryCode": "AF",
-      "stateCode": "BDS"
+      "stateCode": "BDS",
+      "locales": [
+         {
+            "AR": "واخان"
+         }
+      ]
    }
 ]

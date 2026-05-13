@@ -4,20 +4,35 @@
       "countryCode": "GQ",
       "stateCode": "BN",
       "latitude": "3.75578000",
-      "longitude": "8.78166000"
+      "longitude": "8.78166000",
+      "locales": [
+         {
+            "AR": "مالابو"
+         }
+      ]
    },
    {
       "name": "Rebola",
       "countryCode": "GQ",
       "stateCode": "BN",
       "latitude": "3.71667000",
-      "longitude": "8.83333000"
+      "longitude": "8.83333000",
+      "locales": [
+         {
+            "AR": "ريبولا"
+         }
+      ]
    },
    {
       "name": "Santiago de Baney",
       "countryCode": "GQ",
       "stateCode": "BN",
       "latitude": "3.69920000",
-      "longitude": "8.90840000"
+      "longitude": "8.90840000",
+      "locales": [
+         {
+            "AR": "سانتياغو دي باني"
+         }
+      ]
    }
 ]

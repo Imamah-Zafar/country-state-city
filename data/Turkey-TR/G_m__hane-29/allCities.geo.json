@@ -4,62 +4,107 @@
       "countryCode": "TR",
       "stateCode": "29",
       "latitude": "40.24527000",
-      "longitude": "39.17535000"
+      "longitude": "39.17535000",
+      "locales": [
+         {
+            "AR": "إيفرين"
+         }
+      ]
    },
    {
       "name": "Gumushkhane",
       "countryCode": "TR",
       "stateCode": "29",
       "latitude": "40.46001000",
-      "longitude": "39.47176000"
+      "longitude": "39.47176000",
+      "locales": [
+         {
+            "AR": "جوموشكاني"
+         }
+      ]
    },
    {
       "name": "Kelkit",
       "countryCode": "TR",
       "stateCode": "29",
       "latitude": "40.12682000",
-      "longitude": "39.43424000"
+      "longitude": "39.43424000",
+      "locales": [
+         {
+            "AR": "كلكيت"
+         }
+      ]
    },
    {
       "name": "Köse",
       "countryCode": "TR",
       "stateCode": "29",
       "latitude": "40.20692000",
-      "longitude": "39.64626000"
+      "longitude": "39.64626000",
+      "locales": [
+         {
+            "AR": "كوس"
+         }
+      ]
    },
    {
       "name": "Kürtün",
       "countryCode": "TR",
       "stateCode": "29",
       "latitude": "40.69516000",
-      "longitude": "39.09468000"
+      "longitude": "39.09468000",
+      "locales": [
+         {
+            "AR": "كورتون"
+         }
+      ]
    },
    {
       "name": "Merkez",
       "countryCode": "TR",
       "stateCode": "29",
       "latitude": "40.46843000",
-      "longitude": "39.67441000"
+      "longitude": "39.67441000",
+      "locales": [
+         {
+            "AR": "مركز"
+         }
+      ]
    },
    {
       "name": "Torul",
       "countryCode": "TR",
       "stateCode": "29",
       "latitude": "40.55071000",
-      "longitude": "39.28344000"
+      "longitude": "39.28344000",
+      "locales": [
+         {
+            "AR": "تورول"
+         }
+      ]
    },
    {
       "name": "Yağlıdere",
       "countryCode": "TR",
       "stateCode": "29",
       "latitude": "40.54432000",
-      "longitude": "39.52762000"
+      "longitude": "39.52762000",
+      "locales": [
+         {
+            "AR": "ياغليدير"
+         }
+      ]
    },
    {
       "name": "Şiran",
       "countryCode": "TR",
       "stateCode": "29",
       "latitude": "40.19064000",
-      "longitude": "39.11747000"
+      "longitude": "39.11747000",
+      "locales": [
+         {
+            "AR": "شيران"
+         }
+      ]
    }
 ]

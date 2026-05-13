@@ -2,16 +2,31 @@
    {
       "name": "Chitungwiza",
       "countryCode": "ZW",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "تشيتونجويزا"
+         }
+      ]
    },
    {
       "name": "Epworth",
       "countryCode": "ZW",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "إبوورث"
+         }
+      ]
    },
    {
       "name": "Harare",
       "countryCode": "ZW",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "هراري"
+         }
+      ]
    }
 ]

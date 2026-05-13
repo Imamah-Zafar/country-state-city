@@ -2,11 +2,21 @@
    {
       "name": "Bukama",
       "countryCode": "CD",
-      "stateCode": "HL"
+      "stateCode": "HL",
+      "locales": [
+         {
+            "AR": "بوكاما"
+         }
+      ]
    },
    {
       "name": "Kamina",
       "countryCode": "CD",
-      "stateCode": "HL"
+      "stateCode": "HL",
+      "locales": [
+         {
+            "AR": "كامينا"
+         }
+      ]
    }
 ]

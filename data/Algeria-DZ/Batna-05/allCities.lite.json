@@ -2,41 +2,81 @@
    {
       "name": "Arris",
       "countryCode": "DZ",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "أريس"
+         }
+      ]
    },
    {
       "name": "Aïn Touta",
       "countryCode": "DZ",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "عين التوتة"
+         }
+      ]
    },
    {
       "name": "Barika",
       "countryCode": "DZ",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "بريكة"
+         }
+      ]
    },
    {
       "name": "Batna",
       "countryCode": "DZ",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "باتنة"
+         }
+      ]
    },
    {
       "name": "Boumagueur",
       "countryCode": "DZ",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "بوماجير"
+         }
+      ]
    },
    {
       "name": "Merouana",
       "countryCode": "DZ",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "مروانة"
+         }
+      ]
    },
    {
       "name": "Râs el Aïoun",
       "countryCode": "DZ",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "رأس العيون"
+         }
+      ]
    },
    {
       "name": "Tazoult-Lambese",
       "countryCode": "DZ",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "تازولت لامبيسي"
+         }
+      ]
    }
 ]

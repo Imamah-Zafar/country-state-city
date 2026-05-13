@@ -2,6 +2,11 @@
    {
       "name": "Pembroke",
       "countryCode": "MT",
-      "stateCode": "40"
+      "stateCode": "40",
+      "locales": [
+         {
+            "AR": "بيمبروك"
+         }
+      ]
    }
 ]

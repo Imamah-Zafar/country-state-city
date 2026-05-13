@@ -2,26 +2,51 @@
    {
       "name": "Dahab",
       "countryCode": "EG",
-      "stateCode": "JS"
+      "stateCode": "JS",
+      "locales": [
+         {
+            "AR": "دهب"
+         }
+      ]
    },
    {
       "name": "El-Tor",
       "countryCode": "EG",
-      "stateCode": "JS"
+      "stateCode": "JS",
+      "locales": [
+         {
+            "AR": "الطور"
+         }
+      ]
    },
    {
       "name": "Nuwaybi‘a",
       "countryCode": "EG",
-      "stateCode": "JS"
+      "stateCode": "JS",
+      "locales": [
+         {
+            "AR": "نويبع"
+         }
+      ]
    },
    {
       "name": "Saint Catherine",
       "countryCode": "EG",
-      "stateCode": "JS"
+      "stateCode": "JS",
+      "locales": [
+         {
+            "AR": "سانت كاترين"
+         }
+      ]
    },
    {
       "name": "Sharm el-Sheikh",
       "countryCode": "EG",
-      "stateCode": "JS"
+      "stateCode": "JS",
+      "locales": [
+         {
+            "AR": "شرم الشيخ"
+         }
+      ]
    }
 ]

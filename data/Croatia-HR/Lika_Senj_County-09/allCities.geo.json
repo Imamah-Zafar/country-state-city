@@ -4,69 +4,119 @@
       "countryCode": "HR",
       "stateCode": "09",
       "latitude": "45.00250000",
-      "longitude": "15.13389000"
+      "longitude": "15.13389000",
+      "locales": [
+         {
+            "AR": "برينجي"
+         }
+      ]
    },
    {
       "name": "Gospić",
       "countryCode": "HR",
       "stateCode": "09",
       "latitude": "44.54611000",
-      "longitude": "15.37472000"
+      "longitude": "15.37472000",
+      "locales": [
+         {
+            "AR": "جوسبيتش"
+         }
+      ]
    },
    {
       "name": "Karlobag",
       "countryCode": "HR",
       "stateCode": "09",
       "latitude": "44.52750000",
-      "longitude": "15.07389000"
+      "longitude": "15.07389000",
+      "locales": [
+         {
+            "AR": "كارلوباج"
+         }
+      ]
    },
    {
       "name": "Lički Osik",
       "countryCode": "HR",
       "stateCode": "09",
       "latitude": "44.60389000",
-      "longitude": "15.42472000"
+      "longitude": "15.42472000",
+      "locales": [
+         {
+            "AR": "ليكي أوسيك"
+         }
+      ]
    },
    {
       "name": "Novalja",
       "countryCode": "HR",
       "stateCode": "09",
       "latitude": "44.55778000",
-      "longitude": "14.88667000"
+      "longitude": "14.88667000",
+      "locales": [
+         {
+            "AR": "نوفاليا"
+         }
+      ]
    },
    {
       "name": "Otočac",
       "countryCode": "HR",
       "stateCode": "09",
       "latitude": "44.86944000",
-      "longitude": "15.23750000"
+      "longitude": "15.23750000",
+      "locales": [
+         {
+            "AR": "أوتوتشاك"
+         }
+      ]
    },
    {
       "name": "Perušić",
       "countryCode": "HR",
       "stateCode": "09",
       "latitude": "44.64944000",
-      "longitude": "15.38333000"
+      "longitude": "15.38333000",
+      "locales": [
+         {
+            "AR": "بيروشيتش"
+         }
+      ]
    },
    {
       "name": "Plitvička Jezera",
       "countryCode": "HR",
       "stateCode": "09",
       "latitude": "44.88053000",
-      "longitude": "15.62123000"
+      "longitude": "15.62123000",
+      "locales": [
+         {
+            "AR": "بليتفيتسكا جزيرة"
+         }
+      ]
    },
    {
       "name": "Popovača",
       "countryCode": "HR",
       "stateCode": "09",
       "latitude": "44.63917000",
-      "longitude": "15.17917000"
+      "longitude": "15.17917000",
+      "locales": [
+         {
+            "AR": "بوبوفاتشا"
+         }
+      ]
    },
    {
       "name": "Senj",
       "countryCode": "HR",
       "stateCode": "09",
       "latitude": "44.98944000",
-      "longitude": "14.90583000"
+      "longitude": "14.90583000",
+      "locales": [
+         {
+            "AR": "سينج"
+         }
+      ]
    }
 ]

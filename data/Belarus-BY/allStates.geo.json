@@ -4,48 +4,83 @@
       "isoCode": "BR",
       "countryCode": "BY",
       "latitude": "52.52966410",
-      "longitude": "25.46064800"
+      "longitude": "25.46064800",
+      "locales": [
+         {
+            "AR": "منطقة بريست"
+         }
+      ]
    },
    {
       "name": "Minsk",
       "isoCode": "HM",
       "countryCode": "BY",
       "latitude": "53.90060110",
-      "longitude": "27.55897200"
+      "longitude": "27.55897200",
+      "locales": [
+         {
+            "AR": "مينسك"
+         }
+      ]
    },
    {
       "name": "Gomel Region",
       "isoCode": "HO",
       "countryCode": "BY",
       "latitude": "52.16487540",
-      "longitude": "29.13332510"
+      "longitude": "29.13332510",
+      "locales": [
+         {
+            "AR": "منطقة غوميل"
+         }
+      ]
    },
    {
       "name": "Grodno Region",
       "isoCode": "HR",
       "countryCode": "BY",
       "latitude": "53.65999450",
-      "longitude": "25.34485710"
+      "longitude": "25.34485710",
+      "locales": [
+         {
+            "AR": "منطقة غرودنو"
+         }
+      ]
    },
    {
       "name": "Mogilev Region",
       "isoCode": "MA",
       "countryCode": "BY",
       "latitude": "53.51017910",
-      "longitude": "30.40064440"
+      "longitude": "30.40064440",
+      "locales": [
+         {
+            "AR": "منطقة موغيليف"
+         }
+      ]
    },
    {
       "name": "Minsk Region",
       "isoCode": "MI",
       "countryCode": "BY",
       "latitude": "54.10678890",
-      "longitude": "27.41292450"
+      "longitude": "27.41292450",
+      "locales": [
+         {
+            "AR": "منطقة مينسك"
+         }
+      ]
    },
    {
       "name": "Vitebsk Region",
       "isoCode": "VI",
       "countryCode": "BY",
       "latitude": "55.29598330",
-      "longitude": "28.75836270"
+      "longitude": "28.75836270",
+      "locales": [
+         {
+            "AR": "منطقة فيتبسك"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Sliema",
       "countryCode": "MT",
-      "stateCode": "56"
+      "stateCode": "56",
+      "locales": [
+         {
+            "AR": "سليما"
+         }
+      ]
    }
 ]

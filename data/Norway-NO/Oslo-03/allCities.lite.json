@@ -2,11 +2,21 @@
    {
       "name": "Oslo",
       "countryCode": "NO",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "أوسلو"
+         }
+      ]
    },
    {
       "name": "Sjølyststranda",
       "countryCode": "NO",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "سجوليستستراندا"
+         }
+      ]
    }
 ]

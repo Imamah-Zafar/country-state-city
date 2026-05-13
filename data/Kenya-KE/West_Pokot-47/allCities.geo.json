@@ -4,34 +4,59 @@
       "countryCode": "KE",
       "stateCode": "47",
       "latitude": "1.30583000",
-      "longitude": "35.20365000"
+      "longitude": "35.20365000",
+      "locales": [
+         {
+            "AR": "تشيباريريا"
+         }
+      ]
    },
    {
       "name": "Kapenguria",
       "countryCode": "KE",
       "stateCode": "47",
       "latitude": "1.23889000",
-      "longitude": "35.11194000"
+      "longitude": "35.11194000",
+      "locales": [
+         {
+            "AR": "كابينجوريا"
+         }
+      ]
    },
    {
       "name": "Taveta",
       "countryCode": "KE",
       "stateCode": "47",
       "latitude": "-3.39879000",
-      "longitude": "37.68336000"
+      "longitude": "37.68336000",
+      "locales": [
+         {
+            "AR": "تافيتا"
+         }
+      ]
    },
    {
       "name": "Voi",
       "countryCode": "KE",
       "stateCode": "47",
       "latitude": "-3.39605000",
-      "longitude": "38.55609000"
+      "longitude": "38.55609000",
+      "locales": [
+         {
+            "AR": "فوي"
+         }
+      ]
    },
    {
       "name": "Wundanyi",
       "countryCode": "KE",
       "stateCode": "47",
       "latitude": "-3.39642000",
-      "longitude": "38.35729000"
+      "longitude": "38.35729000",
+      "locales": [
+         {
+            "AR": "وونداني"
+         }
+      ]
    }
 ]

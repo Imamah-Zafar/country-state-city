@@ -2,11 +2,21 @@
    {
       "name": "Mboursou Léré",
       "countryCode": "TD",
-      "stateCode": "MO"
+      "stateCode": "MO",
+      "locales": [
+         {
+            "AR": "مبورسو ليري"
+         }
+      ]
    },
    {
       "name": "Pala",
       "countryCode": "TD",
-      "stateCode": "MO"
+      "stateCode": "MO",
+      "locales": [
+         {
+            "AR": "بالا"
+         }
+      ]
    }
 ]

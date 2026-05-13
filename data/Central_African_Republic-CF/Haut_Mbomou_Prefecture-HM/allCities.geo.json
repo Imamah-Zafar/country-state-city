@@ -4,13 +4,23 @@
       "countryCode": "CF",
       "stateCode": "HM",
       "latitude": "5.39586000",
-      "longitude": "26.49211000"
+      "longitude": "26.49211000",
+      "locales": [
+         {
+            "AR": "أوبو"
+         }
+      ]
    },
    {
       "name": "Zemio",
       "countryCode": "CF",
       "stateCode": "HM",
       "latitude": "5.03144000",
-      "longitude": "25.13614000"
+      "longitude": "25.13614000",
+      "locales": [
+         {
+            "AR": "زيميو"
+         }
+      ]
    }
 ]

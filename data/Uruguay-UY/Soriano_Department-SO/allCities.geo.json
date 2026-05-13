@@ -4,48 +4,83 @@
       "countryCode": "UY",
       "stateCode": "SO",
       "latitude": "-33.87049000",
-      "longitude": "-57.36954000"
+      "longitude": "-57.36954000",
+      "locales": [
+         {
+            "AR": "كاردونا"
+         }
+      ]
    },
    {
       "name": "Dolores",
       "countryCode": "UY",
       "stateCode": "SO",
       "latitude": "-33.53009000",
-      "longitude": "-58.21701000"
+      "longitude": "-58.21701000",
+      "locales": [
+         {
+            "AR": "دولوريس"
+         }
+      ]
    },
    {
       "name": "José Enrique Rodó",
       "countryCode": "UY",
       "stateCode": "SO",
       "latitude": "-33.69618000",
-      "longitude": "-57.53153000"
+      "longitude": "-57.53153000",
+      "locales": [
+         {
+            "AR": "خوسيه إنريكي رودو"
+         }
+      ]
    },
    {
       "name": "Mercedes",
       "countryCode": "UY",
       "stateCode": "SO",
       "latitude": "-33.25240000",
-      "longitude": "-58.03047000"
+      "longitude": "-58.03047000",
+      "locales": [
+         {
+            "AR": "مرسيدس"
+         }
+      ]
    },
    {
       "name": "Palmitas",
       "countryCode": "UY",
       "stateCode": "SO",
       "latitude": "-33.50719000",
-      "longitude": "-57.80079000"
+      "longitude": "-57.80079000",
+      "locales": [
+         {
+            "AR": "بالميتاس"
+         }
+      ]
    },
    {
       "name": "Santa Catalina",
       "countryCode": "UY",
       "stateCode": "SO",
       "latitude": "-33.79100000",
-      "longitude": "-57.48824000"
+      "longitude": "-57.48824000",
+      "locales": [
+         {
+            "AR": "سانتا كاتالينا"
+         }
+      ]
    },
    {
       "name": "Villa Soriano",
       "countryCode": "UY",
       "stateCode": "SO",
       "latitude": "-33.39811000",
-      "longitude": "-58.32177000"
+      "longitude": "-58.32177000",
+      "locales": [
+         {
+            "AR": "فيلا سوريانو"
+         }
+      ]
    }
 ]

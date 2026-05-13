@@ -2,6 +2,11 @@
    {
       "name": "Zouerate",
       "countryCode": "MR",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "ازويرات"
+         }
+      ]
    }
 ]

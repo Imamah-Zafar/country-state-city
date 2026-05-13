@@ -2,41 +2,81 @@
    {
       "name": "Al Kittah",
       "countryCode": "JO",
-      "stateCode": "JA"
+      "stateCode": "JA",
+      "locales": [
+         {
+            "AR": "الكتة"
+         }
+      ]
    },
    {
       "name": "Balīlā",
       "countryCode": "JO",
-      "stateCode": "JA"
+      "stateCode": "JA",
+      "locales": [
+         {
+            "AR": "بليلة"
+         }
+      ]
    },
    {
       "name": "Burmā",
       "countryCode": "JO",
-      "stateCode": "JA"
+      "stateCode": "JA",
+      "locales": [
+         {
+            "AR": "بورما"
+         }
+      ]
    },
    {
       "name": "Jarash",
       "countryCode": "JO",
-      "stateCode": "JA"
+      "stateCode": "JA",
+      "locales": [
+         {
+            "AR": "جرش"
+         }
+      ]
    },
    {
       "name": "Qafqafā",
       "countryCode": "JO",
-      "stateCode": "JA"
+      "stateCode": "JA",
+      "locales": [
+         {
+            "AR": "قفقفا"
+         }
+      ]
    },
    {
       "name": "Raymūn",
       "countryCode": "JO",
-      "stateCode": "JA"
+      "stateCode": "JA",
+      "locales": [
+         {
+            "AR": "ريمون"
+         }
+      ]
    },
    {
       "name": "Sakib",
       "countryCode": "JO",
-      "stateCode": "JA"
+      "stateCode": "JA",
+      "locales": [
+         {
+            "AR": "ساكيب"
+         }
+      ]
    },
    {
       "name": "Sūf",
       "countryCode": "JO",
-      "stateCode": "JA"
+      "stateCode": "JA",
+      "locales": [
+         {
+            "AR": "سوف"
+         }
+      ]
    }
 ]

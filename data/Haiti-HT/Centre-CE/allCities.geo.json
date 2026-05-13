@@ -4,55 +4,95 @@
       "countryCode": "HT",
       "stateCode": "CE",
       "latitude": "19.11667000",
-      "longitude": "-71.75000000"
+      "longitude": "-71.75000000",
+      "locales": [
+         {
+            "AR": "دائرة سيركا لا سورس"
+         }
+      ]
    },
    {
       "name": "Cerca la Source",
       "countryCode": "HT",
       "stateCode": "CE",
       "latitude": "19.16696000",
-      "longitude": "-71.79015000"
+      "longitude": "-71.79015000",
+      "locales": [
+         {
+            "AR": "ابحث عن المصدر"
+         }
+      ]
    },
    {
       "name": "Hinche",
       "countryCode": "HT",
       "stateCode": "CE",
       "latitude": "19.15000000",
-      "longitude": "-72.01667000"
+      "longitude": "-72.01667000",
+      "locales": [
+         {
+            "AR": "هينش"
+         }
+      ]
    },
    {
       "name": "Lascahobas",
       "countryCode": "HT",
       "stateCode": "CE",
       "latitude": "18.83047000",
-      "longitude": "-71.93563000"
+      "longitude": "-71.93563000",
+      "locales": [
+         {
+            "AR": "لاسكاهوبا"
+         }
+      ]
    },
    {
       "name": "Mayisad",
       "countryCode": "HT",
       "stateCode": "CE",
       "latitude": "19.17607000",
-      "longitude": "-72.13958000"
+      "longitude": "-72.13958000",
+      "locales": [
+         {
+            "AR": "ميسد"
+         }
+      ]
    },
    {
       "name": "Mirebalais",
       "countryCode": "HT",
       "stateCode": "CE",
       "latitude": "18.83455000",
-      "longitude": "-72.10480000"
+      "longitude": "-72.10480000",
+      "locales": [
+         {
+            "AR": "ميريباليس"
+         }
+      ]
    },
    {
       "name": "Thomassique",
       "countryCode": "HT",
       "stateCode": "CE",
       "latitude": "19.08209000",
-      "longitude": "-71.83855000"
+      "longitude": "-71.83855000",
+      "locales": [
+         {
+            "AR": "توماسيك"
+         }
+      ]
    },
    {
       "name": "Thomonde",
       "countryCode": "HT",
       "stateCode": "CE",
       "latitude": "19.01730000",
-      "longitude": "-71.96235000"
+      "longitude": "-71.96235000",
+      "locales": [
+         {
+            "AR": "توموند"
+         }
+      ]
    }
 ]

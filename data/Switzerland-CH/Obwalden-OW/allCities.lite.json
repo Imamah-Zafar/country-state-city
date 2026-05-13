@@ -2,36 +2,71 @@
    {
       "name": "Alpnach",
       "countryCode": "CH",
-      "stateCode": "OW"
+      "stateCode": "OW",
+      "locales": [
+         {
+            "AR": "ألبناخ"
+         }
+      ]
    },
    {
       "name": "Engelberg",
       "countryCode": "CH",
-      "stateCode": "OW"
+      "stateCode": "OW",
+      "locales": [
+         {
+            "AR": "إنجلبيرج"
+         }
+      ]
    },
    {
       "name": "Giswil",
       "countryCode": "CH",
-      "stateCode": "OW"
+      "stateCode": "OW",
+      "locales": [
+         {
+            "AR": "جيزويل"
+         }
+      ]
    },
    {
       "name": "Kerns",
       "countryCode": "CH",
-      "stateCode": "OW"
+      "stateCode": "OW",
+      "locales": [
+         {
+            "AR": "كيرنز"
+         }
+      ]
    },
    {
       "name": "Lungern",
       "countryCode": "CH",
-      "stateCode": "OW"
+      "stateCode": "OW",
+      "locales": [
+         {
+            "AR": "لونجيرن"
+         }
+      ]
    },
    {
       "name": "Sachseln",
       "countryCode": "CH",
-      "stateCode": "OW"
+      "stateCode": "OW",
+      "locales": [
+         {
+            "AR": "ساكسلن"
+         }
+      ]
    },
    {
       "name": "Sarnen",
       "countryCode": "CH",
-      "stateCode": "OW"
+      "stateCode": "OW",
+      "locales": [
+         {
+            "AR": "سارنين"
+         }
+      ]
    }
 ]

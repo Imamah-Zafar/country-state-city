@@ -2,26 +2,51 @@
    {
       "name": "Krŏng Doun Kaev",
       "countryCode": "KH",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "كرونج دون كايف"
+         }
+      ]
    },
    {
       "name": "Phumĭ Véal Srê",
       "countryCode": "KH",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "فومي فيال سري"
+         }
+      ]
    },
    {
       "name": "Srŏk Borei Cholsar",
       "countryCode": "KH",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "سروك بوري تشولسار"
+         }
+      ]
    },
    {
       "name": "Srŏk Ângkôr Borei",
       "countryCode": "KH",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "سروك أنجكور بوري"
+         }
+      ]
    },
    {
       "name": "Takeo",
       "countryCode": "KH",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "تاكيو"
+         }
+      ]
    }
 ]

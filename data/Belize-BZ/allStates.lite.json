@@ -2,31 +2,61 @@
    {
       "name": "Belize District",
       "isoCode": "BZ",
-      "countryCode": "BZ"
+      "countryCode": "BZ",
+      "locales": [
+         {
+            "AR": "منطقة بليز"
+         }
+      ]
    },
    {
       "name": "Cayo District",
       "isoCode": "CY",
-      "countryCode": "BZ"
+      "countryCode": "BZ",
+      "locales": [
+         {
+            "AR": "منطقة كايو"
+         }
+      ]
    },
    {
       "name": "Corozal District",
       "isoCode": "CZL",
-      "countryCode": "BZ"
+      "countryCode": "BZ",
+      "locales": [
+         {
+            "AR": "منطقة كوروزال"
+         }
+      ]
    },
    {
       "name": "Orange Walk District",
       "isoCode": "OW",
-      "countryCode": "BZ"
+      "countryCode": "BZ",
+      "locales": [
+         {
+            "AR": "منطقة أورانج ووك"
+         }
+      ]
    },
    {
       "name": "Stann Creek District",
       "isoCode": "SC",
-      "countryCode": "BZ"
+      "countryCode": "BZ",
+      "locales": [
+         {
+            "AR": "منطقة ستان كريك"
+         }
+      ]
    },
    {
       "name": "Toledo District",
       "isoCode": "TOL",
-      "countryCode": "BZ"
+      "countryCode": "BZ",
+      "locales": [
+         {
+            "AR": "منطقة توليدو"
+         }
+      ]
    }
 ]

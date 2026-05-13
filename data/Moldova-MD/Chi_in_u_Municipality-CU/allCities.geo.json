@@ -4,48 +4,83 @@
       "countryCode": "MD",
       "stateCode": "CU",
       "latitude": "47.00556000",
-      "longitude": "28.85750000"
+      "longitude": "28.85750000",
+      "locales": [
+         {
+            "AR": "تشيسيناو"
+         }
+      ]
    },
    {
       "name": "Ciorescu",
       "countryCode": "MD",
       "stateCode": "CU",
       "latitude": "47.13000000",
-      "longitude": "28.88937000"
+      "longitude": "28.88937000",
+      "locales": [
+         {
+            "AR": "سيوريسكو"
+         }
+      ]
    },
    {
       "name": "Cricova",
       "countryCode": "MD",
       "stateCode": "CU",
       "latitude": "47.13835000",
-      "longitude": "28.86156000"
+      "longitude": "28.86156000",
+      "locales": [
+         {
+            "AR": "كريكوفا"
+         }
+      ]
    },
    {
       "name": "Stăuceni",
       "countryCode": "MD",
       "stateCode": "CU",
       "latitude": "47.09643000",
-      "longitude": "28.86791000"
+      "longitude": "28.86791000",
+      "locales": [
+         {
+            "AR": "ستوسيني"
+         }
+      ]
    },
    {
       "name": "Sîngera",
       "countryCode": "MD",
       "stateCode": "CU",
       "latitude": "46.91557000",
-      "longitude": "28.96673000"
+      "longitude": "28.96673000",
+      "locales": [
+         {
+            "AR": "سينجيرا"
+         }
+      ]
    },
    {
       "name": "Vadul lui Vodă",
       "countryCode": "MD",
       "stateCode": "CU",
       "latitude": "47.09009000",
-      "longitude": "29.07570000"
+      "longitude": "29.07570000",
+      "locales": [
+         {
+            "AR": "فادول لوي فودا"
+         }
+      ]
    },
    {
       "name": "Vatra",
       "countryCode": "MD",
       "stateCode": "CU",
       "latitude": "47.07460000",
-      "longitude": "28.73685000"
+      "longitude": "28.73685000",
+      "locales": [
+         {
+            "AR": "فاترا"
+         }
+      ]
    }
 ]

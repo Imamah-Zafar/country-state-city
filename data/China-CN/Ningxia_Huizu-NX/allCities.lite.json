@@ -2,36 +2,71 @@
    {
       "name": "Dawukou",
       "countryCode": "CN",
-      "stateCode": "NX"
+      "stateCode": "NX",
+      "locales": [
+         {
+            "AR": "داووكو"
+         }
+      ]
    },
    {
       "name": "Dongta",
       "countryCode": "CN",
-      "stateCode": "NX"
+      "stateCode": "NX",
+      "locales": [
+         {
+            "AR": "دونجتا"
+         }
+      ]
    },
    {
       "name": "Shitanjing",
       "countryCode": "CN",
-      "stateCode": "NX"
+      "stateCode": "NX",
+      "locales": [
+         {
+            "AR": "شيتانجينغ"
+         }
+      ]
    },
    {
       "name": "Shizuishan",
       "countryCode": "CN",
-      "stateCode": "NX"
+      "stateCode": "NX",
+      "locales": [
+         {
+            "AR": "شيزويشان"
+         }
+      ]
    },
    {
       "name": "Wuzhong",
       "countryCode": "CN",
-      "stateCode": "NX"
+      "stateCode": "NX",
+      "locales": [
+         {
+            "AR": "ووتشونغ"
+         }
+      ]
    },
    {
       "name": "Yinchuan",
       "countryCode": "CN",
-      "stateCode": "NX"
+      "stateCode": "NX",
+      "locales": [
+         {
+            "AR": "ينتشوان"
+         }
+      ]
    },
    {
       "name": "Zhongwei",
       "countryCode": "CN",
-      "stateCode": "NX"
+      "stateCode": "NX",
+      "locales": [
+         {
+            "AR": "تشونغوي"
+         }
+      ]
    }
 ]

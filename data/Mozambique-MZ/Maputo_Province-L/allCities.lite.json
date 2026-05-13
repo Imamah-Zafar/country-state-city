@@ -2,51 +2,101 @@
    {
       "name": "Boane District",
       "countryCode": "MZ",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "منطقة بوين"
+         }
+      ]
    },
    {
       "name": "Concelho de Matola",
       "countryCode": "MZ",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "كونسيلهو دي ماتولا"
+         }
+      ]
    },
    {
       "name": "Magude District",
       "countryCode": "MZ",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "منطقة ماجود"
+         }
+      ]
    },
    {
       "name": "Manhica",
       "countryCode": "MZ",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "مانهيكا"
+         }
+      ]
    },
    {
       "name": "Marracuene District",
       "countryCode": "MZ",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "منطقة ماركوين"
+         }
+      ]
    },
    {
       "name": "Matola",
       "countryCode": "MZ",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "ماتولا"
+         }
+      ]
    },
    {
       "name": "Matutiune District",
       "countryCode": "MZ",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "منطقة ماتوتيوني"
+         }
+      ]
    },
    {
       "name": "Moamba District",
       "countryCode": "MZ",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "منطقة مومبا"
+         }
+      ]
    },
    {
       "name": "Namaacha District",
       "countryCode": "MZ",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "منطقة النماشة"
+         }
+      ]
    },
    {
       "name": "Ressano Garcia",
       "countryCode": "MZ",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "ريسانو جارسيا"
+         }
+      ]
    }
 ]

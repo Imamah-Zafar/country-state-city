@@ -4,41 +4,71 @@
       "countryCode": "TM",
       "stateCode": "B",
       "latitude": "39.51075000",
-      "longitude": "54.36713000"
+      "longitude": "54.36713000",
+      "locales": [
+         {
+            "AR": "بلخناباد"
+         }
+      ]
    },
    {
       "name": "Bereket",
       "countryCode": "TM",
       "stateCode": "B",
       "latitude": "39.24463000",
-      "longitude": "55.51536000"
+      "longitude": "55.51536000",
+      "locales": [
+         {
+            "AR": "بركيت"
+         }
+      ]
    },
    {
       "name": "Gumdag",
       "countryCode": "TM",
       "stateCode": "B",
       "latitude": "39.20611000",
-      "longitude": "54.59056000"
+      "longitude": "54.59056000",
+      "locales": [
+         {
+            "AR": "جومداج"
+         }
+      ]
    },
    {
       "name": "Magtymguly",
       "countryCode": "TM",
       "stateCode": "B",
       "latitude": "38.43749000",
-      "longitude": "56.28081000"
+      "longitude": "56.28081000",
+      "locales": [
+         {
+            "AR": "ماجتيمجولي"
+         }
+      ]
    },
    {
       "name": "Serdar",
       "countryCode": "TM",
       "stateCode": "B",
       "latitude": "38.97644000",
-      "longitude": "56.27575000"
+      "longitude": "56.27575000",
+      "locales": [
+         {
+            "AR": "سردار"
+         }
+      ]
    },
    {
       "name": "Türkmenbaşy",
       "countryCode": "TM",
       "stateCode": "B",
       "latitude": "40.02216000",
-      "longitude": "52.95517000"
+      "longitude": "52.95517000",
+      "locales": [
+         {
+            "AR": "تركمنباشي"
+         }
+      ]
    }
 ]

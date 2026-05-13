@@ -4,13 +4,23 @@
       "countryCode": "TW",
       "stateCode": "YUN",
       "latitude": "23.70944000",
-      "longitude": "120.54333000"
+      "longitude": "120.54333000",
+      "locales": [
+         {
+            "AR": "دوليو"
+         }
+      ]
    },
    {
       "name": "Yunlin",
       "countryCode": "TW",
       "stateCode": "YUN",
       "latitude": "23.70701000",
-      "longitude": "120.38481000"
+      "longitude": "120.38481000",
+      "locales": [
+         {
+            "AR": "يونلين"
+         }
+      ]
    }
 ]

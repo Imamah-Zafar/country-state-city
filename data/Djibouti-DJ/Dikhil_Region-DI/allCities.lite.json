@@ -2,11 +2,21 @@
    {
       "name": "Dikhil",
       "countryCode": "DJ",
-      "stateCode": "DI"
+      "stateCode": "DI",
+      "locales": [
+         {
+            "AR": "دخيل"
+         }
+      ]
    },
    {
       "name": "Gâlâfi",
       "countryCode": "DJ",
-      "stateCode": "DI"
+      "stateCode": "DI",
+      "locales": [
+         {
+            "AR": "جالافي"
+         }
+      ]
    }
 ]

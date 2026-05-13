@@ -2,66 +2,131 @@
    {
       "name": "Banaj",
       "countryCode": "AL",
-      "stateCode": "BR"
+      "stateCode": "BR",
+      "locales": [
+         {
+            "AR": "باناج"
+         }
+      ]
    },
    {
       "name": "Bashkia Berat",
       "countryCode": "AL",
-      "stateCode": "BR"
+      "stateCode": "BR",
+      "locales": [
+         {
+            "AR": "باشكيا بيرات"
+         }
+      ]
    },
    {
       "name": "Bashkia Kuçovë",
       "countryCode": "AL",
-      "stateCode": "BR"
+      "stateCode": "BR",
+      "locales": [
+         {
+            "AR": "باشكيا كوشوفي"
+         }
+      ]
    },
    {
       "name": "Bashkia Poliçan",
       "countryCode": "AL",
-      "stateCode": "BR"
+      "stateCode": "BR",
+      "locales": [
+         {
+            "AR": "باشكيا بوليكان"
+         }
+      ]
    },
    {
       "name": "Bashkia Skrapar",
       "countryCode": "AL",
-      "stateCode": "BR"
+      "stateCode": "BR",
+      "locales": [
+         {
+            "AR": "باشكيا سكرابار"
+         }
+      ]
    },
    {
       "name": "Berat",
       "countryCode": "AL",
-      "stateCode": "BR"
+      "stateCode": "BR",
+      "locales": [
+         {
+            "AR": "بيرات"
+         }
+      ]
    },
    {
       "name": "Kuçovë",
       "countryCode": "AL",
-      "stateCode": "BR"
+      "stateCode": "BR",
+      "locales": [
+         {
+            "AR": "كوشوفي"
+         }
+      ]
    },
    {
       "name": "Poliçan",
       "countryCode": "AL",
-      "stateCode": "BR"
+      "stateCode": "BR",
+      "locales": [
+         {
+            "AR": "بوليكان"
+         }
+      ]
    },
    {
       "name": "Rrethi i Beratit",
       "countryCode": "AL",
-      "stateCode": "BR"
+      "stateCode": "BR",
+      "locales": [
+         {
+            "AR": "ريثي وبيراتيت"
+         }
+      ]
    },
    {
       "name": "Rrethi i Kuçovës",
       "countryCode": "AL",
-      "stateCode": "BR"
+      "stateCode": "BR",
+      "locales": [
+         {
+            "AR": "ريثي وكوتشوفيس"
+         }
+      ]
    },
    {
       "name": "Rrethi i Skraparit",
       "countryCode": "AL",
-      "stateCode": "BR"
+      "stateCode": "BR",
+      "locales": [
+         {
+            "AR": "ريثي وسكراباريت"
+         }
+      ]
    },
    {
       "name": "Ura Vajgurore",
       "countryCode": "AL",
-      "stateCode": "BR"
+      "stateCode": "BR",
+      "locales": [
+         {
+            "AR": "أورا فاججورور"
+         }
+      ]
    },
    {
       "name": "Çorovodë",
       "countryCode": "AL",
-      "stateCode": "BR"
+      "stateCode": "BR",
+      "locales": [
+         {
+            "AR": "كوروفودي"
+         }
+      ]
    }
 ]

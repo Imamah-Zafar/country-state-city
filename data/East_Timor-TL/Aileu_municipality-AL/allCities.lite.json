@@ -2,16 +2,31 @@
    {
       "name": "Aileu",
       "countryCode": "TL",
-      "stateCode": "AL"
+      "stateCode": "AL",
+      "locales": [
+         {
+            "AR": "ايليو"
+         }
+      ]
    },
    {
       "name": "Lequidoe",
       "countryCode": "TL",
-      "stateCode": "AL"
+      "stateCode": "AL",
+      "locales": [
+         {
+            "AR": "ليكيدو"
+         }
+      ]
    },
    {
       "name": "Remexio",
       "countryCode": "TL",
-      "stateCode": "AL"
+      "stateCode": "AL",
+      "locales": [
+         {
+            "AR": "ريميكسيو"
+         }
+      ]
    }
 ]

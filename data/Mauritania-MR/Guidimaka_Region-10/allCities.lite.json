@@ -2,6 +2,11 @@
    {
       "name": "Sélibaby",
       "countryCode": "MR",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "سيليبابي"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Asmara",
       "countryCode": "ER",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "أسمرة"
+         }
+      ]
    }
 ]

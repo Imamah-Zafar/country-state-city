@@ -2,6 +2,11 @@
    {
       "name": "Destrnik",
       "countryCode": "SI",
-      "stateCode": "018"
+      "stateCode": "018",
+      "locales": [
+         {
+            "AR": "ديسترنيك"
+         }
+      ]
    }
 ]

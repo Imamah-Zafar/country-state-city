@@ -4,27 +4,47 @@
       "countryCode": "CH",
       "stateCode": "AI",
       "latitude": "47.33103000",
-      "longitude": "9.40996000"
+      "longitude": "9.40996000",
+      "locales": [
+         {
+            "AR": "أبنزل"
+         }
+      ]
    },
    {
       "name": "Gonten",
       "countryCode": "CH",
       "stateCode": "AI",
       "latitude": "47.32725000",
-      "longitude": "9.34705000"
+      "longitude": "9.34705000",
+      "locales": [
+         {
+            "AR": "جونتن"
+         }
+      ]
    },
    {
       "name": "Haslen",
       "countryCode": "CH",
       "stateCode": "AI",
       "latitude": "47.36931000",
-      "longitude": "9.36752000"
+      "longitude": "9.36752000",
+      "locales": [
+         {
+            "AR": "هاسلين"
+         }
+      ]
    },
    {
       "name": "Oberegg",
       "countryCode": "CH",
       "stateCode": "AI",
       "latitude": "47.42531000",
-      "longitude": "9.55134000"
+      "longitude": "9.55134000",
+      "locales": [
+         {
+            "AR": "أوبيريج"
+         }
+      ]
    }
 ]

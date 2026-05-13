@@ -4,41 +4,71 @@
       "countryCode": "EG",
       "stateCode": "KN",
       "latitude": "26.12467000",
-      "longitude": "32.47598000"
+      "longitude": "32.47598000",
+      "locales": [
+         {
+            "AR": "دشنا"
+         }
+      ]
    },
    {
       "name": "Farshūţ",
       "countryCode": "EG",
       "stateCode": "KN",
       "latitude": "26.05494000",
-      "longitude": "32.16329000"
+      "longitude": "32.16329000",
+      "locales": [
+         {
+            "AR": "فرشوط"
+         }
+      ]
    },
    {
       "name": "Isnā",
       "countryCode": "EG",
       "stateCode": "KN",
       "latitude": "25.29336000",
-      "longitude": "32.55402000"
+      "longitude": "32.55402000",
+      "locales": [
+         {
+            "AR": "إسنا"
+         }
+      ]
    },
    {
       "name": "Kousa",
       "countryCode": "EG",
       "stateCode": "KN",
       "latitude": "25.91407000",
-      "longitude": "32.76362000"
+      "longitude": "32.76362000",
+      "locales": [
+         {
+            "AR": "كوسا"
+         }
+      ]
    },
    {
       "name": "Naja' Ḥammādī",
       "countryCode": "EG",
       "stateCode": "KN",
       "latitude": "26.04949000",
-      "longitude": "32.24142000"
+      "longitude": "32.24142000",
+      "locales": [
+         {
+            "AR": "نجا حمادي"
+         }
+      ]
    },
    {
       "name": "Qinā",
       "countryCode": "EG",
       "stateCode": "KN",
       "latitude": "26.16418000",
-      "longitude": "32.72671000"
+      "longitude": "32.72671000",
+      "locales": [
+         {
+            "AR": "قنا"
+         }
+      ]
    }
 ]

@@ -4,76 +4,131 @@
       "countryCode": "CH",
       "stateCode": "GL",
       "latitude": "47.14995000",
-      "longitude": "9.02551000"
+      "longitude": "9.02551000",
+      "locales": [
+         {
+            "AR": "بيلتن"
+         }
+      ]
    },
    {
       "name": "Ennenda",
       "countryCode": "CH",
       "stateCode": "GL",
       "latitude": "47.03363000",
-      "longitude": "9.07888000"
+      "longitude": "9.07888000",
+      "locales": [
+         {
+            "AR": "إنيندا"
+         }
+      ]
    },
    {
       "name": "Glarus",
       "countryCode": "CH",
       "stateCode": "GL",
       "latitude": "47.04057000",
-      "longitude": "9.06804000"
+      "longitude": "9.06804000",
+      "locales": [
+         {
+            "AR": "جلاروس"
+         }
+      ]
    },
    {
       "name": "Linthal",
       "countryCode": "CH",
       "stateCode": "GL",
       "latitude": "46.92127000",
-      "longitude": "8.99799000"
+      "longitude": "8.99799000",
+      "locales": [
+         {
+            "AR": "لينثال"
+         }
+      ]
    },
    {
       "name": "Luchsingen",
       "countryCode": "CH",
       "stateCode": "GL",
       "latitude": "46.96640000",
-      "longitude": "9.03715000"
+      "longitude": "9.03715000",
+      "locales": [
+         {
+            "AR": "لوشسينجين"
+         }
+      ]
    },
    {
       "name": "Mollis",
       "countryCode": "CH",
       "stateCode": "GL",
       "latitude": "47.08878000",
-      "longitude": "9.07242000"
+      "longitude": "9.07242000",
+      "locales": [
+         {
+            "AR": "موليس"
+         }
+      ]
    },
    {
       "name": "Netstal",
       "countryCode": "CH",
       "stateCode": "GL",
       "latitude": "47.06337000",
-      "longitude": "9.05734000"
+      "longitude": "9.05734000",
+      "locales": [
+         {
+            "AR": "نتستال"
+         }
+      ]
    },
    {
       "name": "Niederurnen",
       "countryCode": "CH",
       "stateCode": "GL",
       "latitude": "47.12598000",
-      "longitude": "9.05428000"
+      "longitude": "9.05428000",
+      "locales": [
+         {
+            "AR": "نيديرورنين"
+         }
+      ]
    },
    {
       "name": "Näfels",
       "countryCode": "CH",
       "stateCode": "GL",
       "latitude": "47.09775000",
-      "longitude": "9.06361000"
+      "longitude": "9.06361000",
+      "locales": [
+         {
+            "AR": "نافلس"
+         }
+      ]
    },
    {
       "name": "Oberurnen",
       "countryCode": "CH",
       "stateCode": "GL",
       "latitude": "47.11412000",
-      "longitude": "9.05866000"
+      "longitude": "9.05866000",
+      "locales": [
+         {
+            "AR": "أوبيرورنين"
+         }
+      ]
    },
    {
       "name": "Schwanden",
       "countryCode": "CH",
       "stateCode": "GL",
       "latitude": "46.99541000",
-      "longitude": "9.07010000"
+      "longitude": "9.07010000",
+      "locales": [
+         {
+            "AR": "شواندن"
+         }
+      ]
    }
 ]

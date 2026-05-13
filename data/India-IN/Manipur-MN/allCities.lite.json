@@ -2,66 +2,131 @@
    {
       "name": "Bishnupur",
       "countryCode": "IN",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "بيشنوبور"
+         }
+      ]
    },
    {
       "name": "Churachandpur",
       "countryCode": "IN",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "تشوراشاندبور"
+         }
+      ]
    },
    {
       "name": "Imphal",
       "countryCode": "IN",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "امفال"
+         }
+      ]
    },
    {
       "name": "Kakching",
       "countryCode": "IN",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "كاكشينج"
+         }
+      ]
    },
    {
       "name": "Mayang Imphal",
       "countryCode": "IN",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "مايانج امفال"
+         }
+      ]
    },
    {
       "name": "Moirang",
       "countryCode": "IN",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "مويرانج"
+         }
+      ]
    },
    {
       "name": "Phek",
       "countryCode": "IN",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "بيك"
+         }
+      ]
    },
    {
       "name": "Senapati",
       "countryCode": "IN",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "سيناباتي"
+         }
+      ]
    },
    {
       "name": "Tamenglong",
       "countryCode": "IN",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "تامنج لونج"
+         }
+      ]
    },
    {
       "name": "Thoubal",
       "countryCode": "IN",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "ثوبال"
+         }
+      ]
    },
    {
       "name": "Ukhrul",
       "countryCode": "IN",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "أوكرول"
+         }
+      ]
    },
    {
       "name": "Wangjing",
       "countryCode": "IN",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "وانغجينغ"
+         }
+      ]
    },
    {
       "name": "Yairipok",
       "countryCode": "IN",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "ييريبوك"
+         }
+      ]
    }
 ]

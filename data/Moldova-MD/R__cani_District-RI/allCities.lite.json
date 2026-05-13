@@ -2,6 +2,11 @@
    {
       "name": "Rîşcani",
       "countryCode": "MD",
-      "stateCode": "RI"
+      "stateCode": "RI",
+      "locales": [
+         {
+            "AR": "ريشكاني"
+         }
+      ]
    }
 ]

@@ -4,489 +4,839 @@
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.25459000",
-      "longitude": "24.63495000"
+      "longitude": "24.63495000",
+      "locales": [
+         {
+            "AR": "أجيا فوتيني"
+         }
+      ]
    },
    {
       "name": "Agía Galíni",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.09707000",
-      "longitude": "24.68818000"
+      "longitude": "24.68818000",
+      "locales": [
+         {
+            "AR": "أجيا جاليني"
+         }
+      ]
    },
    {
       "name": "Agía Marína",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.51778000",
-      "longitude": "23.92675000"
+      "longitude": "23.92675000",
+      "locales": [
+         {
+            "AR": "أجيا مارينا"
+         }
+      ]
    },
    {
       "name": "Agía Varvára",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.13715000",
-      "longitude": "25.00131000"
+      "longitude": "25.00131000",
+      "locales": [
+         {
+            "AR": "أجيا فارفارا"
+         }
+      ]
    },
    {
       "name": "Ano Arhanes",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.23333000",
-      "longitude": "25.16667000"
+      "longitude": "25.16667000",
+      "locales": [
+         {
+            "AR": "آنو أرهانيس"
+         }
+      ]
    },
    {
       "name": "Anógeia",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.29084000",
-      "longitude": "24.88412000"
+      "longitude": "24.88412000",
+      "locales": [
+         {
+            "AR": "أنوجيا"
+         }
+      ]
    },
    {
       "name": "Arkalochóri",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.14634000",
-      "longitude": "25.26538000"
+      "longitude": "25.26538000",
+      "locales": [
+         {
+            "AR": "أركالوتشوري"
+         }
+      ]
    },
    {
       "name": "Asímion",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.04321000",
-      "longitude": "25.09277000"
+      "longitude": "25.09277000",
+      "locales": [
+         {
+            "AR": "أسيميون"
+         }
+      ]
    },
    {
       "name": "Atsipópoulo",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.35253000",
-      "longitude": "24.43378000"
+      "longitude": "24.43378000",
+      "locales": [
+         {
+            "AR": "أتسيبوبولو"
+         }
+      ]
    },
    {
       "name": "Chaniá",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.51124000",
-      "longitude": "24.02921000"
+      "longitude": "24.02921000",
+      "locales": [
+         {
+            "AR": "خانيا"
+         }
+      ]
    },
    {
       "name": "Chóra Sfakíon",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.20176000",
-      "longitude": "24.13711000"
+      "longitude": "24.13711000",
+      "locales": [
+         {
+            "AR": "تشورا سفاكيون"
+         }
+      ]
    },
    {
       "name": "Darátsos",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.49955000",
-      "longitude": "23.97488000"
+      "longitude": "23.97488000",
+      "locales": [
+         {
+            "AR": "داراتسوس"
+         }
+      ]
    },
    {
       "name": "Eloúnda",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.26500000",
-      "longitude": "25.72127000"
+      "longitude": "25.72127000",
+      "locales": [
+         {
+            "AR": "إيلوندا"
+         }
+      ]
    },
    {
       "name": "Galatás",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.49864000",
-      "longitude": "23.96341000"
+      "longitude": "23.96341000",
+      "locales": [
+         {
+            "AR": "غلطة"
+         }
+      ]
    },
    {
       "name": "Georgioupolis",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.36225000",
-      "longitude": "24.26013000"
+      "longitude": "24.26013000",
+      "locales": [
+         {
+            "AR": "جورجيوبوليس"
+         }
+      ]
    },
    {
       "name": "Geráni",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.51721000",
-      "longitude": "23.87818000"
+      "longitude": "23.87818000",
+      "locales": [
+         {
+            "AR": "جيراني"
+         }
+      ]
    },
    {
       "name": "Goúrnes",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.32626000",
-      "longitude": "25.27740000"
+      "longitude": "25.27740000",
+      "locales": [
+         {
+            "AR": "جورنس"
+         }
+      ]
    },
    {
       "name": "Gra Liyiá",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.01467000",
-      "longitude": "25.69127000"
+      "longitude": "25.69127000",
+      "locales": [
+         {
+            "AR": "غرا لييا"
+         }
+      ]
    },
    {
       "name": "Gázi",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.32531000",
-      "longitude": "25.06694000"
+      "longitude": "25.06694000",
+      "locales": [
+         {
+            "AR": "غازي"
+         }
+      ]
    },
    {
       "name": "Gérgeri",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.13281000",
-      "longitude": "24.94963000"
+      "longitude": "24.94963000",
+      "locales": [
+         {
+            "AR": "جيرجيري"
+         }
+      ]
    },
    {
       "name": "Ierápetra",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.01186000",
-      "longitude": "25.74234000"
+      "longitude": "25.74234000",
+      "locales": [
+         {
+            "AR": "إيرابترا"
+         }
+      ]
    },
    {
       "name": "Irákleion",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.32787000",
-      "longitude": "25.14341000"
+      "longitude": "25.14341000",
+      "locales": [
+         {
+            "AR": "ايراكليون"
+         }
+      ]
    },
    {
       "name": "Kalýves",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.45046000",
-      "longitude": "24.17507000"
+      "longitude": "24.17507000",
+      "locales": [
+         {
+            "AR": "كاليفيس"
+         }
+      ]
    },
    {
       "name": "Kastrí",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "34.83460000",
-      "longitude": "24.08572000"
+      "longitude": "24.08572000",
+      "locales": [
+         {
+            "AR": "كاستري"
+         }
+      ]
    },
    {
       "name": "Kastélli",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.20902000",
-      "longitude": "25.33773000"
+      "longitude": "25.33773000",
+      "locales": [
+         {
+            "AR": "كاستيلي"
+         }
+      ]
    },
    {
       "name": "Kentrí",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.03258000",
-      "longitude": "25.75280000"
+      "longitude": "25.75280000",
+      "locales": [
+         {
+            "AR": "كينتري"
+         }
+      ]
    },
    {
       "name": "Kokkíni Cháni",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.32827000",
-      "longitude": "25.25810000"
+      "longitude": "25.25810000",
+      "locales": [
+         {
+            "AR": "كوكيني تشاني"
+         }
+      ]
    },
    {
       "name": "Kolympári",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.54115000",
-      "longitude": "23.77995000"
+      "longitude": "23.77995000",
+      "locales": [
+         {
+            "AR": "كوليمباري"
+         }
+      ]
    },
    {
       "name": "Kritsá",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.15821000",
-      "longitude": "25.64459000"
+      "longitude": "25.64459000",
+      "locales": [
+         {
+            "AR": "كريتسا"
+         }
+      ]
    },
    {
       "name": "Krousón",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.23062000",
-      "longitude": "24.98291000"
+      "longitude": "24.98291000",
+      "locales": [
+         {
+            "AR": "كروسون"
+         }
+      ]
    },
    {
       "name": "Káto Asítai",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.20271000",
-      "longitude": "24.99827000"
+      "longitude": "24.99827000",
+      "locales": [
+         {
+            "AR": "كاتو أسيتاي"
+         }
+      ]
    },
    {
       "name": "Káto Goúves",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.32934000",
-      "longitude": "25.31353000"
+      "longitude": "25.31353000",
+      "locales": [
+         {
+            "AR": "كاتو جوفيس"
+         }
+      ]
    },
    {
       "name": "Kíssamos",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.49459000",
-      "longitude": "23.65375000"
+      "longitude": "23.65375000",
+      "locales": [
+         {
+            "AR": "كيساموس"
+         }
+      ]
    },
    {
       "name": "Limín Khersonísou",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.32297000",
-      "longitude": "25.39275000"
+      "longitude": "25.39275000",
+      "locales": [
+         {
+            "AR": "ليمين خيرسونيسو"
+         }
+      ]
    },
    {
       "name": "Mokhós",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.26342000",
-      "longitude": "25.42305000"
+      "longitude": "25.42305000",
+      "locales": [
+         {
+            "AR": "موكوس"
+         }
+      ]
    },
    {
       "name": "Mourniés",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.48228000",
-      "longitude": "24.01253000"
+      "longitude": "24.01253000",
+      "locales": [
+         {
+            "AR": "مورنييس"
+         }
+      ]
    },
    {
       "name": "Mouzourás",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.53885000",
-      "longitude": "24.15554000"
+      "longitude": "24.15554000",
+      "locales": [
+         {
+            "AR": "موزورا"
+         }
+      ]
    },
    {
       "name": "Moíres",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.05143000",
-      "longitude": "24.87330000"
+      "longitude": "24.87330000",
+      "locales": [
+         {
+            "AR": "تموج في النسيج"
+         }
+      ]
    },
    {
       "name": "Mália",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.28367000",
-      "longitude": "25.46262000"
+      "longitude": "25.46262000",
+      "locales": [
+         {
+            "AR": "ماليا"
+         }
+      ]
    },
    {
       "name": "Nerokoúros",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.47587000",
-      "longitude": "24.03995000"
+      "longitude": "24.03995000",
+      "locales": [
+         {
+            "AR": "نيروكوروس"
+         }
+      ]
    },
    {
       "name": "Neápoli",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.25627000",
-      "longitude": "25.60415000"
+      "longitude": "25.60415000",
+      "locales": [
+         {
+            "AR": "نابولي"
+         }
+      ]
    },
    {
       "name": "Nomós Irakleíou",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.32969000",
-      "longitude": "25.12985000"
+      "longitude": "25.12985000",
+      "locales": [
+         {
+            "AR": "نوموس إيراكليو"
+         }
+      ]
    },
    {
       "name": "Nomós Rethýmnis",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.25000000",
-      "longitude": "24.58333000"
+      "longitude": "24.58333000",
+      "locales": [
+         {
+            "AR": "نوموس ريثيمنيس"
+         }
+      ]
    },
    {
       "name": "Néa Alikarnassós",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.33977000",
-      "longitude": "25.15895000"
+      "longitude": "25.15895000",
+      "locales": [
+         {
+            "AR": "نيا أليكارناسوس"
+         }
+      ]
    },
    {
       "name": "Néa Anatolí",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.00920000",
-      "longitude": "25.66170000"
+      "longitude": "25.66170000",
+      "locales": [
+         {
+            "AR": "نيا أناتولي"
+         }
+      ]
    },
    {
       "name": "Palaióchora",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.23128000",
-      "longitude": "23.68185000"
+      "longitude": "23.68185000",
+      "locales": [
+         {
+            "AR": "باليوخورا"
+         }
+      ]
    },
    {
       "name": "Palekastro",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.19793000",
-      "longitude": "26.25429000"
+      "longitude": "26.25429000",
+      "locales": [
+         {
+            "AR": "باليكاسترو"
+         }
+      ]
    },
    {
       "name": "Perivólia",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.48491000",
-      "longitude": "23.99421000"
+      "longitude": "23.99421000",
+      "locales": [
+         {
+            "AR": "بيريفوليا"
+         }
+      ]
    },
    {
       "name": "Pithári",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.51672000",
-      "longitude": "24.08653000"
+      "longitude": "24.08653000",
+      "locales": [
+         {
+            "AR": "بيثاري"
+         }
+      ]
    },
    {
       "name": "Profítis Ilías",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.20555000",
-      "longitude": "25.09985000"
+      "longitude": "25.09985000",
+      "locales": [
+         {
+            "AR": "بروفيتيس إلياس"
+         }
+      ]
    },
    {
       "name": "Pánormos",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.41815000",
-      "longitude": "24.69091000"
+      "longitude": "24.69091000",
+      "locales": [
+         {
+            "AR": "بانورموس"
+         }
+      ]
    },
    {
       "name": "Pérama",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.37030000",
-      "longitude": "24.70345000"
+      "longitude": "24.70345000",
+      "locales": [
+         {
+            "AR": "بيراما"
+         }
+      ]
    },
    {
       "name": "Pýrgos",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.00611000",
-      "longitude": "25.15191000"
+      "longitude": "25.15191000",
+      "locales": [
+         {
+            "AR": "بيرجوس"
+         }
+      ]
    },
    {
       "name": "Rethymno",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.36555000",
-      "longitude": "24.48232000"
+      "longitude": "24.48232000",
+      "locales": [
+         {
+            "AR": "ريثيمنو"
+         }
+      ]
    },
    {
       "name": "Schísma Eloúndas",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.25757000",
-      "longitude": "25.72796000"
+      "longitude": "25.72796000",
+      "locales": [
+         {
+            "AR": "شيسما إيلونداس"
+         }
+      ]
    },
    {
       "name": "Sitia",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.20783000",
-      "longitude": "26.10467000"
+      "longitude": "26.10467000",
+      "locales": [
+         {
+            "AR": "سيتيا"
+         }
+      ]
    },
    {
       "name": "Skalánion",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.28262000",
-      "longitude": "25.18684000"
+      "longitude": "25.18684000",
+      "locales": [
+         {
+            "AR": "سكالانيون"
+         }
+      ]
    },
    {
       "name": "Soúda",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.48717000",
-      "longitude": "24.07344000"
+      "longitude": "24.07344000",
+      "locales": [
+         {
+            "AR": "سودا"
+         }
+      ]
    },
    {
       "name": "Stalís",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.29257000",
-      "longitude": "25.43292000"
+      "longitude": "25.43292000",
+      "locales": [
+         {
+            "AR": "ستاليس"
+         }
+      ]
    },
    {
       "name": "Sísion",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.30770000",
-      "longitude": "25.52021000"
+      "longitude": "25.52021000",
+      "locales": [
+         {
+            "AR": "الجلسة"
+         }
+      ]
    },
    {
       "name": "Thrapsanón",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.18798000",
-      "longitude": "25.28091000"
+      "longitude": "25.28091000",
+      "locales": [
+         {
+            "AR": "ثرابسانون"
+         }
+      ]
    },
    {
       "name": "Tsikalariá",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.47623000",
-      "longitude": "24.06274000"
+      "longitude": "24.06274000",
+      "locales": [
+         {
+            "AR": "تسيكالاريا"
+         }
+      ]
    },
    {
       "name": "Tympáki",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.07286000",
-      "longitude": "24.76851000"
+      "longitude": "24.76851000",
+      "locales": [
+         {
+            "AR": "تيمباكي"
+         }
+      ]
    },
    {
       "name": "Tílisos",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.29607000",
-      "longitude": "25.01587000"
+      "longitude": "25.01587000",
+      "locales": [
+         {
+            "AR": "تيليسوس"
+         }
+      ]
    },
    {
       "name": "Violí Charáki",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.35864000",
-      "longitude": "24.43857000"
+      "longitude": "24.43857000",
+      "locales": [
+         {
+            "AR": "فيولي شاراكي"
+         }
+      ]
    },
    {
       "name": "Vrýses",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.37585000",
-      "longitude": "24.20109000"
+      "longitude": "24.20109000",
+      "locales": [
+         {
+            "AR": "فرايس"
+         }
+      ]
    },
    {
       "name": "Zarós",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.13030000",
-      "longitude": "24.90412000"
+      "longitude": "24.90412000",
+      "locales": [
+         {
+            "AR": "زاروس"
+         }
+      ]
    },
    {
       "name": "Zonianá",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.29502000",
-      "longitude": "24.82944000"
+      "longitude": "24.82944000",
+      "locales": [
+         {
+            "AR": "زونيانا"
+         }
+      ]
    },
    {
       "name": "Ágioi Déka",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.06667000",
-      "longitude": "24.96667000"
+      "longitude": "24.96667000",
+      "locales": [
+         {
+            "AR": "أجيوي ديكا"
+         }
+      ]
    },
    {
       "name": "Ágios Nikólaos",
       "countryCode": "GR",
       "stateCode": "M",
       "latitude": "35.19106000",
-      "longitude": "25.71524000"
+      "longitude": "25.71524000",
+      "locales": [
+         {
+            "AR": "أجيوس نيكولاوس"
+         }
+      ]
    }
 ]

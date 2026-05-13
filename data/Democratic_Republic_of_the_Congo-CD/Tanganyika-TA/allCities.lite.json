@@ -2,16 +2,31 @@
    {
       "name": "Kabalo",
       "countryCode": "CD",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "كابالو"
+         }
+      ]
    },
    {
       "name": "Kalemie",
       "countryCode": "CD",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "كاليمي"
+         }
+      ]
    },
    {
       "name": "Kongolo",
       "countryCode": "CD",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "كونغولو"
+         }
+      ]
    }
 ]

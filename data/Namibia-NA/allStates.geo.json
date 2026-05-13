@@ -4,97 +4,167 @@
       "isoCode": "CA",
       "countryCode": "NA",
       "latitude": "-17.81934190",
-      "longitude": "23.95364660"
+      "longitude": "23.95364660",
+      "locales": [
+         {
+            "AR": "منطقة زامبيزي"
+         }
+      ]
    },
    {
       "name": "Erongo Region",
       "isoCode": "ER",
       "countryCode": "NA",
       "latitude": "-22.25656820",
-      "longitude": "15.40680790"
+      "longitude": "15.40680790",
+      "locales": [
+         {
+            "AR": "منطقة إيرونجو"
+         }
+      ]
    },
    {
       "name": "Hardap Region",
       "isoCode": "HA",
       "countryCode": "NA",
       "latitude": "-24.23101340",
-      "longitude": "17.66888700"
+      "longitude": "17.66888700",
+      "locales": [
+         {
+            "AR": "منطقة هارداب"
+         }
+      ]
    },
    {
       "name": "Karas Region",
       "isoCode": "KA",
       "countryCode": "NA",
       "latitude": "-26.84296450",
-      "longitude": "17.29028390"
+      "longitude": "17.29028390",
+      "locales": [
+         {
+            "AR": "منطقة كاراس"
+         }
+      ]
    },
    {
       "name": "Kavango East Region",
       "isoCode": "KE",
       "countryCode": "NA",
       "latitude": "-18.27104800",
-      "longitude": "18.42760470"
+      "longitude": "18.42760470",
+      "locales": [
+         {
+            "AR": "منطقة كافانجو الشرقية"
+         }
+      ]
    },
    {
       "name": "Khomas Region",
       "isoCode": "KH",
       "countryCode": "NA",
       "latitude": "-22.63778540",
-      "longitude": "17.10119310"
+      "longitude": "17.10119310",
+      "locales": [
+         {
+            "AR": "منطقة خوماس"
+         }
+      ]
    },
    {
       "name": "Kunene Region",
       "isoCode": "KU",
       "countryCode": "NA",
       "latitude": "-19.40863170",
-      "longitude": "13.91439900"
+      "longitude": "13.91439900",
+      "locales": [
+         {
+            "AR": "منطقة كونين"
+         }
+      ]
    },
    {
       "name": "Kavango West Region",
       "isoCode": "KW",
       "countryCode": "NA",
       "latitude": "-18.27104800",
-      "longitude": "18.42760470"
+      "longitude": "18.42760470",
+      "locales": [
+         {
+            "AR": "منطقة كافانغو الغربية"
+         }
+      ]
    },
    {
       "name": "Otjozondjupa Region",
       "isoCode": "OD",
       "countryCode": "NA",
       "latitude": "-20.54869160",
-      "longitude": "17.66888700"
+      "longitude": "17.66888700",
+      "locales": [
+         {
+            "AR": "منطقة أوتجوزوندجوبا"
+         }
+      ]
    },
    {
       "name": "Omaheke Region",
       "isoCode": "OH",
       "countryCode": "NA",
       "latitude": "-21.84666510",
-      "longitude": "19.18800470"
+      "longitude": "19.18800470",
+      "locales": [
+         {
+            "AR": "منطقة أوماهيكي"
+         }
+      ]
    },
    {
       "name": "Oshana Region",
       "isoCode": "ON",
       "countryCode": "NA",
       "latitude": "-18.43050640",
-      "longitude": "15.68817880"
+      "longitude": "15.68817880",
+      "locales": [
+         {
+            "AR": "منطقة أوشانا"
+         }
+      ]
    },
    {
       "name": "Omusati Region",
       "isoCode": "OS",
       "countryCode": "NA",
       "latitude": "-18.40702940",
-      "longitude": "14.84546190"
+      "longitude": "14.84546190",
+      "locales": [
+         {
+            "AR": "منطقة أوموساتي"
+         }
+      ]
    },
    {
       "name": "Oshikoto Region",
       "isoCode": "OT",
       "countryCode": "NA",
       "latitude": "-18.41525750",
-      "longitude": "16.91225100"
+      "longitude": "16.91225100",
+      "locales": [
+         {
+            "AR": "منطقة أوشيكوتو"
+         }
+      ]
    },
    {
       "name": "Ohangwena Region",
       "isoCode": "OW",
       "countryCode": "NA",
       "latitude": "-17.59792910",
-      "longitude": "16.81783770"
+      "longitude": "16.81783770",
+      "locales": [
+         {
+            "AR": "منطقة أوهانجوينا"
+         }
+      ]
    }
 ]

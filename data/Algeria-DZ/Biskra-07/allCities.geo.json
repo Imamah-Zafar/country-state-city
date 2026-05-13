@@ -4,41 +4,71 @@
       "countryCode": "DZ",
       "stateCode": "07",
       "latitude": "34.85038000",
-      "longitude": "5.72805000"
+      "longitude": "5.72805000",
+      "locales": [
+         {
+            "AR": "بسكرة"
+         }
+      ]
    },
    {
       "name": "Oumache",
       "countryCode": "DZ",
       "stateCode": "07",
       "latitude": "34.69292000",
-      "longitude": "5.68092000"
+      "longitude": "5.68092000",
+      "locales": [
+         {
+            "AR": "أوماتشي"
+         }
+      ]
    },
    {
       "name": "Sidi Khaled",
       "countryCode": "DZ",
       "stateCode": "07",
       "latitude": "34.38700000",
-      "longitude": "4.98785000"
+      "longitude": "4.98785000",
+      "locales": [
+         {
+            "AR": "سيدي خالد"
+         }
+      ]
    },
    {
       "name": "Sidi Okba",
       "countryCode": "DZ",
       "stateCode": "07",
       "latitude": "34.74512000",
-      "longitude": "5.89833000"
+      "longitude": "5.89833000",
+      "locales": [
+         {
+            "AR": "سيدي عقبة"
+         }
+      ]
    },
    {
       "name": "Tolga",
       "countryCode": "DZ",
       "stateCode": "07",
       "latitude": "34.72224000",
-      "longitude": "5.37845000"
+      "longitude": "5.37845000",
+      "locales": [
+         {
+            "AR": "تولجا"
+         }
+      ]
    },
    {
       "name": "Zeribet el Oued",
       "countryCode": "DZ",
       "stateCode": "07",
       "latitude": "34.68284000",
-      "longitude": "6.51109000"
+      "longitude": "6.51109000",
+      "locales": [
+         {
+            "AR": "زريبة الوادي"
+         }
+      ]
    }
 ]

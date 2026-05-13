@@ -4,251 +4,431 @@
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "55.27063000",
-      "longitude": "31.51497000"
+      "longitude": "31.51497000",
+      "locales": [
+         {
+            "AR": "ديميدوف"
+         }
+      ]
    },
    {
       "name": "Desnogorsk",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "54.15077000",
-      "longitude": "33.28151000"
+      "longitude": "33.28151000",
+      "locales": [
+         {
+            "AR": "ديسنوجورسك"
+         }
+      ]
    },
    {
       "name": "Dorogobuzh",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "54.91500000",
-      "longitude": "33.29722000"
+      "longitude": "33.29722000",
+      "locales": [
+         {
+            "AR": "دوروغوبوز"
+         }
+      ]
    },
    {
       "name": "Dukhovshchina",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "55.19190000",
-      "longitude": "32.41110000"
+      "longitude": "32.41110000",
+      "locales": [
+         {
+            "AR": "دوخوفشتشينا"
+         }
+      ]
    },
    {
       "name": "Gagarin",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "55.55291000",
-      "longitude": "34.99537000"
+      "longitude": "34.99537000",
+      "locales": [
+         {
+            "AR": "جاجارين"
+         }
+      ]
    },
    {
       "name": "Glinka",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "54.64043000",
-      "longitude": "32.87811000"
+      "longitude": "32.87811000",
+      "locales": [
+         {
+            "AR": "جلينكا"
+         }
+      ]
    },
    {
       "name": "Golynki",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "54.86964000",
-      "longitude": "31.38609000"
+      "longitude": "31.38609000",
+      "locales": [
+         {
+            "AR": "جولينكي"
+         }
+      ]
    },
    {
       "name": "Kardymovo",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "54.89016000",
-      "longitude": "32.43111000"
+      "longitude": "32.43111000",
+      "locales": [
+         {
+            "AR": "كارديموفو"
+         }
+      ]
    },
    {
       "name": "Katyn'",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "54.77455000",
-      "longitude": "31.69041000"
+      "longitude": "31.69041000",
+      "locales": [
+         {
+            "AR": "كاتين"
+         }
+      ]
    },
    {
       "name": "Khislavichi",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "54.18714000",
-      "longitude": "32.15817000"
+      "longitude": "32.15817000",
+      "locales": [
+         {
+            "AR": "خيسلافيتشي"
+         }
+      ]
    },
    {
       "name": "Kholm-Zhirkovskiy",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "55.51889000",
-      "longitude": "33.47306000"
+      "longitude": "33.47306000",
+      "locales": [
+         {
+            "AR": "خولم-جيركوفسكي"
+         }
+      ]
    },
    {
       "name": "Monastyrshchina",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "54.34961000",
-      "longitude": "31.83795000"
+      "longitude": "31.83795000",
+      "locales": [
+         {
+            "AR": "موناستيرشينا"
+         }
+      ]
    },
    {
       "name": "Novodugino",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "55.63052000",
-      "longitude": "34.28423000"
+      "longitude": "34.28423000",
+      "locales": [
+         {
+            "AR": "نوفودوجينو"
+         }
+      ]
    },
    {
       "name": "Oster",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "54.01700000",
-      "longitude": "32.80190000"
+      "longitude": "32.80190000",
+      "locales": [
+         {
+            "AR": "أوستر"
+         }
+      ]
    },
    {
       "name": "Ozërnyy",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "55.58020000",
-      "longitude": "32.41270000"
+      "longitude": "32.41270000",
+      "locales": [
+         {
+            "AR": "أوزرني"
+         }
+      ]
    },
    {
       "name": "Pechersk",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "54.85355000",
-      "longitude": "32.03154000"
+      "longitude": "32.03154000",
+      "locales": [
+         {
+            "AR": "بيشيرسك"
+         }
+      ]
    },
    {
       "name": "Pochinok",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "54.40685000",
-      "longitude": "32.44067000"
+      "longitude": "32.44067000",
+      "locales": [
+         {
+            "AR": "بوشينوك"
+         }
+      ]
    },
    {
       "name": "Roslavl’",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "53.95278000",
-      "longitude": "32.86389000"
+      "longitude": "32.86389000",
+      "locales": [
+         {
+            "AR": "روسلافل"
+         }
+      ]
    },
    {
       "name": "Rudnya",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "54.94698000",
-      "longitude": "31.09340000"
+      "longitude": "31.09340000",
+      "locales": [
+         {
+            "AR": "رودنيا"
+         }
+      ]
    },
    {
       "name": "Safonovo",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "55.11087000",
-      "longitude": "33.23292000"
+      "longitude": "33.23292000",
+      "locales": [
+         {
+            "AR": "سافونوفو"
+         }
+      ]
    },
    {
       "name": "Safonovskiy Rayon",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "55.16667000",
-      "longitude": "33.16667000"
+      "longitude": "33.16667000",
+      "locales": [
+         {
+            "AR": "سافونوفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Shatalovo",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "54.33400000",
-      "longitude": "32.44650000"
+      "longitude": "32.44650000",
+      "locales": [
+         {
+            "AR": "شاتالوفو"
+         }
+      ]
    },
    {
       "name": "Shumyachi",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "53.85833000",
-      "longitude": "32.42417000"
+      "longitude": "32.42417000",
+      "locales": [
+         {
+            "AR": "شومياشي"
+         }
+      ]
    },
    {
       "name": "Smolensk",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "54.78180000",
-      "longitude": "32.04010000"
+      "longitude": "32.04010000",
+      "locales": [
+         {
+            "AR": "سمولينسك"
+         }
+      ]
    },
    {
       "name": "Stodolishche",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "54.18594000",
-      "longitude": "32.64925000"
+      "longitude": "32.64925000",
+      "locales": [
+         {
+            "AR": "ستودوليشي"
+         }
+      ]
    },
    {
       "name": "Sychëvka",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "55.82515000",
-      "longitude": "34.27361000"
+      "longitude": "34.27361000",
+      "locales": [
+         {
+            "AR": "سيشيفكا"
+         }
+      ]
    },
    {
       "name": "Talashkino",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "54.65471000",
-      "longitude": "32.18325000"
+      "longitude": "32.18325000",
+      "locales": [
+         {
+            "AR": "تالاشكينو"
+         }
+      ]
    },
    {
       "name": "Tëmkino",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "55.10917000",
-      "longitude": "35.01389000"
+      "longitude": "35.01389000",
+      "locales": [
+         {
+            "AR": "تيمكينو"
+         }
+      ]
    },
    {
       "name": "Ugra",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "54.77775000",
-      "longitude": "34.32674000"
+      "longitude": "34.32674000",
+      "locales": [
+         {
+            "AR": "أوجرا"
+         }
+      ]
    },
    {
       "name": "Velizh",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "55.60564000",
-      "longitude": "31.19673000"
+      "longitude": "31.19673000",
+      "locales": [
+         {
+            "AR": "فيليز"
+         }
+      ]
    },
    {
       "name": "Verkhnedneprovskiy",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "54.98131000",
-      "longitude": "33.34573000"
+      "longitude": "33.34573000",
+      "locales": [
+         {
+            "AR": "فيرخنينيبروفسكي"
+         }
+      ]
    },
    {
       "name": "Vyaz’ma",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "55.21039000",
-      "longitude": "34.29508000"
+      "longitude": "34.29508000",
+      "locales": [
+         {
+            "AR": "فيازما"
+         }
+      ]
    },
    {
       "name": "Yartsevo",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "55.06667000",
-      "longitude": "32.69639000"
+      "longitude": "32.69639000",
+      "locales": [
+         {
+            "AR": "يارتسيفو"
+         }
+      ]
    },
    {
       "name": "Yekimovichi",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "54.11285000",
-      "longitude": "33.29648000"
+      "longitude": "33.29648000",
+      "locales": [
+         {
+            "AR": "يكيموفيتشي"
+         }
+      ]
    },
    {
       "name": "Yel’nya",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "54.57864000",
-      "longitude": "33.18373000"
+      "longitude": "33.18373000",
+      "locales": [
+         {
+            "AR": "يلنيا"
+         }
+      ]
    },
    {
       "name": "Yershichi",
       "countryCode": "RU",
       "stateCode": "SMO",
       "latitude": "53.67250000",
-      "longitude": "32.75417000"
+      "longitude": "32.75417000",
+      "locales": [
+         {
+            "AR": "ييرشيشي"
+         }
+      ]
    }
 ]

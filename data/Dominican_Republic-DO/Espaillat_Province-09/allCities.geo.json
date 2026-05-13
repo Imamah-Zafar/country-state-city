@@ -4,55 +4,95 @@
       "countryCode": "DO",
       "stateCode": "09",
       "latitude": "19.34285000",
-      "longitude": "-70.47573000"
+      "longitude": "-70.47573000",
+      "locales": [
+         {
+            "AR": "كايتانو جيرموسين"
+         }
+      ]
    },
    {
       "name": "Gaspar Hernández",
       "countryCode": "DO",
       "stateCode": "09",
       "latitude": "19.62748000",
-      "longitude": "-70.27772000"
+      "longitude": "-70.27772000",
+      "locales": [
+         {
+            "AR": "جاسبار هيرنانديز"
+         }
+      ]
    },
    {
       "name": "Jamao al Norte",
       "countryCode": "DO",
       "stateCode": "09",
       "latitude": "19.63552000",
-      "longitude": "-70.44664000"
+      "longitude": "-70.44664000",
+      "locales": [
+         {
+            "AR": "جامع النورتي"
+         }
+      ]
    },
    {
       "name": "Joba Arriba",
       "countryCode": "DO",
       "stateCode": "09",
       "latitude": "19.56667000",
-      "longitude": "-70.26667000"
+      "longitude": "-70.26667000",
+      "locales": [
+         {
+            "AR": "جوبا اريبا"
+         }
+      ]
    },
    {
       "name": "Juan López Abajo",
       "countryCode": "DO",
       "stateCode": "09",
       "latitude": "19.43333000",
-      "longitude": "-70.50000000"
+      "longitude": "-70.50000000",
+      "locales": [
+         {
+            "AR": "خوان لوبيز أباجو"
+         }
+      ]
    },
    {
       "name": "Moca",
       "countryCode": "DO",
       "stateCode": "09",
       "latitude": "19.50000000",
-      "longitude": "-70.50000000"
+      "longitude": "-70.50000000",
+      "locales": [
+         {
+            "AR": "موكا"
+         }
+      ]
    },
    {
       "name": "San Víctor Arriba",
       "countryCode": "DO",
       "stateCode": "09",
       "latitude": "19.47741000",
-      "longitude": "-70.53585000"
+      "longitude": "-70.53585000",
+      "locales": [
+         {
+            "AR": "سان فيكتور أريبا"
+         }
+      ]
    },
    {
       "name": "Veragua Arriba",
       "countryCode": "DO",
       "stateCode": "09",
       "latitude": "19.58333000",
-      "longitude": "-70.33333000"
+      "longitude": "-70.33333000",
+      "locales": [
+         {
+            "AR": "فيراجوا أريبا"
+         }
+      ]
    }
 ]

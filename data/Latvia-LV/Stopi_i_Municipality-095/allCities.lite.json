@@ -2,6 +2,11 @@
    {
       "name": "Ulbroka",
       "countryCode": "LV",
-      "stateCode": "095"
+      "stateCode": "095",
+      "locales": [
+         {
+            "AR": "أولبروكا"
+         }
+      ]
    }
 ]

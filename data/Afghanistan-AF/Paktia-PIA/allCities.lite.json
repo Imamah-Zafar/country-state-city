@@ -2,6 +2,11 @@
    {
       "name": "Gardez",
       "countryCode": "AF",
-      "stateCode": "PIA"
+      "stateCode": "PIA",
+      "locales": [
+         {
+            "AR": "جارديز"
+         }
+      ]
    }
 ]

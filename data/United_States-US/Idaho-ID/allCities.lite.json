@@ -2,711 +2,1421 @@
    {
       "name": "Aberdeen",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "أبردين"
+         }
+      ]
    },
    {
       "name": "Ada County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة أدا"
+         }
+      ]
    },
    {
       "name": "Adams County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة آدامز"
+         }
+      ]
    },
    {
       "name": "American Falls",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "الشلالات الأمريكية"
+         }
+      ]
    },
    {
       "name": "Ammon",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "عمون"
+         }
+      ]
    },
    {
       "name": "Arco",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "اركو"
+         }
+      ]
    },
    {
       "name": "Ashton",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "أشتون"
+         }
+      ]
    },
    {
       "name": "Bannock County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة بانوك"
+         }
+      ]
    },
    {
       "name": "Bear Lake County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة بير ليك"
+         }
+      ]
    },
    {
       "name": "Bellevue",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "بلفيو"
+         }
+      ]
    },
    {
       "name": "Benewah County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة بينواه"
+         }
+      ]
    },
    {
       "name": "Bingham County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة بينغهام"
+         }
+      ]
    },
    {
       "name": "Blackfoot",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "بلاكفوت"
+         }
+      ]
    },
    {
       "name": "Blaine County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة بلين"
+         }
+      ]
    },
    {
       "name": "Boise",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "بويز"
+         }
+      ]
    },
    {
       "name": "Boise County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة بويز"
+         }
+      ]
    },
    {
       "name": "Bonner County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة بونر"
+         }
+      ]
    },
    {
       "name": "Bonners Ferry",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "العبارة بونرز"
+         }
+      ]
    },
    {
       "name": "Bonneville County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة بونفيل"
+         }
+      ]
    },
    {
       "name": "Boundary County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة الحدود"
+         }
+      ]
    },
    {
       "name": "Buhl",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "بوهل"
+         }
+      ]
    },
    {
       "name": "Burley",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "بيرلي"
+         }
+      ]
    },
    {
       "name": "Butte County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة بوت"
+         }
+      ]
    },
    {
       "name": "Caldwell",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "كالدويل"
+         }
+      ]
    },
    {
       "name": "Camas County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة كاماس"
+         }
+      ]
    },
    {
       "name": "Canyon County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة كانيون"
+         }
+      ]
    },
    {
       "name": "Caribou County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة كاريبو"
+         }
+      ]
    },
    {
       "name": "Cascade",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "تتالي"
+         }
+      ]
    },
    {
       "name": "Cassia County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة كاسيا"
+         }
+      ]
    },
    {
       "name": "Challis",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "تشاليس"
+         }
+      ]
    },
    {
       "name": "Chubbuck",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "تشوبوك"
+         }
+      ]
    },
    {
       "name": "Clark County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة كلارك"
+         }
+      ]
    },
    {
       "name": "Clearwater County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة كليرووتر"
+         }
+      ]
    },
    {
       "name": "Coeur d'Alene",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "كور دالين"
+         }
+      ]
    },
    {
       "name": "Council",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مجلس"
+         }
+      ]
    },
    {
       "name": "Custer County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة كستر"
+         }
+      ]
    },
    {
       "name": "Dalton Gardens",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "حدائق دالتون"
+         }
+      ]
    },
    {
       "name": "Driggs",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "دريجز"
+         }
+      ]
    },
    {
       "name": "Dubois",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "دوبوا"
+         }
+      ]
    },
    {
       "name": "Eagle",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "نسر"
+         }
+      ]
    },
    {
       "name": "Elmore County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة إلمور"
+         }
+      ]
    },
    {
       "name": "Emmett",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "ايميت"
+         }
+      ]
    },
    {
       "name": "Fairfield",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "فيرفيلد"
+         }
+      ]
    },
    {
       "name": "Filer",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "المدون"
+         }
+      ]
    },
    {
       "name": "Fort Hall",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "فورت هول"
+         }
+      ]
    },
    {
       "name": "Franklin County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة فرانكلين"
+         }
+      ]
    },
    {
       "name": "Fremont County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة فريمونت"
+         }
+      ]
    },
    {
       "name": "Fruitland",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "فروتلاند"
+         }
+      ]
    },
    {
       "name": "Garden City",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "جاردن سيتي"
+         }
+      ]
    },
    {
       "name": "Gem County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة الجوهرة"
+         }
+      ]
    },
    {
       "name": "Glenns Ferry",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "جلينز ​​فيري"
+         }
+      ]
    },
    {
       "name": "Gooding",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "جودينج"
+         }
+      ]
    },
    {
       "name": "Gooding County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة جودينج"
+         }
+      ]
    },
    {
       "name": "Grangeville",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "جرانجفيل"
+         }
+      ]
    },
    {
       "name": "Hailey",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "هيلي"
+         }
+      ]
    },
    {
       "name": "Hansen",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "هانسن"
+         }
+      ]
    },
    {
       "name": "Hayden",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "هايدن"
+         }
+      ]
    },
    {
       "name": "Heyburn",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "هيبورن"
+         }
+      ]
    },
    {
       "name": "Hidden Spring",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "الربيع المخفي"
+         }
+      ]
    },
    {
       "name": "Homedale",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "هومديل"
+         }
+      ]
    },
    {
       "name": "Idaho City",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مدينة ايداهو"
+         }
+      ]
    },
    {
       "name": "Idaho County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة أيداهو"
+         }
+      ]
    },
    {
       "name": "Idaho Falls",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "ايداهو فولز"
+         }
+      ]
    },
    {
       "name": "Iona",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "إيونا"
+         }
+      ]
    },
    {
       "name": "Jefferson County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة جيفرسون"
+         }
+      ]
    },
    {
       "name": "Jerome",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "جيروم"
+         }
+      ]
    },
    {
       "name": "Jerome County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة جيروم"
+         }
+      ]
    },
    {
       "name": "Kamiah",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "كاميا"
+         }
+      ]
    },
    {
       "name": "Kellogg",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "كيلوج"
+         }
+      ]
    },
    {
       "name": "Ketchum",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "كيتشوم"
+         }
+      ]
    },
    {
       "name": "Kimberly",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "كيمبرلي"
+         }
+      ]
    },
    {
       "name": "Kootenai County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة كوتيناي"
+         }
+      ]
    },
    {
       "name": "Kuna",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "كونا"
+         }
+      ]
    },
    {
       "name": "Lapwai",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "لابواي"
+         }
+      ]
    },
    {
       "name": "Latah County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة لاتاه"
+         }
+      ]
    },
    {
       "name": "Lemhi County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة لمهي"
+         }
+      ]
    },
    {
       "name": "Lewis County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة لويس"
+         }
+      ]
    },
    {
       "name": "Lewiston",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "لويستون"
+         }
+      ]
    },
    {
       "name": "Lewiston Orchards",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "بساتين لويستون"
+         }
+      ]
    },
    {
       "name": "Lincoln",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "لينكولن"
+         }
+      ]
    },
    {
       "name": "Lincoln County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة لينكولن"
+         }
+      ]
    },
    {
       "name": "Madison County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة ماديسون"
+         }
+      ]
    },
    {
       "name": "Malad City",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مدينة مالاد"
+         }
+      ]
    },
    {
       "name": "Marsing",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "المريخ"
+         }
+      ]
    },
    {
       "name": "McCall",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "ماكول"
+         }
+      ]
    },
    {
       "name": "Meridian",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "ميريديان"
+         }
+      ]
    },
    {
       "name": "Middleton",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "ميدلتون"
+         }
+      ]
    },
    {
       "name": "Minidoka County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة مينيدوكا"
+         }
+      ]
    },
    {
       "name": "Montpelier",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مونبلييه"
+         }
+      ]
    },
    {
       "name": "Moreland",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مورلاند"
+         }
+      ]
    },
    {
       "name": "Moscow",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "موسكو"
+         }
+      ]
    },
    {
       "name": "Mountain Home",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "بيت الجبل"
+         }
+      ]
    },
    {
       "name": "Murphy",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مورفي"
+         }
+      ]
    },
    {
       "name": "Nampa",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "نامبا"
+         }
+      ]
    },
    {
       "name": "New Plymouth",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "نيو بلايموث"
+         }
+      ]
    },
    {
       "name": "Nez Perce County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة نيز بيرس"
+         }
+      ]
    },
    {
       "name": "Nezperce",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "نيزبيرس"
+         }
+      ]
    },
    {
       "name": "Oneida County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة أونيدا"
+         }
+      ]
    },
    {
       "name": "Orofino",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "أوروفينو"
+         }
+      ]
    },
    {
       "name": "Osburn",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "أوزبورن"
+         }
+      ]
    },
    {
       "name": "Owyhee County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة أويهي"
+         }
+      ]
    },
    {
       "name": "Paris",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "باريس"
+         }
+      ]
    },
    {
       "name": "Parma",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "بارما"
+         }
+      ]
    },
    {
       "name": "Paul",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "بول"
+         }
+      ]
    },
    {
       "name": "Payette",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "باييت"
+         }
+      ]
    },
    {
       "name": "Payette County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة بايت"
+         }
+      ]
    },
    {
       "name": "Pinehurst",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "بينهيرست"
+         }
+      ]
    },
    {
       "name": "Plummer",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "بلامر"
+         }
+      ]
    },
    {
       "name": "Pocatello",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "بوكاتيلو"
+         }
+      ]
    },
    {
       "name": "Ponderay",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "بوندراي"
+         }
+      ]
    },
    {
       "name": "Post Falls",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "بوست فولز"
+         }
+      ]
    },
    {
       "name": "Power County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة الطاقة"
+         }
+      ]
    },
    {
       "name": "Preston",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "بريستون"
+         }
+      ]
    },
    {
       "name": "Priest River",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "نهر الكاهن"
+         }
+      ]
    },
    {
       "name": "Rathdrum",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "راثدروم"
+         }
+      ]
    },
    {
       "name": "Rexburg",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "ريكسبورغ"
+         }
+      ]
    },
    {
       "name": "Rigby",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "ريجبي"
+         }
+      ]
    },
    {
       "name": "Rupert",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "روبرت"
+         }
+      ]
    },
    {
       "name": "Saint Anthony",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "القديس أنطونيوس"
+         }
+      ]
    },
    {
       "name": "Saint Maries",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "سانت ماريز"
+         }
+      ]
    },
    {
       "name": "Salmon",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "سمك السلمون"
+         }
+      ]
    },
    {
       "name": "Sandpoint",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "ساندبوينت"
+         }
+      ]
    },
    {
       "name": "Shelley",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "شيلي"
+         }
+      ]
    },
    {
       "name": "Shoshone",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "شوشون"
+         }
+      ]
    },
    {
       "name": "Shoshone County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة شوشون"
+         }
+      ]
    },
    {
       "name": "Soda Springs",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "صودا سبرينغز"
+         }
+      ]
    },
    {
       "name": "Spirit Lake",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "بحيرة الروح"
+         }
+      ]
    },
    {
       "name": "Star",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "نجم"
+         }
+      ]
    },
    {
       "name": "Sugar City",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مدينة السكر"
+         }
+      ]
    },
    {
       "name": "Sun Valley",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "وادي الشمس"
+         }
+      ]
    },
    {
       "name": "Teton County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة تيتون"
+         }
+      ]
    },
    {
       "name": "Twin Falls",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "توين فولز"
+         }
+      ]
    },
    {
       "name": "Twin Falls County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة توين فولز"
+         }
+      ]
    },
    {
       "name": "Tyhee",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "تايهي"
+         }
+      ]
    },
    {
       "name": "Ucon",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "يوكون"
+         }
+      ]
    },
    {
       "name": "Valley County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة الوادي"
+         }
+      ]
    },
    {
       "name": "Victor",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "فيكتور"
+         }
+      ]
    },
    {
       "name": "Wallace",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "والاس"
+         }
+      ]
    },
    {
       "name": "Washington County",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "مقاطعة واشنطن"
+         }
+      ]
    },
    {
       "name": "Weiser",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "وايزر"
+         }
+      ]
    },
    {
       "name": "Wendell",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "ويندل"
+         }
+      ]
    },
    {
       "name": "Wilder",
       "countryCode": "US",
-      "stateCode": "ID"
+      "stateCode": "ID",
+      "locales": [
+         {
+            "AR": "وايلدر"
+         }
+      ]
    }
 ]

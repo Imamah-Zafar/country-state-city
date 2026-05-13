@@ -2,26 +2,51 @@
    {
       "name": "Ad Dīwānīyah",
       "countryCode": "IQ",
-      "stateCode": "QA"
+      "stateCode": "QA",
+      "locales": [
+         {
+            "AR": "الديوانية"
+         }
+      ]
    },
    {
       "name": "Ash Shāmīyah",
       "countryCode": "IQ",
-      "stateCode": "QA"
+      "stateCode": "QA",
+      "locales": [
+         {
+            "AR": "الشامية"
+         }
+      ]
    },
    {
       "name": "Nahiyat Ghammas",
       "countryCode": "IQ",
-      "stateCode": "QA"
+      "stateCode": "QA",
+      "locales": [
+         {
+            "AR": "ناهية غماس"
+         }
+      ]
    },
    {
       "name": "Nāḩiyat ash Shināfīyah",
       "countryCode": "IQ",
-      "stateCode": "QA"
+      "stateCode": "QA",
+      "locales": [
+         {
+            "AR": "ناحية الشنافية"
+         }
+      ]
    },
    {
       "name": "‘Afak",
       "countryCode": "IQ",
-      "stateCode": "QA"
+      "stateCode": "QA",
+      "locales": [
+         {
+            "AR": "عفك"
+         }
+      ]
    }
 ]

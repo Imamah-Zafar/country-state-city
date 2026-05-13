@@ -2,26 +2,51 @@
    {
       "name": "Bajram Curri",
       "countryCode": "AL",
-      "stateCode": "KU"
+      "stateCode": "KU",
+      "locales": [
+         {
+            "AR": "باجرام كوري"
+         }
+      ]
    },
    {
       "name": "Krumë",
       "countryCode": "AL",
-      "stateCode": "KU"
+      "stateCode": "KU",
+      "locales": [
+         {
+            "AR": "كرومي"
+         }
+      ]
    },
    {
       "name": "Kukës",
       "countryCode": "AL",
-      "stateCode": "KU"
+      "stateCode": "KU",
+      "locales": [
+         {
+            "AR": "كوكيس"
+         }
+      ]
    },
    {
       "name": "Rrethi i Hasit",
       "countryCode": "AL",
-      "stateCode": "KU"
+      "stateCode": "KU",
+      "locales": [
+         {
+            "AR": "Rrethi و Hasit"
+         }
+      ]
    },
    {
       "name": "Rrethi i Kukësit",
       "countryCode": "AL",
-      "stateCode": "KU"
+      "stateCode": "KU",
+      "locales": [
+         {
+            "AR": "ريثي و كوكيسيت"
+         }
+      ]
    }
 ]

@@ -4,27 +4,47 @@
       "countryCode": "RW",
       "stateCode": "05",
       "latitude": "-2.59667000",
-      "longitude": "29.73944000"
+      "longitude": "29.73944000",
+      "locales": [
+         {
+            "AR": "بوتاري"
+         }
+      ]
    },
    {
       "name": "Eglise Catholique, Centrale GIKO",
       "countryCode": "RW",
       "stateCode": "05",
       "latitude": "-1.93653000",
-      "longitude": "29.80610000"
+      "longitude": "29.80610000",
+      "locales": [
+         {
+            "AR": "Eglise الكاثوليكية، المركزية GIKO"
+         }
+      ]
    },
    {
       "name": "Gitarama",
       "countryCode": "RW",
       "stateCode": "05",
       "latitude": "-2.07444000",
-      "longitude": "29.75667000"
+      "longitude": "29.75667000",
+      "locales": [
+         {
+            "AR": "جيتاراما"
+         }
+      ]
    },
    {
       "name": "Nzega",
       "countryCode": "RW",
       "stateCode": "05",
       "latitude": "-2.47900000",
-      "longitude": "29.55640000"
+      "longitude": "29.55640000",
+      "locales": [
+         {
+            "AR": "نزيجا"
+         }
+      ]
    }
 ]

@@ -2,11 +2,21 @@
    {
       "name": "Taloqan",
       "countryCode": "AF",
-      "stateCode": "TAK"
+      "stateCode": "TAK",
+      "locales": [
+         {
+            "AR": "طالوقان"
+         }
+      ]
    },
    {
       "name": "Ārt Khwājah",
       "countryCode": "AF",
-      "stateCode": "TAK"
+      "stateCode": "TAK",
+      "locales": [
+         {
+            "AR": "آرت خواجة"
+         }
+      ]
    }
 ]

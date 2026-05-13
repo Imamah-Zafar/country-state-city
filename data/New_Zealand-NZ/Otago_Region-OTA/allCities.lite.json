@@ -2,61 +2,121 @@
    {
       "name": "Arrowtown",
       "countryCode": "NZ",
-      "stateCode": "OTA"
+      "stateCode": "OTA",
+      "locales": [
+         {
+            "AR": "أروتاون"
+         }
+      ]
    },
    {
       "name": "Balclutha",
       "countryCode": "NZ",
-      "stateCode": "OTA"
+      "stateCode": "OTA",
+      "locales": [
+         {
+            "AR": "بالكلوثا"
+         }
+      ]
    },
    {
       "name": "Clutha District",
       "countryCode": "NZ",
-      "stateCode": "OTA"
+      "stateCode": "OTA",
+      "locales": [
+         {
+            "AR": "منطقة كلوثا"
+         }
+      ]
    },
    {
       "name": "Cromwell",
       "countryCode": "NZ",
-      "stateCode": "OTA"
+      "stateCode": "OTA",
+      "locales": [
+         {
+            "AR": "كرومويل"
+         }
+      ]
    },
    {
       "name": "Dunedin",
       "countryCode": "NZ",
-      "stateCode": "OTA"
+      "stateCode": "OTA",
+      "locales": [
+         {
+            "AR": "دنيدن"
+         }
+      ]
    },
    {
       "name": "Kingston",
       "countryCode": "NZ",
-      "stateCode": "OTA"
+      "stateCode": "OTA",
+      "locales": [
+         {
+            "AR": "كينغستون"
+         }
+      ]
    },
    {
       "name": "Milton",
       "countryCode": "NZ",
-      "stateCode": "OTA"
+      "stateCode": "OTA",
+      "locales": [
+         {
+            "AR": "ميلتون"
+         }
+      ]
    },
    {
       "name": "Oamaru",
       "countryCode": "NZ",
-      "stateCode": "OTA"
+      "stateCode": "OTA",
+      "locales": [
+         {
+            "AR": "أومارو"
+         }
+      ]
    },
    {
       "name": "Papatowai",
       "countryCode": "NZ",
-      "stateCode": "OTA"
+      "stateCode": "OTA",
+      "locales": [
+         {
+            "AR": "باباتوواي"
+         }
+      ]
    },
    {
       "name": "Portobello",
       "countryCode": "NZ",
-      "stateCode": "OTA"
+      "stateCode": "OTA",
+      "locales": [
+         {
+            "AR": "بورتوبيللو"
+         }
+      ]
    },
    {
       "name": "Queenstown",
       "countryCode": "NZ",
-      "stateCode": "OTA"
+      "stateCode": "OTA",
+      "locales": [
+         {
+            "AR": "كوينزتاون"
+         }
+      ]
    },
    {
       "name": "Wanaka",
       "countryCode": "NZ",
-      "stateCode": "OTA"
+      "stateCode": "OTA",
+      "locales": [
+         {
+            "AR": "واناكا"
+         }
+      ]
    }
 ]

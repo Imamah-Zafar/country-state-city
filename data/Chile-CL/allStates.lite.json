@@ -2,81 +2,161 @@
    {
       "name": "Aisén del General Carlos Ibañez del Campo",
       "isoCode": "AI",
-      "countryCode": "CL"
+      "countryCode": "CL",
+      "locales": [
+         {
+            "AR": "آيسن ديل جنرال كارلوس إيبانيز ديل كامبو"
+         }
+      ]
    },
    {
       "name": "Antofagasta",
       "isoCode": "AN",
-      "countryCode": "CL"
+      "countryCode": "CL",
+      "locales": [
+         {
+            "AR": "أنتوفاجاستا"
+         }
+      ]
    },
    {
       "name": "Arica y Parinacota",
       "isoCode": "AP",
-      "countryCode": "CL"
+      "countryCode": "CL",
+      "locales": [
+         {
+            "AR": "أريكا وباريناكوتا"
+         }
+      ]
    },
    {
       "name": "La Araucanía",
       "isoCode": "AR",
-      "countryCode": "CL"
+      "countryCode": "CL",
+      "locales": [
+         {
+            "AR": "لا أراوكانيا"
+         }
+      ]
    },
    {
       "name": "Atacama",
       "isoCode": "AT",
-      "countryCode": "CL"
+      "countryCode": "CL",
+      "locales": [
+         {
+            "AR": "أتاكاما"
+         }
+      ]
    },
    {
       "name": "Biobío",
       "isoCode": "BI",
-      "countryCode": "CL"
+      "countryCode": "CL",
+      "locales": [
+         {
+            "AR": "بيوبيو"
+         }
+      ]
    },
    {
       "name": "Coquimbo",
       "isoCode": "CO",
-      "countryCode": "CL"
+      "countryCode": "CL",
+      "locales": [
+         {
+            "AR": "كوكيمبو"
+         }
+      ]
    },
    {
       "name": "Libertador General Bernardo O'Higgins",
       "isoCode": "LI",
-      "countryCode": "CL"
+      "countryCode": "CL",
+      "locales": [
+         {
+            "AR": "جنرال ليبرتادور برناردو أوهيغينز"
+         }
+      ]
    },
    {
       "name": "Los Lagos",
       "isoCode": "LL",
-      "countryCode": "CL"
+      "countryCode": "CL",
+      "locales": [
+         {
+            "AR": "لوس لاغوس"
+         }
+      ]
    },
    {
       "name": "Los Ríos",
       "isoCode": "LR",
-      "countryCode": "CL"
+      "countryCode": "CL",
+      "locales": [
+         {
+            "AR": "لوس ريوس"
+         }
+      ]
    },
    {
       "name": "Magallanes y de la Antártica Chilena",
       "isoCode": "MA",
-      "countryCode": "CL"
+      "countryCode": "CL",
+      "locales": [
+         {
+            "AR": "ماجالانيس ودي لا أنتاركتيكا تشيلينا"
+         }
+      ]
    },
    {
       "name": "Maule",
       "isoCode": "ML",
-      "countryCode": "CL"
+      "countryCode": "CL",
+      "locales": [
+         {
+            "AR": "مولي"
+         }
+      ]
    },
    {
       "name": "Ñuble",
       "isoCode": "NB",
-      "countryCode": "CL"
+      "countryCode": "CL",
+      "locales": [
+         {
+            "AR": "نوبل"
+         }
+      ]
    },
    {
       "name": "Región Metropolitana de Santiago",
       "isoCode": "RM",
-      "countryCode": "CL"
+      "countryCode": "CL",
+      "locales": [
+         {
+            "AR": "منطقة متروبوليتانا دي سانتياغو"
+         }
+      ]
    },
    {
       "name": "Tarapacá",
       "isoCode": "TA",
-      "countryCode": "CL"
+      "countryCode": "CL",
+      "locales": [
+         {
+            "AR": "تاراباكا"
+         }
+      ]
    },
    {
       "name": "Valparaíso",
       "isoCode": "VS",
-      "countryCode": "CL"
+      "countryCode": "CL",
+      "locales": [
+         {
+            "AR": "فالبارايسو"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Sangre Grande",
       "countryCode": "TT",
-      "stateCode": "SGE"
+      "stateCode": "SGE",
+      "locales": [
+         {
+            "AR": "سانجر غراندي"
+         }
+      ]
    }
 ]

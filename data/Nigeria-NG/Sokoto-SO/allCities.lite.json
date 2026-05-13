@@ -2,51 +2,101 @@
    {
       "name": "Binji",
       "countryCode": "NG",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "بينجي"
+         }
+      ]
    },
    {
       "name": "Dange",
       "countryCode": "NG",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "دانج"
+         }
+      ]
    },
    {
       "name": "Gandi",
       "countryCode": "NG",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "غاندي"
+         }
+      ]
    },
    {
       "name": "Goronyo",
       "countryCode": "NG",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "جورونيو"
+         }
+      ]
    },
    {
       "name": "Gwadabawa",
       "countryCode": "NG",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "جواداباوا"
+         }
+      ]
    },
    {
       "name": "Illela",
       "countryCode": "NG",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "إليلا"
+         }
+      ]
    },
    {
       "name": "Rabah",
       "countryCode": "NG",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "رباح"
+         }
+      ]
    },
    {
       "name": "Sokoto",
       "countryCode": "NG",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "سوكوتو"
+         }
+      ]
    },
    {
       "name": "Tambuwal",
       "countryCode": "NG",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "تامبوال"
+         }
+      ]
    },
    {
       "name": "Wurno",
       "countryCode": "NG",
-      "stateCode": "SO"
+      "stateCode": "SO",
+      "locales": [
+         {
+            "AR": "ورنو"
+         }
+      ]
    }
 ]

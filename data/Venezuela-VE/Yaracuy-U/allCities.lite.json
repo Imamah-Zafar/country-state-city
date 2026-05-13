@@ -2,26 +2,51 @@
    {
       "name": "Chivacoa",
       "countryCode": "VE",
-      "stateCode": "U"
+      "stateCode": "U",
+      "locales": [
+         {
+            "AR": "تشيفاكوا"
+         }
+      ]
    },
    {
       "name": "Municipio Independencia",
       "countryCode": "VE",
-      "stateCode": "U"
+      "stateCode": "U",
+      "locales": [
+         {
+            "AR": "بلدية الاستقلال"
+         }
+      ]
    },
    {
       "name": "Nirgua",
       "countryCode": "VE",
-      "stateCode": "U"
+      "stateCode": "U",
+      "locales": [
+         {
+            "AR": "نيرجوا"
+         }
+      ]
    },
    {
       "name": "San Felipe",
       "countryCode": "VE",
-      "stateCode": "U"
+      "stateCode": "U",
+      "locales": [
+         {
+            "AR": "سان فيليبي"
+         }
+      ]
    },
    {
       "name": "Yaritagua",
       "countryCode": "VE",
-      "stateCode": "U"
+      "stateCode": "U",
+      "locales": [
+         {
+            "AR": "ياريتاجوا"
+         }
+      ]
    }
 ]

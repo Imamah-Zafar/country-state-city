@@ -2,281 +2,561 @@
    {
       "name": "Acre",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "فدان"
+         }
+      ]
    },
    {
       "name": "Afula",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "العفولة"
+         }
+      ]
    },
    {
       "name": "Basmat Ṭab‘ūn",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "بسمة طبعون"
+         }
+      ]
    },
    {
       "name": "Beit Jann",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "بيت جن"
+         }
+      ]
    },
    {
       "name": "Bet She’an",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "بيت شيعان"
+         }
+      ]
    },
    {
       "name": "Buqei‘a",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "البقيعة"
+         }
+      ]
    },
    {
       "name": "Bu‘eina",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "بوينا"
+         }
+      ]
    },
    {
       "name": "Bīr el Maksūr",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "بير المكسور"
+         }
+      ]
    },
    {
       "name": "Dabbūrīya",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "دبورية"
+         }
+      ]
    },
    {
       "name": "Deir Ḥannā",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "دير حنا"
+         }
+      ]
    },
    {
       "name": "El Mazra‘a",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "المزرعة"
+         }
+      ]
    },
    {
       "name": "Er Reina",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "إر رينا"
+         }
+      ]
    },
    {
       "name": "Esh Sheikh Dannūn",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "العش الشيخ دنون"
+         }
+      ]
    },
    {
       "name": "Iksāl",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "اكسال"
+         }
+      ]
    },
    {
       "name": "Judeida Makr",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "جديدة مكر"
+         }
+      ]
    },
    {
       "name": "Jīsh",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "جيش"
+         }
+      ]
    },
    {
       "name": "Kafr Kammā",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "كفر كما"
+         }
+      ]
    },
    {
       "name": "Kafr Kannā",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "كفر كنا"
+         }
+      ]
    },
    {
       "name": "Kafr Mandā",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "كفر مندا"
+         }
+      ]
    },
    {
       "name": "Kafr Miṣr",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "كفر مصر"
+         }
+      ]
    },
    {
       "name": "Karmi’el",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "كرميئيل"
+         }
+      ]
    },
    {
       "name": "Kaukab Abū el Hījā",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "كوكب أبو الهيجاء"
+         }
+      ]
    },
    {
       "name": "Kefar Rosh HaNiqra",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "كفار روش هنكرا"
+         }
+      ]
    },
    {
       "name": "Kefar Tavor",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "كفار تافور"
+         }
+      ]
    },
    {
       "name": "Kefar Weradim",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "كفار وراديم"
+         }
+      ]
    },
    {
       "name": "Kfar Yasif",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "كفر ياسيف"
+         }
+      ]
    },
    {
       "name": "Kābūl",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "كابول"
+         }
+      ]
    },
    {
       "name": "Maghār",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "مغار"
+         }
+      ]
    },
    {
       "name": "Metulla",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "ميتولا"
+         }
+      ]
    },
    {
       "name": "Migdal Ha‘Emeq",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "مجدال هعيمق"
+         }
+      ]
    },
    {
       "name": "Mi‘ilyā",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "معليا"
+         }
+      ]
    },
    {
       "name": "Nahariyya",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "نهاريا"
+         }
+      ]
    },
    {
       "name": "Nazareth",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "الناصرة"
+         }
+      ]
    },
    {
       "name": "Naḥf",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "نحف"
+         }
+      ]
    },
    {
       "name": "Nefat ‘Akko",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "نفت عكا"
+         }
+      ]
    },
    {
       "name": "Nein",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "نين"
+         }
+      ]
    },
    {
       "name": "Pasuta",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "باسوتا"
+         }
+      ]
    },
    {
       "name": "Qiryat Shemona",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "كريات شمونة"
+         }
+      ]
    },
    {
       "name": "Ramat Yishay",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "رمات يشاي"
+         }
+      ]
    },
    {
       "name": "Rosh Pinna",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "روش بينا"
+         }
+      ]
    },
    {
       "name": "Rumat Heib",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "رومات هيب"
+         }
+      ]
    },
    {
       "name": "Safed",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "صفد"
+         }
+      ]
    },
    {
       "name": "Sakhnīn",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "سخنين"
+         }
+      ]
    },
    {
       "name": "Sallama",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "سلامة"
+         }
+      ]
    },
    {
       "name": "Shelomi",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "شلومي"
+         }
+      ]
    },
    {
       "name": "Shibli",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "شبلي"
+         }
+      ]
    },
    {
       "name": "Sājūr",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "ساجور"
+         }
+      ]
    },
    {
       "name": "Sūlam",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "سولام"
+         }
+      ]
    },
    {
       "name": "Tamra",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "طمرة"
+         }
+      ]
    },
    {
       "name": "Tiberias",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "طبريا"
+         }
+      ]
    },
    {
       "name": "Timrat",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "تيمرات"
+         }
+      ]
    },
    {
       "name": "Yavne’el",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "يفنيئيل"
+         }
+      ]
    },
    {
       "name": "maalot Tarshīhā",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "معالوت ترشيحا"
+         }
+      ]
    },
    {
       "name": "Ḥurfeish",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "حرفيش"
+         }
+      ]
    },
    {
       "name": "‘Eilabun",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "عيلبون"
+         }
+      ]
    },
    {
       "name": "‘Uzeir",
       "countryCode": "IL",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "عزير"
+         }
+      ]
    }
 ]

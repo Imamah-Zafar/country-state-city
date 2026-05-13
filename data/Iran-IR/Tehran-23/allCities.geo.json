@@ -4,209 +4,359 @@
       "countryCode": "IR",
       "stateCode": "23",
       "latitude": "35.71842000",
-      "longitude": "52.06958000"
+      "longitude": "52.06958000",
+      "locales": [
+         {
+            "AR": "دمافاند"
+         }
+      ]
    },
    {
       "name": "Eqbālīyeh",
       "countryCode": "IR",
       "stateCode": "23",
       "latitude": "35.30220000",
-      "longitude": "51.53580000"
+      "longitude": "51.53580000",
+      "locales": [
+         {
+            "AR": "إقبالية"
+         }
+      ]
    },
    {
       "name": "Eslāmshahr",
       "countryCode": "IR",
       "stateCode": "23",
       "latitude": "35.55222000",
-      "longitude": "51.23504000"
+      "longitude": "51.23504000",
+      "locales": [
+         {
+            "AR": "اسلامشهر"
+         }
+      ]
    },
    {
       "name": "Malārd",
       "countryCode": "IR",
       "stateCode": "23",
       "latitude": "35.66590000",
-      "longitude": "50.97670000"
+      "longitude": "50.97670000",
+      "locales": [
+         {
+            "AR": "مالارد"
+         }
+      ]
    },
    {
       "name": "Pardis",
       "countryCode": "IR",
       "stateCode": "23",
       "latitude": "35.74169000",
-      "longitude": "51.77705000"
+      "longitude": "51.77705000",
+      "locales": [
+         {
+            "AR": "برديس"
+         }
+      ]
    },
    {
       "name": "Pīshvā",
       "countryCode": "IR",
       "stateCode": "23",
       "latitude": "35.30800000",
-      "longitude": "51.72670000"
+      "longitude": "51.72670000",
+      "locales": [
+         {
+            "AR": "بيشفا"
+         }
+      ]
    },
    {
       "name": "Qarchak",
       "countryCode": "IR",
       "stateCode": "23",
       "latitude": "35.42867000",
-      "longitude": "51.57544000"
+      "longitude": "51.57544000",
+      "locales": [
+         {
+            "AR": "قرجك"
+         }
+      ]
    },
    {
       "name": "Qods",
       "countryCode": "IR",
       "stateCode": "23",
       "latitude": "35.71667000",
-      "longitude": "51.06667000"
+      "longitude": "51.06667000",
+      "locales": [
+         {
+            "AR": "القدس"
+         }
+      ]
    },
    {
       "name": "Rey",
       "countryCode": "IR",
       "stateCode": "23",
       "latitude": "35.37448000",
-      "longitude": "51.27743000"
+      "longitude": "51.27743000",
+      "locales": [
+         {
+            "AR": "ري"
+         }
+      ]
    },
    {
       "name": "Robāţ Karīm",
       "countryCode": "IR",
       "stateCode": "23",
       "latitude": "35.48460000",
-      "longitude": "51.08290000"
+      "longitude": "51.08290000",
+      "locales": [
+         {
+            "AR": "رباط كريم"
+         }
+      ]
    },
    {
       "name": "Shahrak-e Emām Ḩasan",
       "countryCode": "IR",
       "stateCode": "23",
       "latitude": "35.48846000",
-      "longitude": "51.34567000"
+      "longitude": "51.34567000",
+      "locales": [
+         {
+            "AR": "شهرك امام حسن"
+         }
+      ]
    },
    {
       "name": "Shahre Jadide Andisheh",
       "countryCode": "IR",
       "stateCode": "23",
       "latitude": "35.68030000",
-      "longitude": "51.01930000"
+      "longitude": "51.01930000",
+      "locales": [
+         {
+            "AR": "شهر جديد أنديشة"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Bahārestān",
       "countryCode": "IR",
       "stateCode": "23",
       "latitude": "35.53333000",
-      "longitude": "51.15000000"
+      "longitude": "51.15000000",
+      "locales": [
+         {
+            "AR": "شهرستان بهارستان"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Damāvand",
       "countryCode": "IR",
       "stateCode": "23",
       "latitude": "35.63005000",
-      "longitude": "52.13750000"
+      "longitude": "52.13750000",
+      "locales": [
+         {
+            "AR": "شهرستان دماوند"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Eslāmshahr",
       "countryCode": "IR",
       "stateCode": "23",
       "latitude": "35.58333000",
-      "longitude": "51.25000000"
+      "longitude": "51.25000000",
+      "locales": [
+         {
+            "AR": "شهرستان إسلام شهر"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Fīrūzkūh",
       "countryCode": "IR",
       "stateCode": "23",
       "latitude": "35.72852000",
-      "longitude": "52.74164000"
+      "longitude": "52.74164000",
+      "locales": [
+         {
+            "AR": "شهرستان فيروزكوه"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Malārd",
       "countryCode": "IR",
       "stateCode": "23",
       "latitude": "35.63333000",
-      "longitude": "50.65000000"
+      "longitude": "50.65000000",
+      "locales": [
+         {
+            "AR": "شهرستان مالارد"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Pākdasht",
       "countryCode": "IR",
       "stateCode": "23",
       "latitude": "35.49448000",
-      "longitude": "51.75302000"
+      "longitude": "51.75302000",
+      "locales": [
+         {
+            "AR": "شهرستان باكدشت"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Pīshvā",
       "countryCode": "IR",
       "stateCode": "23",
       "latitude": "35.35000000",
-      "longitude": "51.71667000"
+      "longitude": "51.71667000",
+      "locales": [
+         {
+            "AR": "شهرستان بيشفا"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Robāţ Karīm",
       "countryCode": "IR",
       "stateCode": "23",
       "latitude": "35.52115000",
-      "longitude": "51.03074000"
+      "longitude": "51.03074000",
+      "locales": [
+         {
+            "AR": "شهرستان رباط كريم"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Shahrīār",
       "countryCode": "IR",
       "stateCode": "23",
       "latitude": "35.62828000",
-      "longitude": "51.06632000"
+      "longitude": "51.06632000",
+      "locales": [
+         {
+            "AR": "شهرستان شهريار"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Shemīrānāt",
       "countryCode": "IR",
       "stateCode": "23",
       "latitude": "35.93141000",
-      "longitude": "51.58997000"
+      "longitude": "51.58997000",
+      "locales": [
+         {
+            "AR": "شهرستان شميرانات"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Tehrān",
       "countryCode": "IR",
       "stateCode": "23",
       "latitude": "35.71006000",
-      "longitude": "51.41744000"
+      "longitude": "51.41744000",
+      "locales": [
+         {
+            "AR": "شهرستان طهران"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Varāmīn",
       "countryCode": "IR",
       "stateCode": "23",
       "latitude": "35.33081000",
-      "longitude": "51.64124000"
+      "longitude": "51.64124000",
+      "locales": [
+         {
+            "AR": "شهرستان فارامين"
+         }
+      ]
    },
    {
       "name": "Shahrīār",
       "countryCode": "IR",
       "stateCode": "23",
       "latitude": "35.65884000",
-      "longitude": "51.05775000"
+      "longitude": "51.05775000",
+      "locales": [
+         {
+            "AR": "شهريار"
+         }
+      ]
    },
    {
       "name": "Sharīfābād",
       "countryCode": "IR",
       "stateCode": "23",
       "latitude": "35.42750000",
-      "longitude": "51.78528000"
+      "longitude": "51.78528000",
+      "locales": [
+         {
+            "AR": "شريف أباد"
+         }
+      ]
    },
    {
       "name": "Soleh Bon",
       "countryCode": "IR",
       "stateCode": "23",
       "latitude": "35.76841000",
-      "longitude": "52.56091000"
+      "longitude": "52.56091000",
+      "locales": [
+         {
+            "AR": "سوليه بون"
+         }
+      ]
    },
    {
       "name": "Tehran",
       "countryCode": "IR",
       "stateCode": "23",
       "latitude": "35.69439000",
-      "longitude": "51.42151000"
+      "longitude": "51.42151000",
+      "locales": [
+         {
+            "AR": "طهران"
+         }
+      ]
    },
    {
       "name": "Varāmīn",
       "countryCode": "IR",
       "stateCode": "23",
       "latitude": "35.32420000",
-      "longitude": "51.64570000"
+      "longitude": "51.64570000",
+      "locales": [
+         {
+            "AR": "فارامين"
+         }
+      ]
    },
    {
       "name": "Ţāleb ābād",
       "countryCode": "IR",
       "stateCode": "23",
       "latitude": "35.50130000",
-      "longitude": "51.53147000"
+      "longitude": "51.53147000",
+      "locales": [
+         {
+            "AR": "طالب عباد"
+         }
+      ]
    }
 ]

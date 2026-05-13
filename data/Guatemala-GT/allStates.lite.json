@@ -2,106 +2,211 @@
    {
       "name": "Alta Verapaz Department",
       "isoCode": "AV",
-      "countryCode": "GT"
+      "countryCode": "GT",
+      "locales": [
+         {
+            "AR": "قسم ألتا فيراباز"
+         }
+      ]
    },
    {
       "name": "Baja Verapaz Department",
       "isoCode": "BV",
-      "countryCode": "GT"
+      "countryCode": "GT",
+      "locales": [
+         {
+            "AR": "قسم باجا فيراباز"
+         }
+      ]
    },
    {
       "name": "Chimaltenango Department",
       "isoCode": "CM",
-      "countryCode": "GT"
+      "countryCode": "GT",
+      "locales": [
+         {
+            "AR": "قسم تشيمالتينانغو"
+         }
+      ]
    },
    {
       "name": "Chiquimula Department",
       "isoCode": "CQ",
-      "countryCode": "GT"
+      "countryCode": "GT",
+      "locales": [
+         {
+            "AR": "قسم تشيكيمولا"
+         }
+      ]
    },
    {
       "name": "Escuintla Department",
       "isoCode": "ES",
-      "countryCode": "GT"
+      "countryCode": "GT",
+      "locales": [
+         {
+            "AR": "قسم إسكوينتلا"
+         }
+      ]
    },
    {
       "name": "Guatemala Department",
       "isoCode": "GU",
-      "countryCode": "GT"
+      "countryCode": "GT",
+      "locales": [
+         {
+            "AR": "قسم غواتيمالا"
+         }
+      ]
    },
    {
       "name": "Huehuetenango Department",
       "isoCode": "HU",
-      "countryCode": "GT"
+      "countryCode": "GT",
+      "locales": [
+         {
+            "AR": "قسم هويهويتنانجو"
+         }
+      ]
    },
    {
       "name": "Izabal Department",
       "isoCode": "IZ",
-      "countryCode": "GT"
+      "countryCode": "GT",
+      "locales": [
+         {
+            "AR": "قسم إيزابال"
+         }
+      ]
    },
    {
       "name": "Jalapa Department",
       "isoCode": "JA",
-      "countryCode": "GT"
+      "countryCode": "GT",
+      "locales": [
+         {
+            "AR": "قسم جالابا"
+         }
+      ]
    },
    {
       "name": "Jutiapa Department",
       "isoCode": "JU",
-      "countryCode": "GT"
+      "countryCode": "GT",
+      "locales": [
+         {
+            "AR": "قسم جوتيابا"
+         }
+      ]
    },
    {
       "name": "Petén Department",
       "isoCode": "PE",
-      "countryCode": "GT"
+      "countryCode": "GT",
+      "locales": [
+         {
+            "AR": "قسم بيتين"
+         }
+      ]
    },
    {
       "name": "El Progreso Department",
       "isoCode": "PR",
-      "countryCode": "GT"
+      "countryCode": "GT",
+      "locales": [
+         {
+            "AR": "قسم التقدم"
+         }
+      ]
    },
    {
       "name": "Quiché Department",
       "isoCode": "QC",
-      "countryCode": "GT"
+      "countryCode": "GT",
+      "locales": [
+         {
+            "AR": "قسم الكيتشي"
+         }
+      ]
    },
    {
       "name": "Quetzaltenango Department",
       "isoCode": "QZ",
-      "countryCode": "GT"
+      "countryCode": "GT",
+      "locales": [
+         {
+            "AR": "قسم كويتزالتنانغو"
+         }
+      ]
    },
    {
       "name": "Retalhuleu Department",
       "isoCode": "RE",
-      "countryCode": "GT"
+      "countryCode": "GT",
+      "locales": [
+         {
+            "AR": "قسم ريتالهوليو"
+         }
+      ]
    },
    {
       "name": "Sacatepéquez Department",
       "isoCode": "SA",
-      "countryCode": "GT"
+      "countryCode": "GT",
+      "locales": [
+         {
+            "AR": "قسم ساكاتيبيكيز"
+         }
+      ]
    },
    {
       "name": "San Marcos Department",
       "isoCode": "SM",
-      "countryCode": "GT"
+      "countryCode": "GT",
+      "locales": [
+         {
+            "AR": "قسم سان ماركوس"
+         }
+      ]
    },
    {
       "name": "Sololá Department",
       "isoCode": "SO",
-      "countryCode": "GT"
+      "countryCode": "GT",
+      "locales": [
+         {
+            "AR": "قسم سولولا"
+         }
+      ]
    },
    {
       "name": "Santa Rosa Department",
       "isoCode": "SR",
-      "countryCode": "GT"
+      "countryCode": "GT",
+      "locales": [
+         {
+            "AR": "قسم سانتا روزا"
+         }
+      ]
    },
    {
       "name": "Suchitepéquez Department",
       "isoCode": "SU",
-      "countryCode": "GT"
+      "countryCode": "GT",
+      "locales": [
+         {
+            "AR": "قسم سوشيتيبيكيز"
+         }
+      ]
    },
    {
       "name": "Totonicapán Department",
       "isoCode": "TO",
-      "countryCode": "GT"
+      "countryCode": "GT",
+      "locales": [
+         {
+            "AR": "قسم توتونيكابان"
+         }
+      ]
    }
 ]

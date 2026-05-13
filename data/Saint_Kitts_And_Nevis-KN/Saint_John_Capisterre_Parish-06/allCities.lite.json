@@ -2,6 +2,11 @@
    {
       "name": "Dieppe Bay Town",
       "countryCode": "KN",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "مدينة خليج دييب"
+         }
+      ]
    }
 ]

@@ -2,201 +2,401 @@
    {
       "name": "Bardejov",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "بارديجوف"
+         }
+      ]
    },
    {
       "name": "Chlmec",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "تشلميك"
+         }
+      ]
    },
    {
       "name": "Giraltovce",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "جيرالتوفسي"
+         }
+      ]
    },
    {
       "name": "Humenné",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "هوميني"
+         }
+      ]
    },
    {
       "name": "Kežmarok",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "كيماروك"
+         }
+      ]
    },
    {
       "name": "Levoča",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "ليفوتشا"
+         }
+      ]
    },
    {
       "name": "Lipany",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "ليباني"
+         }
+      ]
    },
    {
       "name": "Medzilaborce",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "ميدزيلابورس"
+         }
+      ]
    },
    {
       "name": "Nová Lesná",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "نوفا ليسنا"
+         }
+      ]
    },
    {
       "name": "Okres Bardejov",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "أوكريس بارديجوف"
+         }
+      ]
    },
    {
       "name": "Okres Humenné",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "أوكريس هوميني"
+         }
+      ]
    },
    {
       "name": "Okres Kežmarok",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "أوكريس كيماروك"
+         }
+      ]
    },
    {
       "name": "Okres Levoča",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "أوكريس ليفوتشا"
+         }
+      ]
    },
    {
       "name": "Okres Medzilaborce",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "أوكريس ميدزيلابوريس"
+         }
+      ]
    },
    {
       "name": "Okres Poprad",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "أوكريس بوبراد"
+         }
+      ]
    },
    {
       "name": "Okres Prešov",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "أوكريس بريشوف"
+         }
+      ]
    },
    {
       "name": "Okres Sabinov",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "أوكريس سابينوف"
+         }
+      ]
    },
    {
       "name": "Okres Snina",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "أوكريس سنينا"
+         }
+      ]
    },
    {
       "name": "Okres Stará Ĺubovňa",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "أوكريس ستارا توبوفنا"
+         }
+      ]
    },
    {
       "name": "Okres Stropkov",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "أوكريس ستروبكوف"
+         }
+      ]
    },
    {
       "name": "Okres Svidník",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "أوكريس سفيدنيك"
+         }
+      ]
    },
    {
       "name": "Okres Vranov nad Topľou",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "أوكريس فرانوف ناد توبو"
+         }
+      ]
    },
    {
       "name": "Podolínec",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "بودولينيك"
+         }
+      ]
    },
    {
       "name": "Poprad",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "بوبراد"
+         }
+      ]
    },
    {
       "name": "Prešov",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "بريشوف"
+         }
+      ]
    },
    {
       "name": "Sabinov",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "سابينوف"
+         }
+      ]
    },
    {
       "name": "Snina",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "سنينا"
+         }
+      ]
    },
    {
       "name": "Spišská Belá",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "سبيشسكا بيلا"
+         }
+      ]
    },
    {
       "name": "Spišské Podhradie",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "سبيشسكي بودرادي"
+         }
+      ]
    },
    {
       "name": "Stará Ľubovňa",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "ستارا يوبوفنا"
+         }
+      ]
    },
    {
       "name": "Stropkov",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "ستروبكوف"
+         }
+      ]
    },
    {
       "name": "Svidník",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "سفيدنيك"
+         }
+      ]
    },
    {
       "name": "Svit",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "سفيت"
+         }
+      ]
    },
    {
       "name": "Vranov nad Topľou",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "فرانوف ناد توبو"
+         }
+      ]
    },
    {
       "name": "Vrbov",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "فربوف"
+         }
+      ]
    },
    {
       "name": "Vysoké Tatry",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "فيسوكي تاتري"
+         }
+      ]
    },
    {
       "name": "Vyšné Ružbachy",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "فيسني روباتشي"
+         }
+      ]
    },
    {
       "name": "Ľubica",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "يوبيكا"
+         }
+      ]
    },
    {
       "name": "Štrba",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "شتربا"
+         }
+      ]
    },
    {
       "name": "Ždiar",
       "countryCode": "SK",
-      "stateCode": "PV"
+      "stateCode": "PV",
+      "locales": [
+         {
+            "AR": "زديار"
+         }
+      ]
    }
 ]

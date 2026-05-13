@@ -4,293 +4,503 @@
       "isoCode": "AC",
       "countryCode": "BS",
       "latitude": "22.36577080",
-      "longitude": "-74.05351260"
+      "longitude": "-74.05351260",
+      "locales": [
+         {
+            "AR": "أكلينز والجزر الملتوية"
+         }
+      ]
    },
    {
       "name": "Acklins",
       "isoCode": "AK",
       "countryCode": "BS",
       "latitude": "22.36577080",
-      "longitude": "-74.05351260"
+      "longitude": "-74.05351260",
+      "locales": [
+         {
+            "AR": "أكلينز"
+         }
+      ]
    },
    {
       "name": "Bimini",
       "isoCode": "BI",
       "countryCode": "BS",
       "latitude": "24.64153250",
-      "longitude": "-79.85062260"
+      "longitude": "-79.85062260",
+      "locales": [
+         {
+            "AR": "بيميني"
+         }
+      ]
    },
    {
       "name": "Black Point",
       "isoCode": "BP",
       "countryCode": "BS",
       "latitude": "41.39510240",
-      "longitude": "-71.46505560"
+      "longitude": "-71.46505560",
+      "locales": [
+         {
+            "AR": "بلاك بوينت"
+         }
+      ]
    },
    {
       "name": "Berry Islands",
       "isoCode": "BY",
       "countryCode": "BS",
       "latitude": "25.62500420",
-      "longitude": "-77.82522030"
+      "longitude": "-77.82522030",
+      "locales": [
+         {
+            "AR": "جزر بيري"
+         }
+      ]
    },
    {
       "name": "Central Eleuthera",
       "isoCode": "CE",
       "countryCode": "BS",
       "latitude": "25.13620370",
-      "longitude": "-76.14359150"
+      "longitude": "-76.14359150",
+      "locales": [
+         {
+            "AR": "إليوثيرا الوسطى"
+         }
+      ]
    },
    {
       "name": "Cat Island",
       "isoCode": "CI",
       "countryCode": "BS",
       "latitude": "30.22801360",
-      "longitude": "-89.10149330"
+      "longitude": "-89.10149330",
+      "locales": [
+         {
+            "AR": "جزيرة القطط"
+         }
+      ]
    },
    {
       "name": "Crooked Island",
       "isoCode": "CK",
       "countryCode": "BS",
       "latitude": "22.63909820",
-      "longitude": "-74.00650900"
+      "longitude": "-74.00650900",
+      "locales": [
+         {
+            "AR": "جزيرة ملتوية"
+         }
+      ]
    },
    {
       "name": "Central Abaco",
       "isoCode": "CO",
       "countryCode": "BS",
       "latitude": "26.35550290",
-      "longitude": "-77.14851630"
+      "longitude": "-77.14851630",
+      "locales": [
+         {
+            "AR": "وسط أباكو"
+         }
+      ]
    },
    {
       "name": "Central Andros",
       "isoCode": "CS",
       "countryCode": "BS",
       "latitude": "24.46884820",
-      "longitude": "-77.97386500"
+      "longitude": "-77.97386500",
+      "locales": [
+         {
+            "AR": "سنترال أندروس"
+         }
+      ]
    },
    {
       "name": "East Grand Bahama",
       "isoCode": "EG",
       "countryCode": "BS",
       "latitude": "26.65828230",
-      "longitude": "-78.22482910"
+      "longitude": "-78.22482910",
+      "locales": [
+         {
+            "AR": "شرق جراند باهاما"
+         }
+      ]
    },
    {
       "name": "Exuma",
       "isoCode": "EX",
       "countryCode": "BS",
       "latitude": "23.61925980",
-      "longitude": "-75.96954650"
+      "longitude": "-75.96954650",
+      "locales": [
+         {
+            "AR": "اكسوما"
+         }
+      ]
    },
    {
       "name": "Fresh Creek",
       "isoCode": "FC",
       "countryCode": "BS",
       "latitude": "40.65437560",
-      "longitude": "-73.89479390"
+      "longitude": "-73.89479390",
+      "locales": [
+         {
+            "AR": "فريش كريك"
+         }
+      ]
    },
    {
       "name": "Freeport",
       "isoCode": "FP",
       "countryCode": "BS",
       "latitude": "42.29668610",
-      "longitude": "-89.62122710"
+      "longitude": "-89.62122710",
+      "locales": [
+         {
+            "AR": "فريبورت"
+         }
+      ]
    },
    {
       "name": "Grand Cay",
       "isoCode": "GC",
       "countryCode": "BS",
       "latitude": "27.21626150",
-      "longitude": "-78.32305590"
+      "longitude": "-78.32305590",
+      "locales": [
+         {
+            "AR": "جراند كاي"
+         }
+      ]
    },
    {
       "name": "Governor's Harbour",
       "isoCode": "GH",
       "countryCode": "BS",
       "latitude": "25.19480960",
-      "longitude": "-76.24396220"
+      "longitude": "-76.24396220",
+      "locales": [
+         {
+            "AR": "ميناء الحاكم"
+         }
+      ]
    },
    {
       "name": "Green Turtle Cay",
       "isoCode": "GT",
       "countryCode": "BS",
       "latitude": "26.77471070",
-      "longitude": "-77.32957080"
+      "longitude": "-77.32957080",
+      "locales": [
+         {
+            "AR": "جرين ترتل كاي"
+         }
+      ]
    },
    {
       "name": "Harbour Island",
       "isoCode": "HI",
       "countryCode": "BS",
       "latitude": "25.50011000",
-      "longitude": "-76.63405110"
+      "longitude": "-76.63405110",
+      "locales": [
+         {
+            "AR": "جزيرة هاربور"
+         }
+      ]
    },
    {
       "name": "High Rock",
       "isoCode": "HR",
       "countryCode": "BS",
       "latitude": "46.68434150",
-      "longitude": "-121.90174610"
+      "longitude": "-121.90174610",
+      "locales": [
+         {
+            "AR": "هاي روك"
+         }
+      ]
    },
    {
       "name": "Hope Town",
       "isoCode": "HT",
       "countryCode": "BS",
       "latitude": "26.50095040",
-      "longitude": "-76.99598720"
+      "longitude": "-76.99598720",
+      "locales": [
+         {
+            "AR": "مدينة الأمل"
+         }
+      ]
    },
    {
       "name": "Inagua",
       "isoCode": "IN",
       "countryCode": "BS",
       "latitude": "21.06560660",
-      "longitude": "-73.32370800"
+      "longitude": "-73.32370800",
+      "locales": [
+         {
+            "AR": "إيناغوا"
+         }
+      ]
    },
    {
       "name": "Kemps Bay",
       "isoCode": "KB",
       "countryCode": "BS",
       "latitude": "24.02364000",
-      "longitude": "-77.54534900"
+      "longitude": "-77.54534900",
+      "locales": [
+         {
+            "AR": "خليج كيمبس"
+         }
+      ]
    },
    {
       "name": "Long Island",
       "isoCode": "LI",
       "countryCode": "BS",
       "latitude": "40.78914200",
-      "longitude": "-73.13496100"
+      "longitude": "-73.13496100",
+      "locales": [
+         {
+            "AR": "لونغ آيلاند"
+         }
+      ]
    },
    {
       "name": "Mangrove Cay",
       "isoCode": "MC",
       "countryCode": "BS",
       "latitude": "24.14814250",
-      "longitude": "-77.76809520"
+      "longitude": "-77.76809520",
+      "locales": [
+         {
+            "AR": "مانجروف كاي"
+         }
+      ]
    },
    {
       "name": "Mayaguana District",
       "isoCode": "MG",
       "countryCode": "BS",
       "latitude": "22.40177140",
-      "longitude": "-73.06413960"
+      "longitude": "-73.06413960",
+      "locales": [
+         {
+            "AR": "منطقة ماياجوانا"
+         }
+      ]
    },
    {
       "name": "Marsh Harbour",
       "isoCode": "MH",
       "countryCode": "BS",
       "latitude": "26.52416530",
-      "longitude": "-77.09098090"
+      "longitude": "-77.09098090",
+      "locales": [
+         {
+            "AR": "ميناء مارش"
+         }
+      ]
    },
    {
       "name": "Nichollstown and Berry Islands",
       "isoCode": "NB",
       "countryCode": "BS",
       "latitude": "25.72362340",
-      "longitude": "-77.83101040"
+      "longitude": "-77.83101040",
+      "locales": [
+         {
+            "AR": "(جزر نيكولستاون وبيري)."
+         }
+      ]
    },
    {
       "name": "North Eleuthera",
       "isoCode": "NE",
       "countryCode": "BS",
       "latitude": "25.46475170",
-      "longitude": "-76.67592200"
+      "longitude": "-76.67592200",
+      "locales": [
+         {
+            "AR": "شمال إليوثيرا"
+         }
+      ]
    },
    {
       "name": "North Abaco",
       "isoCode": "NO",
       "countryCode": "BS",
       "latitude": "26.78716970",
-      "longitude": "-77.43577390"
+      "longitude": "-77.43577390",
+      "locales": [
+         {
+            "AR": "شمال أباكو"
+         }
+      ]
    },
    {
       "name": "New Providence",
       "isoCode": "NP",
       "countryCode": "BS",
       "latitude": "40.69843480",
-      "longitude": "-74.40154050"
+      "longitude": "-74.40154050",
+      "locales": [
+         {
+            "AR": "بروفيدانس الجديدة"
+         }
+      ]
    },
    {
       "name": "North Andros",
       "isoCode": "NS",
       "countryCode": "BS",
       "latitude": "24.70638050",
-      "longitude": "-78.01953870"
+      "longitude": "-78.01953870",
+      "locales": [
+         {
+            "AR": "شمال أندروس"
+         }
+      ]
    },
    {
       "name": "Rum Cay District",
       "isoCode": "RC",
       "countryCode": "BS",
       "latitude": "23.68546760",
-      "longitude": "-74.83901620"
+      "longitude": "-74.83901620",
+      "locales": [
+         {
+            "AR": "منطقة رم كاي"
+         }
+      ]
    },
    {
       "name": "Ragged Island",
       "isoCode": "RI",
       "countryCode": "BS",
       "latitude": "41.59743100",
-      "longitude": "-71.26020200"
+      "longitude": "-71.26020200",
+      "locales": [
+         {
+            "AR": "جزيرة خشنة"
+         }
+      ]
    },
    {
       "name": "Rock Sound",
       "isoCode": "RS",
       "countryCode": "BS",
       "latitude": "39.01424430",
-      "longitude": "-95.67089890"
+      "longitude": "-95.67089890",
+      "locales": [
+         {
+            "AR": "صوت الروك"
+         }
+      ]
    },
    {
       "name": "South Andros",
       "isoCode": "SA",
       "countryCode": "BS",
       "latitude": "23.97135560",
-      "longitude": "-77.60778650"
+      "longitude": "-77.60778650",
+      "locales": [
+         {
+            "AR": "جنوب أندروس"
+         }
+      ]
    },
    {
       "name": "South Eleuthera",
       "isoCode": "SE",
       "countryCode": "BS",
       "latitude": "24.77085620",
-      "longitude": "-76.21314740"
+      "longitude": "-76.21314740",
+      "locales": [
+         {
+            "AR": "جنوب إليوثيرا"
+         }
+      ]
    },
    {
       "name": "South Abaco",
       "isoCode": "SO",
       "countryCode": "BS",
       "latitude": "26.06405910",
-      "longitude": "-77.26350380"
+      "longitude": "-77.26350380",
+      "locales": [
+         {
+            "AR": "جنوب أباكو"
+         }
+      ]
    },
    {
       "name": "Sandy Point",
       "isoCode": "SP",
       "countryCode": "BS",
       "latitude": "39.01454640",
-      "longitude": "-76.39989250"
+      "longitude": "-76.39989250",
+      "locales": [
+         {
+            "AR": "ساندي بوينت"
+         }
+      ]
    },
    {
       "name": "San Salvador and Rum Cay",
       "isoCode": "SR",
       "countryCode": "BS",
       "latitude": "23.68546760",
-      "longitude": "-74.83901620"
+      "longitude": "-74.83901620",
+      "locales": [
+         {
+            "AR": "سان سلفادور وروم كاي"
+         }
+      ]
    },
    {
       "name": "San Salvador Island",
       "isoCode": "SS",
       "countryCode": "BS",
       "latitude": "24.07755460",
-      "longitude": "-74.47600880"
+      "longitude": "-74.47600880",
+      "locales": [
+         {
+            "AR": "جزيرة سان سلفادور"
+         }
+      ]
    },
    {
       "name": "Spanish Wells",
       "isoCode": "SW",
       "countryCode": "BS",
       "latitude": "26.32505990",
-      "longitude": "-81.79803280"
+      "longitude": "-81.79803280",
+      "locales": [
+         {
+            "AR": "إسبانية ويلز"
+         }
+      ]
    },
    {
       "name": "West Grand Bahama",
       "isoCode": "WG",
       "countryCode": "BS",
       "latitude": "26.65944700",
-      "longitude": "-78.52065000"
+      "longitude": "-78.52065000",
+      "locales": [
+         {
+            "AR": "غرب جراند باهاما"
+         }
+      ]
    }
 ]

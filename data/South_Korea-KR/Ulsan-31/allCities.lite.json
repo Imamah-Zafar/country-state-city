@@ -2,31 +2,61 @@
    {
       "name": "Buk-gu",
       "countryCode": "KR",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "بوك غو"
+         }
+      ]
    },
    {
       "name": "Dong-gu",
       "countryCode": "KR",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "دونغ غو"
+         }
+      ]
    },
    {
       "name": "Jung-gu",
       "countryCode": "KR",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "جونغ غو"
+         }
+      ]
    },
    {
       "name": "Nam-gu",
       "countryCode": "KR",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "نام غو"
+         }
+      ]
    },
    {
       "name": "Ulju-gun",
       "countryCode": "KR",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "أولجو غون"
+         }
+      ]
    },
    {
       "name": "Ulsan",
       "countryCode": "KR",
-      "stateCode": "31"
+      "stateCode": "31",
+      "locales": [
+         {
+            "AR": "أولسان"
+         }
+      ]
    }
 ]

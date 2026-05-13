@@ -2,26 +2,51 @@
    {
       "name": "Bakovci",
       "countryCode": "SI",
-      "stateCode": "080"
+      "stateCode": "080",
+      "locales": [
+         {
+            "AR": "باكوفسي"
+         }
+      ]
    },
    {
       "name": "Krog",
       "countryCode": "SI",
-      "stateCode": "080"
+      "stateCode": "080",
+      "locales": [
+         {
+            "AR": "كروغ"
+         }
+      ]
    },
    {
       "name": "Murska Sobota",
       "countryCode": "SI",
-      "stateCode": "080"
+      "stateCode": "080",
+      "locales": [
+         {
+            "AR": "مورسكا سوبوتا"
+         }
+      ]
    },
    {
       "name": "Rakičan",
       "countryCode": "SI",
-      "stateCode": "080"
+      "stateCode": "080",
+      "locales": [
+         {
+            "AR": "راكيتشان"
+         }
+      ]
    },
    {
       "name": "Černelavci",
       "countryCode": "SI",
-      "stateCode": "080"
+      "stateCode": "080",
+      "locales": [
+         {
+            "AR": "تشيرنيلافسي"
+         }
+      ]
    }
 ]

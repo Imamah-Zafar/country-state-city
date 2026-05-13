@@ -2,6 +2,11 @@
    {
       "name": "Point Fortin",
       "countryCode": "TT",
-      "stateCode": "PTF"
+      "stateCode": "PTF",
+      "locales": [
+         {
+            "AR": "بوينت فورتين"
+         }
+      ]
    }
 ]

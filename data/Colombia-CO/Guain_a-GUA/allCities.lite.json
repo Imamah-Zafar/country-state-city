@@ -2,46 +2,91 @@
    {
       "name": "Barranco Minas",
       "countryCode": "CO",
-      "stateCode": "GUA"
+      "stateCode": "GUA",
+      "locales": [
+         {
+            "AR": "بارانكو ميناس"
+         }
+      ]
    },
    {
       "name": "Cacahual",
       "countryCode": "CO",
-      "stateCode": "GUA"
+      "stateCode": "GUA",
+      "locales": [
+         {
+            "AR": "كاكاهوال"
+         }
+      ]
    },
    {
       "name": "Inírida",
       "countryCode": "CO",
-      "stateCode": "GUA"
+      "stateCode": "GUA",
+      "locales": [
+         {
+            "AR": "إنيريدا"
+         }
+      ]
    },
    {
       "name": "La Guadalupe",
       "countryCode": "CO",
-      "stateCode": "GUA"
+      "stateCode": "GUA",
+      "locales": [
+         {
+            "AR": "لا غوادالوبي"
+         }
+      ]
    },
    {
       "name": "Mapiripana",
       "countryCode": "CO",
-      "stateCode": "GUA"
+      "stateCode": "GUA",
+      "locales": [
+         {
+            "AR": "مابيريبانا"
+         }
+      ]
    },
    {
       "name": "Morichal",
       "countryCode": "CO",
-      "stateCode": "GUA"
+      "stateCode": "GUA",
+      "locales": [
+         {
+            "AR": "موريشال"
+         }
+      ]
    },
    {
       "name": "Pana Pana",
       "countryCode": "CO",
-      "stateCode": "GUA"
+      "stateCode": "GUA",
+      "locales": [
+         {
+            "AR": "بانا بانا"
+         }
+      ]
    },
    {
       "name": "Puerto Colombia",
       "countryCode": "CO",
-      "stateCode": "GUA"
+      "stateCode": "GUA",
+      "locales": [
+         {
+            "AR": "بويرتو كولومبيا"
+         }
+      ]
    },
    {
       "name": "San Felipe",
       "countryCode": "CO",
-      "stateCode": "GUA"
+      "stateCode": "GUA",
+      "locales": [
+         {
+            "AR": "سان فيليبي"
+         }
+      ]
    }
 ]

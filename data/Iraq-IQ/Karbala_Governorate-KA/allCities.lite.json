@@ -2,11 +2,21 @@
    {
       "name": "Al Hindīyah",
       "countryCode": "IQ",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "الهندية"
+         }
+      ]
    },
    {
       "name": "Karbala",
       "countryCode": "IQ",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "كربلاء"
+         }
+      ]
    }
 ]

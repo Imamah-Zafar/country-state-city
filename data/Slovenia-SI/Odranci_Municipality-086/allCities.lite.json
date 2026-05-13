@@ -2,6 +2,11 @@
    {
       "name": "Odranci",
       "countryCode": "SI",
-      "stateCode": "086"
+      "stateCode": "086",
+      "locales": [
+         {
+            "AR": "أودرانسي"
+         }
+      ]
    }
 ]

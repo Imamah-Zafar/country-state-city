@@ -2,11 +2,21 @@
    {
       "name": "Bogomila",
       "countryCode": "MK",
-      "stateCode": "80"
+      "stateCode": "80",
+      "locales": [
+         {
+            "AR": "بوجوميلا"
+         }
+      ]
    },
    {
       "name": "Čaška",
       "countryCode": "MK",
-      "stateCode": "80"
+      "stateCode": "80",
+      "locales": [
+         {
+            "AR": "شاسكا"
+         }
+      ]
    }
 ]

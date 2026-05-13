@@ -2,21 +2,41 @@
    {
       "name": "Douz",
       "countryCode": "TN",
-      "stateCode": "73"
+      "stateCode": "73",
+      "locales": [
+         {
+            "AR": "دوز"
+         }
+      ]
    },
    {
       "name": "El Golaa",
       "countryCode": "TN",
-      "stateCode": "73"
+      "stateCode": "73",
+      "locales": [
+         {
+            "AR": "الجلاء"
+         }
+      ]
    },
    {
       "name": "Jemna",
       "countryCode": "TN",
-      "stateCode": "73"
+      "stateCode": "73",
+      "locales": [
+         {
+            "AR": "جيمنا"
+         }
+      ]
    },
    {
       "name": "Kebili",
       "countryCode": "TN",
-      "stateCode": "73"
+      "stateCode": "73",
+      "locales": [
+         {
+            "AR": "قبلي"
+         }
+      ]
    }
 ]

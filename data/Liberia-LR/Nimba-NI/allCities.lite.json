@@ -2,16 +2,31 @@
    {
       "name": "Ganta",
       "countryCode": "LR",
-      "stateCode": "NI"
+      "stateCode": "NI",
+      "locales": [
+         {
+            "AR": "غانتا"
+         }
+      ]
    },
    {
       "name": "New Yekepa",
       "countryCode": "LR",
-      "stateCode": "NI"
+      "stateCode": "NI",
+      "locales": [
+         {
+            "AR": "ييكيبا الجديدة"
+         }
+      ]
    },
    {
       "name": "Sanniquellie",
       "countryCode": "LR",
-      "stateCode": "NI"
+      "stateCode": "NI",
+      "locales": [
+         {
+            "AR": "سانيكيلي"
+         }
+      ]
    }
 ]

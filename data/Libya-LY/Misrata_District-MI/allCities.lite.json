@@ -2,16 +2,31 @@
    {
       "name": "Bani Walid",
       "countryCode": "LY",
-      "stateCode": "MI"
+      "stateCode": "MI",
+      "locales": [
+         {
+            "AR": "بني وليد"
+         }
+      ]
    },
    {
       "name": "Mişrātah",
       "countryCode": "LY",
-      "stateCode": "MI"
+      "stateCode": "MI",
+      "locales": [
+         {
+            "AR": "مصراتة"
+         }
+      ]
    },
    {
       "name": "Zliten",
       "countryCode": "LY",
-      "stateCode": "MI"
+      "stateCode": "MI",
+      "locales": [
+         {
+            "AR": "زليتن"
+         }
+      ]
    }
 ]

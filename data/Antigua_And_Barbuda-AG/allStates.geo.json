@@ -4,55 +4,95 @@
       "isoCode": "03",
       "countryCode": "AG",
       "latitude": null,
-      "longitude": null
+      "longitude": null,
+      "locales": [
+         {
+            "AR": "أبرشية القديس جورج"
+         }
+      ]
    },
    {
       "name": "Saint John Parish",
       "isoCode": "04",
       "countryCode": "AG",
       "latitude": null,
-      "longitude": null
+      "longitude": null,
+      "locales": [
+         {
+            "AR": "أبرشية القديس يوحنا"
+         }
+      ]
    },
    {
       "name": "Saint Mary Parish",
       "isoCode": "05",
       "countryCode": "AG",
       "latitude": null,
-      "longitude": null
+      "longitude": null,
+      "locales": [
+         {
+            "AR": "أبرشية سانت ماري"
+         }
+      ]
    },
    {
       "name": "Saint Paul Parish",
       "isoCode": "06",
       "countryCode": "AG",
       "latitude": null,
-      "longitude": null
+      "longitude": null,
+      "locales": [
+         {
+            "AR": "أبرشية القديس بولس"
+         }
+      ]
    },
    {
       "name": "Saint Peter Parish",
       "isoCode": "07",
       "countryCode": "AG",
       "latitude": null,
-      "longitude": null
+      "longitude": null,
+      "locales": [
+         {
+            "AR": "أبرشية القديس بطرس"
+         }
+      ]
    },
    {
       "name": "Saint Philip Parish",
       "isoCode": "08",
       "countryCode": "AG",
       "latitude": "40.43682580",
-      "longitude": "-80.06855320"
+      "longitude": "-80.06855320",
+      "locales": [
+         {
+            "AR": "رعية القديس فيليب"
+         }
+      ]
    },
    {
       "name": "Barbuda",
       "isoCode": "10",
       "countryCode": "AG",
       "latitude": "17.62662420",
-      "longitude": "-61.77130280"
+      "longitude": "-61.77130280",
+      "locales": [
+         {
+            "AR": "باربودا"
+         }
+      ]
    },
    {
       "name": "Redonda",
       "isoCode": "11",
       "countryCode": "AG",
       "latitude": "16.93841600",
-      "longitude": "-62.34551480"
+      "longitude": "-62.34551480",
+      "locales": [
+         {
+            "AR": "ريدوندا"
+         }
+      ]
    }
 ]

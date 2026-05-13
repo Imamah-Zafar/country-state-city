@@ -2,36 +2,71 @@
    {
       "name": "Al Jafr",
       "countryCode": "JO",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "الجفر"
+         }
+      ]
    },
    {
       "name": "Al Quwayrah",
       "countryCode": "JO",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "القويرة"
+         }
+      ]
    },
    {
       "name": "Ash Shawbak",
       "countryCode": "JO",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "الشوبك"
+         }
+      ]
    },
    {
       "name": "Aţ Ţayyibah",
       "countryCode": "JO",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "طيبه"
+         }
+      ]
    },
    {
       "name": "Ma'an",
       "countryCode": "JO",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "معان"
+         }
+      ]
    },
    {
       "name": "Petra",
       "countryCode": "JO",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "البتراء"
+         }
+      ]
    },
    {
       "name": "Qīr Moāv",
       "countryCode": "JO",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "قير مواف"
+         }
+      ]
    }
 ]

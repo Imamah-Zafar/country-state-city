@@ -2,46 +2,91 @@
    {
       "name": "Evren",
       "countryCode": "TR",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "إيفرين"
+         }
+      ]
    },
    {
       "name": "Gumushkhane",
       "countryCode": "TR",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "جوموشكاني"
+         }
+      ]
    },
    {
       "name": "Kelkit",
       "countryCode": "TR",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "كلكيت"
+         }
+      ]
    },
    {
       "name": "Köse",
       "countryCode": "TR",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "كوس"
+         }
+      ]
    },
    {
       "name": "Kürtün",
       "countryCode": "TR",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "كورتون"
+         }
+      ]
    },
    {
       "name": "Merkez",
       "countryCode": "TR",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "مركز"
+         }
+      ]
    },
    {
       "name": "Torul",
       "countryCode": "TR",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "تورول"
+         }
+      ]
    },
    {
       "name": "Yağlıdere",
       "countryCode": "TR",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "ياغليدير"
+         }
+      ]
    },
    {
       "name": "Şiran",
       "countryCode": "TR",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "شيران"
+         }
+      ]
    }
 ]

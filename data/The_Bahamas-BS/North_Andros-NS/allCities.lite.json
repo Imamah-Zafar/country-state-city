@@ -2,11 +2,21 @@
    {
       "name": "Andros Town",
       "countryCode": "BS",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "مدينة أندروس"
+         }
+      ]
    },
    {
       "name": "San Andros",
       "countryCode": "BS",
-      "stateCode": "NS"
+      "stateCode": "NS",
+      "locales": [
+         {
+            "AR": "سان أندروس"
+         }
+      ]
    }
 ]

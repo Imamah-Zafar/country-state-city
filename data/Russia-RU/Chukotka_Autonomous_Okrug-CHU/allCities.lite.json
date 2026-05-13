@@ -2,51 +2,101 @@
    {
       "name": "Anadyr",
       "countryCode": "RU",
-      "stateCode": "CHU"
+      "stateCode": "CHU",
+      "locales": [
+         {
+            "AR": "أنادير"
+         }
+      ]
    },
    {
       "name": "Anadyrskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "CHU"
+      "stateCode": "CHU",
+      "locales": [
+         {
+            "AR": "أناديرسكي رايون"
+         }
+      ]
    },
    {
       "name": "Beringovskiy",
       "countryCode": "RU",
-      "stateCode": "CHU"
+      "stateCode": "CHU",
+      "locales": [
+         {
+            "AR": "بيرنجوفسكي"
+         }
+      ]
    },
    {
       "name": "Bilibino",
       "countryCode": "RU",
-      "stateCode": "CHU"
+      "stateCode": "CHU",
+      "locales": [
+         {
+            "AR": "بيليبينو"
+         }
+      ]
    },
    {
       "name": "Egvekinot",
       "countryCode": "RU",
-      "stateCode": "CHU"
+      "stateCode": "CHU",
+      "locales": [
+         {
+            "AR": "إجفكينوت"
+         }
+      ]
    },
    {
       "name": "Lavrentiya",
       "countryCode": "RU",
-      "stateCode": "CHU"
+      "stateCode": "CHU",
+      "locales": [
+         {
+            "AR": "لافرينتيا"
+         }
+      ]
    },
    {
       "name": "Lorino",
       "countryCode": "RU",
-      "stateCode": "CHU"
+      "stateCode": "CHU",
+      "locales": [
+         {
+            "AR": "لورينو"
+         }
+      ]
    },
    {
       "name": "Pevek",
       "countryCode": "RU",
-      "stateCode": "CHU"
+      "stateCode": "CHU",
+      "locales": [
+         {
+            "AR": "بيفيك"
+         }
+      ]
    },
    {
       "name": "Provideniya",
       "countryCode": "RU",
-      "stateCode": "CHU"
+      "stateCode": "CHU",
+      "locales": [
+         {
+            "AR": "بروفيدينيا"
+         }
+      ]
    },
    {
       "name": "Providenskiy Rayon",
       "countryCode": "RU",
-      "stateCode": "CHU"
+      "stateCode": "CHU",
+      "locales": [
+         {
+            "AR": "بروفيدنسكي رايون"
+         }
+      ]
    }
 ]

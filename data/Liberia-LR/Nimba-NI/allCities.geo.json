@@ -4,20 +4,35 @@
       "countryCode": "LR",
       "stateCode": "NI",
       "latitude": "7.30222000",
-      "longitude": "-8.53083000"
+      "longitude": "-8.53083000",
+      "locales": [
+         {
+            "AR": "غانتا"
+         }
+      ]
    },
    {
       "name": "New Yekepa",
       "countryCode": "LR",
       "stateCode": "NI",
       "latitude": "7.57944000",
-      "longitude": "-8.53778000"
+      "longitude": "-8.53778000",
+      "locales": [
+         {
+            "AR": "ييكيبا الجديدة"
+         }
+      ]
    },
    {
       "name": "Sanniquellie",
       "countryCode": "LR",
       "stateCode": "NI",
       "latitude": "7.36215000",
-      "longitude": "-8.71326000"
+      "longitude": "-8.71326000",
+      "locales": [
+         {
+            "AR": "سانيكيلي"
+         }
+      ]
    }
 ]

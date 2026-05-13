@@ -2,66 +2,131 @@
    {
       "name": "Arcahaie",
       "countryCode": "HT",
-      "stateCode": "NO"
+      "stateCode": "NO",
+      "locales": [
+         {
+            "AR": "أركاهاي"
+         }
+      ]
    },
    {
       "name": "Arrondissement de Port-de-Paix",
       "countryCode": "HT",
-      "stateCode": "NO"
+      "stateCode": "NO",
+      "locales": [
+         {
+            "AR": "منطقة بورت دو بيه"
+         }
+      ]
    },
    {
       "name": "Arrondissement de Saint-Louis du Nord",
       "countryCode": "HT",
-      "stateCode": "NO"
+      "stateCode": "NO",
+      "locales": [
+         {
+            "AR": "دائرة سانت لويس دو نورد"
+         }
+      ]
    },
    {
       "name": "Arrondissement du Môle Saint-Nicolas",
       "countryCode": "HT",
-      "stateCode": "NO"
+      "stateCode": "NO",
+      "locales": [
+         {
+            "AR": "دائرة مول سان نيكولا"
+         }
+      ]
    },
    {
       "name": "Baie de Henne",
       "countryCode": "HT",
-      "stateCode": "NO"
+      "stateCode": "NO",
+      "locales": [
+         {
+            "AR": "باي دي هيني"
+         }
+      ]
    },
    {
       "name": "Bombardopolis",
       "countryCode": "HT",
-      "stateCode": "NO"
+      "stateCode": "NO",
+      "locales": [
+         {
+            "AR": "بومباردوبوليس"
+         }
+      ]
    },
    {
       "name": "Fond Bassin Bleu",
       "countryCode": "HT",
-      "stateCode": "NO"
+      "stateCode": "NO",
+      "locales": [
+         {
+            "AR": "مولعا باسين بلو"
+         }
+      ]
    },
    {
       "name": "Jean-Rabel",
       "countryCode": "HT",
-      "stateCode": "NO"
+      "stateCode": "NO",
+      "locales": [
+         {
+            "AR": "جان رابيل"
+         }
+      ]
    },
    {
       "name": "Môle Saint-Nicolas",
       "countryCode": "HT",
-      "stateCode": "NO"
+      "stateCode": "NO",
+      "locales": [
+         {
+            "AR": "الخلد سانت نيكولا"
+         }
+      ]
    },
    {
       "name": "Petite Anse",
       "countryCode": "HT",
-      "stateCode": "NO"
+      "stateCode": "NO",
+      "locales": [
+         {
+            "AR": "آنس الصغيرة"
+         }
+      ]
    },
    {
       "name": "Port-de-Paix",
       "countryCode": "HT",
-      "stateCode": "NO"
+      "stateCode": "NO",
+      "locales": [
+         {
+            "AR": "بورت دي بيه"
+         }
+      ]
    },
    {
       "name": "Saint-Louis du Nord",
       "countryCode": "HT",
-      "stateCode": "NO"
+      "stateCode": "NO",
+      "locales": [
+         {
+            "AR": "سانت لويس دو نورد"
+         }
+      ]
    },
    {
       "name": "Ti Port-de-Paix",
       "countryCode": "HT",
-      "stateCode": "NO"
+      "stateCode": "NO",
+      "locales": [
+         {
+            "AR": "تي بورت دو بيه"
+         }
+      ]
    }
 ]

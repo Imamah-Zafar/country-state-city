@@ -4,97 +4,167 @@
       "countryCode": "UZ",
       "stateCode": "BU",
       "latitude": "39.77472000",
-      "longitude": "64.42861000"
+      "longitude": "64.42861000",
+      "locales": [
+         {
+            "AR": "بخارى"
+         }
+      ]
    },
    {
       "name": "Galaosiyo",
       "countryCode": "UZ",
       "stateCode": "BU",
       "latitude": "39.85778000",
-      "longitude": "64.44833000"
+      "longitude": "64.44833000",
+      "locales": [
+         {
+            "AR": "جالوسيو"
+         }
+      ]
    },
    {
       "name": "Gazli",
       "countryCode": "UZ",
       "stateCode": "BU",
       "latitude": "40.13333000",
-      "longitude": "63.45000000"
+      "longitude": "63.45000000",
+      "locales": [
+         {
+            "AR": "غازلي"
+         }
+      ]
    },
    {
       "name": "Ghijduwon",
       "countryCode": "UZ",
       "stateCode": "BU",
       "latitude": "40.10000000",
-      "longitude": "64.68333000"
+      "longitude": "64.68333000",
+      "locales": [
+         {
+            "AR": "غيجدون"
+         }
+      ]
    },
    {
       "name": "Karakul’",
       "countryCode": "UZ",
       "stateCode": "BU",
       "latitude": "39.53333000",
-      "longitude": "63.83333000"
+      "longitude": "63.83333000",
+      "locales": [
+         {
+            "AR": "كاراكول"
+         }
+      ]
    },
    {
       "name": "Kogon",
       "countryCode": "UZ",
       "stateCode": "BU",
       "latitude": "39.72278000",
-      "longitude": "64.55167000"
+      "longitude": "64.55167000",
+      "locales": [
+         {
+            "AR": "كوجون"
+         }
+      ]
    },
    {
       "name": "Olot",
       "countryCode": "UZ",
       "stateCode": "BU",
       "latitude": "39.41500000",
-      "longitude": "63.80333000"
+      "longitude": "63.80333000",
+      "locales": [
+         {
+            "AR": "أولوت"
+         }
+      ]
    },
    {
       "name": "Peshku Tumani",
       "countryCode": "UZ",
       "stateCode": "BU",
       "latitude": "40.41667000",
-      "longitude": "63.83333000"
+      "longitude": "63.83333000",
+      "locales": [
+         {
+            "AR": "بيشكو توماني"
+         }
+      ]
    },
    {
       "name": "Qorako’l",
       "countryCode": "UZ",
       "stateCode": "BU",
       "latitude": "39.49944000",
-      "longitude": "63.85389000"
+      "longitude": "63.85389000",
+      "locales": [
+         {
+            "AR": "قوراكول"
+         }
+      ]
    },
    {
       "name": "Qorovulbozor",
       "countryCode": "UZ",
       "stateCode": "BU",
       "latitude": "39.50056000",
-      "longitude": "64.79361000"
+      "longitude": "64.79361000",
+      "locales": [
+         {
+            "AR": "قوروفولبوزور"
+         }
+      ]
    },
    {
       "name": "Romiton",
       "countryCode": "UZ",
       "stateCode": "BU",
       "latitude": "39.92944000",
-      "longitude": "64.37944000"
+      "longitude": "64.37944000",
+      "locales": [
+         {
+            "AR": "روميتون"
+         }
+      ]
    },
    {
       "name": "Shofirkon",
       "countryCode": "UZ",
       "stateCode": "BU",
       "latitude": "40.12000000",
-      "longitude": "64.50139000"
+      "longitude": "64.50139000",
+      "locales": [
+         {
+            "AR": "شوفيركون"
+         }
+      ]
    },
    {
       "name": "Wobkent",
       "countryCode": "UZ",
       "stateCode": "BU",
       "latitude": "40.03028000",
-      "longitude": "64.51500000"
+      "longitude": "64.51500000",
+      "locales": [
+         {
+            "AR": "ووبكنت"
+         }
+      ]
    },
    {
       "name": "Wobkent Tumani",
       "countryCode": "UZ",
       "stateCode": "BU",
       "latitude": "40.00000000",
-      "longitude": "64.50000000"
+      "longitude": "64.50000000",
+      "locales": [
+         {
+            "AR": "ووبكنت توماني"
+         }
+      ]
    }
 ]

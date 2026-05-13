@@ -4,13 +4,23 @@
       "countryCode": "TN",
       "stateCode": "83",
       "latitude": "32.31662000",
-      "longitude": "10.39551000"
+      "longitude": "10.39551000",
+      "locales": [
+         {
+            "AR": "رمادا"
+         }
+      ]
    },
    {
       "name": "Tataouine",
       "countryCode": "TN",
       "stateCode": "83",
       "latitude": "32.92967000",
-      "longitude": "10.45177000"
+      "longitude": "10.45177000",
+      "locales": [
+         {
+            "AR": "تطاوين"
+         }
+      ]
    }
 ]

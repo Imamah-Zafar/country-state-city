@@ -2,6 +2,11 @@
    {
       "name": "Gisborne",
       "countryCode": "NZ",
-      "stateCode": "GIS"
+      "stateCode": "GIS",
+      "locales": [
+         {
+            "AR": "جيسبورن"
+         }
+      ]
    }
 ]

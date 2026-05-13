@@ -2,61 +2,121 @@
    {
       "name": "Altınova",
       "countryCode": "TR",
-      "stateCode": "77"
+      "stateCode": "77",
+      "locales": [
+         {
+            "AR": "ألتينوفا"
+         }
+      ]
    },
    {
       "name": "Armutlu İlçesi",
       "countryCode": "TR",
-      "stateCode": "77"
+      "stateCode": "77",
+      "locales": [
+         {
+            "AR": "أرموتلو إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Kadıköy",
       "countryCode": "TR",
-      "stateCode": "77"
+      "stateCode": "77",
+      "locales": [
+         {
+            "AR": "كاديكوي"
+         }
+      ]
    },
    {
       "name": "Kaytazdere",
       "countryCode": "TR",
-      "stateCode": "77"
+      "stateCode": "77",
+      "locales": [
+         {
+            "AR": "كيتازدير"
+         }
+      ]
    },
    {
       "name": "Kocadere",
       "countryCode": "TR",
-      "stateCode": "77"
+      "stateCode": "77",
+      "locales": [
+         {
+            "AR": "كوكاديري"
+         }
+      ]
    },
    {
       "name": "Koruköy",
       "countryCode": "TR",
-      "stateCode": "77"
+      "stateCode": "77",
+      "locales": [
+         {
+            "AR": "كوروكوي"
+         }
+      ]
    },
    {
       "name": "Kılıç",
       "countryCode": "TR",
-      "stateCode": "77"
+      "stateCode": "77",
+      "locales": [
+         {
+            "AR": "كيليتش"
+         }
+      ]
    },
    {
       "name": "Taşköprü",
       "countryCode": "TR",
-      "stateCode": "77"
+      "stateCode": "77",
+      "locales": [
+         {
+            "AR": "تاشكوبرو"
+         }
+      ]
    },
    {
       "name": "Termal İlçesi",
       "countryCode": "TR",
-      "stateCode": "77"
+      "stateCode": "77",
+      "locales": [
+         {
+            "AR": "ترمال إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Yalova",
       "countryCode": "TR",
-      "stateCode": "77"
+      "stateCode": "77",
+      "locales": [
+         {
+            "AR": "يالوفا"
+         }
+      ]
    },
    {
       "name": "Çiftlikköy",
       "countryCode": "TR",
-      "stateCode": "77"
+      "stateCode": "77",
+      "locales": [
+         {
+            "AR": "شيفتليكوي"
+         }
+      ]
    },
    {
       "name": "Çınarcık",
       "countryCode": "TR",
-      "stateCode": "77"
+      "stateCode": "77",
+      "locales": [
+         {
+            "AR": "جينارجيك"
+         }
+      ]
    }
 ]

@@ -4,48 +4,83 @@
       "countryCode": "EG",
       "stateCode": "MNF",
       "latitude": "30.43046000",
-      "longitude": "31.03679000"
+      "longitude": "31.03679000",
+      "locales": [
+         {
+            "AR": "الباجور"
+         }
+      ]
    },
    {
       "name": "Ash Shuhadā’",
       "countryCode": "EG",
       "stateCode": "MNF",
       "latitude": "30.59683000",
-      "longitude": "30.89931000"
+      "longitude": "30.89931000",
+      "locales": [
+         {
+            "AR": "الشهداء"
+         }
+      ]
    },
    {
       "name": "Ashmūn",
       "countryCode": "EG",
       "stateCode": "MNF",
       "latitude": "30.29735000",
-      "longitude": "30.97641000"
+      "longitude": "30.97641000",
+      "locales": [
+         {
+            "AR": "اشمون"
+         }
+      ]
    },
    {
       "name": "Munūf",
       "countryCode": "EG",
       "stateCode": "MNF",
       "latitude": "30.46597000",
-      "longitude": "30.93199000"
+      "longitude": "30.93199000",
+      "locales": [
+         {
+            "AR": "منوف"
+         }
+      ]
    },
    {
       "name": "Quwaysinā",
       "countryCode": "EG",
       "stateCode": "MNF",
       "latitude": "30.56482000",
-      "longitude": "31.15777000"
+      "longitude": "31.15777000",
+      "locales": [
+         {
+            "AR": "القوصية"
+         }
+      ]
    },
    {
       "name": "Shibīn al Kawm",
       "countryCode": "EG",
       "stateCode": "MNF",
       "latitude": "30.55258000",
-      "longitude": "31.00904000"
+      "longitude": "31.00904000",
+      "locales": [
+         {
+            "AR": "شبين الكوم"
+         }
+      ]
    },
    {
       "name": "Talā",
       "countryCode": "EG",
       "stateCode": "MNF",
       "latitude": "30.67980000",
-      "longitude": "30.94364000"
+      "longitude": "30.94364000",
+      "locales": [
+         {
+            "AR": "تالا"
+         }
+      ]
    }
 ]

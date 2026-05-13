@@ -4,13 +4,23 @@
       "countryCode": "AG",
       "stateCode": "07",
       "latitude": "17.06671000",
-      "longitude": "-61.79303000"
+      "longitude": "-61.79303000",
+      "locales": [
+         {
+            "AR": "جميع القديسين"
+         }
+      ]
    },
    {
       "name": "Parham",
       "countryCode": "AG",
       "stateCode": "07",
       "latitude": "17.09682000",
-      "longitude": "-61.77046000"
+      "longitude": "-61.77046000",
+      "locales": [
+         {
+            "AR": "بارهام"
+         }
+      ]
    }
 ]

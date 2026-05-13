@@ -4,13 +4,23 @@
       "countryCode": "RW",
       "stateCode": "03",
       "latitude": "-1.57630000",
-      "longitude": "30.06750000"
+      "longitude": "30.06750000",
+      "locales": [
+         {
+            "AR": "بيومبا"
+         }
+      ]
    },
    {
       "name": "Musanze",
       "countryCode": "RW",
       "stateCode": "03",
       "latitude": "-1.49984000",
-      "longitude": "29.63497000"
+      "longitude": "29.63497000",
+      "locales": [
+         {
+            "AR": "موسانزي"
+         }
+      ]
    }
 ]

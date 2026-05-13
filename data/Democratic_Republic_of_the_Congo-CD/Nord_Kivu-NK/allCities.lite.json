@@ -2,21 +2,41 @@
    {
       "name": "Beni",
       "countryCode": "CD",
-      "stateCode": "NK"
+      "stateCode": "NK",
+      "locales": [
+         {
+            "AR": "بيني"
+         }
+      ]
    },
    {
       "name": "Butembo",
       "countryCode": "CD",
-      "stateCode": "NK"
+      "stateCode": "NK",
+      "locales": [
+         {
+            "AR": "بوتيمبو"
+         }
+      ]
    },
    {
       "name": "Goma",
       "countryCode": "CD",
-      "stateCode": "NK"
+      "stateCode": "NK",
+      "locales": [
+         {
+            "AR": "غوما"
+         }
+      ]
    },
    {
       "name": "Sake",
       "countryCode": "CD",
-      "stateCode": "NK"
+      "stateCode": "NK",
+      "locales": [
+         {
+            "AR": "من أجل"
+         }
+      ]
    }
 ]

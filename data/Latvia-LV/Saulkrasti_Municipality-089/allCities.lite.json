@@ -2,6 +2,11 @@
    {
       "name": "Saulkrasti",
       "countryCode": "LV",
-      "stateCode": "089"
+      "stateCode": "089",
+      "locales": [
+         {
+            "AR": "سولكراستي"
+         }
+      ]
    }
 ]

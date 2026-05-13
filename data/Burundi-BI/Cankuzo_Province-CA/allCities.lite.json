@@ -2,6 +2,11 @@
    {
       "name": "Cankuzo",
       "countryCode": "BI",
-      "stateCode": "CA"
+      "stateCode": "CA",
+      "locales": [
+         {
+            "AR": "كانكوزو"
+         }
+      ]
    }
 ]

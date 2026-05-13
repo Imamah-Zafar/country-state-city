@@ -2,6 +2,11 @@
    {
       "name": "Da Nang",
       "countryCode": "VN",
-      "stateCode": "DN"
+      "stateCode": "DN",
+      "locales": [
+         {
+            "AR": "دا نانغ"
+         }
+      ]
    }
 ]

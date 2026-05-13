@@ -2,46 +2,91 @@
    {
       "name": "Djamaa",
       "countryCode": "DZ",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "جامع"
+         }
+      ]
    },
    {
       "name": "El Hadjira",
       "countryCode": "DZ",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "الحجيرة"
+         }
+      ]
    },
    {
       "name": "Hassi Messaoud",
       "countryCode": "DZ",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "حاسي مسعود"
+         }
+      ]
    },
    {
       "name": "Megarine",
       "countryCode": "DZ",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "ميغارين"
+         }
+      ]
    },
    {
       "name": "Ouargla",
       "countryCode": "DZ",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "ورقلة"
+         }
+      ]
    },
    {
       "name": "Rouissat",
       "countryCode": "DZ",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "رويسات"
+         }
+      ]
    },
    {
       "name": "Sidi Amrane",
       "countryCode": "DZ",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "سيدي عمران"
+         }
+      ]
    },
    {
       "name": "Tebesbest",
       "countryCode": "DZ",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "تيبيسبيست"
+         }
+      ]
    },
    {
       "name": "Touggourt",
       "countryCode": "DZ",
-      "stateCode": "30"
+      "stateCode": "30",
+      "locales": [
+         {
+            "AR": "تقرت"
+         }
+      ]
    }
 ]

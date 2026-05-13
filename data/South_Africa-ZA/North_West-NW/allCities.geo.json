@@ -4,167 +4,287 @@
       "countryCode": "ZA",
       "stateCode": "NW",
       "latitude": "-27.64685000",
-      "longitude": "25.60697000"
+      "longitude": "25.60697000",
+      "locales": [
+         {
+            "AR": "بلومهوف"
+         }
+      ]
    },
    {
       "name": "Bojanala Platinum District Municipality",
       "countryCode": "ZA",
       "stateCode": "NW",
       "latitude": "-25.42612000",
-      "longitude": "27.22430000"
+      "longitude": "27.22430000",
+      "locales": [
+         {
+            "AR": "بلدية منطقة بوجانالا بلاتينيوم"
+         }
+      ]
    },
    {
       "name": "Brits",
       "countryCode": "ZA",
       "stateCode": "NW",
       "latitude": "-25.63473000",
-      "longitude": "27.78022000"
+      "longitude": "27.78022000",
+      "locales": [
+         {
+            "AR": "البريطانيون"
+         }
+      ]
    },
    {
       "name": "Christiana",
       "countryCode": "ZA",
       "stateCode": "NW",
       "latitude": "-27.91402000",
-      "longitude": "25.16111000"
+      "longitude": "25.16111000",
+      "locales": [
+         {
+            "AR": "كريستيانا"
+         }
+      ]
    },
    {
       "name": "Dr Kenneth Kaunda District Municipality",
       "countryCode": "ZA",
       "stateCode": "NW",
       "latitude": "-26.80678000",
-      "longitude": "26.56926000"
+      "longitude": "26.56926000",
+      "locales": [
+         {
+            "AR": "بلدية منطقة الدكتور كينيث كاوندا"
+         }
+      ]
    },
    {
       "name": "Dr Ruth Segomotsi Mompati District Municipality",
       "countryCode": "ZA",
       "stateCode": "NW",
       "latitude": "-26.63765000",
-      "longitude": "24.27462000"
+      "longitude": "24.27462000",
+      "locales": [
+         {
+            "AR": "بلدية منطقة الدكتورة روث سيغوموتسي مومباتي"
+         }
+      ]
    },
    {
       "name": "Fochville",
       "countryCode": "ZA",
       "stateCode": "NW",
       "latitude": "-26.48862000",
-      "longitude": "27.49387000"
+      "longitude": "27.49387000",
+      "locales": [
+         {
+            "AR": "فوشفيل"
+         }
+      ]
    },
    {
       "name": "Ga-Rankuwa",
       "countryCode": "ZA",
       "stateCode": "NW",
       "latitude": "-25.61692000",
-      "longitude": "27.99471000"
+      "longitude": "27.99471000",
+      "locales": [
+         {
+            "AR": "جا-رانكوا"
+         }
+      ]
    },
    {
       "name": "Jan Kempdorp",
       "countryCode": "ZA",
       "stateCode": "NW",
       "latitude": "-27.92246000",
-      "longitude": "24.83051000"
+      "longitude": "24.83051000",
+      "locales": [
+         {
+            "AR": "جان كيمبدورب"
+         }
+      ]
    },
    {
       "name": "Klerksdorp",
       "countryCode": "ZA",
       "stateCode": "NW",
       "latitude": "-26.85213000",
-      "longitude": "26.66672000"
+      "longitude": "26.66672000",
+      "locales": [
+         {
+            "AR": "كليركسدروب"
+         }
+      ]
    },
    {
       "name": "Koster",
       "countryCode": "ZA",
       "stateCode": "NW",
       "latitude": "-25.86301000",
-      "longitude": "26.89756000"
+      "longitude": "26.89756000",
+      "locales": [
+         {
+            "AR": "كوستر"
+         }
+      ]
    },
    {
       "name": "Lichtenburg",
       "countryCode": "ZA",
       "stateCode": "NW",
       "latitude": "-26.15200000",
-      "longitude": "26.15968000"
+      "longitude": "26.15968000",
+      "locales": [
+         {
+            "AR": "ليشتنبورغ"
+         }
+      ]
    },
    {
       "name": "Mahikeng",
       "countryCode": "ZA",
       "stateCode": "NW",
       "latitude": "-25.86522000",
-      "longitude": "25.64421000"
+      "longitude": "25.64421000",
+      "locales": [
+         {
+            "AR": "ماهيكينج"
+         }
+      ]
    },
    {
       "name": "Maile",
       "countryCode": "ZA",
       "stateCode": "NW",
       "latitude": "-25.44152000",
-      "longitude": "27.28165000"
+      "longitude": "27.28165000",
+      "locales": [
+         {
+            "AR": "مايلي"
+         }
+      ]
    },
    {
       "name": "Mmabatho",
       "countryCode": "ZA",
       "stateCode": "NW",
       "latitude": "-25.85000000",
-      "longitude": "25.63333000"
+      "longitude": "25.63333000",
+      "locales": [
+         {
+            "AR": "ماباثو"
+         }
+      ]
    },
    {
       "name": "Ngaka Modiri Molema District Municipality",
       "countryCode": "ZA",
       "stateCode": "NW",
       "latitude": "-25.95559000",
-      "longitude": "25.80782000"
+      "longitude": "25.80782000",
+      "locales": [
+         {
+            "AR": "بلدية منطقة نجاكا موديري موليما"
+         }
+      ]
    },
    {
       "name": "Orkney",
       "countryCode": "ZA",
       "stateCode": "NW",
       "latitude": "-26.98023000",
-      "longitude": "26.67272000"
+      "longitude": "26.67272000",
+      "locales": [
+         {
+            "AR": "أوركني"
+         }
+      ]
    },
    {
       "name": "Potchefstroom",
       "countryCode": "ZA",
       "stateCode": "NW",
       "latitude": "-26.71667000",
-      "longitude": "27.10000000"
+      "longitude": "27.10000000",
+      "locales": [
+         {
+            "AR": "بوتشيفستروم"
+         }
+      ]
    },
    {
       "name": "Rustenburg",
       "countryCode": "ZA",
       "stateCode": "NW",
       "latitude": "-25.66756000",
-      "longitude": "27.24208000"
+      "longitude": "27.24208000",
+      "locales": [
+         {
+            "AR": "روستنبرج"
+         }
+      ]
    },
    {
       "name": "Schweizer-Reneke",
       "countryCode": "ZA",
       "stateCode": "NW",
       "latitude": "-27.18871000",
-      "longitude": "25.32931000"
+      "longitude": "25.32931000",
+      "locales": [
+         {
+            "AR": "شفايتزر-رينيكي"
+         }
+      ]
    },
    {
       "name": "Stilfontein",
       "countryCode": "ZA",
       "stateCode": "NW",
       "latitude": "-26.84493000",
-      "longitude": "26.76829000"
+      "longitude": "26.76829000",
+      "locales": [
+         {
+            "AR": "ستيلفونتين"
+         }
+      ]
    },
    {
       "name": "Vryburg",
       "countryCode": "ZA",
       "stateCode": "NW",
       "latitude": "-26.95659000",
-      "longitude": "24.72840000"
+      "longitude": "24.72840000",
+      "locales": [
+         {
+            "AR": "فريبورغ"
+         }
+      ]
    },
    {
       "name": "Wolmaransstad",
       "countryCode": "ZA",
       "stateCode": "NW",
       "latitude": "-27.19740000",
-      "longitude": "25.98311000"
+      "longitude": "25.98311000",
+      "locales": [
+         {
+            "AR": "ولمارانستاد"
+         }
+      ]
    },
    {
       "name": "Zeerust",
       "countryCode": "ZA",
       "stateCode": "NW",
       "latitude": "-25.53695000",
-      "longitude": "26.07512000"
+      "longitude": "26.07512000",
+      "locales": [
+         {
+            "AR": "زيروست"
+         }
+      ]
    }
 ]

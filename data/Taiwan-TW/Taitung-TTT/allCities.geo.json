@@ -4,13 +4,23 @@
       "countryCode": "TW",
       "stateCode": "TTT",
       "latitude": "22.88361000",
-      "longitude": "121.04833000"
+      "longitude": "121.04833000",
+      "locales": [
+         {
+            "AR": "تايتونج"
+         }
+      ]
    },
    {
       "name": "Taitung City",
       "countryCode": "TW",
       "stateCode": "TTT",
       "latitude": "22.75830000",
-      "longitude": "121.14440000"
+      "longitude": "121.14440000",
+      "locales": [
+         {
+            "AR": "مدينة تايتونج"
+         }
+      ]
    }
 ]

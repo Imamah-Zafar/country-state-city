@@ -2,6 +2,11 @@
    {
       "name": "Alsunga",
       "countryCode": "LV",
-      "stateCode": "006"
+      "stateCode": "006",
+      "locales": [
+         {
+            "AR": "السونجا"
+         }
+      ]
    }
 ]

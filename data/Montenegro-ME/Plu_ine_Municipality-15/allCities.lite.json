@@ -2,6 +2,11 @@
    {
       "name": "Plužine",
       "countryCode": "ME",
-      "stateCode": "15"
+      "stateCode": "15",
+      "locales": [
+         {
+            "AR": "بلوزين"
+         }
+      ]
    }
 ]

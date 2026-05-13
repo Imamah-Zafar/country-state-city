@@ -4,27 +4,47 @@
       "countryCode": "MK",
       "stateCode": "08",
       "latitude": "41.96722000",
-      "longitude": "20.98083000"
+      "longitude": "20.98083000",
+      "locales": [
+         {
+            "AR": "برفينيكا"
+         }
+      ]
    },
    {
       "name": "Gurgurnica",
       "countryCode": "MK",
       "stateCode": "08",
       "latitude": "41.84508000",
-      "longitude": "21.10538000"
+      "longitude": "21.10538000",
+      "locales": [
+         {
+            "AR": "غورغورنيكا"
+         }
+      ]
    },
    {
       "name": "Miletino",
       "countryCode": "MK",
       "stateCode": "08",
       "latitude": "41.90753000",
-      "longitude": "21.01601000"
+      "longitude": "21.01601000",
+      "locales": [
+         {
+            "AR": "ميليتينو"
+         }
+      ]
    },
    {
       "name": "Čelopek",
       "countryCode": "MK",
       "stateCode": "08",
       "latitude": "41.93167000",
-      "longitude": "21.01333000"
+      "longitude": "21.01333000",
+      "locales": [
+         {
+            "AR": "تشيلوبك"
+         }
+      ]
    }
 ]

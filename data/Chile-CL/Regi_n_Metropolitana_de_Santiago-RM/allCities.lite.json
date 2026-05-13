@@ -2,261 +2,521 @@
    {
       "name": "Alhué",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "ألوي"
+         }
+      ]
    },
    {
       "name": "Buin",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "بوين"
+         }
+      ]
    },
    {
       "name": "Calera de Tango",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "كاليرا دي تانجو"
+         }
+      ]
    },
    {
       "name": "Cerrillos",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "سيريلوس"
+         }
+      ]
    },
    {
       "name": "Cerro Navia",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "سيرو نافيا"
+         }
+      ]
    },
    {
       "name": "Colina",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "كولينا"
+         }
+      ]
    },
    {
       "name": "Conchalí",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "كونتشالي"
+         }
+      ]
    },
    {
       "name": "Curacaví",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "كوراكافي"
+         }
+      ]
    },
    {
       "name": "El Bosque",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "البوسكي"
+         }
+      ]
    },
    {
       "name": "El Monte",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "المونت"
+         }
+      ]
    },
    {
       "name": "Estación Central",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "المحطة المركزية"
+         }
+      ]
    },
    {
       "name": "Huechuraba",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "هويتشورابا"
+         }
+      ]
    },
    {
       "name": "Independencia",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "الاستقلال"
+         }
+      ]
    },
    {
       "name": "Isla de Maipo",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "جزيرة دي مايبو"
+         }
+      ]
    },
    {
       "name": "La Cisterna",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "لا سيسترنا"
+         }
+      ]
    },
    {
       "name": "La Florida",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "لا فلوريدا"
+         }
+      ]
    },
    {
       "name": "La Granja",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "لا جرانجا"
+         }
+      ]
    },
    {
       "name": "La Pintana",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "لا بينتانا"
+         }
+      ]
    },
    {
       "name": "La Reina",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "لا رينا"
+         }
+      ]
    },
    {
       "name": "Lampa",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "لامبا"
+         }
+      ]
    },
    {
       "name": "Las Condes",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "لاس كونديس"
+         }
+      ]
    },
    {
       "name": "Lo Barnechea",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "لو بارنيتشيا"
+         }
+      ]
    },
    {
       "name": "Lo Espejo",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "لو إسبيجو"
+         }
+      ]
    },
    {
       "name": "Lo Prado",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "لو برادو"
+         }
+      ]
    },
    {
       "name": "Macul",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "ماكول"
+         }
+      ]
    },
    {
       "name": "Maipú",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "مايبو"
+         }
+      ]
    },
    {
       "name": "María Pinto",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "ماريا بينتو"
+         }
+      ]
    },
    {
       "name": "Melipilla",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "ميلبيلا"
+         }
+      ]
    },
    {
       "name": "Padre Hurtado",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "بادري هورتادو"
+         }
+      ]
    },
    {
       "name": "Paine",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "باين"
+         }
+      ]
    },
    {
       "name": "Pedro Aguirre Cerda",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "بيدرو أغيري سيردا"
+         }
+      ]
    },
    {
       "name": "Peñaflor",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "بينيافلور"
+         }
+      ]
    },
    {
       "name": "Peñalolén",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "بينيالولين"
+         }
+      ]
    },
    {
       "name": "Pirque",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "بيرك"
+         }
+      ]
    },
    {
       "name": "Providencia",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "بروفيدنسيا"
+         }
+      ]
    },
    {
       "name": "Pudahuel",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "بوداهويل"
+         }
+      ]
    },
    {
       "name": "Puente Alto",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "بوينتي ألتو"
+         }
+      ]
    },
    {
       "name": "Quilicura",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "كويليكورا"
+         }
+      ]
    },
    {
       "name": "Quinta Normal",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "كوينتا عادي"
+         }
+      ]
    },
    {
       "name": "Recoleta",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "ريكوليتا"
+         }
+      ]
    },
    {
       "name": "Renca",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "رينكا"
+         }
+      ]
    },
    {
       "name": "San Bernardo",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "سان برناردو"
+         }
+      ]
    },
    {
       "name": "San Joaquín",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "سان خواكين"
+         }
+      ]
    },
    {
       "name": "San José de Maipo",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "سان خوسيه دي مايبو"
+         }
+      ]
    },
    {
       "name": "San Miguel",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "سان ميغيل"
+         }
+      ]
    },
    {
       "name": "San Pedro",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "سان بيدرو"
+         }
+      ]
    },
    {
       "name": "San Ramón",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "سان رامون"
+         }
+      ]
    },
    {
       "name": "Santiago",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "سانتياغو"
+         }
+      ]
    },
    {
       "name": "Talagante",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "تالاغانتي"
+         }
+      ]
    },
    {
       "name": "Tiltil",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "تيلتيل"
+         }
+      ]
    },
    {
       "name": "Vitacura",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "فيتاكورا"
+         }
+      ]
    },
    {
       "name": "Ñuñoa",
       "countryCode": "CL",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "نونيوا"
+         }
+      ]
    }
 ]

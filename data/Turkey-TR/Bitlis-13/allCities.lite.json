@@ -2,46 +2,91 @@
    {
       "name": "Adilcevaz",
       "countryCode": "TR",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "أديلسيفاز"
+         }
+      ]
    },
    {
       "name": "Ahlat",
       "countryCode": "TR",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "أهلات"
+         }
+      ]
    },
    {
       "name": "Beğendik",
       "countryCode": "TR",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "بيجينديك"
+         }
+      ]
    },
    {
       "name": "Bitlis",
       "countryCode": "TR",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "بيتليس"
+         }
+      ]
    },
    {
       "name": "Güroymak",
       "countryCode": "TR",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "جورويماك"
+         }
+      ]
    },
    {
       "name": "Hizan",
       "countryCode": "TR",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "هيزان"
+         }
+      ]
    },
    {
       "name": "Merkez",
       "countryCode": "TR",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "مركز"
+         }
+      ]
    },
    {
       "name": "Mutki",
       "countryCode": "TR",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "موتكي"
+         }
+      ]
    },
    {
       "name": "Tatvan",
       "countryCode": "TR",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "تاتفان"
+         }
+      ]
    }
 ]

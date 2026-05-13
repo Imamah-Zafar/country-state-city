@@ -2,6 +2,11 @@
    {
       "name": "Balvi",
       "countryCode": "LV",
-      "stateCode": "015"
+      "stateCode": "015",
+      "locales": [
+         {
+            "AR": "بالفي"
+         }
+      ]
    }
 ]

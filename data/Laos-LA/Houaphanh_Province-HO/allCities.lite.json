@@ -2,11 +2,21 @@
    {
       "name": "Xam Neua",
       "countryCode": "LA",
-      "stateCode": "HO"
+      "stateCode": "HO",
+      "locales": [
+         {
+            "AR": "زام نيوا"
+         }
+      ]
    },
    {
       "name": "Xam Nua",
       "countryCode": "LA",
-      "stateCode": "HO"
+      "stateCode": "HO",
+      "locales": [
+         {
+            "AR": "زام نوا"
+         }
+      ]
    }
 ]

@@ -2,21 +2,41 @@
    {
       "name": "Dukwe",
       "countryCode": "BW",
-      "stateCode": "NE"
+      "stateCode": "NE",
+      "locales": [
+         {
+            "AR": "دوكوي"
+         }
+      ]
    },
    {
       "name": "Makaleng",
       "countryCode": "BW",
-      "stateCode": "NE"
+      "stateCode": "NE",
+      "locales": [
+         {
+            "AR": "ماكالينج"
+         }
+      ]
    },
    {
       "name": "Masunga",
       "countryCode": "BW",
-      "stateCode": "NE"
+      "stateCode": "NE",
+      "locales": [
+         {
+            "AR": "ماسونجا"
+         }
+      ]
    },
    {
       "name": "Sebina",
       "countryCode": "BW",
-      "stateCode": "NE"
+      "stateCode": "NE",
+      "locales": [
+         {
+            "AR": "سيبينا"
+         }
+      ]
    }
 ]

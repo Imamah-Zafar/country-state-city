@@ -2,6 +2,11 @@
    {
       "name": "Lendava",
       "countryCode": "SI",
-      "stateCode": "059"
+      "stateCode": "059",
+      "locales": [
+         {
+            "AR": "ليندافا"
+         }
+      ]
    }
 ]

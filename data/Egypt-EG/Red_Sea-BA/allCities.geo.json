@@ -4,48 +4,83 @@
       "countryCode": "EG",
       "stateCode": "BA",
       "latitude": "26.10426000",
-      "longitude": "34.27793000"
+      "longitude": "34.27793000",
+      "locales": [
+         {
+            "AR": "القصير"
+         }
+      ]
    },
    {
       "name": "El Gouna",
       "countryCode": "EG",
       "stateCode": "BA",
       "latitude": "27.39417000",
-      "longitude": "33.67825000"
+      "longitude": "33.67825000",
+      "locales": [
+         {
+            "AR": "الجونة"
+         }
+      ]
    },
    {
       "name": "Hurghada",
       "countryCode": "EG",
       "stateCode": "BA",
       "latitude": "27.25738000",
-      "longitude": "33.81291000"
+      "longitude": "33.81291000",
+      "locales": [
+         {
+            "AR": "الغردقة"
+         }
+      ]
    },
    {
       "name": "Makadi Bay",
       "countryCode": "EG",
       "stateCode": "BA",
       "latitude": "26.99123000",
-      "longitude": "33.89952000"
+      "longitude": "33.89952000",
+      "locales": [
+         {
+            "AR": "خليج مكادي"
+         }
+      ]
    },
    {
       "name": "Marsa Alam",
       "countryCode": "EG",
       "stateCode": "BA",
       "latitude": "25.06305000",
-      "longitude": "34.89005000"
+      "longitude": "34.89005000",
+      "locales": [
+         {
+            "AR": "مرسى علم"
+         }
+      ]
    },
    {
       "name": "Ras Gharib",
       "countryCode": "EG",
       "stateCode": "BA",
       "latitude": "28.35831000",
-      "longitude": "33.07829000"
+      "longitude": "33.07829000",
+      "locales": [
+         {
+            "AR": "رأس غارب"
+         }
+      ]
    },
    {
       "name": "Safaga",
       "countryCode": "EG",
       "stateCode": "BA",
       "latitude": "26.74906000",
-      "longitude": "33.93891000"
+      "longitude": "33.93891000",
+      "locales": [
+         {
+            "AR": "سفاجا"
+         }
+      ]
    }
 ]

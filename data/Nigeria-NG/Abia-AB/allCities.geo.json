@@ -4,41 +4,71 @@
       "countryCode": "NG",
       "stateCode": "AB",
       "latitude": "5.10658000",
-      "longitude": "7.36667000"
+      "longitude": "7.36667000",
+      "locales": [
+         {
+            "AR": "أبا"
+         }
+      ]
    },
    {
       "name": "Amaigbo",
       "countryCode": "NG",
       "stateCode": "AB",
       "latitude": "5.78917000",
-      "longitude": "7.83829000"
+      "longitude": "7.83829000",
+      "locales": [
+         {
+            "AR": "أمايجبو"
+         }
+      ]
    },
    {
       "name": "Arochukwu",
       "countryCode": "NG",
       "stateCode": "AB",
       "latitude": "5.38941000",
-      "longitude": "7.91235000"
+      "longitude": "7.91235000",
+      "locales": [
+         {
+            "AR": "أروشوكو"
+         }
+      ]
    },
    {
       "name": "Bende",
       "countryCode": "NG",
       "stateCode": "AB",
       "latitude": "5.55874000",
-      "longitude": "7.63359000"
+      "longitude": "7.63359000",
+      "locales": [
+         {
+            "AR": "بيندي"
+         }
+      ]
    },
    {
       "name": "Ohafia-Ifigh",
       "countryCode": "NG",
       "stateCode": "AB",
       "latitude": "5.61455000",
-      "longitude": "7.81191000"
+      "longitude": "7.81191000",
+      "locales": [
+         {
+            "AR": "أوهافيا-إيفيغ"
+         }
+      ]
    },
    {
       "name": "Umuahia",
       "countryCode": "NG",
       "stateCode": "AB",
       "latitude": "5.52491000",
-      "longitude": "7.49461000"
+      "longitude": "7.49461000",
+      "locales": [
+         {
+            "AR": "اومواهيا"
+         }
+      ]
    }
 ]

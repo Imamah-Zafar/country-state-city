@@ -4,20 +4,35 @@
       "countryCode": "NG",
       "stateCode": "BY",
       "latitude": "4.97032000",
-      "longitude": "6.10915000"
+      "longitude": "6.10915000",
+      "locales": [
+         {
+            "AR": "أماسوما"
+         }
+      ]
    },
    {
       "name": "Twon-Brass",
       "countryCode": "NG",
       "stateCode": "BY",
       "latitude": "4.31231000",
-      "longitude": "6.24091000"
+      "longitude": "6.24091000",
+      "locales": [
+         {
+            "AR": "توون براس"
+         }
+      ]
    },
    {
       "name": "Yenagoa",
       "countryCode": "NG",
       "stateCode": "BY",
       "latitude": "4.92675000",
-      "longitude": "6.26764000"
+      "longitude": "6.26764000",
+      "locales": [
+         {
+            "AR": "يناجوا"
+         }
+      ]
    }
 ]

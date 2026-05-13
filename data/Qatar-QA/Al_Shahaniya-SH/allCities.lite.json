@@ -2,16 +2,31 @@
    {
       "name": "Al Jumaylīyah",
       "countryCode": "QA",
-      "stateCode": "SH"
+      "stateCode": "SH",
+      "locales": [
+         {
+            "AR": "الجميلية"
+         }
+      ]
    },
    {
       "name": "Ash Shīḩānīyah",
       "countryCode": "QA",
-      "stateCode": "SH"
+      "stateCode": "SH",
+      "locales": [
+         {
+            "AR": "الشيحانية"
+         }
+      ]
    },
    {
       "name": "Dukhān",
       "countryCode": "QA",
-      "stateCode": "SH"
+      "stateCode": "SH",
+      "locales": [
+         {
+            "AR": "دخان"
+         }
+      ]
    }
 ]

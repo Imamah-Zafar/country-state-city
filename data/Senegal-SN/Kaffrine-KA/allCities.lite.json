@@ -2,11 +2,21 @@
    {
       "name": "Kaffrine",
       "countryCode": "SN",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "كافرين"
+         }
+      ]
    },
    {
       "name": "Koungheul",
       "countryCode": "SN",
-      "stateCode": "KA"
+      "stateCode": "KA",
+      "locales": [
+         {
+            "AR": "كونغهول"
+         }
+      ]
    }
 ]

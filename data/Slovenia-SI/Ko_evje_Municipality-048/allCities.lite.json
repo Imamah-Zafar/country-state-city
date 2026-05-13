@@ -2,6 +2,11 @@
    {
       "name": "Kočevje",
       "countryCode": "SI",
-      "stateCode": "048"
+      "stateCode": "048",
+      "locales": [
+         {
+            "AR": "كوتشيفجي"
+         }
+      ]
    }
 ]

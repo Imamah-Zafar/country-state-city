@@ -2,31 +2,61 @@
    {
       "name": "Bakan",
       "countryCode": "KH",
-      "stateCode": "15"
+      "stateCode": "15",
+      "locales": [
+         {
+            "AR": "باكان"
+         }
+      ]
    },
    {
       "name": "Krakor",
       "countryCode": "KH",
-      "stateCode": "15"
+      "stateCode": "15",
+      "locales": [
+         {
+            "AR": "كراكور"
+         }
+      ]
    },
    {
       "name": "Pursat",
       "countryCode": "KH",
-      "stateCode": "15"
+      "stateCode": "15",
+      "locales": [
+         {
+            "AR": "بورسات"
+         }
+      ]
    },
    {
       "name": "Sampov Meas",
       "countryCode": "KH",
-      "stateCode": "15"
+      "stateCode": "15",
+      "locales": [
+         {
+            "AR": "سامبوف مياس"
+         }
+      ]
    },
    {
       "name": "Srŏk Kândiĕng",
       "countryCode": "KH",
-      "stateCode": "15"
+      "stateCode": "15",
+      "locales": [
+         {
+            "AR": "سروك كاندينغ"
+         }
+      ]
    },
    {
       "name": "Srŏk Véal Vêng",
       "countryCode": "KH",
-      "stateCode": "15"
+      "stateCode": "15",
+      "locales": [
+         {
+            "AR": "سروك فيال فينج"
+         }
+      ]
    }
 ]

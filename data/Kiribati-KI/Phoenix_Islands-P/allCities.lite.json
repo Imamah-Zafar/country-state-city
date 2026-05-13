@@ -2,6 +2,11 @@
    {
       "name": "Kanton",
       "countryCode": "KI",
-      "stateCode": "P"
+      "stateCode": "P",
+      "locales": [
+         {
+            "AR": "كانتون"
+         }
+      ]
    }
 ]

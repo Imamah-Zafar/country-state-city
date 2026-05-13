@@ -2,6 +2,11 @@
    {
       "name": "Abraham’s Bay",
       "countryCode": "BS",
-      "stateCode": "MG"
+      "stateCode": "MG",
+      "locales": [
+         {
+            "AR": "خليج ابراهيم"
+         }
+      ]
    }
 ]

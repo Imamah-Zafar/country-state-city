@@ -2,11 +2,21 @@
    {
       "name": "Ouésso",
       "countryCode": "CG",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "أويسو"
+         }
+      ]
    },
    {
       "name": "Sémbé",
       "countryCode": "CG",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "سيمبي"
+         }
+      ]
    }
 ]

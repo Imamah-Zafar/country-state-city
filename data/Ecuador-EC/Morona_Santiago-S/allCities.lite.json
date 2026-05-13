@@ -2,21 +2,41 @@
    {
       "name": "Gualaquiza",
       "countryCode": "EC",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "جوالاكويزا"
+         }
+      ]
    },
    {
       "name": "Macas",
       "countryCode": "EC",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "ماكاس"
+         }
+      ]
    },
    {
       "name": "Palora",
       "countryCode": "EC",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "بالورا"
+         }
+      ]
    },
    {
       "name": "Sucúa",
       "countryCode": "EC",
-      "stateCode": "S"
+      "stateCode": "S",
+      "locales": [
+         {
+            "AR": "سكوا"
+         }
+      ]
    }
 ]

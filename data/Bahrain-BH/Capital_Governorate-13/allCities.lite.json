@@ -2,16 +2,31 @@
    {
       "name": "Jidd Ḩafş",
       "countryCode": "BH",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "جد حفص"
+         }
+      ]
    },
    {
       "name": "Manama",
       "countryCode": "BH",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "المنامة"
+         }
+      ]
    },
    {
       "name": "Sitrah",
       "countryCode": "BH",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "سترة"
+         }
+      ]
    }
 ]

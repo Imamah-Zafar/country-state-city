@@ -2,16 +2,31 @@
    {
       "name": "Kangar",
       "countryCode": "MY",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "كانجار"
+         }
+      ]
    },
    {
       "name": "Kuala Perlis",
       "countryCode": "MY",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "كوالا بيرليس"
+         }
+      ]
    },
    {
       "name": "Pantai Cenang",
       "countryCode": "MY",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "بانتاي سينانج"
+         }
+      ]
    }
 ]

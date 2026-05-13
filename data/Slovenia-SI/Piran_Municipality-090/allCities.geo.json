@@ -4,27 +4,47 @@
       "countryCode": "SI",
       "stateCode": "090",
       "latitude": "45.50526000",
-      "longitude": "13.60240000"
+      "longitude": "13.60240000",
+      "locales": [
+         {
+            "AR": "لوسيا"
+         }
+      ]
    },
    {
       "name": "Piran",
       "countryCode": "SI",
       "stateCode": "090",
       "latitude": "45.52778000",
-      "longitude": "13.57056000"
+      "longitude": "13.57056000",
+      "locales": [
+         {
+            "AR": "بيران"
+         }
+      ]
    },
    {
       "name": "Portorož",
       "countryCode": "SI",
       "stateCode": "090",
       "latitude": "45.51429000",
-      "longitude": "13.59206000"
+      "longitude": "13.59206000",
+      "locales": [
+         {
+            "AR": "بورتوروج"
+         }
+      ]
    },
    {
       "name": "Seča",
       "countryCode": "SI",
       "stateCode": "090",
       "latitude": "45.49584000",
-      "longitude": "13.61466000"
+      "longitude": "13.61466000",
+      "locales": [
+         {
+            "AR": "سيكا"
+         }
+      ]
    }
 ]

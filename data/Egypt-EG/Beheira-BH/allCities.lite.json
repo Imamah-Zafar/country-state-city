@@ -2,41 +2,81 @@
    {
       "name": "Abū al Maţāmīr",
       "countryCode": "EG",
-      "stateCode": "BH"
+      "stateCode": "BH",
+      "locales": [
+         {
+            "AR": "أبو المطامير"
+         }
+      ]
    },
    {
       "name": "Ad Dilinjāt",
       "countryCode": "EG",
-      "stateCode": "BH"
+      "stateCode": "BH",
+      "locales": [
+         {
+            "AR": "الدلنجات"
+         }
+      ]
    },
    {
       "name": "Damanhūr",
       "countryCode": "EG",
-      "stateCode": "BH"
+      "stateCode": "BH",
+      "locales": [
+         {
+            "AR": "دمنهور"
+         }
+      ]
    },
    {
       "name": "Idkū",
       "countryCode": "EG",
-      "stateCode": "BH"
+      "stateCode": "BH",
+      "locales": [
+         {
+            "AR": "إدكو"
+         }
+      ]
    },
    {
       "name": "Kafr ad Dawwār",
       "countryCode": "EG",
-      "stateCode": "BH"
+      "stateCode": "BH",
+      "locales": [
+         {
+            "AR": "كفر الدوار"
+         }
+      ]
    },
    {
       "name": "Kawm Ḩamādah",
       "countryCode": "EG",
-      "stateCode": "BH"
+      "stateCode": "BH",
+      "locales": [
+         {
+            "AR": "كوم حمادة"
+         }
+      ]
    },
    {
       "name": "Rosetta",
       "countryCode": "EG",
-      "stateCode": "BH"
+      "stateCode": "BH",
+      "locales": [
+         {
+            "AR": "رشيد"
+         }
+      ]
    },
    {
       "name": "Ḩawsh ‘Īsá",
       "countryCode": "EG",
-      "stateCode": "BH"
+      "stateCode": "BH",
+      "locales": [
+         {
+            "AR": "حوش عيسى"
+         }
+      ]
    }
 ]

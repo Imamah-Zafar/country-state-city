@@ -2,16 +2,31 @@
    {
       "name": "Barishal",
       "countryCode": "PK",
-      "stateCode": "GB"
+      "stateCode": "GB",
+      "locales": [
+         {
+            "AR": "باريشال"
+         }
+      ]
    },
    {
       "name": "Gilgit",
       "countryCode": "PK",
-      "stateCode": "GB"
+      "stateCode": "GB",
+      "locales": [
+         {
+            "AR": "جيلجيت"
+         }
+      ]
    },
    {
       "name": "Skardu",
       "countryCode": "PK",
-      "stateCode": "GB"
+      "stateCode": "GB",
+      "locales": [
+         {
+            "AR": "سكاردو"
+         }
+      ]
    }
 ]

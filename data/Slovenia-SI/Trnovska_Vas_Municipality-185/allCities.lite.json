@@ -2,6 +2,11 @@
    {
       "name": "Trnovska Vas",
       "countryCode": "SI",
-      "stateCode": "185"
+      "stateCode": "185",
+      "locales": [
+         {
+            "AR": "ترنوفسكا فاس"
+         }
+      ]
    }
 ]

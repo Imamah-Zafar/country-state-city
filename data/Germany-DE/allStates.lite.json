@@ -2,81 +2,161 @@
    {
       "name": "Brandenburg",
       "isoCode": "BB",
-      "countryCode": "DE"
+      "countryCode": "DE",
+      "locales": [
+         {
+            "AR": "براندنبورغ"
+         }
+      ]
    },
    {
       "name": "Berlin",
       "isoCode": "BE",
-      "countryCode": "DE"
+      "countryCode": "DE",
+      "locales": [
+         {
+            "AR": "برلين"
+         }
+      ]
    },
    {
       "name": "Baden-Württemberg",
       "isoCode": "BW",
-      "countryCode": "DE"
+      "countryCode": "DE",
+      "locales": [
+         {
+            "AR": "بادن فورتمبيرغ"
+         }
+      ]
    },
    {
       "name": "Bavaria",
       "isoCode": "BY",
-      "countryCode": "DE"
+      "countryCode": "DE",
+      "locales": [
+         {
+            "AR": "بافاريا"
+         }
+      ]
    },
    {
       "name": "Bremen",
       "isoCode": "HB",
-      "countryCode": "DE"
+      "countryCode": "DE",
+      "locales": [
+         {
+            "AR": "بريمن"
+         }
+      ]
    },
    {
       "name": "Hesse",
       "isoCode": "HE",
-      "countryCode": "DE"
+      "countryCode": "DE",
+      "locales": [
+         {
+            "AR": "هيس"
+         }
+      ]
    },
    {
       "name": "Hamburg",
       "isoCode": "HH",
-      "countryCode": "DE"
+      "countryCode": "DE",
+      "locales": [
+         {
+            "AR": "هامبورغ"
+         }
+      ]
    },
    {
       "name": "Mecklenburg-Vorpommern",
       "isoCode": "MV",
-      "countryCode": "DE"
+      "countryCode": "DE",
+      "locales": [
+         {
+            "AR": "مكلنبورغ فوربومرن"
+         }
+      ]
    },
    {
       "name": "Lower Saxony",
       "isoCode": "NI",
-      "countryCode": "DE"
+      "countryCode": "DE",
+      "locales": [
+         {
+            "AR": "ساكسونيا السفلى"
+         }
+      ]
    },
    {
       "name": "North Rhine-Westphalia",
       "isoCode": "NW",
-      "countryCode": "DE"
+      "countryCode": "DE",
+      "locales": [
+         {
+            "AR": "شمال الراين وستفاليا"
+         }
+      ]
    },
    {
       "name": "Rhineland-Palatinate",
       "isoCode": "RP",
-      "countryCode": "DE"
+      "countryCode": "DE",
+      "locales": [
+         {
+            "AR": "راينلاند بالاتينات"
+         }
+      ]
    },
    {
       "name": "Schleswig-Holstein",
       "isoCode": "SH",
-      "countryCode": "DE"
+      "countryCode": "DE",
+      "locales": [
+         {
+            "AR": "شليسفيغ هولشتاين"
+         }
+      ]
    },
    {
       "name": "Saarland",
       "isoCode": "SL",
-      "countryCode": "DE"
+      "countryCode": "DE",
+      "locales": [
+         {
+            "AR": "سارلاند"
+         }
+      ]
    },
    {
       "name": "Saxony",
       "isoCode": "SN",
-      "countryCode": "DE"
+      "countryCode": "DE",
+      "locales": [
+         {
+            "AR": "ساكسونيا"
+         }
+      ]
    },
    {
       "name": "Saxony-Anhalt",
       "isoCode": "ST",
-      "countryCode": "DE"
+      "countryCode": "DE",
+      "locales": [
+         {
+            "AR": "ساكسونيا أنهالت"
+         }
+      ]
    },
    {
       "name": "Thuringia",
       "isoCode": "TH",
-      "countryCode": "DE"
+      "countryCode": "DE",
+      "locales": [
+         {
+            "AR": "تورينجيا"
+         }
+      ]
    }
 ]

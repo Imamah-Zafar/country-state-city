@@ -2,6 +2,11 @@
    {
       "name": "Pārūn",
       "countryCode": "AF",
-      "stateCode": "NUR"
+      "stateCode": "NUR",
+      "locales": [
+         {
+            "AR": "بارون"
+         }
+      ]
    }
 ]

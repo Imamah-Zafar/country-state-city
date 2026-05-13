@@ -2,16 +2,31 @@
    {
       "name": "Bongor",
       "countryCode": "TD",
-      "stateCode": "ME"
+      "stateCode": "ME",
+      "locales": [
+         {
+            "AR": "بونجور"
+         }
+      ]
    },
    {
       "name": "Gounou Gaya",
       "countryCode": "TD",
-      "stateCode": "ME"
+      "stateCode": "ME",
+      "locales": [
+         {
+            "AR": "جونو جايا"
+         }
+      ]
    },
    {
       "name": "Guelendeng",
       "countryCode": "TD",
-      "stateCode": "ME"
+      "stateCode": "ME",
+      "locales": [
+         {
+            "AR": "جيليندينج"
+         }
+      ]
    }
 ]

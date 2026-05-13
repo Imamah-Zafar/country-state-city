@@ -4,48 +4,83 @@
       "countryCode": "VN",
       "stateCode": "39",
       "latitude": "10.94469000",
-      "longitude": "106.82432000"
+      "longitude": "106.82432000",
+      "locales": [
+         {
+            "AR": "بين هوا"
+         }
+      ]
    },
    {
       "name": "Huyện Long Thành",
       "countryCode": "VN",
       "stateCode": "39",
       "latitude": "10.76162000",
-      "longitude": "107.02688000"
+      "longitude": "107.02688000",
+      "locales": [
+         {
+            "AR": "هوين لونج ثانه"
+         }
+      ]
    },
    {
       "name": "Huyện Thống Nhất",
       "countryCode": "VN",
       "stateCode": "39",
       "latitude": "10.97764000",
-      "longitude": "107.15909000"
+      "longitude": "107.15909000",
+      "locales": [
+         {
+            "AR": "هوين ثونج نهات"
+         }
+      ]
    },
    {
       "name": "Huyện Trảng Bom",
       "countryCode": "VN",
       "stateCode": "39",
       "latitude": "10.96624000",
-      "longitude": "107.03614000"
+      "longitude": "107.03614000",
+      "locales": [
+         {
+            "AR": "هوين ترانج بوم"
+         }
+      ]
    },
    {
       "name": "Huyện Tân Phú",
       "countryCode": "VN",
       "stateCode": "39",
       "latitude": "11.39867000",
-      "longitude": "107.39976000"
+      "longitude": "107.39976000",
+      "locales": [
+         {
+            "AR": "هوين تان فو"
+         }
+      ]
    },
    {
       "name": "Huyện Vĩnh Cửu",
       "countryCode": "VN",
       "stateCode": "39",
       "latitude": "11.25725000",
-      "longitude": "107.02773000"
+      "longitude": "107.02773000",
+      "locales": [
+         {
+            "AR": "هوين فينه كو"
+         }
+      ]
    },
    {
       "name": "Huyện Định Quán",
       "countryCode": "VN",
       "stateCode": "39",
       "latitude": "11.21866000",
-      "longitude": "107.33959000"
+      "longitude": "107.33959000",
+      "locales": [
+         {
+            "AR": "هوين دينه كوان"
+         }
+      ]
    }
 ]

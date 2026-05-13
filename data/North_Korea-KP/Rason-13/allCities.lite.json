@@ -2,11 +2,21 @@
    {
       "name": "Sŏnbong",
       "countryCode": "KP",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "سينبونج"
+         }
+      ]
    },
    {
       "name": "Ungsang-nodongjagu",
       "countryCode": "KP",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "أونجسانج نودونججاجو"
+         }
+      ]
    }
 ]

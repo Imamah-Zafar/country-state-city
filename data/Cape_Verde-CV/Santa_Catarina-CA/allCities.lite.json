@@ -2,6 +2,11 @@
    {
       "name": "Assomada",
       "countryCode": "CV",
-      "stateCode": "CA"
+      "stateCode": "CA",
+      "locales": [
+         {
+            "AR": "أسومادا"
+         }
+      ]
    }
 ]

@@ -4,55 +4,95 @@
       "countryCode": "TR",
       "stateCode": "81",
       "latitude": "41.08663000",
-      "longitude": "31.11623000"
+      "longitude": "31.11623000",
+      "locales": [
+         {
+            "AR": "أكشاكوكا"
+         }
+      ]
    },
    {
       "name": "Cumayeri İlçesi",
       "countryCode": "TR",
       "stateCode": "81",
       "latitude": "40.88176000",
-      "longitude": "30.94094000"
+      "longitude": "30.94094000",
+      "locales": [
+         {
+            "AR": "كومايري إلسيسي"
+         }
+      ]
    },
    {
       "name": "Düzce",
       "countryCode": "TR",
       "stateCode": "81",
       "latitude": "40.83889000",
-      "longitude": "31.16389000"
+      "longitude": "31.16389000",
+      "locales": [
+         {
+            "AR": "دوزجي"
+         }
+      ]
    },
    {
       "name": "Gölyaka İlçesi",
       "countryCode": "TR",
       "stateCode": "81",
       "latitude": "40.78644000",
-      "longitude": "31.00276000"
+      "longitude": "31.00276000",
+      "locales": [
+         {
+            "AR": "جولياكا إلسيسي"
+         }
+      ]
    },
    {
       "name": "Gümüşova İlçesi",
       "countryCode": "TR",
       "stateCode": "81",
       "latitude": "40.85640000",
-      "longitude": "30.94935000"
+      "longitude": "30.94935000",
+      "locales": [
+         {
+            "AR": "جوموسوفا إلسيسي"
+         }
+      ]
    },
    {
       "name": "Kaynaşlı İlçesi",
       "countryCode": "TR",
       "stateCode": "81",
       "latitude": "40.77908000",
-      "longitude": "31.31135000"
+      "longitude": "31.31135000",
+      "locales": [
+         {
+            "AR": "Kaynaşlı ılçesi"
+         }
+      ]
    },
    {
       "name": "Yığılca İlçesi",
       "countryCode": "TR",
       "stateCode": "81",
       "latitude": "40.96497000",
-      "longitude": "31.45672000"
+      "longitude": "31.45672000",
+      "locales": [
+         {
+            "AR": "يجيلكا إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Çilimli İlçesi",
       "countryCode": "TR",
       "stateCode": "81",
       "latitude": "40.90267000",
-      "longitude": "31.05913000"
+      "longitude": "31.05913000",
+      "locales": [
+         {
+            "AR": "جيليملي إلتشيسي"
+         }
+      ]
    }
 ]

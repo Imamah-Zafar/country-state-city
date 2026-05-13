@@ -2,21 +2,41 @@
    {
       "name": "Lugu",
       "countryCode": "TW",
-      "stateCode": "NAN"
+      "stateCode": "NAN",
+      "locales": [
+         {
+            "AR": "لوغو"
+         }
+      ]
    },
    {
       "name": "Nantou",
       "countryCode": "TW",
-      "stateCode": "NAN"
+      "stateCode": "NAN",
+      "locales": [
+         {
+            "AR": "نانتو"
+         }
+      ]
    },
    {
       "name": "Puli",
       "countryCode": "TW",
-      "stateCode": "NAN"
+      "stateCode": "NAN",
+      "locales": [
+         {
+            "AR": "بولي"
+         }
+      ]
    },
    {
       "name": "Zhongxing New Village",
       "countryCode": "TW",
-      "stateCode": "NAN"
+      "stateCode": "NAN",
+      "locales": [
+         {
+            "AR": "قرية تشونغ شينغ الجديدة"
+         }
+      ]
    }
 ]

@@ -2,36 +2,71 @@
    {
       "name": "Behchokǫ̀",
       "countryCode": "CA",
-      "stateCode": "NT"
+      "stateCode": "NT",
+      "locales": [
+         {
+            "AR": "بهشوك ̀"
+         }
+      ]
    },
    {
       "name": "Fort McPherson",
       "countryCode": "CA",
-      "stateCode": "NT"
+      "stateCode": "NT",
+      "locales": [
+         {
+            "AR": "فورت ماكفرسون"
+         }
+      ]
    },
    {
       "name": "Fort Smith",
       "countryCode": "CA",
-      "stateCode": "NT"
+      "stateCode": "NT",
+      "locales": [
+         {
+            "AR": "فورت سميث"
+         }
+      ]
    },
    {
       "name": "Hay River",
       "countryCode": "CA",
-      "stateCode": "NT"
+      "stateCode": "NT",
+      "locales": [
+         {
+            "AR": "نهر هاي"
+         }
+      ]
    },
    {
       "name": "Inuvik",
       "countryCode": "CA",
-      "stateCode": "NT"
+      "stateCode": "NT",
+      "locales": [
+         {
+            "AR": "اينوفيك"
+         }
+      ]
    },
    {
       "name": "Norman Wells",
       "countryCode": "CA",
-      "stateCode": "NT"
+      "stateCode": "NT",
+      "locales": [
+         {
+            "AR": "نورمان ويلز"
+         }
+      ]
    },
    {
       "name": "Yellowknife",
       "countryCode": "CA",
-      "stateCode": "NT"
+      "stateCode": "NT",
+      "locales": [
+         {
+            "AR": "يلونايف"
+         }
+      ]
    }
 ]

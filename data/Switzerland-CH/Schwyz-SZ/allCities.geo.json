@@ -4,223 +4,383 @@
       "countryCode": "CH",
       "stateCode": "SZ",
       "latitude": "47.18994000",
-      "longitude": "8.83823000"
+      "longitude": "8.83823000",
+      "locales": [
+         {
+            "AR": "ألتندورف"
+         }
+      ]
    },
    {
       "name": "Arth",
       "countryCode": "CH",
       "stateCode": "SZ",
       "latitude": "47.06337000",
-      "longitude": "8.52349000"
+      "longitude": "8.52349000",
+      "locales": [
+         {
+            "AR": "آرث"
+         }
+      ]
    },
    {
       "name": "Bezirk Einsiedeln",
       "countryCode": "CH",
       "stateCode": "SZ",
       "latitude": "47.10792000",
-      "longitude": "8.76010000"
+      "longitude": "8.76010000",
+      "locales": [
+         {
+            "AR": "بيزيرك اينزيدلن"
+         }
+      ]
    },
    {
       "name": "Bezirk Gersau",
       "countryCode": "CH",
       "stateCode": "SZ",
       "latitude": "47.00800000",
-      "longitude": "8.51678000"
+      "longitude": "8.51678000",
+      "locales": [
+         {
+            "AR": "بيزيرك جيرساو"
+         }
+      ]
    },
    {
       "name": "Bezirk Höfe",
       "countryCode": "CH",
       "stateCode": "SZ",
       "latitude": "47.19043000",
-      "longitude": "8.73960000"
+      "longitude": "8.73960000",
+      "locales": [
+         {
+            "AR": "بيزيرك هوفي"
+         }
+      ]
    },
    {
       "name": "Bezirk Küssnacht",
       "countryCode": "CH",
       "stateCode": "SZ",
       "latitude": "47.08611000",
-      "longitude": "8.44444000"
+      "longitude": "8.44444000",
+      "locales": [
+         {
+            "AR": "بيزيرك كوسناخت"
+         }
+      ]
    },
    {
       "name": "Bezirk March",
       "countryCode": "CH",
       "stateCode": "SZ",
       "latitude": "47.16128000",
-      "longitude": "8.91103000"
+      "longitude": "8.91103000",
+      "locales": [
+         {
+            "AR": "بيزيرك مارس"
+         }
+      ]
    },
    {
       "name": "Bezirk Schwyz",
       "countryCode": "CH",
       "stateCode": "SZ",
       "latitude": "47.02814000",
-      "longitude": "8.63619000"
+      "longitude": "8.63619000",
+      "locales": [
+         {
+            "AR": "بيزيرك شويز"
+         }
+      ]
    },
    {
       "name": "Bäch",
       "countryCode": "CH",
       "stateCode": "SZ",
       "latitude": "47.20388000",
-      "longitude": "8.73224000"
+      "longitude": "8.73224000",
+      "locales": [
+         {
+            "AR": "باخ"
+         }
+      ]
    },
    {
       "name": "Einsiedeln",
       "countryCode": "CH",
       "stateCode": "SZ",
       "latitude": "47.12849000",
-      "longitude": "8.74735000"
+      "longitude": "8.74735000",
+      "locales": [
+         {
+            "AR": "اينزيدلن"
+         }
+      ]
    },
    {
       "name": "Feusisberg",
       "countryCode": "CH",
       "stateCode": "SZ",
       "latitude": "47.18707000",
-      "longitude": "8.74724000"
+      "longitude": "8.74724000",
+      "locales": [
+         {
+            "AR": "فيوسيسبيرج"
+         }
+      ]
    },
    {
       "name": "Freienbach",
       "countryCode": "CH",
       "stateCode": "SZ",
       "latitude": "47.20534000",
-      "longitude": "8.75842000"
+      "longitude": "8.75842000",
+      "locales": [
+         {
+            "AR": "فراينباخ"
+         }
+      ]
    },
    {
       "name": "Gersau",
       "countryCode": "CH",
       "stateCode": "SZ",
       "latitude": "46.99419000",
-      "longitude": "8.52500000"
+      "longitude": "8.52500000",
+      "locales": [
+         {
+            "AR": "جيرساو"
+         }
+      ]
    },
    {
       "name": "Goldau",
       "countryCode": "CH",
       "stateCode": "SZ",
       "latitude": "47.04761000",
-      "longitude": "8.54616000"
+      "longitude": "8.54616000",
+      "locales": [
+         {
+            "AR": "جولداو"
+         }
+      ]
    },
    {
       "name": "Ibach",
       "countryCode": "CH",
       "stateCode": "SZ",
       "latitude": "47.01105000",
-      "longitude": "8.64538000"
+      "longitude": "8.64538000",
+      "locales": [
+         {
+            "AR": "إيباخ"
+         }
+      ]
    },
    {
       "name": "Ingenbohl",
       "countryCode": "CH",
       "stateCode": "SZ",
       "latitude": "46.99880000",
-      "longitude": "8.61529000"
+      "longitude": "8.61529000",
+      "locales": [
+         {
+            "AR": "إنجينبول"
+         }
+      ]
    },
    {
       "name": "Küssnacht",
       "countryCode": "CH",
       "stateCode": "SZ",
       "latitude": "47.08557000",
-      "longitude": "8.44206000"
+      "longitude": "8.44206000",
+      "locales": [
+         {
+            "AR": "كوسناخت"
+         }
+      ]
    },
    {
       "name": "Lachen",
       "countryCode": "CH",
       "stateCode": "SZ",
       "latitude": "47.19224000",
-      "longitude": "8.85324000"
+      "longitude": "8.85324000",
+      "locales": [
+         {
+            "AR": "لاشين"
+         }
+      ]
    },
    {
       "name": "Muotathal",
       "countryCode": "CH",
       "stateCode": "SZ",
       "latitude": "46.97676000",
-      "longitude": "8.76499000"
+      "longitude": "8.76499000",
+      "locales": [
+         {
+            "AR": "موتاثال"
+         }
+      ]
    },
    {
       "name": "Pfäffikon",
       "countryCode": "CH",
       "stateCode": "SZ",
       "latitude": "47.20109000",
-      "longitude": "8.77816000"
+      "longitude": "8.77816000",
+      "locales": [
+         {
+            "AR": "بفافيكون"
+         }
+      ]
    },
    {
       "name": "Reichenburg",
       "countryCode": "CH",
       "stateCode": "SZ",
       "latitude": "47.17097000",
-      "longitude": "8.97704000"
+      "longitude": "8.97704000",
+      "locales": [
+         {
+            "AR": "رايشنبرج"
+         }
+      ]
    },
    {
       "name": "Rothenthurm",
       "countryCode": "CH",
       "stateCode": "SZ",
       "latitude": "47.10420000",
-      "longitude": "8.67585000"
+      "longitude": "8.67585000",
+      "locales": [
+         {
+            "AR": "روثنثورم"
+         }
+      ]
    },
    {
       "name": "Sattel",
       "countryCode": "CH",
       "stateCode": "SZ",
       "latitude": "47.08246000",
-      "longitude": "8.63565000"
+      "longitude": "8.63565000",
+      "locales": [
+         {
+            "AR": "ساتيل"
+         }
+      ]
    },
    {
       "name": "Schindellegi",
       "countryCode": "CH",
       "stateCode": "SZ",
       "latitude": "47.17460000",
-      "longitude": "8.71345000"
+      "longitude": "8.71345000",
+      "locales": [
+         {
+            "AR": "شندليجي"
+         }
+      ]
    },
    {
       "name": "Schwyz",
       "countryCode": "CH",
       "stateCode": "SZ",
       "latitude": "47.02076000",
-      "longitude": "8.65414000"
+      "longitude": "8.65414000",
+      "locales": [
+         {
+            "AR": "شفيتس"
+         }
+      ]
    },
    {
       "name": "Schübelbach",
       "countryCode": "CH",
       "stateCode": "SZ",
       "latitude": "47.17326000",
-      "longitude": "8.92811000"
+      "longitude": "8.92811000",
+      "locales": [
+         {
+            "AR": "شوبيلباخ"
+         }
+      ]
    },
    {
       "name": "Siebnen",
       "countryCode": "CH",
       "stateCode": "SZ",
       "latitude": "47.17449000",
-      "longitude": "8.89781000"
+      "longitude": "8.89781000",
+      "locales": [
+         {
+            "AR": "سيبنن"
+         }
+      ]
    },
    {
       "name": "Steinen",
       "countryCode": "CH",
       "stateCode": "SZ",
       "latitude": "47.04975000",
-      "longitude": "8.61214000"
+      "longitude": "8.61214000",
+      "locales": [
+         {
+            "AR": "ستاينن"
+         }
+      ]
    },
    {
       "name": "Tuggen",
       "countryCode": "CH",
       "stateCode": "SZ",
       "latitude": "47.20291000",
-      "longitude": "8.94896000"
+      "longitude": "8.94896000",
+      "locales": [
+         {
+            "AR": "توجن"
+         }
+      ]
    },
    {
       "name": "Unteriberg",
       "countryCode": "CH",
       "stateCode": "SZ",
       "latitude": "47.06258000",
-      "longitude": "8.80520000"
+      "longitude": "8.80520000",
+      "locales": [
+         {
+            "AR": "Unteriberg"
+         }
+      ]
    },
    {
       "name": "Vorderthal",
       "countryCode": "CH",
       "stateCode": "SZ",
       "latitude": "47.12172000",
-      "longitude": "8.90225000"
+      "longitude": "8.90225000",
+      "locales": [
+         {
+            "AR": "فوردرثال"
+         }
+      ]
    },
    {
       "name": "Wollerau",
       "countryCode": "CH",
       "stateCode": "SZ",
       "latitude": "47.19478000",
-      "longitude": "8.71903000"
+      "longitude": "8.71903000",
+      "locales": [
+         {
+            "AR": "وليرو"
+         }
+      ]
    }
 ]

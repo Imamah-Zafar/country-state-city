@@ -2,11 +2,21 @@
    {
       "name": "Belokany",
       "countryCode": "AZ",
-      "stateCode": "BAL"
+      "stateCode": "BAL",
+      "locales": [
+         {
+            "AR": "بيلوكاني"
+         }
+      ]
    },
    {
       "name": "Qabaqçöl",
       "countryCode": "AZ",
-      "stateCode": "BAL"
+      "stateCode": "BAL",
+      "locales": [
+         {
+            "AR": "قبقجول"
+         }
+      ]
    }
 ]

@@ -2,11 +2,21 @@
    {
       "name": "Kavaratti",
       "countryCode": "IN",
-      "stateCode": "LD"
+      "stateCode": "LD",
+      "locales": [
+         {
+            "AR": "كافاراتي"
+         }
+      ]
    },
    {
       "name": "Lakshadweep",
       "countryCode": "IN",
-      "stateCode": "LD"
+      "stateCode": "LD",
+      "locales": [
+         {
+            "AR": "لاكشادويب"
+         }
+      ]
    }
 ]

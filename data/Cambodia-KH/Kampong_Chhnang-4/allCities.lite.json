@@ -2,26 +2,51 @@
    {
       "name": "Baribour",
       "countryCode": "KH",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "باريبور"
+         }
+      ]
    },
    {
       "name": "Kampong Chhnang",
       "countryCode": "KH",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "كامبونج شنانج"
+         }
+      ]
    },
    {
       "name": "Rolea B'ier",
       "countryCode": "KH",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "روليا بيير"
+         }
+      ]
    },
    {
       "name": "Srŏk Chol Kiri",
       "countryCode": "KH",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "سروك تشول كيري"
+         }
+      ]
    },
    {
       "name": "Srŏk Sameakki Mean Chey",
       "countryCode": "KH",
-      "stateCode": "4"
+      "stateCode": "4",
+      "locales": [
+         {
+            "AR": "Srŏk Sameakki يعني تشي"
+         }
+      ]
    }
 ]

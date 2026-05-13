@@ -2,16 +2,31 @@
    {
       "name": "Guilmaro",
       "countryCode": "BJ",
-      "stateCode": "AK"
+      "stateCode": "AK",
+      "locales": [
+         {
+            "AR": "جيلمارو"
+         }
+      ]
    },
    {
       "name": "Natitingou",
       "countryCode": "BJ",
-      "stateCode": "AK"
+      "stateCode": "AK",
+      "locales": [
+         {
+            "AR": "ناتيتنغو"
+         }
+      ]
    },
    {
       "name": "Tanguieta",
       "countryCode": "BJ",
-      "stateCode": "AK"
+      "stateCode": "AK",
+      "locales": [
+         {
+            "AR": "تانجويتا"
+         }
+      ]
    }
 ]

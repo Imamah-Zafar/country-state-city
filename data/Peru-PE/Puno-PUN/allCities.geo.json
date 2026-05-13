@@ -4,188 +4,323 @@
       "countryCode": "PE",
       "stateCode": "PUN",
       "latitude": "-15.68333000",
-      "longitude": "-70.15000000"
+      "longitude": "-70.15000000",
+      "locales": [
+         {
+            "AR": "أتونكولا"
+         }
+      ]
    },
    {
       "name": "Ayaviri",
       "countryCode": "PE",
       "stateCode": "PUN",
       "latitude": "-14.88639000",
-      "longitude": "-70.58889000"
+      "longitude": "-70.58889000",
+      "locales": [
+         {
+            "AR": "أيافيري"
+         }
+      ]
    },
    {
       "name": "Azángaro",
       "countryCode": "PE",
       "stateCode": "PUN",
       "latitude": "-14.90843000",
-      "longitude": "-70.19616000"
+      "longitude": "-70.19616000",
+      "locales": [
+         {
+            "AR": "أزانجارو"
+         }
+      ]
    },
    {
       "name": "Desaguadero",
       "countryCode": "PE",
       "stateCode": "PUN",
       "latitude": "-16.56556000",
-      "longitude": "-69.04167000"
+      "longitude": "-69.04167000",
+      "locales": [
+         {
+            "AR": "ديساجواديرو"
+         }
+      ]
    },
    {
       "name": "El Collao",
       "countryCode": "PE",
       "stateCode": "PUN",
       "latitude": "-16.72641000",
-      "longitude": "-69.75515000"
+      "longitude": "-69.75515000",
+      "locales": [
+         {
+            "AR": "الكولاو"
+         }
+      ]
    },
    {
       "name": "Hacienda Huancane",
       "countryCode": "PE",
       "stateCode": "PUN",
       "latitude": "-15.82327000",
-      "longitude": "-70.88540000"
+      "longitude": "-70.88540000",
+      "locales": [
+         {
+            "AR": "هاسيندا هوانكان"
+         }
+      ]
    },
    {
       "name": "Ilave",
       "countryCode": "PE",
       "stateCode": "PUN",
       "latitude": "-16.08333000",
-      "longitude": "-69.66667000"
+      "longitude": "-69.66667000",
+      "locales": [
+         {
+            "AR": "إيلاف"
+         }
+      ]
    },
    {
       "name": "Juli",
       "countryCode": "PE",
       "stateCode": "PUN",
       "latitude": "-16.21667000",
-      "longitude": "-69.45000000"
+      "longitude": "-69.45000000",
+      "locales": [
+         {
+            "AR": "جولي"
+         }
+      ]
    },
    {
       "name": "Juliaca",
       "countryCode": "PE",
       "stateCode": "PUN",
       "latitude": "-15.50000000",
-      "longitude": "-70.13333000"
+      "longitude": "-70.13333000",
+      "locales": [
+         {
+            "AR": "جولياكا"
+         }
+      ]
    },
    {
       "name": "La Rinconada",
       "countryCode": "PE",
       "stateCode": "PUN",
       "latitude": "-14.63126000",
-      "longitude": "-69.44638000"
+      "longitude": "-69.44638000",
+      "locales": [
+         {
+            "AR": "لا رينكونادا"
+         }
+      ]
    },
    {
       "name": "Lampa",
       "countryCode": "PE",
       "stateCode": "PUN",
       "latitude": "-15.35000000",
-      "longitude": "-70.36667000"
+      "longitude": "-70.36667000",
+      "locales": [
+         {
+            "AR": "لامبا"
+         }
+      ]
    },
    {
       "name": "Macusani",
       "countryCode": "PE",
       "stateCode": "PUN",
       "latitude": "-14.08333000",
-      "longitude": "-70.43333000"
+      "longitude": "-70.43333000",
+      "locales": [
+         {
+            "AR": "ماكوساني"
+         }
+      ]
    },
    {
       "name": "Provincia de Azángaro",
       "countryCode": "PE",
       "stateCode": "PUN",
       "latitude": "-14.83333000",
-      "longitude": "-70.16667000"
+      "longitude": "-70.16667000",
+      "locales": [
+         {
+            "AR": "مقاطعة أزانغارو"
+         }
+      ]
    },
    {
       "name": "Provincia de Carabaya",
       "countryCode": "PE",
       "stateCode": "PUN",
       "latitude": "-13.83333000",
-      "longitude": "-70.25000000"
+      "longitude": "-70.25000000",
+      "locales": [
+         {
+            "AR": "مقاطعة كارابايا"
+         }
+      ]
    },
    {
       "name": "Provincia de Chucuito",
       "countryCode": "PE",
       "stateCode": "PUN",
       "latitude": "-16.60545000",
-      "longitude": "-69.35761000"
+      "longitude": "-69.35761000",
+      "locales": [
+         {
+            "AR": "مقاطعة تشوكيتو"
+         }
+      ]
    },
    {
       "name": "Provincia de Huancané",
       "countryCode": "PE",
       "stateCode": "PUN",
       "latitude": "-15.16667000",
-      "longitude": "-69.58333000"
+      "longitude": "-69.58333000",
+      "locales": [
+         {
+            "AR": "مقاطعة هوانكاني"
+         }
+      ]
    },
    {
       "name": "Provincia de Lampa",
       "countryCode": "PE",
       "stateCode": "PUN",
       "latitude": "-15.41667000",
-      "longitude": "-70.58333000"
+      "longitude": "-70.58333000",
+      "locales": [
+         {
+            "AR": "مقاطعة دي لامبا"
+         }
+      ]
    },
    {
       "name": "Provincia de Melgar",
       "countryCode": "PE",
       "stateCode": "PUN",
       "latitude": "-14.75000000",
-      "longitude": "-70.75000000"
+      "longitude": "-70.75000000",
+      "locales": [
+         {
+            "AR": "مقاطعة دي ميلغار"
+         }
+      ]
    },
    {
       "name": "Provincia de Puno",
       "countryCode": "PE",
       "stateCode": "PUN",
       "latitude": "-16.00000000",
-      "longitude": "-70.00000000"
+      "longitude": "-70.00000000",
+      "locales": [
+         {
+            "AR": "مقاطعة دي بونو"
+         }
+      ]
    },
    {
       "name": "Provincia de Sandia",
       "countryCode": "PE",
       "stateCode": "PUN",
       "latitude": "-13.83333000",
-      "longitude": "-69.33333000"
+      "longitude": "-69.33333000",
+      "locales": [
+         {
+            "AR": "مقاطعة سانديا"
+         }
+      ]
    },
    {
       "name": "Puno",
       "countryCode": "PE",
       "stateCode": "PUN",
       "latitude": "-15.84220000",
-      "longitude": "-70.01990000"
+      "longitude": "-70.01990000",
+      "locales": [
+         {
+            "AR": "بونو"
+         }
+      ]
    },
    {
       "name": "San Antonio De Putina",
       "countryCode": "PE",
       "stateCode": "PUN",
       "latitude": "-14.71175000",
-      "longitude": "-69.61559000"
+      "longitude": "-69.61559000",
+      "locales": [
+         {
+            "AR": "سان أنطونيو دي بوتينا"
+         }
+      ]
    },
    {
       "name": "San Roman",
       "countryCode": "PE",
       "stateCode": "PUN",
       "latitude": "-15.83333000",
-      "longitude": "-70.50000000"
+      "longitude": "-70.50000000",
+      "locales": [
+         {
+            "AR": "سان رومان"
+         }
+      ]
    },
    {
       "name": "Santa Lucía",
       "countryCode": "PE",
       "stateCode": "PUN",
       "latitude": "-15.69788000",
-      "longitude": "-70.60610000"
+      "longitude": "-70.60610000",
+      "locales": [
+         {
+            "AR": "سانتا لوسيا"
+         }
+      ]
    },
    {
       "name": "Taquile",
       "countryCode": "PE",
       "stateCode": "PUN",
       "latitude": "-15.76667000",
-      "longitude": "-69.68333000"
+      "longitude": "-69.68333000",
+      "locales": [
+         {
+            "AR": "تاكويل"
+         }
+      ]
    },
    {
       "name": "Yunguyo",
       "countryCode": "PE",
       "stateCode": "PUN",
       "latitude": "-16.25000000",
-      "longitude": "-69.08333000"
+      "longitude": "-69.08333000",
+      "locales": [
+         {
+            "AR": "يونجويو"
+         }
+      ]
    },
    {
       "name": "Ñuñoa",
       "countryCode": "PE",
       "stateCode": "PUN",
       "latitude": "-14.47788000",
-      "longitude": "-70.63583000"
+      "longitude": "-70.63583000",
+      "locales": [
+         {
+            "AR": "نونيوا"
+         }
+      ]
    }
 ]

@@ -4,132 +4,227 @@
       "countryCode": "PE",
       "stateCode": "ICA",
       "latitude": "-13.40985000",
-      "longitude": "-76.13235000"
+      "longitude": "-76.13235000",
+      "locales": [
+         {
+            "AR": "تشينتشا ألتا"
+         }
+      ]
    },
    {
       "name": "Ica",
       "countryCode": "PE",
       "stateCode": "ICA",
       "latitude": "-14.06777000",
-      "longitude": "-75.72861000"
+      "longitude": "-75.72861000",
+      "locales": [
+         {
+            "AR": "إيكا"
+         }
+      ]
    },
    {
       "name": "Los Aquijes",
       "countryCode": "PE",
       "stateCode": "ICA",
       "latitude": "-14.09667000",
-      "longitude": "-75.69083000"
+      "longitude": "-75.69083000",
+      "locales": [
+         {
+            "AR": "لوس أكويخيس"
+         }
+      ]
    },
    {
       "name": "Minas de Marcona",
       "countryCode": "PE",
       "stateCode": "ICA",
       "latitude": "-15.21194000",
-      "longitude": "-75.11028000"
+      "longitude": "-75.11028000",
+      "locales": [
+         {
+            "AR": "ميناس دي ماركونا"
+         }
+      ]
    },
    {
       "name": "Nazca",
       "countryCode": "PE",
       "stateCode": "ICA",
       "latitude": "-14.83098000",
-      "longitude": "-74.93895000"
+      "longitude": "-74.93895000",
+      "locales": [
+         {
+            "AR": "نازكا"
+         }
+      ]
    },
    {
       "name": "Palpa",
       "countryCode": "PE",
       "stateCode": "ICA",
       "latitude": "-14.53361000",
-      "longitude": "-75.18556000"
+      "longitude": "-75.18556000",
+      "locales": [
+         {
+            "AR": "بالبا"
+         }
+      ]
    },
    {
       "name": "Paracas",
       "countryCode": "PE",
       "stateCode": "ICA",
       "latitude": "-13.86667000",
-      "longitude": "-76.26667000"
+      "longitude": "-76.26667000",
+      "locales": [
+         {
+            "AR": "باراكاس"
+         }
+      ]
    },
    {
       "name": "Pisco",
       "countryCode": "PE",
       "stateCode": "ICA",
       "latitude": "-13.71029000",
-      "longitude": "-76.20538000"
+      "longitude": "-76.20538000",
+      "locales": [
+         {
+            "AR": "بيسكو"
+         }
+      ]
    },
    {
       "name": "Provincia de Chincha",
       "countryCode": "PE",
       "stateCode": "ICA",
       "latitude": "-13.31791000",
-      "longitude": "-75.93930000"
+      "longitude": "-75.93930000",
+      "locales": [
+         {
+            "AR": "مقاطعة دي تشينشا"
+         }
+      ]
    },
    {
       "name": "Provincia de Ica",
       "countryCode": "PE",
       "stateCode": "ICA",
       "latitude": "-14.33861000",
-      "longitude": "-75.64833000"
+      "longitude": "-75.64833000",
+      "locales": [
+         {
+            "AR": "مقاطعة دي إيكا"
+         }
+      ]
    },
    {
       "name": "Provincia de Nazca",
       "countryCode": "PE",
       "stateCode": "ICA",
       "latitude": "-15.00000000",
-      "longitude": "-75.08333000"
+      "longitude": "-75.08333000",
+      "locales": [
+         {
+            "AR": "مقاطعة نازكا"
+         }
+      ]
    },
    {
       "name": "Provincia de Palpa",
       "countryCode": "PE",
       "stateCode": "ICA",
       "latitude": "-14.41667000",
-      "longitude": "-75.16667000"
+      "longitude": "-75.16667000",
+      "locales": [
+         {
+            "AR": "مقاطعة دي بالبا"
+         }
+      ]
    },
    {
       "name": "Provincia de Pisco",
       "countryCode": "PE",
       "stateCode": "ICA",
       "latitude": "-13.80377000",
-      "longitude": "-75.94264000"
+      "longitude": "-75.94264000",
+      "locales": [
+         {
+            "AR": "مقاطعة دي بيسكو"
+         }
+      ]
    },
    {
       "name": "Río Grande",
       "countryCode": "PE",
       "stateCode": "ICA",
       "latitude": "-14.51600000",
-      "longitude": "-75.19933000"
+      "longitude": "-75.19933000",
+      "locales": [
+         {
+            "AR": "ريو غراندي"
+         }
+      ]
    },
    {
       "name": "San Clemente",
       "countryCode": "PE",
       "stateCode": "ICA",
       "latitude": "-13.66667000",
-      "longitude": "-76.15000000"
+      "longitude": "-76.15000000",
+      "locales": [
+         {
+            "AR": "سان كليمنتي"
+         }
+      ]
    },
    {
       "name": "San Juan Bautista",
       "countryCode": "PE",
       "stateCode": "ICA",
       "latitude": "-14.01083000",
-      "longitude": "-75.73583000"
+      "longitude": "-75.73583000",
+      "locales": [
+         {
+            "AR": "سان خوان باوتيستا"
+         }
+      ]
    },
    {
       "name": "Santiago",
       "countryCode": "PE",
       "stateCode": "ICA",
       "latitude": "-14.18469000",
-      "longitude": "-75.71124000"
+      "longitude": "-75.71124000",
+      "locales": [
+         {
+            "AR": "سانتياغو"
+         }
+      ]
    },
    {
       "name": "Subtanjalla",
       "countryCode": "PE",
       "stateCode": "ICA",
       "latitude": "-14.01889000",
-      "longitude": "-75.75806000"
+      "longitude": "-75.75806000",
+      "locales": [
+         {
+            "AR": "سوبتانجالا"
+         }
+      ]
    },
    {
       "name": "Villa Tupac Amaru",
       "countryCode": "PE",
       "stateCode": "ICA",
       "latitude": "-13.71135000",
-      "longitude": "-76.14980000"
+      "longitude": "-76.14980000",
+      "locales": [
+         {
+            "AR": "فيلا توباك أمارو"
+         }
+      ]
    }
 ]

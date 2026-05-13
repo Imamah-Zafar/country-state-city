@@ -2,61 +2,121 @@
    {
       "name": "Brestovac",
       "countryCode": "HR",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "بريستوفاك"
+         }
+      ]
    },
    {
       "name": "Grad Pakrac",
       "countryCode": "HR",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "جراد باكراك"
+         }
+      ]
    },
    {
       "name": "Grad Požega",
       "countryCode": "HR",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "جراد بوزيجا"
+         }
+      ]
    },
    {
       "name": "Jakšić",
       "countryCode": "HR",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "جاكشيتش"
+         }
+      ]
    },
    {
       "name": "Kaptol",
       "countryCode": "HR",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "كابتول"
+         }
+      ]
    },
    {
       "name": "Kutjevo",
       "countryCode": "HR",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "كوتجيفو"
+         }
+      ]
    },
    {
       "name": "Lipik",
       "countryCode": "HR",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "ليبيك"
+         }
+      ]
    },
    {
       "name": "Pakrac",
       "countryCode": "HR",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "باكراك"
+         }
+      ]
    },
    {
       "name": "Pleternica",
       "countryCode": "HR",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "بليتيرنيكا"
+         }
+      ]
    },
    {
       "name": "Požega",
       "countryCode": "HR",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "بوزيجا"
+         }
+      ]
    },
    {
       "name": "Velika",
       "countryCode": "HR",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "فيليكا"
+         }
+      ]
    },
    {
       "name": "Vidovci",
       "countryCode": "HR",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "فيدوفسي"
+         }
+      ]
    }
 ]

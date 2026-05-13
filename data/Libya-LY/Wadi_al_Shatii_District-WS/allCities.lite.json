@@ -2,11 +2,21 @@
    {
       "name": "Brak",
       "countryCode": "LY",
-      "stateCode": "WS"
+      "stateCode": "WS",
+      "locales": [
+         {
+            "AR": "براك"
+         }
+      ]
    },
    {
       "name": "Idrī",
       "countryCode": "LY",
-      "stateCode": "WS"
+      "stateCode": "WS",
+      "locales": [
+         {
+            "AR": "إدري"
+         }
+      ]
    }
 ]

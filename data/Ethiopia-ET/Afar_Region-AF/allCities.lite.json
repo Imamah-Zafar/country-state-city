@@ -2,36 +2,71 @@
    {
       "name": "Administrative Zone 2",
       "countryCode": "ET",
-      "stateCode": "AF"
+      "stateCode": "AF",
+      "locales": [
+         {
+            "AR": "المنطقة الادارية 2"
+         }
+      ]
    },
    {
       "name": "Administrative Zone 3",
       "countryCode": "ET",
-      "stateCode": "AF"
+      "stateCode": "AF",
+      "locales": [
+         {
+            "AR": "المنطقة الادارية 3"
+         }
+      ]
    },
    {
       "name": "Asaita",
       "countryCode": "ET",
-      "stateCode": "AF"
+      "stateCode": "AF",
+      "locales": [
+         {
+            "AR": "اسيطة"
+         }
+      ]
    },
    {
       "name": "Dubti",
       "countryCode": "ET",
-      "stateCode": "AF"
+      "stateCode": "AF",
+      "locales": [
+         {
+            "AR": "دوبتي"
+         }
+      ]
    },
    {
       "name": "Gewanē",
       "countryCode": "ET",
-      "stateCode": "AF"
+      "stateCode": "AF",
+      "locales": [
+         {
+            "AR": "جيواني"
+         }
+      ]
    },
    {
       "name": "Semera",
       "countryCode": "ET",
-      "stateCode": "AF"
+      "stateCode": "AF",
+      "locales": [
+         {
+            "AR": "سميرا"
+         }
+      ]
    },
    {
       "name": "Āwash",
       "countryCode": "ET",
-      "stateCode": "AF"
+      "stateCode": "AF",
+      "locales": [
+         {
+            "AR": "أواش"
+         }
+      ]
    }
 ]

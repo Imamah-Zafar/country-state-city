@@ -2,6 +2,11 @@
    {
       "name": "Quthing",
       "countryCode": "LS",
-      "stateCode": "G"
+      "stateCode": "G",
+      "locales": [
+         {
+            "AR": "كوثينج"
+         }
+      ]
    }
 ]

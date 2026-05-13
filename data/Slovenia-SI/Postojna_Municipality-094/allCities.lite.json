@@ -2,6 +2,11 @@
    {
       "name": "Postojna",
       "countryCode": "SI",
-      "stateCode": "094"
+      "stateCode": "094",
+      "locales": [
+         {
+            "AR": "بوستوينا"
+         }
+      ]
    }
 ]

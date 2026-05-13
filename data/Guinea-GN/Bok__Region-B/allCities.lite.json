@@ -2,56 +2,111 @@
    {
       "name": "Boffa",
       "countryCode": "GN",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "بوفا"
+         }
+      ]
    },
    {
       "name": "Boke Prefecture",
       "countryCode": "GN",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "ولاية بوكي"
+         }
+      ]
    },
    {
       "name": "Boké",
       "countryCode": "GN",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "بوكي"
+         }
+      ]
    },
    {
       "name": "Fria",
       "countryCode": "GN",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "فريا"
+         }
+      ]
    },
    {
       "name": "Gaoual",
       "countryCode": "GN",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "جوال"
+         }
+      ]
    },
    {
       "name": "Gaoual Prefecture",
       "countryCode": "GN",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "ولاية جاوال"
+         }
+      ]
    },
    {
       "name": "Kimbo",
       "countryCode": "GN",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "كيمبو"
+         }
+      ]
    },
    {
       "name": "Koundara",
       "countryCode": "GN",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "كوندارا"
+         }
+      ]
    },
    {
       "name": "Koundara Prefecture",
       "countryCode": "GN",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "محافظة كوندارا"
+         }
+      ]
    },
    {
       "name": "Sanguéya",
       "countryCode": "GN",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "سانجويا"
+         }
+      ]
    },
    {
       "name": "Youkounkoun",
       "countryCode": "GN",
-      "stateCode": "B"
+      "stateCode": "B",
+      "locales": [
+         {
+            "AR": "يوكونكون"
+         }
+      ]
    }
 ]

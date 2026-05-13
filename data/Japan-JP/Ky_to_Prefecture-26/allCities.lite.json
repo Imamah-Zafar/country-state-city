@@ -2,121 +2,241 @@
    {
       "name": "Arashiyama",
       "countryCode": "JP",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "أراشيياما"
+         }
+      ]
    },
    {
       "name": "Ayabe",
       "countryCode": "JP",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "ايابي"
+         }
+      ]
    },
    {
       "name": "Ayabe-shi",
       "countryCode": "JP",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "أيابي شي"
+         }
+      ]
    },
    {
       "name": "Fukuchiyama-shi",
       "countryCode": "JP",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "فوكوتشياما-شي"
+         }
+      ]
    },
    {
       "name": "Jōyō Shi",
       "countryCode": "JP",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "جويو شي"
+         }
+      ]
    },
    {
       "name": "Kameoka",
       "countryCode": "JP",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "كاميوكا"
+         }
+      ]
    },
    {
       "name": "Kameoka-shi",
       "countryCode": "JP",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "كاميوكا شي"
+         }
+      ]
    },
    {
       "name": "Kamigyō-ku",
       "countryCode": "JP",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "كاميجيو كو"
+         }
+      ]
    },
    {
       "name": "Kizugawa-shi",
       "countryCode": "JP",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "كيزوغاوا شي"
+         }
+      ]
    },
    {
       "name": "Kyoto",
       "countryCode": "JP",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "كيوتو"
+         }
+      ]
    },
    {
       "name": "Kyōtanabe Shi",
       "countryCode": "JP",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "كيوتانابي شي"
+         }
+      ]
    },
    {
       "name": "Kyōtango-shi",
       "countryCode": "JP",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "كيوتانغو شي"
+         }
+      ]
    },
    {
       "name": "Maizuru",
       "countryCode": "JP",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "مايزورو"
+         }
+      ]
    },
    {
       "name": "Maizuru-shi",
       "countryCode": "JP",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "مايزورو شي"
+         }
+      ]
    },
    {
       "name": "Miyazu",
       "countryCode": "JP",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "ميازو"
+         }
+      ]
    },
    {
       "name": "Miyazu-shi",
       "countryCode": "JP",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "ميازو شي"
+         }
+      ]
    },
    {
       "name": "Mukō Shi",
       "countryCode": "JP",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "موكو شي"
+         }
+      ]
    },
    {
       "name": "Nagaokakyō Shi",
       "countryCode": "JP",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "ناجاوكاكيو شي"
+         }
+      ]
    },
    {
       "name": "Nantan-shi",
       "countryCode": "JP",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "نانتان شي"
+         }
+      ]
    },
    {
       "name": "Tanabe",
       "countryCode": "JP",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "تانابي"
+         }
+      ]
    },
    {
       "name": "Uji",
       "countryCode": "JP",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "أوجي"
+         }
+      ]
    },
    {
       "name": "Uji Shi",
       "countryCode": "JP",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "أوجي شي"
+         }
+      ]
    },
    {
       "name": "Yawata",
       "countryCode": "JP",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "ياواتا"
+         }
+      ]
    },
    {
       "name": "Yawata Shi",
       "countryCode": "JP",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "ياواتا شي"
+         }
+      ]
    }
 ]

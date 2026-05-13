@@ -4,839 +4,1439 @@
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.86667000",
-      "longitude": "-6.36667000"
+      "longitude": "-6.36667000",
+      "locales": [
+         {
+            "AR": "اهوغيل"
+         }
+      ]
    },
    {
       "name": "Annahilt",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.43333000",
-      "longitude": "-6.00000000"
+      "longitude": "-6.00000000",
+      "locales": [
+         {
+            "AR": "أناهيلت"
+         }
+      ]
    },
    {
       "name": "Annalong",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.10823000",
-      "longitude": "-5.89966000"
+      "longitude": "-5.89966000",
+      "locales": [
+         {
+            "AR": "أنالونج"
+         }
+      ]
    },
    {
       "name": "Antrim",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.70000000",
-      "longitude": "-6.20000000"
+      "longitude": "-6.20000000",
+      "locales": [
+         {
+            "AR": "أنتريم"
+         }
+      ]
    },
    {
       "name": "Antrim and Newtownabbey",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.70177000",
-      "longitude": "-6.19770000"
+      "longitude": "-6.19770000",
+      "locales": [
+         {
+            "AR": "أنتريم ونيوتاونابي"
+         }
+      ]
    },
    {
       "name": "Ardglass",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.26312000",
-      "longitude": "-5.60981000"
+      "longitude": "-5.60981000",
+      "locales": [
+         {
+            "AR": "أردغلاس"
+         }
+      ]
    },
    {
       "name": "Ards and North Down",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.53439000",
-      "longitude": "-5.62947000"
+      "longitude": "-5.62947000",
+      "locales": [
+         {
+            "AR": "أرد والشمال داون"
+         }
+      ]
    },
    {
       "name": "Armagh",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.35000000",
-      "longitude": "-6.66667000"
+      "longitude": "-6.66667000",
+      "locales": [
+         {
+            "AR": "ارماغ"
+         }
+      ]
    },
    {
       "name": "Armagh City Banbridge and Craigavon",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.36922000",
-      "longitude": "-6.45651000"
+      "longitude": "-6.45651000",
+      "locales": [
+         {
+            "AR": "مدينة أرماغ، بانبريدج وكرايجافون"
+         }
+      ]
    },
    {
       "name": "Ballinamallard",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.40000000",
-      "longitude": "-7.58333000"
+      "longitude": "-7.58333000",
+      "locales": [
+         {
+            "AR": "بالينامالارد"
+         }
+      ]
    },
    {
       "name": "Ballintoy Harbour",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "55.24422000",
-      "longitude": "-6.36919000"
+      "longitude": "-6.36919000",
+      "locales": [
+         {
+            "AR": "ميناء بالينتوي"
+         }
+      ]
    },
    {
       "name": "Ballycastle",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "55.20444000",
-      "longitude": "-6.24298000"
+      "longitude": "-6.24298000",
+      "locales": [
+         {
+            "AR": "باليكاسل"
+         }
+      ]
    },
    {
       "name": "Ballyclare",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.75089000",
-      "longitude": "-5.99944000"
+      "longitude": "-5.99944000",
+      "locales": [
+         {
+            "AR": "باليكلير"
+         }
+      ]
    },
    {
       "name": "Ballygowan",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.50165000",
-      "longitude": "-5.79168000"
+      "longitude": "-5.79168000",
+      "locales": [
+         {
+            "AR": "باليجوان"
+         }
+      ]
    },
    {
       "name": "Ballykelly",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "55.04425000",
-      "longitude": "-7.01855000"
+      "longitude": "-7.01855000",
+      "locales": [
+         {
+            "AR": "باليكيلي"
+         }
+      ]
    },
    {
       "name": "Ballymena",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.86357000",
-      "longitude": "-6.27628000"
+      "longitude": "-6.27628000",
+      "locales": [
+         {
+            "AR": "باليمينا"
+         }
+      ]
    },
    {
       "name": "Ballymoney",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "55.07080000",
-      "longitude": "-6.51009000"
+      "longitude": "-6.51009000",
+      "locales": [
+         {
+            "AR": "باليموني"
+         }
+      ]
    },
    {
       "name": "Ballynahinch",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.40230000",
-      "longitude": "-5.89717000"
+      "longitude": "-5.89717000",
+      "locales": [
+         {
+            "AR": "باليناهينش"
+         }
+      ]
    },
    {
       "name": "Ballypatrick",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "55.18112000",
-      "longitude": "-6.15020000"
+      "longitude": "-6.15020000",
+      "locales": [
+         {
+            "AR": "باليباتريك"
+         }
+      ]
    },
    {
       "name": "Ballywalter",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.54329000",
-      "longitude": "-5.48475000"
+      "longitude": "-5.48475000",
+      "locales": [
+         {
+            "AR": "باليوالتر"
+         }
+      ]
    },
    {
       "name": "Banbridge",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.35000000",
-      "longitude": "-6.28333000"
+      "longitude": "-6.28333000",
+      "locales": [
+         {
+            "AR": "بانبريدج"
+         }
+      ]
    },
    {
       "name": "Bangor",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.65338000",
-      "longitude": "-5.66895000"
+      "longitude": "-5.66895000",
+      "locales": [
+         {
+            "AR": "بانجور"
+         }
+      ]
    },
    {
       "name": "Belfast",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.59682000",
-      "longitude": "-5.92541000"
+      "longitude": "-5.92541000",
+      "locales": [
+         {
+            "AR": "بلفاست"
+         }
+      ]
    },
    {
       "name": "Bellaghy",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.80870000",
-      "longitude": "-6.51918000"
+      "longitude": "-6.51918000",
+      "locales": [
+         {
+            "AR": "بيلاجي"
+         }
+      ]
    },
    {
       "name": "Broughshane",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.89260000",
-      "longitude": "-6.20899000"
+      "longitude": "-6.20899000",
+      "locales": [
+         {
+            "AR": "بروشان"
+         }
+      ]
    },
    {
       "name": "Bushmills",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "55.20493000",
-      "longitude": "-6.51918000"
+      "longitude": "-6.51918000",
+      "locales": [
+         {
+            "AR": "طواحين الأخشاب"
+         }
+      ]
    },
    {
       "name": "Carnlough",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.99185000",
-      "longitude": "-5.99038000"
+      "longitude": "-5.99038000",
+      "locales": [
+         {
+            "AR": "كارنلو"
+         }
+      ]
    },
    {
       "name": "Carnmoney",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.68333000",
-      "longitude": "-5.95000000"
+      "longitude": "-5.95000000",
+      "locales": [
+         {
+            "AR": "كارنموني"
+         }
+      ]
    },
    {
       "name": "Carrickfergus",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.71580000",
-      "longitude": "-5.80580000"
+      "longitude": "-5.80580000",
+      "locales": [
+         {
+            "AR": "كاريكفرجس"
+         }
+      ]
    },
    {
       "name": "Carryduff",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.51799000",
-      "longitude": "-5.88713000"
+      "longitude": "-5.88713000",
+      "locales": [
+         {
+            "AR": "كاري داف"
+         }
+      ]
    },
    {
       "name": "Castledawson",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.77723000",
-      "longitude": "-6.56227000"
+      "longitude": "-6.56227000",
+      "locales": [
+         {
+            "AR": "كاسلداوسون"
+         }
+      ]
    },
    {
       "name": "Castlederg",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.70699000",
-      "longitude": "-7.59336000"
+      "longitude": "-7.59336000",
+      "locales": [
+         {
+            "AR": "كاسلديرج"
+         }
+      ]
    },
    {
       "name": "Castlereagh",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.57350000",
-      "longitude": "-5.88472000"
+      "longitude": "-5.88472000",
+      "locales": [
+         {
+            "AR": "كاسلريه"
+         }
+      ]
    },
    {
       "name": "Castlerock",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "55.15000000",
-      "longitude": "-6.78333000"
+      "longitude": "-6.78333000",
+      "locales": [
+         {
+            "AR": "كاسل روك"
+         }
+      ]
    },
    {
       "name": "Castlewellan",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.25690000",
-      "longitude": "-5.94446000"
+      "longitude": "-5.94446000",
+      "locales": [
+         {
+            "AR": "كاستيلويلان"
+         }
+      ]
    },
    {
       "name": "Causeway Coast and Glens",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "55.06014000",
-      "longitude": "-6.59081000"
+      "longitude": "-6.59081000",
+      "locales": [
+         {
+            "AR": "ساحل كوزواي وجلينز"
+         }
+      ]
    },
    {
       "name": "City of Belfast",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.58333000",
-      "longitude": "-5.91667000"
+      "longitude": "-5.91667000",
+      "locales": [
+         {
+            "AR": "مدينة بلفاست"
+         }
+      ]
    },
    {
       "name": "Coalisland",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.54180000",
-      "longitude": "-6.70166000"
+      "longitude": "-6.70166000",
+      "locales": [
+         {
+            "AR": "كواليسلاند"
+         }
+      ]
    },
    {
       "name": "Coleraine",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "55.13333000",
-      "longitude": "-6.66667000"
+      "longitude": "-6.66667000",
+      "locales": [
+         {
+            "AR": "كوليرين"
+         }
+      ]
    },
    {
       "name": "Comber",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.54937000",
-      "longitude": "-5.74379000"
+      "longitude": "-5.74379000",
+      "locales": [
+         {
+            "AR": "كومبر"
+         }
+      ]
    },
    {
       "name": "Connor",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.80000000",
-      "longitude": "-6.20000000"
+      "longitude": "-6.20000000",
+      "locales": [
+         {
+            "AR": "كونور"
+         }
+      ]
    },
    {
       "name": "Cookstown",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.64305000",
-      "longitude": "-6.74595000"
+      "longitude": "-6.74595000",
+      "locales": [
+         {
+            "AR": "كوكستاون"
+         }
+      ]
    },
    {
       "name": "Craigavon",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.44709000",
-      "longitude": "-6.38700000"
+      "longitude": "-6.38700000",
+      "locales": [
+         {
+            "AR": "كريجافون"
+         }
+      ]
    },
    {
       "name": "Crossgar",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.39675000",
-      "longitude": "-5.76061000"
+      "longitude": "-5.76061000",
+      "locales": [
+         {
+            "AR": "كروسجار"
+         }
+      ]
    },
    {
       "name": "Crossmaglen",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.08333000",
-      "longitude": "-6.60000000"
+      "longitude": "-6.60000000",
+      "locales": [
+         {
+            "AR": "كروسماجلين"
+         }
+      ]
    },
    {
       "name": "Crumlin",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.62054000",
-      "longitude": "-6.21414000"
+      "longitude": "-6.21414000",
+      "locales": [
+         {
+            "AR": "كروملين"
+         }
+      ]
    },
    {
       "name": "Cullybackey",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.88875000",
-      "longitude": "-6.34701000"
+      "longitude": "-6.34701000",
+      "locales": [
+         {
+            "AR": "كوليباكي"
+         }
+      ]
    },
    {
       "name": "Culmore",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "55.05000000",
-      "longitude": "-7.26667000"
+      "longitude": "-7.26667000",
+      "locales": [
+         {
+            "AR": "كولمور"
+         }
+      ]
    },
    {
       "name": "Cushendall",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "55.08033000",
-      "longitude": "-6.06291000"
+      "longitude": "-6.06291000",
+      "locales": [
+         {
+            "AR": "كوشندال"
+         }
+      ]
    },
    {
       "name": "Derry",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.99810000",
-      "longitude": "-7.30934000"
+      "longitude": "-7.30934000",
+      "locales": [
+         {
+            "AR": "ديري"
+         }
+      ]
    },
    {
       "name": "Derry City and Strabane",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.82045000",
-      "longitude": "-7.35958000"
+      "longitude": "-7.35958000",
+      "locales": [
+         {
+            "AR": "ديري سيتي وسترابان"
+         }
+      ]
    },
    {
       "name": "Doagh",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.75000000",
-      "longitude": "-6.08333000"
+      "longitude": "-6.08333000",
+      "locales": [
+         {
+            "AR": "دواغ"
+         }
+      ]
    },
    {
       "name": "Donaghadee",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.64126000",
-      "longitude": "-5.53591000"
+      "longitude": "-5.53591000",
+      "locales": [
+         {
+            "AR": "دوناغادي"
+         }
+      ]
    },
    {
       "name": "Downpatrick",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.32814000",
-      "longitude": "-5.71529000"
+      "longitude": "-5.71529000",
+      "locales": [
+         {
+            "AR": "داونباتريك"
+         }
+      ]
    },
    {
       "name": "Draperstown",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.80000000",
-      "longitude": "-6.76667000"
+      "longitude": "-6.76667000",
+      "locales": [
+         {
+            "AR": "درابيرستاون"
+         }
+      ]
    },
    {
       "name": "Dromore",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.51331000",
-      "longitude": "-7.45886000"
+      "longitude": "-7.45886000",
+      "locales": [
+         {
+            "AR": "درومور"
+         }
+      ]
    },
    {
       "name": "Dundonald",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.59196000",
-      "longitude": "-5.79803000"
+      "longitude": "-5.79803000",
+      "locales": [
+         {
+            "AR": "دوندونالد"
+         }
+      ]
    },
    {
       "name": "Dundrum",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.25750000",
-      "longitude": "-5.84455000"
+      "longitude": "-5.84455000",
+      "locales": [
+         {
+            "AR": "حالة من الفوضى"
+         }
+      ]
    },
    {
       "name": "Dungannon",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.50344000",
-      "longitude": "-6.76723000"
+      "longitude": "-6.76723000",
+      "locales": [
+         {
+            "AR": "دونجانون"
+         }
+      ]
    },
    {
       "name": "Dungiven",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.93333000",
-      "longitude": "-6.91667000"
+      "longitude": "-6.91667000",
+      "locales": [
+         {
+            "AR": "دونجيفن"
+         }
+      ]
    },
    {
       "name": "Dunloy",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "55.01100000",
-      "longitude": "-6.41087000"
+      "longitude": "-6.41087000",
+      "locales": [
+         {
+            "AR": "دونلوي"
+         }
+      ]
    },
    {
       "name": "Eglinton",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "55.01667000",
-      "longitude": "-7.18333000"
+      "longitude": "-7.18333000",
+      "locales": [
+         {
+            "AR": "إجلينتون"
+         }
+      ]
    },
    {
       "name": "Enniskillen",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.34615000",
-      "longitude": "-7.64133000"
+      "longitude": "-7.64133000",
+      "locales": [
+         {
+            "AR": "إنيسكيلين"
+         }
+      ]
    },
    {
       "name": "Fermanagh and Omagh",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.44257000",
-      "longitude": "-7.50299000"
+      "longitude": "-7.50299000",
+      "locales": [
+         {
+            "AR": "فيرماناغ وأوماغ"
+         }
+      ]
    },
    {
       "name": "Fintona",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.50000000",
-      "longitude": "-7.31667000"
+      "longitude": "-7.31667000",
+      "locales": [
+         {
+            "AR": "فينتونا"
+         }
+      ]
    },
    {
       "name": "Fivemiletown",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.38333000",
-      "longitude": "-7.30000000"
+      "longitude": "-7.30000000",
+      "locales": [
+         {
+            "AR": "فايف ميل تاون"
+         }
+      ]
    },
    {
       "name": "Garvagh",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.98333000",
-      "longitude": "-6.66667000"
+      "longitude": "-6.66667000",
+      "locales": [
+         {
+            "AR": "جارفاغ"
+         }
+      ]
    },
    {
       "name": "Gilford",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.37256000",
-      "longitude": "-6.36126000"
+      "longitude": "-6.36126000",
+      "locales": [
+         {
+            "AR": "جيلفورد"
+         }
+      ]
    },
    {
       "name": "Glenariff",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "55.05000000",
-      "longitude": "-6.06667000"
+      "longitude": "-6.06667000",
+      "locales": [
+         {
+            "AR": "جليناريف"
+         }
+      ]
    },
    {
       "name": "Glenavy",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.59231000",
-      "longitude": "-6.21371000"
+      "longitude": "-6.21371000",
+      "locales": [
+         {
+            "AR": "جلينافي"
+         }
+      ]
    },
    {
       "name": "Greenisland",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.70081000",
-      "longitude": "-5.87479000"
+      "longitude": "-5.87479000",
+      "locales": [
+         {
+            "AR": "جرين آيلاند"
+         }
+      ]
    },
    {
       "name": "Greyabbey",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.53483000",
-      "longitude": "-5.56028000"
+      "longitude": "-5.56028000",
+      "locales": [
+         {
+            "AR": "جريابي"
+         }
+      ]
    },
    {
       "name": "Hillsborough",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.46345000",
-      "longitude": "-6.07664000"
+      "longitude": "-6.07664000",
+      "locales": [
+         {
+            "AR": "هيلزبورو"
+         }
+      ]
    },
    {
       "name": "Holywood",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.63863000",
-      "longitude": "-5.82473000"
+      "longitude": "-5.82473000",
+      "locales": [
+         {
+            "AR": "هوليوود"
+         }
+      ]
    },
    {
       "name": "Irvinestown",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.46667000",
-      "longitude": "-7.63333000"
+      "longitude": "-7.63333000",
+      "locales": [
+         {
+            "AR": "ايرفينستاون"
+         }
+      ]
    },
    {
       "name": "Jordanstown",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.68333000",
-      "longitude": "-5.90000000"
+      "longitude": "-5.90000000",
+      "locales": [
+         {
+            "AR": "جوردانستاون"
+         }
+      ]
    },
    {
       "name": "Keady",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.25000000",
-      "longitude": "-6.70000000"
+      "longitude": "-6.70000000",
+      "locales": [
+         {
+            "AR": "كيدي"
+         }
+      ]
    },
    {
       "name": "Kilkeel",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.06196000",
-      "longitude": "-6.00308000"
+      "longitude": "-6.00308000",
+      "locales": [
+         {
+            "AR": "كيلكيل"
+         }
+      ]
    },
    {
       "name": "Killyleagh",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.40135000",
-      "longitude": "-5.64800000"
+      "longitude": "-5.64800000",
+      "locales": [
+         {
+            "AR": "كيليليج"
+         }
+      ]
    },
    {
       "name": "Kilrea",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.95091000",
-      "longitude": "-6.55695000"
+      "longitude": "-6.55695000",
+      "locales": [
+         {
+            "AR": "كيلريا"
+         }
+      ]
    },
    {
       "name": "Kircubbin",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.48739000",
-      "longitude": "-5.53385000"
+      "longitude": "-5.53385000",
+      "locales": [
+         {
+            "AR": "كيركوبين"
+         }
+      ]
    },
    {
       "name": "Larne",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.85000000",
-      "longitude": "-5.81667000"
+      "longitude": "-5.81667000",
+      "locales": [
+         {
+            "AR": "لارن"
+         }
+      ]
    },
    {
       "name": "Limavady",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "55.05045000",
-      "longitude": "-6.95074000"
+      "longitude": "-6.95074000",
+      "locales": [
+         {
+            "AR": "ليمافادي"
+         }
+      ]
    },
    {
       "name": "Lisburn",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.52337000",
-      "longitude": "-6.03527000"
+      "longitude": "-6.03527000",
+      "locales": [
+         {
+            "AR": "ليسبورن"
+         }
+      ]
    },
    {
       "name": "Lisburn and Castlereagh",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.50824000",
-      "longitude": "-6.05246000"
+      "longitude": "-6.05246000",
+      "locales": [
+         {
+            "AR": "ليسبورن وكاسلريه"
+         }
+      ]
    },
    {
       "name": "Lisnaskea",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.25000000",
-      "longitude": "-7.45000000"
+      "longitude": "-7.45000000",
+      "locales": [
+         {
+            "AR": "ليسناسكيا"
+         }
+      ]
    },
    {
       "name": "Londonderry County Borough",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.99721000",
-      "longitude": "-7.30917000"
+      "longitude": "-7.30917000",
+      "locales": [
+         {
+            "AR": "مقاطعة لندنديري بورو"
+         }
+      ]
    },
    {
       "name": "Maghera",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.84390000",
-      "longitude": "-6.67145000"
+      "longitude": "-6.67145000",
+      "locales": [
+         {
+            "AR": "ماغيرا"
+         }
+      ]
    },
    {
       "name": "Magherafelt",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.75356000",
-      "longitude": "-6.60656000"
+      "longitude": "-6.60656000",
+      "locales": [
+         {
+            "AR": "ماغيرافيلت"
+         }
+      ]
    },
    {
       "name": "Magheralin",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.46695000",
-      "longitude": "-6.25980000"
+      "longitude": "-6.25980000",
+      "locales": [
+         {
+            "AR": "ماغيرالين"
+         }
+      ]
    },
    {
       "name": "Mid Ulster",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.62190000",
-      "longitude": "-6.79097000"
+      "longitude": "-6.79097000",
+      "locales": [
+         {
+            "AR": "منتصف أولستر"
+         }
+      ]
    },
    {
       "name": "Mid and East Antrim",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.87436000",
-      "longitude": "-6.10141000"
+      "longitude": "-6.10141000",
+      "locales": [
+         {
+            "AR": "منتصف وشرق أنتريم"
+         }
+      ]
    },
    {
       "name": "Millisle",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.60638000",
-      "longitude": "-5.52973000"
+      "longitude": "-5.52973000",
+      "locales": [
+         {
+            "AR": "ميليسل"
+         }
+      ]
    },
    {
       "name": "Moira",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.48021000",
-      "longitude": "-6.22822000"
+      "longitude": "-6.22822000",
+      "locales": [
+         {
+            "AR": "مويرا"
+         }
+      ]
    },
    {
       "name": "Moneymore",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.69229000",
-      "longitude": "-6.66956000"
+      "longitude": "-6.66956000",
+      "locales": [
+         {
+            "AR": "المزيد من المال"
+         }
+      ]
    },
    {
       "name": "Moy",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.45000000",
-      "longitude": "-6.66667000"
+      "longitude": "-6.66667000",
+      "locales": [
+         {
+            "AR": "موي"
+         }
+      ]
    },
    {
       "name": "Newcastle",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.21804000",
-      "longitude": "-5.88979000"
+      "longitude": "-5.88979000",
+      "locales": [
+         {
+            "AR": "نيوكاسل"
+         }
+      ]
    },
    {
       "name": "Newry",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.17841000",
-      "longitude": "-6.33739000"
+      "longitude": "-6.33739000",
+      "locales": [
+         {
+            "AR": "نيوري"
+         }
+      ]
    },
    {
       "name": "Newry Mourne and Down",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.23616000",
-      "longitude": "-6.06687000"
+      "longitude": "-6.06687000",
+      "locales": [
+         {
+            "AR": "نيوري مورن وداون"
+         }
+      ]
    },
    {
       "name": "Newtownabbey",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.65983000",
-      "longitude": "-5.90858000"
+      "longitude": "-5.90858000",
+      "locales": [
+         {
+            "AR": "نيوتاونبي"
+         }
+      ]
    },
    {
       "name": "Newtownards",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.59236000",
-      "longitude": "-5.69092000"
+      "longitude": "-5.69092000",
+      "locales": [
+         {
+            "AR": "نيوتاوناردز"
+         }
+      ]
    },
    {
       "name": "Newtownstewart",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.71778000",
-      "longitude": "-7.37886000"
+      "longitude": "-7.37886000",
+      "locales": [
+         {
+            "AR": "نيوتاونستيوارت"
+         }
+      ]
    },
    {
       "name": "Omagh",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.60000000",
-      "longitude": "-7.30000000"
+      "longitude": "-7.30000000",
+      "locales": [
+         {
+            "AR": "أوماغ"
+         }
+      ]
    },
    {
       "name": "Portadown",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.42302000",
-      "longitude": "-6.44434000"
+      "longitude": "-6.44434000",
+      "locales": [
+         {
+            "AR": "بورتاداون"
+         }
+      ]
    },
    {
       "name": "Portaferry",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.38086000",
-      "longitude": "-5.54569000"
+      "longitude": "-5.54569000",
+      "locales": [
+         {
+            "AR": "بورتافيري"
+         }
+      ]
    },
    {
       "name": "Portavogie",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.45916000",
-      "longitude": "-5.44304000"
+      "longitude": "-5.44304000",
+      "locales": [
+         {
+            "AR": "بورتافوجي"
+         }
+      ]
    },
    {
       "name": "Portglenone",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.87147000",
-      "longitude": "-6.47146000"
+      "longitude": "-6.47146000",
+      "locales": [
+         {
+            "AR": "بورتجلينون"
+         }
+      ]
    },
    {
       "name": "Portrush",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "55.19592000",
-      "longitude": "-6.64930000"
+      "longitude": "-6.64930000",
+      "locales": [
+         {
+            "AR": "بورتراش"
+         }
+      ]
    },
    {
       "name": "Portstewart",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "55.18132000",
-      "longitude": "-6.71402000"
+      "longitude": "-6.71402000",
+      "locales": [
+         {
+            "AR": "بورتستيوارت"
+         }
+      ]
    },
    {
       "name": "Randalstown",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.75000000",
-      "longitude": "-6.30000000"
+      "longitude": "-6.30000000",
+      "locales": [
+         {
+            "AR": "راندالستاون"
+         }
+      ]
    },
    {
       "name": "Rathfriland",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.25000000",
-      "longitude": "-6.16667000"
+      "longitude": "-6.16667000",
+      "locales": [
+         {
+            "AR": "راثفريلاند"
+         }
+      ]
    },
    {
       "name": "Rostrevor",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.10000000",
-      "longitude": "-6.20000000"
+      "longitude": "-6.20000000",
+      "locales": [
+         {
+            "AR": "روستريفور"
+         }
+      ]
    },
    {
       "name": "Saintfield",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.46046000",
-      "longitude": "-5.83065000"
+      "longitude": "-5.83065000",
+      "locales": [
+         {
+            "AR": "سانتفيلد"
+         }
+      ]
    },
    {
       "name": "Sion Mills",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.78752000",
-      "longitude": "-7.47276000"
+      "longitude": "-7.47276000",
+      "locales": [
+         {
+            "AR": "سيون ميلز"
+         }
+      ]
    },
    {
       "name": "Strabane",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.82373000",
-      "longitude": "-7.46916000"
+      "longitude": "-7.46916000",
+      "locales": [
+         {
+            "AR": "سترابان"
+         }
+      ]
    },
    {
       "name": "Tandragee",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.35486000",
-      "longitude": "-6.41396000"
+      "longitude": "-6.41396000",
+      "locales": [
+         {
+            "AR": "تندراجي"
+         }
+      ]
    },
    {
       "name": "Templepatrick",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.68333000",
-      "longitude": "-6.08333000"
+      "longitude": "-6.08333000",
+      "locales": [
+         {
+            "AR": "تمبلباتريك"
+         }
+      ]
    },
    {
       "name": "Waringstown",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.43431000",
-      "longitude": "-6.29929000"
+      "longitude": "-6.29929000",
+      "locales": [
+         {
+            "AR": "وارينجستاون"
+         }
+      ]
    },
    {
       "name": "Warrenpoint",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.10148000",
-      "longitude": "-6.25731000"
+      "longitude": "-6.25731000",
+      "locales": [
+         {
+            "AR": "وارنبوينت"
+         }
+      ]
    },
    {
       "name": "Whitehead",
       "countryCode": "GB",
       "stateCode": "NYK",
       "latitude": "54.75371000",
-      "longitude": "-5.70933000"
+      "longitude": "-5.70933000",
+      "locales": [
+         {
+            "AR": "وايتهيد"
+         }
+      ]
    }
 ]

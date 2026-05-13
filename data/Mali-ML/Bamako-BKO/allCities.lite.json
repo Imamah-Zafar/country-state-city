@@ -2,6 +2,11 @@
    {
       "name": "Bamako",
       "countryCode": "ML",
-      "stateCode": "BKO"
+      "stateCode": "BKO",
+      "locales": [
+         {
+            "AR": "باماكو"
+         }
+      ]
    }
 ]

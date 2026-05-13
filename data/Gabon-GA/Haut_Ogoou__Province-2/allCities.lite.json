@@ -2,26 +2,51 @@
    {
       "name": "Franceville",
       "countryCode": "GA",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "فرانسفيل"
+         }
+      ]
    },
    {
       "name": "Lékoni",
       "countryCode": "GA",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "ليكوني"
+         }
+      ]
    },
    {
       "name": "Moanda",
       "countryCode": "GA",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "مواندا"
+         }
+      ]
    },
    {
       "name": "Mounana",
       "countryCode": "GA",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "مونانا"
+         }
+      ]
    },
    {
       "name": "Okondja",
       "countryCode": "GA",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "أوكوندجا"
+         }
+      ]
    }
 ]

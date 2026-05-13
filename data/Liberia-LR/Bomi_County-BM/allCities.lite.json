@@ -2,6 +2,11 @@
    {
       "name": "Tubmanburg",
       "countryCode": "LR",
-      "stateCode": "BM"
+      "stateCode": "BM",
+      "locales": [
+         {
+            "AR": "توبمانبورغ"
+         }
+      ]
    }
 ]

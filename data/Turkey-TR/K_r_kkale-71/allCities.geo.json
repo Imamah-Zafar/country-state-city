@@ -4,62 +4,107 @@
       "countryCode": "TR",
       "stateCode": "71",
       "latitude": "39.80979000",
-      "longitude": "33.44080000"
+      "longitude": "33.44080000",
+      "locales": [
+         {
+            "AR": "بهشيلي إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Balışeyh",
       "countryCode": "TR",
       "stateCode": "71",
       "latitude": "39.91411000",
-      "longitude": "33.72333000"
+      "longitude": "33.72333000",
+      "locales": [
+         {
+            "AR": "باليشيه"
+         }
+      ]
    },
    {
       "name": "Delice",
       "countryCode": "TR",
       "stateCode": "71",
       "latitude": "39.95371000",
-      "longitude": "34.02587000"
+      "longitude": "34.02587000",
+      "locales": [
+         {
+            "AR": "ديليس"
+         }
+      ]
    },
    {
       "name": "Karakeçili",
       "countryCode": "TR",
       "stateCode": "71",
       "latitude": "39.59417000",
-      "longitude": "33.37778000"
+      "longitude": "33.37778000",
+      "locales": [
+         {
+            "AR": "كاراكيشيلي"
+         }
+      ]
    },
    {
       "name": "Keskin",
       "countryCode": "TR",
       "stateCode": "71",
       "latitude": "39.67306000",
-      "longitude": "33.61361000"
+      "longitude": "33.61361000",
+      "locales": [
+         {
+            "AR": "كيسكين"
+         }
+      ]
    },
    {
       "name": "Kırıkkale",
       "countryCode": "TR",
       "stateCode": "71",
       "latitude": "39.84528000",
-      "longitude": "33.50639000"
+      "longitude": "33.50639000",
+      "locales": [
+         {
+            "AR": "كيريكالي"
+         }
+      ]
    },
    {
       "name": "Sulakyurt",
       "countryCode": "TR",
       "stateCode": "71",
       "latitude": "40.15733000",
-      "longitude": "33.71600000"
+      "longitude": "33.71600000",
+      "locales": [
+         {
+            "AR": "سولاكيورت"
+         }
+      ]
    },
    {
       "name": "Yahşihan İlçesi",
       "countryCode": "TR",
       "stateCode": "71",
       "latitude": "39.85992000",
-      "longitude": "33.45615000"
+      "longitude": "33.45615000",
+      "locales": [
+         {
+            "AR": "ياهشيهان إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Çelebi İlçesi",
       "countryCode": "TR",
       "stateCode": "71",
       "latitude": "39.47470000",
-      "longitude": "33.52895000"
+      "longitude": "33.52895000",
+      "locales": [
+         {
+            "AR": "جلبي إلتشيسي"
+         }
+      ]
    }
 ]

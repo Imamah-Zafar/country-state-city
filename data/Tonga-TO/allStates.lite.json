@@ -2,26 +2,51 @@
    {
       "name": "ʻEua",
       "isoCode": "01",
-      "countryCode": "TO"
+      "countryCode": "TO",
+      "locales": [
+         {
+            "AR": "`إيوا"
+         }
+      ]
    },
    {
       "name": "Haʻapai",
       "isoCode": "02",
-      "countryCode": "TO"
+      "countryCode": "TO",
+      "locales": [
+         {
+            "AR": "هاباي"
+         }
+      ]
    },
    {
       "name": "Niuas",
       "isoCode": "03",
-      "countryCode": "TO"
+      "countryCode": "TO",
+      "locales": [
+         {
+            "AR": "نيواس"
+         }
+      ]
    },
    {
       "name": "Tongatapu",
       "isoCode": "04",
-      "countryCode": "TO"
+      "countryCode": "TO",
+      "locales": [
+         {
+            "AR": "تونجاتابو"
+         }
+      ]
    },
    {
       "name": "Vavaʻu",
       "isoCode": "05",
-      "countryCode": "TO"
+      "countryCode": "TO",
+      "locales": [
+         {
+            "AR": "فافاو"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Santa Venera",
       "countryCode": "MT",
-      "stateCode": "53"
+      "stateCode": "53",
+      "locales": [
+         {
+            "AR": "سانتا فينيرا"
+         }
+      ]
    }
 ]

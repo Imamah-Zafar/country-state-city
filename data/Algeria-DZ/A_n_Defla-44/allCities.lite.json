@@ -2,26 +2,51 @@
    {
       "name": "Aïn Defla",
       "countryCode": "DZ",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "عين الدفلى"
+         }
+      ]
    },
    {
       "name": "El Abadia",
       "countryCode": "DZ",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "العبادية"
+         }
+      ]
    },
    {
       "name": "El Attaf",
       "countryCode": "DZ",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "العطاف"
+         }
+      ]
    },
    {
       "name": "Khemis Miliana",
       "countryCode": "DZ",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "خميس مليانة"
+         }
+      ]
    },
    {
       "name": "Theniet el Had",
       "countryCode": "DZ",
-      "stateCode": "44"
+      "stateCode": "44",
+      "locales": [
+         {
+            "AR": "ثنية الحد"
+         }
+      ]
    }
 ]

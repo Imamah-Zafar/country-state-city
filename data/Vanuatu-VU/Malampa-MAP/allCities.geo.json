@@ -4,13 +4,23 @@
       "countryCode": "VU",
       "stateCode": "MAP",
       "latitude": "-16.09992000",
-      "longitude": "167.41636000"
+      "longitude": "167.41636000",
+      "locales": [
+         {
+            "AR": "لاكاتورو"
+         }
+      ]
    },
    {
       "name": "Norsup",
       "countryCode": "VU",
       "stateCode": "MAP",
       "latitude": "-16.06536000",
-      "longitude": "167.39714000"
+      "longitude": "167.39714000",
+      "locales": [
+         {
+            "AR": "نورسوب"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Ağdam",
       "countryCode": "AZ",
-      "stateCode": "AGM"
+      "stateCode": "AGM",
+      "locales": [
+         {
+            "AR": "أغدام"
+         }
+      ]
    }
 ]

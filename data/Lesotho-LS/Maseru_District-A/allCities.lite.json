@@ -2,11 +2,21 @@
    {
       "name": "Maseru",
       "countryCode": "LS",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "ماسيرو"
+         }
+      ]
    },
    {
       "name": "Nako",
       "countryCode": "LS",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "ناكو"
+         }
+      ]
    }
 ]

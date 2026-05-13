@@ -4,13 +4,23 @@
       "countryCode": "AG",
       "stateCode": "04",
       "latitude": "17.11337000",
-      "longitude": "-61.81962000"
+      "longitude": "-61.81962000",
+      "locales": [
+         {
+            "AR": "قرية الخزافين"
+         }
+      ]
    },
    {
       "name": "Saint John’s",
       "countryCode": "AG",
       "stateCode": "04",
       "latitude": "17.12096000",
-      "longitude": "-61.84329000"
+      "longitude": "-61.84329000",
+      "locales": [
+         {
+            "AR": "سانت جون"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Arish",
       "countryCode": "EG",
-      "stateCode": "SIN"
+      "stateCode": "SIN",
+      "locales": [
+         {
+            "AR": "العريش"
+         }
+      ]
    }
 ]

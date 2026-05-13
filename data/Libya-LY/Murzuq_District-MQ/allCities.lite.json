@@ -2,11 +2,21 @@
    {
       "name": "Al Qaţrūn",
       "countryCode": "LY",
-      "stateCode": "MQ"
+      "stateCode": "MQ",
+      "locales": [
+         {
+            "AR": "القطرون"
+         }
+      ]
    },
    {
       "name": "Murzuq",
       "countryCode": "LY",
-      "stateCode": "MQ"
+      "stateCode": "MQ",
+      "locales": [
+         {
+            "AR": "مرزق"
+         }
+      ]
    }
 ]

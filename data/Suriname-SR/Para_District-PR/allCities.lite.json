@@ -2,6 +2,11 @@
    {
       "name": "Onverwacht",
       "countryCode": "SR",
-      "stateCode": "PR"
+      "stateCode": "PR",
+      "locales": [
+         {
+            "AR": "Onverwacht"
+         }
+      ]
    }
 ]

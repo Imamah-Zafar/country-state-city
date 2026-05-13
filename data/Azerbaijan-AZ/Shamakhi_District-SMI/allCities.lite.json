@@ -2,6 +2,11 @@
    {
       "name": "Shamakhi",
       "countryCode": "AZ",
-      "stateCode": "SMI"
+      "stateCode": "SMI",
+      "locales": [
+         {
+            "AR": "الشماخي"
+         }
+      ]
    }
 ]

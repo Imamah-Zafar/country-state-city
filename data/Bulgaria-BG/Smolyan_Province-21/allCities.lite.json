@@ -2,106 +2,211 @@
    {
       "name": "Banite",
       "countryCode": "BG",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "بانيت"
+         }
+      ]
    },
    {
       "name": "Borino",
       "countryCode": "BG",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "بورينو"
+         }
+      ]
    },
    {
       "name": "Chepelare",
       "countryCode": "BG",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "تشيبيلاري"
+         }
+      ]
    },
    {
       "name": "Devin",
       "countryCode": "BG",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "ديفين"
+         }
+      ]
    },
    {
       "name": "Dospat",
       "countryCode": "BG",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "دوسبات"
+         }
+      ]
    },
    {
       "name": "Gyovren",
       "countryCode": "BG",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "جيوفرين"
+         }
+      ]
    },
    {
       "name": "Madan",
       "countryCode": "BG",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "مادان"
+         }
+      ]
    },
    {
       "name": "Nedelino",
       "countryCode": "BG",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "نيديلينو"
+         }
+      ]
    },
    {
       "name": "Obshtina Banite",
       "countryCode": "BG",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "أوبشتينا بانيت"
+         }
+      ]
    },
    {
       "name": "Obshtina Borino",
       "countryCode": "BG",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "اوبشتينا بورينو"
+         }
+      ]
    },
    {
       "name": "Obshtina Chepelare",
       "countryCode": "BG",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "أوبشتينا تشيبيلاري"
+         }
+      ]
    },
    {
       "name": "Obshtina Devin",
       "countryCode": "BG",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "اوبشتينا ديفين"
+         }
+      ]
    },
    {
       "name": "Obshtina Dospat",
       "countryCode": "BG",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "أوبشتينا دوسبات"
+         }
+      ]
    },
    {
       "name": "Obshtina Madan",
       "countryCode": "BG",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "أوبشتينا مادان"
+         }
+      ]
    },
    {
       "name": "Obshtina Nedelino",
       "countryCode": "BG",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "أوبشتينا نيديلينو"
+         }
+      ]
    },
    {
       "name": "Obshtina Rudozem",
       "countryCode": "BG",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "أوبشتينا رودوزيم"
+         }
+      ]
    },
    {
       "name": "Obshtina Smolyan",
       "countryCode": "BG",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "اوبشتينا سموليان"
+         }
+      ]
    },
    {
       "name": "Obshtina Zlatograd",
       "countryCode": "BG",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "أوبشتينا زلاتوغراد"
+         }
+      ]
    },
    {
       "name": "Rudozem",
       "countryCode": "BG",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "رودوزيم"
+         }
+      ]
    },
    {
       "name": "Smolyan",
       "countryCode": "BG",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "سموليان"
+         }
+      ]
    },
    {
       "name": "Zlatograd",
       "countryCode": "BG",
-      "stateCode": "21"
+      "stateCode": "21",
+      "locales": [
+         {
+            "AR": "زلاتوغراد"
+         }
+      ]
    }
 ]

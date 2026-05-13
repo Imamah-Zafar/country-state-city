@@ -2,26 +2,51 @@
    {
       "name": "Boconó",
       "countryCode": "VE",
-      "stateCode": "T"
+      "stateCode": "T",
+      "locales": [
+         {
+            "AR": "بوكونو"
+         }
+      ]
    },
    {
       "name": "Municipio Pampanito",
       "countryCode": "VE",
-      "stateCode": "T"
+      "stateCode": "T",
+      "locales": [
+         {
+            "AR": "مونيسيبيو بامبانيتو"
+         }
+      ]
    },
    {
       "name": "Municipio San Rafael de Carvajal",
       "countryCode": "VE",
-      "stateCode": "T"
+      "stateCode": "T",
+      "locales": [
+         {
+            "AR": "بلدية سان رافائيل دي كارفاخال"
+         }
+      ]
    },
    {
       "name": "Trujillo",
       "countryCode": "VE",
-      "stateCode": "T"
+      "stateCode": "T",
+      "locales": [
+         {
+            "AR": "تروخيو"
+         }
+      ]
    },
    {
       "name": "Valera",
       "countryCode": "VE",
-      "stateCode": "T"
+      "stateCode": "T",
+      "locales": [
+         {
+            "AR": "فاليرا"
+         }
+      ]
    }
 ]

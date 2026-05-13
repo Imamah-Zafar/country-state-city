@@ -4,20 +4,35 @@
       "countryCode": "LY",
       "stateCode": "MB",
       "latitude": "32.64861000",
-      "longitude": "14.26191000"
+      "longitude": "14.26191000",
+      "locales": [
+         {
+            "AR": "الخمس"
+         }
+      ]
    },
    {
       "name": "Masallātah",
       "countryCode": "LY",
       "stateCode": "MB",
       "latitude": "32.61667000",
-      "longitude": "14.00000000"
+      "longitude": "14.00000000",
+      "locales": [
+         {
+            "AR": "مسلاتة"
+         }
+      ]
    },
    {
       "name": "Tarhuna",
       "countryCode": "LY",
       "stateCode": "MB",
       "latitude": "32.43501000",
-      "longitude": "13.63320000"
+      "longitude": "13.63320000",
+      "locales": [
+         {
+            "AR": "ترهونة"
+         }
+      ]
    }
 ]

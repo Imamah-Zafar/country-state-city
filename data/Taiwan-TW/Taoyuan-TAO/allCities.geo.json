@@ -4,20 +4,35 @@
       "countryCode": "TW",
       "stateCode": "TAO",
       "latitude": "24.88373000",
-      "longitude": "121.29043000"
+      "longitude": "121.29043000",
+      "locales": [
+         {
+            "AR": "داكسي"
+         }
+      ]
    },
    {
       "name": "Taoyuan",
       "countryCode": "TW",
       "stateCode": "TAO",
       "latitude": "24.89500000",
-      "longitude": "121.24611000"
+      "longitude": "121.24611000",
+      "locales": [
+         {
+            "AR": "تاويوان"
+         }
+      ]
    },
    {
       "name": "Taoyuan City",
       "countryCode": "TW",
       "stateCode": "TAO",
       "latitude": "24.99368000",
-      "longitude": "121.29696000"
+      "longitude": "121.29696000",
+      "locales": [
+         {
+            "AR": "مدينة تاويوان"
+         }
+      ]
    }
 ]

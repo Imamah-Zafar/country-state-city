@@ -2,91 +2,181 @@
    {
       "name": "Ambo",
       "countryCode": "PE",
-      "stateCode": "HUC"
+      "stateCode": "HUC",
+      "locales": [
+         {
+            "AR": "أمبو"
+         }
+      ]
    },
    {
       "name": "Huacaybamba",
       "countryCode": "PE",
-      "stateCode": "HUC"
+      "stateCode": "HUC",
+      "locales": [
+         {
+            "AR": "هواكايبامبا"
+         }
+      ]
    },
    {
       "name": "Huánuco",
       "countryCode": "PE",
-      "stateCode": "HUC"
+      "stateCode": "HUC",
+      "locales": [
+         {
+            "AR": "هوانوكو"
+         }
+      ]
    },
    {
       "name": "La Unión",
       "countryCode": "PE",
-      "stateCode": "HUC"
+      "stateCode": "HUC",
+      "locales": [
+         {
+            "AR": "لا يونيون"
+         }
+      ]
    },
    {
       "name": "Lauricocha",
       "countryCode": "PE",
-      "stateCode": "HUC"
+      "stateCode": "HUC",
+      "locales": [
+         {
+            "AR": "لوريكوتشا"
+         }
+      ]
    },
    {
       "name": "Llata",
       "countryCode": "PE",
-      "stateCode": "HUC"
+      "stateCode": "HUC",
+      "locales": [
+         {
+            "AR": "لاتا"
+         }
+      ]
    },
    {
       "name": "Provincia de Ambo",
       "countryCode": "PE",
-      "stateCode": "HUC"
+      "stateCode": "HUC",
+      "locales": [
+         {
+            "AR": "مقاطعة دي أمبو"
+         }
+      ]
    },
    {
       "name": "Provincia de Dos de Mayo",
       "countryCode": "PE",
-      "stateCode": "HUC"
+      "stateCode": "HUC",
+      "locales": [
+         {
+            "AR": "مقاطعة دي دوس دي مايو"
+         }
+      ]
    },
    {
       "name": "Provincia de Huamalíes",
       "countryCode": "PE",
-      "stateCode": "HUC"
+      "stateCode": "HUC",
+      "locales": [
+         {
+            "AR": "مقاطعة هواماليس"
+         }
+      ]
    },
    {
       "name": "Provincia de Huánuco",
       "countryCode": "PE",
-      "stateCode": "HUC"
+      "stateCode": "HUC",
+      "locales": [
+         {
+            "AR": "مقاطعة هوانوكو"
+         }
+      ]
    },
    {
       "name": "Provincia de Leoncio Prado",
       "countryCode": "PE",
-      "stateCode": "HUC"
+      "stateCode": "HUC",
+      "locales": [
+         {
+            "AR": "مقاطعة ليونسيو برادو"
+         }
+      ]
    },
    {
       "name": "Provincia de Marañón",
       "countryCode": "PE",
-      "stateCode": "HUC"
+      "stateCode": "HUC",
+      "locales": [
+         {
+            "AR": "مقاطعة دي مارانيون"
+         }
+      ]
    },
    {
       "name": "Provincia de Pachitea",
       "countryCode": "PE",
-      "stateCode": "HUC"
+      "stateCode": "HUC",
+      "locales": [
+         {
+            "AR": "مقاطعة باتشيتيا"
+         }
+      ]
    },
    {
       "name": "Puerto Inca",
       "countryCode": "PE",
-      "stateCode": "HUC"
+      "stateCode": "HUC",
+      "locales": [
+         {
+            "AR": "بويرتو إنكا"
+         }
+      ]
    },
    {
       "name": "San Miguel de Cauri",
       "countryCode": "PE",
-      "stateCode": "HUC"
+      "stateCode": "HUC",
+      "locales": [
+         {
+            "AR": "سان ميغيل دي كوري"
+         }
+      ]
    },
    {
       "name": "Tingo María",
       "countryCode": "PE",
-      "stateCode": "HUC"
+      "stateCode": "HUC",
+      "locales": [
+         {
+            "AR": "تينجو ماريا"
+         }
+      ]
    },
    {
       "name": "Yanacancha",
       "countryCode": "PE",
-      "stateCode": "HUC"
+      "stateCode": "HUC",
+      "locales": [
+         {
+            "AR": "ياناكانشا"
+         }
+      ]
    },
    {
       "name": "Yarowilca",
       "countryCode": "PE",
-      "stateCode": "HUC"
+      "stateCode": "HUC",
+      "locales": [
+         {
+            "AR": "ياروويلكا"
+         }
+      ]
    }
 ]

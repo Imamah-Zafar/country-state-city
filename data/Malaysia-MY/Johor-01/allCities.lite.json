@@ -2,156 +2,311 @@
    {
       "name": "Bakri",
       "countryCode": "MY",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "بكري"
+         }
+      ]
    },
    {
       "name": "Batu Pahat",
       "countryCode": "MY",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "باتو باهات"
+         }
+      ]
    },
    {
       "name": "Buloh Kasap",
       "countryCode": "MY",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "بولوه كاساب"
+         }
+      ]
    },
    {
       "name": "Chaah",
       "countryCode": "MY",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "شاه"
+         }
+      ]
    },
    {
       "name": "Daerah Batu Pahat",
       "countryCode": "MY",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "داره باتو باهات"
+         }
+      ]
    },
    {
       "name": "Daerah Johor Baharu",
       "countryCode": "MY",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "داره جوهور باهارو"
+         }
+      ]
    },
    {
       "name": "Daerah Keluang",
       "countryCode": "MY",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "داراه كيلوانج"
+         }
+      ]
    },
    {
       "name": "Daerah Kota Tinggi",
       "countryCode": "MY",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "داراه كوتا تينجي"
+         }
+      ]
    },
    {
       "name": "Daerah Mersing",
       "countryCode": "MY",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "داره ميرسينج"
+         }
+      ]
    },
    {
       "name": "Daerah Muar",
       "countryCode": "MY",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "داره موار"
+         }
+      ]
    },
    {
       "name": "Daerah Pontian",
       "countryCode": "MY",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "داره بونتيان"
+         }
+      ]
    },
    {
       "name": "Daerah Segamat",
       "countryCode": "MY",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "داره سيغامات"
+         }
+      ]
    },
    {
       "name": "Johor Bahru",
       "countryCode": "MY",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "جوهور باهرو"
+         }
+      ]
    },
    {
       "name": "Kampung Pasir Gudang Baru",
       "countryCode": "MY",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "كامبونج باسير جودانج بارو"
+         }
+      ]
    },
    {
       "name": "Kampung Simpang Renggam",
       "countryCode": "MY",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "كامبونج سيمبانج رينجام"
+         }
+      ]
    },
    {
       "name": "Kelapa Sawit",
       "countryCode": "MY",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "كيلابا ساويت"
+         }
+      ]
    },
    {
       "name": "Kluang",
       "countryCode": "MY",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "كلوانج"
+         }
+      ]
    },
    {
       "name": "Kota Tinggi",
       "countryCode": "MY",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "كوتا تينجي"
+         }
+      ]
    },
    {
       "name": "Kulai",
       "countryCode": "MY",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "كولاي"
+         }
+      ]
    },
    {
       "name": "Labis",
       "countryCode": "MY",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "لابيس"
+         }
+      ]
    },
    {
       "name": "Mersing",
       "countryCode": "MY",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "ميرسينج"
+         }
+      ]
    },
    {
       "name": "Muar",
       "countryCode": "MY",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "موار"
+         }
+      ]
    },
    {
       "name": "Parit Raja",
       "countryCode": "MY",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "باريت رجا"
+         }
+      ]
    },
    {
       "name": "Pekan Nenas",
       "countryCode": "MY",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "بيكان نيناس"
+         }
+      ]
    },
    {
       "name": "Pontian Kechil",
       "countryCode": "MY",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "بونتيان كيشيل"
+         }
+      ]
    },
    {
       "name": "Segamat",
       "countryCode": "MY",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "سيغامات"
+         }
+      ]
    },
    {
       "name": "Skudai",
       "countryCode": "MY",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "سكوداي"
+         }
+      ]
    },
    {
       "name": "Taman Senai",
       "countryCode": "MY",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "تامان سيناي"
+         }
+      ]
    },
    {
       "name": "Tangkak",
       "countryCode": "MY",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "تانجكاك"
+         }
+      ]
    },
    {
       "name": "Ulu Tiram",
       "countryCode": "MY",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "أولو تيرام"
+         }
+      ]
    },
    {
       "name": "Yong Peng",
       "countryCode": "MY",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "يونغ بينغ"
+         }
+      ]
    }
 ]

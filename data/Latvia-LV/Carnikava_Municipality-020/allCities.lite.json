@@ -2,6 +2,11 @@
    {
       "name": "Carnikava",
       "countryCode": "LV",
-      "stateCode": "020"
+      "stateCode": "020",
+      "locales": [
+         {
+            "AR": "كارنيكافا"
+         }
+      ]
    }
 ]

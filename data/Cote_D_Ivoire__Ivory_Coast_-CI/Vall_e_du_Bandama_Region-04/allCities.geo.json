@@ -4,55 +4,95 @@
       "countryCode": "CI",
       "stateCode": "04",
       "latitude": "7.85249000",
-      "longitude": "-5.31063000"
+      "longitude": "-5.31063000",
+      "locales": [
+         {
+            "AR": "بوترو"
+         }
+      ]
    },
    {
       "name": "Bouaké",
       "countryCode": "CI",
       "stateCode": "04",
       "latitude": "7.69385000",
-      "longitude": "-5.03031000"
+      "longitude": "-5.03031000",
+      "locales": [
+         {
+            "AR": "بواكي"
+         }
+      ]
    },
    {
       "name": "Béoumi",
       "countryCode": "CI",
       "stateCode": "04",
       "latitude": "7.67395000",
-      "longitude": "-5.58085000"
+      "longitude": "-5.58085000",
+      "locales": [
+         {
+            "AR": "بيومي"
+         }
+      ]
    },
    {
       "name": "Dabakala",
       "countryCode": "CI",
       "stateCode": "04",
       "latitude": "8.36321000",
-      "longitude": "-4.42863000"
+      "longitude": "-4.42863000",
+      "locales": [
+         {
+            "AR": "داباكالا"
+         }
+      ]
    },
    {
       "name": "Gbêkê",
       "countryCode": "CI",
       "stateCode": "04",
       "latitude": "7.70271000",
-      "longitude": "-5.28511000"
+      "longitude": "-5.28511000",
+      "locales": [
+         {
+            "AR": "غبيكي"
+         }
+      ]
    },
    {
       "name": "Hambol",
       "countryCode": "CI",
       "stateCode": "04",
       "latitude": "8.30368000",
-      "longitude": "-5.15396000"
+      "longitude": "-5.15396000",
+      "locales": [
+         {
+            "AR": "هامبول"
+         }
+      ]
    },
    {
       "name": "Katiola",
       "countryCode": "CI",
       "stateCode": "04",
       "latitude": "8.13728000",
-      "longitude": "-5.10095000"
+      "longitude": "-5.10095000",
+      "locales": [
+         {
+            "AR": "كاتيولا"
+         }
+      ]
    },
    {
       "name": "Sakassou",
       "countryCode": "CI",
       "stateCode": "04",
       "latitude": "7.45462000",
-      "longitude": "-5.29263000"
+      "longitude": "-5.29263000",
+      "locales": [
+         {
+            "AR": "ساكاسو"
+         }
+      ]
    }
 ]

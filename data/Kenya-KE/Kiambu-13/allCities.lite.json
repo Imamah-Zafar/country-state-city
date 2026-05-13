@@ -2,26 +2,51 @@
    {
       "name": "Kiambu",
       "countryCode": "KE",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "كيامبو"
+         }
+      ]
    },
    {
       "name": "Kikuyu",
       "countryCode": "KE",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "كيكويو"
+         }
+      ]
    },
    {
       "name": "Limuru",
       "countryCode": "KE",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "ليمورو"
+         }
+      ]
    },
    {
       "name": "Pumwani",
       "countryCode": "KE",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "بومواني"
+         }
+      ]
    },
    {
       "name": "Thika",
       "countryCode": "KE",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "ثيكا"
+         }
+      ]
    }
 ]

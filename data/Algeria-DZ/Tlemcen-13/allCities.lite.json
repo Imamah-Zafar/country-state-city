@@ -2,61 +2,121 @@
    {
       "name": "Beni Mester",
       "countryCode": "DZ",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "بني ميستر"
+         }
+      ]
    },
    {
       "name": "Bensekrane",
       "countryCode": "DZ",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "بنسكران"
+         }
+      ]
    },
    {
       "name": "Chetouane",
       "countryCode": "DZ",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "شتوان"
+         }
+      ]
    },
    {
       "name": "Hennaya",
       "countryCode": "DZ",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "حنايا"
+         }
+      ]
    },
    {
       "name": "Mansoûra",
       "countryCode": "DZ",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "المنصورة"
+         }
+      ]
    },
    {
       "name": "Nedroma",
       "countryCode": "DZ",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "نيدروما"
+         }
+      ]
    },
    {
       "name": "Ouled Mimoun",
       "countryCode": "DZ",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "أولاد ميمون"
+         }
+      ]
    },
    {
       "name": "Remchi",
       "countryCode": "DZ",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "رمتشي"
+         }
+      ]
    },
    {
       "name": "Sebdou",
       "countryCode": "DZ",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "سيبدو"
+         }
+      ]
    },
    {
       "name": "Sidi Abdelli",
       "countryCode": "DZ",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "سيدي العبدلي"
+         }
+      ]
    },
    {
       "name": "Sidi Senoussi سيدي سنوسي",
       "countryCode": "DZ",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "Sidi Senoussi سيدي سنوسي"
+         }
+      ]
    },
    {
       "name": "Tlemcen",
       "countryCode": "DZ",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "تلمسان"
+         }
+      ]
    }
 ]

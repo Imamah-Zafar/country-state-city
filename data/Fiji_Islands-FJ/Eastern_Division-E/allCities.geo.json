@@ -4,27 +4,47 @@
       "countryCode": "FJ",
       "stateCode": "E",
       "latitude": "-18.99331000",
-      "longitude": "178.22021000"
+      "longitude": "178.22021000",
+      "locales": [
+         {
+            "AR": "مقاطعة كادافو"
+         }
+      ]
    },
    {
       "name": "Lau Province",
       "countryCode": "FJ",
       "stateCode": "E",
       "latitude": "-18.20488000",
-      "longitude": "-178.79251000"
+      "longitude": "-178.79251000",
+      "locales": [
+         {
+            "AR": "مقاطعة لاو"
+         }
+      ]
    },
    {
       "name": "Levuka",
       "countryCode": "FJ",
       "stateCode": "E",
       "latitude": "-18.06667000",
-      "longitude": "179.31667000"
+      "longitude": "179.31667000",
+      "locales": [
+         {
+            "AR": "ليفوكا"
+         }
+      ]
    },
    {
       "name": "Lomaiviti Province",
       "countryCode": "FJ",
       "stateCode": "E",
       "latitude": "-17.66667000",
-      "longitude": "178.80000000"
+      "longitude": "178.80000000",
+      "locales": [
+         {
+            "AR": "مقاطعة لومايفيتي"
+         }
+      ]
    }
 ]

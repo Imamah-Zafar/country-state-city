@@ -4,104 +4,179 @@
       "countryCode": "CH",
       "stateCode": "AR",
       "latitude": "47.36470000",
-      "longitude": "9.27350000"
+      "longitude": "9.27350000",
+      "locales": [
+         {
+            "AR": "بيزيرك المناطق النائية"
+         }
+      ]
    },
    {
       "name": "Bezirk Mittelland",
       "countryCode": "CH",
       "stateCode": "AR",
       "latitude": "47.37700000",
-      "longitude": "9.43469000"
+      "longitude": "9.43469000",
+      "locales": [
+         {
+            "AR": "بيزيرك ميتلاند"
+         }
+      ]
    },
    {
       "name": "Bezirk Vorderland",
       "countryCode": "CH",
       "stateCode": "AR",
       "latitude": "47.44167000",
-      "longitude": "9.53869000"
+      "longitude": "9.53869000",
+      "locales": [
+         {
+            "AR": "بيزيرك فوردرلاند"
+         }
+      ]
    },
    {
       "name": "Bühler",
       "countryCode": "CH",
       "stateCode": "AR",
       "latitude": "47.37348000",
-      "longitude": "9.42507000"
+      "longitude": "9.42507000",
+      "locales": [
+         {
+            "AR": "بوهلر"
+         }
+      ]
    },
    {
       "name": "Gais",
       "countryCode": "CH",
       "stateCode": "AR",
       "latitude": "47.36150000",
-      "longitude": "9.45356000"
+      "longitude": "9.45356000",
+      "locales": [
+         {
+            "AR": "جايز"
+         }
+      ]
    },
    {
       "name": "Heiden",
       "countryCode": "CH",
       "stateCode": "AR",
       "latitude": "47.44255000",
-      "longitude": "9.53293000"
+      "longitude": "9.53293000",
+      "locales": [
+         {
+            "AR": "هايدن"
+         }
+      ]
    },
    {
       "name": "Herisau",
       "countryCode": "CH",
       "stateCode": "AR",
       "latitude": "47.38615000",
-      "longitude": "9.27916000"
+      "longitude": "9.27916000",
+      "locales": [
+         {
+            "AR": "هيريساو"
+         }
+      ]
    },
    {
       "name": "Rehetobel",
       "countryCode": "CH",
       "stateCode": "AR",
       "latitude": "47.42611000",
-      "longitude": "9.48300000"
+      "longitude": "9.48300000",
+      "locales": [
+         {
+            "AR": "ريهيتوبيل"
+         }
+      ]
    },
    {
       "name": "Schwellbrunn",
       "countryCode": "CH",
       "stateCode": "AR",
       "latitude": "47.35255000",
-      "longitude": "9.24894000"
+      "longitude": "9.24894000",
+      "locales": [
+         {
+            "AR": "شويلبرون"
+         }
+      ]
    },
    {
       "name": "Speicher",
       "countryCode": "CH",
       "stateCode": "AR",
       "latitude": "47.41090000",
-      "longitude": "9.44335000"
+      "longitude": "9.44335000",
+      "locales": [
+         {
+            "AR": "سبايكر"
+         }
+      ]
    },
    {
       "name": "Teufen",
       "countryCode": "CH",
       "stateCode": "AR",
       "latitude": "47.39080000",
-      "longitude": "9.38644000"
+      "longitude": "9.38644000",
+      "locales": [
+         {
+            "AR": "تيوفين"
+         }
+      ]
    },
    {
       "name": "Trogen",
       "countryCode": "CH",
       "stateCode": "AR",
       "latitude": "47.40782000",
-      "longitude": "9.46498000"
+      "longitude": "9.46498000",
+      "locales": [
+         {
+            "AR": "تروجن"
+         }
+      ]
    },
    {
       "name": "Urnäsch",
       "countryCode": "CH",
       "stateCode": "AR",
       "latitude": "47.31669000",
-      "longitude": "9.27950000"
+      "longitude": "9.27950000",
+      "locales": [
+         {
+            "AR": "أورنش"
+         }
+      ]
    },
    {
       "name": "Waldstatt",
       "countryCode": "CH",
       "stateCode": "AR",
       "latitude": "47.35627000",
-      "longitude": "9.28345000"
+      "longitude": "9.28345000",
+      "locales": [
+         {
+            "AR": "فالستات"
+         }
+      ]
    },
    {
       "name": "Walzenhausen",
       "countryCode": "CH",
       "stateCode": "AR",
       "latitude": "47.44867000",
-      "longitude": "9.60495000"
+      "longitude": "9.60495000",
+      "locales": [
+         {
+            "AR": "فالزنهاوزن"
+         }
+      ]
    }
 ]

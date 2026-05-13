@@ -2,21 +2,41 @@
    {
       "name": "Athi River",
       "countryCode": "KE",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "نهر آثي"
+         }
+      ]
    },
    {
       "name": "Kangundo",
       "countryCode": "KE",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "كانجوندو"
+         }
+      ]
    },
    {
       "name": "Konza",
       "countryCode": "KE",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "كونزا"
+         }
+      ]
    },
    {
       "name": "Machakos",
       "countryCode": "KE",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "مشاكوس"
+         }
+      ]
    }
 ]

@@ -4,41 +4,71 @@
       "isoCode": "B",
       "countryCode": "GM",
       "latitude": "13.45487610",
-      "longitude": "-16.57903230"
+      "longitude": "-16.57903230",
+      "locales": [
+         {
+            "AR": "بانجول"
+         }
+      ]
    },
    {
       "name": "Lower River Division",
       "isoCode": "L",
       "countryCode": "GM",
       "latitude": "13.35533060",
-      "longitude": "-15.92299000"
+      "longitude": "-15.92299000",
+      "locales": [
+         {
+            "AR": "قسم النهر السفلي"
+         }
+      ]
    },
    {
       "name": "Central River Division",
       "isoCode": "M",
       "countryCode": "GM",
       "latitude": "13.59944690",
-      "longitude": "-14.89216680"
+      "longitude": "-14.89216680",
+      "locales": [
+         {
+            "AR": "قسم النهر الأوسط"
+         }
+      ]
    },
    {
       "name": "North Bank Division",
       "isoCode": "N",
       "countryCode": "GM",
       "latitude": "13.52854360",
-      "longitude": "-16.01699710"
+      "longitude": "-16.01699710",
+      "locales": [
+         {
+            "AR": "قسم الضفة الشمالية"
+         }
+      ]
    },
    {
       "name": "Upper River Division",
       "isoCode": "U",
       "countryCode": "GM",
       "latitude": "13.42573660",
-      "longitude": "-14.00723480"
+      "longitude": "-14.00723480",
+      "locales": [
+         {
+            "AR": "قسم النهر العلوي"
+         }
+      ]
    },
    {
       "name": "West Coast Division",
       "isoCode": "W",
       "countryCode": "GM",
       "latitude": "5.97727980",
-      "longitude": "116.07542880"
+      "longitude": "116.07542880",
+      "locales": [
+         {
+            "AR": "قسم الساحل الغربي"
+         }
+      ]
    }
 ]

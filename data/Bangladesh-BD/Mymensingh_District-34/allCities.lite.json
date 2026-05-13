@@ -2,36 +2,71 @@
    {
       "name": "Gafargaon",
       "countryCode": "BD",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "جافارجاون"
+         }
+      ]
    },
    {
       "name": "Jamalpur",
       "countryCode": "BD",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "جمالبور"
+         }
+      ]
    },
    {
       "name": "Muktāgācha",
       "countryCode": "BD",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "مقطعة"
+         }
+      ]
    },
    {
       "name": "Mymensingh",
       "countryCode": "BD",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "ميمنسينغ"
+         }
+      ]
    },
    {
       "name": "Netrakona",
       "countryCode": "BD",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "نتراكونا"
+         }
+      ]
    },
    {
       "name": "Sarishābāri",
       "countryCode": "BD",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "ساريشاباري"
+         }
+      ]
    },
    {
       "name": "Sherpur",
       "countryCode": "BD",
-      "stateCode": "34"
+      "stateCode": "34",
+      "locales": [
+         {
+            "AR": "شيربور"
+         }
+      ]
    }
 ]

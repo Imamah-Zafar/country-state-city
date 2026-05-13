@@ -4,34 +4,59 @@
       "countryCode": "EC",
       "stateCode": "I",
       "latitude": "0.33247000",
-      "longitude": "-78.21371000"
+      "longitude": "-78.21371000",
+      "locales": [
+         {
+            "AR": "أتونتاكي"
+         }
+      ]
    },
    {
       "name": "Cotacachi",
       "countryCode": "EC",
       "stateCode": "I",
       "latitude": "0.30107000",
-      "longitude": "-78.26428000"
+      "longitude": "-78.26428000",
+      "locales": [
+         {
+            "AR": "كوتاكاتشي"
+         }
+      ]
    },
    {
       "name": "Ibarra",
       "countryCode": "EC",
       "stateCode": "I",
       "latitude": "0.35171000",
-      "longitude": "-78.12233000"
+      "longitude": "-78.12233000",
+      "locales": [
+         {
+            "AR": "إيبارا"
+         }
+      ]
    },
    {
       "name": "Otavalo",
       "countryCode": "EC",
       "stateCode": "I",
       "latitude": "0.23457000",
-      "longitude": "-78.26248000"
+      "longitude": "-78.26248000",
+      "locales": [
+         {
+            "AR": "أوتافالو"
+         }
+      ]
    },
    {
       "name": "Pimampiro",
       "countryCode": "EC",
       "stateCode": "I",
       "latitude": "0.39116000",
-      "longitude": "-77.94068000"
+      "longitude": "-77.94068000",
+      "locales": [
+         {
+            "AR": "بيمامبيرو"
+         }
+      ]
    }
 ]

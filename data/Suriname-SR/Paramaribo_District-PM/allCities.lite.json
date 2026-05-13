@@ -2,6 +2,11 @@
    {
       "name": "Paramaribo",
       "countryCode": "SR",
-      "stateCode": "PM"
+      "stateCode": "PM",
+      "locales": [
+         {
+            "AR": "باراماريبو"
+         }
+      ]
    }
 ]

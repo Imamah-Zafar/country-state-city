@@ -4,62 +4,107 @@
       "countryCode": "CI",
       "stateCode": "01",
       "latitude": "6.10694000",
-      "longitude": "-3.86194000"
+      "longitude": "-3.86194000",
+      "locales": [
+         {
+            "AR": "أدزوبي"
+         }
+      ]
    },
    {
       "name": "Affery",
       "countryCode": "CI",
       "stateCode": "01",
       "latitude": "6.32035000",
-      "longitude": "-3.95235000"
+      "longitude": "-3.95235000",
+      "locales": [
+         {
+            "AR": "افري"
+         }
+      ]
    },
    {
       "name": "Agboville",
       "countryCode": "CI",
       "stateCode": "01",
       "latitude": "5.92801000",
-      "longitude": "-4.21319000"
+      "longitude": "-4.21319000",
+      "locales": [
+         {
+            "AR": "أغبوفيل"
+         }
+      ]
    },
    {
       "name": "Agnéby-Tiassa",
       "countryCode": "CI",
       "stateCode": "01",
       "latitude": "5.79488000",
-      "longitude": "-4.37187000"
+      "longitude": "-4.37187000",
+      "locales": [
+         {
+            "AR": "أغنيبي تياسا"
+         }
+      ]
    },
    {
       "name": "Akoupé",
       "countryCode": "CI",
       "stateCode": "01",
       "latitude": "6.38423000",
-      "longitude": "-3.88759000"
+      "longitude": "-3.88759000",
+      "locales": [
+         {
+            "AR": "أكوبي"
+         }
+      ]
    },
    {
       "name": "Dabou",
       "countryCode": "CI",
       "stateCode": "01",
       "latitude": "5.32556000",
-      "longitude": "-4.37685000"
+      "longitude": "-4.37685000",
+      "locales": [
+         {
+            "AR": "دابو"
+         }
+      ]
    },
    {
       "name": "Grand-Lahou",
       "countryCode": "CI",
       "stateCode": "01",
       "latitude": "5.25068000",
-      "longitude": "-5.00333000"
+      "longitude": "-5.00333000",
+      "locales": [
+         {
+            "AR": "جراند لاهو"
+         }
+      ]
    },
    {
       "name": "Grands-Ponts",
       "countryCode": "CI",
       "stateCode": "01",
       "latitude": "5.30487000",
-      "longitude": "-4.39247000"
+      "longitude": "-4.39247000",
+      "locales": [
+         {
+            "AR": "جراند بونتس"
+         }
+      ]
    },
    {
       "name": "Tiassalé",
       "countryCode": "CI",
       "stateCode": "01",
       "latitude": "5.89839000",
-      "longitude": "-4.82293000"
+      "longitude": "-4.82293000",
+      "locales": [
+         {
+            "AR": "تيسالي"
+         }
+      ]
    }
 ]

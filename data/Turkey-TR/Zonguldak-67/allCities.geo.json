@@ -4,55 +4,95 @@
       "countryCode": "TR",
       "stateCode": "67",
       "latitude": "41.18140000",
-      "longitude": "31.38514000"
+      "longitude": "31.38514000",
+      "locales": [
+         {
+            "AR": "الآن"
+         }
+      ]
    },
    {
       "name": "Devrek",
       "countryCode": "TR",
       "stateCode": "67",
       "latitude": "41.21917000",
-      "longitude": "31.95583000"
+      "longitude": "31.95583000",
+      "locales": [
+         {
+            "AR": "ديفريك"
+         }
+      ]
    },
    {
       "name": "Ereğli",
       "countryCode": "TR",
       "stateCode": "67",
       "latitude": "41.23807000",
-      "longitude": "31.60581000"
+      "longitude": "31.60581000",
+      "locales": [
+         {
+            "AR": "إيريلي"
+         }
+      ]
    },
    {
       "name": "Gökçebey İlçesi",
       "countryCode": "TR",
       "stateCode": "67",
       "latitude": "41.31339000",
-      "longitude": "32.14981000"
+      "longitude": "32.14981000",
+      "locales": [
+         {
+            "AR": "غوكجيبي إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Kilimli",
       "countryCode": "TR",
       "stateCode": "67",
       "latitude": "41.49111000",
-      "longitude": "31.83861000"
+      "longitude": "31.83861000",
+      "locales": [
+         {
+            "AR": "الكليملي"
+         }
+      ]
    },
    {
       "name": "Kozlu",
       "countryCode": "TR",
       "stateCode": "67",
       "latitude": "41.43194000",
-      "longitude": "31.74583000"
+      "longitude": "31.74583000",
+      "locales": [
+         {
+            "AR": "كوزلو"
+         }
+      ]
    },
    {
       "name": "Zonguldak",
       "countryCode": "TR",
       "stateCode": "67",
       "latitude": "41.45139000",
-      "longitude": "31.79305000"
+      "longitude": "31.79305000",
+      "locales": [
+         {
+            "AR": "زونجولداك"
+         }
+      ]
    },
    {
       "name": "Çaycuma",
       "countryCode": "TR",
       "stateCode": "67",
       "latitude": "41.42639000",
-      "longitude": "32.07556000"
+      "longitude": "32.07556000",
+      "locales": [
+         {
+            "AR": "تشايكوما"
+         }
+      ]
    }
 ]

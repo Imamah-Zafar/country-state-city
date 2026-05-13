@@ -4,34 +4,59 @@
       "countryCode": "AZ",
       "stateCode": "ZAQ",
       "latitude": "41.48290000",
-      "longitude": "46.63483000"
+      "longitude": "46.63483000",
+      "locales": [
+         {
+            "AR": "علي أباد"
+         }
+      ]
    },
    {
       "name": "Faldarlı",
       "countryCode": "AZ",
       "stateCode": "ZAQ",
       "latitude": "41.46868000",
-      "longitude": "46.51579000"
+      "longitude": "46.51579000",
+      "locales": [
+         {
+            "AR": "فالدارلي"
+         }
+      ]
    },
    {
       "name": "Mamrux",
       "countryCode": "AZ",
       "stateCode": "ZAQ",
       "latitude": "41.54243000",
-      "longitude": "46.76700000"
+      "longitude": "46.76700000",
+      "locales": [
+         {
+            "AR": "مامروكس"
+         }
+      ]
    },
    {
       "name": "Qandax",
       "countryCode": "AZ",
       "stateCode": "ZAQ",
       "latitude": "41.47546000",
-      "longitude": "46.54128000"
+      "longitude": "46.54128000",
+      "locales": [
+         {
+            "AR": "قانداكس"
+         }
+      ]
    },
    {
       "name": "Zaqatala",
       "countryCode": "AZ",
       "stateCode": "ZAQ",
       "latitude": "41.63160000",
-      "longitude": "46.64479000"
+      "longitude": "46.64479000",
+      "locales": [
+         {
+            "AR": "زقتالة"
+         }
+      ]
    }
 ]

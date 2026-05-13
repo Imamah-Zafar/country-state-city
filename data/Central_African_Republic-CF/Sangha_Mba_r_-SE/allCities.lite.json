@@ -2,6 +2,11 @@
    {
       "name": "Nola",
       "countryCode": "CF",
-      "stateCode": "SE"
+      "stateCode": "SE",
+      "locales": [
+         {
+            "AR": "نولا"
+         }
+      ]
    }
 ]

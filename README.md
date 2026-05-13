@@ -64,6 +64,25 @@ For any data related issue, you can also raise a Issue [here](https://github.com
 ## Data updation guide
 Please follow this [guidelines](/dataUpdateGuide.md)
 
+## Translation helper (`locales`)
+If you want to generate localized labels for any language from the split dataset:
+
+1. Install Python dependency:
+	- `python3 -m pip install deep-translator`
+2. Run translation script:
+	- Generic: `npm run translate-data -- --source-lang en --target-lang <language-code> --locale-key <LOCALE_KEY>`
+	- Arabic shortcut: `npm run translate-data-en-ar`
+	- Example (French): `npm run translate-data -- --source-lang en --target-lang fr --locale-key FR`
+	- Example (Spanish): `npm run translate-data -- --source-lang en --target-lang es --locale-key ES`
+3. Regenerate runtime assets:
+	- `npm run update-data`
+
+Notes:
+- The script writes translated values to `locales` as `{ "<LOCALE_KEY>": "..." }` (keeps `name` unchanged).
+- Cache is language-specific by default: `data/.translation-cache.<source>-<target>.json`
+- You can run partial updates with: `python3 src/scripts/translate_en_to_ar.py --source-lang en --target-lang fr --locale-key FR --limit 1000`
+- Re-run without `--overwrite` to resume and skip already translated rows for that locale key.
+
 ## How Data will be Released finally?
 1. After the changes gets merged, a script will be run to combine all the data in a separate but single file for each Country, State, City as we have earlier without affecting out library functions and only those three files are passed to the build code and then it gets released.
 2. In future we will be working on how to use these split files to optimise this library further.

@@ -4,69 +4,119 @@
       "countryCode": "TR",
       "stateCode": "50",
       "latitude": "38.55028000",
-      "longitude": "34.50917000"
+      "longitude": "34.50917000",
+      "locales": [
+         {
+            "AR": "أجيجول"
+         }
+      ]
    },
    {
       "name": "Avanos",
       "countryCode": "TR",
       "stateCode": "50",
       "latitude": "38.71500000",
-      "longitude": "34.84667000"
+      "longitude": "34.84667000",
+      "locales": [
+         {
+            "AR": "أفانوس"
+         }
+      ]
    },
    {
       "name": "Derinkuyu",
       "countryCode": "TR",
       "stateCode": "50",
       "latitude": "38.37510000",
-      "longitude": "34.73419000"
+      "longitude": "34.73419000",
+      "locales": [
+         {
+            "AR": "ديرينكويو"
+         }
+      ]
    },
    {
       "name": "Göreme",
       "countryCode": "TR",
       "stateCode": "50",
       "latitude": "38.64370000",
-      "longitude": "34.83529000"
+      "longitude": "34.83529000",
+      "locales": [
+         {
+            "AR": "جوريم"
+         }
+      ]
    },
    {
       "name": "Gülşehir",
       "countryCode": "TR",
       "stateCode": "50",
       "latitude": "38.74594000",
-      "longitude": "34.62524000"
+      "longitude": "34.62524000",
+      "locales": [
+         {
+            "AR": "جولشهير"
+         }
+      ]
    },
    {
       "name": "Hacıbektaş",
       "countryCode": "TR",
       "stateCode": "50",
       "latitude": "38.94077000",
-      "longitude": "34.55770000"
+      "longitude": "34.55770000",
+      "locales": [
+         {
+            "AR": "هاجيبكتاش"
+         }
+      ]
    },
    {
       "name": "Kozaklı İlçesi",
       "countryCode": "TR",
       "stateCode": "50",
       "latitude": "39.23204000",
-      "longitude": "34.85585000"
+      "longitude": "34.85585000",
+      "locales": [
+         {
+            "AR": "كوزاكلي إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Merkez",
       "countryCode": "TR",
       "stateCode": "50",
       "latitude": "38.60039000",
-      "longitude": "34.68537000"
+      "longitude": "34.68537000",
+      "locales": [
+         {
+            "AR": "مركز"
+         }
+      ]
    },
    {
       "name": "Nevşehir",
       "countryCode": "TR",
       "stateCode": "50",
       "latitude": "38.62500000",
-      "longitude": "34.71222000"
+      "longitude": "34.71222000",
+      "locales": [
+         {
+            "AR": "نفسهير"
+         }
+      ]
    },
    {
       "name": "Ürgüp",
       "countryCode": "TR",
       "stateCode": "50",
       "latitude": "38.57342000",
-      "longitude": "34.94020000"
+      "longitude": "34.94020000",
+      "locales": [
+         {
+            "AR": "أورجوب"
+         }
+      ]
    }
 ]

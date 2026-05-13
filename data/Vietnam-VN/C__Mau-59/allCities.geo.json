@@ -4,34 +4,59 @@
       "countryCode": "VN",
       "stateCode": "59",
       "latitude": "9.17682000",
-      "longitude": "105.15242000"
+      "longitude": "105.15242000",
+      "locales": [
+         {
+            "AR": "كا ماو"
+         }
+      ]
    },
    {
       "name": "Huyen Nam Can",
       "countryCode": "VN",
       "stateCode": "59",
       "latitude": "8.81531000",
-      "longitude": "105.05574000"
+      "longitude": "105.05574000",
+      "locales": [
+         {
+            "AR": "هوين نام كان"
+         }
+      ]
    },
    {
       "name": "Huyện Cái Nước",
       "countryCode": "VN",
       "stateCode": "59",
       "latitude": "9.00094000",
-      "longitude": "105.04201000"
+      "longitude": "105.04201000",
+      "locales": [
+         {
+            "AR": "Huyện Cái Nước"
+         }
+      ]
    },
    {
       "name": "Huyện Thới Bình",
       "countryCode": "VN",
       "stateCode": "59",
       "latitude": "9.35790000",
-      "longitude": "105.16023000"
+      "longitude": "105.16023000",
+      "locales": [
+         {
+            "AR": "Huyện Thới Bình"
+         }
+      ]
    },
    {
       "name": "Huyện Đầm Dơi",
       "countryCode": "VN",
       "stateCode": "59",
       "latitude": "8.96029000",
-      "longitude": "105.24107000"
+      "longitude": "105.24107000",
+      "locales": [
+         {
+            "AR": "Huyện Đầm Dơi"
+         }
+      ]
    }
 ]

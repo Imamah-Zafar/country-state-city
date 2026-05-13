@@ -2,16 +2,31 @@
    {
       "name": "Al ‘Alamayn",
       "countryCode": "EG",
-      "stateCode": "MT"
+      "stateCode": "MT",
+      "locales": [
+         {
+            "AR": "العلمين"
+         }
+      ]
    },
    {
       "name": "Mersa Matruh",
       "countryCode": "EG",
-      "stateCode": "MT"
+      "stateCode": "MT",
+      "locales": [
+         {
+            "AR": "مرسى مطروح"
+         }
+      ]
    },
    {
       "name": "Siwa Oasis",
       "countryCode": "EG",
-      "stateCode": "MT"
+      "stateCode": "MT",
+      "locales": [
+         {
+            "AR": "واحة سيوة"
+         }
+      ]
    }
 ]

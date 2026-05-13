@@ -2,31 +2,61 @@
    {
       "name": "Dondar Quşçu",
       "countryCode": "AZ",
-      "stateCode": "TOV"
+      "stateCode": "TOV",
+      "locales": [
+         {
+            "AR": "دوندار كوشو"
+         }
+      ]
    },
    {
       "name": "Qaraxanlı",
       "countryCode": "AZ",
-      "stateCode": "TOV"
+      "stateCode": "TOV",
+      "locales": [
+         {
+            "AR": "قرخانلي"
+         }
+      ]
    },
    {
       "name": "Tovuz",
       "countryCode": "AZ",
-      "stateCode": "TOV"
+      "stateCode": "TOV",
+      "locales": [
+         {
+            "AR": "توفوز"
+         }
+      ]
    },
    {
       "name": "Yanıqlı",
       "countryCode": "AZ",
-      "stateCode": "TOV"
+      "stateCode": "TOV",
+      "locales": [
+         {
+            "AR": "Yanıqlı"
+         }
+      ]
    },
    {
       "name": "Çatax",
       "countryCode": "AZ",
-      "stateCode": "TOV"
+      "stateCode": "TOV",
+      "locales": [
+         {
+            "AR": "كاتاكس"
+         }
+      ]
    },
    {
       "name": "Çobansığnaq",
       "countryCode": "AZ",
-      "stateCode": "TOV"
+      "stateCode": "TOV",
+      "locales": [
+         {
+            "AR": "كوبانسينجناك"
+         }
+      ]
    }
 ]

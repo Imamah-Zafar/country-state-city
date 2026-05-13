@@ -2,31 +2,61 @@
    {
       "name": "Aconibe",
       "countryCode": "GQ",
-      "stateCode": "WN"
+      "stateCode": "WN",
+      "locales": [
+         {
+            "AR": "أكونيبي"
+         }
+      ]
    },
    {
       "name": "Ayene",
       "countryCode": "GQ",
-      "stateCode": "WN"
+      "stateCode": "WN",
+      "locales": [
+         {
+            "AR": "اييني"
+         }
+      ]
    },
    {
       "name": "Añisoc",
       "countryCode": "GQ",
-      "stateCode": "WN"
+      "stateCode": "WN",
+      "locales": [
+         {
+            "AR": "أنيسوك"
+         }
+      ]
    },
    {
       "name": "Mengomeyén",
       "countryCode": "GQ",
-      "stateCode": "WN"
+      "stateCode": "WN",
+      "locales": [
+         {
+            "AR": "مينغومين"
+         }
+      ]
    },
    {
       "name": "Mongomo",
       "countryCode": "GQ",
-      "stateCode": "WN"
+      "stateCode": "WN",
+      "locales": [
+         {
+            "AR": "مونغومو"
+         }
+      ]
    },
    {
       "name": "Nsok",
       "countryCode": "GQ",
-      "stateCode": "WN"
+      "stateCode": "WN",
+      "locales": [
+         {
+            "AR": "نسوك"
+         }
+      ]
    }
 ]

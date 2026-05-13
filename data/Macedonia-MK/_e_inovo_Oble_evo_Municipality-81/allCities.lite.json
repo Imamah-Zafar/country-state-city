@@ -2,11 +2,21 @@
    {
       "name": "Oblesevo",
       "countryCode": "MK",
-      "stateCode": "81"
+      "stateCode": "81",
+      "locales": [
+         {
+            "AR": "أوبليسيفو"
+         }
+      ]
    },
    {
       "name": "Češinovo",
       "countryCode": "MK",
-      "stateCode": "81"
+      "stateCode": "81",
+      "locales": [
+         {
+            "AR": "تشيسينوفو"
+         }
+      ]
    }
 ]

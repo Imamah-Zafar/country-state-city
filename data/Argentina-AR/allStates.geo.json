@@ -4,167 +4,287 @@
       "isoCode": "A",
       "countryCode": "AR",
       "latitude": "-24.79976880",
-      "longitude": "-65.41503670"
+      "longitude": "-65.41503670",
+      "locales": [
+         {
+            "AR": "سالتا"
+         }
+      ]
    },
    {
       "name": "Buenos Aires",
       "isoCode": "B",
       "countryCode": "AR",
       "latitude": "-37.20172850",
-      "longitude": "-59.84106970"
+      "longitude": "-59.84106970",
+      "locales": [
+         {
+            "AR": "بوينس آيرس"
+         }
+      ]
    },
    {
       "name": "Ciudad Autónoma de Buenos Aires",
       "isoCode": "C",
       "countryCode": "AR",
       "latitude": "-34.60368440",
-      "longitude": "-58.38155910"
+      "longitude": "-58.38155910",
+      "locales": [
+         {
+            "AR": "مدينة بوينس آيرس المستقلة"
+         }
+      ]
    },
    {
       "name": "San Luis",
       "isoCode": "D",
       "countryCode": "AR",
       "latitude": "-33.29620420",
-      "longitude": "-66.32949480"
+      "longitude": "-66.32949480",
+      "locales": [
+         {
+            "AR": "سان لويس"
+         }
+      ]
    },
    {
       "name": "Entre Ríos",
       "isoCode": "E",
       "countryCode": "AR",
       "latitude": "-31.77466540",
-      "longitude": "-60.49564610"
+      "longitude": "-60.49564610",
+      "locales": [
+         {
+            "AR": "انتري ريوس"
+         }
+      ]
    },
    {
       "name": "La Rioja",
       "isoCode": "F",
       "countryCode": "AR",
       "latitude": "-29.41937930",
-      "longitude": "-66.85599320"
+      "longitude": "-66.85599320",
+      "locales": [
+         {
+            "AR": "لاريوخا"
+         }
+      ]
    },
    {
       "name": "Santiago del Estero",
       "isoCode": "G",
       "countryCode": "AR",
       "latitude": "-27.78335740",
-      "longitude": "-64.26416700"
+      "longitude": "-64.26416700",
+      "locales": [
+         {
+            "AR": "سانتياغو ديل استيرو"
+         }
+      ]
    },
    {
       "name": "Chaco",
       "isoCode": "H",
       "countryCode": "AR",
       "latitude": "-27.42571750",
-      "longitude": "-59.02437840"
+      "longitude": "-59.02437840",
+      "locales": [
+         {
+            "AR": "شاكو"
+         }
+      ]
    },
    {
       "name": "San Juan",
       "isoCode": "J",
       "countryCode": "AR",
       "latitude": "-31.53169760",
-      "longitude": "-68.56769620"
+      "longitude": "-68.56769620",
+      "locales": [
+         {
+            "AR": "سان خوان"
+         }
+      ]
    },
    {
       "name": "Catamarca",
       "isoCode": "K",
       "countryCode": "AR",
       "latitude": "-28.47158770",
-      "longitude": "-65.78772090"
+      "longitude": "-65.78772090",
+      "locales": [
+         {
+            "AR": "كاتاماركا"
+         }
+      ]
    },
    {
       "name": "La Pampa",
       "isoCode": "L",
       "countryCode": "AR",
       "latitude": "-36.61475730",
-      "longitude": "-64.28392090"
+      "longitude": "-64.28392090",
+      "locales": [
+         {
+            "AR": "لا بامبا"
+         }
+      ]
    },
    {
       "name": "Mendoza",
       "isoCode": "M",
       "countryCode": "AR",
       "latitude": "-32.88945870",
-      "longitude": "-68.84583860"
+      "longitude": "-68.84583860",
+      "locales": [
+         {
+            "AR": "ميندوزا"
+         }
+      ]
    },
    {
       "name": "Misiones",
       "isoCode": "N",
       "countryCode": "AR",
       "latitude": "-27.42692550",
-      "longitude": "-55.94670760"
+      "longitude": "-55.94670760",
+      "locales": [
+         {
+            "AR": "ميسيونس"
+         }
+      ]
    },
    {
       "name": "Formosa",
       "isoCode": "P",
       "countryCode": "AR",
       "latitude": "-26.18948040",
-      "longitude": "-58.22428060"
+      "longitude": "-58.22428060",
+      "locales": [
+         {
+            "AR": "فورموزا"
+         }
+      ]
    },
    {
       "name": "Neuquén",
       "isoCode": "Q",
       "countryCode": "AR",
       "latitude": "-38.94587000",
-      "longitude": "-68.07309250"
+      "longitude": "-68.07309250",
+      "locales": [
+         {
+            "AR": "نيوكوين"
+         }
+      ]
    },
    {
       "name": "Río Negro",
       "isoCode": "R",
       "countryCode": "AR",
       "latitude": "-40.82614340",
-      "longitude": "-63.02663390"
+      "longitude": "-63.02663390",
+      "locales": [
+         {
+            "AR": "ريو نيغرو"
+         }
+      ]
    },
    {
       "name": "Santa Fe",
       "isoCode": "S",
       "countryCode": "AR",
       "latitude": "-31.58551090",
-      "longitude": "-60.72380160"
+      "longitude": "-60.72380160",
+      "locales": [
+         {
+            "AR": "سانتا في"
+         }
+      ]
    },
    {
       "name": "Tucumán",
       "isoCode": "T",
       "countryCode": "AR",
       "latitude": "-26.82211270",
-      "longitude": "-65.21929030"
+      "longitude": "-65.21929030",
+      "locales": [
+         {
+            "AR": "توكومان"
+         }
+      ]
    },
    {
       "name": "Chubut",
       "isoCode": "U",
       "countryCode": "AR",
       "latitude": "-43.29342460",
-      "longitude": "-65.11148180"
+      "longitude": "-65.11148180",
+      "locales": [
+         {
+            "AR": "تشوبوت"
+         }
+      ]
    },
    {
       "name": "Tierra del Fuego",
       "isoCode": "V",
       "countryCode": "AR",
       "latitude": "-54.80539980",
-      "longitude": "-68.32420610"
+      "longitude": "-68.32420610",
+      "locales": [
+         {
+            "AR": "تييرا ديل فويغو"
+         }
+      ]
    },
    {
       "name": "Corrientes",
       "isoCode": "W",
       "countryCode": "AR",
       "latitude": "-27.46921310",
-      "longitude": "-58.83063490"
+      "longitude": "-58.83063490",
+      "locales": [
+         {
+            "AR": "كورينتس"
+         }
+      ]
    },
    {
       "name": "Córdoba",
       "isoCode": "X",
       "countryCode": "AR",
       "latitude": "-31.39928760",
-      "longitude": "-64.26438420"
+      "longitude": "-64.26438420",
+      "locales": [
+         {
+            "AR": "قرطبة"
+         }
+      ]
    },
    {
       "name": "Jujuy",
       "isoCode": "Y",
       "countryCode": "AR",
       "latitude": "-24.18433970",
-      "longitude": "-65.30217700"
+      "longitude": "-65.30217700",
+      "locales": [
+         {
+            "AR": "خوخوي"
+         }
+      ]
    },
    {
       "name": "Santa Cruz",
       "isoCode": "Z",
       "countryCode": "AR",
       "latitude": "-51.63528210",
-      "longitude": "-69.24743530"
+      "longitude": "-69.24743530",
+      "locales": [
+         {
+            "AR": "سانتا كروز"
+         }
+      ]
    }
 ]

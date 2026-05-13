@@ -2,6 +2,11 @@
    {
       "name": "Jelgava",
       "countryCode": "LV",
-      "stateCode": "JEL"
+      "stateCode": "JEL",
+      "locales": [
+         {
+            "AR": "جيلجافا"
+         }
+      ]
    }
 ]

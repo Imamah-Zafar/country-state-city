@@ -2,51 +2,101 @@
    {
       "name": "Anse-à-Veau",
       "countryCode": "HT",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "آنس آفو"
+         }
+      ]
    },
    {
       "name": "Chambellan",
       "countryCode": "HT",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "شامبيلان"
+         }
+      ]
    },
    {
       "name": "Corail",
       "countryCode": "HT",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "كورايل"
+         }
+      ]
    },
    {
       "name": "Dame-Marie",
       "countryCode": "HT",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "سيدة ماري"
+         }
+      ]
    },
    {
       "name": "Jeremi",
       "countryCode": "HT",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "جيريمي"
+         }
+      ]
    },
    {
       "name": "Jérémie",
       "countryCode": "HT",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "جيريمي"
+         }
+      ]
    },
    {
       "name": "Les Abricots",
       "countryCode": "HT",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ليه المشمش"
+         }
+      ]
    },
    {
       "name": "Les Irois",
       "countryCode": "HT",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "ليه إيروا"
+         }
+      ]
    },
    {
       "name": "Moron",
       "countryCode": "HT",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "المغفل"
+         }
+      ]
    },
    {
       "name": "Petite Rivière de Nippes",
       "countryCode": "HT",
-      "stateCode": "GA"
+      "stateCode": "GA",
+      "locales": [
+         {
+            "AR": "صغيرتي ريفيير دي نيب"
+         }
+      ]
    }
 ]

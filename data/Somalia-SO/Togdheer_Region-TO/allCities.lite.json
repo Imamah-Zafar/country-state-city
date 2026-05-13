@@ -2,16 +2,31 @@
    {
       "name": "Burao",
       "countryCode": "SO",
-      "stateCode": "TO"
+      "stateCode": "TO",
+      "locales": [
+         {
+            "AR": "بوراو"
+         }
+      ]
    },
    {
       "name": "Ceek",
       "countryCode": "SO",
-      "stateCode": "TO"
+      "stateCode": "TO",
+      "locales": [
+         {
+            "AR": "سيك"
+         }
+      ]
    },
    {
       "name": "Oodweyne",
       "countryCode": "SO",
-      "stateCode": "TO"
+      "stateCode": "TO",
+      "locales": [
+         {
+            "AR": "أودوين"
+         }
+      ]
    }
 ]

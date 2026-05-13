@@ -2,11 +2,21 @@
    {
       "name": "Ati",
       "countryCode": "TD",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "العاطي"
+         }
+      ]
    },
    {
       "name": "Oum Hadjer",
       "countryCode": "TD",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "ام حجر"
+         }
+      ]
    }
 ]

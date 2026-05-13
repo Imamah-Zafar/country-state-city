@@ -2,31 +2,61 @@
    {
       "name": "Garður",
       "countryCode": "IS",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "جارور"
+         }
+      ]
    },
    {
       "name": "Grindavík",
       "countryCode": "IS",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "جريندافيك"
+         }
+      ]
    },
    {
       "name": "Keflavík",
       "countryCode": "IS",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "كيفلافيك"
+         }
+      ]
    },
    {
       "name": "Reykjanesbær",
       "countryCode": "IS",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "ريكجانيسبير"
+         }
+      ]
    },
    {
       "name": "Sandgerði",
       "countryCode": "IS",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "ساندجيري"
+         }
+      ]
    },
    {
       "name": "Vogar",
       "countryCode": "IS",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "فوغار"
+         }
+      ]
    }
 ]

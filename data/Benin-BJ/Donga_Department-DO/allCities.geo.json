@@ -4,20 +4,35 @@
       "countryCode": "BJ",
       "stateCode": "DO",
       "latitude": "9.00814000",
-      "longitude": "1.66540000"
+      "longitude": "1.66540000",
+      "locales": [
+         {
+            "AR": "باسيلا"
+         }
+      ]
    },
    {
       "name": "Commune of Djougou",
       "countryCode": "BJ",
       "stateCode": "DO",
       "latitude": "9.64300000",
-      "longitude": "1.89600000"
+      "longitude": "1.89600000",
+      "locales": [
+         {
+            "AR": "بلدية دجوغو"
+         }
+      ]
    },
    {
       "name": "Djougou",
       "countryCode": "BJ",
       "stateCode": "DO",
       "latitude": "9.70853000",
-      "longitude": "1.66598000"
+      "longitude": "1.66598000",
+      "locales": [
+         {
+            "AR": "دجوجو"
+         }
+      ]
    }
 ]

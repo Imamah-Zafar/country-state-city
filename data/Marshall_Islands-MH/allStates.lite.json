@@ -2,11 +2,21 @@
    {
       "name": "Ralik Chain",
       "isoCode": "L",
-      "countryCode": "MH"
+      "countryCode": "MH",
+      "locales": [
+         {
+            "AR": "سلسلة راليك"
+         }
+      ]
    },
    {
       "name": "Ratak Chain",
       "isoCode": "T",
-      "countryCode": "MH"
+      "countryCode": "MH",
+      "locales": [
+         {
+            "AR": "سلسلة راتاك"
+         }
+      ]
    }
 ]

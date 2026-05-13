@@ -2,6 +2,11 @@
    {
       "name": "Auce",
       "countryCode": "LV",
-      "stateCode": "010"
+      "stateCode": "010",
+      "locales": [
+         {
+            "AR": "أوس"
+         }
+      ]
    }
 ]

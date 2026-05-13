@@ -2,11 +2,21 @@
    {
       "name": "Pirava",
       "countryCode": "MK",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "بيرافا"
+         }
+      ]
    },
    {
       "name": "Valandovo",
       "countryCode": "MK",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "فالاندوفو"
+         }
+      ]
    }
 ]

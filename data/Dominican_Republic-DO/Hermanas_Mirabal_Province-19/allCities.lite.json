@@ -2,21 +2,41 @@
    {
       "name": "Salcedo",
       "countryCode": "DO",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "سالسيدو"
+         }
+      ]
    },
    {
       "name": "Salsipuedes",
       "countryCode": "DO",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "سالسيبويديس"
+         }
+      ]
    },
    {
       "name": "Tenares",
       "countryCode": "DO",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "تيناريس"
+         }
+      ]
    },
    {
       "name": "Villa Tapia",
       "countryCode": "DO",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "فيلا تابيا"
+         }
+      ]
    }
 ]

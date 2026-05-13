@@ -2,11 +2,21 @@
    {
       "name": "Tērvete",
       "countryCode": "LV",
-      "stateCode": "098"
+      "stateCode": "098",
+      "locales": [
+         {
+            "AR": "تورفيت"
+         }
+      ]
    },
    {
       "name": "Zelmeņi",
       "countryCode": "LV",
-      "stateCode": "098"
+      "stateCode": "098",
+      "locales": [
+         {
+            "AR": "زيلميني"
+         }
+      ]
    }
 ]

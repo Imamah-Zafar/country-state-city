@@ -4,13 +4,23 @@
       "countryCode": "AZ",
       "stateCode": "AGC",
       "latitude": "40.05015000",
-      "longitude": "47.45937000"
+      "longitude": "47.45937000",
+      "locales": [
+         {
+            "AR": "أجدجابيدي"
+         }
+      ]
    },
    {
       "name": "Avşar",
       "countryCode": "AZ",
       "stateCode": "AGC",
       "latitude": "39.97389000",
-      "longitude": "47.42389000"
+      "longitude": "47.42389000",
+      "locales": [
+         {
+            "AR": "أفسار"
+         }
+      ]
    }
 ]

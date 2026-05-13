@@ -2,6 +2,11 @@
    {
       "name": "Ondjiva",
       "countryCode": "AO",
-      "stateCode": "CNN"
+      "stateCode": "CNN",
+      "locales": [
+         {
+            "AR": "أونجيفا"
+         }
+      ]
    }
 ]

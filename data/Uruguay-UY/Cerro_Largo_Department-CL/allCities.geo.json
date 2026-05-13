@@ -4,34 +4,59 @@
       "countryCode": "UY",
       "stateCode": "CL",
       "latitude": "-31.87178000",
-      "longitude": "-54.16351000"
+      "longitude": "-54.16351000",
+      "locales": [
+         {
+            "AR": "أسيغوا"
+         }
+      ]
    },
    {
       "name": "Isidoro Noblía",
       "countryCode": "UY",
       "stateCode": "CL",
       "latitude": "-31.96218000",
-      "longitude": "-54.12309000"
+      "longitude": "-54.12309000",
+      "locales": [
+         {
+            "AR": "إيسيدورو نوبليا"
+         }
+      ]
    },
    {
       "name": "Melo",
       "countryCode": "UY",
       "stateCode": "CL",
       "latitude": "-32.37028000",
-      "longitude": "-54.16750000"
+      "longitude": "-54.16750000",
+      "locales": [
+         {
+            "AR": "ميلو"
+         }
+      ]
    },
    {
       "name": "Río Branco",
       "countryCode": "UY",
       "stateCode": "CL",
       "latitude": "-32.59802000",
-      "longitude": "-53.38583000"
+      "longitude": "-53.38583000",
+      "locales": [
+         {
+            "AR": "ريو برانكو"
+         }
+      ]
    },
    {
       "name": "Tupambaé",
       "countryCode": "UY",
       "stateCode": "CL",
       "latitude": "-32.83333000",
-      "longitude": "-54.76667000"
+      "longitude": "-54.76667000",
+      "locales": [
+         {
+            "AR": "توبامباى"
+         }
+      ]
    }
 ]

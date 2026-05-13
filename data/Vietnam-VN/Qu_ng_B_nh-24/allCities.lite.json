@@ -2,26 +2,51 @@
    {
       "name": "Huyện Lệ Thủy",
       "countryCode": "VN",
-      "stateCode": "24"
+      "stateCode": "24",
+      "locales": [
+         {
+            "AR": "هوين لو ثوي"
+         }
+      ]
    },
    {
       "name": "Huyện Quảng Ninh",
       "countryCode": "VN",
-      "stateCode": "24"
+      "stateCode": "24",
+      "locales": [
+         {
+            "AR": "هوين كوانج نينه"
+         }
+      ]
    },
    {
       "name": "Huyện Quảng Trạch",
       "countryCode": "VN",
-      "stateCode": "24"
+      "stateCode": "24",
+      "locales": [
+         {
+            "AR": "هوين كوانج تراش"
+         }
+      ]
    },
    {
       "name": "Huyện Tuyên Hóa",
       "countryCode": "VN",
-      "stateCode": "24"
+      "stateCode": "24",
+      "locales": [
+         {
+            "AR": "هوين توين هوا"
+         }
+      ]
    },
    {
       "name": "Kwang Binh",
       "countryCode": "VN",
-      "stateCode": "24"
+      "stateCode": "24",
+      "locales": [
+         {
+            "AR": "كوانغ بينه"
+         }
+      ]
    }
 ]

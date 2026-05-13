@@ -2,16 +2,31 @@
    {
       "name": "Daphu",
       "countryCode": "BT",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "دافو"
+         }
+      ]
    },
    {
       "name": "Phuntsholing",
       "countryCode": "BT",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "فونتشولينج"
+         }
+      ]
    },
    {
       "name": "Tsimasham",
       "countryCode": "BT",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "تسيماشام"
+         }
+      ]
    }
 ]

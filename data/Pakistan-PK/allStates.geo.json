@@ -4,55 +4,95 @@
       "isoCode": "BA",
       "countryCode": "PK",
       "latitude": "28.49073320",
-      "longitude": "65.09577920"
+      "longitude": "65.09577920",
+      "locales": [
+         {
+            "AR": "بلوشستان"
+         }
+      ]
    },
    {
       "name": "Gilgit-Baltistan",
       "isoCode": "GB",
       "countryCode": "PK",
       "latitude": "35.80256670",
-      "longitude": "74.98318080"
+      "longitude": "74.98318080",
+      "locales": [
+         {
+            "AR": "جيلجيت بالتستان"
+         }
+      ]
    },
    {
       "name": "Islamabad Capital Territory",
       "isoCode": "IS",
       "countryCode": "PK",
       "latitude": "33.72049970",
-      "longitude": "73.04052770"
+      "longitude": "73.04052770",
+      "locales": [
+         {
+            "AR": "إقليم العاصمة إسلام آباد"
+         }
+      ]
    },
    {
       "name": "Azad Kashmir",
       "isoCode": "JK",
       "countryCode": "PK",
       "latitude": "33.92590550",
-      "longitude": "73.78103340"
+      "longitude": "73.78103340",
+      "locales": [
+         {
+            "AR": "ازاد كشمير"
+         }
+      ]
    },
    {
       "name": "Khyber Pakhtunkhwa",
       "isoCode": "KP",
       "countryCode": "PK",
       "latitude": "34.95262050",
-      "longitude": "72.33111300"
+      "longitude": "72.33111300",
+      "locales": [
+         {
+            "AR": "خيبر بختونخوا"
+         }
+      ]
    },
    {
       "name": "Punjab",
       "isoCode": "PB",
       "countryCode": "PK",
       "latitude": "31.14713050",
-      "longitude": "75.34121790"
+      "longitude": "75.34121790",
+      "locales": [
+         {
+            "AR": "البنجاب"
+         }
+      ]
    },
    {
       "name": "Sindh",
       "isoCode": "SD",
       "countryCode": "PK",
       "latitude": "25.89430180",
-      "longitude": "68.52471490"
+      "longitude": "68.52471490",
+      "locales": [
+         {
+            "AR": "السند"
+         }
+      ]
    },
    {
       "name": "Federally Administered Tribal Areas",
       "isoCode": "TA",
       "countryCode": "PK",
       "latitude": "32.66747600",
-      "longitude": "69.85974060"
+      "longitude": "69.85974060",
+      "locales": [
+         {
+            "AR": "المناطق القبلية الخاضعة للإدارة الفيدرالية"
+         }
+      ]
    }
 ]

@@ -4,62 +4,107 @@
       "countryCode": "TH",
       "stateCode": "13",
       "latitude": "14.09323000",
-      "longitude": "100.68106000"
+      "longitude": "100.68106000",
+      "locales": [
+         {
+            "AR": "أمفوي خلونج لوانج"
+         }
+      ]
    },
    {
       "name": "Amphoe Lam Luk Ka",
       "countryCode": "TH",
       "stateCode": "13",
       "latitude": "13.97744000",
-      "longitude": "100.79244000"
+      "longitude": "100.79244000",
+      "locales": [
+         {
+            "AR": "أمفوي لام لوك كا"
+         }
+      ]
    },
    {
       "name": "Amphoe Lat Lum Kaeo",
       "countryCode": "TH",
       "stateCode": "13",
       "latitude": "14.04459000",
-      "longitude": "100.40948000"
+      "longitude": "100.40948000",
+      "locales": [
+         {
+            "AR": "أمفو لات لوم كايو"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Pathum Thani",
       "countryCode": "TH",
       "stateCode": "13",
       "latitude": "13.99105000",
-      "longitude": "100.53554000"
+      "longitude": "100.53554000",
+      "locales": [
+         {
+            "AR": "أمفوي موينج باثوم ثاني"
+         }
+      ]
    },
    {
       "name": "Amphoe Nong Suea",
       "countryCode": "TH",
       "stateCode": "13",
       "latitude": "14.16030000",
-      "longitude": "100.83929000"
+      "longitude": "100.83929000",
+      "locales": [
+         {
+            "AR": "أمفو نونج سويا"
+         }
+      ]
    },
    {
       "name": "Amphoe Thanyaburi",
       "countryCode": "TH",
       "stateCode": "13",
       "latitude": "14.02852000",
-      "longitude": "100.76291000"
+      "longitude": "100.76291000",
+      "locales": [
+         {
+            "AR": "أمفو ثانيابوري"
+         }
+      ]
    },
    {
       "name": "Ban Lam Luk Ka",
       "countryCode": "TH",
       "stateCode": "13",
       "latitude": "13.97738000",
-      "longitude": "100.77776000"
+      "longitude": "100.77776000",
+      "locales": [
+         {
+            "AR": "بان لام لوك كا"
+         }
+      ]
    },
    {
       "name": "Khlong Luang",
       "countryCode": "TH",
       "stateCode": "13",
       "latitude": "14.06467000",
-      "longitude": "100.64578000"
+      "longitude": "100.64578000",
+      "locales": [
+         {
+            "AR": "خلونج لوانج"
+         }
+      ]
    },
    {
       "name": "Pathum Thani",
       "countryCode": "TH",
       "stateCode": "13",
       "latitude": "14.01346000",
-      "longitude": "100.53049000"
+      "longitude": "100.53049000",
+      "locales": [
+         {
+            "AR": "باثوم ثاني"
+         }
+      ]
    }
 ]

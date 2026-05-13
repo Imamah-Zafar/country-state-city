@@ -4,181 +4,311 @@
       "isoCode": "00",
       "countryCode": "RS",
       "latitude": "44.78656800",
-      "longitude": "20.44892160"
+      "longitude": "20.44892160",
+      "locales": [
+         {
+            "AR": "بلغراد"
+         }
+      ]
    },
    {
       "name": "North Bačka District",
       "isoCode": "01",
       "countryCode": "RS",
       "latitude": "45.98033940",
-      "longitude": "19.59070010"
+      "longitude": "19.59070010",
+      "locales": [
+         {
+            "AR": "منطقة شمال باتشكا"
+         }
+      ]
    },
    {
       "name": "Central Banat District",
       "isoCode": "02",
       "countryCode": "RS",
       "latitude": "45.47884850",
-      "longitude": "20.60825220"
+      "longitude": "20.60825220",
+      "locales": [
+         {
+            "AR": "منطقة البنات الوسطى"
+         }
+      ]
    },
    {
       "name": "North Banat District",
       "isoCode": "03",
       "countryCode": "RS",
       "latitude": "45.90683900",
-      "longitude": "19.99934170"
+      "longitude": "19.99934170",
+      "locales": [
+         {
+            "AR": "منطقة شمال البنات"
+         }
+      ]
    },
    {
       "name": "South Banat District",
       "isoCode": "04",
       "countryCode": "RS",
       "latitude": "45.00274570",
-      "longitude": "21.05425090"
+      "longitude": "21.05425090",
+      "locales": [
+         {
+            "AR": "منطقة بنات الجنوبية"
+         }
+      ]
    },
    {
       "name": "West Bačka District",
       "isoCode": "05",
       "countryCode": "RS",
       "latitude": "45.73553850",
-      "longitude": "19.18973640"
+      "longitude": "19.18973640",
+      "locales": [
+         {
+            "AR": "منطقة غرب باتشكا"
+         }
+      ]
    },
    {
       "name": "South Bačka District",
       "isoCode": "06",
       "countryCode": "RS",
       "latitude": "45.48903440",
-      "longitude": "19.69761870"
+      "longitude": "19.69761870",
+      "locales": [
+         {
+            "AR": "منطقة جنوب باتشكا"
+         }
+      ]
    },
    {
       "name": "Srem District",
       "isoCode": "07",
       "countryCode": "RS",
       "latitude": "45.00291710",
-      "longitude": "19.80137730"
+      "longitude": "19.80137730",
+      "locales": [
+         {
+            "AR": "منطقة سريم"
+         }
+      ]
    },
    {
       "name": "Mačva District",
       "isoCode": "08",
       "countryCode": "RS",
       "latitude": "44.59253140",
-      "longitude": "19.50822460"
+      "longitude": "19.50822460",
+      "locales": [
+         {
+            "AR": "منطقة ماتشفا"
+         }
+      ]
    },
    {
       "name": "Kolubara District",
       "isoCode": "09",
       "countryCode": "RS",
       "latitude": "44.35098110",
-      "longitude": "20.00043050"
+      "longitude": "20.00043050",
+      "locales": [
+         {
+            "AR": "منطقة كولوبارا"
+         }
+      ]
    },
    {
       "name": "Podunavlje District",
       "isoCode": "10",
       "countryCode": "RS",
       "latitude": "44.47291560",
-      "longitude": "20.99014260"
+      "longitude": "20.99014260",
+      "locales": [
+         {
+            "AR": "منطقة بودونافلي"
+         }
+      ]
    },
    {
       "name": "Braničevo District",
       "isoCode": "11",
       "countryCode": "RS",
       "latitude": "44.69822460",
-      "longitude": "21.54467750"
+      "longitude": "21.54467750",
+      "locales": [
+         {
+            "AR": "منطقة برانيتشيفو"
+         }
+      ]
    },
    {
       "name": "Šumadija District",
       "isoCode": "12",
       "countryCode": "RS",
       "latitude": "44.20506780",
-      "longitude": "20.78565650"
+      "longitude": "20.78565650",
+      "locales": [
+         {
+            "AR": "منطقة شماديجا"
+         }
+      ]
    },
    {
       "name": "Pomoravlje District",
       "isoCode": "13",
       "countryCode": "RS",
       "latitude": "43.95913790",
-      "longitude": "21.27135300"
+      "longitude": "21.27135300",
+      "locales": [
+         {
+            "AR": "منطقة بومورافلي"
+         }
+      ]
    },
    {
       "name": "Bor District",
       "isoCode": "14",
       "countryCode": "RS",
       "latitude": "44.06989180",
-      "longitude": "22.09850860"
+      "longitude": "22.09850860",
+      "locales": [
+         {
+            "AR": "منطقة بور"
+         }
+      ]
    },
    {
       "name": "Zaječar District",
       "isoCode": "15",
       "countryCode": "RS",
       "latitude": "43.90150480",
-      "longitude": "22.27380110"
+      "longitude": "22.27380110",
+      "locales": [
+         {
+            "AR": "منطقة زايجار"
+         }
+      ]
    },
    {
       "name": "Zlatibor District",
       "isoCode": "16",
       "countryCode": "RS",
       "latitude": "43.64541700",
-      "longitude": "19.71014550"
+      "longitude": "19.71014550",
+      "locales": [
+         {
+            "AR": "منطقة زلاتيبور"
+         }
+      ]
    },
    {
       "name": "Moravica District",
       "isoCode": "17",
       "countryCode": "RS",
       "latitude": "43.84147000",
-      "longitude": "20.29049870"
+      "longitude": "20.29049870",
+      "locales": [
+         {
+            "AR": "منطقة مورافيكا"
+         }
+      ]
    },
    {
       "name": "Raška District",
       "isoCode": "18",
       "countryCode": "RS",
       "latitude": "43.33734610",
-      "longitude": "20.57340050"
+      "longitude": "20.57340050",
+      "locales": [
+         {
+            "AR": "منطقة راسكا"
+         }
+      ]
    },
    {
       "name": "Rasina District",
       "isoCode": "19",
       "countryCode": "RS",
       "latitude": "43.52635250",
-      "longitude": "21.15881780"
+      "longitude": "21.15881780",
+      "locales": [
+         {
+            "AR": "منطقة راسينا"
+         }
+      ]
    },
    {
       "name": "Nišava District",
       "isoCode": "20",
       "countryCode": "RS",
       "latitude": "43.37389020",
-      "longitude": "21.93223310"
+      "longitude": "21.93223310",
+      "locales": [
+         {
+            "AR": "منطقة نيشافا"
+         }
+      ]
    },
    {
       "name": "Toplica District",
       "isoCode": "21",
       "countryCode": "RS",
       "latitude": "43.19065920",
-      "longitude": "21.34077620"
+      "longitude": "21.34077620",
+      "locales": [
+         {
+            "AR": "منطقة توبليكا"
+         }
+      ]
    },
    {
       "name": "Pirot District",
       "isoCode": "22",
       "countryCode": "RS",
       "latitude": "43.08740360",
-      "longitude": "22.59830440"
+      "longitude": "22.59830440",
+      "locales": [
+         {
+            "AR": "منطقة بيروت"
+         }
+      ]
    },
    {
       "name": "Jablanica District",
       "isoCode": "23",
       "countryCode": "RS",
       "latitude": "42.94815600",
-      "longitude": "21.81293210"
+      "longitude": "21.81293210",
+      "locales": [
+         {
+            "AR": "منطقة يابلانيكا"
+         }
+      ]
    },
    {
       "name": "Pčinja District",
       "isoCode": "24",
       "countryCode": "RS",
       "latitude": "42.58363620",
-      "longitude": "22.14302150"
+      "longitude": "22.14302150",
+      "locales": [
+         {
+            "AR": "منطقة بيجينيا"
+         }
+      ]
    },
    {
       "name": "Vojvodina",
       "isoCode": "VO",
       "countryCode": "RS",
       "latitude": "45.26086510",
-      "longitude": "19.83193380"
+      "longitude": "19.83193380",
+      "locales": [
+         {
+            "AR": "فويفودينا"
+         }
+      ]
    }
 ]

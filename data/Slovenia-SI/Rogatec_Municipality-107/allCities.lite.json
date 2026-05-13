@@ -2,6 +2,11 @@
    {
       "name": "Rogatec",
       "countryCode": "SI",
-      "stateCode": "107"
+      "stateCode": "107",
+      "locales": [
+         {
+            "AR": "روجاتيك"
+         }
+      ]
    }
 ]

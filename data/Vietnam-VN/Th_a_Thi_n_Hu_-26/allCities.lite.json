@@ -2,36 +2,71 @@
    {
       "name": "Huyện A Lưới",
       "countryCode": "VN",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "Huyện A Lưới"
+         }
+      ]
    },
    {
       "name": "Huyện Nam Đông",
       "countryCode": "VN",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "هوين نام دونج"
+         }
+      ]
    },
    {
       "name": "Huyện Phong Điền",
       "countryCode": "VN",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "هوين فونج ديان"
+         }
+      ]
    },
    {
       "name": "Huyện Phú Lộc",
       "countryCode": "VN",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "هوين فو ليك"
+         }
+      ]
    },
    {
       "name": "Huyện Phú Vang",
       "countryCode": "VN",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "هوين فو فانغ"
+         }
+      ]
    },
    {
       "name": "Huyện Quảng Ðiền",
       "countryCode": "VN",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "Huyện Quảng Ðiền"
+         }
+      ]
    },
    {
       "name": "Huế",
       "countryCode": "VN",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "هوى"
+         }
+      ]
    }
 ]

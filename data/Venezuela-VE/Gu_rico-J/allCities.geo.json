@@ -4,34 +4,59 @@
       "countryCode": "VE",
       "stateCode": "J",
       "latitude": "9.86005000",
-      "longitude": "-66.38139000"
+      "longitude": "-66.38139000",
+      "locales": [
+         {
+            "AR": "ألتاجراسيا دي أوريتوكو"
+         }
+      ]
    },
    {
       "name": "Calabozo",
       "countryCode": "VE",
       "stateCode": "J",
       "latitude": "8.92416000",
-      "longitude": "-67.42929000"
+      "longitude": "-67.42929000",
+      "locales": [
+         {
+            "AR": "كالابوزو"
+         }
+      ]
    },
    {
       "name": "San Juan de los Morros",
       "countryCode": "VE",
       "stateCode": "J",
       "latitude": "9.91152000",
-      "longitude": "-67.35381000"
+      "longitude": "-67.35381000",
+      "locales": [
+         {
+            "AR": "سان خوان دي لوس موروس"
+         }
+      ]
    },
    {
       "name": "Valle de La Pascua",
       "countryCode": "VE",
       "stateCode": "J",
       "latitude": "9.21554000",
-      "longitude": "-66.00734000"
+      "longitude": "-66.00734000",
+      "locales": [
+         {
+            "AR": "فالي دي لا باسكوا"
+         }
+      ]
    },
    {
       "name": "Zaraza",
       "countryCode": "VE",
       "stateCode": "J",
       "latitude": "9.35029000",
-      "longitude": "-65.32452000"
+      "longitude": "-65.32452000",
+      "locales": [
+         {
+            "AR": "زارازا"
+         }
+      ]
    }
 ]

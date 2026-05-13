@@ -4,48 +4,83 @@
       "countryCode": "MK",
       "stateCode": "48",
       "latitude": "42.20322000",
-      "longitude": "21.57812000"
+      "longitude": "21.57812000",
+      "locales": [
+         {
+            "AR": "إزفور"
+         }
+      ]
    },
    {
       "name": "Lipkovo",
       "countryCode": "MK",
       "stateCode": "48",
       "latitude": "42.15639000",
-      "longitude": "21.58528000"
+      "longitude": "21.58528000",
+      "locales": [
+         {
+            "AR": "ليبكوفو"
+         }
+      ]
    },
    {
       "name": "Lojane",
       "countryCode": "MK",
       "stateCode": "48",
       "latitude": "42.23276000",
-      "longitude": "21.66550000"
+      "longitude": "21.66550000",
+      "locales": [
+         {
+            "AR": "لوجان"
+         }
+      ]
    },
    {
       "name": "Matejce",
       "countryCode": "MK",
       "stateCode": "48",
       "latitude": "42.12556000",
-      "longitude": "21.59778000"
+      "longitude": "21.59778000",
+      "locales": [
+         {
+            "AR": "ماتيسي"
+         }
+      ]
    },
    {
       "name": "Otlja",
       "countryCode": "MK",
       "stateCode": "48",
       "latitude": "42.14315000",
-      "longitude": "21.58675000"
+      "longitude": "21.58675000",
+      "locales": [
+         {
+            "AR": "أتلجا"
+         }
+      ]
    },
    {
       "name": "Vaksince",
       "countryCode": "MK",
       "stateCode": "48",
       "latitude": "42.20611000",
-      "longitude": "21.66306000"
+      "longitude": "21.66306000",
+      "locales": [
+         {
+            "AR": "فاكسينس"
+         }
+      ]
    },
    {
       "name": "Слупчане",
       "countryCode": "MK",
       "stateCode": "48",
       "latitude": "42.17333000",
-      "longitude": "21.62778000"
+      "longitude": "21.62778000",
+      "locales": [
+         {
+            "AR": "شكرا"
+         }
+      ]
    }
 ]

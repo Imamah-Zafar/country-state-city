@@ -2,51 +2,101 @@
    {
       "name": "Dimapur",
       "countryCode": "IN",
-      "stateCode": "NL"
+      "stateCode": "NL",
+      "locales": [
+         {
+            "AR": "ديمابور"
+         }
+      ]
    },
    {
       "name": "Kohima",
       "countryCode": "IN",
-      "stateCode": "NL"
+      "stateCode": "NL",
+      "locales": [
+         {
+            "AR": "كوهيما"
+         }
+      ]
    },
    {
       "name": "Mokokchung",
       "countryCode": "IN",
-      "stateCode": "NL"
+      "stateCode": "NL",
+      "locales": [
+         {
+            "AR": "موكوكتشونج"
+         }
+      ]
    },
    {
       "name": "Mon",
       "countryCode": "IN",
-      "stateCode": "NL"
+      "stateCode": "NL",
+      "locales": [
+         {
+            "AR": "الاثنين"
+         }
+      ]
    },
    {
       "name": "Peren",
       "countryCode": "IN",
-      "stateCode": "NL"
+      "stateCode": "NL",
+      "locales": [
+         {
+            "AR": "بيرين"
+         }
+      ]
    },
    {
       "name": "Phek",
       "countryCode": "IN",
-      "stateCode": "NL"
+      "stateCode": "NL",
+      "locales": [
+         {
+            "AR": "بيك"
+         }
+      ]
    },
    {
       "name": "Tuensang",
       "countryCode": "IN",
-      "stateCode": "NL"
+      "stateCode": "NL",
+      "locales": [
+         {
+            "AR": "توينسانغ"
+         }
+      ]
    },
    {
       "name": "Tuensang District",
       "countryCode": "IN",
-      "stateCode": "NL"
+      "stateCode": "NL",
+      "locales": [
+         {
+            "AR": "منطقة تونسانج"
+         }
+      ]
    },
    {
       "name": "Wokha",
       "countryCode": "IN",
-      "stateCode": "NL"
+      "stateCode": "NL",
+      "locales": [
+         {
+            "AR": "ووكا"
+         }
+      ]
    },
    {
       "name": "Zunheboto",
       "countryCode": "IN",
-      "stateCode": "NL"
+      "stateCode": "NL",
+      "locales": [
+         {
+            "AR": "زونهيبوتو"
+         }
+      ]
    }
 ]

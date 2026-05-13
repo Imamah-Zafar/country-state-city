@@ -2,6 +2,11 @@
    {
       "name": "Rucava",
       "countryCode": "LV",
-      "stateCode": "081"
+      "stateCode": "081",
+      "locales": [
+         {
+            "AR": "روكافا"
+         }
+      ]
    }
 ]

@@ -2,31 +2,61 @@
    {
       "name": "Jakarta",
       "countryCode": "ID",
-      "stateCode": "JK"
+      "stateCode": "JK",
+      "locales": [
+         {
+            "AR": "جاكرتا"
+         }
+      ]
    },
    {
       "name": "Kota Administrasi Jakarta Barat",
       "countryCode": "ID",
-      "stateCode": "JK"
+      "stateCode": "JK",
+      "locales": [
+         {
+            "AR": "كوتا أدمينيستراسي جاكرتا بارات"
+         }
+      ]
    },
    {
       "name": "Kota Administrasi Jakarta Pusat",
       "countryCode": "ID",
-      "stateCode": "JK"
+      "stateCode": "JK",
+      "locales": [
+         {
+            "AR": "كوتا أدمينيستراسي جاكرتا بوسات"
+         }
+      ]
    },
    {
       "name": "Kota Administrasi Jakarta Selatan",
       "countryCode": "ID",
-      "stateCode": "JK"
+      "stateCode": "JK",
+      "locales": [
+         {
+            "AR": "كوتا أدمينيستراسي جاكرتا سيلاتان"
+         }
+      ]
    },
    {
       "name": "Kota Administrasi Jakarta Timur",
       "countryCode": "ID",
-      "stateCode": "JK"
+      "stateCode": "JK",
+      "locales": [
+         {
+            "AR": "كوتا أدمينيستراسي جاكرتا تيمور"
+         }
+      ]
    },
    {
       "name": "Kota Administrasi Jakarta Utara",
       "countryCode": "ID",
-      "stateCode": "JK"
+      "stateCode": "JK",
+      "locales": [
+         {
+            "AR": "كوتا أدمينيستراسي جاكرتا أوتارا"
+         }
+      ]
    }
 ]

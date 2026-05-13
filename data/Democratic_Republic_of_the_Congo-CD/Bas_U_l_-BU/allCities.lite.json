@@ -2,16 +2,31 @@
    {
       "name": "Aketi",
       "countryCode": "CD",
-      "stateCode": "BU"
+      "stateCode": "BU",
+      "locales": [
+         {
+            "AR": "أكيتي"
+         }
+      ]
    },
    {
       "name": "Bondo",
       "countryCode": "CD",
-      "stateCode": "BU"
+      "stateCode": "BU",
+      "locales": [
+         {
+            "AR": "بوندو"
+         }
+      ]
    },
    {
       "name": "Buta",
       "countryCode": "CD",
-      "stateCode": "BU"
+      "stateCode": "BU",
+      "locales": [
+         {
+            "AR": "بوتا"
+         }
+      ]
    }
 ]

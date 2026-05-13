@@ -4,27 +4,47 @@
       "countryCode": "DZ",
       "stateCode": "26",
       "latitude": "36.13516000",
-      "longitude": "2.91085000"
+      "longitude": "2.91085000",
+      "locales": [
+         {
+            "AR": "برواقية"
+         }
+      ]
    },
    {
       "name": "Ksar el Boukhari",
       "countryCode": "DZ",
       "stateCode": "26",
       "latitude": "35.88889000",
-      "longitude": "2.74905000"
+      "longitude": "2.74905000",
+      "locales": [
+         {
+            "AR": "قصر البخاري"
+         }
+      ]
    },
    {
       "name": "Médéa",
       "countryCode": "DZ",
       "stateCode": "26",
       "latitude": "36.26417000",
-      "longitude": "2.75393000"
+      "longitude": "2.75393000",
+      "locales": [
+         {
+            "AR": "المدية"
+         }
+      ]
    },
    {
       "name": "’Aïn Boucif",
       "countryCode": "DZ",
       "stateCode": "26",
       "latitude": "35.89123000",
-      "longitude": "3.15850000"
+      "longitude": "3.15850000",
+      "locales": [
+         {
+            "AR": "عين بوسيف"
+         }
+      ]
    }
 ]

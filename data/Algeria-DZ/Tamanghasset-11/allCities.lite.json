@@ -2,11 +2,21 @@
    {
       "name": "I-n-Salah",
       "countryCode": "DZ",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "اين صلاح"
+         }
+      ]
    },
    {
       "name": "Tamanrasset",
       "countryCode": "DZ",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "تمنراست"
+         }
+      ]
    }
 ]

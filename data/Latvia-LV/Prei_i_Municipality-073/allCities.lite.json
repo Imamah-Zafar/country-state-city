@@ -2,11 +2,21 @@
    {
       "name": "Jaunaglona",
       "countryCode": "LV",
-      "stateCode": "073"
+      "stateCode": "073",
+      "locales": [
+         {
+            "AR": "جوناجلونا"
+         }
+      ]
    },
    {
       "name": "Preiļi",
       "countryCode": "LV",
-      "stateCode": "073"
+      "stateCode": "073",
+      "locales": [
+         {
+            "AR": "سريع"
+         }
+      ]
    }
 ]

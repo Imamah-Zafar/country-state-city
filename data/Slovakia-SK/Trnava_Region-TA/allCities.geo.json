@@ -4,160 +4,275 @@
       "countryCode": "SK",
       "stateCode": "TA",
       "latitude": "47.99268000",
-      "longitude": "17.61211000"
+      "longitude": "17.61211000",
+      "locales": [
+         {
+            "AR": "دوناجسكا ستريدا"
+         }
+      ]
    },
    {
       "name": "Gabčíkovo",
       "countryCode": "SK",
       "stateCode": "TA",
       "latitude": "47.89211000",
-      "longitude": "17.57884000"
+      "longitude": "17.57884000",
+      "locales": [
+         {
+            "AR": "غابسيكوفو"
+         }
+      ]
    },
    {
       "name": "Galanta",
       "countryCode": "SK",
       "stateCode": "TA",
       "latitude": "48.19001000",
-      "longitude": "17.72747000"
+      "longitude": "17.72747000",
+      "locales": [
+         {
+            "AR": "جالانتا"
+         }
+      ]
    },
    {
       "name": "Gbely",
       "countryCode": "SK",
       "stateCode": "TA",
       "latitude": "48.71800000",
-      "longitude": "17.11628000"
+      "longitude": "17.11628000",
+      "locales": [
+         {
+            "AR": "غبيلي"
+         }
+      ]
    },
    {
       "name": "Hlohovec",
       "countryCode": "SK",
       "stateCode": "TA",
       "latitude": "48.43174000",
-      "longitude": "17.80310000"
+      "longitude": "17.80310000",
+      "locales": [
+         {
+            "AR": "هلوهوفيك"
+         }
+      ]
    },
    {
       "name": "Holíč",
       "countryCode": "SK",
       "stateCode": "TA",
       "latitude": "48.81105000",
-      "longitude": "17.16238000"
+      "longitude": "17.16238000",
+      "locales": [
+         {
+            "AR": "هوليتش"
+         }
+      ]
    },
    {
       "name": "Leopoldov",
       "countryCode": "SK",
       "stateCode": "TA",
       "latitude": "48.44575000",
-      "longitude": "17.76458000"
+      "longitude": "17.76458000",
+      "locales": [
+         {
+            "AR": "ليوبولدوف"
+         }
+      ]
    },
    {
       "name": "Okres Dunajská Streda",
       "countryCode": "SK",
       "stateCode": "TA",
       "latitude": "47.99635000",
-      "longitude": "17.60937000"
+      "longitude": "17.60937000",
+      "locales": [
+         {
+            "AR": "أوكريس دوناجسكا ستريدا"
+         }
+      ]
    },
    {
       "name": "Okres Galanta",
       "countryCode": "SK",
       "stateCode": "TA",
       "latitude": "48.20000000",
-      "longitude": "17.71667000"
+      "longitude": "17.71667000",
+      "locales": [
+         {
+            "AR": "أوكريس جالانتا"
+         }
+      ]
    },
    {
       "name": "Okres Hlohovec",
       "countryCode": "SK",
       "stateCode": "TA",
       "latitude": "48.41667000",
-      "longitude": "17.75000000"
+      "longitude": "17.75000000",
+      "locales": [
+         {
+            "AR": "أوكريس هلوهوفيتش"
+         }
+      ]
    },
    {
       "name": "Okres Piešťany",
       "countryCode": "SK",
       "stateCode": "TA",
       "latitude": "48.59064000",
-      "longitude": "17.82679000"
+      "longitude": "17.82679000",
+      "locales": [
+         {
+            "AR": "أوكريس بيشتاني"
+         }
+      ]
    },
    {
       "name": "Okres Senica",
       "countryCode": "SK",
       "stateCode": "TA",
       "latitude": "48.68333000",
-      "longitude": "17.36667000"
+      "longitude": "17.36667000",
+      "locales": [
+         {
+            "AR": "أوكريس سينيكا"
+         }
+      ]
    },
    {
       "name": "Okres Skalica",
       "countryCode": "SK",
       "stateCode": "TA",
       "latitude": "48.75000000",
-      "longitude": "17.16667000"
+      "longitude": "17.16667000",
+      "locales": [
+         {
+            "AR": "أوكريس سكاليكا"
+         }
+      ]
    },
    {
       "name": "Okres Trnava",
       "countryCode": "SK",
       "stateCode": "TA",
       "latitude": "48.36667000",
-      "longitude": "17.60000000"
+      "longitude": "17.60000000",
+      "locales": [
+         {
+            "AR": "أوكريس ترنافا"
+         }
+      ]
    },
    {
       "name": "Piešťany",
       "countryCode": "SK",
       "stateCode": "TA",
       "latitude": "48.59479000",
-      "longitude": "17.82591000"
+      "longitude": "17.82591000",
+      "locales": [
+         {
+            "AR": "بيشتاني"
+         }
+      ]
    },
    {
       "name": "Senica",
       "countryCode": "SK",
       "stateCode": "TA",
       "latitude": "48.67922000",
-      "longitude": "17.36697000"
+      "longitude": "17.36697000",
+      "locales": [
+         {
+            "AR": "سينيكا"
+         }
+      ]
    },
    {
       "name": "Skalica",
       "countryCode": "SK",
       "stateCode": "TA",
       "latitude": "48.84490000",
-      "longitude": "17.22635000"
+      "longitude": "17.22635000",
+      "locales": [
+         {
+            "AR": "سكاليكا"
+         }
+      ]
    },
    {
       "name": "Sládkovičovo",
       "countryCode": "SK",
       "stateCode": "TA",
       "latitude": "48.20137000",
-      "longitude": "17.63852000"
+      "longitude": "17.63852000",
+      "locales": [
+         {
+            "AR": "سلادكوفيتشوفو"
+         }
+      ]
    },
    {
       "name": "Smolenice",
       "countryCode": "SK",
       "stateCode": "TA",
       "latitude": "48.50478000",
-      "longitude": "17.43067000"
+      "longitude": "17.43067000",
+      "locales": [
+         {
+            "AR": "سمولينيس"
+         }
+      ]
    },
    {
       "name": "Trnava",
       "countryCode": "SK",
       "stateCode": "TA",
       "latitude": "48.37741000",
-      "longitude": "17.58723000"
+      "longitude": "17.58723000",
+      "locales": [
+         {
+            "AR": "ترنافا"
+         }
+      ]
    },
    {
       "name": "Veľký Meder",
       "countryCode": "SK",
       "stateCode": "TA",
       "latitude": "47.85798000",
-      "longitude": "17.76884000"
+      "longitude": "17.76884000",
+      "locales": [
+         {
+            "AR": "فيكي ميدير"
+         }
+      ]
    },
    {
       "name": "Vrbové",
       "countryCode": "SK",
       "stateCode": "TA",
       "latitude": "48.61973000",
-      "longitude": "17.72260000"
+      "longitude": "17.72260000",
+      "locales": [
+         {
+            "AR": "فربوفي"
+         }
+      ]
    },
    {
       "name": "Šamorín",
       "countryCode": "SK",
       "stateCode": "TA",
       "latitude": "48.03015000",
-      "longitude": "17.30972000"
+      "longitude": "17.30972000",
+      "locales": [
+         {
+            "AR": "شامورين"
+         }
+      ]
    }
 ]

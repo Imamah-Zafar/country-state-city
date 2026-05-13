@@ -2,36 +2,71 @@
    {
       "name": "Anak",
       "countryCode": "KP",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "أناك"
+         }
+      ]
    },
    {
       "name": "Hwangju-ŭp",
       "countryCode": "KP",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "هوانججو-أوب"
+         }
+      ]
    },
    {
       "name": "Hŭkkyo-ri",
       "countryCode": "KP",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "هوكيو-ري"
+         }
+      ]
    },
    {
       "name": "Koksan",
       "countryCode": "KP",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "كوكسان"
+         }
+      ]
    },
    {
       "name": "Sariwŏn",
       "countryCode": "KP",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "ساريوون"
+         }
+      ]
    },
    {
       "name": "Sinmak",
       "countryCode": "KP",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "سينماك"
+         }
+      ]
    },
    {
       "name": "Songnim",
       "countryCode": "KP",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "سونجنيم"
+         }
+      ]
    }
 ]

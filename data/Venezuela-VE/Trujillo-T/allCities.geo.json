@@ -4,34 +4,59 @@
       "countryCode": "VE",
       "stateCode": "T",
       "latitude": "9.25385000",
-      "longitude": "-70.25105000"
+      "longitude": "-70.25105000",
+      "locales": [
+         {
+            "AR": "بوكونو"
+         }
+      ]
    },
    {
       "name": "Municipio Pampanito",
       "countryCode": "VE",
       "stateCode": "T",
       "latitude": "9.41147000",
-      "longitude": "-70.49592000"
+      "longitude": "-70.49592000",
+      "locales": [
+         {
+            "AR": "مونيسيبيو بامبانيتو"
+         }
+      ]
    },
    {
       "name": "Municipio San Rafael de Carvajal",
       "countryCode": "VE",
       "stateCode": "T",
       "latitude": "9.30756000",
-      "longitude": "-70.58965000"
+      "longitude": "-70.58965000",
+      "locales": [
+         {
+            "AR": "بلدية سان رافائيل دي كارفاخال"
+         }
+      ]
    },
    {
       "name": "Trujillo",
       "countryCode": "VE",
       "stateCode": "T",
       "latitude": "9.36583000",
-      "longitude": "-70.43694000"
+      "longitude": "-70.43694000",
+      "locales": [
+         {
+            "AR": "تروخيو"
+         }
+      ]
    },
    {
       "name": "Valera",
       "countryCode": "VE",
       "stateCode": "T",
       "latitude": "9.31778000",
-      "longitude": "-70.60361000"
+      "longitude": "-70.60361000",
+      "locales": [
+         {
+            "AR": "فاليرا"
+         }
+      ]
    }
 ]

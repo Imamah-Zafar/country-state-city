@@ -4,20 +4,35 @@
       "countryCode": "ER",
       "stateCode": "GB",
       "latitude": "15.54798000",
-      "longitude": "37.88291000"
+      "longitude": "37.88291000",
+      "locales": [
+         {
+            "AR": "أكوردات"
+         }
+      ]
    },
    {
       "name": "Barentu",
       "countryCode": "ER",
       "stateCode": "GB",
       "latitude": "15.10582000",
-      "longitude": "37.59067000"
+      "longitude": "37.59067000",
+      "locales": [
+         {
+            "AR": "بارنتو"
+         }
+      ]
    },
    {
       "name": "Teseney",
       "countryCode": "ER",
       "stateCode": "GB",
       "latitude": "15.11000000",
-      "longitude": "36.65750000"
+      "longitude": "36.65750000",
+      "locales": [
+         {
+            "AR": "تيسيني"
+         }
+      ]
    }
 ]

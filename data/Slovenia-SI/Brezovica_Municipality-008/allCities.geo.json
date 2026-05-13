@@ -4,34 +4,59 @@
       "countryCode": "SI",
       "stateCode": "008",
       "latitude": "46.03333000",
-      "longitude": "14.40000000"
+      "longitude": "14.40000000",
+      "locales": [
+         {
+            "AR": "بريزوفيتشا بري ليوبلاني"
+         }
+      ]
    },
    {
       "name": "Notranje Gorice",
       "countryCode": "SI",
       "stateCode": "008",
       "latitude": "45.98750000",
-      "longitude": "14.39889000"
+      "longitude": "14.39889000",
+      "locales": [
+         {
+            "AR": "نوترانجي جوريس"
+         }
+      ]
    },
    {
       "name": "Opština Ljubljana-Vič-Rudnik",
       "countryCode": "SI",
       "stateCode": "008",
       "latitude": "46.03333000",
-      "longitude": "14.41667000"
+      "longitude": "14.41667000",
+      "locales": [
+         {
+            "AR": "أوبشتينا ليوبليانا-فيتش-رودنيك"
+         }
+      ]
    },
    {
       "name": "Rečica ob Savinji",
       "countryCode": "SI",
       "stateCode": "008",
       "latitude": "46.31667000",
-      "longitude": "14.91667000"
+      "longitude": "14.91667000",
+      "locales": [
+         {
+            "AR": "Rečica ob Savinji"
+         }
+      ]
    },
    {
       "name": "Vnanje Gorice",
       "countryCode": "SI",
       "stateCode": "008",
       "latitude": "46.00722000",
-      "longitude": "14.42194000"
+      "longitude": "14.42194000",
+      "locales": [
+         {
+            "AR": "فنانجي جوريس"
+         }
+      ]
    }
 ]

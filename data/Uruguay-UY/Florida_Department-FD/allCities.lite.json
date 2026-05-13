@@ -2,36 +2,71 @@
    {
       "name": "25 de Agosto",
       "countryCode": "UY",
-      "stateCode": "FD"
+      "stateCode": "FD",
+      "locales": [
+         {
+            "AR": "25 أغسطس"
+         }
+      ]
    },
    {
       "name": "25 de Mayo",
       "countryCode": "UY",
-      "stateCode": "FD"
+      "stateCode": "FD",
+      "locales": [
+         {
+            "AR": "25 دي مايو"
+         }
+      ]
    },
    {
       "name": "Alejandro Gallinal",
       "countryCode": "UY",
-      "stateCode": "FD"
+      "stateCode": "FD",
+      "locales": [
+         {
+            "AR": "أليخاندرو جالينال"
+         }
+      ]
    },
    {
       "name": "Cardal",
       "countryCode": "UY",
-      "stateCode": "FD"
+      "stateCode": "FD",
+      "locales": [
+         {
+            "AR": "كاردال"
+         }
+      ]
    },
    {
       "name": "Casupá",
       "countryCode": "UY",
-      "stateCode": "FD"
+      "stateCode": "FD",
+      "locales": [
+         {
+            "AR": "كاسوبا"
+         }
+      ]
    },
    {
       "name": "Florida",
       "countryCode": "UY",
-      "stateCode": "FD"
+      "stateCode": "FD",
+      "locales": [
+         {
+            "AR": "فلوريدا"
+         }
+      ]
    },
    {
       "name": "Sarandí Grande",
       "countryCode": "UY",
-      "stateCode": "FD"
+      "stateCode": "FD",
+      "locales": [
+         {
+            "AR": "ساراندي غراندي"
+         }
+      ]
    }
 ]

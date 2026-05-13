@@ -4,76 +4,131 @@
       "isoCode": "1",
       "countryCode": "ML",
       "latitude": "14.08183080",
-      "longitude": "-9.90181310"
+      "longitude": "-9.90181310",
+      "locales": [
+         {
+            "AR": "منطقة كايس"
+         }
+      ]
    },
    {
       "name": "Taoudénit Region",
       "isoCode": "10",
       "countryCode": "ML",
       "latitude": "22.67641320",
-      "longitude": "-3.97891430"
+      "longitude": "-3.97891430",
+      "locales": [
+         {
+            "AR": "منطقة تاودينيت"
+         }
+      ]
    },
    {
       "name": "Koulikoro Region",
       "isoCode": "2",
       "countryCode": "ML",
       "latitude": "13.80180740",
-      "longitude": "-7.43813550"
+      "longitude": "-7.43813550",
+      "locales": [
+         {
+            "AR": "منطقة كوليكورو"
+         }
+      ]
    },
    {
       "name": "Sikasso Region",
       "isoCode": "3",
       "countryCode": "ML",
       "latitude": "10.89051860",
-      "longitude": "-7.43813550"
+      "longitude": "-7.43813550",
+      "locales": [
+         {
+            "AR": "منطقة سيكاسو"
+         }
+      ]
    },
    {
       "name": "Ségou Region",
       "isoCode": "4",
       "countryCode": "ML",
       "latitude": "13.83944560",
-      "longitude": "-6.06791940"
+      "longitude": "-6.06791940",
+      "locales": [
+         {
+            "AR": "منطقة سيجو"
+         }
+      ]
    },
    {
       "name": "Mopti Region",
       "isoCode": "5",
       "countryCode": "ML",
       "latitude": "14.63380390",
-      "longitude": "-3.41955270"
+      "longitude": "-3.41955270",
+      "locales": [
+         {
+            "AR": "منطقة موبتي"
+         }
+      ]
    },
    {
       "name": "Tombouctou Region",
       "isoCode": "6",
       "countryCode": "ML",
       "latitude": "21.05267060",
-      "longitude": "-3.74350900"
+      "longitude": "-3.74350900",
+      "locales": [
+         {
+            "AR": "منطقة تمبكتو"
+         }
+      ]
    },
    {
       "name": "Gao Region",
       "isoCode": "7",
       "countryCode": "ML",
       "latitude": "16.90663320",
-      "longitude": "1.52086240"
+      "longitude": "1.52086240",
+      "locales": [
+         {
+            "AR": "منطقة جاو"
+         }
+      ]
    },
    {
       "name": "Kidal Region",
       "isoCode": "8",
       "countryCode": "ML",
       "latitude": "18.79868320",
-      "longitude": "1.83183340"
+      "longitude": "1.83183340",
+      "locales": [
+         {
+            "AR": "منطقة كيدال"
+         }
+      ]
    },
    {
       "name": "Ménaka Region",
       "isoCode": "9",
       "countryCode": "ML",
       "latitude": "15.91564210",
-      "longitude": "2.39617400"
+      "longitude": "2.39617400",
+      "locales": [
+         {
+            "AR": "منطقة ميناكا"
+         }
+      ]
    },
    {
       "name": "Bamako",
       "isoCode": "BKO",
       "countryCode": "ML",
       "latitude": "12.63923160",
-      "longitude": "-8.00288920"
+      "longitude": "-8.00288920",
+      "locales": [
+         {
+            "AR": "باماكو"
+         }
+      ]
    }
 ]

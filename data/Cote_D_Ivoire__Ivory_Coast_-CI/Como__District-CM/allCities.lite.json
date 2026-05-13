@@ -2,46 +2,91 @@
    {
       "name": "Abengourou",
       "countryCode": "CI",
-      "stateCode": "CM"
+      "stateCode": "CM",
+      "locales": [
+         {
+            "AR": "ابنجورو"
+         }
+      ]
    },
    {
       "name": "Aboisso",
       "countryCode": "CI",
-      "stateCode": "CM"
+      "stateCode": "CM",
+      "locales": [
+         {
+            "AR": "أبويسو"
+         }
+      ]
    },
    {
       "name": "Adiaké",
       "countryCode": "CI",
-      "stateCode": "CM"
+      "stateCode": "CM",
+      "locales": [
+         {
+            "AR": "أدياكي"
+         }
+      ]
    },
    {
       "name": "Agnibilékrou",
       "countryCode": "CI",
-      "stateCode": "CM"
+      "stateCode": "CM",
+      "locales": [
+         {
+            "AR": "Agnibilékrou"
+         }
+      ]
    },
    {
       "name": "Ayamé",
       "countryCode": "CI",
-      "stateCode": "CM"
+      "stateCode": "CM",
+      "locales": [
+         {
+            "AR": "أيامي"
+         }
+      ]
    },
    {
       "name": "Bonoua",
       "countryCode": "CI",
-      "stateCode": "CM"
+      "stateCode": "CM",
+      "locales": [
+         {
+            "AR": "بونوا"
+         }
+      ]
    },
    {
       "name": "Grand-Bassam",
       "countryCode": "CI",
-      "stateCode": "CM"
+      "stateCode": "CM",
+      "locales": [
+         {
+            "AR": "بسام الكبير"
+         }
+      ]
    },
    {
       "name": "Indénié-Djuablin",
       "countryCode": "CI",
-      "stateCode": "CM"
+      "stateCode": "CM",
+      "locales": [
+         {
+            "AR": "إنديني-دجوابلين"
+         }
+      ]
    },
    {
       "name": "Sud-Comoé",
       "countryCode": "CI",
-      "stateCode": "CM"
+      "stateCode": "CM",
+      "locales": [
+         {
+            "AR": "سود كوموي"
+         }
+      ]
    }
 ]

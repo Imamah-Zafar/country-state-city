@@ -2,21 +2,41 @@
    {
       "name": "Ar Rahad",
       "countryCode": "SD",
-      "stateCode": "KN"
+      "stateCode": "KN",
+      "locales": [
+         {
+            "AR": "الرهد"
+         }
+      ]
    },
    {
       "name": "Bārah",
       "countryCode": "SD",
-      "stateCode": "KN"
+      "stateCode": "KN",
+      "locales": [
+         {
+            "AR": "بارة"
+         }
+      ]
    },
    {
       "name": "El Obeid",
       "countryCode": "SD",
-      "stateCode": "KN"
+      "stateCode": "KN",
+      "locales": [
+         {
+            "AR": "الأبيض"
+         }
+      ]
    },
    {
       "name": "Umm Ruwaba",
       "countryCode": "SD",
-      "stateCode": "KN"
+      "stateCode": "KN",
+      "locales": [
+         {
+            "AR": "ام روابة"
+         }
+      ]
    }
 ]

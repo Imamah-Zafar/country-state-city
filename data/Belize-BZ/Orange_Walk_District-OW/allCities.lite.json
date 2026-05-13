@@ -2,16 +2,31 @@
    {
       "name": "Hopelchén",
       "countryCode": "BZ",
-      "stateCode": "OW"
+      "stateCode": "OW",
+      "locales": [
+         {
+            "AR": "هوبلشين"
+         }
+      ]
    },
    {
       "name": "Orange Walk",
       "countryCode": "BZ",
-      "stateCode": "OW"
+      "stateCode": "OW",
+      "locales": [
+         {
+            "AR": "المشي البرتقالي"
+         }
+      ]
    },
    {
       "name": "Shipyard",
       "countryCode": "BZ",
-      "stateCode": "OW"
+      "stateCode": "OW",
+      "locales": [
+         {
+            "AR": "حوض بناء السفن"
+         }
+      ]
    }
 ]

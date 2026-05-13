@@ -2,76 +2,151 @@
    {
       "name": "Atlit",
       "countryCode": "IL",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "عتليت"
+         }
+      ]
    },
    {
       "name": "Caesarea",
       "countryCode": "IL",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "قيصرية"
+         }
+      ]
    },
    {
       "name": "Daliyat al Karmel",
       "countryCode": "IL",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "دالية الكرمل"
+         }
+      ]
    },
    {
       "name": "El Fureidīs",
       "countryCode": "IL",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "الفريديس"
+         }
+      ]
    },
    {
       "name": "Hadera",
       "countryCode": "IL",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "الخضيرة"
+         }
+      ]
    },
    {
       "name": "Haifa",
       "countryCode": "IL",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "حيفا"
+         }
+      ]
    },
    {
       "name": "Ibṭīn",
       "countryCode": "IL",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "إبطين"
+         }
+      ]
    },
    {
       "name": "Nesher",
       "countryCode": "IL",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "نيشر"
+         }
+      ]
    },
    {
       "name": "Qiryat Ata",
       "countryCode": "IL",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "كريات آتا"
+         }
+      ]
    },
    {
       "name": "Qiryat Bialik",
       "countryCode": "IL",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "كريات بياليك"
+         }
+      ]
    },
    {
       "name": "Qiryat Moẕqin",
       "countryCode": "IL",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "كريات موقن"
+         }
+      ]
    },
    {
       "name": "Qiryat Yam",
       "countryCode": "IL",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "كريات يام"
+         }
+      ]
    },
    {
       "name": "Rekhasim",
       "countryCode": "IL",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "ريخاسيم"
+         }
+      ]
    },
    {
       "name": "Tirat Karmel",
       "countryCode": "IL",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "طيرة الكرمل"
+         }
+      ]
    },
    {
       "name": "Umm el Faḥm",
       "countryCode": "IL",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "ام الفحم"
+         }
+      ]
    }
 ]

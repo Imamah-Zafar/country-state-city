@@ -4,55 +4,95 @@
       "countryCode": "TZ",
       "stateCode": "08",
       "latitude": "-3.28278000",
-      "longitude": "30.96417000"
+      "longitude": "30.96417000",
+      "locales": [
+         {
+            "AR": "كاكونكو"
+         }
+      ]
    },
    {
       "name": "Kasulu",
       "countryCode": "TZ",
       "stateCode": "08",
       "latitude": "-4.57667000",
-      "longitude": "30.10250000"
+      "longitude": "30.10250000",
+      "locales": [
+         {
+            "AR": "كاسولو"
+         }
+      ]
    },
    {
       "name": "Kibondo",
       "countryCode": "TZ",
       "stateCode": "08",
       "latitude": "-3.58639000",
-      "longitude": "30.72028000"
+      "longitude": "30.72028000",
+      "locales": [
+         {
+            "AR": "كيبوندو"
+         }
+      ]
    },
    {
       "name": "Kigoma",
       "countryCode": "TZ",
       "stateCode": "08",
       "latitude": "-4.87694000",
-      "longitude": "29.62667000"
+      "longitude": "29.62667000",
+      "locales": [
+         {
+            "AR": "كيغوما"
+         }
+      ]
    },
    {
       "name": "Mabamba",
       "countryCode": "TZ",
       "stateCode": "08",
       "latitude": "-3.59833000",
-      "longitude": "30.50194000"
+      "longitude": "30.50194000",
+      "locales": [
+         {
+            "AR": "مابامبا"
+         }
+      ]
    },
    {
       "name": "Mwandiga",
       "countryCode": "TZ",
       "stateCode": "08",
       "latitude": "-4.83000000",
-      "longitude": "29.65806000"
+      "longitude": "29.65806000",
+      "locales": [
+         {
+            "AR": "موانديجا"
+         }
+      ]
    },
    {
       "name": "Nguruka",
       "countryCode": "TZ",
       "stateCode": "08",
       "latitude": "-5.10917000",
-      "longitude": "31.04194000"
+      "longitude": "31.04194000",
+      "locales": [
+         {
+            "AR": "نجوروكا"
+         }
+      ]
    },
    {
       "name": "Uvinza",
       "countryCode": "TZ",
       "stateCode": "08",
       "latitude": "-5.10361000",
-      "longitude": "30.39111000"
+      "longitude": "30.39111000",
+      "locales": [
+         {
+            "AR": "أوفينزا"
+         }
+      ]
    }
 ]

@@ -4,41 +4,71 @@
       "countryCode": "LU",
       "stateCode": "CL",
       "latitude": "50.05472000",
-      "longitude": "6.03139000"
+      "longitude": "6.03139000",
+      "locales": [
+         {
+            "AR": "كلرفوكس"
+         }
+      ]
    },
    {
       "name": "Hosingen",
       "countryCode": "LU",
       "stateCode": "CL",
       "latitude": "50.01218000",
-      "longitude": "6.09089000"
+      "longitude": "6.09089000",
+      "locales": [
+         {
+            "AR": "هوسينجين"
+         }
+      ]
    },
    {
       "name": "Parc Hosingen",
       "countryCode": "LU",
       "stateCode": "CL",
       "latitude": "49.99744000",
-      "longitude": "6.09067000"
+      "longitude": "6.09067000",
+      "locales": [
+         {
+            "AR": "بارك هوسينجن"
+         }
+      ]
    },
    {
       "name": "Troisvierges",
       "countryCode": "LU",
       "stateCode": "CL",
       "latitude": "50.12111000",
-      "longitude": "6.00028000"
+      "longitude": "6.00028000",
+      "locales": [
+         {
+            "AR": "ترويسفيرجيس"
+         }
+      ]
    },
    {
       "name": "Weiswampach",
       "countryCode": "LU",
       "stateCode": "CL",
       "latitude": "50.13722000",
-      "longitude": "6.07500000"
+      "longitude": "6.07500000",
+      "locales": [
+         {
+            "AR": "فايسوامباتش"
+         }
+      ]
    },
    {
       "name": "Wincrange",
       "countryCode": "LU",
       "stateCode": "CL",
       "latitude": "50.05333000",
-      "longitude": "5.91917000"
+      "longitude": "5.91917000",
+      "locales": [
+         {
+            "AR": "وينكرانج"
+         }
+      ]
    }
 ]

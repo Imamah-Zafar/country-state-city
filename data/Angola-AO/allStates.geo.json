@@ -4,118 +4,203 @@
       "isoCode": "BGO",
       "countryCode": "AO",
       "latitude": "-9.10422570",
-      "longitude": "13.72891670"
+      "longitude": "13.72891670",
+      "locales": [
+         {
+            "AR": "مقاطعة بينجو"
+         }
+      ]
    },
    {
       "name": "Benguela Province",
       "isoCode": "BGU",
       "countryCode": "AO",
       "latitude": "-12.80037440",
-      "longitude": "13.91439900"
+      "longitude": "13.91439900",
+      "locales": [
+         {
+            "AR": "مقاطعة بنجويلا"
+         }
+      ]
    },
    {
       "name": "Bié Province",
       "isoCode": "BIE",
       "countryCode": "AO",
       "latitude": "-12.57279070",
-      "longitude": "17.66888700"
+      "longitude": "17.66888700",
+      "locales": [
+         {
+            "AR": "مقاطعة بيي"
+         }
+      ]
    },
    {
       "name": "Cabinda Province",
       "isoCode": "CAB",
       "countryCode": "AO",
       "latitude": "-5.02487490",
-      "longitude": "12.34638750"
+      "longitude": "12.34638750",
+      "locales": [
+         {
+            "AR": "مقاطعة كابيندا"
+         }
+      ]
    },
    {
       "name": "Cuando Cubango Province",
       "isoCode": "CCU",
       "countryCode": "AO",
       "latitude": "-16.41808240",
-      "longitude": "18.80761950"
+      "longitude": "18.80761950",
+      "locales": [
+         {
+            "AR": "(مقاطعة كواندو كوبانغو)."
+         }
+      ]
    },
    {
       "name": "Cunene Province",
       "isoCode": "CNN",
       "countryCode": "AO",
       "latitude": "-16.28022210",
-      "longitude": "16.15809370"
+      "longitude": "16.15809370",
+      "locales": [
+         {
+            "AR": "مقاطعة كونيني"
+         }
+      ]
    },
    {
       "name": "Cuanza Norte Province",
       "isoCode": "CNO",
       "countryCode": "AO",
       "latitude": "-9.23985130",
-      "longitude": "14.65878210"
+      "longitude": "14.65878210",
+      "locales": [
+         {
+            "AR": "مقاطعة كوانزا نورتي"
+         }
+      ]
    },
    {
       "name": "Cuanza Sul",
       "isoCode": "CUS",
       "countryCode": "AO",
       "latitude": "-10.59519100",
-      "longitude": "15.40680790"
+      "longitude": "15.40680790",
+      "locales": [
+         {
+            "AR": "كوانزا سول"
+         }
+      ]
    },
    {
       "name": "Huambo Province",
       "isoCode": "HUA",
       "countryCode": "AO",
       "latitude": "-12.52682210",
-      "longitude": "15.59433880"
+      "longitude": "15.59433880",
+      "locales": [
+         {
+            "AR": "مقاطعة هوامبو"
+         }
+      ]
    },
    {
       "name": "Huíla Province",
       "isoCode": "HUI",
       "countryCode": "AO",
       "latitude": "-14.92805530",
-      "longitude": "14.65878210"
+      "longitude": "14.65878210",
+      "locales": [
+         {
+            "AR": "مقاطعة هويلا"
+         }
+      ]
    },
    {
       "name": "Lunda Norte Province",
       "isoCode": "LNO",
       "countryCode": "AO",
       "latitude": "-8.35250220",
-      "longitude": "19.18800470"
+      "longitude": "19.18800470",
+      "locales": [
+         {
+            "AR": "مقاطعة لوندا نورتي"
+         }
+      ]
    },
    {
       "name": "Lunda Sul Province",
       "isoCode": "LSU",
       "countryCode": "AO",
       "latitude": "-10.28665780",
-      "longitude": "20.71224650"
+      "longitude": "20.71224650",
+      "locales": [
+         {
+            "AR": "مقاطعة لوندا سول"
+         }
+      ]
    },
    {
       "name": "Luanda Province",
       "isoCode": "LUA",
       "countryCode": "AO",
       "latitude": "-9.03508800",
-      "longitude": "13.26634790"
+      "longitude": "13.26634790",
+      "locales": [
+         {
+            "AR": "مقاطعة لواندا"
+         }
+      ]
    },
    {
       "name": "Malanje Province",
       "isoCode": "MAL",
       "countryCode": "AO",
       "latitude": "-9.82511830",
-      "longitude": "16.91225100"
+      "longitude": "16.91225100",
+      "locales": [
+         {
+            "AR": "مقاطعة مالانجي"
+         }
+      ]
    },
    {
       "name": "Moxico Province",
       "isoCode": "MOX",
       "countryCode": "AO",
       "latitude": "-13.42935790",
-      "longitude": "20.33088140"
+      "longitude": "20.33088140",
+      "locales": [
+         {
+            "AR": "مقاطعة موكسيكو"
+         }
+      ]
    },
    {
       "name": "Uíge Province",
       "isoCode": "UIG",
       "countryCode": "AO",
       "latitude": "-7.17367320",
-      "longitude": "15.40680790"
+      "longitude": "15.40680790",
+      "locales": [
+         {
+            "AR": "مقاطعة أويجي"
+         }
+      ]
    },
    {
       "name": "Zaire Province",
       "isoCode": "ZAI",
       "countryCode": "AO",
       "latitude": "-6.57334580",
-      "longitude": "13.17403480"
+      "longitude": "13.17403480",
+      "locales": [
+         {
+            "AR": "مقاطعة زائير"
+         }
+      ]
    }
 ]

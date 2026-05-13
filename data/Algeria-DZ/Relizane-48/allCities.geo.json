@@ -4,55 +4,95 @@
       "countryCode": "DZ",
       "stateCode": "48",
       "latitude": "35.86781000",
-      "longitude": "1.11143000"
+      "longitude": "1.11143000",
+      "locales": [
+         {
+            "AR": "امي موسى"
+         }
+      ]
    },
    {
       "name": "Djidiouia",
       "countryCode": "DZ",
       "stateCode": "48",
       "latitude": "35.92989000",
-      "longitude": "0.82871000"
+      "longitude": "0.82871000",
+      "locales": [
+         {
+            "AR": "الجديوية"
+         }
+      ]
    },
    {
       "name": "Mazouna",
       "countryCode": "DZ",
       "stateCode": "48",
       "latitude": "36.12232000",
-      "longitude": "0.89865000"
+      "longitude": "0.89865000",
+      "locales": [
+         {
+            "AR": "مازونة"
+         }
+      ]
    },
    {
       "name": "Oued Rhiou",
       "countryCode": "DZ",
       "stateCode": "48",
       "latitude": "35.96124000",
-      "longitude": "0.91896000"
+      "longitude": "0.91896000",
+      "locales": [
+         {
+            "AR": "واد ريو"
+         }
+      ]
    },
    {
       "name": "Relizane",
       "countryCode": "DZ",
       "stateCode": "48",
       "latitude": "35.73734000",
-      "longitude": "0.55599000"
+      "longitude": "0.55599000",
+      "locales": [
+         {
+            "AR": "غليزان"
+         }
+      ]
    },
    {
       "name": "Smala",
       "countryCode": "DZ",
       "stateCode": "48",
       "latitude": "35.71652000",
-      "longitude": "0.75437000"
+      "longitude": "0.75437000",
+      "locales": [
+         {
+            "AR": "سمالا"
+         }
+      ]
    },
    {
       "name": "Zemoura",
       "countryCode": "DZ",
       "stateCode": "48",
       "latitude": "35.72251000",
-      "longitude": "0.75509000"
+      "longitude": "0.75509000",
+      "locales": [
+         {
+            "AR": "زيمورا"
+         }
+      ]
    },
    {
       "name": "’Aïn Merane",
       "countryCode": "DZ",
       "stateCode": "48",
       "latitude": "36.16277000",
-      "longitude": "0.97037000"
+      "longitude": "0.97037000",
+      "locales": [
+         {
+            "AR": "عين ميران"
+         }
+      ]
    }
 ]

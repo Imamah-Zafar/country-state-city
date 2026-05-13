@@ -2,6 +2,11 @@
    {
       "name": "George Town",
       "countryCode": "BS",
-      "stateCode": "EX"
+      "stateCode": "EX",
+      "locales": [
+         {
+            "AR": "جورج تاون"
+         }
+      ]
    }
 ]

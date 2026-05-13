@@ -4,20 +4,35 @@
       "countryCode": "UZ",
       "stateCode": "SI",
       "latitude": "40.48972000",
-      "longitude": "68.78417000"
+      "longitude": "68.78417000",
+      "locales": [
+         {
+            "AR": "جوليستون"
+         }
+      ]
    },
    {
       "name": "Sirdaryo",
       "countryCode": "UZ",
       "stateCode": "SI",
       "latitude": "40.84361000",
-      "longitude": "68.66167000"
+      "longitude": "68.66167000",
+      "locales": [
+         {
+            "AR": "سيرداريو"
+         }
+      ]
    },
    {
       "name": "Yangiyer",
       "countryCode": "UZ",
       "stateCode": "SI",
       "latitude": "40.27500000",
-      "longitude": "68.82250000"
+      "longitude": "68.82250000",
+      "locales": [
+         {
+            "AR": "يانجير"
+         }
+      ]
    }
 ]

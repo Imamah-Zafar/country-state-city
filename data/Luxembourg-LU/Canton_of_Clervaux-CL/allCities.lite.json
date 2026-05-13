@@ -2,31 +2,61 @@
    {
       "name": "Clervaux",
       "countryCode": "LU",
-      "stateCode": "CL"
+      "stateCode": "CL",
+      "locales": [
+         {
+            "AR": "كلرفوكس"
+         }
+      ]
    },
    {
       "name": "Hosingen",
       "countryCode": "LU",
-      "stateCode": "CL"
+      "stateCode": "CL",
+      "locales": [
+         {
+            "AR": "هوسينجين"
+         }
+      ]
    },
    {
       "name": "Parc Hosingen",
       "countryCode": "LU",
-      "stateCode": "CL"
+      "stateCode": "CL",
+      "locales": [
+         {
+            "AR": "بارك هوسينجن"
+         }
+      ]
    },
    {
       "name": "Troisvierges",
       "countryCode": "LU",
-      "stateCode": "CL"
+      "stateCode": "CL",
+      "locales": [
+         {
+            "AR": "ترويسفيرجيس"
+         }
+      ]
    },
    {
       "name": "Weiswampach",
       "countryCode": "LU",
-      "stateCode": "CL"
+      "stateCode": "CL",
+      "locales": [
+         {
+            "AR": "فايسوامباتش"
+         }
+      ]
    },
    {
       "name": "Wincrange",
       "countryCode": "LU",
-      "stateCode": "CL"
+      "stateCode": "CL",
+      "locales": [
+         {
+            "AR": "وينكرانج"
+         }
+      ]
    }
 ]

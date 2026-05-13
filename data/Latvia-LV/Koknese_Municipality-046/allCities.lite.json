@@ -2,6 +2,11 @@
    {
       "name": "Koknese",
       "countryCode": "LV",
-      "stateCode": "046"
+      "stateCode": "046",
+      "locales": [
+         {
+            "AR": "كوكنيز"
+         }
+      ]
    }
 ]

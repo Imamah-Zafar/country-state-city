@@ -4,55 +4,95 @@
       "countryCode": "NI",
       "stateCode": "JI",
       "latitude": "13.41667000",
-      "longitude": "-85.75000000"
+      "longitude": "-85.75000000",
+      "locales": [
+         {
+            "AR": "إل كوا"
+         }
+      ]
    },
    {
       "name": "Jinotega",
       "countryCode": "NI",
       "stateCode": "JI",
       "latitude": "13.09103000",
-      "longitude": "-86.00234000"
+      "longitude": "-86.00234000",
+      "locales": [
+         {
+            "AR": "جينوتيغا"
+         }
+      ]
    },
    {
       "name": "LLano de La Cruz",
       "countryCode": "NI",
       "stateCode": "JI",
       "latitude": "13.12449000",
-      "longitude": "-86.00833000"
+      "longitude": "-86.00833000",
+      "locales": [
+         {
+            "AR": "لانو دي لا كروز"
+         }
+      ]
    },
    {
       "name": "La Concordia",
       "countryCode": "NI",
       "stateCode": "JI",
       "latitude": "13.19528000",
-      "longitude": "-86.16659000"
+      "longitude": "-86.16659000",
+      "locales": [
+         {
+            "AR": "لا كونكورديا"
+         }
+      ]
    },
    {
       "name": "Las Praderas",
       "countryCode": "NI",
       "stateCode": "JI",
       "latitude": "13.17000000",
-      "longitude": "-85.85000000"
+      "longitude": "-85.85000000",
+      "locales": [
+         {
+            "AR": "لاس براديراس"
+         }
+      ]
    },
    {
       "name": "San José de Bocay",
       "countryCode": "NI",
       "stateCode": "JI",
       "latitude": "13.54204000",
-      "longitude": "-85.53942000"
+      "longitude": "-85.53942000",
+      "locales": [
+         {
+            "AR": "سان خوسيه دي بوكاي"
+         }
+      ]
    },
    {
       "name": "San Rafael del Norte",
       "countryCode": "NI",
       "stateCode": "JI",
       "latitude": "13.21248000",
-      "longitude": "-86.11089000"
+      "longitude": "-86.11089000",
+      "locales": [
+         {
+            "AR": "سان رافائيل ديل نورتي"
+         }
+      ]
    },
    {
       "name": "San Sebastián de Yalí",
       "countryCode": "NI",
       "stateCode": "JI",
       "latitude": "13.30540000",
-      "longitude": "-86.18641000"
+      "longitude": "-86.18641000",
+      "locales": [
+         {
+            "AR": "سان سيباستيان دي يالي"
+         }
+      ]
    }
 ]

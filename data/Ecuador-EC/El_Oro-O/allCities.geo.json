@@ -4,55 +4,95 @@
       "countryCode": "EC",
       "stateCode": "O",
       "latitude": "-3.47523000",
-      "longitude": "-80.23084000"
+      "longitude": "-80.23084000",
+      "locales": [
+         {
+            "AR": "هواكيلاس"
+         }
+      ]
    },
    {
       "name": "Machala",
       "countryCode": "EC",
       "stateCode": "O",
       "latitude": "-3.25861000",
-      "longitude": "-79.96053000"
+      "longitude": "-79.96053000",
+      "locales": [
+         {
+            "AR": "ماتشالا"
+         }
+      ]
    },
    {
       "name": "Pasaje",
       "countryCode": "EC",
       "stateCode": "O",
       "latitude": "-3.32561000",
-      "longitude": "-79.80697000"
+      "longitude": "-79.80697000",
+      "locales": [
+         {
+            "AR": "باساجي"
+         }
+      ]
    },
    {
       "name": "Piñas",
       "countryCode": "EC",
       "stateCode": "O",
       "latitude": "-3.68107000",
-      "longitude": "-79.68083000"
+      "longitude": "-79.68083000",
+      "locales": [
+         {
+            "AR": "بينياس"
+         }
+      ]
    },
    {
       "name": "Portovelo",
       "countryCode": "EC",
       "stateCode": "O",
       "latitude": "-3.72145000",
-      "longitude": "-79.62187000"
+      "longitude": "-79.62187000",
+      "locales": [
+         {
+            "AR": "بورتوفيلو"
+         }
+      ]
    },
    {
       "name": "Puerto Bolívar",
       "countryCode": "EC",
       "stateCode": "O",
       "latitude": "-3.26649000",
-      "longitude": "-79.99749000"
+      "longitude": "-79.99749000",
+      "locales": [
+         {
+            "AR": "بويرتو بوليفار"
+         }
+      ]
    },
    {
       "name": "Santa Rosa",
       "countryCode": "EC",
       "stateCode": "O",
       "latitude": "-3.44882000",
-      "longitude": "-79.95952000"
+      "longitude": "-79.95952000",
+      "locales": [
+         {
+            "AR": "سانتا روزا"
+         }
+      ]
    },
    {
       "name": "Zaruma",
       "countryCode": "EC",
       "stateCode": "O",
       "latitude": "-3.69132000",
-      "longitude": "-79.61174000"
+      "longitude": "-79.61174000",
+      "locales": [
+         {
+            "AR": "زاروما"
+         }
+      ]
    }
 ]

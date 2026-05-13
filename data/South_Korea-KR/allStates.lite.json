@@ -2,86 +2,171 @@
    {
       "name": "Seoul",
       "isoCode": "11",
-      "countryCode": "KR"
+      "countryCode": "KR",
+      "locales": [
+         {
+            "AR": "سيول"
+         }
+      ]
    },
    {
       "name": "Busan",
       "isoCode": "26",
-      "countryCode": "KR"
+      "countryCode": "KR",
+      "locales": [
+         {
+            "AR": "بوسان"
+         }
+      ]
    },
    {
       "name": "Daegu",
       "isoCode": "27",
-      "countryCode": "KR"
+      "countryCode": "KR",
+      "locales": [
+         {
+            "AR": "دايجو"
+         }
+      ]
    },
    {
       "name": "Incheon",
       "isoCode": "28",
-      "countryCode": "KR"
+      "countryCode": "KR",
+      "locales": [
+         {
+            "AR": "انشيون"
+         }
+      ]
    },
    {
       "name": "Gwangju",
       "isoCode": "29",
-      "countryCode": "KR"
+      "countryCode": "KR",
+      "locales": [
+         {
+            "AR": "غوانغجو"
+         }
+      ]
    },
    {
       "name": "Daejeon",
       "isoCode": "30",
-      "countryCode": "KR"
+      "countryCode": "KR",
+      "locales": [
+         {
+            "AR": "دايجون"
+         }
+      ]
    },
    {
       "name": "Ulsan",
       "isoCode": "31",
-      "countryCode": "KR"
+      "countryCode": "KR",
+      "locales": [
+         {
+            "AR": "أولسان"
+         }
+      ]
    },
    {
       "name": "Gyeonggi Province",
       "isoCode": "41",
-      "countryCode": "KR"
+      "countryCode": "KR",
+      "locales": [
+         {
+            "AR": "مقاطعة جيونج جي"
+         }
+      ]
    },
    {
       "name": "Gangwon Province",
       "isoCode": "42",
-      "countryCode": "KR"
+      "countryCode": "KR",
+      "locales": [
+         {
+            "AR": "مقاطعة جانجوون"
+         }
+      ]
    },
    {
       "name": "North Chungcheong Province",
       "isoCode": "43",
-      "countryCode": "KR"
+      "countryCode": "KR",
+      "locales": [
+         {
+            "AR": "مقاطعة تشونغتشونغ الشمالية"
+         }
+      ]
    },
    {
       "name": "South Chungcheong Province",
       "isoCode": "44",
-      "countryCode": "KR"
+      "countryCode": "KR",
+      "locales": [
+         {
+            "AR": "مقاطعة تشونغتشونغ الجنوبية"
+         }
+      ]
    },
    {
       "name": "North Jeolla Province",
       "isoCode": "45",
-      "countryCode": "KR"
+      "countryCode": "KR",
+      "locales": [
+         {
+            "AR": "مقاطعة شمال جولا"
+         }
+      ]
    },
    {
       "name": "South Jeolla Province",
       "isoCode": "46",
-      "countryCode": "KR"
+      "countryCode": "KR",
+      "locales": [
+         {
+            "AR": "مقاطعة جولا الجنوبية"
+         }
+      ]
    },
    {
       "name": "North Gyeongsang Province",
       "isoCode": "47",
-      "countryCode": "KR"
+      "countryCode": "KR",
+      "locales": [
+         {
+            "AR": "مقاطعة جيونج سانج الشمالية"
+         }
+      ]
    },
    {
       "name": "South Gyeongsang Province",
       "isoCode": "48",
-      "countryCode": "KR"
+      "countryCode": "KR",
+      "locales": [
+         {
+            "AR": "مقاطعة جيونج سانج الجنوبية"
+         }
+      ]
    },
    {
       "name": "Jeju",
       "isoCode": "49",
-      "countryCode": "KR"
+      "countryCode": "KR",
+      "locales": [
+         {
+            "AR": "جيجو"
+         }
+      ]
    },
    {
       "name": "Sejong City",
       "isoCode": "50",
-      "countryCode": "KR"
+      "countryCode": "KR",
+      "locales": [
+         {
+            "AR": "مدينة سيجونج"
+         }
+      ]
    }
 ]

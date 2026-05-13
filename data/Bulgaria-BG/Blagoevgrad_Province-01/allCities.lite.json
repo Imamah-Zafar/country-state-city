@@ -2,146 +2,291 @@
    {
       "name": "Bansko",
       "countryCode": "BG",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "بانسكو"
+         }
+      ]
    },
    {
       "name": "Belitsa",
       "countryCode": "BG",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "بيليتسا"
+         }
+      ]
    },
    {
       "name": "Blagoevgrad",
       "countryCode": "BG",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "بلاجويفجراد"
+         }
+      ]
    },
    {
       "name": "Garmen",
       "countryCode": "BG",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "جارمن"
+         }
+      ]
    },
    {
       "name": "Gotse Delchev",
       "countryCode": "BG",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "جوتسي ديلتشيف"
+         }
+      ]
    },
    {
       "name": "Hadzhidimovo",
       "countryCode": "BG",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "هادجيديموفو"
+         }
+      ]
    },
    {
       "name": "Kolarovo",
       "countryCode": "BG",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "كولاروفو"
+         }
+      ]
    },
    {
       "name": "Kresna",
       "countryCode": "BG",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "كريسنا"
+         }
+      ]
    },
    {
       "name": "Obshtina Bansko",
       "countryCode": "BG",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "أوبشتينا بانسكو"
+         }
+      ]
    },
    {
       "name": "Obshtina Belitsa",
       "countryCode": "BG",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "اوبشتينا بيليتسا"
+         }
+      ]
    },
    {
       "name": "Obshtina Blagoevgrad",
       "countryCode": "BG",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "أوبشتينا بلاجويفجراد"
+         }
+      ]
    },
    {
       "name": "Obshtina Garmen",
       "countryCode": "BG",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "أوبشتينا جارمن"
+         }
+      ]
    },
    {
       "name": "Obshtina Gotse Delchev",
       "countryCode": "BG",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "أوبشتينا جوتسي ديلتشيف"
+         }
+      ]
    },
    {
       "name": "Obshtina Kresna",
       "countryCode": "BG",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "أوبشتينا كريسنا"
+         }
+      ]
    },
    {
       "name": "Obshtina Petrich",
       "countryCode": "BG",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "اوبشتينا بيتريش"
+         }
+      ]
    },
    {
       "name": "Obshtina Razlog",
       "countryCode": "BG",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "اوبشتينا رازلوغ"
+         }
+      ]
    },
    {
       "name": "Obshtina Sandanski",
       "countryCode": "BG",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "أوبشتينا ساندانسكي"
+         }
+      ]
    },
    {
       "name": "Obshtina Satovcha",
       "countryCode": "BG",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "أوبشتينا ساتوفتشا"
+         }
+      ]
    },
    {
       "name": "Obshtina Simitli",
       "countryCode": "BG",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "أوبشتينا سيميتلي"
+         }
+      ]
    },
    {
       "name": "Obshtina Strumyani",
       "countryCode": "BG",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "أوبشتينا سترومياني"
+         }
+      ]
    },
    {
       "name": "Obshtina Yakoruda",
       "countryCode": "BG",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "اوبشتينا ياكورودا"
+         }
+      ]
    },
    {
       "name": "Petrich",
       "countryCode": "BG",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "بيتريش"
+         }
+      ]
    },
    {
       "name": "Razlog",
       "countryCode": "BG",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "رازلوغ"
+         }
+      ]
    },
    {
       "name": "Sandanski",
       "countryCode": "BG",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "ساندانسكي"
+         }
+      ]
    },
    {
       "name": "Satovcha",
       "countryCode": "BG",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "ساتوفتشا"
+         }
+      ]
    },
    {
       "name": "Simitli",
       "countryCode": "BG",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "سيميتلي"
+         }
+      ]
    },
    {
       "name": "Stara Kresna",
       "countryCode": "BG",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "ستارا كريسنا"
+         }
+      ]
    },
    {
       "name": "Strumyani",
       "countryCode": "BG",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "سترومياني"
+         }
+      ]
    },
    {
       "name": "Yakoruda",
       "countryCode": "BG",
-      "stateCode": "01"
+      "stateCode": "01",
+      "locales": [
+         {
+            "AR": "ياكورودا"
+         }
+      ]
    }
 ]

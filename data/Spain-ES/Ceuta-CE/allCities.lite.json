@@ -2,11 +2,21 @@
    {
       "name": "Benzú",
       "countryCode": "ES",
-      "stateCode": "CE"
+      "stateCode": "CE",
+      "locales": [
+         {
+            "AR": "بنزو"
+         }
+      ]
    },
    {
       "name": "Ceuta",
       "countryCode": "ES",
-      "stateCode": "CE"
+      "stateCode": "CE",
+      "locales": [
+         {
+            "AR": "سبتة"
+         }
+      ]
    }
 ]

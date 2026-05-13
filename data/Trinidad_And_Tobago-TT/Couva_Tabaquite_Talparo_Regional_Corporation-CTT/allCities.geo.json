@@ -4,13 +4,23 @@
       "countryCode": "TT",
       "stateCode": "CTT",
       "latitude": "10.42248000",
-      "longitude": "-61.46748000"
+      "longitude": "-61.46748000",
+      "locales": [
+         {
+            "AR": "كوفا"
+         }
+      ]
    },
    {
       "name": "Tabaquite",
       "countryCode": "TT",
       "stateCode": "CTT",
       "latitude": "10.38824000",
-      "longitude": "-61.29704000"
+      "longitude": "-61.29704000",
+      "locales": [
+         {
+            "AR": "تاباكويت"
+         }
+      ]
    }
 ]

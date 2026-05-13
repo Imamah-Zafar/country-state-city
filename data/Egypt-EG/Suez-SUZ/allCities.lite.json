@@ -2,11 +2,21 @@
    {
       "name": "Ain Sukhna",
       "countryCode": "EG",
-      "stateCode": "SUZ"
+      "stateCode": "SUZ",
+      "locales": [
+         {
+            "AR": "العين السخنة"
+         }
+      ]
    },
    {
       "name": "Suez",
       "countryCode": "EG",
-      "stateCode": "SUZ"
+      "stateCode": "SUZ",
+      "locales": [
+         {
+            "AR": "السويس"
+         }
+      ]
    }
 ]

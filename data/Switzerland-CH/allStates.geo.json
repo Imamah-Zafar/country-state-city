@@ -4,181 +4,311 @@
       "isoCode": "AG",
       "countryCode": "CH",
       "latitude": "47.38766640",
-      "longitude": "8.25542950"
+      "longitude": "8.25542950",
+      "locales": [
+         {
+            "AR": "أرجاو"
+         }
+      ]
    },
    {
       "name": "Appenzell Innerrhoden",
       "isoCode": "AI",
       "countryCode": "CH",
       "latitude": "47.31619250",
-      "longitude": "9.43165730"
+      "longitude": "9.43165730",
+      "locales": [
+         {
+            "AR": "أبنزل إنرهودن"
+         }
+      ]
    },
    {
       "name": "Appenzell Ausserrhoden",
       "isoCode": "AR",
       "countryCode": "CH",
       "latitude": "47.36648100",
-      "longitude": "9.30009160"
+      "longitude": "9.30009160",
+      "locales": [
+         {
+            "AR": "أبنزل أوسرهودن"
+         }
+      ]
    },
    {
       "name": "Bern",
       "isoCode": "BE",
       "countryCode": "CH",
       "latitude": "46.79886210",
-      "longitude": "7.70807010"
+      "longitude": "7.70807010",
+      "locales": [
+         {
+            "AR": "برن"
+         }
+      ]
    },
    {
       "name": "Basel-Land",
       "isoCode": "BL",
       "countryCode": "CH",
       "latitude": "47.44181220",
-      "longitude": "7.76440020"
+      "longitude": "7.76440020",
+      "locales": [
+         {
+            "AR": "بازل لاند"
+         }
+      ]
    },
    {
       "name": "Basel-Stadt",
       "isoCode": "BS",
       "countryCode": "CH",
       "latitude": "47.56666700",
-      "longitude": "7.60000000"
+      "longitude": "7.60000000",
+      "locales": [
+         {
+            "AR": "بازل شتات"
+         }
+      ]
    },
    {
       "name": "Fribourg",
       "isoCode": "FR",
       "countryCode": "CH",
       "latitude": "46.68167480",
-      "longitude": "7.11726350"
+      "longitude": "7.11726350",
+      "locales": [
+         {
+            "AR": "فريبورغ"
+         }
+      ]
    },
    {
       "name": "Geneva",
       "isoCode": "GE",
       "countryCode": "CH",
       "latitude": "46.21800730",
-      "longitude": "6.12169250"
+      "longitude": "6.12169250",
+      "locales": [
+         {
+            "AR": "جنيف"
+         }
+      ]
    },
    {
       "name": "Glarus",
       "isoCode": "GL",
       "countryCode": "CH",
       "latitude": "47.04112320",
-      "longitude": "9.06790000"
+      "longitude": "9.06790000",
+      "locales": [
+         {
+            "AR": "جلاروس"
+         }
+      ]
    },
    {
       "name": "Graubünden",
       "isoCode": "GR",
       "countryCode": "CH",
       "latitude": "46.65698710",
-      "longitude": "9.57802570"
+      "longitude": "9.57802570",
+      "locales": [
+         {
+            "AR": "غراوبوندن"
+         }
+      ]
    },
    {
       "name": "Jura",
       "isoCode": "JU",
       "countryCode": "CH",
       "latitude": "47.34444740",
-      "longitude": "7.14306080"
+      "longitude": "7.14306080",
+      "locales": [
+         {
+            "AR": "جورا"
+         }
+      ]
    },
    {
       "name": "Lucerne",
       "isoCode": "LU",
       "countryCode": "CH",
       "latitude": "47.07956710",
-      "longitude": "8.16624450"
+      "longitude": "8.16624450",
+      "locales": [
+         {
+            "AR": "لوسيرن"
+         }
+      ]
    },
    {
       "name": "Neuchâtel",
       "isoCode": "NE",
       "countryCode": "CH",
       "latitude": "46.98998740",
-      "longitude": "6.92927320"
+      "longitude": "6.92927320",
+      "locales": [
+         {
+            "AR": "نوشاتيل"
+         }
+      ]
    },
    {
       "name": "Nidwalden",
       "isoCode": "NW",
       "countryCode": "CH",
       "latitude": "46.92670160",
-      "longitude": "8.38499820"
+      "longitude": "8.38499820",
+      "locales": [
+         {
+            "AR": "نيدوالدن"
+         }
+      ]
    },
    {
       "name": "Obwalden",
       "isoCode": "OW",
       "countryCode": "CH",
       "latitude": "46.87785800",
-      "longitude": "8.25124900"
+      "longitude": "8.25124900",
+      "locales": [
+         {
+            "AR": "أوبوالدن"
+         }
+      ]
    },
    {
       "name": "St. Gallen",
       "isoCode": "SG",
       "countryCode": "CH",
       "latitude": "47.14562540",
-      "longitude": "9.35043320"
+      "longitude": "9.35043320",
+      "locales": [
+         {
+            "AR": "سانت غالن"
+         }
+      ]
    },
    {
       "name": "Schaffhausen",
       "isoCode": "SH",
       "countryCode": "CH",
       "latitude": "47.70093640",
-      "longitude": "8.56800400"
+      "longitude": "8.56800400",
+      "locales": [
+         {
+            "AR": "شافهاوزن"
+         }
+      ]
    },
    {
       "name": "Solothurn",
       "isoCode": "SO",
       "countryCode": "CH",
       "latitude": "47.33207170",
-      "longitude": "7.63883850"
+      "longitude": "7.63883850",
+      "locales": [
+         {
+            "AR": "سولوتورن"
+         }
+      ]
    },
    {
       "name": "Schwyz",
       "isoCode": "SZ",
       "countryCode": "CH",
       "latitude": "47.02071380",
-      "longitude": "8.65298840"
+      "longitude": "8.65298840",
+      "locales": [
+         {
+            "AR": "شفيتس"
+         }
+      ]
    },
    {
       "name": "Thurgau",
       "isoCode": "TG",
       "countryCode": "CH",
       "latitude": "47.60378560",
-      "longitude": "9.05573710"
+      "longitude": "9.05573710",
+      "locales": [
+         {
+            "AR": "ثورجاو"
+         }
+      ]
    },
    {
       "name": "Ticino",
       "isoCode": "TI",
       "countryCode": "CH",
       "latitude": "46.33173400",
-      "longitude": "8.80045290"
+      "longitude": "8.80045290",
+      "locales": [
+         {
+            "AR": "تيسينو"
+         }
+      ]
    },
    {
       "name": "Uri",
       "isoCode": "UR",
       "countryCode": "CH",
       "latitude": "41.48606470",
-      "longitude": "-71.53085370"
+      "longitude": "-71.53085370",
+      "locales": [
+         {
+            "AR": "أوري"
+         }
+      ]
    },
    {
       "name": "Vaud",
       "isoCode": "VD",
       "countryCode": "CH",
       "latitude": "46.56131350",
-      "longitude": "6.53676500"
+      "longitude": "6.53676500",
+      "locales": [
+         {
+            "AR": "فود"
+         }
+      ]
    },
    {
       "name": "Valais",
       "isoCode": "VS",
       "countryCode": "CH",
       "latitude": "46.19046140",
-      "longitude": "7.54492260"
+      "longitude": "7.54492260",
+      "locales": [
+         {
+            "AR": "فاليه"
+         }
+      ]
    },
    {
       "name": "Zug",
       "isoCode": "ZG",
       "countryCode": "CH",
       "latitude": "47.16615050",
-      "longitude": "8.51547490"
+      "longitude": "8.51547490",
+      "locales": [
+         {
+            "AR": "زوغ"
+         }
+      ]
    },
    {
       "name": "Zürich",
       "isoCode": "ZH",
       "countryCode": "CH",
       "latitude": "47.35953600",
-      "longitude": "8.63564520"
+      "longitude": "8.63564520",
+      "locales": [
+         {
+            "AR": "زيورخ"
+         }
+      ]
    }
 ]

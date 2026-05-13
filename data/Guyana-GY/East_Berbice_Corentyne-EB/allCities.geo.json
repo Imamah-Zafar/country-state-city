@@ -4,13 +4,23 @@
       "countryCode": "GY",
       "stateCode": "EB",
       "latitude": "6.24793000",
-      "longitude": "-57.51710000"
+      "longitude": "-57.51710000",
+      "locales": [
+         {
+            "AR": "نيو أمستردام"
+         }
+      ]
    },
    {
       "name": "Skeldon",
       "countryCode": "GY",
       "stateCode": "EB",
       "latitude": "5.88333000",
-      "longitude": "-57.13333000"
+      "longitude": "-57.13333000",
+      "locales": [
+         {
+            "AR": "سكيلدون"
+         }
+      ]
    }
 ]

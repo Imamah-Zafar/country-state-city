@@ -2,51 +2,101 @@
    {
       "name": "Hlatikulu",
       "countryCode": "SZ",
-      "stateCode": "SH"
+      "stateCode": "SH",
+      "locales": [
+         {
+            "AR": "هلاتيكولو"
+         }
+      ]
    },
    {
       "name": "Hluti",
       "countryCode": "SZ",
-      "stateCode": "SH"
+      "stateCode": "SH",
+      "locales": [
+         {
+            "AR": "هلوتي"
+         }
+      ]
    },
    {
       "name": "Kubuta",
       "countryCode": "SZ",
-      "stateCode": "SH"
+      "stateCode": "SH",
+      "locales": [
+         {
+            "AR": "كوبوتا"
+         }
+      ]
    },
    {
       "name": "Lavumisa",
       "countryCode": "SZ",
-      "stateCode": "SH"
+      "stateCode": "SH",
+      "locales": [
+         {
+            "AR": "لافوميسا"
+         }
+      ]
    },
    {
       "name": "Matsanjeni",
       "countryCode": "SZ",
-      "stateCode": "SH"
+      "stateCode": "SH",
+      "locales": [
+         {
+            "AR": "ماتسانجيني"
+         }
+      ]
    },
    {
       "name": "Ngudzeni",
       "countryCode": "SZ",
-      "stateCode": "SH"
+      "stateCode": "SH",
+      "locales": [
+         {
+            "AR": "نجودزيني"
+         }
+      ]
    },
    {
       "name": "Nhlangano",
       "countryCode": "SZ",
-      "stateCode": "SH"
+      "stateCode": "SH",
+      "locales": [
+         {
+            "AR": "نهلانجانو"
+         }
+      ]
    },
    {
       "name": "Nkwene",
       "countryCode": "SZ",
-      "stateCode": "SH"
+      "stateCode": "SH",
+      "locales": [
+         {
+            "AR": "نكويني"
+         }
+      ]
    },
    {
       "name": "Sigwe Inkhundla",
       "countryCode": "SZ",
-      "stateCode": "SH"
+      "stateCode": "SH",
+      "locales": [
+         {
+            "AR": "سيجوي إنخوندلا"
+         }
+      ]
    },
    {
       "name": "Zombodze Ikhundla",
       "countryCode": "SZ",
-      "stateCode": "SH"
+      "stateCode": "SH",
+      "locales": [
+         {
+            "AR": "زومبودزي إيخوندلا"
+         }
+      ]
    }
 ]

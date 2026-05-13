@@ -2,6 +2,11 @@
    {
       "name": "Jūrmala",
       "countryCode": "LV",
-      "stateCode": "JUR"
+      "stateCode": "JUR",
+      "locales": [
+         {
+            "AR": "جورمالا"
+         }
+      ]
    }
 ]

@@ -2,16 +2,31 @@
    {
       "name": "Anjouan",
       "isoCode": "A",
-      "countryCode": "KM"
+      "countryCode": "KM",
+      "locales": [
+         {
+            "AR": "أنجوان"
+         }
+      ]
    },
    {
       "name": "Grande Comore",
       "isoCode": "G",
-      "countryCode": "KM"
+      "countryCode": "KM",
+      "locales": [
+         {
+            "AR": "القمر الكبرى"
+         }
+      ]
    },
    {
       "name": "Mohéli",
       "isoCode": "M",
-      "countryCode": "KM"
+      "countryCode": "KM",
+      "locales": [
+         {
+            "AR": "موهيلي"
+         }
+      ]
    }
 ]

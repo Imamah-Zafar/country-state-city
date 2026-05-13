@@ -4,27 +4,47 @@
       "countryCode": "CL",
       "stateCode": "AP",
       "latitude": "-18.47460000",
-      "longitude": "-70.29792000"
+      "longitude": "-70.29792000",
+      "locales": [
+         {
+            "AR": "أريكا"
+         }
+      ]
    },
    {
       "name": "Camarones",
       "countryCode": "CL",
       "stateCode": "AP",
       "latitude": "-19.01666667",
-      "longitude": "-69.86666667"
+      "longitude": "-69.86666667",
+      "locales": [
+         {
+            "AR": "كامارونيس"
+         }
+      ]
    },
    {
       "name": "General Lagos",
       "countryCode": "CL",
       "stateCode": "AP",
       "latitude": "-17.56666667",
-      "longitude": "-69.50000000"
+      "longitude": "-69.50000000",
+      "locales": [
+         {
+            "AR": "لاغوس العامة"
+         }
+      ]
    },
    {
       "name": "Putre",
       "countryCode": "CL",
       "stateCode": "AP",
       "latitude": "-18.19640000",
-      "longitude": "-69.55920000"
+      "longitude": "-69.55920000",
+      "locales": [
+         {
+            "AR": "بوتر"
+         }
+      ]
    }
 ]

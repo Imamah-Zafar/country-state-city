@@ -4,461 +4,791 @@
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "51.71222000",
-      "longitude": "105.86472000"
+      "longitude": "105.86472000",
+      "locales": [
+         {
+            "AR": "بابوشكين"
+         }
+      ]
    },
    {
       "name": "Bagdarin",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "54.43333000",
-      "longitude": "113.60000000"
+      "longitude": "113.60000000",
+      "locales": [
+         {
+            "AR": "باغدرين"
+         }
+      ]
    },
    {
       "name": "Barguzin",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "53.61875000",
-      "longitude": "109.63904000"
+      "longitude": "109.63904000",
+      "locales": [
+         {
+            "AR": "بارجوزين"
+         }
+      ]
    },
    {
       "name": "Bayangol",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "50.69770000",
-      "longitude": "103.46560000"
+      "longitude": "103.46560000",
+      "locales": [
+         {
+            "AR": "بيانجول"
+         }
+      ]
    },
    {
       "name": "Bichura",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "50.58806000",
-      "longitude": "107.60222000"
+      "longitude": "107.60222000",
+      "locales": [
+         {
+            "AR": "بيتشورا"
+         }
+      ]
    },
    {
       "name": "Bol’shoy Kunaley",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "51.43203000",
-      "longitude": "107.60890000"
+      "longitude": "107.60890000",
+      "locales": [
+         {
+            "AR": "بولشوي كونالي"
+         }
+      ]
    },
    {
       "name": "Dzhida",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "50.67722000",
-      "longitude": "106.18056000"
+      "longitude": "106.18056000",
+      "locales": [
+         {
+            "AR": "جيدا"
+         }
+      ]
    },
    {
       "name": "Gusinoozyorsk",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "51.28333000",
-      "longitude": "106.50000000"
+      "longitude": "106.50000000",
+      "locales": [
+         {
+            "AR": "جوسينوزيورسك"
+         }
+      ]
    },
    {
       "name": "Gusinoye Ozero",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "51.11444000",
-      "longitude": "106.26139000"
+      "longitude": "106.26139000",
+      "locales": [
+         {
+            "AR": "جوسينوي أوزيرو"
+         }
+      ]
    },
    {
       "name": "Il’inka",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "52.11944000",
-      "longitude": "107.27083000"
+      "longitude": "107.27083000",
+      "locales": [
+         {
+            "AR": "إيلينكا"
+         }
+      ]
    },
    {
       "name": "Il’ka",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "51.72114000",
-      "longitude": "108.52169000"
+      "longitude": "108.52169000",
+      "locales": [
+         {
+            "AR": "إيلكا"
+         }
+      ]
    },
    {
       "name": "Istok",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "52.09528000",
-      "longitude": "106.24750000"
+      "longitude": "106.24750000",
+      "locales": [
+         {
+            "AR": "إستوك"
+         }
+      ]
    },
    {
       "name": "Ivolginsk",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "51.74919000",
-      "longitude": "107.28374000"
+      "longitude": "107.28374000",
+      "locales": [
+         {
+            "AR": "إيفولجينسك"
+         }
+      ]
    },
    {
       "name": "Ivolginskiy Rayon",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "51.83333000",
-      "longitude": "107.33333000"
+      "longitude": "107.33333000",
+      "locales": [
+         {
+            "AR": "إيفولجينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Kabansk",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "52.04861000",
-      "longitude": "106.65278000"
+      "longitude": "106.65278000",
+      "locales": [
+         {
+            "AR": "كابانسك"
+         }
+      ]
    },
    {
       "name": "Kholtoson",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "50.29810000",
-      "longitude": "103.30970000"
+      "longitude": "103.30970000",
+      "locales": [
+         {
+            "AR": "خلتوسون"
+         }
+      ]
    },
    {
       "name": "Khonkholoy",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "51.13186000",
-      "longitude": "108.22515000"
+      "longitude": "108.22515000",
+      "locales": [
+         {
+            "AR": "خونخولوي"
+         }
+      ]
    },
    {
       "name": "Khorinsk",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "52.16631000",
-      "longitude": "109.77626000"
+      "longitude": "109.77626000",
+      "locales": [
+         {
+            "AR": "خورينسك"
+         }
+      ]
    },
    {
       "name": "Kichera",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "55.93874000",
-      "longitude": "110.10122000"
+      "longitude": "110.10122000",
+      "locales": [
+         {
+            "AR": "كيشيرا"
+         }
+      ]
    },
    {
       "name": "Kizhinga",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "51.84760000",
-      "longitude": "109.90795000"
+      "longitude": "109.90795000",
+      "locales": [
+         {
+            "AR": "كيجينجا"
+         }
+      ]
    },
    {
       "name": "Kudara-Somon",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "50.15472000",
-      "longitude": "107.40139000"
+      "longitude": "107.40139000",
+      "locales": [
+         {
+            "AR": "كودارا سومون"
+         }
+      ]
    },
    {
       "name": "Kurumkan",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "54.32093000",
-      "longitude": "110.30651000"
+      "longitude": "110.30651000",
+      "locales": [
+         {
+            "AR": "كورومكان"
+         }
+      ]
    },
    {
       "name": "Kyakhta",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "50.35737000",
-      "longitude": "106.45033000"
+      "longitude": "106.45033000",
+      "locales": [
+         {
+            "AR": "كياختا"
+         }
+      ]
    },
    {
       "name": "Kyren",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "51.68280000",
-      "longitude": "102.14080000"
+      "longitude": "102.14080000",
+      "locales": [
+         {
+            "AR": "كيرين"
+         }
+      ]
    },
    {
       "name": "Mukhorshibirskiy Rayon",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "51.08333000",
-      "longitude": "107.75000000"
+      "longitude": "107.75000000",
+      "locales": [
+         {
+            "AR": "موخورشيبيرسكي رايون"
+         }
+      ]
    },
    {
       "name": "Mukhorshibir’",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "51.04986000",
-      "longitude": "107.82997000"
+      "longitude": "107.82997000",
+      "locales": [
+         {
+            "AR": "موخورشيبير"
+         }
+      ]
    },
    {
       "name": "Muyskiy Rayon",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "56.33333000",
-      "longitude": "115.00000000"
+      "longitude": "115.00000000",
+      "locales": [
+         {
+            "AR": "مويسكي رايون"
+         }
+      ]
    },
    {
       "name": "Naushki",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "50.38278000",
-      "longitude": "106.10556000"
+      "longitude": "106.10556000",
+      "locales": [
+         {
+            "AR": "ناوشكي"
+         }
+      ]
    },
    {
       "name": "Nikolayevskiy",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "51.65526000",
-      "longitude": "107.80068000"
+      "longitude": "107.80068000",
+      "locales": [
+         {
+            "AR": "نيكولاييفسكي"
+         }
+      ]
    },
    {
       "name": "Nikol’sk",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "51.18867000",
-      "longitude": "108.32187000"
+      "longitude": "108.32187000",
+      "locales": [
+         {
+            "AR": "نيكولسك"
+         }
+      ]
    },
    {
       "name": "Nizhneangarsk",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "55.79326000",
-      "longitude": "109.58029000"
+      "longitude": "109.58029000",
+      "locales": [
+         {
+            "AR": "نيجنيانجارسك"
+         }
+      ]
    },
    {
       "name": "Nizhniy Sayantuy",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "51.73751000",
-      "longitude": "107.51308000"
+      "longitude": "107.51308000",
+      "locales": [
+         {
+            "AR": "نيجني سايانتوي"
+         }
+      ]
    },
    {
       "name": "Novaya Bryan’",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "51.71699000",
-      "longitude": "108.27014000"
+      "longitude": "108.27014000",
+      "locales": [
+         {
+            "AR": "نوفايا بريان"
+         }
+      ]
    },
    {
       "name": "Novokizhinginsk",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "51.61620000",
-      "longitude": "109.60265000"
+      "longitude": "109.60265000",
+      "locales": [
+         {
+            "AR": "نوفوكيجينسك"
+         }
+      ]
    },
    {
       "name": "Novyy Uoyan",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "56.15722000",
-      "longitude": "111.70556000"
+      "longitude": "111.70556000",
+      "locales": [
+         {
+            "AR": "نوفي أويان"
+         }
+      ]
    },
    {
       "name": "Novyy Zagan",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "51.02858000",
-      "longitude": "107.76376000"
+      "longitude": "107.76376000",
+      "locales": [
+         {
+            "AR": "نوفي زاجان"
+         }
+      ]
    },
    {
       "name": "Okino-Klyuchi",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "50.59389000",
-      "longitude": "107.10944000"
+      "longitude": "107.10944000",
+      "locales": [
+         {
+            "AR": "أوكينو-كليوتشي"
+         }
+      ]
    },
    {
       "name": "Okinskiy Rayon",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "52.50000000",
-      "longitude": "100.50000000"
+      "longitude": "100.50000000",
+      "locales": [
+         {
+            "AR": "أوكينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Onokhoy",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "51.92859000",
-      "longitude": "108.06693000"
+      "longitude": "108.06693000",
+      "locales": [
+         {
+            "AR": "أونوكوي"
+         }
+      ]
    },
    {
       "name": "Orlik",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "52.51780000",
-      "longitude": "99.82500000"
+      "longitude": "99.82500000",
+      "locales": [
+         {
+            "AR": "أورليك"
+         }
+      ]
    },
    {
       "name": "Petropavlovka",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "50.61140000",
-      "longitude": "105.31960000"
+      "longitude": "105.31960000",
+      "locales": [
+         {
+            "AR": "بتروبافلوفكا"
+         }
+      ]
    },
    {
       "name": "Pribaykal’skiy Rayon",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "52.50000000",
-      "longitude": "108.00000000"
+      "longitude": "108.00000000",
+      "locales": [
+         {
+            "AR": "بريبايكالسكي رايون"
+         }
+      ]
    },
    {
       "name": "Rechka-Vydrino",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "51.48920000",
-      "longitude": "104.84290000"
+      "longitude": "104.84290000",
+      "locales": [
+         {
+            "AR": "ريشكا فيدرينو"
+         }
+      ]
    },
    {
       "name": "Sagan-Nur",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "51.34360000",
-      "longitude": "108.44490000"
+      "longitude": "108.44490000",
+      "locales": [
+         {
+            "AR": "ساجان نور"
+         }
+      ]
    },
    {
       "name": "Selenduma",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "50.91306000",
-      "longitude": "106.24056000"
+      "longitude": "106.24056000",
+      "locales": [
+         {
+            "AR": "سيليندوما"
+         }
+      ]
    },
    {
       "name": "Selenginskiy Rayon",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "51.16667000",
-      "longitude": "106.33333000"
+      "longitude": "106.33333000",
+      "locales": [
+         {
+            "AR": "سيلينجينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Severo-Baykal’skiy Rayon",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "56.00000000",
-      "longitude": "111.50000000"
+      "longitude": "111.50000000",
+      "locales": [
+         {
+            "AR": "سيفيرو بايكالسكي رايون"
+         }
+      ]
    },
    {
       "name": "Severobaykal’sk",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "55.63695000",
-      "longitude": "109.32297000"
+      "longitude": "109.32297000",
+      "locales": [
+         {
+            "AR": "سيفيروبايكالسك"
+         }
+      ]
    },
    {
       "name": "Severomuysk",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "56.14806000",
-      "longitude": "113.42667000"
+      "longitude": "113.42667000",
+      "locales": [
+         {
+            "AR": "سيفرومويسك"
+         }
+      ]
    },
    {
       "name": "Sharalday",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "51.02528000",
-      "longitude": "107.64487000"
+      "longitude": "107.64487000",
+      "locales": [
+         {
+            "AR": "شارالداي"
+         }
+      ]
    },
    {
       "name": "Sokol",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "51.80036000",
-      "longitude": "107.44437000"
+      "longitude": "107.44437000",
+      "locales": [
+         {
+            "AR": "سوكول"
+         }
+      ]
    },
    {
       "name": "Sosnovo-Ozerskoye",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "52.52466000",
-      "longitude": "111.54124000"
+      "longitude": "111.54124000",
+      "locales": [
+         {
+            "AR": "سوسنوفو-أوزرسكوي"
+         }
+      ]
    },
    {
       "name": "Sotnikovo",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "51.88448000",
-      "longitude": "107.48250000"
+      "longitude": "107.48250000",
+      "locales": [
+         {
+            "AR": "سوتنيكوفو"
+         }
+      ]
    },
    {
       "name": "Taksimo",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "56.34162000",
-      "longitude": "114.90048000"
+      "longitude": "114.90048000",
+      "locales": [
+         {
+            "AR": "تقسيم"
+         }
+      ]
    },
    {
       "name": "Tankhoy",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "51.55683000",
-      "longitude": "105.12620000"
+      "longitude": "105.12620000",
+      "locales": [
+         {
+            "AR": "تانكهوي"
+         }
+      ]
    },
    {
       "name": "Tarbagatay",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "51.48195000",
-      "longitude": "107.36158000"
+      "longitude": "107.36158000",
+      "locales": [
+         {
+            "AR": "تارباجاتاي"
+         }
+      ]
    },
    {
       "name": "Tataurovo",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "52.14182000",
-      "longitude": "107.44054000"
+      "longitude": "107.44054000",
+      "locales": [
+         {
+            "AR": "تاتوروفو"
+         }
+      ]
    },
    {
       "name": "Turka",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "52.94920000",
-      "longitude": "108.22170000"
+      "longitude": "108.22170000",
+      "locales": [
+         {
+            "AR": "توركا"
+         }
+      ]
    },
    {
       "name": "Turuntayevo",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "52.20203000",
-      "longitude": "107.64484000"
+      "longitude": "107.64484000",
+      "locales": [
+         {
+            "AR": "تورونتاييفو"
+         }
+      ]
    },
    {
       "name": "Ulan-Ude",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "51.82721000",
-      "longitude": "107.60627000"
+      "longitude": "107.60627000",
+      "locales": [
+         {
+            "AR": "أولان أودي"
+         }
+      ]
    },
    {
       "name": "Ust’-Barguzin",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "53.41116000",
-      "longitude": "109.03103000"
+      "longitude": "109.03103000",
+      "locales": [
+         {
+            "AR": "أوست بارجوزين"
+         }
+      ]
    },
    {
       "name": "Vydrino",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "51.46300000",
-      "longitude": "104.64250000"
+      "longitude": "104.64250000",
+      "locales": [
+         {
+            "AR": "فيدرينو"
+         }
+      ]
    },
    {
       "name": "Zaigrayevo",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "51.83487000",
-      "longitude": "108.26700000"
+      "longitude": "108.26700000",
+      "locales": [
+         {
+            "AR": "زيغرايفو"
+         }
+      ]
    },
    {
       "name": "Zakamensk",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "50.37410000",
-      "longitude": "103.28630000"
+      "longitude": "103.28630000",
+      "locales": [
+         {
+            "AR": "زاكامينسك"
+         }
+      ]
    },
    {
       "name": "Zarechnyy",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "51.84928000",
-      "longitude": "107.52100000"
+      "longitude": "107.52100000",
+      "locales": [
+         {
+            "AR": "زاريشني"
+         }
+      ]
    },
    {
       "name": "Zhemchug",
       "countryCode": "RU",
       "stateCode": "BU",
       "latitude": "51.68610000",
-      "longitude": "102.45900000"
+      "longitude": "102.45900000",
+      "locales": [
+         {
+            "AR": "زيمتشوج"
+         }
+      ]
    }
 ]

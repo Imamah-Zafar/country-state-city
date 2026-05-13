@@ -4,62 +4,107 @@
       "countryCode": "CA",
       "stateCode": "PE",
       "latitude": "46.81685000",
-      "longitude": "-64.06542000"
+      "longitude": "-64.06542000",
+      "locales": [
+         {
+            "AR": "ألبرتون"
+         }
+      ]
    },
    {
       "name": "Belfast",
       "countryCode": "CA",
       "stateCode": "PE",
       "latitude": "46.08341000",
-      "longitude": "-62.88197000"
+      "longitude": "-62.88197000",
+      "locales": [
+         {
+            "AR": "بلفاست"
+         }
+      ]
    },
    {
       "name": "Charlottetown",
       "countryCode": "CA",
       "stateCode": "PE",
       "latitude": "46.23899000",
-      "longitude": "-63.13414000"
+      "longitude": "-63.13414000",
+      "locales": [
+         {
+            "AR": "شارلوت تاون"
+         }
+      ]
    },
    {
       "name": "Cornwall",
       "countryCode": "CA",
       "stateCode": "PE",
       "latitude": "46.22652000",
-      "longitude": "-63.21809000"
+      "longitude": "-63.21809000",
+      "locales": [
+         {
+            "AR": "كورنوال"
+         }
+      ]
    },
    {
       "name": "Fallingbrook",
       "countryCode": "CA",
       "stateCode": "PE",
       "latitude": "45.47558000",
-      "longitude": "-75.48401000"
+      "longitude": "-75.48401000",
+      "locales": [
+         {
+            "AR": "فالينجبروك"
+         }
+      ]
    },
    {
       "name": "Kensington",
       "countryCode": "CA",
       "stateCode": "PE",
       "latitude": "46.43343000",
-      "longitude": "-63.64871000"
+      "longitude": "-63.64871000",
+      "locales": [
+         {
+            "AR": "كنسينغتون في لندن"
+         }
+      ]
    },
    {
       "name": "Montague",
       "countryCode": "CA",
       "stateCode": "PE",
       "latitude": "46.16681000",
-      "longitude": "-62.64866000"
+      "longitude": "-62.64866000",
+      "locales": [
+         {
+            "AR": "مونتاجو"
+         }
+      ]
    },
    {
       "name": "Souris",
       "countryCode": "CA",
       "stateCode": "PE",
       "latitude": "46.35010000",
-      "longitude": "-62.24862000"
+      "longitude": "-62.24862000",
+      "locales": [
+         {
+            "AR": "سوريس"
+         }
+      ]
    },
    {
       "name": "Summerside",
       "countryCode": "CA",
       "stateCode": "PE",
       "latitude": "46.39593000",
-      "longitude": "-63.78762000"
+      "longitude": "-63.78762000",
+      "locales": [
+         {
+            "AR": "سامرسايد"
+         }
+      ]
    }
 ]

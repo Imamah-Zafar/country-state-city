@@ -2,11 +2,21 @@
    {
       "name": "Dĩ An",
       "countryCode": "VN",
-      "stateCode": "57"
+      "stateCode": "57",
+      "locales": [
+         {
+            "AR": "دي آن"
+         }
+      ]
    },
    {
       "name": "Thủ Dầu Một",
       "countryCode": "VN",
-      "stateCode": "57"
+      "stateCode": "57",
+      "locales": [
+         {
+            "AR": "ثو داو موت"
+         }
+      ]
    }
 ]

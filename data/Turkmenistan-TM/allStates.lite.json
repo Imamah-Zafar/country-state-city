@@ -2,31 +2,61 @@
    {
       "name": "Ahal Region",
       "isoCode": "A",
-      "countryCode": "TM"
+      "countryCode": "TM",
+      "locales": [
+         {
+            "AR": "منطقة اهال"
+         }
+      ]
    },
    {
       "name": "Balkan Region",
       "isoCode": "B",
-      "countryCode": "TM"
+      "countryCode": "TM",
+      "locales": [
+         {
+            "AR": "منطقة البلقان"
+         }
+      ]
    },
    {
       "name": "Daşoguz Region",
       "isoCode": "D",
-      "countryCode": "TM"
+      "countryCode": "TM",
+      "locales": [
+         {
+            "AR": "منطقة داشوغوز"
+         }
+      ]
    },
    {
       "name": "Lebap Region",
       "isoCode": "L",
-      "countryCode": "TM"
+      "countryCode": "TM",
+      "locales": [
+         {
+            "AR": "منطقة ليباب"
+         }
+      ]
    },
    {
       "name": "Mary Region",
       "isoCode": "M",
-      "countryCode": "TM"
+      "countryCode": "TM",
+      "locales": [
+         {
+            "AR": "منطقة ماري"
+         }
+      ]
    },
    {
       "name": "Ashgabat",
       "isoCode": "S",
-      "countryCode": "TM"
+      "countryCode": "TM",
+      "locales": [
+         {
+            "AR": "عشق أباد"
+         }
+      ]
    }
 ]

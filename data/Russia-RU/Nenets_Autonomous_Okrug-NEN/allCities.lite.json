@@ -2,11 +2,21 @@
    {
       "name": "Iskateley",
       "countryCode": "RU",
-      "stateCode": "NEN"
+      "stateCode": "NEN",
+      "locales": [
+         {
+            "AR": "إسكاتيللي"
+         }
+      ]
    },
    {
       "name": "Nar'yan-Mar",
       "countryCode": "RU",
-      "stateCode": "NEN"
+      "stateCode": "NEN",
+      "locales": [
+         {
+            "AR": "ناريان مار"
+         }
+      ]
    }
 ]

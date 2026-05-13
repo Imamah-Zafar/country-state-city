@@ -2,21 +2,41 @@
    {
       "name": "Freetown",
       "countryCode": "SL",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "فريتاون"
+         }
+      ]
    },
    {
       "name": "Hastings",
       "countryCode": "SL",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "هاستينغز"
+         }
+      ]
    },
    {
       "name": "Kent",
       "countryCode": "SL",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "كينت"
+         }
+      ]
    },
    {
       "name": "Waterloo",
       "countryCode": "SL",
-      "stateCode": "W"
+      "stateCode": "W",
+      "locales": [
+         {
+            "AR": "واترلو"
+         }
+      ]
    }
 ]

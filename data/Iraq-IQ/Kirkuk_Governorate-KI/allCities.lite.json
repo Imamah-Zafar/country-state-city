@@ -2,6 +2,11 @@
    {
       "name": "Kirkuk",
       "countryCode": "IQ",
-      "stateCode": "KI"
+      "stateCode": "KI",
+      "locales": [
+         {
+            "AR": "كركوك"
+         }
+      ]
    }
 ]

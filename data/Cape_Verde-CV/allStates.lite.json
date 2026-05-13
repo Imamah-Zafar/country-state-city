@@ -2,116 +2,231 @@
    {
       "name": "Barlavento Islands",
       "isoCode": "B",
-      "countryCode": "CV"
+      "countryCode": "CV",
+      "locales": [
+         {
+            "AR": "جزر بارلافينتو"
+         }
+      ]
    },
    {
       "name": "Brava",
       "isoCode": "BR",
-      "countryCode": "CV"
+      "countryCode": "CV",
+      "locales": [
+         {
+            "AR": "برافا"
+         }
+      ]
    },
    {
       "name": "Boa Vista",
       "isoCode": "BV",
-      "countryCode": "CV"
+      "countryCode": "CV",
+      "locales": [
+         {
+            "AR": "بوا فيستا"
+         }
+      ]
    },
    {
       "name": "Santa Catarina",
       "isoCode": "CA",
-      "countryCode": "CV"
+      "countryCode": "CV",
+      "locales": [
+         {
+            "AR": "سانتا كاتارينا"
+         }
+      ]
    },
    {
       "name": "Santa Catarina do Fogo",
       "isoCode": "CF",
-      "countryCode": "CV"
+      "countryCode": "CV",
+      "locales": [
+         {
+            "AR": "سانتا كاتارينا دو فوجو"
+         }
+      ]
    },
    {
       "name": "Santa Cruz",
       "isoCode": "CR",
-      "countryCode": "CV"
+      "countryCode": "CV",
+      "locales": [
+         {
+            "AR": "سانتا كروز"
+         }
+      ]
    },
    {
       "name": "Maio Municipality",
       "isoCode": "MA",
-      "countryCode": "CV"
+      "countryCode": "CV",
+      "locales": [
+         {
+            "AR": "بلدية مايو"
+         }
+      ]
    },
    {
       "name": "Mosteiros",
       "isoCode": "MO",
-      "countryCode": "CV"
+      "countryCode": "CV",
+      "locales": [
+         {
+            "AR": "موستيروس"
+         }
+      ]
    },
    {
       "name": "Paul",
       "isoCode": "PA",
-      "countryCode": "CV"
+      "countryCode": "CV",
+      "locales": [
+         {
+            "AR": "بول"
+         }
+      ]
    },
    {
       "name": "Porto Novo",
       "isoCode": "PN",
-      "countryCode": "CV"
+      "countryCode": "CV",
+      "locales": [
+         {
+            "AR": "بورتو نوفو"
+         }
+      ]
    },
    {
       "name": "Praia",
       "isoCode": "PR",
-      "countryCode": "CV"
+      "countryCode": "CV",
+      "locales": [
+         {
+            "AR": "برايا"
+         }
+      ]
    },
    {
       "name": "Ribeira Brava Municipality",
       "isoCode": "RB",
-      "countryCode": "CV"
+      "countryCode": "CV",
+      "locales": [
+         {
+            "AR": "بلدية ريبيرا برافا"
+         }
+      ]
    },
    {
       "name": "Ribeira Grande",
       "isoCode": "RG",
-      "countryCode": "CV"
+      "countryCode": "CV",
+      "locales": [
+         {
+            "AR": "ريبيرا غراندي"
+         }
+      ]
    },
    {
       "name": "Ribeira Grande de Santiago",
       "isoCode": "RS",
-      "countryCode": "CV"
+      "countryCode": "CV",
+      "locales": [
+         {
+            "AR": "ريبيرا غراندي دي سانتياغو"
+         }
+      ]
    },
    {
       "name": "Sotavento Islands",
       "isoCode": "S",
-      "countryCode": "CV"
+      "countryCode": "CV",
+      "locales": [
+         {
+            "AR": "جزر سوتافينتو"
+         }
+      ]
    },
    {
       "name": "São Domingos",
       "isoCode": "SD",
-      "countryCode": "CV"
+      "countryCode": "CV",
+      "locales": [
+         {
+            "AR": "ساو دومينغوس"
+         }
+      ]
    },
    {
       "name": "São Filipe",
       "isoCode": "SF",
-      "countryCode": "CV"
+      "countryCode": "CV",
+      "locales": [
+         {
+            "AR": "ساو فيليبي"
+         }
+      ]
    },
    {
       "name": "Sal",
       "isoCode": "SL",
-      "countryCode": "CV"
+      "countryCode": "CV",
+      "locales": [
+         {
+            "AR": "سال"
+         }
+      ]
    },
    {
       "name": "São Miguel",
       "isoCode": "SM",
-      "countryCode": "CV"
+      "countryCode": "CV",
+      "locales": [
+         {
+            "AR": "ساو ميغيل"
+         }
+      ]
    },
    {
       "name": "São Lourenço dos Órgãos",
       "isoCode": "SO",
-      "countryCode": "CV"
+      "countryCode": "CV",
+      "locales": [
+         {
+            "AR": "ساو لورنسو دوس أرجووس"
+         }
+      ]
    },
    {
       "name": "São Vicente",
       "isoCode": "SV",
-      "countryCode": "CV"
+      "countryCode": "CV",
+      "locales": [
+         {
+            "AR": "ساو فيسنتي"
+         }
+      ]
    },
    {
       "name": "Tarrafal",
       "isoCode": "TA",
-      "countryCode": "CV"
+      "countryCode": "CV",
+      "locales": [
+         {
+            "AR": "ترافال"
+         }
+      ]
    },
    {
       "name": "Tarrafal de São Nicolau",
       "isoCode": "TS",
-      "countryCode": "CV"
+      "countryCode": "CV",
+      "locales": [
+         {
+            "AR": "ترافال دي ساو نيكولاو"
+         }
+      ]
    }
 ]

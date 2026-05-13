@@ -4,13 +4,23 @@
       "countryCode": "UZ",
       "stateCode": "TK",
       "latitude": "41.20972000",
-      "longitude": "69.33417000"
+      "longitude": "69.33417000",
+      "locales": [
+         {
+            "AR": "بكتيمير"
+         }
+      ]
    },
    {
       "name": "Tashkent",
       "countryCode": "UZ",
       "stateCode": "TK",
       "latitude": "41.26465000",
-      "longitude": "69.21627000"
+      "longitude": "69.21627000",
+      "locales": [
+         {
+            "AR": "طشقند"
+         }
+      ]
    }
 ]

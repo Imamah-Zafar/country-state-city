@@ -2,26 +2,51 @@
    {
       "name": "Arıqdam",
       "countryCode": "AZ",
-      "stateCode": "GAD"
+      "stateCode": "GAD",
+      "locales": [
+         {
+            "AR": "ارقدام"
+         }
+      ]
    },
    {
       "name": "Arıqıran",
       "countryCode": "AZ",
-      "stateCode": "GAD"
+      "stateCode": "GAD",
+      "locales": [
+         {
+            "AR": "أريكيران"
+         }
+      ]
    },
    {
       "name": "Böyük Qaramurad",
       "countryCode": "AZ",
-      "stateCode": "GAD"
+      "stateCode": "GAD",
+      "locales": [
+         {
+            "AR": "بويوك قراموراد"
+         }
+      ]
    },
    {
       "name": "Kyadabek",
       "countryCode": "AZ",
-      "stateCode": "GAD"
+      "stateCode": "GAD",
+      "locales": [
+         {
+            "AR": "كيادابيك"
+         }
+      ]
    },
    {
       "name": "Novosaratovka",
       "countryCode": "AZ",
-      "stateCode": "GAD"
+      "stateCode": "GAD",
+      "locales": [
+         {
+            "AR": "نوفوساراتوفكا"
+         }
+      ]
    }
 ]

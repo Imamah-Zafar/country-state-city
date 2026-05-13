@@ -4,62 +4,107 @@
       "countryCode": "LU",
       "stateCode": "WI",
       "latitude": "49.92194000",
-      "longitude": "5.84944000"
+      "longitude": "5.84944000",
+      "locales": [
+         {
+            "AR": "بافين"
+         }
+      ]
    },
    {
       "name": "Boulaide",
       "countryCode": "LU",
       "stateCode": "WI",
       "latitude": "49.88778000",
-      "longitude": "5.81639000"
+      "longitude": "5.81639000",
+      "locales": [
+         {
+            "AR": "بولعيد"
+         }
+      ]
    },
    {
       "name": "Esch-sur-Sûre",
       "countryCode": "LU",
       "stateCode": "WI",
       "latitude": "49.91139000",
-      "longitude": "5.93639000"
+      "longitude": "5.93639000",
+      "locales": [
+         {
+            "AR": "إيش سور سور"
+         }
+      ]
    },
    {
       "name": "Goesdorf",
       "countryCode": "LU",
       "stateCode": "WI",
       "latitude": "49.92131000",
-      "longitude": "5.96601000"
+      "longitude": "5.96601000",
+      "locales": [
+         {
+            "AR": "جوسدورف"
+         }
+      ]
    },
    {
       "name": "Kiischpelt",
       "countryCode": "LU",
       "stateCode": "WI",
       "latitude": "49.97835000",
-      "longitude": "6.00760000"
+      "longitude": "6.00760000",
+      "locales": [
+         {
+            "AR": "كييشبيلت"
+         }
+      ]
    },
    {
       "name": "Lac de la Haute-Sûre",
       "countryCode": "LU",
       "stateCode": "WI",
       "latitude": "49.91667000",
-      "longitude": "5.83333000"
+      "longitude": "5.83333000",
+      "locales": [
+         {
+            "AR": "لاك دو لا هوت سور"
+         }
+      ]
    },
    {
       "name": "Wiltz",
       "countryCode": "LU",
       "stateCode": "WI",
       "latitude": "49.96547000",
-      "longitude": "5.93390000"
+      "longitude": "5.93390000",
+      "locales": [
+         {
+            "AR": "ويلتز"
+         }
+      ]
    },
    {
       "name": "Wilwerwiltz",
       "countryCode": "LU",
       "stateCode": "WI",
       "latitude": "49.98889000",
-      "longitude": "5.99917000"
+      "longitude": "5.99917000",
+      "locales": [
+         {
+            "AR": "ويلويرفيلتز"
+         }
+      ]
    },
    {
       "name": "Winseler",
       "countryCode": "LU",
       "stateCode": "WI",
       "latitude": "49.96778000",
-      "longitude": "5.89028000"
+      "longitude": "5.89028000",
+      "locales": [
+         {
+            "AR": "وينسلر"
+         }
+      ]
    }
 ]

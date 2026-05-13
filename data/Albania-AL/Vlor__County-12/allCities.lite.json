@@ -2,71 +2,141 @@
    {
       "name": "Bashkia Finiq",
       "countryCode": "AL",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "باشكيا فينيق"
+         }
+      ]
    },
    {
       "name": "Bashkia Himarë",
       "countryCode": "AL",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "باشكيا حماري"
+         }
+      ]
    },
    {
       "name": "Bashkia Konispol",
       "countryCode": "AL",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "باشكيا كونيسبول"
+         }
+      ]
    },
    {
       "name": "Bashkia Selenicë",
       "countryCode": "AL",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "باشكيا سيلينيتشي"
+         }
+      ]
    },
    {
       "name": "Bashkia Vlorë",
       "countryCode": "AL",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "باشكيا فلوري"
+         }
+      ]
    },
    {
       "name": "Delvinë",
       "countryCode": "AL",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "دلفيني"
+         }
+      ]
    },
    {
       "name": "Himarë",
       "countryCode": "AL",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "هيماري"
+         }
+      ]
    },
    {
       "name": "Konispol",
       "countryCode": "AL",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "كونيسبول"
+         }
+      ]
    },
    {
       "name": "Ksamil",
       "countryCode": "AL",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "كساميل"
+         }
+      ]
    },
    {
       "name": "Orikum",
       "countryCode": "AL",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "أوريكوم"
+         }
+      ]
    },
    {
       "name": "Rrethi i Delvinës",
       "countryCode": "AL",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "ريثي ودلفينيس"
+         }
+      ]
    },
    {
       "name": "Sarandë",
       "countryCode": "AL",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "ساراندي"
+         }
+      ]
    },
    {
       "name": "Selenicë",
       "countryCode": "AL",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "سيلينيتشي"
+         }
+      ]
    },
    {
       "name": "Vlorë",
       "countryCode": "AL",
-      "stateCode": "12"
+      "stateCode": "12",
+      "locales": [
+         {
+            "AR": "فلوري"
+         }
+      ]
    }
 ]

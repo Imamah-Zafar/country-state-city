@@ -2,16 +2,31 @@
    {
       "name": "Hadrut",
       "countryCode": "AZ",
-      "stateCode": "XVD"
+      "stateCode": "XVD",
+      "locales": [
+         {
+            "AR": "حدروت"
+         }
+      ]
    },
    {
       "name": "Novyy Karanlug",
       "countryCode": "AZ",
-      "stateCode": "XVD"
+      "stateCode": "XVD",
+      "locales": [
+         {
+            "AR": "نوفي كارانلوج"
+         }
+      ]
    },
    {
       "name": "Qırmızı Bazar",
       "countryCode": "AZ",
-      "stateCode": "XVD"
+      "stateCode": "XVD",
+      "locales": [
+         {
+            "AR": "قرمزي بازار"
+         }
+      ]
    }
 ]

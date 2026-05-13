@@ -4,41 +4,71 @@
       "countryCode": "EG",
       "stateCode": "KB",
       "latitude": "30.21035000",
-      "longitude": "31.36812000"
+      "longitude": "31.36812000",
+      "locales": [
+         {
+            "AR": "الخانكة"
+         }
+      ]
    },
    {
       "name": "Al Qanāţir al Khayrīyah",
       "countryCode": "EG",
       "stateCode": "KB",
       "latitude": "30.19327000",
-      "longitude": "31.13703000"
+      "longitude": "31.13703000",
+      "locales": [
+         {
+            "AR": "القناطر الخيرية"
+         }
+      ]
    },
    {
       "name": "Banhā",
       "countryCode": "EG",
       "stateCode": "KB",
       "latitude": "30.45977000",
-      "longitude": "31.18420000"
+      "longitude": "31.18420000",
+      "locales": [
+         {
+            "AR": "بنها"
+         }
+      ]
    },
    {
       "name": "Qalyūb",
       "countryCode": "EG",
       "stateCode": "KB",
       "latitude": "30.17922000",
-      "longitude": "31.20560000"
+      "longitude": "31.20560000",
+      "locales": [
+         {
+            "AR": "قليوب"
+         }
+      ]
    },
    {
       "name": "Shibīn al Qanāṭir",
       "countryCode": "EG",
       "stateCode": "KB",
       "latitude": "30.31269000",
-      "longitude": "31.32018000"
+      "longitude": "31.32018000",
+      "locales": [
+         {
+            "AR": "شبين القناطر"
+         }
+      ]
    },
    {
       "name": "Toukh",
       "countryCode": "EG",
       "stateCode": "KB",
       "latitude": "30.35487000",
-      "longitude": "31.20105000"
+      "longitude": "31.20105000",
+      "locales": [
+         {
+            "AR": "طوخ"
+         }
+      ]
    }
 ]

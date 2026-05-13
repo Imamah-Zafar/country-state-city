@@ -2,36 +2,71 @@
    {
       "name": "Bistrica",
       "countryCode": "MK",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "بيستريكا"
+         }
+      ]
    },
    {
       "name": "Bitola",
       "countryCode": "MK",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "بيتولا"
+         }
+      ]
    },
    {
       "name": "Capari",
       "countryCode": "MK",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "كاباري"
+         }
+      ]
    },
    {
       "name": "Dolno Orizari",
       "countryCode": "MK",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "دولنو أوريزاري"
+         }
+      ]
    },
    {
       "name": "Gorno Orizari",
       "countryCode": "MK",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "جورنو أوريزاري"
+         }
+      ]
    },
    {
       "name": "Kukurečani",
       "countryCode": "MK",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "كوكوريكاني"
+         }
+      ]
    },
    {
       "name": "Logovardi",
       "countryCode": "MK",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "لوجوفاردي"
+         }
+      ]
    }
 ]

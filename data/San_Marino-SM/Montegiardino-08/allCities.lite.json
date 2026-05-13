@@ -2,6 +2,11 @@
    {
       "name": "Monte Giardino",
       "countryCode": "SM",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "مونتي جياردينو"
+         }
+      ]
    }
 ]

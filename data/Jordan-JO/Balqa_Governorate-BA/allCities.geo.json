@@ -4,20 +4,35 @@
       "countryCode": "JO",
       "stateCode": "BA",
       "latitude": "31.95439000",
-      "longitude": "35.58033000"
+      "longitude": "35.58033000",
+      "locales": [
+         {
+            "AR": "الكرامة"
+         }
+      ]
    },
    {
       "name": "As Salţ",
       "countryCode": "JO",
       "stateCode": "BA",
       "latitude": "32.03917000",
-      "longitude": "35.72722000"
+      "longitude": "35.72722000",
+      "locales": [
+         {
+            "AR": "كما سالت"
+         }
+      ]
    },
    {
       "name": "Yarqā",
       "countryCode": "JO",
       "stateCode": "BA",
       "latitude": "31.97583000",
-      "longitude": "35.69638000"
+      "longitude": "35.69638000",
+      "locales": [
+         {
+            "AR": "يرقا"
+         }
+      ]
    }
 ]

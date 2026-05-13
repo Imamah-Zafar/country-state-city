@@ -2,221 +2,441 @@
    {
       "name": "Askaniya-Nova",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "أسكانيا نوفا"
+         }
+      ]
    },
    {
       "name": "Bekhtery",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "بختري"
+         }
+      ]
    },
    {
       "name": "Beryslav",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "بيريسلاف"
+         }
+      ]
    },
    {
       "name": "Bilozerka",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "بيلوزيركا"
+         }
+      ]
    },
    {
       "name": "Brylivka",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "بريليفكا"
+         }
+      ]
    },
    {
       "name": "Chaplynka",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "تشابلينكا"
+         }
+      ]
    },
    {
       "name": "Chornobayivka",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "Chornobayivka"
+         }
+      ]
    },
    {
       "name": "Chornyanka",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "تشيرنيانكا"
+         }
+      ]
    },
    {
       "name": "Chulakivka",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "تشولاكيفكا"
+         }
+      ]
    },
    {
       "name": "Dnipryany",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "دنيبرياني"
+         }
+      ]
    },
    {
       "name": "Dudchany",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "دودشاني"
+         }
+      ]
    },
    {
       "name": "Heniches’k",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "هينيتشيسك"
+         }
+      ]
    },
    {
       "name": "Heniches’kyy Rayon",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "هينيشيسكي رايون"
+         }
+      ]
    },
    {
       "name": "Hola Prystan’",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "هولا بريستان"
+         }
+      ]
    },
    {
       "name": "Hornostayivka",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "هورنوستايفكا"
+         }
+      ]
    },
    {
       "name": "Ivanivka",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "إيفانيفكا"
+         }
+      ]
    },
    {
       "name": "Kakhovka",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "كاخوفكا"
+         }
+      ]
    },
    {
       "name": "Kalanchak",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "كالانتشاك"
+         }
+      ]
    },
    {
       "name": "Kayiry",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "كاييري"
+         }
+      ]
    },
    {
       "name": "Kherson",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "خيرسون"
+         }
+      ]
    },
    {
       "name": "Komyshany",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "كوميشاني"
+         }
+      ]
    },
    {
       "name": "Kozachi Laheri",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "كوزاتشي لاهيري"
+         }
+      ]
    },
    {
       "name": "Krasne",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "كراسن"
+         }
+      ]
    },
    {
       "name": "Lazurne",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "لازورن"
+         }
+      ]
    },
    {
       "name": "Lyubymivka",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "ليوبيميفكا"
+         }
+      ]
    },
    {
       "name": "Malokakhovka",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "مالوكاخوفكا"
+         }
+      ]
    },
    {
       "name": "Nova Kakhovka",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "نوفا كاخوفكا"
+         }
+      ]
    },
    {
       "name": "Nova Mayachka",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "نوفا ماياتشكا"
+         }
+      ]
    },
    {
       "name": "Novofedorivka",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "نوفوفيدوريفكا"
+         }
+      ]
    },
    {
       "name": "Novooleksiyivka",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "نوفوليكسييفكا"
+         }
+      ]
    },
    {
       "name": "Novovorontsovka",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "نوفوفورونتسوفكا"
+         }
+      ]
    },
    {
       "name": "Nyzhni Sirohozy",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "نيجني سيروهوزي"
+         }
+      ]
    },
    {
       "name": "Partyzany",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "بارتيزاني"
+         }
+      ]
    },
    {
       "name": "Radens’k",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "رادينسك"
+         }
+      ]
    },
    {
       "name": "Skadovs’k",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "سكادوفسك"
+         }
+      ]
    },
    {
       "name": "Stanislav",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "ستانيسلاف"
+         }
+      ]
    },
    {
       "name": "Tsyurupyns’k",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "تسيوروبينسك"
+         }
+      ]
    },
    {
       "name": "Velyka Lepetykha",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "فيليكا ليبيتيخا"
+         }
+      ]
    },
    {
       "name": "Velyka Oleksandrivka",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "فيليكا أولكساندريفكا"
+         }
+      ]
    },
    {
       "name": "Velyki Kopani",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "فيليكي كوباني"
+         }
+      ]
    },
    {
       "name": "Verkhniy Rohachyk",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "فيرخني روهاتشيك"
+         }
+      ]
    },
    {
       "name": "Vynohradove",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "فينوهرادوف"
+         }
+      ]
    },
    {
       "name": "Vysokopillya",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "فيسوكوبيليا"
+         }
+      ]
    },
    {
       "name": "Zaliznyy Port",
       "countryCode": "UA",
-      "stateCode": "65"
+      "stateCode": "65",
+      "locales": [
+         {
+            "AR": "ميناء زاليزني"
+         }
+      ]
    }
 ]

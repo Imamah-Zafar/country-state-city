@@ -2,16 +2,31 @@
    {
       "name": "Kosel",
       "countryCode": "MK",
-      "stateCode": "58"
+      "stateCode": "58",
+      "locales": [
+         {
+            "AR": "كوسيل"
+         }
+      ]
    },
    {
       "name": "Ohrid",
       "countryCode": "MK",
-      "stateCode": "58"
+      "stateCode": "58",
+      "locales": [
+         {
+            "AR": "أوهريد"
+         }
+      ]
    },
    {
       "name": "Ohrid Opština",
       "countryCode": "MK",
-      "stateCode": "58"
+      "stateCode": "58",
+      "locales": [
+         {
+            "AR": "أوهريد أوبشتينا"
+         }
+      ]
    }
 ]

@@ -4,55 +4,95 @@
       "countryCode": "KP",
       "stateCode": "02",
       "latitude": "39.61778000",
-      "longitude": "125.66472000"
+      "longitude": "125.66472000",
+      "locales": [
+         {
+            "AR": "أنجو"
+         }
+      ]
    },
    {
       "name": "Namp’o",
       "countryCode": "KP",
       "stateCode": "02",
       "latitude": "38.73750000",
-      "longitude": "125.40778000"
+      "longitude": "125.40778000",
+      "locales": [
+         {
+            "AR": "نامبو"
+         }
+      ]
    },
    {
       "name": "P’yŏngsŏng",
       "countryCode": "KP",
       "stateCode": "02",
       "latitude": "39.24639000",
-      "longitude": "125.87194000"
+      "longitude": "125.87194000",
+      "locales": [
+         {
+            "AR": "بيونجسونج"
+         }
+      ]
    },
    {
       "name": "Sangsŏng-ni",
       "countryCode": "KP",
       "stateCode": "02",
       "latitude": "39.16944000",
-      "longitude": "126.88556000"
+      "longitude": "126.88556000",
+      "locales": [
+         {
+            "AR": "سانجسونج ني"
+         }
+      ]
    },
    {
       "name": "Sil-li",
       "countryCode": "KP",
       "stateCode": "02",
       "latitude": "39.49472000",
-      "longitude": "125.47361000"
+      "longitude": "125.47361000",
+      "locales": [
+         {
+            "AR": "سيل لي"
+         }
+      ]
    },
    {
       "name": "Sinanju",
       "countryCode": "KP",
       "stateCode": "02",
       "latitude": "39.59806000",
-      "longitude": "125.60972000"
+      "longitude": "125.60972000",
+      "locales": [
+         {
+            "AR": "سينانجو"
+         }
+      ]
    },
    {
       "name": "Sunch’ŏn",
       "countryCode": "KP",
       "stateCode": "02",
       "latitude": "39.43167000",
-      "longitude": "125.93278000"
+      "longitude": "125.93278000",
+      "locales": [
+         {
+            "AR": "Sun'ŏn"
+         }
+      ]
    },
    {
       "name": "Yonggang-ŭp",
       "countryCode": "KP",
       "stateCode": "02",
       "latitude": "38.85611000",
-      "longitude": "125.42444000"
+      "longitude": "125.42444000",
+      "locales": [
+         {
+            "AR": "يونغقانغ-ŭp"
+         }
+      ]
    }
 ]

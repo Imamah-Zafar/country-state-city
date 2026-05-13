@@ -2,191 +2,381 @@
    {
       "name": "Abay",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "أباي"
+         }
+      ]
    },
    {
       "name": "Abay Qalasy",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "ابي قلعي"
+         }
+      ]
    },
    {
       "name": "Aksu-Ayuly",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "أكسو-أيولي"
+         }
+      ]
    },
    {
       "name": "Aktas",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "اكتاس"
+         }
+      ]
    },
    {
       "name": "Aktau",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "أكتاو"
+         }
+      ]
    },
    {
       "name": "Aktogay",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "اكتوجاي"
+         }
+      ]
    },
    {
       "name": "Aqadyr",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "أقادير"
+         }
+      ]
    },
    {
       "name": "Aqshataū",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "اقشاتو"
+         }
+      ]
    },
    {
       "name": "Aqtoghay Aūdany",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "أقتوغاي عوداني"
+         }
+      ]
    },
    {
       "name": "Atasū",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "أتاسو"
+         }
+      ]
    },
    {
       "name": "Balqash",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "بلقاش"
+         }
+      ]
    },
    {
       "name": "Bukhar-Zhyrau",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "بخار زيراو"
+         }
+      ]
    },
    {
       "name": "Dolinka",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "دولينكا"
+         }
+      ]
    },
    {
       "name": "Karagandy",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "كاراجاندي"
+         }
+      ]
    },
    {
       "name": "Koktal",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "كوكتال"
+         }
+      ]
    },
    {
       "name": "Kushoky",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "كوشوكي"
+         }
+      ]
    },
    {
       "name": "Kyzylzhar",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "كيزيلزهار"
+         }
+      ]
    },
    {
       "name": "Kīevka",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "كيفكا"
+         }
+      ]
    },
    {
       "name": "Moyynty",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "موينتي"
+         }
+      ]
    },
    {
       "name": "Novodolinskiy",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "نوفودولينسكي"
+         }
+      ]
    },
    {
       "name": "Osakarovka",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "أوساكاروفكا"
+         }
+      ]
    },
    {
       "name": "Prigorodnoye",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "بريجورودنوي"
+         }
+      ]
    },
    {
       "name": "Priozersk",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "بريوزيرسك"
+         }
+      ]
    },
    {
       "name": "Qarazhal",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "قرزل"
+         }
+      ]
    },
    {
       "name": "Qarqaraly",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "قرقرلي"
+         }
+      ]
    },
    {
       "name": "Saryshaghan",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "ساريشاغان"
+         }
+      ]
    },
    {
       "name": "Sayaq",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "سياق"
+         }
+      ]
    },
    {
       "name": "Shakhan",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "شاخان"
+         }
+      ]
    },
    {
       "name": "Shakhtinsk",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "شاختينسك"
+         }
+      ]
    },
    {
       "name": "Shashūbay",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "شاشوباي"
+         }
+      ]
    },
    {
       "name": "Shubarköl",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "شوباركول"
+         }
+      ]
    },
    {
       "name": "Soran",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "سوران"
+         }
+      ]
    },
    {
       "name": "Temirtau",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "تيميرتاو"
+         }
+      ]
    },
    {
       "name": "Tokarevka",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "توكاريفكا"
+         }
+      ]
    },
    {
       "name": "Verkhniye Kayrakty",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "فيرخني كيراكتي"
+         }
+      ]
    },
    {
       "name": "Zhambyl",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "زامبيل"
+         }
+      ]
    },
    {
       "name": "Zharyk",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "زاريك"
+         }
+      ]
    },
    {
       "name": "Zhezqazghan",
       "countryCode": "KZ",
-      "stateCode": "KAR"
+      "stateCode": "KAR",
+      "locales": [
+         {
+            "AR": "زيزكازغان"
+         }
+      ]
    }
 ]

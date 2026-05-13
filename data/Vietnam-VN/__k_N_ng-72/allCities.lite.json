@@ -2,16 +2,31 @@
    {
       "name": "Huyện Cư Jút",
       "countryCode": "VN",
-      "stateCode": "72"
+      "stateCode": "72",
+      "locales": [
+         {
+            "AR": "Huyện Cư Jút"
+         }
+      ]
    },
    {
       "name": "Huyện Krông Nô",
       "countryCode": "VN",
-      "stateCode": "72"
+      "stateCode": "72",
+      "locales": [
+         {
+            "AR": "هوين كرونج نو"
+         }
+      ]
    },
    {
       "name": "Huyện Đắk R’Lấp",
       "countryCode": "VN",
-      "stateCode": "72"
+      "stateCode": "72",
+      "locales": [
+         {
+            "AR": "Huyện Đắk R'Lấp"
+         }
+      ]
    }
 ]

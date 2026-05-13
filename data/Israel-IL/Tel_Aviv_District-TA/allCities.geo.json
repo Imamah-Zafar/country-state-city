@@ -4,104 +4,179 @@
       "countryCode": "IL",
       "stateCode": "TA",
       "latitude": "32.02430000",
-      "longitude": "34.80632000"
+      "longitude": "34.80632000",
+      "locales": [
+         {
+            "AR": "أزور"
+         }
+      ]
    },
    {
       "name": "Bat Yam",
       "countryCode": "IL",
       "stateCode": "TA",
       "latitude": "32.02379000",
-      "longitude": "34.75185000"
+      "longitude": "34.75185000",
+      "locales": [
+         {
+            "AR": "بات يام"
+         }
+      ]
    },
    {
       "name": "Bnei Brak",
       "countryCode": "IL",
       "stateCode": "TA",
       "latitude": "32.08074000",
-      "longitude": "34.83380000"
+      "longitude": "34.83380000",
+      "locales": [
+         {
+            "AR": "بني براك"
+         }
+      ]
    },
    {
       "name": "Giv'at Shmuel",
       "countryCode": "IL",
       "stateCode": "TA",
       "latitude": "32.07817000",
-      "longitude": "34.84858000"
+      "longitude": "34.84858000",
+      "locales": [
+         {
+            "AR": "جفعات شموئيل"
+         }
+      ]
    },
    {
       "name": "Givatayim",
       "countryCode": "IL",
       "stateCode": "TA",
       "latitude": "32.07225000",
-      "longitude": "34.81253000"
+      "longitude": "34.81253000",
+      "locales": [
+         {
+            "AR": "جفعتايم"
+         }
+      ]
    },
    {
       "name": "Herzliya",
       "countryCode": "IL",
       "stateCode": "TA",
       "latitude": "32.16627000",
-      "longitude": "34.82536000"
+      "longitude": "34.82536000",
+      "locales": [
+         {
+            "AR": "هرتسليا"
+         }
+      ]
    },
    {
       "name": "Herzliya Pituah",
       "countryCode": "IL",
       "stateCode": "TA",
       "latitude": "32.17409000",
-      "longitude": "34.80280000"
+      "longitude": "34.80280000",
+      "locales": [
+         {
+            "AR": "هرتسليا بيتواه"
+         }
+      ]
    },
    {
       "name": "H̱olon",
       "countryCode": "IL",
       "stateCode": "TA",
       "latitude": "32.01034000",
-      "longitude": "34.77918000"
+      "longitude": "34.77918000",
+      "locales": [
+         {
+            "AR": "هولون"
+         }
+      ]
    },
    {
       "name": "Jaffa",
       "countryCode": "IL",
       "stateCode": "TA",
       "latitude": "32.05043000",
-      "longitude": "34.75224000"
+      "longitude": "34.75224000",
+      "locales": [
+         {
+            "AR": "يافا"
+         }
+      ]
    },
    {
       "name": "Kefar Shemaryahu",
       "countryCode": "IL",
       "stateCode": "TA",
       "latitude": "32.18529000",
-      "longitude": "34.82082000"
+      "longitude": "34.82082000",
+      "locales": [
+         {
+            "AR": "كفار شمرياهو"
+         }
+      ]
    },
    {
       "name": "Or Yehuda",
       "countryCode": "IL",
       "stateCode": "TA",
       "latitude": "32.02923000",
-      "longitude": "34.85788000"
+      "longitude": "34.85788000",
+      "locales": [
+         {
+            "AR": "أو يهودا"
+         }
+      ]
    },
    {
       "name": "Ramat Gan",
       "countryCode": "IL",
       "stateCode": "TA",
       "latitude": "32.08227000",
-      "longitude": "34.81065000"
+      "longitude": "34.81065000",
+      "locales": [
+         {
+            "AR": "رمات غان"
+         }
+      ]
    },
    {
       "name": "Ramat HaSharon",
       "countryCode": "IL",
       "stateCode": "TA",
       "latitude": "32.14613000",
-      "longitude": "34.83940000"
+      "longitude": "34.83940000",
+      "locales": [
+         {
+            "AR": "رمات هشارون"
+         }
+      ]
    },
    {
       "name": "Tel Aviv",
       "countryCode": "IL",
       "stateCode": "TA",
       "latitude": "32.08088000",
-      "longitude": "34.78057000"
+      "longitude": "34.78057000",
+      "locales": [
+         {
+            "AR": "تل أبيب"
+         }
+      ]
    },
    {
       "name": "Yehud-Monosson",
       "countryCode": "IL",
       "stateCode": "TA",
       "latitude": "32.02840000",
-      "longitude": "34.87960000"
+      "longitude": "34.87960000",
+      "locales": [
+         {
+            "AR": "يهود مونوسون"
+         }
+      ]
    }
 ]

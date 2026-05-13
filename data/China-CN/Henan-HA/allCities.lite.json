@@ -2,276 +2,551 @@
    {
       "name": "Anyang",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "انيانغ"
+         }
+      ]
    },
    {
       "name": "Anyang Shi",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "أنيانغ شي"
+         }
+      ]
    },
    {
       "name": "Binhe",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "بينهي"
+         }
+      ]
    },
    {
       "name": "Chengguan",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "تشينغقوان"
+         }
+      ]
    },
    {
       "name": "Chengjiao",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "تشنغجياو"
+         }
+      ]
    },
    {
       "name": "Daokou",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "داوكو"
+         }
+      ]
    },
    {
       "name": "Dingcheng",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "دينغشنغ"
+         }
+      ]
    },
    {
       "name": "Hancheng",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "هانتشنغ"
+         }
+      ]
    },
    {
       "name": "Hebi",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "هيبي"
+         }
+      ]
    },
    {
       "name": "Huaidian",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "هويديان"
+         }
+      ]
    },
    {
       "name": "Huazhou",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "هواتشو"
+         }
+      ]
    },
    {
       "name": "Huichang",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "هويتشانغ"
+         }
+      ]
    },
    {
       "name": "Jianshe",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "جيانشي"
+         }
+      ]
    },
    {
       "name": "Jiaozuo",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "جياوزو"
+         }
+      ]
    },
    {
       "name": "Jishui",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "جيشوي"
+         }
+      ]
    },
    {
       "name": "Jiyuan",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "جييوان"
+         }
+      ]
    },
    {
       "name": "Kaifeng",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "كايفنغ"
+         }
+      ]
    },
    {
       "name": "Kaiyuan",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "كاييوان"
+         }
+      ]
    },
    {
       "name": "Lingbao Chengguanzhen",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "لينجباو تشينغقوانزين"
+         }
+      ]
    },
    {
       "name": "Luohe",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "لوهي"
+         }
+      ]
    },
    {
       "name": "Luohe Shi",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "لوهي شي"
+         }
+      ]
    },
    {
       "name": "Luoyang",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "لويانغ"
+         }
+      ]
    },
    {
       "name": "Minggang",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "مينججانج"
+         }
+      ]
    },
    {
       "name": "Nanyang",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "نانيانغ"
+         }
+      ]
    },
    {
       "name": "Pingdingshan",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "بينغدينغشان"
+         }
+      ]
    },
    {
       "name": "Puyang Chengguanzhen",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "بويانغ تشينغ قوان تشن"
+         }
+      ]
    },
    {
       "name": "Puyang Shi",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "بويانغ شي"
+         }
+      ]
    },
    {
       "name": "Qingping",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "تشينغ بينغ"
+         }
+      ]
    },
    {
       "name": "Runing",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "رونينغ"
+         }
+      ]
    },
    {
       "name": "Ruzhou",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "روتشو"
+         }
+      ]
    },
    {
       "name": "Shangqiu",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "شانغكيو"
+         }
+      ]
    },
    {
       "name": "Songyang",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "سونغيانغ"
+         }
+      ]
    },
    {
       "name": "Suohe",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "سوهي"
+         }
+      ]
    },
    {
       "name": "Tanbei",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "تانبي"
+         }
+      ]
    },
    {
       "name": "Wacheng",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "واتشينج"
+         }
+      ]
    },
    {
       "name": "Xiangcheng Chengguanzhen",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "شيانغتشنغ تشينغ قوان تشن"
+         }
+      ]
    },
    {
       "name": "Xincheng",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "شينتشنغ"
+         }
+      ]
    },
    {
       "name": "Xinhualu",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "شينهولو"
+         }
+      ]
    },
    {
       "name": "Xinxiang",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "شينشيانغ"
+         }
+      ]
    },
    {
       "name": "Xinxiang Shi",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "شينشيانغ شي"
+         }
+      ]
    },
    {
       "name": "Xinyang",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "شينيانغ"
+         }
+      ]
    },
    {
       "name": "Xixiang",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "شيشيانغ"
+         }
+      ]
    },
    {
       "name": "Xuchang",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "شيوى تشانغ"
+         }
+      ]
    },
    {
       "name": "Xuchang Shi",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "شيوى تشانغ شي"
+         }
+      ]
    },
    {
       "name": "Yakou",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "ياكو"
+         }
+      ]
    },
    {
       "name": "Yanshi Chengguanzhen",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "يانشي تشينغقوانزين"
+         }
+      ]
    },
    {
       "name": "Yigou",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "ييجو"
+         }
+      ]
    },
    {
       "name": "Yima",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "ييما"
+         }
+      ]
    },
    {
       "name": "Yingchuan",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "يينغتشوان"
+         }
+      ]
    },
    {
       "name": "Yunyang",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "يونيانغ"
+         }
+      ]
    },
    {
       "name": "Zhengzhou",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "تشنغتشو"
+         }
+      ]
    },
    {
       "name": "Zhoukou",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "زوكو"
+         }
+      ]
    },
    {
       "name": "Zhumadian",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "زوماديان"
+         }
+      ]
    },
    {
       "name": "Zhumadian Shi",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "زوماديان شي"
+         }
+      ]
    },
    {
       "name": "Zijinglu",
       "countryCode": "CN",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "زيجينغلو"
+         }
+      ]
    }
 ]

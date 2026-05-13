@@ -4,104 +4,179 @@
       "isoCode": "BQ1",
       "countryCode": "NL",
       "latitude": "12.20189020",
-      "longitude": "-68.26238220"
+      "longitude": "-68.26238220",
+      "locales": [
+         {
+            "AR": "بونير"
+         }
+      ]
    },
    {
       "name": "Saba",
       "isoCode": "BQ2",
       "countryCode": "NL",
       "latitude": "17.63546420",
-      "longitude": "-63.23267630"
+      "longitude": "-63.23267630",
+      "locales": [
+         {
+            "AR": "سابا"
+         }
+      ]
    },
    {
       "name": "Sint Eustatius",
       "isoCode": "BQ3",
       "countryCode": "NL",
       "latitude": "17.48903060",
-      "longitude": "-62.97355500"
+      "longitude": "-62.97355500",
+      "locales": [
+         {
+            "AR": "سينت اوستاتيوس"
+         }
+      ]
    },
    {
       "name": "Drenthe",
       "isoCode": "DR",
       "countryCode": "NL",
       "latitude": "52.94760120",
-      "longitude": "6.62305860"
+      "longitude": "6.62305860",
+      "locales": [
+         {
+            "AR": "درينثي"
+         }
+      ]
    },
    {
       "name": "Flevoland",
       "isoCode": "FL",
       "countryCode": "NL",
       "latitude": "52.52797810",
-      "longitude": "5.59535080"
+      "longitude": "5.59535080",
+      "locales": [
+         {
+            "AR": "فليفولاند"
+         }
+      ]
    },
    {
       "name": "Friesland",
       "isoCode": "FR",
       "countryCode": "NL",
       "latitude": "53.16416420",
-      "longitude": "5.78175420"
+      "longitude": "5.78175420",
+      "locales": [
+         {
+            "AR": "فريزلاند"
+         }
+      ]
    },
    {
       "name": "Gelderland",
       "isoCode": "GE",
       "countryCode": "NL",
       "latitude": "52.04515500",
-      "longitude": "5.87182350"
+      "longitude": "5.87182350",
+      "locales": [
+         {
+            "AR": "جيلديرلاند"
+         }
+      ]
    },
    {
       "name": "Groningen",
       "isoCode": "GR",
       "countryCode": "NL",
       "latitude": "53.21938350",
-      "longitude": "6.56650170"
+      "longitude": "6.56650170",
+      "locales": [
+         {
+            "AR": "جرونينجن"
+         }
+      ]
    },
    {
       "name": "Limburg",
       "isoCode": "LI",
       "countryCode": "NL",
       "latitude": "51.44272380",
-      "longitude": "6.06087260"
+      "longitude": "6.06087260",
+      "locales": [
+         {
+            "AR": "ليمبورغ"
+         }
+      ]
    },
    {
       "name": "North Brabant",
       "isoCode": "NB",
       "countryCode": "NL",
       "latitude": "51.48265370",
-      "longitude": "5.23216870"
+      "longitude": "5.23216870",
+      "locales": [
+         {
+            "AR": "شمال برابانت"
+         }
+      ]
    },
    {
       "name": "North Holland",
       "isoCode": "NH",
       "countryCode": "NL",
       "latitude": "52.52058690",
-      "longitude": "4.78847400"
+      "longitude": "4.78847400",
+      "locales": [
+         {
+            "AR": "شمال هولندا"
+         }
+      ]
    },
    {
       "name": "Overijssel",
       "isoCode": "OV",
       "countryCode": "NL",
       "latitude": "52.43878140",
-      "longitude": "6.50164110"
+      "longitude": "6.50164110",
+      "locales": [
+         {
+            "AR": "أوفيريجسيل"
+         }
+      ]
    },
    {
       "name": "Utrecht",
       "isoCode": "UT",
       "countryCode": "NL",
       "latitude": "52.09073740",
-      "longitude": "5.12142010"
+      "longitude": "5.12142010",
+      "locales": [
+         {
+            "AR": "أوتريخت"
+         }
+      ]
    },
    {
       "name": "Zeeland",
       "isoCode": "ZE",
       "countryCode": "NL",
       "latitude": "51.49403090",
-      "longitude": "3.84968150"
+      "longitude": "3.84968150",
+      "locales": [
+         {
+            "AR": "زيلاند"
+         }
+      ]
    },
    {
       "name": "South Holland",
       "isoCode": "ZH",
       "countryCode": "NL",
       "latitude": "41.60086810",
-      "longitude": "-87.60698940"
+      "longitude": "-87.60698940",
+      "locales": [
+         {
+            "AR": "جنوب هولندا"
+         }
+      ]
    }
 ]

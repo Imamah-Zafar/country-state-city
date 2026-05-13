@@ -2,16 +2,31 @@
    {
       "name": "Río Grande",
       "countryCode": "AR",
-      "stateCode": "V"
+      "stateCode": "V",
+      "locales": [
+         {
+            "AR": "ريو غراندي"
+         }
+      ]
    },
    {
       "name": "Tolhuin",
       "countryCode": "AR",
-      "stateCode": "V"
+      "stateCode": "V",
+      "locales": [
+         {
+            "AR": "تولهوين"
+         }
+      ]
    },
    {
       "name": "Ushuaia",
       "countryCode": "AR",
-      "stateCode": "V"
+      "stateCode": "V",
+      "locales": [
+         {
+            "AR": "أوشوايا"
+         }
+      ]
    }
 ]

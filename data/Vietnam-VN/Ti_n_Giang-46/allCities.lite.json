@@ -2,51 +2,101 @@
    {
       "name": "Huyện Cai Lậy",
       "countryCode": "VN",
-      "stateCode": "46"
+      "stateCode": "46",
+      "locales": [
+         {
+            "AR": "هوين كاي لاي"
+         }
+      ]
    },
    {
       "name": "Huyện Châu Thành",
       "countryCode": "VN",
-      "stateCode": "46"
+      "stateCode": "46",
+      "locales": [
+         {
+            "AR": "هوين تشاو ثانه"
+         }
+      ]
    },
    {
       "name": "Huyện Chợ Gạo",
       "countryCode": "VN",
-      "stateCode": "46"
+      "stateCode": "46",
+      "locales": [
+         {
+            "AR": "هوين تشو جاو"
+         }
+      ]
    },
    {
       "name": "Huyện Cái Bè",
       "countryCode": "VN",
-      "stateCode": "46"
+      "stateCode": "46",
+      "locales": [
+         {
+            "AR": "هوين كاي بي"
+         }
+      ]
    },
    {
       "name": "Huyện Gò Công Tây",
       "countryCode": "VN",
-      "stateCode": "46"
+      "stateCode": "46",
+      "locales": [
+         {
+            "AR": "هوين جو كونغ تاي"
+         }
+      ]
    },
    {
       "name": "Huyện Gò Công Đông",
       "countryCode": "VN",
-      "stateCode": "46"
+      "stateCode": "46",
+      "locales": [
+         {
+            "AR": "Huyện Gò Công Đông"
+         }
+      ]
    },
    {
       "name": "Huyện Tân Phước",
       "countryCode": "VN",
-      "stateCode": "46"
+      "stateCode": "46",
+      "locales": [
+         {
+            "AR": "هوين تان Phước"
+         }
+      ]
    },
    {
       "name": "Mỹ Tho",
       "countryCode": "VN",
-      "stateCode": "46"
+      "stateCode": "46",
+      "locales": [
+         {
+            "AR": "مو ثو"
+         }
+      ]
    },
    {
       "name": "Thành Phố Mỹ Tho",
       "countryCode": "VN",
-      "stateCode": "46"
+      "stateCode": "46",
+      "locales": [
+         {
+            "AR": "ثانه فو مو ثو"
+         }
+      ]
    },
    {
       "name": "Thị Xã Gò Công",
       "countryCode": "VN",
-      "stateCode": "46"
+      "stateCode": "46",
+      "locales": [
+         {
+            "AR": "ثو إكسا جو كونغ"
+         }
+      ]
    }
 ]

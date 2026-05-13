@@ -4,48 +4,83 @@
       "countryCode": "TR",
       "stateCode": "40",
       "latitude": "39.45005000",
-      "longitude": "33.96484000"
+      "longitude": "33.96484000",
+      "locales": [
+         {
+            "AR": "أكبينار"
+         }
+      ]
    },
    {
       "name": "Akçakent İlçesi",
       "countryCode": "TR",
       "stateCode": "40",
       "latitude": "39.63184000",
-      "longitude": "34.08468000"
+      "longitude": "34.08468000",
+      "locales": [
+         {
+            "AR": "أكجاكنت إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Boztepe İlçesi",
       "countryCode": "TR",
       "stateCode": "40",
       "latitude": "39.27979000",
-      "longitude": "34.26657000"
+      "longitude": "34.26657000",
+      "locales": [
+         {
+            "AR": "بوزتيبي إلسيسي"
+         }
+      ]
    },
    {
       "name": "Kaman",
       "countryCode": "TR",
       "stateCode": "40",
       "latitude": "39.35750000",
-      "longitude": "33.72389000"
+      "longitude": "33.72389000",
+      "locales": [
+         {
+            "AR": "كامان"
+         }
+      ]
    },
    {
       "name": "Kırşehir",
       "countryCode": "TR",
       "stateCode": "40",
       "latitude": "39.14583000",
-      "longitude": "34.16389000"
+      "longitude": "34.16389000",
+      "locales": [
+         {
+            "AR": "كيرشهير"
+         }
+      ]
    },
    {
       "name": "Mucur",
       "countryCode": "TR",
       "stateCode": "40",
       "latitude": "39.06147000",
-      "longitude": "34.38286000"
+      "longitude": "34.38286000",
+      "locales": [
+         {
+            "AR": "موكور"
+         }
+      ]
    },
    {
       "name": "Çiçekdağı",
       "countryCode": "TR",
       "stateCode": "40",
       "latitude": "39.60694000",
-      "longitude": "34.40861000"
+      "longitude": "34.40861000",
+      "locales": [
+         {
+            "AR": "شيشكداجى"
+         }
+      ]
    }
 ]

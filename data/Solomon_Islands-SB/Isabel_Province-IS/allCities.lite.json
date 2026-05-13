@@ -2,6 +2,11 @@
    {
       "name": "Buala",
       "countryCode": "SB",
-      "stateCode": "IS"
+      "stateCode": "IS",
+      "locales": [
+         {
+            "AR": "بوالا"
+         }
+      ]
    }
 ]

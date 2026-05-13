@@ -2,46 +2,91 @@
    {
       "name": "Alto del Carmen",
       "countryCode": "CL",
-      "stateCode": "AT"
+      "stateCode": "AT",
+      "locales": [
+         {
+            "AR": "ألتو ديل كارمن"
+         }
+      ]
    },
    {
       "name": "Caldera",
       "countryCode": "CL",
-      "stateCode": "AT"
+      "stateCode": "AT",
+      "locales": [
+         {
+            "AR": "كالديرا"
+         }
+      ]
    },
    {
       "name": "Chañaral",
       "countryCode": "CL",
-      "stateCode": "AT"
+      "stateCode": "AT",
+      "locales": [
+         {
+            "AR": "شانيارال"
+         }
+      ]
    },
    {
       "name": "Copiapó",
       "countryCode": "CL",
-      "stateCode": "AT"
+      "stateCode": "AT",
+      "locales": [
+         {
+            "AR": "كوبيابو"
+         }
+      ]
    },
    {
       "name": "Diego de Almagro",
       "countryCode": "CL",
-      "stateCode": "AT"
+      "stateCode": "AT",
+      "locales": [
+         {
+            "AR": "دييغو دي ألماجرو"
+         }
+      ]
    },
    {
       "name": "Freirina",
       "countryCode": "CL",
-      "stateCode": "AT"
+      "stateCode": "AT",
+      "locales": [
+         {
+            "AR": "فريرينا"
+         }
+      ]
    },
    {
       "name": "Huasco",
       "countryCode": "CL",
-      "stateCode": "AT"
+      "stateCode": "AT",
+      "locales": [
+         {
+            "AR": "هواسكو"
+         }
+      ]
    },
    {
       "name": "Tierra Amarilla",
       "countryCode": "CL",
-      "stateCode": "AT"
+      "stateCode": "AT",
+      "locales": [
+         {
+            "AR": "تييرا أماريلا"
+         }
+      ]
    },
    {
       "name": "Vallenar",
       "countryCode": "CL",
-      "stateCode": "AT"
+      "stateCode": "AT",
+      "locales": [
+         {
+            "AR": "فالينار"
+         }
+      ]
    }
 ]

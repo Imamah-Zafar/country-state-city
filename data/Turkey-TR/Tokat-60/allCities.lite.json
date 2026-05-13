@@ -2,61 +2,121 @@
    {
       "name": "Almus",
       "countryCode": "TR",
-      "stateCode": "60"
+      "stateCode": "60",
+      "locales": [
+         {
+            "AR": "ألموس"
+         }
+      ]
    },
    {
       "name": "Artova",
       "countryCode": "TR",
-      "stateCode": "60"
+      "stateCode": "60",
+      "locales": [
+         {
+            "AR": "أرتوفا"
+         }
+      ]
    },
    {
       "name": "Başçiftlik",
       "countryCode": "TR",
-      "stateCode": "60"
+      "stateCode": "60",
+      "locales": [
+         {
+            "AR": "باشيشيفتليك"
+         }
+      ]
    },
    {
       "name": "Erbaa",
       "countryCode": "TR",
-      "stateCode": "60"
+      "stateCode": "60",
+      "locales": [
+         {
+            "AR": "اربعة"
+         }
+      ]
    },
    {
       "name": "Niksar",
       "countryCode": "TR",
-      "stateCode": "60"
+      "stateCode": "60",
+      "locales": [
+         {
+            "AR": "نيكسار"
+         }
+      ]
    },
    {
       "name": "Pazar",
       "countryCode": "TR",
-      "stateCode": "60"
+      "stateCode": "60",
+      "locales": [
+         {
+            "AR": "بازار"
+         }
+      ]
    },
    {
       "name": "Reşadiye",
       "countryCode": "TR",
-      "stateCode": "60"
+      "stateCode": "60",
+      "locales": [
+         {
+            "AR": "رشادية"
+         }
+      ]
    },
    {
       "name": "Sulusaray",
       "countryCode": "TR",
-      "stateCode": "60"
+      "stateCode": "60",
+      "locales": [
+         {
+            "AR": "سولوساراي"
+         }
+      ]
    },
    {
       "name": "Tokat",
       "countryCode": "TR",
-      "stateCode": "60"
+      "stateCode": "60",
+      "locales": [
+         {
+            "AR": "توكات"
+         }
+      ]
    },
    {
       "name": "Turhal",
       "countryCode": "TR",
-      "stateCode": "60"
+      "stateCode": "60",
+      "locales": [
+         {
+            "AR": "تورحال"
+         }
+      ]
    },
    {
       "name": "Yeşilyurt İlçesi",
       "countryCode": "TR",
-      "stateCode": "60"
+      "stateCode": "60",
+      "locales": [
+         {
+            "AR": "يشيليورت إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Zile",
       "countryCode": "TR",
-      "stateCode": "60"
+      "stateCode": "60",
+      "locales": [
+         {
+            "AR": "زيلي"
+         }
+      ]
    }
 ]

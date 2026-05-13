@@ -2,31 +2,61 @@
    {
       "name": "Arawa",
       "countryCode": "PG",
-      "stateCode": "NSB"
+      "stateCode": "NSB",
+      "locales": [
+         {
+            "AR": "أراوا"
+         }
+      ]
    },
    {
       "name": "Central Bougainville",
       "countryCode": "PG",
-      "stateCode": "NSB"
+      "stateCode": "NSB",
+      "locales": [
+         {
+            "AR": "وسط بوغانفيل"
+         }
+      ]
    },
    {
       "name": "Kieta",
       "countryCode": "PG",
-      "stateCode": "NSB"
+      "stateCode": "NSB",
+      "locales": [
+         {
+            "AR": "كيتا"
+         }
+      ]
    },
    {
       "name": "North Bougainville",
       "countryCode": "PG",
-      "stateCode": "NSB"
+      "stateCode": "NSB",
+      "locales": [
+         {
+            "AR": "شمال بوغانفيل"
+         }
+      ]
    },
    {
       "name": "Panguna",
       "countryCode": "PG",
-      "stateCode": "NSB"
+      "stateCode": "NSB",
+      "locales": [
+         {
+            "AR": "بانجونا"
+         }
+      ]
    },
    {
       "name": "South Bougainville",
       "countryCode": "PG",
-      "stateCode": "NSB"
+      "stateCode": "NSB",
+      "locales": [
+         {
+            "AR": "جنوب بوغانفيل"
+         }
+      ]
    }
 ]

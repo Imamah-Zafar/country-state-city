@@ -2,56 +2,111 @@
    {
       "name": "Bafatá",
       "isoCode": "BA",
-      "countryCode": "GW"
+      "countryCode": "GW",
+      "locales": [
+         {
+            "AR": "بافاتا"
+         }
+      ]
    },
    {
       "name": "Bolama Region",
       "isoCode": "BL",
-      "countryCode": "GW"
+      "countryCode": "GW",
+      "locales": [
+         {
+            "AR": "منطقة بولاما"
+         }
+      ]
    },
    {
       "name": "Biombo Region",
       "isoCode": "BM",
-      "countryCode": "GW"
+      "countryCode": "GW",
+      "locales": [
+         {
+            "AR": "منطقة بيومبو"
+         }
+      ]
    },
    {
       "name": "Cacheu Region",
       "isoCode": "CA",
-      "countryCode": "GW"
+      "countryCode": "GW",
+      "locales": [
+         {
+            "AR": "منطقة كاشيو"
+         }
+      ]
    },
    {
       "name": "Gabú Region",
       "isoCode": "GA",
-      "countryCode": "GW"
+      "countryCode": "GW",
+      "locales": [
+         {
+            "AR": "منطقة غابو"
+         }
+      ]
    },
    {
       "name": "Leste Province",
       "isoCode": "L",
-      "countryCode": "GW"
+      "countryCode": "GW",
+      "locales": [
+         {
+            "AR": "مقاطعة ليستي"
+         }
+      ]
    },
    {
       "name": "Norte Province",
       "isoCode": "N",
-      "countryCode": "GW"
+      "countryCode": "GW",
+      "locales": [
+         {
+            "AR": "مقاطعة نورتي"
+         }
+      ]
    },
    {
       "name": "Oio Region",
       "isoCode": "OI",
-      "countryCode": "GW"
+      "countryCode": "GW",
+      "locales": [
+         {
+            "AR": "منطقة أويو"
+         }
+      ]
    },
    {
       "name": "Quinara Region",
       "isoCode": "QU",
-      "countryCode": "GW"
+      "countryCode": "GW",
+      "locales": [
+         {
+            "AR": "منطقة كينارا"
+         }
+      ]
    },
    {
       "name": "Sul Province",
       "isoCode": "S",
-      "countryCode": "GW"
+      "countryCode": "GW",
+      "locales": [
+         {
+            "AR": "مقاطعة سول"
+         }
+      ]
    },
    {
       "name": "Tombali Region",
       "isoCode": "TO",
-      "countryCode": "GW"
+      "countryCode": "GW",
+      "locales": [
+         {
+            "AR": "منطقة تومبالي"
+         }
+      ]
    }
 ]

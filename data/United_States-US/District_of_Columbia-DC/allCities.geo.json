@@ -4,34 +4,59 @@
       "countryCode": "US",
       "stateCode": "DC",
       "latitude": "38.92150000",
-      "longitude": "-77.04220000"
+      "longitude": "-77.04220000",
+      "locales": [
+         {
+            "AR": "ادامز مورغان"
+         }
+      ]
    },
    {
       "name": "Bloomingdale",
       "countryCode": "US",
       "stateCode": "DC",
       "latitude": "38.91678000",
-      "longitude": "-77.01137000"
+      "longitude": "-77.01137000",
+      "locales": [
+         {
+            "AR": "بلومينغديل"
+         }
+      ]
    },
    {
       "name": "Chevy Chase",
       "countryCode": "US",
       "stateCode": "DC",
       "latitude": "38.96400000",
-      "longitude": "-77.06776000"
+      "longitude": "-77.06776000",
+      "locales": [
+         {
+            "AR": "تشيفي تشيس"
+         }
+      ]
    },
    {
       "name": "Shaw",
       "countryCode": "US",
       "stateCode": "DC",
       "latitude": "38.91206000",
-      "longitude": "-77.02137000"
+      "longitude": "-77.02137000",
+      "locales": [
+         {
+            "AR": "شو"
+         }
+      ]
    },
    {
       "name": "Washington, D.C.",
       "countryCode": "US",
       "stateCode": "DC",
       "latitude": "38.89511000",
-      "longitude": "-77.03637000"
+      "longitude": "-77.03637000",
+      "locales": [
+         {
+            "AR": "واشنطن العاصمة"
+         }
+      ]
    }
 ]

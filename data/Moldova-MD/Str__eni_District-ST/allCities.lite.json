@@ -2,11 +2,21 @@
    {
       "name": "Bucovăţ",
       "countryCode": "MD",
-      "stateCode": "ST"
+      "stateCode": "ST",
+      "locales": [
+         {
+            "AR": "بوكوفا"
+         }
+      ]
    },
    {
       "name": "Strășeni",
       "countryCode": "MD",
-      "stateCode": "ST"
+      "stateCode": "ST",
+      "locales": [
+         {
+            "AR": "ستراتيني"
+         }
+      ]
    }
 ]

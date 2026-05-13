@@ -2,56 +2,111 @@
    {
       "name": "Anse Rouge",
       "countryCode": "HT",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "آنس روج"
+         }
+      ]
    },
    {
       "name": "Arrondissement de Saint-Marc",
       "countryCode": "HT",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "دائرة سان مارك"
+         }
+      ]
    },
    {
       "name": "Dessalines",
       "countryCode": "HT",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "ديسالين"
+         }
+      ]
    },
    {
       "name": "Désarmes",
       "countryCode": "HT",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "نزع السلاح"
+         }
+      ]
    },
    {
       "name": "Ennery",
       "countryCode": "HT",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "إنيري"
+         }
+      ]
    },
    {
       "name": "Gonaïves",
       "countryCode": "HT",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "غوناييف"
+         }
+      ]
    },
    {
       "name": "Grande Saline",
       "countryCode": "HT",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "غراندي سالين"
+         }
+      ]
    },
    {
       "name": "Gros Morne",
       "countryCode": "HT",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "جروس مورن"
+         }
+      ]
    },
    {
       "name": "Marmelade",
       "countryCode": "HT",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "مارميلاد"
+         }
+      ]
    },
    {
       "name": "Saint-Marc",
       "countryCode": "HT",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "سان مارك"
+         }
+      ]
    },
    {
       "name": "Verrettes",
       "countryCode": "HT",
-      "stateCode": "AR"
+      "stateCode": "AR",
+      "locales": [
+         {
+            "AR": "فيريت"
+         }
+      ]
    }
 ]

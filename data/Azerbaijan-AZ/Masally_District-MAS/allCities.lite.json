@@ -2,11 +2,21 @@
    {
       "name": "Boradigah",
       "countryCode": "AZ",
-      "stateCode": "MAS"
+      "stateCode": "MAS",
+      "locales": [
+         {
+            "AR": "بوراديجة"
+         }
+      ]
    },
    {
       "name": "Masally",
       "countryCode": "AZ",
-      "stateCode": "MAS"
+      "stateCode": "MAS",
+      "locales": [
+         {
+            "AR": "ماسلي"
+         }
+      ]
    }
 ]

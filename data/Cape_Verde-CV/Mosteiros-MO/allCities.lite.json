@@ -2,6 +2,11 @@
    {
       "name": "Igreja",
       "countryCode": "CV",
-      "stateCode": "MO"
+      "stateCode": "MO",
+      "locales": [
+         {
+            "AR": "إيجريجا"
+         }
+      ]
    }
 ]

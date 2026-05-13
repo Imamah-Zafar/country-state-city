@@ -2,101 +2,201 @@
    {
       "name": "Stockholm County",
       "isoCode": "AB",
-      "countryCode": "SE"
+      "countryCode": "SE",
+      "locales": [
+         {
+            "AR": "مقاطعة ستوكهولم"
+         }
+      ]
    },
    {
       "name": "Västerbotten County",
       "isoCode": "AC",
-      "countryCode": "SE"
+      "countryCode": "SE",
+      "locales": [
+         {
+            "AR": "مقاطعة فاستربوتن"
+         }
+      ]
    },
    {
       "name": "Norrbotten County",
       "isoCode": "BD",
-      "countryCode": "SE"
+      "countryCode": "SE",
+      "locales": [
+         {
+            "AR": "مقاطعة نوربوتن"
+         }
+      ]
    },
    {
       "name": "Uppsala County",
       "isoCode": "C",
-      "countryCode": "SE"
+      "countryCode": "SE",
+      "locales": [
+         {
+            "AR": "مقاطعة أوبسالا"
+         }
+      ]
    },
    {
       "name": "Södermanland County",
       "isoCode": "D",
-      "countryCode": "SE"
+      "countryCode": "SE",
+      "locales": [
+         {
+            "AR": "مقاطعة سودرمانلاند"
+         }
+      ]
    },
    {
       "name": "Östergötland County",
       "isoCode": "E",
-      "countryCode": "SE"
+      "countryCode": "SE",
+      "locales": [
+         {
+            "AR": "مقاطعة أوسترجوتلاند"
+         }
+      ]
    },
    {
       "name": "Jönköping County",
       "isoCode": "F",
-      "countryCode": "SE"
+      "countryCode": "SE",
+      "locales": [
+         {
+            "AR": "مقاطعة يونشوبينغ"
+         }
+      ]
    },
    {
       "name": "Kronoberg County",
       "isoCode": "G",
-      "countryCode": "SE"
+      "countryCode": "SE",
+      "locales": [
+         {
+            "AR": "مقاطعة كرونوبيرج"
+         }
+      ]
    },
    {
       "name": "Kalmar County",
       "isoCode": "H",
-      "countryCode": "SE"
+      "countryCode": "SE",
+      "locales": [
+         {
+            "AR": "مقاطعة كالمار"
+         }
+      ]
    },
    {
       "name": "Gotland County",
       "isoCode": "I",
-      "countryCode": "SE"
+      "countryCode": "SE",
+      "locales": [
+         {
+            "AR": "مقاطعة جوتلاند"
+         }
+      ]
    },
    {
       "name": "Blekinge",
       "isoCode": "K",
-      "countryCode": "SE"
+      "countryCode": "SE",
+      "locales": [
+         {
+            "AR": "بليكينج"
+         }
+      ]
    },
    {
       "name": "Skåne County",
       "isoCode": "M",
-      "countryCode": "SE"
+      "countryCode": "SE",
+      "locales": [
+         {
+            "AR": "مقاطعة سكاين"
+         }
+      ]
    },
    {
       "name": "Halland County",
       "isoCode": "N",
-      "countryCode": "SE"
+      "countryCode": "SE",
+      "locales": [
+         {
+            "AR": "مقاطعة هالاند"
+         }
+      ]
    },
    {
       "name": "Västra Götaland County",
       "isoCode": "O",
-      "countryCode": "SE"
+      "countryCode": "SE",
+      "locales": [
+         {
+            "AR": "مقاطعة فاسترا يوتالاند"
+         }
+      ]
    },
    {
       "name": "Värmland County",
       "isoCode": "S",
-      "countryCode": "SE"
+      "countryCode": "SE",
+      "locales": [
+         {
+            "AR": "مقاطعة فارملاند"
+         }
+      ]
    },
    {
       "name": "Örebro County",
       "isoCode": "T",
-      "countryCode": "SE"
+      "countryCode": "SE",
+      "locales": [
+         {
+            "AR": "مقاطعة أوريبرو"
+         }
+      ]
    },
    {
       "name": "Västmanland County",
       "isoCode": "U",
-      "countryCode": "SE"
+      "countryCode": "SE",
+      "locales": [
+         {
+            "AR": "مقاطعة فاستمانلاند"
+         }
+      ]
    },
    {
       "name": "Dalarna County",
       "isoCode": "W",
-      "countryCode": "SE"
+      "countryCode": "SE",
+      "locales": [
+         {
+            "AR": "مقاطعة دالارنا"
+         }
+      ]
    },
    {
       "name": "Gävleborg County",
       "isoCode": "X",
-      "countryCode": "SE"
+      "countryCode": "SE",
+      "locales": [
+         {
+            "AR": "مقاطعة يافلبورج"
+         }
+      ]
    },
    {
       "name": "Västernorrland County",
       "isoCode": "Y",
-      "countryCode": "SE"
+      "countryCode": "SE",
+      "locales": [
+         {
+            "AR": "مقاطعة فاسترنورلاند"
+         }
+      ]
    }
 ]

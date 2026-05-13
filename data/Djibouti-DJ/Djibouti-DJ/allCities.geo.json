@@ -4,13 +4,23 @@
       "countryCode": "DJ",
       "stateCode": "DJ",
       "latitude": "11.58901000",
-      "longitude": "43.14503000"
+      "longitude": "43.14503000",
+      "locales": [
+         {
+            "AR": "جيبوتي"
+         }
+      ]
    },
    {
       "name": "Loyada",
       "countryCode": "DJ",
       "stateCode": "DJ",
       "latitude": "11.46111000",
-      "longitude": "43.25278000"
+      "longitude": "43.25278000",
+      "locales": [
+         {
+            "AR": "لويادا"
+         }
+      ]
    }
 ]

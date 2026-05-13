@@ -4,20 +4,35 @@
       "countryCode": "TZ",
       "stateCode": "06",
       "latitude": "-4.95000000",
-      "longitude": "39.75000000"
+      "longitude": "39.75000000",
+      "locales": [
+         {
+            "AR": "كوندي"
+         }
+      ]
    },
    {
       "name": "Micheweni",
       "countryCode": "TZ",
       "stateCode": "06",
       "latitude": "-4.96667000",
-      "longitude": "39.83333000"
+      "longitude": "39.83333000",
+      "locales": [
+         {
+            "AR": "ميشويني"
+         }
+      ]
    },
    {
       "name": "Wete",
       "countryCode": "TZ",
       "stateCode": "06",
       "latitude": "-5.05589000",
-      "longitude": "39.72938000"
+      "longitude": "39.72938000",
+      "locales": [
+         {
+            "AR": "ويت"
+         }
+      ]
    }
 ]

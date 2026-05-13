@@ -2,6 +2,11 @@
    {
       "name": "Škocjan",
       "countryCode": "SI",
-      "stateCode": "121"
+      "stateCode": "121",
+      "locales": [
+         {
+            "AR": "شكوجان"
+         }
+      ]
    }
 ]

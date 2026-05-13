@@ -2,6 +2,11 @@
    {
       "name": "Ķegums",
       "countryCode": "LV",
-      "stateCode": "051"
+      "stateCode": "051",
+      "locales": [
+         {
+            "AR": "Ķegums"
+         }
+      ]
    }
 ]

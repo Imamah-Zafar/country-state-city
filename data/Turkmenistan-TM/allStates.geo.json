@@ -4,41 +4,71 @@
       "isoCode": "A",
       "countryCode": "TM",
       "latitude": "38.63993980",
-      "longitude": "59.47209040"
+      "longitude": "59.47209040",
+      "locales": [
+         {
+            "AR": "منطقة اهال"
+         }
+      ]
    },
    {
       "name": "Balkan Region",
       "isoCode": "B",
       "countryCode": "TM",
       "latitude": "41.81014720",
-      "longitude": "21.09373110"
+      "longitude": "21.09373110",
+      "locales": [
+         {
+            "AR": "منطقة البلقان"
+         }
+      ]
    },
    {
       "name": "Daşoguz Region",
       "isoCode": "D",
       "countryCode": "TM",
       "latitude": "41.83687370",
-      "longitude": "59.96519040"
+      "longitude": "59.96519040",
+      "locales": [
+         {
+            "AR": "منطقة داشوغوز"
+         }
+      ]
    },
    {
       "name": "Lebap Region",
       "isoCode": "L",
       "countryCode": "TM",
       "latitude": "38.12724620",
-      "longitude": "64.71624150"
+      "longitude": "64.71624150",
+      "locales": [
+         {
+            "AR": "منطقة ليباب"
+         }
+      ]
    },
    {
       "name": "Mary Region",
       "isoCode": "M",
       "countryCode": "TM",
       "latitude": "36.94816230",
-      "longitude": "62.45041540"
+      "longitude": "62.45041540",
+      "locales": [
+         {
+            "AR": "منطقة ماري"
+         }
+      ]
    },
    {
       "name": "Ashgabat",
       "isoCode": "S",
       "countryCode": "TM",
       "latitude": "37.96007660",
-      "longitude": "58.32606290"
+      "longitude": "58.32606290",
+      "locales": [
+         {
+            "AR": "عشق أباد"
+         }
+      ]
    }
 ]

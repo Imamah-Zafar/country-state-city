@@ -4,20 +4,35 @@
       "countryCode": "KE",
       "stateCode": "20",
       "latitude": "0.00624000",
-      "longitude": "37.07398000"
+      "longitude": "37.07398000",
+      "locales": [
+         {
+            "AR": "نانيوكي"
+         }
+      ]
    },
    {
       "name": "Nyahururu",
       "countryCode": "KE",
       "stateCode": "20",
       "latitude": "0.03813000",
-      "longitude": "36.36339000"
+      "longitude": "36.36339000",
+      "locales": [
+         {
+            "AR": "نياهورورو"
+         }
+      ]
    },
    {
       "name": "Rumuruti",
       "countryCode": "KE",
       "stateCode": "20",
       "latitude": "0.27250000",
-      "longitude": "36.53806000"
+      "longitude": "36.53806000",
+      "locales": [
+         {
+            "AR": "روموروتي"
+         }
+      ]
    }
 ]

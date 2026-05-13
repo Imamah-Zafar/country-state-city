@@ -2,26 +2,51 @@
    {
       "name": "Bobo-Dioulasso",
       "countryCode": "BF",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "بوبو ديولاسو"
+         }
+      ]
    },
    {
       "name": "Houndé",
       "countryCode": "BF",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "هوندي"
+         }
+      ]
    },
    {
       "name": "Province du Houet",
       "countryCode": "BF",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "مقاطعة دو هويت"
+         }
+      ]
    },
    {
       "name": "Province du Kénédougou",
       "countryCode": "BF",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "مقاطعة كينيدوغو"
+         }
+      ]
    },
    {
       "name": "Province du Tuy",
       "countryCode": "BF",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "مقاطعة دو توي"
+         }
+      ]
    }
 ]

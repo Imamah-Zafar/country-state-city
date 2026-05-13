@@ -2,6 +2,11 @@
    {
       "name": "Kaohsiung",
       "countryCode": "TW",
-      "stateCode": "KHH"
+      "stateCode": "KHH",
+      "locales": [
+         {
+            "AR": "كاوشيونغ"
+         }
+      ]
    }
 ]

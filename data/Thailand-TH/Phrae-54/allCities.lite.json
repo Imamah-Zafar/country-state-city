@@ -2,61 +2,121 @@
    {
       "name": "Amphoe Den Chai",
       "countryCode": "TH",
-      "stateCode": "54"
+      "stateCode": "54",
+      "locales": [
+         {
+            "AR": "أمفو دن تشاي"
+         }
+      ]
    },
    {
       "name": "Amphoe Long",
       "countryCode": "TH",
-      "stateCode": "54"
+      "stateCode": "54",
+      "locales": [
+         {
+            "AR": "أمفو لونج"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Phrae",
       "countryCode": "TH",
-      "stateCode": "54"
+      "stateCode": "54",
+      "locales": [
+         {
+            "AR": "أمفو موينج فراي"
+         }
+      ]
    },
    {
       "name": "Amphoe Nong Muang Khai",
       "countryCode": "TH",
-      "stateCode": "54"
+      "stateCode": "54",
+      "locales": [
+         {
+            "AR": "أمفوي نونج موانج خاي"
+         }
+      ]
    },
    {
       "name": "Amphoe Rong Kwang",
       "countryCode": "TH",
-      "stateCode": "54"
+      "stateCode": "54",
+      "locales": [
+         {
+            "AR": "أمفوي رونج كوانج"
+         }
+      ]
    },
    {
       "name": "Amphoe Song",
       "countryCode": "TH",
-      "stateCode": "54"
+      "stateCode": "54",
+      "locales": [
+         {
+            "AR": "أغنية امفو"
+         }
+      ]
    },
    {
       "name": "Amphoe Sung Men",
       "countryCode": "TH",
-      "stateCode": "54"
+      "stateCode": "54",
+      "locales": [
+         {
+            "AR": "أمفو سونغ مين"
+         }
+      ]
    },
    {
       "name": "Amphoe Wang Chin",
       "countryCode": "TH",
-      "stateCode": "54"
+      "stateCode": "54",
+      "locales": [
+         {
+            "AR": "أمفوي وانغ تشين"
+         }
+      ]
    },
    {
       "name": "Den Chai",
       "countryCode": "TH",
-      "stateCode": "54"
+      "stateCode": "54",
+      "locales": [
+         {
+            "AR": "دن تشاي"
+         }
+      ]
    },
    {
       "name": "Long",
       "countryCode": "TH",
-      "stateCode": "54"
+      "stateCode": "54",
+      "locales": [
+         {
+            "AR": "طويل"
+         }
+      ]
    },
    {
       "name": "Phrae",
       "countryCode": "TH",
-      "stateCode": "54"
+      "stateCode": "54",
+      "locales": [
+         {
+            "AR": "فراي"
+         }
+      ]
    },
    {
       "name": "Rong Kwang",
       "countryCode": "TH",
-      "stateCode": "54"
+      "stateCode": "54",
+      "locales": [
+         {
+            "AR": "رونغ كوانغ"
+         }
+      ]
    }
 ]

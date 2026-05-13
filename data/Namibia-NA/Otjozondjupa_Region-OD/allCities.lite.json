@@ -2,26 +2,51 @@
    {
       "name": "Grootfontein",
       "countryCode": "NA",
-      "stateCode": "OD"
+      "stateCode": "OD",
+      "locales": [
+         {
+            "AR": "جروتفونتين"
+         }
+      ]
    },
    {
       "name": "Okahandja",
       "countryCode": "NA",
-      "stateCode": "OD"
+      "stateCode": "OD",
+      "locales": [
+         {
+            "AR": "أوكاهانجا"
+         }
+      ]
    },
    {
       "name": "Okakarara",
       "countryCode": "NA",
-      "stateCode": "OD"
+      "stateCode": "OD",
+      "locales": [
+         {
+            "AR": "أوكاكارارا"
+         }
+      ]
    },
    {
       "name": "Otavi",
       "countryCode": "NA",
-      "stateCode": "OD"
+      "stateCode": "OD",
+      "locales": [
+         {
+            "AR": "أوتافي"
+         }
+      ]
    },
    {
       "name": "Otjiwarongo",
       "countryCode": "NA",
-      "stateCode": "OD"
+      "stateCode": "OD",
+      "locales": [
+         {
+            "AR": "أوتجيوارونجو"
+         }
+      ]
    }
 ]

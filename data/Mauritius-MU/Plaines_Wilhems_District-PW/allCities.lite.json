@@ -2,31 +2,61 @@
    {
       "name": "Beau Bassin-Rose Hill",
       "countryCode": "MU",
-      "stateCode": "PW"
+      "stateCode": "PW",
+      "locales": [
+         {
+            "AR": "بو باسين-روز هيل"
+         }
+      ]
    },
    {
       "name": "Curepipe",
       "countryCode": "MU",
-      "stateCode": "PW"
+      "stateCode": "PW",
+      "locales": [
+         {
+            "AR": "كوريبيب"
+         }
+      ]
    },
    {
       "name": "Ebene",
       "countryCode": "MU",
-      "stateCode": "PW"
+      "stateCode": "PW",
+      "locales": [
+         {
+            "AR": "ايبين"
+         }
+      ]
    },
    {
       "name": "Midlands",
       "countryCode": "MU",
-      "stateCode": "PW"
+      "stateCode": "PW",
+      "locales": [
+         {
+            "AR": "ميدلاندز"
+         }
+      ]
    },
    {
       "name": "Quatre Bornes",
       "countryCode": "MU",
-      "stateCode": "PW"
+      "stateCode": "PW",
+      "locales": [
+         {
+            "AR": "كواتر بورنيه"
+         }
+      ]
    },
    {
       "name": "Vacoas",
       "countryCode": "MU",
-      "stateCode": "PW"
+      "stateCode": "PW",
+      "locales": [
+         {
+            "AR": "فاكواس"
+         }
+      ]
    }
 ]

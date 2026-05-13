@@ -2,16 +2,31 @@
    {
       "name": "Chake Chake",
       "countryCode": "TZ",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "تشاك تشاك"
+         }
+      ]
    },
    {
       "name": "Mtambile",
       "countryCode": "TZ",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "متامبيل"
+         }
+      ]
    },
    {
       "name": "Uwelini",
       "countryCode": "TZ",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "أويليني"
+         }
+      ]
    }
 ]

@@ -2,66 +2,131 @@
    {
       "name": "Bettendorf",
       "countryCode": "LU",
-      "stateCode": "DI"
+      "stateCode": "DI",
+      "locales": [
+         {
+            "AR": "بيتندورف"
+         }
+      ]
    },
    {
       "name": "Bourscheid",
       "countryCode": "LU",
-      "stateCode": "DI"
+      "stateCode": "DI",
+      "locales": [
+         {
+            "AR": "بورشيد"
+         }
+      ]
    },
    {
       "name": "Commune de la Vallée de l’Ernz",
       "countryCode": "LU",
-      "stateCode": "DI"
+      "stateCode": "DI",
+      "locales": [
+         {
+            "AR": "كوميون دي لا فالي دي ليرنز"
+         }
+      ]
    },
    {
       "name": "Diekirch",
       "countryCode": "LU",
-      "stateCode": "DI"
+      "stateCode": "DI",
+      "locales": [
+         {
+            "AR": "ديكيرش"
+         }
+      ]
    },
    {
       "name": "Erpeldange",
       "countryCode": "LU",
-      "stateCode": "DI"
+      "stateCode": "DI",
+      "locales": [
+         {
+            "AR": "إربيلدانج"
+         }
+      ]
    },
    {
       "name": "Ettelbruck",
       "countryCode": "LU",
-      "stateCode": "DI"
+      "stateCode": "DI",
+      "locales": [
+         {
+            "AR": "إيتلبروك"
+         }
+      ]
    },
    {
       "name": "Feulen",
       "countryCode": "LU",
-      "stateCode": "DI"
+      "stateCode": "DI",
+      "locales": [
+         {
+            "AR": "فيولين"
+         }
+      ]
    },
    {
       "name": "Medernach",
       "countryCode": "LU",
-      "stateCode": "DI"
+      "stateCode": "DI",
+      "locales": [
+         {
+            "AR": "ميدرناخ"
+         }
+      ]
    },
    {
       "name": "Mertzig",
       "countryCode": "LU",
-      "stateCode": "DI"
+      "stateCode": "DI",
+      "locales": [
+         {
+            "AR": "ميرتزيج"
+         }
+      ]
    },
    {
       "name": "Niederfeulen",
       "countryCode": "LU",
-      "stateCode": "DI"
+      "stateCode": "DI",
+      "locales": [
+         {
+            "AR": "نيدرفولين"
+         }
+      ]
    },
    {
       "name": "Reisdorf",
       "countryCode": "LU",
-      "stateCode": "DI"
+      "stateCode": "DI",
+      "locales": [
+         {
+            "AR": "ريسدورف"
+         }
+      ]
    },
    {
       "name": "Schieren",
       "countryCode": "LU",
-      "stateCode": "DI"
+      "stateCode": "DI",
+      "locales": [
+         {
+            "AR": "شيرين"
+         }
+      ]
    },
    {
       "name": "Warken",
       "countryCode": "LU",
-      "stateCode": "DI"
+      "stateCode": "DI",
+      "locales": [
+         {
+            "AR": "Warken"
+         }
+      ]
    }
 ]

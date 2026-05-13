@@ -2,6 +2,11 @@
    {
       "name": "Anabar",
       "countryCode": "NR",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "أنابار"
+         }
+      ]
    }
 ]

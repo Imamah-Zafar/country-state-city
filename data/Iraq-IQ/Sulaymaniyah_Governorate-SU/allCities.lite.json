@@ -2,21 +2,41 @@
    {
       "name": "As Sulaymānīyah",
       "countryCode": "IQ",
-      "stateCode": "SU"
+      "stateCode": "SU",
+      "locales": [
+         {
+            "AR": "مثل السليمانية"
+         }
+      ]
    },
    {
       "name": "Baynjiwayn",
       "countryCode": "IQ",
-      "stateCode": "SU"
+      "stateCode": "SU",
+      "locales": [
+         {
+            "AR": "باينجيوين"
+         }
+      ]
    },
    {
       "name": "Jamjamāl",
       "countryCode": "IQ",
-      "stateCode": "SU"
+      "stateCode": "SU",
+      "locales": [
+         {
+            "AR": "جمجمال"
+         }
+      ]
    },
    {
       "name": "Ḩalabjah",
       "countryCode": "IQ",
-      "stateCode": "SU"
+      "stateCode": "SU",
+      "locales": [
+         {
+            "AR": "حلبجة"
+         }
+      ]
    }
 ]

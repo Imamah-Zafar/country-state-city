@@ -4,13 +4,23 @@
       "countryCode": "IN",
       "stateCode": "LA",
       "latitude": "34.55765000",
-      "longitude": "76.12622000"
+      "longitude": "76.12622000",
+      "locales": [
+         {
+            "AR": "كارجيل"
+         }
+      ]
    },
    {
       "name": "Leh",
       "countryCode": "IN",
       "stateCode": "LA",
       "latitude": "34.16504000",
-      "longitude": "77.58402000"
+      "longitude": "77.58402000",
+      "locales": [
+         {
+            "AR": "ليه"
+         }
+      ]
    }
 ]

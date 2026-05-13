@@ -2,6 +2,11 @@
    {
       "name": "Aghsu",
       "countryCode": "AZ",
-      "stateCode": "AGU"
+      "stateCode": "AGU",
+      "locales": [
+         {
+            "AR": "اغسو"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Grad",
       "countryCode": "SI",
-      "stateCode": "158"
+      "stateCode": "158",
+      "locales": [
+         {
+            "AR": "خريج"
+         }
+      ]
    }
 ]

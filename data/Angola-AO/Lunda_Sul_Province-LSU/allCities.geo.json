@@ -4,13 +4,23 @@
       "countryCode": "AO",
       "stateCode": "LSU",
       "latitude": "-11.06715000",
-      "longitude": "20.70148000"
+      "longitude": "20.70148000",
+      "locales": [
+         {
+            "AR": "كازاجي"
+         }
+      ]
    },
    {
       "name": "Saurimo",
       "countryCode": "AO",
       "stateCode": "LSU",
       "latitude": "-9.66078000",
-      "longitude": "20.39155000"
+      "longitude": "20.39155000",
+      "locales": [
+         {
+            "AR": "سوريمو"
+         }
+      ]
    }
 ]

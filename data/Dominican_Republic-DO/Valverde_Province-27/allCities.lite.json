@@ -2,46 +2,91 @@
    {
       "name": "Amina",
       "countryCode": "DO",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "أمينة"
+         }
+      ]
    },
    {
       "name": "Esperanza",
       "countryCode": "DO",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "اسبيرانزا"
+         }
+      ]
    },
    {
       "name": "Guatapanal",
       "countryCode": "DO",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "غواتابانيل"
+         }
+      ]
    },
    {
       "name": "Jaibón",
       "countryCode": "DO",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "جايبون"
+         }
+      ]
    },
    {
       "name": "Jicomé",
       "countryCode": "DO",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "جيكومي"
+         }
+      ]
    },
    {
       "name": "La Caya",
       "countryCode": "DO",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "لا كايا"
+         }
+      ]
    },
    {
       "name": "Laguna Salada",
       "countryCode": "DO",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "لاجونا سالادا"
+         }
+      ]
    },
    {
       "name": "Maizal",
       "countryCode": "DO",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "ميزال"
+         }
+      ]
    },
    {
       "name": "Mao",
       "countryCode": "DO",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "ماو"
+         }
+      ]
    }
 ]

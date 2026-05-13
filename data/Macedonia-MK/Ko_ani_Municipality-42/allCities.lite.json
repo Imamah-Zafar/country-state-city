@@ -2,11 +2,21 @@
    {
       "name": "Kochani",
       "countryCode": "MK",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "كوتشاني"
+         }
+      ]
    },
    {
       "name": "Orizari",
       "countryCode": "MK",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "أوريزاري"
+         }
+      ]
    }
 ]

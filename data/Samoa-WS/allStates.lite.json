@@ -2,56 +2,111 @@
    {
       "name": "A'ana",
       "isoCode": "AA",
-      "countryCode": "WS"
+      "countryCode": "WS",
+      "locales": [
+         {
+            "AR": "آنا"
+         }
+      ]
    },
    {
       "name": "Aiga-i-le-Tai",
       "isoCode": "AL",
-      "countryCode": "WS"
+      "countryCode": "WS",
+      "locales": [
+         {
+            "AR": "إيجا إي لو تاي"
+         }
+      ]
    },
    {
       "name": "Atua",
       "isoCode": "AT",
-      "countryCode": "WS"
+      "countryCode": "WS",
+      "locales": [
+         {
+            "AR": "أتوا"
+         }
+      ]
    },
    {
       "name": "Fa'asaleleaga",
       "isoCode": "FA",
-      "countryCode": "WS"
+      "countryCode": "WS",
+      "locales": [
+         {
+            "AR": "فاساليجا"
+         }
+      ]
    },
    {
       "name": "Gaga'emauga",
       "isoCode": "GE",
-      "countryCode": "WS"
+      "countryCode": "WS",
+      "locales": [
+         {
+            "AR": "جاجا إيماوجا"
+         }
+      ]
    },
    {
       "name": "Gaga'ifomauga",
       "isoCode": "GI",
-      "countryCode": "WS"
+      "countryCode": "WS",
+      "locales": [
+         {
+            "AR": "غاغايفوماوجا"
+         }
+      ]
    },
    {
       "name": "Palauli",
       "isoCode": "PA",
-      "countryCode": "WS"
+      "countryCode": "WS",
+      "locales": [
+         {
+            "AR": "بالولي"
+         }
+      ]
    },
    {
       "name": "Satupa'itea",
       "isoCode": "SA",
-      "countryCode": "WS"
+      "countryCode": "WS",
+      "locales": [
+         {
+            "AR": "ساتوبايتيا"
+         }
+      ]
    },
    {
       "name": "Tuamasaga",
       "isoCode": "TU",
-      "countryCode": "WS"
+      "countryCode": "WS",
+      "locales": [
+         {
+            "AR": "تواماساجا"
+         }
+      ]
    },
    {
       "name": "Va'a-o-Fonoti",
       "isoCode": "VF",
-      "countryCode": "WS"
+      "countryCode": "WS",
+      "locales": [
+         {
+            "AR": "فا-أو-فونوتي"
+         }
+      ]
    },
    {
       "name": "Vaisigano",
       "isoCode": "VS",
-      "countryCode": "WS"
+      "countryCode": "WS",
+      "locales": [
+         {
+            "AR": "فايسيجانو"
+         }
+      ]
    }
 ]

@@ -158,8 +158,14 @@ allStates.forEach((state) => {
  * to
  * ["Canillo", "AD", "02", "42.56760000", "1.59756000"]
  */
-const convertJSONToArraysToReduceFileSize = (data: any) => {
-	return data.map((item: any) => Object.values(item))
+const convertJSONToArraysToReduceFileSize = (data: ICity[]) => {
+	return data.map((item) => {
+		if (item.locales && item.locales.length) {
+			return [item.name, item.countryCode, item.stateCode, item.latitude, item.longitude, JSON.stringify(item.locales)];
+		}
+
+		return [item.name, item.countryCode, item.stateCode, item.latitude, item.longitude];
+	});
 };
 
 // convertJSONToArraysToReduceFileSize will reduce file size of city from 16.4Mb(minified, unminified-14.4MB reduced from 24MB) to ~8.1Mb(minified)

@@ -2,416 +2,831 @@
    {
       "name": "Asnæs",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "اسناس"
+         }
+      ]
    },
    {
       "name": "Bjæverskov",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "بيفيرسكوف"
+         }
+      ]
    },
    {
       "name": "Borup",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "بوروب"
+         }
+      ]
    },
    {
       "name": "Dianalund",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "ديانالوند"
+         }
+      ]
    },
    {
       "name": "Ejby",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "اجبي"
+         }
+      ]
    },
    {
       "name": "Faxe",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "فاكس"
+         }
+      ]
    },
    {
       "name": "Faxe Kommune",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "فاكس كومونة"
+         }
+      ]
    },
    {
       "name": "Faxe Ladeplads",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "فاكس لاببلادس"
+         }
+      ]
    },
    {
       "name": "Fensmark",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "فينسمارك"
+         }
+      ]
    },
    {
       "name": "Forlev",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "فورليف"
+         }
+      ]
    },
    {
       "name": "Frederiksberg",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "فريدريكسبيرغ"
+         }
+      ]
    },
    {
       "name": "Fuglebjerg",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "فوجلبجيرج"
+         }
+      ]
    },
    {
       "name": "Greve",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "جريف"
+         }
+      ]
    },
    {
       "name": "Greve Kommune",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "غريف كومونة"
+         }
+      ]
    },
    {
       "name": "Guldborgsund Kommune",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "بلدية جولدبورجسوند"
+         }
+      ]
    },
    {
       "name": "Gundsømagle",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "Gundsømagle"
+         }
+      ]
    },
    {
       "name": "Gørlev",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "جورليف"
+         }
+      ]
    },
    {
       "name": "Haslev",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "هاسليف"
+         }
+      ]
    },
    {
       "name": "Havdrup",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "هافدروب"
+         }
+      ]
    },
    {
       "name": "Holbæk",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "هولباك"
+         }
+      ]
    },
    {
       "name": "Holbæk Kommune",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "هولباك كومونة"
+         }
+      ]
    },
    {
       "name": "Holeby",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "هولبي"
+         }
+      ]
    },
    {
       "name": "Hårlev",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "هارليف"
+         }
+      ]
    },
    {
       "name": "Høng",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "هونغ"
+         }
+      ]
    },
    {
       "name": "Hørve",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "هورف"
+         }
+      ]
    },
    {
       "name": "Jyderup",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "جيديروب"
+         }
+      ]
    },
    {
       "name": "Jyllinge",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "جيلينج"
+         }
+      ]
    },
    {
       "name": "Kalundborg",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "كالوندبورج"
+         }
+      ]
    },
    {
       "name": "Kalundborg Kommune",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "بلدية كالوندبورج"
+         }
+      ]
    },
    {
       "name": "Kirke Hvalsø",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "كيرك هفالسو"
+         }
+      ]
    },
    {
       "name": "Korsør",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "كورسور"
+         }
+      ]
    },
    {
       "name": "Køge",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "كوج"
+         }
+      ]
    },
    {
       "name": "Køge Kommune",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "كومونة كوج"
+         }
+      ]
    },
    {
       "name": "Lejre",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "ليجري"
+         }
+      ]
    },
    {
       "name": "Lejre Kommune",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "ليجر كومونة"
+         }
+      ]
    },
    {
       "name": "Lolland Kommune",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "لولاند كومونة"
+         }
+      ]
    },
    {
       "name": "Maribo",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "ماريبو"
+         }
+      ]
    },
    {
       "name": "Nakskov",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "ناكسكوف"
+         }
+      ]
    },
    {
       "name": "Neder Vindinge",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "نيدر فيندينجي"
+         }
+      ]
    },
    {
       "name": "Nykøbing Falster",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "نيكوبينج فالستر"
+         }
+      ]
    },
    {
       "name": "Nykøbing Sjælland",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "نيكوبنج شيلاند"
+         }
+      ]
    },
    {
       "name": "Nyråd",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "نيراد"
+         }
+      ]
    },
    {
       "name": "Næstved",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "نيستفيد"
+         }
+      ]
    },
    {
       "name": "Næstved Kommune",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "نيستفيد كومونة"
+         }
+      ]
    },
    {
       "name": "Nørre Alslev",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "نوري السليف"
+         }
+      ]
    },
    {
       "name": "Odsherred Kommune",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "كومونة أودشيرد"
+         }
+      ]
    },
    {
       "name": "Osted",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "أوستيد"
+         }
+      ]
    },
    {
       "name": "Præstø",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "صحيح"
+         }
+      ]
    },
    {
       "name": "Ringsted",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "رينجستيد"
+         }
+      ]
    },
    {
       "name": "Ringsted Kommune",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "كومونة رينغستيد"
+         }
+      ]
    },
    {
       "name": "Roskilde",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "روسكيلد"
+         }
+      ]
    },
    {
       "name": "Roskilde Kommune",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "كومونة روسكيلد"
+         }
+      ]
    },
    {
       "name": "Rødby",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "رودبي"
+         }
+      ]
    },
    {
       "name": "Rødbyhavn",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "رودبيهافن"
+         }
+      ]
    },
    {
       "name": "Rødvig",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "رودفيج"
+         }
+      ]
    },
    {
       "name": "Rønnede",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "رونيدي"
+         }
+      ]
    },
    {
       "name": "Sakskøbing",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "ساكسكوبينج"
+         }
+      ]
    },
    {
       "name": "Skælskør",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "سكويلسكور"
+         }
+      ]
    },
    {
       "name": "Slagelse",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "سلاجيلسي"
+         }
+      ]
    },
    {
       "name": "Slagelse Kommune",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "سلاجيلس كومونة"
+         }
+      ]
    },
    {
       "name": "Solrød",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "سولرود"
+         }
+      ]
    },
    {
       "name": "Solrød Kommune",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "سولرود كومونة"
+         }
+      ]
    },
    {
       "name": "Solrød Strand",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "سولرود ستراند"
+         }
+      ]
    },
    {
       "name": "Sorø",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "سورو"
+         }
+      ]
    },
    {
       "name": "Sorø Kommune",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "كومونة سورو"
+         }
+      ]
    },
    {
       "name": "Stege",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "ستيج"
+         }
+      ]
    },
    {
       "name": "Stenlille",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "ستينليل"
+         }
+      ]
    },
    {
       "name": "Stevns Kommune",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "ستيفنز كومونة"
+         }
+      ]
    },
    {
       "name": "Store Heddinge",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "متجر هيدينج"
+         }
+      ]
    },
    {
       "name": "Strøby Egede",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "ستروبي إيجيدي"
+         }
+      ]
    },
    {
       "name": "Stubbekøbing",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "Stubbekøbing"
+         }
+      ]
    },
    {
       "name": "Sundby",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "ساندبي"
+         }
+      ]
    },
    {
       "name": "Svebølle",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "سفيبول"
+         }
+      ]
    },
    {
       "name": "Svinninge",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "سفينينج"
+         }
+      ]
    },
    {
       "name": "Svogerslev",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "سفوجيرسليف"
+         }
+      ]
    },
    {
       "name": "Tune",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "لحن"
+         }
+      ]
    },
    {
       "name": "Tølløse",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "تولوز"
+         }
+      ]
    },
    {
       "name": "Viby",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "فيبي"
+         }
+      ]
    },
    {
       "name": "Vindinge",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "فيندينج"
+         }
+      ]
    },
    {
       "name": "Vipperød",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "فيبيرود"
+         }
+      ]
    },
    {
       "name": "Vordingborg",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "فوردينجبورج"
+         }
+      ]
    },
    {
       "name": "Vordingborg Kommune",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "كومونة فوردينجبورج"
+         }
+      ]
    },
    {
       "name": "Ørslev",
       "countryCode": "DK",
-      "stateCode": "85"
+      "stateCode": "85",
+      "locales": [
+         {
+            "AR": "أورسليف"
+         }
+      ]
    }
 ]

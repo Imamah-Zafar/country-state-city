@@ -4,13 +4,23 @@
       "countryCode": "SR",
       "stateCode": "NI",
       "latitude": "5.92606000",
-      "longitude": "-56.97297000"
+      "longitude": "-56.97297000",
+      "locales": [
+         {
+            "AR": "نيو نيكيري"
+         }
+      ]
    },
    {
       "name": "Wageningen",
       "countryCode": "SR",
       "stateCode": "NI",
       "latitude": "5.76010000",
-      "longitude": "-56.66523000"
+      "longitude": "-56.66523000",
+      "locales": [
+         {
+            "AR": "فاجينينجن"
+         }
+      ]
    }
 ]

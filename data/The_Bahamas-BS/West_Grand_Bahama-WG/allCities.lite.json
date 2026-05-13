@@ -2,6 +2,11 @@
    {
       "name": "West End",
       "countryCode": "BS",
-      "stateCode": "WG"
+      "stateCode": "WG",
+      "locales": [
+         {
+            "AR": "نهاية الغرب"
+         }
+      ]
    }
 ]

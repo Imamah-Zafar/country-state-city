@@ -2,76 +2,151 @@
    {
       "name": "Camargo",
       "countryCode": "BO",
-      "stateCode": "H"
+      "stateCode": "H",
+      "locales": [
+         {
+            "AR": "كامارغو"
+         }
+      ]
    },
    {
       "name": "Monteagudo",
       "countryCode": "BO",
-      "stateCode": "H"
+      "stateCode": "H",
+      "locales": [
+         {
+            "AR": "مونتيجودو"
+         }
+      ]
    },
    {
       "name": "Padilla",
       "countryCode": "BO",
-      "stateCode": "H"
+      "stateCode": "H",
+      "locales": [
+         {
+            "AR": "باديلا"
+         }
+      ]
    },
    {
       "name": "Provincia Azurduy",
       "countryCode": "BO",
-      "stateCode": "H"
+      "stateCode": "H",
+      "locales": [
+         {
+            "AR": "مقاطعة أزوردوي"
+         }
+      ]
    },
    {
       "name": "Provincia Belisario Boeto",
       "countryCode": "BO",
-      "stateCode": "H"
+      "stateCode": "H",
+      "locales": [
+         {
+            "AR": "مقاطعة بيليساريو بويتو"
+         }
+      ]
    },
    {
       "name": "Provincia Hernando Siles",
       "countryCode": "BO",
-      "stateCode": "H"
+      "stateCode": "H",
+      "locales": [
+         {
+            "AR": "مقاطعة هيرناندو سيليس"
+         }
+      ]
    },
    {
       "name": "Provincia Luis Calvo",
       "countryCode": "BO",
-      "stateCode": "H"
+      "stateCode": "H",
+      "locales": [
+         {
+            "AR": "مقاطعة لويس كالفو"
+         }
+      ]
    },
    {
       "name": "Provincia Nor Cinti",
       "countryCode": "BO",
-      "stateCode": "H"
+      "stateCode": "H",
+      "locales": [
+         {
+            "AR": "بروفينسيا نور سينتي"
+         }
+      ]
    },
    {
       "name": "Provincia Oropeza",
       "countryCode": "BO",
-      "stateCode": "H"
+      "stateCode": "H",
+      "locales": [
+         {
+            "AR": "مقاطعة أوروبيزا"
+         }
+      ]
    },
    {
       "name": "Provincia Sud Cinti",
       "countryCode": "BO",
-      "stateCode": "H"
+      "stateCode": "H",
+      "locales": [
+         {
+            "AR": "مقاطعة سود سينتي"
+         }
+      ]
    },
    {
       "name": "Provincia Tomina",
       "countryCode": "BO",
-      "stateCode": "H"
+      "stateCode": "H",
+      "locales": [
+         {
+            "AR": "مقاطعة تومينا"
+         }
+      ]
    },
    {
       "name": "Provincia Yamparáez",
       "countryCode": "BO",
-      "stateCode": "H"
+      "stateCode": "H",
+      "locales": [
+         {
+            "AR": "مقاطعة يامبارايز"
+         }
+      ]
    },
    {
       "name": "Provincia Zudáñez",
       "countryCode": "BO",
-      "stateCode": "H"
+      "stateCode": "H",
+      "locales": [
+         {
+            "AR": "مقاطعة زودانيز"
+         }
+      ]
    },
    {
       "name": "Sucre",
       "countryCode": "BO",
-      "stateCode": "H"
+      "stateCode": "H",
+      "locales": [
+         {
+            "AR": "سوكري"
+         }
+      ]
    },
    {
       "name": "Tarabuco",
       "countryCode": "BO",
-      "stateCode": "H"
+      "stateCode": "H",
+      "locales": [
+         {
+            "AR": "تارابوكو"
+         }
+      ]
    }
 ]

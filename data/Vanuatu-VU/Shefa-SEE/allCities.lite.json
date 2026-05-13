@@ -2,6 +2,11 @@
    {
       "name": "Port-Vila",
       "countryCode": "VU",
-      "stateCode": "SEE"
+      "stateCode": "SEE",
+      "locales": [
+         {
+            "AR": "بورت فيلا"
+         }
+      ]
    }
 ]

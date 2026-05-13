@@ -4,27 +4,47 @@
       "countryCode": "NI",
       "stateCode": "GR",
       "latitude": "11.87631000",
-      "longitude": "-86.05184000"
+      "longitude": "-86.05184000",
+      "locales": [
+         {
+            "AR": "ديريومو"
+         }
+      ]
    },
    {
       "name": "Diriá",
       "countryCode": "NI",
       "stateCode": "GR",
       "latitude": "11.88420000",
-      "longitude": "-86.05508000"
+      "longitude": "-86.05508000",
+      "locales": [
+         {
+            "AR": "ديريا"
+         }
+      ]
    },
    {
       "name": "Granada",
       "countryCode": "NI",
       "stateCode": "GR",
       "latitude": "11.92988000",
-      "longitude": "-85.95602000"
+      "longitude": "-85.95602000",
+      "locales": [
+         {
+            "AR": "غرناطة"
+         }
+      ]
    },
    {
       "name": "Nandaime",
       "countryCode": "NI",
       "stateCode": "GR",
       "latitude": "11.75696000",
-      "longitude": "-86.05286000"
+      "longitude": "-86.05286000",
+      "locales": [
+         {
+            "AR": "ناندايمي"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Undurkhaan",
       "countryCode": "MN",
-      "stateCode": "039"
+      "stateCode": "039",
+      "locales": [
+         {
+            "AR": "أوندرخان"
+         }
+      ]
    }
 ]

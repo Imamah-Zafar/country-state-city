@@ -2,31 +2,61 @@
    {
       "name": "Caruru",
       "countryCode": "CO",
-      "stateCode": "VAU"
+      "stateCode": "VAU",
+      "locales": [
+         {
+            "AR": "كارورو"
+         }
+      ]
    },
    {
       "name": "Mitú",
       "countryCode": "CO",
-      "stateCode": "VAU"
+      "stateCode": "VAU",
+      "locales": [
+         {
+            "AR": "ميتو"
+         }
+      ]
    },
    {
       "name": "Pacoa",
       "countryCode": "CO",
-      "stateCode": "VAU"
+      "stateCode": "VAU",
+      "locales": [
+         {
+            "AR": "باكوا"
+         }
+      ]
    },
    {
       "name": "Papunaua",
       "countryCode": "CO",
-      "stateCode": "VAU"
+      "stateCode": "VAU",
+      "locales": [
+         {
+            "AR": "بابونوا"
+         }
+      ]
    },
    {
       "name": "Taraira",
       "countryCode": "CO",
-      "stateCode": "VAU"
+      "stateCode": "VAU",
+      "locales": [
+         {
+            "AR": "تاريرا"
+         }
+      ]
    },
    {
       "name": "Yavaraté",
       "countryCode": "CO",
-      "stateCode": "VAU"
+      "stateCode": "VAU",
+      "locales": [
+         {
+            "AR": "يافاراتي"
+         }
+      ]
    }
 ]

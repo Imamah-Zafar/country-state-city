@@ -2,6 +2,11 @@
    {
       "name": "Naifaru",
       "countryCode": "MV",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "نايفارو"
+         }
+      ]
    }
 ]

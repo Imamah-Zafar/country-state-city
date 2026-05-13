@@ -2,26 +2,51 @@
    {
       "name": "Condega",
       "countryCode": "NI",
-      "stateCode": "ES"
+      "stateCode": "ES",
+      "locales": [
+         {
+            "AR": "كونديجا"
+         }
+      ]
    },
    {
       "name": "Estelí",
       "countryCode": "NI",
-      "stateCode": "ES"
+      "stateCode": "ES",
+      "locales": [
+         {
+            "AR": "إستيلي"
+         }
+      ]
    },
    {
       "name": "La Trinidad",
       "countryCode": "NI",
-      "stateCode": "ES"
+      "stateCode": "ES",
+      "locales": [
+         {
+            "AR": "لا ترينيداد"
+         }
+      ]
    },
    {
       "name": "Pueblo Nuevo",
       "countryCode": "NI",
-      "stateCode": "ES"
+      "stateCode": "ES",
+      "locales": [
+         {
+            "AR": "بويبلو نويفو"
+         }
+      ]
    },
    {
       "name": "San Juan de Limay",
       "countryCode": "NI",
-      "stateCode": "ES"
+      "stateCode": "ES",
+      "locales": [
+         {
+            "AR": "سان خوان دي ليماي"
+         }
+      ]
    }
 ]

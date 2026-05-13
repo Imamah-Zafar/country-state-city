@@ -4,41 +4,71 @@
       "countryCode": "SD",
       "stateCode": "NO",
       "latitude": "18.05000000",
-      "longitude": "30.95000000"
+      "longitude": "30.95000000",
+      "locales": [
+         {
+            "AR": "الضبة"
+         }
+      ]
    },
    {
       "name": "Argo",
       "countryCode": "SD",
       "stateCode": "NO",
       "latitude": "19.51667000",
-      "longitude": "30.41667000"
+      "longitude": "30.41667000",
+      "locales": [
+         {
+            "AR": "أرغو"
+         }
+      ]
    },
    {
       "name": "Dongola",
       "countryCode": "SD",
       "stateCode": "NO",
       "latitude": "19.18163000",
-      "longitude": "30.47689000"
+      "longitude": "30.47689000",
+      "locales": [
+         {
+            "AR": "دنقلا"
+         }
+      ]
    },
    {
       "name": "Karmah an Nuzul",
       "countryCode": "SD",
       "stateCode": "NO",
       "latitude": "19.63333000",
-      "longitude": "30.41667000"
+      "longitude": "30.41667000",
+      "locales": [
+         {
+            "AR": "كرمة النزول"
+         }
+      ]
    },
    {
       "name": "Kuraymah",
       "countryCode": "SD",
       "stateCode": "NO",
       "latitude": "18.55000000",
-      "longitude": "31.85000000"
+      "longitude": "31.85000000",
+      "locales": [
+         {
+            "AR": "كريمة"
+         }
+      ]
    },
    {
       "name": "Merowe",
       "countryCode": "SD",
       "stateCode": "NO",
       "latitude": "18.47036000",
-      "longitude": "31.81126000"
+      "longitude": "31.81126000",
+      "locales": [
+         {
+            "AR": "مروي"
+         }
+      ]
    }
 ]

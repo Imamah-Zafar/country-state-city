@@ -2,31 +2,61 @@
    {
       "name": "Aïn Arnat",
       "countryCode": "DZ",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "عين ارنات"
+         }
+      ]
    },
    {
       "name": "BABOR - VILLE",
       "countryCode": "DZ",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "بابور - فيل"
+         }
+      ]
    },
    {
       "name": "Bougaa",
       "countryCode": "DZ",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "بوقاعة"
+         }
+      ]
    },
    {
       "name": "El Eulma",
       "countryCode": "DZ",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "العلمة"
+         }
+      ]
    },
    {
       "name": "Salah Bey",
       "countryCode": "DZ",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "صلاح بك"
+         }
+      ]
    },
    {
       "name": "Sétif",
       "countryCode": "DZ",
-      "stateCode": "19"
+      "stateCode": "19",
+      "locales": [
+         {
+            "AR": "سطيف"
+         }
+      ]
    }
 ]

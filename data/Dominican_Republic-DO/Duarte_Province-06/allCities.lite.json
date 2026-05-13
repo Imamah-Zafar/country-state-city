@@ -2,41 +2,81 @@
    {
       "name": "Agua Santa del Yuna",
       "countryCode": "DO",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "أغوا سانتا ديل يونا"
+         }
+      ]
    },
    {
       "name": "Arenoso",
       "countryCode": "DO",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "أرينوسو"
+         }
+      ]
    },
    {
       "name": "Castillo",
       "countryCode": "DO",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "كاستيلو"
+         }
+      ]
    },
    {
       "name": "Hostos",
       "countryCode": "DO",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "هوستوس"
+         }
+      ]
    },
    {
       "name": "Las Guáranas",
       "countryCode": "DO",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "لاس جواراناس"
+         }
+      ]
    },
    {
       "name": "Pimentel",
       "countryCode": "DO",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "بيمنتل"
+         }
+      ]
    },
    {
       "name": "San Francisco de Macorís",
       "countryCode": "DO",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "سان فرانسيسكو دي ماكوريس"
+         }
+      ]
    },
    {
       "name": "Villa Riva",
       "countryCode": "DO",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "فيلا ريفا"
+         }
+      ]
    }
 ]

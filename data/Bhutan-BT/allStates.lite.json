@@ -2,96 +2,191 @@
    {
       "name": "Paro District",
       "isoCode": "11",
-      "countryCode": "BT"
+      "countryCode": "BT",
+      "locales": [
+         {
+            "AR": "منطقة بارو"
+         }
+      ]
    },
    {
       "name": "Chukha District",
       "isoCode": "12",
-      "countryCode": "BT"
+      "countryCode": "BT",
+      "locales": [
+         {
+            "AR": "منطقة تشوخا"
+         }
+      ]
    },
    {
       "name": "Haa District",
       "isoCode": "13",
-      "countryCode": "BT"
+      "countryCode": "BT",
+      "locales": [
+         {
+            "AR": "منطقة ها"
+         }
+      ]
    },
    {
       "name": "Samtse District",
       "isoCode": "14",
-      "countryCode": "BT"
+      "countryCode": "BT",
+      "locales": [
+         {
+            "AR": "منطقة سامتسه"
+         }
+      ]
    },
    {
       "name": "Thimphu District",
       "isoCode": "15",
-      "countryCode": "BT"
+      "countryCode": "BT",
+      "locales": [
+         {
+            "AR": "منطقة تيمفو"
+         }
+      ]
    },
    {
       "name": "Tsirang District",
       "isoCode": "21",
-      "countryCode": "BT"
+      "countryCode": "BT",
+      "locales": [
+         {
+            "AR": "منطقة تسيرانج"
+         }
+      ]
    },
    {
       "name": "Dagana District",
       "isoCode": "22",
-      "countryCode": "BT"
+      "countryCode": "BT",
+      "locales": [
+         {
+            "AR": "منطقة دجانة"
+         }
+      ]
    },
    {
       "name": "Punakha District",
       "isoCode": "23",
-      "countryCode": "BT"
+      "countryCode": "BT",
+      "locales": [
+         {
+            "AR": "منطقة بوناخا"
+         }
+      ]
    },
    {
       "name": "Wangdue Phodrang District",
       "isoCode": "24",
-      "countryCode": "BT"
+      "countryCode": "BT",
+      "locales": [
+         {
+            "AR": "منطقة وانغدو فودرانغ"
+         }
+      ]
    },
    {
       "name": "Sarpang District",
       "isoCode": "31",
-      "countryCode": "BT"
+      "countryCode": "BT",
+      "locales": [
+         {
+            "AR": "منطقة ساربانج"
+         }
+      ]
    },
    {
       "name": "Trongsa District",
       "isoCode": "32",
-      "countryCode": "BT"
+      "countryCode": "BT",
+      "locales": [
+         {
+            "AR": "منطقة ترونجسا"
+         }
+      ]
    },
    {
       "name": "Bumthang District",
       "isoCode": "33",
-      "countryCode": "BT"
+      "countryCode": "BT",
+      "locales": [
+         {
+            "AR": "منطقة بومثانج"
+         }
+      ]
    },
    {
       "name": "Zhemgang District",
       "isoCode": "34",
-      "countryCode": "BT"
+      "countryCode": "BT",
+      "locales": [
+         {
+            "AR": "منطقة زيمجانج"
+         }
+      ]
    },
    {
       "name": "Trashigang District",
       "isoCode": "41",
-      "countryCode": "BT"
+      "countryCode": "BT",
+      "locales": [
+         {
+            "AR": "منطقة تراشيجانج"
+         }
+      ]
    },
    {
       "name": "Mongar District",
       "isoCode": "42",
-      "countryCode": "BT"
+      "countryCode": "BT",
+      "locales": [
+         {
+            "AR": "منطقة مونجار"
+         }
+      ]
    },
    {
       "name": "Pemagatshel District",
       "isoCode": "43",
-      "countryCode": "BT"
+      "countryCode": "BT",
+      "locales": [
+         {
+            "AR": "منطقة بيماغاتشيل"
+         }
+      ]
    },
    {
       "name": "Lhuntse District",
       "isoCode": "44",
-      "countryCode": "BT"
+      "countryCode": "BT",
+      "locales": [
+         {
+            "AR": "منطقة لونتسي"
+         }
+      ]
    },
    {
       "name": "Samdrup Jongkhar District",
       "isoCode": "45",
-      "countryCode": "BT"
+      "countryCode": "BT",
+      "locales": [
+         {
+            "AR": "منطقة سامدروب جونغخار"
+         }
+      ]
    },
    {
       "name": "Gasa District",
       "isoCode": "GA",
-      "countryCode": "BT"
+      "countryCode": "BT",
+      "locales": [
+         {
+            "AR": "منطقة غازا"
+         }
+      ]
    }
 ]

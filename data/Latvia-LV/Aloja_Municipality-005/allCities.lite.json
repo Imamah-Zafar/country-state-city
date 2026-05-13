@@ -2,11 +2,21 @@
    {
       "name": "Aloja",
       "countryCode": "LV",
-      "stateCode": "005"
+      "stateCode": "005",
+      "locales": [
+         {
+            "AR": "ألوجا"
+         }
+      ]
    },
    {
       "name": "Staicele",
       "countryCode": "LV",
-      "stateCode": "005"
+      "stateCode": "005",
+      "locales": [
+         {
+            "AR": "ستايسيلي"
+         }
+      ]
    }
 ]

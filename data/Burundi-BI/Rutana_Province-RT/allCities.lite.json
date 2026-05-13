@@ -2,6 +2,11 @@
    {
       "name": "Rutana",
       "countryCode": "BI",
-      "stateCode": "RT"
+      "stateCode": "RT",
+      "locales": [
+         {
+            "AR": "روتانا"
+         }
+      ]
    }
 ]

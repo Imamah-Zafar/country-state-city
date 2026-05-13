@@ -2,6 +2,11 @@
    {
       "name": "Harar",
       "countryCode": "ET",
-      "stateCode": "HA"
+      "stateCode": "HA",
+      "locales": [
+         {
+            "AR": "هرار"
+         }
+      ]
    }
 ]

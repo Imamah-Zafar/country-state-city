@@ -2,71 +2,141 @@
    {
       "name": "10th of Ramadan",
       "countryCode": "EG",
-      "stateCode": "SHR"
+      "stateCode": "SHR",
+      "locales": [
+         {
+            "AR": "العاشر من رمضان"
+         }
+      ]
    },
    {
       "name": "Al Qurein",
       "countryCode": "EG",
-      "stateCode": "SHR"
+      "stateCode": "SHR",
+      "locales": [
+         {
+            "AR": "القرين"
+         }
+      ]
    },
    {
       "name": "Awlad Saqr",
       "countryCode": "EG",
-      "stateCode": "SHR"
+      "stateCode": "SHR",
+      "locales": [
+         {
+            "AR": "اولاد صقر"
+         }
+      ]
    },
    {
       "name": "Bilbeis",
       "countryCode": "EG",
-      "stateCode": "SHR"
+      "stateCode": "SHR",
+      "locales": [
+         {
+            "AR": "بلبيس"
+         }
+      ]
    },
    {
       "name": "Diyarb Negm",
       "countryCode": "EG",
-      "stateCode": "SHR"
+      "stateCode": "SHR",
+      "locales": [
+         {
+            "AR": "ديرب نجم"
+         }
+      ]
    },
    {
       "name": "El Husseiniya",
       "countryCode": "EG",
-      "stateCode": "SHR"
+      "stateCode": "SHR",
+      "locales": [
+         {
+            "AR": "الحسينية"
+         }
+      ]
    },
    {
       "name": "Faqous",
       "countryCode": "EG",
-      "stateCode": "SHR"
+      "stateCode": "SHR",
+      "locales": [
+         {
+            "AR": "فاقوس"
+         }
+      ]
    },
    {
       "name": "Hihya",
       "countryCode": "EG",
-      "stateCode": "SHR"
+      "stateCode": "SHR",
+      "locales": [
+         {
+            "AR": "هيهيا"
+         }
+      ]
    },
    {
       "name": "Kafr Saqr",
       "countryCode": "EG",
-      "stateCode": "SHR"
+      "stateCode": "SHR",
+      "locales": [
+         {
+            "AR": "كفر صقر"
+         }
+      ]
    },
    {
       "name": "Markaz Abū Ḩammād",
       "countryCode": "EG",
-      "stateCode": "SHR"
+      "stateCode": "SHR",
+      "locales": [
+         {
+            "AR": "مركز أبو حماد"
+         }
+      ]
    },
    {
       "name": "Mashtoul El Souk",
       "countryCode": "EG",
-      "stateCode": "SHR"
+      "stateCode": "SHR",
+      "locales": [
+         {
+            "AR": "مشتول السوق"
+         }
+      ]
    },
    {
       "name": "Minya El Qamh",
       "countryCode": "EG",
-      "stateCode": "SHR"
+      "stateCode": "SHR",
+      "locales": [
+         {
+            "AR": "منية القمح"
+         }
+      ]
    },
    {
       "name": "New Salhia",
       "countryCode": "EG",
-      "stateCode": "SHR"
+      "stateCode": "SHR",
+      "locales": [
+         {
+            "AR": "الصالحية الجديدة"
+         }
+      ]
    },
    {
       "name": "Zagazig",
       "countryCode": "EG",
-      "stateCode": "SHR"
+      "stateCode": "SHR",
+      "locales": [
+         {
+            "AR": "الزقازيق"
+         }
+      ]
    }
 ]

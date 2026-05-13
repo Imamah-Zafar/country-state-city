@@ -2,11 +2,21 @@
    {
       "name": "Choibalsan",
       "countryCode": "MN",
-      "stateCode": "061"
+      "stateCode": "061",
+      "locales": [
+         {
+            "AR": "تشويبالسان"
+         }
+      ]
    },
    {
       "name": "Ereencav",
       "countryCode": "MN",
-      "stateCode": "061"
+      "stateCode": "061",
+      "locales": [
+         {
+            "AR": "إرينكاف"
+         }
+      ]
    }
 ]

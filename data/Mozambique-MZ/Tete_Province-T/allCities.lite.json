@@ -2,6 +2,11 @@
    {
       "name": "Tete",
       "countryCode": "MZ",
-      "stateCode": "T"
+      "stateCode": "T",
+      "locales": [
+         {
+            "AR": "تيتي"
+         }
+      ]
    }
 ]

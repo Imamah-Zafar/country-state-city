@@ -2,131 +2,261 @@
    {
       "name": "Belgrade",
       "isoCode": "00",
-      "countryCode": "RS"
+      "countryCode": "RS",
+      "locales": [
+         {
+            "AR": "بلغراد"
+         }
+      ]
    },
    {
       "name": "North Bačka District",
       "isoCode": "01",
-      "countryCode": "RS"
+      "countryCode": "RS",
+      "locales": [
+         {
+            "AR": "منطقة شمال باتشكا"
+         }
+      ]
    },
    {
       "name": "Central Banat District",
       "isoCode": "02",
-      "countryCode": "RS"
+      "countryCode": "RS",
+      "locales": [
+         {
+            "AR": "منطقة البنات الوسطى"
+         }
+      ]
    },
    {
       "name": "North Banat District",
       "isoCode": "03",
-      "countryCode": "RS"
+      "countryCode": "RS",
+      "locales": [
+         {
+            "AR": "منطقة شمال البنات"
+         }
+      ]
    },
    {
       "name": "South Banat District",
       "isoCode": "04",
-      "countryCode": "RS"
+      "countryCode": "RS",
+      "locales": [
+         {
+            "AR": "منطقة بنات الجنوبية"
+         }
+      ]
    },
    {
       "name": "West Bačka District",
       "isoCode": "05",
-      "countryCode": "RS"
+      "countryCode": "RS",
+      "locales": [
+         {
+            "AR": "منطقة غرب باتشكا"
+         }
+      ]
    },
    {
       "name": "South Bačka District",
       "isoCode": "06",
-      "countryCode": "RS"
+      "countryCode": "RS",
+      "locales": [
+         {
+            "AR": "منطقة جنوب باتشكا"
+         }
+      ]
    },
    {
       "name": "Srem District",
       "isoCode": "07",
-      "countryCode": "RS"
+      "countryCode": "RS",
+      "locales": [
+         {
+            "AR": "منطقة سريم"
+         }
+      ]
    },
    {
       "name": "Mačva District",
       "isoCode": "08",
-      "countryCode": "RS"
+      "countryCode": "RS",
+      "locales": [
+         {
+            "AR": "منطقة ماتشفا"
+         }
+      ]
    },
    {
       "name": "Kolubara District",
       "isoCode": "09",
-      "countryCode": "RS"
+      "countryCode": "RS",
+      "locales": [
+         {
+            "AR": "منطقة كولوبارا"
+         }
+      ]
    },
    {
       "name": "Podunavlje District",
       "isoCode": "10",
-      "countryCode": "RS"
+      "countryCode": "RS",
+      "locales": [
+         {
+            "AR": "منطقة بودونافلي"
+         }
+      ]
    },
    {
       "name": "Braničevo District",
       "isoCode": "11",
-      "countryCode": "RS"
+      "countryCode": "RS",
+      "locales": [
+         {
+            "AR": "منطقة برانيتشيفو"
+         }
+      ]
    },
    {
       "name": "Šumadija District",
       "isoCode": "12",
-      "countryCode": "RS"
+      "countryCode": "RS",
+      "locales": [
+         {
+            "AR": "منطقة شماديجا"
+         }
+      ]
    },
    {
       "name": "Pomoravlje District",
       "isoCode": "13",
-      "countryCode": "RS"
+      "countryCode": "RS",
+      "locales": [
+         {
+            "AR": "منطقة بومورافلي"
+         }
+      ]
    },
    {
       "name": "Bor District",
       "isoCode": "14",
-      "countryCode": "RS"
+      "countryCode": "RS",
+      "locales": [
+         {
+            "AR": "منطقة بور"
+         }
+      ]
    },
    {
       "name": "Zaječar District",
       "isoCode": "15",
-      "countryCode": "RS"
+      "countryCode": "RS",
+      "locales": [
+         {
+            "AR": "منطقة زايجار"
+         }
+      ]
    },
    {
       "name": "Zlatibor District",
       "isoCode": "16",
-      "countryCode": "RS"
+      "countryCode": "RS",
+      "locales": [
+         {
+            "AR": "منطقة زلاتيبور"
+         }
+      ]
    },
    {
       "name": "Moravica District",
       "isoCode": "17",
-      "countryCode": "RS"
+      "countryCode": "RS",
+      "locales": [
+         {
+            "AR": "منطقة مورافيكا"
+         }
+      ]
    },
    {
       "name": "Raška District",
       "isoCode": "18",
-      "countryCode": "RS"
+      "countryCode": "RS",
+      "locales": [
+         {
+            "AR": "منطقة راسكا"
+         }
+      ]
    },
    {
       "name": "Rasina District",
       "isoCode": "19",
-      "countryCode": "RS"
+      "countryCode": "RS",
+      "locales": [
+         {
+            "AR": "منطقة راسينا"
+         }
+      ]
    },
    {
       "name": "Nišava District",
       "isoCode": "20",
-      "countryCode": "RS"
+      "countryCode": "RS",
+      "locales": [
+         {
+            "AR": "منطقة نيشافا"
+         }
+      ]
    },
    {
       "name": "Toplica District",
       "isoCode": "21",
-      "countryCode": "RS"
+      "countryCode": "RS",
+      "locales": [
+         {
+            "AR": "منطقة توبليكا"
+         }
+      ]
    },
    {
       "name": "Pirot District",
       "isoCode": "22",
-      "countryCode": "RS"
+      "countryCode": "RS",
+      "locales": [
+         {
+            "AR": "منطقة بيروت"
+         }
+      ]
    },
    {
       "name": "Jablanica District",
       "isoCode": "23",
-      "countryCode": "RS"
+      "countryCode": "RS",
+      "locales": [
+         {
+            "AR": "منطقة يابلانيكا"
+         }
+      ]
    },
    {
       "name": "Pčinja District",
       "isoCode": "24",
-      "countryCode": "RS"
+      "countryCode": "RS",
+      "locales": [
+         {
+            "AR": "منطقة بيجينيا"
+         }
+      ]
    },
    {
       "name": "Vojvodina",
       "isoCode": "VO",
-      "countryCode": "RS"
+      "countryCode": "RS",
+      "locales": [
+         {
+            "AR": "فويفودينا"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Ribeira Brava",
       "countryCode": "CV",
-      "stateCode": "RB"
+      "stateCode": "RB",
+      "locales": [
+         {
+            "AR": "ريبيرا برافا"
+         }
+      ]
    }
 ]

@@ -4,13 +4,23 @@
       "countryCode": "MK",
       "stateCode": "35",
       "latitude": "42.07238000",
-      "longitude": "21.12367000"
+      "longitude": "21.12367000",
+      "locales": [
+         {
+            "AR": "جيغونوفسي"
+         }
+      ]
    },
    {
       "name": "Vratnica",
       "countryCode": "MK",
       "stateCode": "35",
       "latitude": "42.14333000",
-      "longitude": "21.11694000"
+      "longitude": "21.11694000",
+      "locales": [
+         {
+            "AR": "فراتنيتسا"
+         }
+      ]
    }
 ]

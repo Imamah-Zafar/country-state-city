@@ -2,36 +2,71 @@
    {
       "name": "Baguia",
       "countryCode": "TL",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "باجويا"
+         }
+      ]
    },
    {
       "name": "Baucau",
       "countryCode": "TL",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "باوكاو"
+         }
+      ]
    },
    {
       "name": "Baukau",
       "countryCode": "TL",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "باوكاو"
+         }
+      ]
    },
    {
       "name": "Laga",
       "countryCode": "TL",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "لاجا"
+         }
+      ]
    },
    {
       "name": "Quelicai",
       "countryCode": "TL",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "كويليكاي"
+         }
+      ]
    },
    {
       "name": "Vemasse",
       "countryCode": "TL",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "فيماسي"
+         }
+      ]
    },
    {
       "name": "Venilale",
       "countryCode": "TL",
-      "stateCode": "BA"
+      "stateCode": "BA",
+      "locales": [
+         {
+            "AR": "فينيلال"
+         }
+      ]
    }
 ]

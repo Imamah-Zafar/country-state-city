@@ -2,21 +2,41 @@
    {
       "name": "Cumaribo",
       "countryCode": "CO",
-      "stateCode": "VID"
+      "stateCode": "VID",
+      "locales": [
+         {
+            "AR": "كوماريبو"
+         }
+      ]
    },
    {
       "name": "La Primavera",
       "countryCode": "CO",
-      "stateCode": "VID"
+      "stateCode": "VID",
+      "locales": [
+         {
+            "AR": "لا بريمافيرا"
+         }
+      ]
    },
    {
       "name": "Puerto Carreño",
       "countryCode": "CO",
-      "stateCode": "VID"
+      "stateCode": "VID",
+      "locales": [
+         {
+            "AR": "بويرتو كارينيو"
+         }
+      ]
    },
    {
       "name": "Santa Rosalia",
       "countryCode": "CO",
-      "stateCode": "VID"
+      "stateCode": "VID",
+      "locales": [
+         {
+            "AR": "سانتا روزاليا"
+         }
+      ]
    }
 ]

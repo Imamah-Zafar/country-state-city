@@ -4,55 +4,95 @@
       "countryCode": "MU",
       "stateCode": "SA",
       "latitude": "-20.46278000",
-      "longitude": "57.57889000"
+      "longitude": "57.57889000",
+      "locales": [
+         {
+            "AR": "معسكر ديابل"
+         }
+      ]
    },
    {
       "name": "Chamouny",
       "countryCode": "MU",
       "stateCode": "SA",
       "latitude": "-20.48222000",
-      "longitude": "57.46611000"
+      "longitude": "57.46611000",
+      "locales": [
+         {
+            "AR": "شموني"
+         }
+      ]
    },
    {
       "name": "Chemin Grenier",
       "countryCode": "MU",
       "stateCode": "SA",
       "latitude": "-20.48722000",
-      "longitude": "57.46556000"
+      "longitude": "57.46556000",
+      "locales": [
+         {
+            "AR": "كيمين جرينير"
+         }
+      ]
    },
    {
       "name": "Grand Bois",
       "countryCode": "MU",
       "stateCode": "SA",
       "latitude": "-20.41889000",
-      "longitude": "57.54417000"
+      "longitude": "57.54417000",
+      "locales": [
+         {
+            "AR": "جراند بوا"
+         }
+      ]
    },
    {
       "name": "Rivière des Anguilles",
       "countryCode": "MU",
       "stateCode": "SA",
       "latitude": "-20.48528000",
-      "longitude": "57.55083000"
+      "longitude": "57.55083000",
+      "locales": [
+         {
+            "AR": "نهر أنغيل"
+         }
+      ]
    },
    {
       "name": "Saint Aubin",
       "countryCode": "MU",
       "stateCode": "SA",
       "latitude": "-20.49600000",
-      "longitude": "57.55000000"
+      "longitude": "57.55000000",
+      "locales": [
+         {
+            "AR": "القديس أوبين"
+         }
+      ]
    },
    {
       "name": "Souillac",
       "countryCode": "MU",
       "stateCode": "SA",
       "latitude": "-20.51667000",
-      "longitude": "57.51667000"
+      "longitude": "57.51667000",
+      "locales": [
+         {
+            "AR": "سويلاك"
+         }
+      ]
    },
    {
       "name": "Surinam",
       "countryCode": "MU",
       "stateCode": "SA",
       "latitude": "-20.50972000",
-      "longitude": "57.50528000"
+      "longitude": "57.50528000",
+      "locales": [
+         {
+            "AR": "سورينام"
+         }
+      ]
    }
 ]

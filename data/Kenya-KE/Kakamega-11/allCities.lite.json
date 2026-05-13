@@ -2,16 +2,31 @@
    {
       "name": "Butere",
       "countryCode": "KE",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "بوتير"
+         }
+      ]
    },
    {
       "name": "Kakamega",
       "countryCode": "KE",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "كاكاميجا"
+         }
+      ]
    },
    {
       "name": "Mumias",
       "countryCode": "KE",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "مومياس"
+         }
+      ]
    }
 ]

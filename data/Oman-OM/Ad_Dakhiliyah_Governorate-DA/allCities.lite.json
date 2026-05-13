@@ -2,31 +2,61 @@
    {
       "name": "Adam",
       "countryCode": "OM",
-      "stateCode": "DA"
+      "stateCode": "DA",
+      "locales": [
+         {
+            "AR": "آدم"
+         }
+      ]
    },
    {
       "name": "Bahlā’",
       "countryCode": "OM",
-      "stateCode": "DA"
+      "stateCode": "DA",
+      "locales": [
+         {
+            "AR": "بهلاء"
+         }
+      ]
    },
    {
       "name": "Bidbid",
       "countryCode": "OM",
-      "stateCode": "DA"
+      "stateCode": "DA",
+      "locales": [
+         {
+            "AR": "بدبد"
+         }
+      ]
    },
    {
       "name": "Izkī",
       "countryCode": "OM",
-      "stateCode": "DA"
+      "stateCode": "DA",
+      "locales": [
+         {
+            "AR": "إزكي"
+         }
+      ]
    },
    {
       "name": "Nizwá",
       "countryCode": "OM",
-      "stateCode": "DA"
+      "stateCode": "DA",
+      "locales": [
+         {
+            "AR": "نزوى"
+         }
+      ]
    },
    {
       "name": "Sufālat Samā’il",
       "countryCode": "OM",
-      "stateCode": "DA"
+      "stateCode": "DA",
+      "locales": [
+         {
+            "AR": "سفالات سمائل"
+         }
+      ]
    }
 ]

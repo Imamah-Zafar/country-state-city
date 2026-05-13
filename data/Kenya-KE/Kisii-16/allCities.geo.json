@@ -4,13 +4,23 @@
       "countryCode": "KE",
       "stateCode": "16",
       "latitude": "-0.68174000",
-      "longitude": "34.76666000"
+      "longitude": "34.76666000",
+      "locales": [
+         {
+            "AR": "كيسي"
+         }
+      ]
    },
    {
       "name": "Ogembo",
       "countryCode": "KE",
       "stateCode": "16",
       "latitude": "-0.80116000",
-      "longitude": "34.72579000"
+      "longitude": "34.72579000",
+      "locales": [
+         {
+            "AR": "اوجيمبو"
+         }
+      ]
    }
 ]

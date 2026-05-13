@@ -2,6 +2,11 @@
    {
       "name": "Sittwe",
       "countryCode": "MM",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "سيتوي"
+         }
+      ]
    }
 ]

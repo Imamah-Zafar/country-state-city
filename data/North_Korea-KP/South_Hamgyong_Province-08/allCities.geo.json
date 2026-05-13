@@ -4,62 +4,107 @@
       "countryCode": "KP",
       "stateCode": "08",
       "latitude": "39.91833000",
-      "longitude": "127.53639000"
+      "longitude": "127.53639000",
+      "locales": [
+         {
+            "AR": "هامهنج"
+         }
+      ]
    },
    {
       "name": "Hongwŏn",
       "countryCode": "KP",
       "stateCode": "08",
       "latitude": "40.02528000",
-      "longitude": "127.95583000"
+      "longitude": "127.95583000",
+      "locales": [
+         {
+            "AR": "هونغوين"
+         }
+      ]
    },
    {
       "name": "Hŭngnam",
       "countryCode": "KP",
       "stateCode": "08",
       "latitude": "39.83167000",
-      "longitude": "127.61861000"
+      "longitude": "127.61861000",
+      "locales": [
+         {
+            "AR": "هونجنام"
+         }
+      ]
    },
    {
       "name": "Iwŏn-ŭp",
       "countryCode": "KP",
       "stateCode": "08",
       "latitude": "40.32306000",
-      "longitude": "128.65528000"
+      "longitude": "128.65528000",
+      "locales": [
+         {
+            "AR": "إيون-يب"
+         }
+      ]
    },
    {
       "name": "Kowŏn-ŭp",
       "countryCode": "KP",
       "stateCode": "08",
       "latitude": "39.43806000",
-      "longitude": "127.24306000"
+      "longitude": "127.24306000",
+      "locales": [
+         {
+            "AR": "كوون-يب"
+         }
+      ]
    },
    {
       "name": "Samho-rodongjagu",
       "countryCode": "KP",
       "stateCode": "08",
       "latitude": "39.94750000",
-      "longitude": "127.87111000"
+      "longitude": "127.87111000",
+      "locales": [
+         {
+            "AR": "سامهو رودونججاجو"
+         }
+      ]
    },
    {
       "name": "Sinsang-ni",
       "countryCode": "KP",
       "stateCode": "08",
       "latitude": "39.65028000",
-      "longitude": "127.40583000"
+      "longitude": "127.40583000",
+      "locales": [
+         {
+            "AR": "سينسانغ ني"
+         }
+      ]
    },
    {
       "name": "Yuktae-dong",
       "countryCode": "KP",
       "stateCode": "08",
       "latitude": "40.02472000",
-      "longitude": "128.15972000"
+      "longitude": "128.15972000",
+      "locales": [
+         {
+            "AR": "يوكتاي دونغ"
+         }
+      ]
    },
    {
       "name": "Yŏnggwang-ŭp",
       "countryCode": "KP",
       "stateCode": "08",
       "latitude": "40.01833000",
-      "longitude": "127.45472000"
+      "longitude": "127.45472000",
+      "locales": [
+         {
+            "AR": "يونغوانغ-ŭp"
+         }
+      ]
    }
 ]

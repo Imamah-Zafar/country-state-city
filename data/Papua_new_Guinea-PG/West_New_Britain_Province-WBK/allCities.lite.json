@@ -2,21 +2,41 @@
    {
       "name": "Kandrian",
       "countryCode": "PG",
-      "stateCode": "WBK"
+      "stateCode": "WBK",
+      "locales": [
+         {
+            "AR": "كاندريان"
+         }
+      ]
    },
    {
       "name": "Kandrian Gloucester",
       "countryCode": "PG",
-      "stateCode": "WBK"
+      "stateCode": "WBK",
+      "locales": [
+         {
+            "AR": "كاندريان غلوستر"
+         }
+      ]
    },
    {
       "name": "Kimbe",
       "countryCode": "PG",
-      "stateCode": "WBK"
+      "stateCode": "WBK",
+      "locales": [
+         {
+            "AR": "كيمبي"
+         }
+      ]
    },
    {
       "name": "Talasea",
       "countryCode": "PG",
-      "stateCode": "WBK"
+      "stateCode": "WBK",
+      "locales": [
+         {
+            "AR": "تالاسيا"
+         }
+      ]
    }
 ]

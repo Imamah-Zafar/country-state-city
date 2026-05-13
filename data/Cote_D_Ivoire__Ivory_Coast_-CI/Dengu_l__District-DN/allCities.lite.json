@@ -2,16 +2,31 @@
    {
       "name": "Folon",
       "countryCode": "CI",
-      "stateCode": "DN"
+      "stateCode": "DN",
+      "locales": [
+         {
+            "AR": "فولون"
+         }
+      ]
    },
    {
       "name": "Kabadougou",
       "countryCode": "CI",
-      "stateCode": "DN"
+      "stateCode": "DN",
+      "locales": [
+         {
+            "AR": "كابادوغو"
+         }
+      ]
    },
    {
       "name": "Odienné",
       "countryCode": "CI",
-      "stateCode": "DN"
+      "stateCode": "DN",
+      "locales": [
+         {
+            "AR": "أودييني"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Dornava",
       "countryCode": "SI",
-      "stateCode": "024"
+      "stateCode": "024",
+      "locales": [
+         {
+            "AR": "دورنافا"
+         }
+      ]
    }
 ]

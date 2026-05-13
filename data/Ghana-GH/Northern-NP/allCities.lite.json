@@ -2,26 +2,51 @@
    {
       "name": "Kpandae",
       "countryCode": "GH",
-      "stateCode": "NP"
+      "stateCode": "NP",
+      "locales": [
+         {
+            "AR": "كبانداي"
+         }
+      ]
    },
    {
       "name": "Salaga",
       "countryCode": "GH",
-      "stateCode": "NP"
+      "stateCode": "NP",
+      "locales": [
+         {
+            "AR": "سالاجا"
+         }
+      ]
    },
    {
       "name": "Savelugu",
       "countryCode": "GH",
-      "stateCode": "NP"
+      "stateCode": "NP",
+      "locales": [
+         {
+            "AR": "سافيلجو"
+         }
+      ]
    },
    {
       "name": "Tamale",
       "countryCode": "GH",
-      "stateCode": "NP"
+      "stateCode": "NP",
+      "locales": [
+         {
+            "AR": "تامالي"
+         }
+      ]
    },
    {
       "name": "Yendi",
       "countryCode": "GH",
-      "stateCode": "NP"
+      "stateCode": "NP",
+      "locales": [
+         {
+            "AR": "يندي"
+         }
+      ]
    }
 ]

@@ -2,61 +2,121 @@
    {
       "name": "Banda",
       "countryCode": "GH",
-      "stateCode": "BO"
+      "stateCode": "BO",
+      "locales": [
+         {
+            "AR": "باندا"
+         }
+      ]
    },
    {
       "name": "Berekum East",
       "countryCode": "GH",
-      "stateCode": "BO"
+      "stateCode": "BO",
+      "locales": [
+         {
+            "AR": "بيريكوم الشرق"
+         }
+      ]
    },
    {
       "name": "Berekum West",
       "countryCode": "GH",
-      "stateCode": "BO"
+      "stateCode": "BO",
+      "locales": [
+         {
+            "AR": "بيريكوم ويست"
+         }
+      ]
    },
    {
       "name": "Dormaa Central",
       "countryCode": "GH",
-      "stateCode": "BO"
+      "stateCode": "BO",
+      "locales": [
+         {
+            "AR": "دورما سنترال"
+         }
+      ]
    },
    {
       "name": "Dormaa East",
       "countryCode": "GH",
-      "stateCode": "BO"
+      "stateCode": "BO",
+      "locales": [
+         {
+            "AR": "دورما شرق"
+         }
+      ]
    },
    {
       "name": "Dormaa West",
       "countryCode": "GH",
-      "stateCode": "BO"
+      "stateCode": "BO",
+      "locales": [
+         {
+            "AR": "دورما الغربية"
+         }
+      ]
    },
    {
       "name": "Jaman North",
       "countryCode": "GH",
-      "stateCode": "BO"
+      "stateCode": "BO",
+      "locales": [
+         {
+            "AR": "جامان الشمال"
+         }
+      ]
    },
    {
       "name": "Jaman South",
       "countryCode": "GH",
-      "stateCode": "BO"
+      "stateCode": "BO",
+      "locales": [
+         {
+            "AR": "جمان الجنوب"
+         }
+      ]
    },
    {
       "name": "Sunyani",
       "countryCode": "GH",
-      "stateCode": "BO"
+      "stateCode": "BO",
+      "locales": [
+         {
+            "AR": "سونياني"
+         }
+      ]
    },
    {
       "name": "Sunyani West",
       "countryCode": "GH",
-      "stateCode": "BO"
+      "stateCode": "BO",
+      "locales": [
+         {
+            "AR": "سونياني ويست"
+         }
+      ]
    },
    {
       "name": "Tain",
       "countryCode": "GH",
-      "stateCode": "BO"
+      "stateCode": "BO",
+      "locales": [
+         {
+            "AR": "تاين"
+         }
+      ]
    },
    {
       "name": "Wenchi",
       "countryCode": "GH",
-      "stateCode": "BO"
+      "stateCode": "BO",
+      "locales": [
+         {
+            "AR": "وينتشي"
+         }
+      ]
    }
 ]

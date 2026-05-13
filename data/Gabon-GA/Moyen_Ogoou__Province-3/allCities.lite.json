@@ -2,11 +2,21 @@
    {
       "name": "Lambaréné",
       "countryCode": "GA",
-      "stateCode": "3"
+      "stateCode": "3",
+      "locales": [
+         {
+            "AR": "لامبارينيه"
+         }
+      ]
    },
    {
       "name": "Ndjolé",
       "countryCode": "GA",
-      "stateCode": "3"
+      "stateCode": "3",
+      "locales": [
+         {
+            "AR": "ندجوليه"
+         }
+      ]
    }
 ]

@@ -2,11 +2,21 @@
    {
       "name": "Hrastje",
       "countryCode": "SI",
-      "stateCode": "117"
+      "stateCode": "117",
+      "locales": [
+         {
+            "AR": "هراستي"
+         }
+      ]
    },
    {
       "name": "Šenčur",
       "countryCode": "SI",
-      "stateCode": "117"
+      "stateCode": "117",
+      "locales": [
+         {
+            "AR": "سنكور"
+         }
+      ]
    }
 ]

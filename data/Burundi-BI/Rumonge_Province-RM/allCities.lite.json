@@ -2,6 +2,11 @@
    {
       "name": "Rumonge",
       "countryCode": "BI",
-      "stateCode": "RM"
+      "stateCode": "RM",
+      "locales": [
+         {
+            "AR": "رومونج"
+         }
+      ]
    }
 ]

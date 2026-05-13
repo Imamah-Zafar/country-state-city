@@ -2,6 +2,11 @@
    {
       "name": "Vodice",
       "countryCode": "SI",
-      "stateCode": "138"
+      "stateCode": "138",
+      "locales": [
+         {
+            "AR": "فوديس"
+         }
+      ]
    }
 ]

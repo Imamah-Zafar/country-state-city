@@ -4,34 +4,59 @@
       "countryCode": "DO",
       "stateCode": "05",
       "latitude": "19.54878000",
-      "longitude": "-71.70829000"
+      "longitude": "-71.70829000",
+      "locales": [
+         {
+            "AR": "داجابون"
+         }
+      ]
    },
    {
       "name": "El Pino",
       "countryCode": "DO",
       "stateCode": "05",
       "latitude": "19.43537000",
-      "longitude": "-71.47540000"
+      "longitude": "-71.47540000",
+      "locales": [
+         {
+            "AR": "إل بينو"
+         }
+      ]
    },
    {
       "name": "Loma de Cabrera",
       "countryCode": "DO",
       "stateCode": "05",
       "latitude": "19.41667000",
-      "longitude": "-71.58333000"
+      "longitude": "-71.58333000",
+      "locales": [
+         {
+            "AR": "لوما دي كابريرا"
+         }
+      ]
    },
    {
       "name": "Partido",
       "countryCode": "DO",
       "stateCode": "05",
       "latitude": "19.48403000",
-      "longitude": "-71.54730000"
+      "longitude": "-71.54730000",
+      "locales": [
+         {
+            "AR": "جزء"
+         }
+      ]
    },
    {
       "name": "Restauración",
       "countryCode": "DO",
       "stateCode": "05",
       "latitude": "19.31532000",
-      "longitude": "-71.69239000"
+      "longitude": "-71.69239000",
+      "locales": [
+         {
+            "AR": "ريستوراسيون"
+         }
+      ]
    }
 ]

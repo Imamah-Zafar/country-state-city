@@ -2,221 +2,441 @@
    {
       "name": "Augier",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "أوجييه"
+         }
+      ]
    },
    {
       "name": "Beane Field",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "حقل بين"
+         }
+      ]
    },
    {
       "name": "Beausejour",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "بوسيجور"
+         }
+      ]
    },
    {
       "name": "Belle Vue",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "بيل فيو"
+         }
+      ]
    },
    {
       "name": "Black Bay",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "بلاك باي"
+         }
+      ]
    },
    {
       "name": "Bruceville/Shanty Town",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "بروسفيل/شانتي تاون"
+         }
+      ]
    },
    {
       "name": "Cacoa",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الكاكاو"
+         }
+      ]
    },
    {
       "name": "Cantonement",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "التجميع"
+         }
+      ]
    },
    {
       "name": "Carierre",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "كاريير"
+         }
+      ]
    },
    {
       "name": "Catin",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "كاتين"
+         }
+      ]
    },
    {
       "name": "Cocoa Dan",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "دان الكاكاو"
+         }
+      ]
    },
    {
       "name": "Coolie Town",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "مدينة كولي"
+         }
+      ]
    },
    {
       "name": "De Mailly",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "دي ميلي"
+         }
+      ]
    },
    {
       "name": "Derierre Bois",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "ديريير بوا"
+         }
+      ]
    },
    {
       "name": "Derierre Morne",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "ديريير مورن"
+         }
+      ]
    },
    {
       "name": "Docamel/La Resource",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "دوكاميل / لا الموارد"
+         }
+      ]
    },
    {
       "name": "Eau Piquant/St Urbain",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "أو بيكوانت / سانت أوربين"
+         }
+      ]
    },
    {
       "name": "En Bamboo",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "في الخيزران"
+         }
+      ]
    },
    {
       "name": "Esperance",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "الترجي"
+         }
+      ]
    },
    {
       "name": "Fond Capeche",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "كابيتشي مولعا"
+         }
+      ]
    },
    {
       "name": "Fond Sabot",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "مولع سابوت"
+         }
+      ]
    },
    {
       "name": "Grace",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "جمال"
+         }
+      ]
    },
    {
       "name": "Hewanorra Orchard",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "بستان هيوانورا"
+         }
+      ]
    },
    {
       "name": "Hope Estate",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "أمل العقارية"
+         }
+      ]
    },
    {
       "name": "Industrial Estate",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "المنطقة الصناعية"
+         }
+      ]
    },
    {
       "name": "Joyeux",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "جويو"
+         }
+      ]
    },
    {
       "name": "La Resource",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "لا الموارد"
+         }
+      ]
    },
    {
       "name": "La Retraite",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "لا ريتريت"
+         }
+      ]
    },
    {
       "name": "La Tourney/Cedar Heights",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "لا تورني/سيدار هايتس"
+         }
+      ]
    },
    {
       "name": "Maganier",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "ماجانير"
+         }
+      ]
    },
    {
       "name": "Morne Cayenne",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "مورن كايين"
+         }
+      ]
    },
    {
       "name": "Morne Vert",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "مورن فيرت"
+         }
+      ]
    },
    {
       "name": "Moule A Chique",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "مولي تشيك"
+         }
+      ]
    },
    {
       "name": "Obrier",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "أوبير"
+         }
+      ]
    },
    {
       "name": "Pierrot",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "بييرو"
+         }
+      ]
    },
    {
       "name": "Plut",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "بلوت"
+         }
+      ]
    },
    {
       "name": "Pomme",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "بوم"
+         }
+      ]
    },
    {
       "name": "St Jude'S Highway",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "طريق سانت جود السريع"
+         }
+      ]
    },
    {
       "name": "Tete Morne/Morne Andrew",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "تيتي مورن/مورن أندرو"
+         }
+      ]
    },
    {
       "name": "Town",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "بلدة"
+         }
+      ]
    },
    {
       "name": "Vieux Fort",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "فيو فورت"
+         }
+      ]
    },
    {
       "name": "Vieux Fort/Laborie Highway",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "طريق فيو فورت/لابوري السريع"
+         }
+      ]
    },
    {
       "name": "Vige'",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "فيجي"
+         }
+      ]
    },
    {
       "name": "Westall Group/The Mangue",
       "countryCode": "LC",
-      "stateCode": "11"
+      "stateCode": "11",
+      "locales": [
+         {
+            "AR": "مجموعة ويستال / المانجو"
+         }
+      ]
    }
 ]

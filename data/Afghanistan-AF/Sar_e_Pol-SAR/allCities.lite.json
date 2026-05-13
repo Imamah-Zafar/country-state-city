@@ -2,36 +2,71 @@
    {
       "name": "Chīras",
       "countryCode": "AF",
-      "stateCode": "SAR"
+      "stateCode": "SAR",
+      "locales": [
+         {
+            "AR": "شيراس"
+         }
+      ]
    },
    {
       "name": "Larkird",
       "countryCode": "AF",
-      "stateCode": "SAR"
+      "stateCode": "SAR",
+      "locales": [
+         {
+            "AR": "لاركيرد"
+         }
+      ]
    },
    {
       "name": "Qal‘ah-ye Shahr",
       "countryCode": "AF",
-      "stateCode": "SAR"
+      "stateCode": "SAR",
+      "locales": [
+         {
+            "AR": "قلعة يي شهر"
+         }
+      ]
    },
    {
       "name": "Sang-e Chārak",
       "countryCode": "AF",
-      "stateCode": "SAR"
+      "stateCode": "SAR",
+      "locales": [
+         {
+            "AR": "سانغ إي تشاراك"
+         }
+      ]
    },
    {
       "name": "Sar-e Pul",
       "countryCode": "AF",
-      "stateCode": "SAR"
+      "stateCode": "SAR",
+      "locales": [
+         {
+            "AR": "سار إي بول"
+         }
+      ]
    },
    {
       "name": "Tagāw-Bāy",
       "countryCode": "AF",
-      "stateCode": "SAR"
+      "stateCode": "SAR",
+      "locales": [
+         {
+            "AR": "تاغاو باي"
+         }
+      ]
    },
    {
       "name": "Tukzār",
       "countryCode": "AF",
-      "stateCode": "SAR"
+      "stateCode": "SAR",
+      "locales": [
+         {
+            "AR": "توكزار"
+         }
+      ]
    }
 ]

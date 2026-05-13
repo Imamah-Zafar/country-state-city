@@ -2,11 +2,21 @@
    {
       "name": "Siparia",
       "countryCode": "TT",
-      "stateCode": "SIP"
+      "stateCode": "SIP",
+      "locales": [
+         {
+            "AR": "سيباريا"
+         }
+      ]
    },
    {
       "name": "Ward of Siparia",
       "countryCode": "TT",
-      "stateCode": "SIP"
+      "stateCode": "SIP",
+      "locales": [
+         {
+            "AR": "منطقة سيباريا"
+         }
+      ]
    }
 ]

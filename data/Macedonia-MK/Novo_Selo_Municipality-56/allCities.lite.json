@@ -2,11 +2,21 @@
    {
       "name": "Novo Selo",
       "countryCode": "MK",
-      "stateCode": "56"
+      "stateCode": "56",
+      "locales": [
+         {
+            "AR": "نوفو سيلو"
+         }
+      ]
    },
    {
       "name": "Sušica",
       "countryCode": "MK",
-      "stateCode": "56"
+      "stateCode": "56",
+      "locales": [
+         {
+            "AR": "سوشيكا"
+         }
+      ]
    }
 ]

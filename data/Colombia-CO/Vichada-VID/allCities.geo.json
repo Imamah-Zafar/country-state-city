@@ -4,27 +4,47 @@
       "countryCode": "CO",
       "stateCode": "VID",
       "latitude": "4.44552000",
-      "longitude": "-69.79897000"
+      "longitude": "-69.79897000",
+      "locales": [
+         {
+            "AR": "كوماريبو"
+         }
+      ]
    },
    {
       "name": "La Primavera",
       "countryCode": "CO",
       "stateCode": "VID",
       "latitude": "5.49056000",
-      "longitude": "-70.40917000"
+      "longitude": "-70.40917000",
+      "locales": [
+         {
+            "AR": "لا بريمافيرا"
+         }
+      ]
    },
    {
       "name": "Puerto Carreño",
       "countryCode": "CO",
       "stateCode": "VID",
       "latitude": "6.18903000",
-      "longitude": "-67.48588000"
+      "longitude": "-67.48588000",
+      "locales": [
+         {
+            "AR": "بويرتو كارينيو"
+         }
+      ]
    },
    {
       "name": "Santa Rosalia",
       "countryCode": "CO",
       "stateCode": "VID",
       "latitude": "5.13356000",
-      "longitude": "-70.86233000"
+      "longitude": "-70.86233000",
+      "locales": [
+         {
+            "AR": "سانتا روزاليا"
+         }
+      ]
    }
 ]

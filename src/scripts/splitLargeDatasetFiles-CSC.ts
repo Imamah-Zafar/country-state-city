@@ -8,8 +8,25 @@ import stateJSON from '../assets/state.json';
 import cityJSON from '../assets/city.json';
 
 import { ICountry, IState, ICity } from '../interface';
+import { convertArrayToObject } from '../utils';
 
 const PATH_TO_DATA_FOLDER = '../../data';
+
+const parseLocales = (value: unknown) => {
+	if (!value) {
+		return undefined;
+	}
+
+	if (typeof value !== 'string') {
+		return value;
+	}
+
+	try {
+		return JSON.parse(value);
+	} catch (error) {
+		return undefined;
+	}
+};
 /**
  * Write single file for each country in a designated country folder
  */
@@ -23,11 +40,11 @@ const countryMeta: any = {};
 countryJSON.forEach((country: ICountry) => {
 	const countryFolderName: String = `${country.name.replace(/\W/g, '_')}-${country.isoCode}`;
 	const countryFolderPath: any = path.join(`${__dirname}/${PATH_TO_DATA_FOLDER}/${countryFolderName}`);
-	const { name, isoCode, flag, phonecode, currency, latitude, longitude, timezones } = country;
-	countryListLite.push({ name, isoCode });
-	countryList.push({ name, isoCode, flag, phonecode, currency });
-	countryListGeo.push({ name, isoCode, latitude, longitude });
-	countryListTimeZones.push({ name, isoCode, timezones });
+	const { name, isoCode, flag, phonecode, currency, latitude, longitude, timezones, locales } = country;
+	countryListLite.push({ name, isoCode, ...(locales ? { locales } : {}) });
+	countryList.push({ name, isoCode, flag, phonecode, currency, ...(locales ? { locales } : {}) });
+	countryListGeo.push({ name, isoCode, latitude, longitude, ...(locales ? { locales } : {}) });
+	countryListTimeZones.push({ name, isoCode, timezones, ...(locales ? { locales } : {}) });
 	countryMeta[isoCode] = countryFolderName;
 
 	if (!fs.existsSync(countryFolderPath)) {
@@ -58,7 +75,7 @@ const stateMeta: any = {};
 stateJSON.forEach((state: IState) => {
 	const stateFolderName: String = `${state.name.replace(/\W/g, '_')}-${state.isoCode}`;
 	const stateParent = countryMeta[state.countryCode];
-	const { name, countryCode, latitude, longitude } = state;
+	const { name, countryCode, latitude, longitude, locales } = state;
 	const { isoCode } = state;
 	const stateFolderPath: any = path.join(`${__dirname}/${PATH_TO_DATA_FOLDER}/${stateParent}/${stateFolderName}`);
 	if (!stateListLite[stateParent]) {
@@ -71,8 +88,8 @@ stateJSON.forEach((state: IState) => {
 		stateMeta[stateParent] = {};
 	}
 
-	stateListLite[stateParent].push({ name, isoCode, countryCode });
-	stateListGeo[stateParent].push({ name, isoCode, countryCode, latitude, longitude });
+	stateListLite[stateParent].push({ name, isoCode, countryCode, ...(locales ? { locales } : {}) });
+	stateListGeo[stateParent].push({ name, isoCode, countryCode, latitude, longitude, ...(locales ? { locales } : {}) });
 	stateMeta[stateParent][isoCode] = stateFolderName;
 
 	if (!fs.existsSync(stateFolderPath)) {
@@ -107,8 +124,18 @@ const cityListLite: any = {};
 const cityListGeo: any = {};
 const cityMeta: any = {};
 const cityUndefined: any = [];
-(cityJSON as ICity[]).forEach((city: ICity) => {
+
+const CITY_KEYS = ['name', 'countryCode', 'stateCode', 'latitude', 'longitude'];
+const CITY_KEYS_WITH_LOCALES = [...CITY_KEYS, 'locales'];
+
+const convertedCities = convertArrayToObject(
+	(cityJSON as string[][])?.[0]?.length === CITY_KEYS_WITH_LOCALES.length ? CITY_KEYS_WITH_LOCALES : CITY_KEYS,
+	cityJSON as string[][],
+);
+
+convertedCities.forEach((city: ICity) => {
 	const { name, countryCode, stateCode, latitude, longitude } = city;
+	const locales = parseLocales(city.locales);
 	const cityISOPropriterValue = name.replace(/\W/g, '_');
 	const stateParent = countryMeta[countryCode];
 
@@ -136,8 +163,15 @@ const cityUndefined: any = [];
 	}
 
 	// console.log(JSON.stringify(cityListLite, null, 3), stateParent, cityParent);
-	cityListLite[stateParent][cityParent].push({ name, countryCode, stateCode });
-	cityListGeo[stateParent][cityParent].push({ name, countryCode, stateCode, latitude, longitude });
+	cityListLite[stateParent][cityParent].push({ name, countryCode, stateCode, ...(locales ? { locales } : {}) });
+	cityListGeo[stateParent][cityParent].push({
+		name,
+		countryCode,
+		stateCode,
+		latitude,
+		longitude,
+		...(locales ? { locales } : {}),
+	});
 	cityMeta[stateParent][cityParent][cityISOPropriterValue] = cityISOPropriterValue;
 
 	const cityListLiteJSONFilePath: any = path.join(

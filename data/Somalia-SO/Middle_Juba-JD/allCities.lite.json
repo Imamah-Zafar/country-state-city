@@ -2,16 +2,31 @@
    {
       "name": "Dujuuma",
       "countryCode": "SO",
-      "stateCode": "JD"
+      "stateCode": "JD",
+      "locales": [
+         {
+            "AR": "دوجوما"
+         }
+      ]
    },
    {
       "name": "Jilib",
       "countryCode": "SO",
-      "stateCode": "JD"
+      "stateCode": "JD",
+      "locales": [
+         {
+            "AR": "جيليب"
+         }
+      ]
    },
    {
       "name": "Saacow",
       "countryCode": "SO",
-      "stateCode": "JD"
+      "stateCode": "JD",
+      "locales": [
+         {
+            "AR": "ساكاو"
+         }
+      ]
    }
 ]

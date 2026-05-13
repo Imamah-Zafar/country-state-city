@@ -4,118 +4,203 @@
       "countryCode": "AR",
       "stateCode": "D",
       "latitude": "-34.75647000",
-      "longitude": "-65.25379000"
+      "longitude": "-65.25379000",
+      "locales": [
+         {
+            "AR": "بوينا اسبيرانزا"
+         }
+      ]
    },
    {
       "name": "Candelaria",
       "countryCode": "AR",
       "stateCode": "D",
       "latitude": "-32.06036000",
-      "longitude": "-65.82477000"
+      "longitude": "-65.82477000",
+      "locales": [
+         {
+            "AR": "كانديلاريا"
+         }
+      ]
    },
    {
       "name": "Concarán",
       "countryCode": "AR",
       "stateCode": "D",
       "latitude": "-32.56009000",
-      "longitude": "-65.24270000"
+      "longitude": "-65.24270000",
+      "locales": [
+         {
+            "AR": "كونكاران"
+         }
+      ]
    },
    {
       "name": "Juan Martín de Pueyrredón",
       "countryCode": "AR",
       "stateCode": "D",
       "latitude": "-33.27544000",
-      "longitude": "-66.32017000"
+      "longitude": "-66.32017000",
+      "locales": [
+         {
+            "AR": "خوان مارتن دي بويريدون"
+         }
+      ]
    },
    {
       "name": "Justo Daract",
       "countryCode": "AR",
       "stateCode": "D",
       "latitude": "-33.85940000",
-      "longitude": "-65.18277000"
+      "longitude": "-65.18277000",
+      "locales": [
+         {
+            "AR": "جوستو داركت"
+         }
+      ]
    },
    {
       "name": "La Punta",
       "countryCode": "AR",
       "stateCode": "D",
       "latitude": "-33.18368000",
-      "longitude": "-66.31270000"
+      "longitude": "-66.31270000",
+      "locales": [
+         {
+            "AR": "لا بونتا"
+         }
+      ]
    },
    {
       "name": "La Toma",
       "countryCode": "AR",
       "stateCode": "D",
       "latitude": "-33.05258000",
-      "longitude": "-65.62385000"
+      "longitude": "-65.62385000",
+      "locales": [
+         {
+            "AR": "لا توما"
+         }
+      ]
    },
    {
       "name": "Luján",
       "countryCode": "AR",
       "stateCode": "D",
       "latitude": "-32.36674000",
-      "longitude": "-65.93642000"
+      "longitude": "-65.93642000",
+      "locales": [
+         {
+            "AR": "لوجان"
+         }
+      ]
    },
    {
       "name": "Merlo",
       "countryCode": "AR",
       "stateCode": "D",
       "latitude": "-32.34288000",
-      "longitude": "-65.01396000"
+      "longitude": "-65.01396000",
+      "locales": [
+         {
+            "AR": "ميرلو"
+         }
+      ]
    },
    {
       "name": "Naschel",
       "countryCode": "AR",
       "stateCode": "D",
       "latitude": "-32.91656000",
-      "longitude": "-65.37535000"
+      "longitude": "-65.37535000",
+      "locales": [
+         {
+            "AR": "نشيل"
+         }
+      ]
    },
    {
       "name": "San Francisco del Monte de Oro",
       "countryCode": "AR",
       "stateCode": "D",
       "latitude": "-32.59825000",
-      "longitude": "-66.12539000"
+      "longitude": "-66.12539000",
+      "locales": [
+         {
+            "AR": "سان فرانسيسكو ديل مونتي دي أورو"
+         }
+      ]
    },
    {
       "name": "San Luis",
       "countryCode": "AR",
       "stateCode": "D",
       "latitude": "-33.29501000",
-      "longitude": "-66.33563000"
+      "longitude": "-66.33563000",
+      "locales": [
+         {
+            "AR": "سان لويس"
+         }
+      ]
    },
    {
       "name": "Santa Rosa del Conlara",
       "countryCode": "AR",
       "stateCode": "D",
       "latitude": "-32.34286000",
-      "longitude": "-65.20323000"
+      "longitude": "-65.20323000",
+      "locales": [
+         {
+            "AR": "سانتا روزا ديل كونلارا"
+         }
+      ]
    },
    {
       "name": "Tilisarao",
       "countryCode": "AR",
       "stateCode": "D",
       "latitude": "-32.73292000",
-      "longitude": "-65.29109000"
+      "longitude": "-65.29109000",
+      "locales": [
+         {
+            "AR": "تيليساراو"
+         }
+      ]
    },
    {
       "name": "Unión",
       "countryCode": "AR",
       "stateCode": "D",
       "latitude": "-35.15282000",
-      "longitude": "-65.94602000"
+      "longitude": "-65.94602000",
+      "locales": [
+         {
+            "AR": "الاتحاد"
+         }
+      ]
    },
    {
       "name": "Villa General Roca",
       "countryCode": "AR",
       "stateCode": "D",
       "latitude": "-32.66535000",
-      "longitude": "-66.45052000"
+      "longitude": "-66.45052000",
+      "locales": [
+         {
+            "AR": "فيلا جنرال روكا"
+         }
+      ]
    },
    {
       "name": "Villa Mercedes",
       "countryCode": "AR",
       "stateCode": "D",
       "latitude": "-33.67571000",
-      "longitude": "-65.45783000"
+      "longitude": "-65.45783000",
+      "locales": [
+         {
+            "AR": "فيلا مرسيدس"
+         }
+      ]
    }
 ]

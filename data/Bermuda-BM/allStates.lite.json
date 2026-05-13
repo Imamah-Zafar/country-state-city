@@ -2,46 +2,91 @@
    {
       "name": "Devonshire Parish",
       "isoCode": "DEV",
-      "countryCode": "BM"
+      "countryCode": "BM",
+      "locales": [
+         {
+            "AR": "أبرشية ديفونشاير"
+         }
+      ]
    },
    {
       "name": "Hamilton Parish",
       "isoCode": "HA",
-      "countryCode": "BM"
+      "countryCode": "BM",
+      "locales": [
+         {
+            "AR": "هاملتون باريش"
+         }
+      ]
    },
    {
       "name": "Paget Parish",
       "isoCode": "PAG",
-      "countryCode": "BM"
+      "countryCode": "BM",
+      "locales": [
+         {
+            "AR": "أبرشية باجيت"
+         }
+      ]
    },
    {
       "name": "Pembroke Parish",
       "isoCode": "PEM",
-      "countryCode": "BM"
+      "countryCode": "BM",
+      "locales": [
+         {
+            "AR": "أبرشية بيمبروك"
+         }
+      ]
    },
    {
       "name": "Sandys Parish",
       "isoCode": "SAN",
-      "countryCode": "BM"
+      "countryCode": "BM",
+      "locales": [
+         {
+            "AR": "أبرشية سانديز"
+         }
+      ]
    },
    {
       "name": "Saint George's Parish",
       "isoCode": "SGE",
-      "countryCode": "BM"
+      "countryCode": "BM",
+      "locales": [
+         {
+            "AR": "رعية القديس جاورجيوس"
+         }
+      ]
    },
    {
       "name": "Smith's Parish,",
       "isoCode": "SMI",
-      "countryCode": "BM"
+      "countryCode": "BM",
+      "locales": [
+         {
+            "AR": "أبرشية سميث,"
+         }
+      ]
    },
    {
       "name": "Southampton Parish",
       "isoCode": "SOU",
-      "countryCode": "BM"
+      "countryCode": "BM",
+      "locales": [
+         {
+            "AR": "أبرشية ساوثهامبتون"
+         }
+      ]
    },
    {
       "name": "Warwick Parish",
       "isoCode": "WAR",
-      "countryCode": "BM"
+      "countryCode": "BM",
+      "locales": [
+         {
+            "AR": "أبرشية وارويك"
+         }
+      ]
    }
 ]

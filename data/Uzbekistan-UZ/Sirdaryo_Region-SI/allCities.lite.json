@@ -2,16 +2,31 @@
    {
       "name": "Guliston",
       "countryCode": "UZ",
-      "stateCode": "SI"
+      "stateCode": "SI",
+      "locales": [
+         {
+            "AR": "جوليستون"
+         }
+      ]
    },
    {
       "name": "Sirdaryo",
       "countryCode": "UZ",
-      "stateCode": "SI"
+      "stateCode": "SI",
+      "locales": [
+         {
+            "AR": "سيرداريو"
+         }
+      ]
    },
    {
       "name": "Yangiyer",
       "countryCode": "UZ",
-      "stateCode": "SI"
+      "stateCode": "SI",
+      "locales": [
+         {
+            "AR": "يانجير"
+         }
+      ]
    }
 ]

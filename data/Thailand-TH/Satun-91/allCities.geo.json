@@ -4,55 +4,95 @@
       "countryCode": "TH",
       "stateCode": "91",
       "latitude": "6.76978000",
-      "longitude": "100.12216000"
+      "longitude": "100.12216000",
+      "locales": [
+         {
+            "AR": "أمفو خوان دون"
+         }
+      ]
    },
    {
       "name": "Amphoe Khuan Kalong",
       "countryCode": "TH",
       "stateCode": "91",
       "latitude": "6.90593000",
-      "longitude": "100.04178000"
+      "longitude": "100.04178000",
+      "locales": [
+         {
+            "AR": "أمفوي خوان كالونج"
+         }
+      ]
    },
    {
       "name": "Amphoe La-Ngu",
       "countryCode": "TH",
       "stateCode": "91",
       "latitude": "6.90392000",
-      "longitude": "99.79836000"
+      "longitude": "99.79836000",
+      "locales": [
+         {
+            "AR": "أمفوي لا نغو"
+         }
+      ]
    },
    {
       "name": "Amphoe Manang",
       "countryCode": "TH",
       "stateCode": "91",
       "latitude": "7.01822000",
-      "longitude": "99.95399000"
+      "longitude": "99.95399000",
+      "locales": [
+         {
+            "AR": "أمفو مانانج"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Satun",
       "countryCode": "TH",
       "stateCode": "91",
       "latitude": "6.62314000",
-      "longitude": "100.06681000"
+      "longitude": "100.06681000",
+      "locales": [
+         {
+            "AR": "أمفوي موينج ساتون"
+         }
+      ]
    },
    {
       "name": "Amphoe Tha Phae",
       "countryCode": "TH",
       "stateCode": "91",
       "latitude": "6.79542000",
-      "longitude": "99.91985000"
+      "longitude": "99.91985000",
+      "locales": [
+         {
+            "AR": "أمفو ثا فاي"
+         }
+      ]
    },
    {
       "name": "Amphoe Thung Wa",
       "countryCode": "TH",
       "stateCode": "91",
       "latitude": "7.04915000",
-      "longitude": "99.76587000"
+      "longitude": "99.76587000",
+      "locales": [
+         {
+            "AR": "أمفو ثونج وا"
+         }
+      ]
    },
    {
       "name": "Satun",
       "countryCode": "TH",
       "stateCode": "91",
       "latitude": "6.62314000",
-      "longitude": "100.06676000"
+      "longitude": "100.06676000",
+      "locales": [
+         {
+            "AR": "ساتون"
+         }
+      ]
    }
 ]

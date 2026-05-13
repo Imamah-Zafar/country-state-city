@@ -2,51 +2,101 @@
    {
       "name": "Ala-Buka",
       "countryCode": "KG",
-      "stateCode": "J"
+      "stateCode": "J",
+      "locales": [
+         {
+            "AR": "علاء بوكا"
+         }
+      ]
    },
    {
       "name": "Bazar-Korgon",
       "countryCode": "KG",
-      "stateCode": "J"
+      "stateCode": "J",
+      "locales": [
+         {
+            "AR": "بازار كورجون"
+         }
+      ]
    },
    {
       "name": "Jalal-Abad",
       "countryCode": "KG",
-      "stateCode": "J"
+      "stateCode": "J",
+      "locales": [
+         {
+            "AR": "جلال آباد"
+         }
+      ]
    },
    {
       "name": "Kazarman",
       "countryCode": "KG",
-      "stateCode": "J"
+      "stateCode": "J",
+      "locales": [
+         {
+            "AR": "كازارمان"
+         }
+      ]
    },
    {
       "name": "Kerben",
       "countryCode": "KG",
-      "stateCode": "J"
+      "stateCode": "J",
+      "locales": [
+         {
+            "AR": "كيربن"
+         }
+      ]
    },
    {
       "name": "Kochkor-Ata",
       "countryCode": "KG",
-      "stateCode": "J"
+      "stateCode": "J",
+      "locales": [
+         {
+            "AR": "كوتشور آتا"
+         }
+      ]
    },
    {
       "name": "Suzak",
       "countryCode": "KG",
-      "stateCode": "J"
+      "stateCode": "J",
+      "locales": [
+         {
+            "AR": "سوزاك"
+         }
+      ]
    },
    {
       "name": "Tash-Kumyr",
       "countryCode": "KG",
-      "stateCode": "J"
+      "stateCode": "J",
+      "locales": [
+         {
+            "AR": "طاش كومير"
+         }
+      ]
    },
    {
       "name": "Toktogul",
       "countryCode": "KG",
-      "stateCode": "J"
+      "stateCode": "J",
+      "locales": [
+         {
+            "AR": "توكتوجول"
+         }
+      ]
    },
    {
       "name": "Toktogul District",
       "countryCode": "KG",
-      "stateCode": "J"
+      "stateCode": "J",
+      "locales": [
+         {
+            "AR": "منطقة توكتوجول"
+         }
+      ]
    }
 ]

@@ -4,41 +4,71 @@
       "countryCode": "UY",
       "stateCode": "PA",
       "latitude": "-32.37085000",
-      "longitude": "-57.85371000"
+      "longitude": "-57.85371000",
+      "locales": [
+         {
+            "AR": "إستاسيون بورفينير"
+         }
+      ]
    },
    {
       "name": "Guichón",
       "countryCode": "UY",
       "stateCode": "PA",
       "latitude": "-32.35846000",
-      "longitude": "-57.19778000"
+      "longitude": "-57.19778000",
+      "locales": [
+         {
+            "AR": "جويتشون"
+         }
+      ]
    },
    {
       "name": "Paysandú",
       "countryCode": "UY",
       "stateCode": "PA",
       "latitude": "-32.31710000",
-      "longitude": "-58.08072000"
+      "longitude": "-58.08072000",
+      "locales": [
+         {
+            "AR": "بايساندو"
+         }
+      ]
    },
    {
       "name": "Piedras Coloradas",
       "countryCode": "UY",
       "stateCode": "PA",
       "latitude": "-32.37183000",
-      "longitude": "-57.60901000"
+      "longitude": "-57.60901000",
+      "locales": [
+         {
+            "AR": "بيدراس كولوراداس"
+         }
+      ]
    },
    {
       "name": "Quebracho",
       "countryCode": "UY",
       "stateCode": "PA",
       "latitude": "-31.93526000",
-      "longitude": "-57.90140000"
+      "longitude": "-57.90140000",
+      "locales": [
+         {
+            "AR": "كبراتشو"
+         }
+      ]
    },
    {
       "name": "San Félix",
       "countryCode": "UY",
       "stateCode": "PA",
       "latitude": "-32.34631000",
-      "longitude": "-58.10094000"
+      "longitude": "-58.10094000",
+      "locales": [
+         {
+            "AR": "سان فيليكس"
+         }
+      ]
    }
 ]

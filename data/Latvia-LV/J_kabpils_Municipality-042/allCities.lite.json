@@ -2,11 +2,21 @@
    {
       "name": "Jēkabpils",
       "countryCode": "LV",
-      "stateCode": "042"
+      "stateCode": "042",
+      "locales": [
+         {
+            "AR": "جيكاببيلز"
+         }
+      ]
    },
    {
       "name": "Krustpils",
       "countryCode": "LV",
-      "stateCode": "042"
+      "stateCode": "042",
+      "locales": [
+         {
+            "AR": "كروسبيلز"
+         }
+      ]
    }
 ]

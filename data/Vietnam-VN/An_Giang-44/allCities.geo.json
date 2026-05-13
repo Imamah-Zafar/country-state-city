@@ -4,55 +4,95 @@
       "countryCode": "VN",
       "stateCode": "44",
       "latitude": "10.70000000",
-      "longitude": "105.11667000"
+      "longitude": "105.11667000",
+      "locales": [
+         {
+            "AR": "تشو دوك"
+         }
+      ]
    },
    {
       "name": "Huyện An Phú",
       "countryCode": "VN",
       "stateCode": "44",
       "latitude": "10.84274000",
-      "longitude": "105.08990000"
+      "longitude": "105.08990000",
+      "locales": [
+         {
+            "AR": "هوين آن فو"
+         }
+      ]
    },
    {
       "name": "Huyện Châu Phú",
       "countryCode": "VN",
       "stateCode": "44",
       "latitude": "10.57166000",
-      "longitude": "105.16991000"
+      "longitude": "105.16991000",
+      "locales": [
+         {
+            "AR": "هوين تشاو فو"
+         }
+      ]
    },
    {
       "name": "Huyện Chợ Mới",
       "countryCode": "VN",
       "stateCode": "44",
       "latitude": "10.47730000",
-      "longitude": "105.49092000"
+      "longitude": "105.49092000",
+      "locales": [
+         {
+            "AR": "هوين تشو مي"
+         }
+      ]
    },
    {
       "name": "Huyện Phú Tân",
       "countryCode": "VN",
       "stateCode": "44",
       "latitude": "10.65716000",
-      "longitude": "105.28459000"
+      "longitude": "105.28459000",
+      "locales": [
+         {
+            "AR": "هوين فو تان"
+         }
+      ]
    },
    {
       "name": "Huyện Tri Tôn",
       "countryCode": "VN",
       "stateCode": "44",
       "latitude": "10.41416000",
-      "longitude": "104.96136000"
+      "longitude": "104.96136000",
+      "locales": [
+         {
+            "AR": "هوين تري تون"
+         }
+      ]
    },
    {
       "name": "Long Xuyên",
       "countryCode": "VN",
       "stateCode": "44",
       "latitude": "10.38639000",
-      "longitude": "105.43518000"
+      "longitude": "105.43518000",
+      "locales": [
+         {
+            "AR": "لونغ شوين"
+         }
+      ]
    },
    {
       "name": "Long Xuyên City",
       "countryCode": "VN",
       "stateCode": "44",
       "latitude": "10.36857000",
-      "longitude": "105.42340000"
+      "longitude": "105.42340000",
+      "locales": [
+         {
+            "AR": "مدينة لونغ شوين"
+         }
+      ]
    }
 ]

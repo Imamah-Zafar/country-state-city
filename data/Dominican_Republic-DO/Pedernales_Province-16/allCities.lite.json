@@ -2,16 +2,31 @@
    {
       "name": "Juancho",
       "countryCode": "DO",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "خوانتشو"
+         }
+      ]
    },
    {
       "name": "Oviedo",
       "countryCode": "DO",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "أوفييدو"
+         }
+      ]
    },
    {
       "name": "Pedernales",
       "countryCode": "DO",
-      "stateCode": "16"
+      "stateCode": "16",
+      "locales": [
+         {
+            "AR": "بدرناليس"
+         }
+      ]
    }
 ]

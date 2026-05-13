@@ -2,351 +2,701 @@
    {
       "name": "Bandarban District",
       "isoCode": "01",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة بندربان"
+         }
+      ]
    },
    {
       "name": "Barguna District",
       "isoCode": "02",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة بارجونا"
+         }
+      ]
    },
    {
       "name": "Bogra District",
       "isoCode": "03",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة بوجرا"
+         }
+      ]
    },
    {
       "name": "Brahmanbaria District",
       "isoCode": "04",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة براهمانباريا"
+         }
+      ]
    },
    {
       "name": "Bagerhat District",
       "isoCode": "05",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة باجيرهات"
+         }
+      ]
    },
    {
       "name": "Barisal District",
       "isoCode": "06",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة باريسال"
+         }
+      ]
    },
    {
       "name": "Bhola District",
       "isoCode": "07",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة بهولا"
+         }
+      ]
    },
    {
       "name": "Comilla District",
       "isoCode": "08",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة كوميلا"
+         }
+      ]
    },
    {
       "name": "Chandpur District",
       "isoCode": "09",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة تشاندبور"
+         }
+      ]
    },
    {
       "name": "Chittagong District",
       "isoCode": "10",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة شيتاجونج"
+         }
+      ]
    },
    {
       "name": "Cox's Bazar District",
       "isoCode": "11",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة كوكس بازار"
+         }
+      ]
    },
    {
       "name": "Chuadanga District",
       "isoCode": "12",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة تشوادانجا"
+         }
+      ]
    },
    {
       "name": "Dhaka District",
       "isoCode": "13",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة دكا"
+         }
+      ]
    },
    {
       "name": "Dinajpur District",
       "isoCode": "14",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة ديناجبور"
+         }
+      ]
    },
    {
       "name": "Faridpur District",
       "isoCode": "15",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة فريدبور"
+         }
+      ]
    },
    {
       "name": "Feni District",
       "isoCode": "16",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة فيني"
+         }
+      ]
    },
    {
       "name": "Gopalganj District",
       "isoCode": "17",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة جوبالجانج"
+         }
+      ]
    },
    {
       "name": "Gazipur District",
       "isoCode": "18",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة غازيبور"
+         }
+      ]
    },
    {
       "name": "Gaibandha District",
       "isoCode": "19",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة جايباندها"
+         }
+      ]
    },
    {
       "name": "Habiganj District",
       "isoCode": "20",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة هابيجانج"
+         }
+      ]
    },
    {
       "name": "Jamalpur District",
       "isoCode": "21",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة جمالبور"
+         }
+      ]
    },
    {
       "name": "Jessore District",
       "isoCode": "22",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة جيسور"
+         }
+      ]
    },
    {
       "name": "Jhenaidah District",
       "isoCode": "23",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة جنيدة"
+         }
+      ]
    },
    {
       "name": "Joypurhat District",
       "isoCode": "24",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة جويبورهات"
+         }
+      ]
    },
    {
       "name": "Jhalokati District",
       "isoCode": "25",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة جالوكاتي"
+         }
+      ]
    },
    {
       "name": "Kishoreganj District",
       "isoCode": "26",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة كيشورجانج"
+         }
+      ]
    },
    {
       "name": "Khulna District",
       "isoCode": "27",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة خولنا"
+         }
+      ]
    },
    {
       "name": "Kurigram District",
       "isoCode": "28",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة كوريجرام"
+         }
+      ]
    },
    {
       "name": "Khagrachari District",
       "isoCode": "29",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة خاجراشاري"
+         }
+      ]
    },
    {
       "name": "Kushtia District",
       "isoCode": "30",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة كوشتيا"
+         }
+      ]
    },
    {
       "name": "Lakshmipur District",
       "isoCode": "31",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة لاكشميبور"
+         }
+      ]
    },
    {
       "name": "Lalmonirhat District",
       "isoCode": "32",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة لالمونيرات"
+         }
+      ]
    },
    {
       "name": "Bahadia",
       "isoCode": "33",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "البهادية"
+         }
+      ]
    },
    {
       "name": "Mymensingh District",
       "isoCode": "34",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة ميمنسينغ"
+         }
+      ]
    },
    {
       "name": "Munshiganj District",
       "isoCode": "35",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة مونشيجانج"
+         }
+      ]
    },
    {
       "name": "Madaripur District",
       "isoCode": "36",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة ماداريبور"
+         }
+      ]
    },
    {
       "name": "Moulvibazar District",
       "isoCode": "38",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة مولفيبازار"
+         }
+      ]
    },
    {
       "name": "Meherpur District",
       "isoCode": "39",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة مهربور"
+         }
+      ]
    },
    {
       "name": "Narayanganj District",
       "isoCode": "40",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة نارايانجانج"
+         }
+      ]
    },
    {
       "name": "Netrokona District",
       "isoCode": "41",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة نيتروكونا"
+         }
+      ]
    },
    {
       "name": "Narail District",
       "isoCode": "43",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة نارايل"
+         }
+      ]
    },
    {
       "name": "Natore District",
       "isoCode": "44",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة ناطور"
+         }
+      ]
    },
    {
       "name": "Chapai Nawabganj District",
       "isoCode": "45",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة تشاباي نوابغانج"
+         }
+      ]
    },
    {
       "name": "Nilphamari District",
       "isoCode": "46",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة نيلفاماري"
+         }
+      ]
    },
    {
       "name": "Noakhali District",
       "isoCode": "47",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة نواخالي"
+         }
+      ]
    },
    {
       "name": "Naogaon District",
       "isoCode": "48",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة ناوجاون"
+         }
+      ]
    },
    {
       "name": "Pabna District",
       "isoCode": "49",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة بابنا"
+         }
+      ]
    },
    {
       "name": "Pirojpur District",
       "isoCode": "50",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة بيروجبور"
+         }
+      ]
    },
    {
       "name": "Patuakhali District",
       "isoCode": "51",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة باتواكالي"
+         }
+      ]
    },
    {
       "name": "Panchagarh District",
       "isoCode": "52",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة بانشاجاره"
+         }
+      ]
    },
    {
       "name": "Rajbari District",
       "isoCode": "53",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة راجباري"
+         }
+      ]
    },
    {
       "name": "Rajshahi District",
       "isoCode": "54",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة راجشاهي"
+         }
+      ]
    },
    {
       "name": "Rangpur District",
       "isoCode": "55",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة رانجبور"
+         }
+      ]
    },
    {
       "name": "Rangamati Hill District",
       "isoCode": "56",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة رانجاماتي هيل"
+         }
+      ]
    },
    {
       "name": "Sherpur District",
       "isoCode": "57",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة شيربور"
+         }
+      ]
    },
    {
       "name": "Satkhira District",
       "isoCode": "58",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة ساتخيرا"
+         }
+      ]
    },
    {
       "name": "Sirajganj District",
       "isoCode": "59",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة سراججانج"
+         }
+      ]
    },
    {
       "name": "Sylhet District",
       "isoCode": "60",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة سيلهيت"
+         }
+      ]
    },
    {
       "name": "Sunamganj District",
       "isoCode": "61",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة سونامجانج"
+         }
+      ]
    },
    {
       "name": "Shariatpur District",
       "isoCode": "62",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة شارياتبور"
+         }
+      ]
    },
    {
       "name": "Tangail District",
       "isoCode": "63",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة طنجيل"
+         }
+      ]
    },
    {
       "name": "Thakurgaon District",
       "isoCode": "64",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "منطقة ثاكورجاون"
+         }
+      ]
    },
    {
       "name": "Barisal Division",
       "isoCode": "A",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "قسم باريسال"
+         }
+      ]
    },
    {
       "name": "Chittagong Division",
       "isoCode": "B",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "قسم شيتاجونج"
+         }
+      ]
    },
    {
       "name": "Dhaka Division",
       "isoCode": "C",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "قسم دكا"
+         }
+      ]
    },
    {
       "name": "Khulna Division",
       "isoCode": "D",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "قسم خولنا"
+         }
+      ]
    },
    {
       "name": "Rajshahi Division",
       "isoCode": "E",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "قسم راجشاهي"
+         }
+      ]
    },
    {
       "name": "Rangpur Division",
       "isoCode": "F",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "قسم رانجبور"
+         }
+      ]
    },
    {
       "name": "Sylhet Division",
       "isoCode": "G",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "قسم سيلهيت"
+         }
+      ]
    },
    {
       "name": "Mymensingh Division",
       "isoCode": "H",
-      "countryCode": "BD"
+      "countryCode": "BD",
+      "locales": [
+         {
+            "AR": "قسم ميمنسينغ"
+         }
+      ]
    }
 ]

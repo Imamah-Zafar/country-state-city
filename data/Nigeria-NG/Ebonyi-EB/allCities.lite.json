@@ -2,26 +2,51 @@
    {
       "name": "Abakaliki",
       "countryCode": "NG",
-      "stateCode": "EB"
+      "stateCode": "EB",
+      "locales": [
+         {
+            "AR": "أباكاليكي"
+         }
+      ]
    },
    {
       "name": "Afikpo",
       "countryCode": "NG",
-      "stateCode": "EB"
+      "stateCode": "EB",
+      "locales": [
+         {
+            "AR": "أفيكبو"
+         }
+      ]
    },
    {
       "name": "Effium",
       "countryCode": "NG",
-      "stateCode": "EB"
+      "stateCode": "EB",
+      "locales": [
+         {
+            "AR": "افيوم"
+         }
+      ]
    },
    {
       "name": "Ezza-Ohu",
       "countryCode": "NG",
-      "stateCode": "EB"
+      "stateCode": "EB",
+      "locales": [
+         {
+            "AR": "عزة أوهو"
+         }
+      ]
    },
    {
       "name": "Isieke",
       "countryCode": "NG",
-      "stateCode": "EB"
+      "stateCode": "EB",
+      "locales": [
+         {
+            "AR": "إيسييكي"
+         }
+      ]
    }
 ]

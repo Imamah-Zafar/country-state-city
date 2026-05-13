@@ -2,21 +2,41 @@
    {
       "name": "Neftçala",
       "countryCode": "AZ",
-      "stateCode": "NEF"
+      "stateCode": "NEF",
+      "locales": [
+         {
+            "AR": "نيفتسالا"
+         }
+      ]
    },
    {
       "name": "Severo-Vostotchnyi Bank",
       "countryCode": "AZ",
-      "stateCode": "NEF"
+      "stateCode": "NEF",
+      "locales": [
+         {
+            "AR": "بنك سيفيرو فوستوتشني"
+         }
+      ]
    },
    {
       "name": "Sovetabad",
       "countryCode": "AZ",
-      "stateCode": "NEF"
+      "stateCode": "NEF",
+      "locales": [
+         {
+            "AR": "سوفيت آباد"
+         }
+      ]
    },
    {
       "name": "Xıllı",
       "countryCode": "AZ",
-      "stateCode": "NEF"
+      "stateCode": "NEF",
+      "locales": [
+         {
+            "AR": "شيلي"
+         }
+      ]
    }
 ]

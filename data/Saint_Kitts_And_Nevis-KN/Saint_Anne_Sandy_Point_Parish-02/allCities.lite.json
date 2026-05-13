@@ -2,6 +2,11 @@
    {
       "name": "Sandy Point Town",
       "countryCode": "KN",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "ساندي بوينت تاون"
+         }
+      ]
    }
 ]

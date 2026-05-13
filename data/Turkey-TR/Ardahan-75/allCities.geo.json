@@ -4,41 +4,71 @@
       "countryCode": "TR",
       "stateCode": "75",
       "latitude": "41.10871000",
-      "longitude": "42.70222000"
+      "longitude": "42.70222000",
+      "locales": [
+         {
+            "AR": "أردهان"
+         }
+      ]
    },
    {
       "name": "Damal",
       "countryCode": "TR",
       "stateCode": "75",
       "latitude": "41.34145000",
-      "longitude": "42.83680000"
+      "longitude": "42.83680000",
+      "locales": [
+         {
+            "AR": "دامال"
+         }
+      ]
    },
    {
       "name": "Göle",
       "countryCode": "TR",
       "stateCode": "75",
       "latitude": "40.78746000",
-      "longitude": "42.60603000"
+      "longitude": "42.60603000",
+      "locales": [
+         {
+            "AR": "غول"
+         }
+      ]
    },
    {
       "name": "Hanak",
       "countryCode": "TR",
       "stateCode": "75",
       "latitude": "41.23344000",
-      "longitude": "42.84037000"
+      "longitude": "42.84037000",
+      "locales": [
+         {
+            "AR": "هناك"
+         }
+      ]
    },
    {
       "name": "Posof",
       "countryCode": "TR",
       "stateCode": "75",
       "latitude": "41.51111000",
-      "longitude": "42.72917000"
+      "longitude": "42.72917000",
+      "locales": [
+         {
+            "AR": "انتقائي"
+         }
+      ]
    },
    {
       "name": "Çıldır İlçesi",
       "countryCode": "TR",
       "stateCode": "75",
       "latitude": "41.13783000",
-      "longitude": "43.14169000"
+      "longitude": "43.14169000",
+      "locales": [
+         {
+            "AR": "جيلدير إلتشيسي"
+         }
+      ]
    }
 ]

@@ -2,156 +2,311 @@
    {
       "name": "Markazi",
       "isoCode": "00",
-      "countryCode": "IR"
+      "countryCode": "IR",
+      "locales": [
+         {
+            "AR": "مركزي"
+         }
+      ]
    },
    {
       "name": "Gilan",
       "isoCode": "01",
-      "countryCode": "IR"
+      "countryCode": "IR",
+      "locales": [
+         {
+            "AR": "جيلان"
+         }
+      ]
    },
    {
       "name": "Mazandaran",
       "isoCode": "02",
-      "countryCode": "IR"
+      "countryCode": "IR",
+      "locales": [
+         {
+            "AR": "مازندران"
+         }
+      ]
    },
    {
       "name": "East Azerbaijan",
       "isoCode": "03",
-      "countryCode": "IR"
+      "countryCode": "IR",
+      "locales": [
+         {
+            "AR": "أذربيجان الشرقية"
+         }
+      ]
    },
    {
       "name": "West Azarbaijan",
       "isoCode": "04",
-      "countryCode": "IR"
+      "countryCode": "IR",
+      "locales": [
+         {
+            "AR": "أذربيجان الغربية"
+         }
+      ]
    },
    {
       "name": "Kermanshah",
       "isoCode": "05",
-      "countryCode": "IR"
+      "countryCode": "IR",
+      "locales": [
+         {
+            "AR": "كرمنشاه"
+         }
+      ]
    },
    {
       "name": "Khuzestan",
       "isoCode": "06",
-      "countryCode": "IR"
+      "countryCode": "IR",
+      "locales": [
+         {
+            "AR": "خوزستان"
+         }
+      ]
    },
    {
       "name": "Fars",
       "isoCode": "07",
-      "countryCode": "IR"
+      "countryCode": "IR",
+      "locales": [
+         {
+            "AR": "فارس"
+         }
+      ]
    },
    {
       "name": "Kerman",
       "isoCode": "08",
-      "countryCode": "IR"
+      "countryCode": "IR",
+      "locales": [
+         {
+            "AR": "كرمان"
+         }
+      ]
    },
    {
       "name": "Razavi Khorasan",
       "isoCode": "09",
-      "countryCode": "IR"
+      "countryCode": "IR",
+      "locales": [
+         {
+            "AR": "رضوي خراسان"
+         }
+      ]
    },
    {
       "name": "Isfahan",
       "isoCode": "10",
-      "countryCode": "IR"
+      "countryCode": "IR",
+      "locales": [
+         {
+            "AR": "أصفهان"
+         }
+      ]
    },
    {
       "name": "Sistan and Baluchestan",
       "isoCode": "11",
-      "countryCode": "IR"
+      "countryCode": "IR",
+      "locales": [
+         {
+            "AR": "سيستان وبلوشستان"
+         }
+      ]
    },
    {
       "name": "Kurdistan",
       "isoCode": "12",
-      "countryCode": "IR"
+      "countryCode": "IR",
+      "locales": [
+         {
+            "AR": "كردستان"
+         }
+      ]
    },
    {
       "name": "Hamadan",
       "isoCode": "13",
-      "countryCode": "IR"
+      "countryCode": "IR",
+      "locales": [
+         {
+            "AR": "همدان"
+         }
+      ]
    },
    {
       "name": "Chaharmahal and Bakhtiari",
       "isoCode": "14",
-      "countryCode": "IR"
+      "countryCode": "IR",
+      "locales": [
+         {
+            "AR": "جهارمحال وبختياري"
+         }
+      ]
    },
    {
       "name": "Lorestan",
       "isoCode": "15",
-      "countryCode": "IR"
+      "countryCode": "IR",
+      "locales": [
+         {
+            "AR": "لورستان"
+         }
+      ]
    },
    {
       "name": "Ilam",
       "isoCode": "16",
-      "countryCode": "IR"
+      "countryCode": "IR",
+      "locales": [
+         {
+            "AR": "إيلام"
+         }
+      ]
    },
    {
       "name": "Kohgiluyeh and Boyer-Ahmad",
       "isoCode": "17",
-      "countryCode": "IR"
+      "countryCode": "IR",
+      "locales": [
+         {
+            "AR": "كهكيلويه وبوير أحمد"
+         }
+      ]
    },
    {
       "name": "Bushehr",
       "isoCode": "18",
-      "countryCode": "IR"
+      "countryCode": "IR",
+      "locales": [
+         {
+            "AR": "بوشهر"
+         }
+      ]
    },
    {
       "name": "Zanjan",
       "isoCode": "19",
-      "countryCode": "IR"
+      "countryCode": "IR",
+      "locales": [
+         {
+            "AR": "زنجان"
+         }
+      ]
    },
    {
       "name": "Semnan",
       "isoCode": "20",
-      "countryCode": "IR"
+      "countryCode": "IR",
+      "locales": [
+         {
+            "AR": "سمنان"
+         }
+      ]
    },
    {
       "name": "Yazd",
       "isoCode": "21",
-      "countryCode": "IR"
+      "countryCode": "IR",
+      "locales": [
+         {
+            "AR": "يزد"
+         }
+      ]
    },
    {
       "name": "Hormozgan",
       "isoCode": "22",
-      "countryCode": "IR"
+      "countryCode": "IR",
+      "locales": [
+         {
+            "AR": "هرمزكان"
+         }
+      ]
    },
    {
       "name": "Tehran",
       "isoCode": "23",
-      "countryCode": "IR"
+      "countryCode": "IR",
+      "locales": [
+         {
+            "AR": "طهران"
+         }
+      ]
    },
    {
       "name": "Ardabil",
       "isoCode": "24",
-      "countryCode": "IR"
+      "countryCode": "IR",
+      "locales": [
+         {
+            "AR": "أردبيل"
+         }
+      ]
    },
    {
       "name": "Qom",
       "isoCode": "25",
-      "countryCode": "IR"
+      "countryCode": "IR",
+      "locales": [
+         {
+            "AR": "قم"
+         }
+      ]
    },
    {
       "name": "Qazvin",
       "isoCode": "26",
-      "countryCode": "IR"
+      "countryCode": "IR",
+      "locales": [
+         {
+            "AR": "قزوين"
+         }
+      ]
    },
    {
       "name": "Golestan",
       "isoCode": "27",
-      "countryCode": "IR"
+      "countryCode": "IR",
+      "locales": [
+         {
+            "AR": "جولستان"
+         }
+      ]
    },
    {
       "name": "North Khorasan",
       "isoCode": "28",
-      "countryCode": "IR"
+      "countryCode": "IR",
+      "locales": [
+         {
+            "AR": "شمال خراسان"
+         }
+      ]
    },
    {
       "name": "South Khorasan",
       "isoCode": "29",
-      "countryCode": "IR"
+      "countryCode": "IR",
+      "locales": [
+         {
+            "AR": "جنوب خراسان"
+         }
+      ]
    },
    {
       "name": "Alborz",
       "isoCode": "30",
-      "countryCode": "IR"
+      "countryCode": "IR",
+      "locales": [
+         {
+            "AR": "البرز"
+         }
+      ]
    }
 ]

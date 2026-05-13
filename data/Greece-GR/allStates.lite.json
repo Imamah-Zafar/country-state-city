@@ -2,191 +2,381 @@
    {
       "name": "Aetolia-Acarnania Regional Unit",
       "isoCode": "01",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "وحدة إيتوليا-أكارنانيا الإقليمية"
+         }
+      ]
    },
    {
       "name": "Boeotia Regional Unit",
       "isoCode": "03",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "الوحدة الإقليمية بيوتيا"
+         }
+      ]
    },
    {
       "name": "Euboea",
       "isoCode": "04",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "يوبويا"
+         }
+      ]
    },
    {
       "name": "Phthiotis Prefecture",
       "isoCode": "06",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "محافظة فثيوتيس"
+         }
+      ]
    },
    {
       "name": "Argolis Regional Unit",
       "isoCode": "11",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "وحدة أرغوليس الإقليمية"
+         }
+      ]
    },
    {
       "name": "Arcadia Prefecture",
       "isoCode": "12",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "ولاية أركاديا"
+         }
+      ]
    },
    {
       "name": "Achaea Regional Unit",
       "isoCode": "13",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "وحدة آخايا الإقليمية"
+         }
+      ]
    },
    {
       "name": "Corinthia Regional Unit",
       "isoCode": "15",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "وحدة كورنثيا الإقليمية"
+         }
+      ]
    },
    {
       "name": "Laconia",
       "isoCode": "16",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "لاكونيا"
+         }
+      ]
    },
    {
       "name": "Corfu Prefecture",
       "isoCode": "22",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "محافظة كورفو"
+         }
+      ]
    },
    {
       "name": "Kefalonia Prefecture",
       "isoCode": "23",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "محافظة كيفالونيا"
+         }
+      ]
    },
    {
       "name": "Lefkada Regional Unit",
       "isoCode": "24",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "وحدة ليفكادا الإقليمية"
+         }
+      ]
    },
    {
       "name": "Ioannina Regional Unit",
       "isoCode": "33",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "وحدة يوانينا الإقليمية"
+         }
+      ]
    },
    {
       "name": "Preveza Prefecture",
       "isoCode": "34",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "محافظة برويزا"
+         }
+      ]
    },
    {
       "name": "Karditsa Regional Unit",
       "isoCode": "41",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "وحدة كارديتسا الإقليمية"
+         }
+      ]
    },
    {
       "name": "Larissa Prefecture",
       "isoCode": "42",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "ولاية لاريسا"
+         }
+      ]
    },
    {
       "name": "Grevena Prefecture",
       "isoCode": "51",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "محافظة غريفينا"
+         }
+      ]
    },
    {
       "name": "Drama Regional Unit",
       "isoCode": "52",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "وحدة الدراما الإقليمية"
+         }
+      ]
    },
    {
       "name": "Imathia Regional Unit",
       "isoCode": "53",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "وحدة إيماثيا الإقليمية"
+         }
+      ]
    },
    {
       "name": "Thessaloniki Regional Unit",
       "isoCode": "54",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "وحدة سالونيك الإقليمية"
+         }
+      ]
    },
    {
       "name": "Kastoria Regional Unit",
       "isoCode": "56",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "الوحدة الإقليمية في كاستوريا"
+         }
+      ]
    },
    {
       "name": "Kilkis Regional Unit",
       "isoCode": "57",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "وحدة كيلكيس الإقليمية"
+         }
+      ]
    },
    {
       "name": "Kozani Prefecture",
       "isoCode": "58",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "ولاية كوزاني"
+         }
+      ]
    },
    {
       "name": "Pella Regional Unit",
       "isoCode": "59",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "وحدة بيلا الإقليمية"
+         }
+      ]
    },
    {
       "name": "Serres Prefecture",
       "isoCode": "62",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "ولاية سيريس"
+         }
+      ]
    },
    {
       "name": "Chania Regional Unit",
       "isoCode": "94",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "وحدة خانيا الإقليمية"
+         }
+      ]
    },
    {
       "name": "East Macedonia and Thrace",
       "isoCode": "A",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "مقدونيا الشرقية وتراقيا"
+         }
+      ]
    },
    {
       "name": "East Attica Regional Unit",
       "isoCode": "A2",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "الوحدة الإقليمية لشرق أتيكا"
+         }
+      ]
    },
    {
       "name": "Central Macedonia",
       "isoCode": "B",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "مقدونيا الوسطى"
+         }
+      ]
    },
    {
       "name": "West Macedonia Region",
       "isoCode": "C",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "منطقة مقدونيا الغربية"
+         }
+      ]
    },
    {
       "name": "Epirus Region",
       "isoCode": "D",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "منطقة ايبيروس"
+         }
+      ]
    },
    {
       "name": "Ionian Islands Region",
       "isoCode": "F",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "منطقة الجزر الأيونية"
+         }
+      ]
    },
    {
       "name": "West Greece Region",
       "isoCode": "G",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "منطقة غرب اليونان"
+         }
+      ]
    },
    {
       "name": "Central Greece Region",
       "isoCode": "H",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "منطقة وسط اليونان"
+         }
+      ]
    },
    {
       "name": "Attica Region",
       "isoCode": "I",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "منطقة أتيكا"
+         }
+      ]
    },
    {
       "name": "Peloponnese Region",
       "isoCode": "J",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "منطقة بيلوبونيز"
+         }
+      ]
    },
    {
       "name": "South Aegean",
       "isoCode": "L",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "جنوب بحر ايجه"
+         }
+      ]
    },
    {
       "name": "Crete Region",
       "isoCode": "M",
-      "countryCode": "GR"
+      "countryCode": "GR",
+      "locales": [
+         {
+            "AR": "منطقة كريت"
+         }
+      ]
    }
 ]

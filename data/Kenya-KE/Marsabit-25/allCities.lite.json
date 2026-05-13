@@ -2,11 +2,21 @@
    {
       "name": "Marsabit",
       "countryCode": "KE",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "مارسابيت"
+         }
+      ]
    },
    {
       "name": "Moyale",
       "countryCode": "KE",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "مويالي"
+         }
+      ]
    }
 ]

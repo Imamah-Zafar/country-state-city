@@ -2,11 +2,21 @@
    {
       "name": "Couva",
       "countryCode": "TT",
-      "stateCode": "CTT"
+      "stateCode": "CTT",
+      "locales": [
+         {
+            "AR": "كوفا"
+         }
+      ]
    },
    {
       "name": "Tabaquite",
       "countryCode": "TT",
-      "stateCode": "CTT"
+      "stateCode": "CTT",
+      "locales": [
+         {
+            "AR": "تاباكويت"
+         }
+      ]
    }
 ]

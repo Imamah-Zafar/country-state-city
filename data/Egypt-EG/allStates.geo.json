@@ -4,188 +4,323 @@
       "isoCode": "ALX",
       "countryCode": "EG",
       "latitude": "30.87605680",
-      "longitude": "29.74260400"
+      "longitude": "29.74260400",
+      "locales": [
+         {
+            "AR": "الإسكندرية"
+         }
+      ]
    },
    {
       "name": "Aswan",
       "isoCode": "ASN",
       "countryCode": "EG",
       "latitude": "23.69664980",
-      "longitude": "32.71813750"
+      "longitude": "32.71813750",
+      "locales": [
+         {
+            "AR": "أسوان"
+         }
+      ]
    },
    {
       "name": "Asyut",
       "isoCode": "AST",
       "countryCode": "EG",
       "latitude": "27.21338310",
-      "longitude": "31.44561790"
+      "longitude": "31.44561790",
+      "locales": [
+         {
+            "AR": "أسيوط"
+         }
+      ]
    },
    {
       "name": "Red Sea",
       "isoCode": "BA",
       "countryCode": "EG",
       "latitude": "24.68263160",
-      "longitude": "34.15319470"
+      "longitude": "34.15319470",
+      "locales": [
+         {
+            "AR": "البحر الأحمر"
+         }
+      ]
    },
    {
       "name": "Beheira",
       "isoCode": "BH",
       "countryCode": "EG",
       "latitude": "30.84809860",
-      "longitude": "30.34355060"
+      "longitude": "30.34355060",
+      "locales": [
+         {
+            "AR": "البحيرة"
+         }
+      ]
    },
    {
       "name": "Beni Suef",
       "isoCode": "BNS",
       "countryCode": "EG",
       "latitude": "28.89388370",
-      "longitude": "31.44561790"
+      "longitude": "31.44561790",
+      "locales": [
+         {
+            "AR": "بني سويف"
+         }
+      ]
    },
    {
       "name": "Cairo",
       "isoCode": "C",
       "countryCode": "EG",
       "latitude": "29.95375640",
-      "longitude": "31.53700030"
+      "longitude": "31.53700030",
+      "locales": [
+         {
+            "AR": "القاهرة"
+         }
+      ]
    },
    {
       "name": "Dakahlia",
       "isoCode": "DK",
       "countryCode": "EG",
       "latitude": "31.16560440",
-      "longitude": "31.49131820"
+      "longitude": "31.49131820",
+      "locales": [
+         {
+            "AR": "الدقهلية"
+         }
+      ]
    },
    {
       "name": "Damietta",
       "isoCode": "DT",
       "countryCode": "EG",
       "latitude": "31.36257990",
-      "longitude": "31.67393710"
+      "longitude": "31.67393710",
+      "locales": [
+         {
+            "AR": "دمياط"
+         }
+      ]
    },
    {
       "name": "Faiyum",
       "isoCode": "FYM",
       "countryCode": "EG",
       "latitude": "29.30840210",
-      "longitude": "30.84284970"
+      "longitude": "30.84284970",
+      "locales": [
+         {
+            "AR": "الفيوم"
+         }
+      ]
    },
    {
       "name": "Gharbia",
       "isoCode": "GH",
       "countryCode": "EG",
       "latitude": "30.87535560",
-      "longitude": "31.03351000"
+      "longitude": "31.03351000",
+      "locales": [
+         {
+            "AR": "الغربية"
+         }
+      ]
    },
    {
       "name": "Giza",
       "isoCode": "GZ",
       "countryCode": "EG",
       "latitude": "28.76662160",
-      "longitude": "29.23207840"
+      "longitude": "29.23207840",
+      "locales": [
+         {
+            "AR": "الجيزة"
+         }
+      ]
    },
    {
       "name": "Ismailia",
       "isoCode": "IS",
       "countryCode": "EG",
       "latitude": "30.58309340",
-      "longitude": "32.26538870"
+      "longitude": "32.26538870",
+      "locales": [
+         {
+            "AR": "الاسماعيلية"
+         }
+      ]
    },
    {
       "name": "South Sinai",
       "isoCode": "JS",
       "countryCode": "EG",
       "latitude": "29.31018280",
-      "longitude": "34.15319470"
+      "longitude": "34.15319470",
+      "locales": [
+         {
+            "AR": "جنوب سيناء"
+         }
+      ]
    },
    {
       "name": "Qalyubia",
       "isoCode": "KB",
       "countryCode": "EG",
       "latitude": "30.32923680",
-      "longitude": "31.21684660"
+      "longitude": "31.21684660",
+      "locales": [
+         {
+            "AR": "القليوبية"
+         }
+      ]
    },
    {
       "name": "Kafr el-Sheikh",
       "isoCode": "KFS",
       "countryCode": "EG",
       "latitude": "31.30854440",
-      "longitude": "30.80394740"
+      "longitude": "30.80394740",
+      "locales": [
+         {
+            "AR": "كفر الشيخ"
+         }
+      ]
    },
    {
       "name": "Qena",
       "isoCode": "KN",
       "countryCode": "EG",
       "latitude": "26.23460330",
-      "longitude": "32.98883190"
+      "longitude": "32.98883190",
+      "locales": [
+         {
+            "AR": "قنا"
+         }
+      ]
    },
    {
       "name": "Luxor",
       "isoCode": "LX",
       "countryCode": "EG",
       "latitude": "25.39444440",
-      "longitude": "32.49200880"
+      "longitude": "32.49200880",
+      "locales": [
+         {
+            "AR": "الأقصر"
+         }
+      ]
    },
    {
       "name": "Minya",
       "isoCode": "MN",
       "countryCode": "EG",
       "latitude": "28.28472900",
-      "longitude": "30.52790960"
+      "longitude": "30.52790960",
+      "locales": [
+         {
+            "AR": "المنيا"
+         }
+      ]
    },
    {
       "name": "Monufia",
       "isoCode": "MNF",
       "countryCode": "EG",
       "latitude": "30.59724550",
-      "longitude": "30.98763210"
+      "longitude": "30.98763210",
+      "locales": [
+         {
+            "AR": "المنوفية"
+         }
+      ]
    },
    {
       "name": "Matrouh",
       "isoCode": "MT",
       "countryCode": "EG",
       "latitude": "29.56963500",
-      "longitude": "26.41938900"
+      "longitude": "26.41938900",
+      "locales": [
+         {
+            "AR": "مطروح"
+         }
+      ]
    },
    {
       "name": "Port Said",
       "isoCode": "PTS",
       "countryCode": "EG",
       "latitude": "31.07586060",
-      "longitude": "32.26538870"
+      "longitude": "32.26538870",
+      "locales": [
+         {
+            "AR": "بورسعيد"
+         }
+      ]
    },
    {
       "name": "Sohag",
       "isoCode": "SHG",
       "countryCode": "EG",
       "latitude": "26.69383400",
-      "longitude": "32.17460500"
+      "longitude": "32.17460500",
+      "locales": [
+         {
+            "AR": "سوهاج"
+         }
+      ]
    },
    {
       "name": "Sharqia",
       "isoCode": "SHR",
       "countryCode": "EG",
       "latitude": "30.67305450",
-      "longitude": "31.15932470"
+      "longitude": "31.15932470",
+      "locales": [
+         {
+            "AR": "الشرقية"
+         }
+      ]
    },
    {
       "name": "North Sinai",
       "isoCode": "SIN",
       "countryCode": "EG",
       "latitude": "30.28236500",
-      "longitude": "33.61757700"
+      "longitude": "33.61757700",
+      "locales": [
+         {
+            "AR": "شمال سيناء"
+         }
+      ]
    },
    {
       "name": "Suez",
       "isoCode": "SUZ",
       "countryCode": "EG",
       "latitude": "29.36822550",
-      "longitude": "32.17460500"
+      "longitude": "32.17460500",
+      "locales": [
+         {
+            "AR": "السويس"
+         }
+      ]
    },
    {
       "name": "New Valley",
       "isoCode": "WAD",
       "countryCode": "EG",
       "latitude": "24.54556380",
-      "longitude": "27.17353160"
+      "longitude": "27.17353160",
+      "locales": [
+         {
+            "AR": "الوادي الجديد"
+         }
+      ]
    }
 ]

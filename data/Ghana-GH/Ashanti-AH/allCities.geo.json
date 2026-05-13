@@ -4,55 +4,95 @@
       "countryCode": "GH",
       "stateCode": "AH",
       "latitude": "6.80004000",
-      "longitude": "-1.08193000"
+      "longitude": "-1.08193000",
+      "locales": [
+         {
+            "AR": "اجوجو"
+         }
+      ]
    },
    {
       "name": "Bekwai",
       "countryCode": "GH",
       "stateCode": "AH",
       "latitude": "6.45195000",
-      "longitude": "-1.57866000"
+      "longitude": "-1.57866000",
+      "locales": [
+         {
+            "AR": "بيكواي"
+         }
+      ]
    },
    {
       "name": "Ejura",
       "countryCode": "GH",
       "stateCode": "AH",
       "latitude": "7.38558000",
-      "longitude": "-1.35617000"
+      "longitude": "-1.35617000",
+      "locales": [
+         {
+            "AR": "إيجورا"
+         }
+      ]
    },
    {
       "name": "Konongo",
       "countryCode": "GH",
       "stateCode": "AH",
       "latitude": "6.61667000",
-      "longitude": "-1.21667000"
+      "longitude": "-1.21667000",
+      "locales": [
+         {
+            "AR": "كونونجو"
+         }
+      ]
    },
    {
       "name": "Kumasi",
       "countryCode": "GH",
       "stateCode": "AH",
       "latitude": "6.68848000",
-      "longitude": "-1.62443000"
+      "longitude": "-1.62443000",
+      "locales": [
+         {
+            "AR": "كوماسي"
+         }
+      ]
    },
    {
       "name": "Mampong",
       "countryCode": "GH",
       "stateCode": "AH",
       "latitude": "7.06273000",
-      "longitude": "-1.40010000"
+      "longitude": "-1.40010000",
+      "locales": [
+         {
+            "AR": "مامبونج"
+         }
+      ]
    },
    {
       "name": "Obuase",
       "countryCode": "GH",
       "stateCode": "AH",
       "latitude": "6.20228000",
-      "longitude": "-1.66796000"
+      "longitude": "-1.66796000",
+      "locales": [
+         {
+            "AR": "مبهم"
+         }
+      ]
    },
    {
       "name": "Tafo",
       "countryCode": "GH",
       "stateCode": "AH",
       "latitude": "6.73156000",
-      "longitude": "-1.61370000"
+      "longitude": "-1.61370000",
+      "locales": [
+         {
+            "AR": "تافو"
+         }
+      ]
    }
 ]

@@ -2,31 +2,61 @@
    {
       "name": "Attapeu",
       "countryCode": "LA",
-      "stateCode": "AT"
+      "stateCode": "AT",
+      "locales": [
+         {
+            "AR": "أتابو"
+         }
+      ]
    },
    {
       "name": "Muang Phouvong",
       "countryCode": "LA",
-      "stateCode": "AT"
+      "stateCode": "AT",
+      "locales": [
+         {
+            "AR": "موانج فوفونج"
+         }
+      ]
    },
    {
       "name": "Muang Samakhixai",
       "countryCode": "LA",
-      "stateCode": "AT"
+      "stateCode": "AT",
+      "locales": [
+         {
+            "AR": "موانج ساماخيكساي"
+         }
+      ]
    },
    {
       "name": "Muang Sanamxai",
       "countryCode": "LA",
-      "stateCode": "AT"
+      "stateCode": "AT",
+      "locales": [
+         {
+            "AR": "موانج سانامكساي"
+         }
+      ]
    },
    {
       "name": "Muang Sanxai",
       "countryCode": "LA",
-      "stateCode": "AT"
+      "stateCode": "AT",
+      "locales": [
+         {
+            "AR": "موانج سانكساي"
+         }
+      ]
    },
    {
       "name": "Muang Xaiséttha",
       "countryCode": "LA",
-      "stateCode": "AT"
+      "stateCode": "AT",
+      "locales": [
+         {
+            "AR": "موانج زيسيتا"
+         }
+      ]
    }
 ]

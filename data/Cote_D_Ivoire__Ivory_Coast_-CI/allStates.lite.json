@@ -2,156 +2,311 @@
    {
       "name": "Lagunes region",
       "isoCode": "01",
-      "countryCode": "CI"
+      "countryCode": "CI",
+      "locales": [
+         {
+            "AR": "منطقة لاجونيس"
+         }
+      ]
    },
    {
       "name": "Haut-Sassandra",
       "isoCode": "02",
-      "countryCode": "CI"
+      "countryCode": "CI",
+      "locales": [
+         {
+            "AR": "أوت ساساندرا"
+         }
+      ]
    },
    {
       "name": "Savanes Region",
       "isoCode": "03",
-      "countryCode": "CI"
+      "countryCode": "CI",
+      "locales": [
+         {
+            "AR": "منطقة السافانا"
+         }
+      ]
    },
    {
       "name": "Vallée du Bandama Region",
       "isoCode": "04",
-      "countryCode": "CI"
+      "countryCode": "CI",
+      "locales": [
+         {
+            "AR": "منطقة فالي دو بانداما"
+         }
+      ]
    },
    {
       "name": "Moyen-Comoé",
       "isoCode": "05",
-      "countryCode": "CI"
+      "countryCode": "CI",
+      "locales": [
+         {
+            "AR": "موين كوموي"
+         }
+      ]
    },
    {
       "name": "Dix-Huit Montagnes",
       "isoCode": "06",
-      "countryCode": "CI"
+      "countryCode": "CI",
+      "locales": [
+         {
+            "AR": "ديكس هويت مونتاني"
+         }
+      ]
    },
    {
       "name": "Lacs Region",
       "isoCode": "07",
-      "countryCode": "CI"
+      "countryCode": "CI",
+      "locales": [
+         {
+            "AR": "منطقة البحيرات"
+         }
+      ]
    },
    {
       "name": "Bas-Sassandra Region",
       "isoCode": "09",
-      "countryCode": "CI"
+      "countryCode": "CI",
+      "locales": [
+         {
+            "AR": "منطقة باس ساساندرا"
+         }
+      ]
    },
    {
       "name": "Denguélé Region",
       "isoCode": "10",
-      "countryCode": "CI"
+      "countryCode": "CI",
+      "locales": [
+         {
+            "AR": "منطقة دينجيلي"
+         }
+      ]
    },
    {
       "name": "N'zi-Comoé",
       "isoCode": "11",
-      "countryCode": "CI"
+      "countryCode": "CI",
+      "locales": [
+         {
+            "AR": "نزي كوموي"
+         }
+      ]
    },
    {
       "name": "Marahoué Region",
       "isoCode": "12",
-      "countryCode": "CI"
+      "countryCode": "CI",
+      "locales": [
+         {
+            "AR": "منطقة ماراهوي"
+         }
+      ]
    },
    {
       "name": "Sud-Comoé",
       "isoCode": "13",
-      "countryCode": "CI"
+      "countryCode": "CI",
+      "locales": [
+         {
+            "AR": "سود كوموي"
+         }
+      ]
    },
    {
       "name": "Worodougou",
       "isoCode": "14",
-      "countryCode": "CI"
+      "countryCode": "CI",
+      "locales": [
+         {
+            "AR": "وورودوغو"
+         }
+      ]
    },
    {
       "name": "Sud-Bandama",
       "isoCode": "15",
-      "countryCode": "CI"
+      "countryCode": "CI",
+      "locales": [
+         {
+            "AR": "سود بانداما"
+         }
+      ]
    },
    {
       "name": "Agnéby",
       "isoCode": "16",
-      "countryCode": "CI"
+      "countryCode": "CI",
+      "locales": [
+         {
+            "AR": "أغنيبي"
+         }
+      ]
    },
    {
       "name": "Bafing Region",
       "isoCode": "17",
-      "countryCode": "CI"
+      "countryCode": "CI",
+      "locales": [
+         {
+            "AR": "منطقة بافينج"
+         }
+      ]
    },
    {
       "name": "Fromager",
       "isoCode": "18",
-      "countryCode": "CI"
+      "countryCode": "CI",
+      "locales": [
+         {
+            "AR": "فروماجر"
+         }
+      ]
    },
    {
       "name": "Moyen-Cavally",
       "isoCode": "19",
-      "countryCode": "CI"
+      "countryCode": "CI",
+      "locales": [
+         {
+            "AR": "موين كافالي"
+         }
+      ]
    },
    {
       "name": "Abidjan",
       "isoCode": "AB",
-      "countryCode": "CI"
+      "countryCode": "CI",
+      "locales": [
+         {
+            "AR": "أبيدجان"
+         }
+      ]
    },
    {
       "name": "Bas-Sassandra District",
       "isoCode": "BS",
-      "countryCode": "CI"
+      "countryCode": "CI",
+      "locales": [
+         {
+            "AR": "منطقة باس ساساندرا"
+         }
+      ]
    },
    {
       "name": "Comoé District",
       "isoCode": "CM",
-      "countryCode": "CI"
+      "countryCode": "CI",
+      "locales": [
+         {
+            "AR": "منطقة كوموي"
+         }
+      ]
    },
    {
       "name": "Denguélé District",
       "isoCode": "DN",
-      "countryCode": "CI"
+      "countryCode": "CI",
+      "locales": [
+         {
+            "AR": "منطقة دنجويل"
+         }
+      ]
    },
    {
       "name": "Gôh-Djiboua District",
       "isoCode": "GD",
-      "countryCode": "CI"
+      "countryCode": "CI",
+      "locales": [
+         {
+            "AR": "منطقة جوه-جيبوا"
+         }
+      ]
    },
    {
       "name": "Lacs District",
       "isoCode": "LC",
-      "countryCode": "CI"
+      "countryCode": "CI",
+      "locales": [
+         {
+            "AR": "منطقة لاكس"
+         }
+      ]
    },
    {
       "name": "Lagunes District",
       "isoCode": "LG",
-      "countryCode": "CI"
+      "countryCode": "CI",
+      "locales": [
+         {
+            "AR": "منطقة لاجونيس"
+         }
+      ]
    },
    {
       "name": "Montagnes District",
       "isoCode": "MG",
-      "countryCode": "CI"
+      "countryCode": "CI",
+      "locales": [
+         {
+            "AR": "منطقة الجبال"
+         }
+      ]
    },
    {
       "name": "Sassandra-Marahoué District",
       "isoCode": "SM",
-      "countryCode": "CI"
+      "countryCode": "CI",
+      "locales": [
+         {
+            "AR": "منطقة ساساندرا ماراهوي"
+         }
+      ]
    },
    {
       "name": "Vallée du Bandama District",
       "isoCode": "VB",
-      "countryCode": "CI"
+      "countryCode": "CI",
+      "locales": [
+         {
+            "AR": "منطقة فالي دو بانداما"
+         }
+      ]
    },
    {
       "name": "Woroba District",
       "isoCode": "WR",
-      "countryCode": "CI"
+      "countryCode": "CI",
+      "locales": [
+         {
+            "AR": "منطقة وروبا"
+         }
+      ]
    },
    {
       "name": "Yamoussoukro",
       "isoCode": "YM",
-      "countryCode": "CI"
+      "countryCode": "CI",
+      "locales": [
+         {
+            "AR": "ياموسوكرو"
+         }
+      ]
    },
    {
       "name": "Zanzan Region",
       "isoCode": "ZZ",
-      "countryCode": "CI"
+      "countryCode": "CI",
+      "locales": [
+         {
+            "AR": "منطقة زانزان"
+         }
+      ]
    }
 ]

@@ -2,21 +2,41 @@
    {
       "name": "Dobrota",
       "countryCode": "ME",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "دوبروتا"
+         }
+      ]
    },
    {
       "name": "Kotor",
       "countryCode": "ME",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "كوتور"
+         }
+      ]
    },
    {
       "name": "Prčanj",
       "countryCode": "ME",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "برتشانج"
+         }
+      ]
    },
    {
       "name": "Risan",
       "countryCode": "ME",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "ريزان"
+         }
+      ]
    }
 ]

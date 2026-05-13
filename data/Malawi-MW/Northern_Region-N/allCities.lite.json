@@ -2,66 +2,131 @@
    {
       "name": "Chitipa",
       "countryCode": "MW",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "تشيتيبا"
+         }
+      ]
    },
    {
       "name": "Chitipa District",
       "countryCode": "MW",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "منطقة تشيتيبا"
+         }
+      ]
    },
    {
       "name": "Karonga",
       "countryCode": "MW",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "كارونجا"
+         }
+      ]
    },
    {
       "name": "Karonga District",
       "countryCode": "MW",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "منطقة كارونجا"
+         }
+      ]
    },
    {
       "name": "Likoma District",
       "countryCode": "MW",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "منطقة ليكوما"
+         }
+      ]
    },
    {
       "name": "Livingstonia",
       "countryCode": "MW",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "ليفينغستونيا"
+         }
+      ]
    },
    {
       "name": "Mzimba",
       "countryCode": "MW",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "مزيمبا"
+         }
+      ]
    },
    {
       "name": "Mzimba District",
       "countryCode": "MW",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "منطقة مزيمبا"
+         }
+      ]
    },
    {
       "name": "Mzuzu",
       "countryCode": "MW",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "مزوزو"
+         }
+      ]
    },
    {
       "name": "Nkhata Bay",
       "countryCode": "MW",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "خليج نخاتا"
+         }
+      ]
    },
    {
       "name": "Nkhata Bay District",
       "countryCode": "MW",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "منطقة خليج نخاتا"
+         }
+      ]
    },
    {
       "name": "Rumphi",
       "countryCode": "MW",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "رومفي"
+         }
+      ]
    },
    {
       "name": "Rumphi District",
       "countryCode": "MW",
-      "stateCode": "N"
+      "stateCode": "N",
+      "locales": [
+         {
+            "AR": "منطقة رومفي"
+         }
+      ]
    }
 ]

@@ -2,21 +2,41 @@
    {
       "name": "Kasserine",
       "countryCode": "TN",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "القصرين"
+         }
+      ]
    },
    {
       "name": "Rohia",
       "countryCode": "TN",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "روحيا"
+         }
+      ]
    },
    {
       "name": "Sbiba",
       "countryCode": "TN",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "سبيبة"
+         }
+      ]
    },
    {
       "name": "Thala",
       "countryCode": "TN",
-      "stateCode": "42"
+      "stateCode": "42",
+      "locales": [
+         {
+            "AR": "ثالا"
+         }
+      ]
    }
 ]

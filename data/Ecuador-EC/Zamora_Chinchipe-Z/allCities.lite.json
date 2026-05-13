@@ -2,11 +2,21 @@
    {
       "name": "Yantzaza",
       "countryCode": "EC",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "يانتزازا"
+         }
+      ]
    },
    {
       "name": "Zamora",
       "countryCode": "EC",
-      "stateCode": "Z"
+      "stateCode": "Z",
+      "locales": [
+         {
+            "AR": "زامورا"
+         }
+      ]
    }
 ]

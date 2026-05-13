@@ -4,34 +4,59 @@
       "countryCode": "GA",
       "stateCode": "2",
       "latitude": "-1.63333000",
-      "longitude": "13.58357000"
+      "longitude": "13.58357000",
+      "locales": [
+         {
+            "AR": "فرانسفيل"
+         }
+      ]
    },
    {
       "name": "Lékoni",
       "countryCode": "GA",
       "stateCode": "2",
       "latitude": "-1.58431000",
-      "longitude": "14.25905000"
+      "longitude": "14.25905000",
+      "locales": [
+         {
+            "AR": "ليكوني"
+         }
+      ]
    },
    {
       "name": "Moanda",
       "countryCode": "GA",
       "stateCode": "2",
       "latitude": "-1.56652000",
-      "longitude": "13.19870000"
+      "longitude": "13.19870000",
+      "locales": [
+         {
+            "AR": "مواندا"
+         }
+      ]
    },
    {
       "name": "Mounana",
       "countryCode": "GA",
       "stateCode": "2",
       "latitude": "-1.40850000",
-      "longitude": "13.15857000"
+      "longitude": "13.15857000",
+      "locales": [
+         {
+            "AR": "مونانا"
+         }
+      ]
    },
    {
       "name": "Okondja",
       "countryCode": "GA",
       "stateCode": "2",
       "latitude": "-0.65487000",
-      "longitude": "13.67533000"
+      "longitude": "13.67533000",
+      "locales": [
+         {
+            "AR": "أوكوندجا"
+         }
+      ]
    }
 ]

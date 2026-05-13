@@ -2,46 +2,91 @@
    {
       "name": "Cerro de Pasco",
       "countryCode": "PE",
-      "stateCode": "PAS"
+      "stateCode": "PAS",
+      "locales": [
+         {
+            "AR": "سيرو دي باسكو"
+         }
+      ]
    },
    {
       "name": "Chaupimarca",
       "countryCode": "PE",
-      "stateCode": "PAS"
+      "stateCode": "PAS",
+      "locales": [
+         {
+            "AR": "تشوبيماركا"
+         }
+      ]
    },
    {
       "name": "Oxapampa",
       "countryCode": "PE",
-      "stateCode": "PAS"
+      "stateCode": "PAS",
+      "locales": [
+         {
+            "AR": "أوكسابامبا"
+         }
+      ]
    },
    {
       "name": "Paucartambo",
       "countryCode": "PE",
-      "stateCode": "PAS"
+      "stateCode": "PAS",
+      "locales": [
+         {
+            "AR": "بوكارتامبو"
+         }
+      ]
    },
    {
       "name": "Provincia de Daniel Carrión",
       "countryCode": "PE",
-      "stateCode": "PAS"
+      "stateCode": "PAS",
+      "locales": [
+         {
+            "AR": "مقاطعة دانييل كاريون"
+         }
+      ]
    },
    {
       "name": "Provincia de Oxapampa",
       "countryCode": "PE",
-      "stateCode": "PAS"
+      "stateCode": "PAS",
+      "locales": [
+         {
+            "AR": "مقاطعة دي أوكسابامبا"
+         }
+      ]
    },
    {
       "name": "Provincia de Pasco",
       "countryCode": "PE",
-      "stateCode": "PAS"
+      "stateCode": "PAS",
+      "locales": [
+         {
+            "AR": "مقاطعة دي باسكو"
+         }
+      ]
    },
    {
       "name": "Tinyahuarco",
       "countryCode": "PE",
-      "stateCode": "PAS"
+      "stateCode": "PAS",
+      "locales": [
+         {
+            "AR": "تينياهواركو"
+         }
+      ]
    },
    {
       "name": "Villa Rica",
       "countryCode": "PE",
-      "stateCode": "PAS"
+      "stateCode": "PAS",
+      "locales": [
+         {
+            "AR": "فيلا ريكا"
+         }
+      ]
    }
 ]

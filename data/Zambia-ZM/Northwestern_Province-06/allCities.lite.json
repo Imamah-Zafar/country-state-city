@@ -2,41 +2,81 @@
    {
       "name": "Kabompo",
       "countryCode": "ZM",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "كابومبو"
+         }
+      ]
    },
    {
       "name": "Kalengwa",
       "countryCode": "ZM",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "كالينجوا"
+         }
+      ]
    },
    {
       "name": "Kansanshi",
       "countryCode": "ZM",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "كانسانشي"
+         }
+      ]
    },
    {
       "name": "Kasempa",
       "countryCode": "ZM",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "كاسيمبا"
+         }
+      ]
    },
    {
       "name": "Mufumbwe",
       "countryCode": "ZM",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "موفومبوي"
+         }
+      ]
    },
    {
       "name": "Mwinilunga",
       "countryCode": "ZM",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "موينيلونغا"
+         }
+      ]
    },
    {
       "name": "Solwezi",
       "countryCode": "ZM",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "سولويزي"
+         }
+      ]
    },
    {
       "name": "Zambezi",
       "countryCode": "ZM",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "زامبيزي"
+         }
+      ]
    }
 ]

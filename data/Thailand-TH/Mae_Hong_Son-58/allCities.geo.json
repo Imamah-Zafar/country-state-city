@@ -4,55 +4,95 @@
       "countryCode": "TH",
       "stateCode": "58",
       "latitude": "18.82643000",
-      "longitude": "97.93303000"
+      "longitude": "97.93303000",
+      "locales": [
+         {
+            "AR": "أمفوي خون يوام"
+         }
+      ]
    },
    {
       "name": "Amphoe Mae La Noi",
       "countryCode": "TH",
       "stateCode": "58",
       "latitude": "18.47823000",
-      "longitude": "97.98295000"
+      "longitude": "97.98295000",
+      "locales": [
+         {
+            "AR": "أمفو ماي لا نوي"
+         }
+      ]
    },
    {
       "name": "Amphoe Mae Sariang",
       "countryCode": "TH",
       "stateCode": "58",
       "latitude": "18.26474000",
-      "longitude": "97.77057000"
+      "longitude": "97.77057000",
+      "locales": [
+         {
+            "AR": "أمفوي ماي ساريانج"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Mae Hong Son",
       "countryCode": "TH",
       "stateCode": "58",
       "latitude": "19.28862000",
-      "longitude": "98.00607000"
+      "longitude": "98.00607000",
+      "locales": [
+         {
+            "AR": "أمفوي موينج ماي هونج سون"
+         }
+      ]
    },
    {
       "name": "Amphoe Pai",
       "countryCode": "TH",
       "stateCode": "58",
       "latitude": "19.36036000",
-      "longitude": "98.40638000"
+      "longitude": "98.40638000",
+      "locales": [
+         {
+            "AR": "أمفوي باي"
+         }
+      ]
    },
    {
       "name": "Amphoe Pang Mapha",
       "countryCode": "TH",
       "stateCode": "58",
       "latitude": "19.60451000",
-      "longitude": "98.20560000"
+      "longitude": "98.20560000",
+      "locales": [
+         {
+            "AR": "أمفوي بانج مافا"
+         }
+      ]
    },
    {
       "name": "Amphoe Sop Moei",
       "countryCode": "TH",
       "stateCode": "58",
       "latitude": "17.96333000",
-      "longitude": "97.93149000"
+      "longitude": "97.93149000",
+      "locales": [
+         {
+            "AR": "أمفو سوب موي"
+         }
+      ]
    },
    {
       "name": "Mae Hong Son",
       "countryCode": "TH",
       "stateCode": "58",
       "latitude": "19.30029000",
-      "longitude": "97.96852000"
+      "longitude": "97.96852000",
+      "locales": [
+         {
+            "AR": "ماي هونغ سون"
+         }
+      ]
    }
 ]

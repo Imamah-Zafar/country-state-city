@@ -4,90 +4,155 @@
       "countryCode": "KZ",
       "stateCode": "ZAP",
       "latitude": "51.16810000",
-      "longitude": "52.99782000"
+      "longitude": "52.99782000",
+      "locales": [
+         {
+            "AR": "أقساي"
+         }
+      ]
    },
    {
       "name": "Burlin",
       "countryCode": "KZ",
       "stateCode": "ZAP",
       "latitude": "51.42724000",
-      "longitude": "52.71392000"
+      "longitude": "52.71392000",
+      "locales": [
+         {
+            "AR": "برلين"
+         }
+      ]
    },
    {
       "name": "Chapaev",
       "countryCode": "KZ",
       "stateCode": "ZAP",
       "latitude": "50.20000000",
-      "longitude": "51.16667000"
+      "longitude": "51.16667000",
+      "locales": [
+         {
+            "AR": "تشاباييف"
+         }
+      ]
    },
    {
       "name": "Chingirlau",
       "countryCode": "KZ",
       "stateCode": "ZAP",
       "latitude": "51.09878000",
-      "longitude": "54.08426000"
+      "longitude": "54.08426000",
+      "locales": [
+         {
+            "AR": "تشينجيرلاو"
+         }
+      ]
    },
    {
       "name": "Dzhambeyty",
       "countryCode": "KZ",
       "stateCode": "ZAP",
       "latitude": "50.25676000",
-      "longitude": "52.59895000"
+      "longitude": "52.59895000",
+      "locales": [
+         {
+            "AR": "دزامبيتي"
+         }
+      ]
    },
    {
       "name": "Fedorovka",
       "countryCode": "KZ",
       "stateCode": "ZAP",
       "latitude": "51.22102000",
-      "longitude": "51.95723000"
+      "longitude": "51.95723000",
+      "locales": [
+         {
+            "AR": "فيدوروفكا"
+         }
+      ]
    },
    {
       "name": "Kaztalovka",
       "countryCode": "KZ",
       "stateCode": "ZAP",
       "latitude": "49.76612000",
-      "longitude": "48.68903000"
+      "longitude": "48.68903000",
+      "locales": [
+         {
+            "AR": "كازتالوفكا"
+         }
+      ]
    },
    {
       "name": "Krūgloozernoe",
       "countryCode": "KZ",
       "stateCode": "ZAP",
       "latitude": "51.07854000",
-      "longitude": "51.28992000"
+      "longitude": "51.28992000",
+      "locales": [
+         {
+            "AR": "كروجلووزيرنوي"
+         }
+      ]
    },
    {
       "name": "Oral",
       "countryCode": "KZ",
       "stateCode": "ZAP",
       "latitude": "51.23333000",
-      "longitude": "51.36667000"
+      "longitude": "51.36667000",
+      "locales": [
+         {
+            "AR": "شفوي"
+         }
+      ]
    },
    {
       "name": "Peremetnoe",
       "countryCode": "KZ",
       "stateCode": "ZAP",
       "latitude": "51.19925000",
-      "longitude": "50.85544000"
+      "longitude": "50.85544000",
+      "locales": [
+         {
+            "AR": "بيريميتنو"
+         }
+      ]
    },
    {
       "name": "Saykhin",
       "countryCode": "KZ",
       "stateCode": "ZAP",
       "latitude": "48.85611000",
-      "longitude": "46.83361000"
+      "longitude": "46.83361000",
+      "locales": [
+         {
+            "AR": "سايخين"
+         }
+      ]
    },
    {
       "name": "Tasqala",
       "countryCode": "KZ",
       "stateCode": "ZAP",
       "latitude": "51.11073000",
-      "longitude": "50.29454000"
+      "longitude": "50.29454000",
+      "locales": [
+         {
+            "AR": "تسقالا"
+         }
+      ]
    },
    {
       "name": "Zhänibek",
       "countryCode": "KZ",
       "stateCode": "ZAP",
       "latitude": "49.42207000",
-      "longitude": "46.84705000"
+      "longitude": "46.84705000",
+      "locales": [
+         {
+            "AR": "زانيبيك"
+         }
+      ]
    }
 ]

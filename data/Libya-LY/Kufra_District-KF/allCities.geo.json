@@ -4,13 +4,23 @@
       "countryCode": "LY",
       "stateCode": "KF",
       "latitude": "24.19890000",
-      "longitude": "23.29093000"
+      "longitude": "23.29093000",
+      "locales": [
+         {
+            "AR": "الجوف"
+         }
+      ]
    },
    {
       "name": "At Tāj",
       "countryCode": "LY",
       "stateCode": "KF",
       "latitude": "24.20487000",
-      "longitude": "23.28570000"
+      "longitude": "23.28570000",
+      "locales": [
+         {
+            "AR": "في تاج"
+         }
+      ]
    }
 ]

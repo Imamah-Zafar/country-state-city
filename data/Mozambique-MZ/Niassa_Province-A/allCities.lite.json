@@ -2,16 +2,31 @@
    {
       "name": "Cuamba",
       "countryCode": "MZ",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "كوامبا"
+         }
+      ]
    },
    {
       "name": "Lichinga",
       "countryCode": "MZ",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "ليتشينغا"
+         }
+      ]
    },
    {
       "name": "Mandimba",
       "countryCode": "MZ",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "مانديمبا"
+         }
+      ]
    }
 ]

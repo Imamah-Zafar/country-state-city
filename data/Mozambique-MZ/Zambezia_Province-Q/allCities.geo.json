@@ -4,20 +4,35 @@
       "countryCode": "MZ",
       "stateCode": "Q",
       "latitude": "-15.64932000",
-      "longitude": "37.66384000"
+      "longitude": "37.66384000",
+      "locales": [
+         {
+            "AR": "ألتو مولوكوي"
+         }
+      ]
    },
    {
       "name": "Chinde",
       "countryCode": "MZ",
       "stateCode": "Q",
       "latitude": "-18.58111000",
-      "longitude": "36.45861000"
+      "longitude": "36.45861000",
+      "locales": [
+         {
+            "AR": "تشيندي"
+         }
+      ]
    },
    {
       "name": "Quelimane",
       "countryCode": "MZ",
       "stateCode": "Q",
       "latitude": "-17.87861000",
-      "longitude": "36.88833000"
+      "longitude": "36.88833000",
+      "locales": [
+         {
+            "AR": "كيليماني"
+         }
+      ]
    }
 ]

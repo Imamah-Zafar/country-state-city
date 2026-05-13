@@ -2,31 +2,61 @@
    {
       "name": "Cantón San Fernando",
       "countryCode": "EC",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "كانتون سان فرناندو"
+         }
+      ]
    },
    {
       "name": "Cuenca",
       "countryCode": "EC",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "كوينكا"
+         }
+      ]
    },
    {
       "name": "Gualaceo",
       "countryCode": "EC",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "جوالاسيو"
+         }
+      ]
    },
    {
       "name": "La Unión",
       "countryCode": "EC",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "لا يونيون"
+         }
+      ]
    },
    {
       "name": "Llacao",
       "countryCode": "EC",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "لاكاو"
+         }
+      ]
    },
    {
       "name": "Nulti",
       "countryCode": "EC",
-      "stateCode": "A"
+      "stateCode": "A",
+      "locales": [
+         {
+            "AR": "نولتي"
+         }
+      ]
    }
 ]

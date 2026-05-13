@@ -2,51 +2,101 @@
    {
       "name": "Bangolo",
       "countryCode": "CI",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "بانجولو"
+         }
+      ]
    },
    {
       "name": "Biankouma",
       "countryCode": "CI",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "بيانكوما"
+         }
+      ]
    },
    {
       "name": "Cavally",
       "countryCode": "CI",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "كافالي"
+         }
+      ]
    },
    {
       "name": "Danané",
       "countryCode": "CI",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "داناني"
+         }
+      ]
    },
    {
       "name": "Duekoué",
       "countryCode": "CI",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "دويكوي"
+         }
+      ]
    },
    {
       "name": "Guiglo",
       "countryCode": "CI",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "غيجلو"
+         }
+      ]
    },
    {
       "name": "Guémon",
       "countryCode": "CI",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "جويمون"
+         }
+      ]
    },
    {
       "name": "Man",
       "countryCode": "CI",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "رجل"
+         }
+      ]
    },
    {
       "name": "Tonkpi",
       "countryCode": "CI",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "تونكبي"
+         }
+      ]
    },
    {
       "name": "Toulépleu Gueré",
       "countryCode": "CI",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "توليبلو غيري"
+         }
+      ]
    }
 ]

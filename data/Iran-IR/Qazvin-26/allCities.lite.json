@@ -2,41 +2,81 @@
    {
       "name": "Alborz",
       "countryCode": "IR",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "البرز"
+         }
+      ]
    },
    {
       "name": "Alvand",
       "countryCode": "IR",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "ألفاند"
+         }
+      ]
    },
    {
       "name": "Avaj",
       "countryCode": "IR",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "أفاج"
+         }
+      ]
    },
    {
       "name": "Qazvin",
       "countryCode": "IR",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "قزوين"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Bū’īn Zahrā",
       "countryCode": "IR",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "شهرستان بوعين الزهراء"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Qazvīn",
       "countryCode": "IR",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "شهرستان قزوين"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Tākestān",
       "countryCode": "IR",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "شهرستان تاكستان"
+         }
+      ]
    },
    {
       "name": "Tākestān",
       "countryCode": "IR",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "تاكستان"
+         }
+      ]
    }
 ]

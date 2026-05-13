@@ -2,166 +2,331 @@
    {
       "name": "Balkh",
       "isoCode": "BAL",
-      "countryCode": "AF"
+      "countryCode": "AF",
+      "locales": [
+         {
+            "AR": "بلخ"
+         }
+      ]
    },
    {
       "name": "Bamyan",
       "isoCode": "BAM",
-      "countryCode": "AF"
+      "countryCode": "AF",
+      "locales": [
+         {
+            "AR": "باميان"
+         }
+      ]
    },
    {
       "name": "Badghis",
       "isoCode": "BDG",
-      "countryCode": "AF"
+      "countryCode": "AF",
+      "locales": [
+         {
+            "AR": "بادغيس"
+         }
+      ]
    },
    {
       "name": "Badakhshan",
       "isoCode": "BDS",
-      "countryCode": "AF"
+      "countryCode": "AF",
+      "locales": [
+         {
+            "AR": "بدخشان"
+         }
+      ]
    },
    {
       "name": "Baghlan",
       "isoCode": "BGL",
-      "countryCode": "AF"
+      "countryCode": "AF",
+      "locales": [
+         {
+            "AR": "بغلان"
+         }
+      ]
    },
    {
       "name": "Daykundi",
       "isoCode": "DAY",
-      "countryCode": "AF"
+      "countryCode": "AF",
+      "locales": [
+         {
+            "AR": "دايكوندي"
+         }
+      ]
    },
    {
       "name": "Farah",
       "isoCode": "FRA",
-      "countryCode": "AF"
+      "countryCode": "AF",
+      "locales": [
+         {
+            "AR": "فرح"
+         }
+      ]
    },
    {
       "name": "Faryab",
       "isoCode": "FYB",
-      "countryCode": "AF"
+      "countryCode": "AF",
+      "locales": [
+         {
+            "AR": "فرياب"
+         }
+      ]
    },
    {
       "name": "Ghazni",
       "isoCode": "GHA",
-      "countryCode": "AF"
+      "countryCode": "AF",
+      "locales": [
+         {
+            "AR": "غزني"
+         }
+      ]
    },
    {
       "name": "Ghōr",
       "isoCode": "GHO",
-      "countryCode": "AF"
+      "countryCode": "AF",
+      "locales": [
+         {
+            "AR": "غور"
+         }
+      ]
    },
    {
       "name": "Helmand",
       "isoCode": "HEL",
-      "countryCode": "AF"
+      "countryCode": "AF",
+      "locales": [
+         {
+            "AR": "هلمند"
+         }
+      ]
    },
    {
       "name": "Herat",
       "isoCode": "HER",
-      "countryCode": "AF"
+      "countryCode": "AF",
+      "locales": [
+         {
+            "AR": "هرات"
+         }
+      ]
    },
    {
       "name": "Jowzjan",
       "isoCode": "JOW",
-      "countryCode": "AF"
+      "countryCode": "AF",
+      "locales": [
+         {
+            "AR": "جوزجان"
+         }
+      ]
    },
    {
       "name": "Kabul",
       "isoCode": "KAB",
-      "countryCode": "AF"
+      "countryCode": "AF",
+      "locales": [
+         {
+            "AR": "كابول"
+         }
+      ]
    },
    {
       "name": "Kandahar",
       "isoCode": "KAN",
-      "countryCode": "AF"
+      "countryCode": "AF",
+      "locales": [
+         {
+            "AR": "قندهار"
+         }
+      ]
    },
    {
       "name": "Kapisa",
       "isoCode": "KAP",
-      "countryCode": "AF"
+      "countryCode": "AF",
+      "locales": [
+         {
+            "AR": "كابيسا"
+         }
+      ]
    },
    {
       "name": "Kunduz Province",
       "isoCode": "KDZ",
-      "countryCode": "AF"
+      "countryCode": "AF",
+      "locales": [
+         {
+            "AR": "ولاية قندوز"
+         }
+      ]
    },
    {
       "name": "Khost",
       "isoCode": "KHO",
-      "countryCode": "AF"
+      "countryCode": "AF",
+      "locales": [
+         {
+            "AR": "خوست"
+         }
+      ]
    },
    {
       "name": "Kunar",
       "isoCode": "KNR",
-      "countryCode": "AF"
+      "countryCode": "AF",
+      "locales": [
+         {
+            "AR": "كونار"
+         }
+      ]
    },
    {
       "name": "Laghman",
       "isoCode": "LAG",
-      "countryCode": "AF"
+      "countryCode": "AF",
+      "locales": [
+         {
+            "AR": "لغمان"
+         }
+      ]
    },
    {
       "name": "Logar",
       "isoCode": "LOG",
-      "countryCode": "AF"
+      "countryCode": "AF",
+      "locales": [
+         {
+            "AR": "لوغار"
+         }
+      ]
    },
    {
       "name": "Nangarhar",
       "isoCode": "NAN",
-      "countryCode": "AF"
+      "countryCode": "AF",
+      "locales": [
+         {
+            "AR": "نانجارهار"
+         }
+      ]
    },
    {
       "name": "Nimruz",
       "isoCode": "NIM",
-      "countryCode": "AF"
+      "countryCode": "AF",
+      "locales": [
+         {
+            "AR": "نمروز"
+         }
+      ]
    },
    {
       "name": "Nuristan",
       "isoCode": "NUR",
-      "countryCode": "AF"
+      "countryCode": "AF",
+      "locales": [
+         {
+            "AR": "نورستان"
+         }
+      ]
    },
    {
       "name": "Panjshir",
       "isoCode": "PAN",
-      "countryCode": "AF"
+      "countryCode": "AF",
+      "locales": [
+         {
+            "AR": "بنجشير"
+         }
+      ]
    },
    {
       "name": "Parwan",
       "isoCode": "PAR",
-      "countryCode": "AF"
+      "countryCode": "AF",
+      "locales": [
+         {
+            "AR": "باروان"
+         }
+      ]
    },
    {
       "name": "Paktia",
       "isoCode": "PIA",
-      "countryCode": "AF"
+      "countryCode": "AF",
+      "locales": [
+         {
+            "AR": "باكتيا"
+         }
+      ]
    },
    {
       "name": "Paktika",
       "isoCode": "PKA",
-      "countryCode": "AF"
+      "countryCode": "AF",
+      "locales": [
+         {
+            "AR": "باكتيكا"
+         }
+      ]
    },
    {
       "name": "Samangan",
       "isoCode": "SAM",
-      "countryCode": "AF"
+      "countryCode": "AF",
+      "locales": [
+         {
+            "AR": "سامانجان"
+         }
+      ]
    },
    {
       "name": "Sar-e Pol",
       "isoCode": "SAR",
-      "countryCode": "AF"
+      "countryCode": "AF",
+      "locales": [
+         {
+            "AR": "سار إي بول"
+         }
+      ]
    },
    {
       "name": "Takhar",
       "isoCode": "TAK",
-      "countryCode": "AF"
+      "countryCode": "AF",
+      "locales": [
+         {
+            "AR": "طخار"
+         }
+      ]
    },
    {
       "name": "Urozgan",
       "isoCode": "URU",
-      "countryCode": "AF"
+      "countryCode": "AF",
+      "locales": [
+         {
+            "AR": "أوروزجان"
+         }
+      ]
    },
    {
       "name": "Zabul",
       "isoCode": "ZAB",
-      "countryCode": "AF"
+      "countryCode": "AF",
+      "locales": [
+         {
+            "AR": "زابل"
+         }
+      ]
    }
 ]

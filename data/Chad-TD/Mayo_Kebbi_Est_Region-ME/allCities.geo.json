@@ -4,20 +4,35 @@
       "countryCode": "TD",
       "stateCode": "ME",
       "latitude": "10.28056000",
-      "longitude": "15.37222000"
+      "longitude": "15.37222000",
+      "locales": [
+         {
+            "AR": "بونجور"
+         }
+      ]
    },
    {
       "name": "Gounou Gaya",
       "countryCode": "TD",
       "stateCode": "ME",
       "latitude": "9.62940000",
-      "longitude": "15.51320000"
+      "longitude": "15.51320000",
+      "locales": [
+         {
+            "AR": "جونو جايا"
+         }
+      ]
    },
    {
       "name": "Guelendeng",
       "countryCode": "TD",
       "stateCode": "ME",
       "latitude": "10.91762000",
-      "longitude": "15.55011000"
+      "longitude": "15.55011000",
+      "locales": [
+         {
+            "AR": "جيليندينج"
+         }
+      ]
    }
 ]

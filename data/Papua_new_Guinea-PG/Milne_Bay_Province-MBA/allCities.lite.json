@@ -2,26 +2,51 @@
    {
       "name": "Alotau",
       "countryCode": "PG",
-      "stateCode": "MBA"
+      "stateCode": "MBA",
+      "locales": [
+         {
+            "AR": "ألوتاو"
+         }
+      ]
    },
    {
       "name": "Esa’ala",
       "countryCode": "PG",
-      "stateCode": "MBA"
+      "stateCode": "MBA",
+      "locales": [
+         {
+            "AR": "إسماعيلا"
+         }
+      ]
    },
    {
       "name": "Kiriwina Goodenough",
       "countryCode": "PG",
-      "stateCode": "MBA"
+      "stateCode": "MBA",
+      "locales": [
+         {
+            "AR": "كيريوينا جوديناف"
+         }
+      ]
    },
    {
       "name": "Samarai",
       "countryCode": "PG",
-      "stateCode": "MBA"
+      "stateCode": "MBA",
+      "locales": [
+         {
+            "AR": "السامرائي"
+         }
+      ]
    },
    {
       "name": "Samarai Murua",
       "countryCode": "PG",
-      "stateCode": "MBA"
+      "stateCode": "MBA",
+      "locales": [
+         {
+            "AR": "السامرائي موروا"
+         }
+      ]
    }
 ]

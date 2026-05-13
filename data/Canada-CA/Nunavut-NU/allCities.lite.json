@@ -2,31 +2,61 @@
    {
       "name": "Clyde River",
       "countryCode": "CA",
-      "stateCode": "NU"
+      "stateCode": "NU",
+      "locales": [
+         {
+            "AR": "نهر كلايد"
+         }
+      ]
    },
    {
       "name": "Gjoa Haven",
       "countryCode": "CA",
-      "stateCode": "NU"
+      "stateCode": "NU",
+      "locales": [
+         {
+            "AR": "جوا هافن"
+         }
+      ]
    },
    {
       "name": "Iqaluit",
       "countryCode": "CA",
-      "stateCode": "NU"
+      "stateCode": "NU",
+      "locales": [
+         {
+            "AR": "إيكالويت"
+         }
+      ]
    },
    {
       "name": "Kugluktuk",
       "countryCode": "CA",
-      "stateCode": "NU"
+      "stateCode": "NU",
+      "locales": [
+         {
+            "AR": "كوجلوكتوك"
+         }
+      ]
    },
    {
       "name": "Pangnirtung",
       "countryCode": "CA",
-      "stateCode": "NU"
+      "stateCode": "NU",
+      "locales": [
+         {
+            "AR": "بانجنيرتونج"
+         }
+      ]
    },
    {
       "name": "Rankin Inlet",
       "countryCode": "CA",
-      "stateCode": "NU"
+      "stateCode": "NU",
+      "locales": [
+         {
+            "AR": "مدخل رانكين"
+         }
+      ]
    }
 ]

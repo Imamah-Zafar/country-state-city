@@ -4,62 +4,107 @@
       "countryCode": "PT",
       "stateCode": "16",
       "latitude": "41.84668000",
-      "longitude": "-8.41905000"
+      "longitude": "-8.41905000",
+      "locales": [
+         {
+            "AR": "أركوس دي فالديفيز"
+         }
+      ]
    },
    {
       "name": "Caminha",
       "countryCode": "PT",
       "stateCode": "16",
       "latitude": "41.84647000",
-      "longitude": "-8.80133000"
+      "longitude": "-8.80133000",
+      "locales": [
+         {
+            "AR": "كامينها"
+         }
+      ]
    },
    {
       "name": "Melgaço",
       "countryCode": "PT",
       "stateCode": "16",
       "latitude": "42.08067000",
-      "longitude": "-8.24844000"
+      "longitude": "-8.24844000",
+      "locales": [
+         {
+            "AR": "ميلجاكو"
+         }
+      ]
    },
    {
       "name": "Monção",
       "countryCode": "PT",
       "stateCode": "16",
       "latitude": "42.07892000",
-      "longitude": "-8.48076000"
+      "longitude": "-8.48076000",
+      "locales": [
+         {
+            "AR": "مونكاو"
+         }
+      ]
    },
    {
       "name": "Paredes de Coura",
       "countryCode": "PT",
       "stateCode": "16",
       "latitude": "41.90995000",
-      "longitude": "-8.57034000"
+      "longitude": "-8.57034000",
+      "locales": [
+         {
+            "AR": "باريديس دي كورا"
+         }
+      ]
    },
    {
       "name": "Ponte da Barca",
       "countryCode": "PT",
       "stateCode": "16",
       "latitude": "41.80669000",
-      "longitude": "-8.31014000"
+      "longitude": "-8.31014000",
+      "locales": [
+         {
+            "AR": "بونتي دا برشلونة"
+         }
+      ]
    },
    {
       "name": "Ponte de Lima",
       "countryCode": "PT",
       "stateCode": "16",
       "latitude": "41.74682000",
-      "longitude": "-8.57637000"
+      "longitude": "-8.57637000",
+      "locales": [
+         {
+            "AR": "بونتي دي ليما"
+         }
+      ]
    },
    {
       "name": "Valença",
       "countryCode": "PT",
       "stateCode": "16",
       "latitude": "42.02821000",
-      "longitude": "-8.63388000"
+      "longitude": "-8.63388000",
+      "locales": [
+         {
+            "AR": "فالينسا"
+         }
+      ]
    },
    {
       "name": "Viana do Castelo",
       "countryCode": "PT",
       "stateCode": "16",
       "latitude": "41.69371000",
-      "longitude": "-8.83456000"
+      "longitude": "-8.83456000",
+      "locales": [
+         {
+            "AR": "فيانا دو كاستيلو"
+         }
+      ]
    }
 ]

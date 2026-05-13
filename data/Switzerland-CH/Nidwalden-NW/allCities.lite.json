@@ -2,46 +2,91 @@
    {
       "name": "Beckenried",
       "countryCode": "CH",
-      "stateCode": "NW"
+      "stateCode": "NW",
+      "locales": [
+         {
+            "AR": "بيكنريد"
+         }
+      ]
    },
    {
       "name": "Buochs",
       "countryCode": "CH",
-      "stateCode": "NW"
+      "stateCode": "NW",
+      "locales": [
+         {
+            "AR": "بوخس"
+         }
+      ]
    },
    {
       "name": "Dallenwil",
       "countryCode": "CH",
-      "stateCode": "NW"
+      "stateCode": "NW",
+      "locales": [
+         {
+            "AR": "دالينويل"
+         }
+      ]
    },
    {
       "name": "Emmetten",
       "countryCode": "CH",
-      "stateCode": "NW"
+      "stateCode": "NW",
+      "locales": [
+         {
+            "AR": "إيميتن"
+         }
+      ]
    },
    {
       "name": "Ennetbürgen",
       "countryCode": "CH",
-      "stateCode": "NW"
+      "stateCode": "NW",
+      "locales": [
+         {
+            "AR": "إنيتبورجن"
+         }
+      ]
    },
    {
       "name": "Hergiswil",
       "countryCode": "CH",
-      "stateCode": "NW"
+      "stateCode": "NW",
+      "locales": [
+         {
+            "AR": "هيرغيسويل"
+         }
+      ]
    },
    {
       "name": "Stans",
       "countryCode": "CH",
-      "stateCode": "NW"
+      "stateCode": "NW",
+      "locales": [
+         {
+            "AR": "ستانس"
+         }
+      ]
    },
    {
       "name": "Stansstad",
       "countryCode": "CH",
-      "stateCode": "NW"
+      "stateCode": "NW",
+      "locales": [
+         {
+            "AR": "ستانسستاد"
+         }
+      ]
    },
    {
       "name": "Wolfenschiessen",
       "countryCode": "CH",
-      "stateCode": "NW"
+      "stateCode": "NW",
+      "locales": [
+         {
+            "AR": "ولفينشيسن"
+         }
+      ]
    }
 ]

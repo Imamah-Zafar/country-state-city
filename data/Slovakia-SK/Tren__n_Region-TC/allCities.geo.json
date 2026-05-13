@@ -4,202 +4,347 @@
       "countryCode": "SK",
       "stateCode": "TC",
       "latitude": "48.78511000",
-      "longitude": "18.58640000"
+      "longitude": "18.58640000",
+      "locales": [
+         {
+            "AR": "بوينيتسا"
+         }
+      ]
    },
    {
       "name": "Brezová pod Bradlom",
       "countryCode": "SK",
       "stateCode": "TC",
       "latitude": "48.66349000",
-      "longitude": "17.53905000"
+      "longitude": "17.53905000",
+      "locales": [
+         {
+            "AR": "بريزوفا بود برادلوم"
+         }
+      ]
    },
    {
       "name": "Bánovce nad Bebravou",
       "countryCode": "SK",
       "stateCode": "TC",
       "latitude": "48.72130000",
-      "longitude": "18.25754000"
+      "longitude": "18.25754000",
+      "locales": [
+         {
+            "AR": "بانوفيسي ناد بيبرافو"
+         }
+      ]
    },
    {
       "name": "Dubnica nad Váhom",
       "countryCode": "SK",
       "stateCode": "TC",
       "latitude": "48.95981000",
-      "longitude": "18.16634000"
+      "longitude": "18.16634000",
+      "locales": [
+         {
+            "AR": "دوبنيكا ناد فاهوم"
+         }
+      ]
    },
    {
       "name": "Handlová",
       "countryCode": "SK",
       "stateCode": "TC",
       "latitude": "48.72760000",
-      "longitude": "18.76012000"
+      "longitude": "18.76012000",
+      "locales": [
+         {
+            "AR": "هاندلوفا"
+         }
+      ]
    },
    {
       "name": "Ilava",
       "countryCode": "SK",
       "stateCode": "TC",
       "latitude": "48.99769000",
-      "longitude": "18.23530000"
+      "longitude": "18.23530000",
+      "locales": [
+         {
+            "AR": "ايلافا"
+         }
+      ]
    },
    {
       "name": "Lehota pod Vtáčnikom",
       "countryCode": "SK",
       "stateCode": "TC",
       "latitude": "48.69138000",
-      "longitude": "18.59944000"
+      "longitude": "18.59944000",
+      "locales": [
+         {
+            "AR": "Lehota بود Vtáčnikom"
+         }
+      ]
    },
    {
       "name": "Myjava",
       "countryCode": "SK",
       "stateCode": "TC",
       "latitude": "48.75876000",
-      "longitude": "17.56866000"
+      "longitude": "17.56866000",
+      "locales": [
+         {
+            "AR": "ميجافا"
+         }
+      ]
    },
    {
       "name": "Nemšová",
       "countryCode": "SK",
       "stateCode": "TC",
       "latitude": "48.96702000",
-      "longitude": "18.11892000"
+      "longitude": "18.11892000",
+      "locales": [
+         {
+            "AR": "نيمشوفا"
+         }
+      ]
    },
    {
       "name": "Nová Dubnica",
       "countryCode": "SK",
       "stateCode": "TC",
       "latitude": "48.93479000",
-      "longitude": "18.14632000"
+      "longitude": "18.14632000",
+      "locales": [
+         {
+            "AR": "نوفا دوبنيكا"
+         }
+      ]
    },
    {
       "name": "Nováky",
       "countryCode": "SK",
       "stateCode": "TC",
       "latitude": "48.71106000",
-      "longitude": "18.53389000"
+      "longitude": "18.53389000",
+      "locales": [
+         {
+            "AR": "نوفاكي"
+         }
+      ]
    },
    {
       "name": "Nové Mesto nad Váhom",
       "countryCode": "SK",
       "stateCode": "TC",
       "latitude": "48.75763000",
-      "longitude": "17.83090000"
+      "longitude": "17.83090000",
+      "locales": [
+         {
+            "AR": "نوفي ميستو ناد فاهوم"
+         }
+      ]
    },
    {
       "name": "Okres Bánovce nad Bebravou",
       "countryCode": "SK",
       "stateCode": "TC",
       "latitude": "48.71908000",
-      "longitude": "18.25773000"
+      "longitude": "18.25773000",
+      "locales": [
+         {
+            "AR": "أوكريس بانوفيسي ناد بيبرافو"
+         }
+      ]
    },
    {
       "name": "Okres Ilava",
       "countryCode": "SK",
       "stateCode": "TC",
       "latitude": "48.99641000",
-      "longitude": "18.23374000"
+      "longitude": "18.23374000",
+      "locales": [
+         {
+            "AR": "أوكريس إيلافا"
+         }
+      ]
    },
    {
       "name": "Okres Myjava",
       "countryCode": "SK",
       "stateCode": "TC",
       "latitude": "48.75000000",
-      "longitude": "17.58333000"
+      "longitude": "17.58333000",
+      "locales": [
+         {
+            "AR": "أوكريس ميجافا"
+         }
+      ]
    },
    {
       "name": "Okres Nové Mesto nad Váhom",
       "countryCode": "SK",
       "stateCode": "TC",
       "latitude": "48.75466000",
-      "longitude": "17.83506000"
+      "longitude": "17.83506000",
+      "locales": [
+         {
+            "AR": "أوكريس نوفي ميستو ناد فاهوم"
+         }
+      ]
    },
    {
       "name": "Okres Partizánske",
       "countryCode": "SK",
       "stateCode": "TC",
       "latitude": "48.62613000",
-      "longitude": "18.37957000"
+      "longitude": "18.37957000",
+      "locales": [
+         {
+            "AR": "أوكريس بارتيزانسكي"
+         }
+      ]
    },
    {
       "name": "Okres Považská Bystrica",
       "countryCode": "SK",
       "stateCode": "TC",
       "latitude": "49.11667000",
-      "longitude": "18.45000000"
+      "longitude": "18.45000000",
+      "locales": [
+         {
+            "AR": "أوكريس بوفاجسكا بيستريتسا"
+         }
+      ]
    },
    {
       "name": "Okres Prievidza",
       "countryCode": "SK",
       "stateCode": "TC",
       "latitude": "48.76667000",
-      "longitude": "18.63333000"
+      "longitude": "18.63333000",
+      "locales": [
+         {
+            "AR": "أوكريس بريفيدزا"
+         }
+      ]
    },
    {
       "name": "Okres Púchov",
       "countryCode": "SK",
       "stateCode": "TC",
       "latitude": "49.12406000",
-      "longitude": "18.32477000"
+      "longitude": "18.32477000",
+      "locales": [
+         {
+            "AR": "أوكريس بوتشوف"
+         }
+      ]
    },
    {
       "name": "Okres Trenčín",
       "countryCode": "SK",
       "stateCode": "TC",
       "latitude": "48.89520000",
-      "longitude": "18.04264000"
+      "longitude": "18.04264000",
+      "locales": [
+         {
+            "AR": "أوكريس ترينسين"
+         }
+      ]
    },
    {
       "name": "Partizánske",
       "countryCode": "SK",
       "stateCode": "TC",
       "latitude": "48.62861000",
-      "longitude": "18.38455000"
+      "longitude": "18.38455000",
+      "locales": [
+         {
+            "AR": "بارتيزانسكي"
+         }
+      ]
    },
    {
       "name": "Považská Bystrica",
       "countryCode": "SK",
       "stateCode": "TC",
       "latitude": "49.12153000",
-      "longitude": "18.42169000"
+      "longitude": "18.42169000",
+      "locales": [
+         {
+            "AR": "بوفاجسكا بيستريتسا"
+         }
+      ]
    },
    {
       "name": "Prievidza",
       "countryCode": "SK",
       "stateCode": "TC",
       "latitude": "48.77446000",
-      "longitude": "18.62750000"
+      "longitude": "18.62750000",
+      "locales": [
+         {
+            "AR": "بريفيدزا"
+         }
+      ]
    },
    {
       "name": "Púchov",
       "countryCode": "SK",
       "stateCode": "TC",
       "latitude": "49.12494000",
-      "longitude": "18.32597000"
+      "longitude": "18.32597000",
+      "locales": [
+         {
+            "AR": "بوتشوف"
+         }
+      ]
    },
    {
       "name": "Stará Turá",
       "countryCode": "SK",
       "stateCode": "TC",
       "latitude": "48.77721000",
-      "longitude": "17.69433000"
+      "longitude": "17.69433000",
+      "locales": [
+         {
+            "AR": "ستارا تورا"
+         }
+      ]
    },
    {
       "name": "Trenčianske Teplice",
       "countryCode": "SK",
       "stateCode": "TC",
       "latitude": "48.91063000",
-      "longitude": "18.16691000"
+      "longitude": "18.16691000",
+      "locales": [
+         {
+            "AR": "ترينشياسكي تبليتسه"
+         }
+      ]
    },
    {
       "name": "Trenčín",
       "countryCode": "SK",
       "stateCode": "TC",
       "latitude": "48.89452000",
-      "longitude": "18.04436000"
+      "longitude": "18.04436000",
+      "locales": [
+         {
+            "AR": "ترينسين"
+         }
+      ]
    },
    {
       "name": "Čachtice",
       "countryCode": "SK",
       "stateCode": "TC",
       "latitude": "48.71226000",
-      "longitude": "17.78704000"
+      "longitude": "17.78704000",
+      "locales": [
+         {
+            "AR": "Čachtice"
+         }
+      ]
    }
 ]

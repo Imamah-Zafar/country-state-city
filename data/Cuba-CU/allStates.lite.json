@@ -2,81 +2,161 @@
    {
       "name": "Pinar del Río Province",
       "isoCode": "01",
-      "countryCode": "CU"
+      "countryCode": "CU",
+      "locales": [
+         {
+            "AR": "مقاطعة بينار ديل ريو"
+         }
+      ]
    },
    {
       "name": "Havana Province",
       "isoCode": "03",
-      "countryCode": "CU"
+      "countryCode": "CU",
+      "locales": [
+         {
+            "AR": "مقاطعة هافانا"
+         }
+      ]
    },
    {
       "name": "Matanzas Province",
       "isoCode": "04",
-      "countryCode": "CU"
+      "countryCode": "CU",
+      "locales": [
+         {
+            "AR": "مقاطعة ماتانزاس"
+         }
+      ]
    },
    {
       "name": "Villa Clara Province",
       "isoCode": "05",
-      "countryCode": "CU"
+      "countryCode": "CU",
+      "locales": [
+         {
+            "AR": "مقاطعة فيلا كلارا"
+         }
+      ]
    },
    {
       "name": "Cienfuegos Province",
       "isoCode": "06",
-      "countryCode": "CU"
+      "countryCode": "CU",
+      "locales": [
+         {
+            "AR": "مقاطعة سيينفويغوس"
+         }
+      ]
    },
    {
       "name": "Sancti Spíritus Province",
       "isoCode": "07",
-      "countryCode": "CU"
+      "countryCode": "CU",
+      "locales": [
+         {
+            "AR": "مقاطعة سانكتي سبيريتوس"
+         }
+      ]
    },
    {
       "name": "Ciego de Ávila Province",
       "isoCode": "08",
-      "countryCode": "CU"
+      "countryCode": "CU",
+      "locales": [
+         {
+            "AR": "(مقاطعة سييغو دي أفيلا)."
+         }
+      ]
    },
    {
       "name": "Camagüey Province",
       "isoCode": "09",
-      "countryCode": "CU"
+      "countryCode": "CU",
+      "locales": [
+         {
+            "AR": "مقاطعة كاماغوي"
+         }
+      ]
    },
    {
       "name": "Las Tunas Province",
       "isoCode": "10",
-      "countryCode": "CU"
+      "countryCode": "CU",
+      "locales": [
+         {
+            "AR": "مقاطعة لاس توناس"
+         }
+      ]
    },
    {
       "name": "Holguín Province",
       "isoCode": "11",
-      "countryCode": "CU"
+      "countryCode": "CU",
+      "locales": [
+         {
+            "AR": "مقاطعة هولغوين"
+         }
+      ]
    },
    {
       "name": "Granma Province",
       "isoCode": "12",
-      "countryCode": "CU"
+      "countryCode": "CU",
+      "locales": [
+         {
+            "AR": "مقاطعة غرانما"
+         }
+      ]
    },
    {
       "name": "Santiago de Cuba Province",
       "isoCode": "13",
-      "countryCode": "CU"
+      "countryCode": "CU",
+      "locales": [
+         {
+            "AR": "مقاطعة سانتياغو دي كوبا"
+         }
+      ]
    },
    {
       "name": "Guantánamo Province",
       "isoCode": "14",
-      "countryCode": "CU"
+      "countryCode": "CU",
+      "locales": [
+         {
+            "AR": "مقاطعة غوانتانامو"
+         }
+      ]
    },
    {
       "name": "Artemisa Province",
       "isoCode": "15",
-      "countryCode": "CU"
+      "countryCode": "CU",
+      "locales": [
+         {
+            "AR": "مقاطعة ارتميسا"
+         }
+      ]
    },
    {
       "name": "Mayabeque Province",
       "isoCode": "16",
-      "countryCode": "CU"
+      "countryCode": "CU",
+      "locales": [
+         {
+            "AR": "مقاطعة مايابيكي"
+         }
+      ]
    },
    {
       "name": "Isla de la Juventud",
       "isoCode": "99",
-      "countryCode": "CU"
+      "countryCode": "CU",
+      "locales": [
+         {
+            "AR": "جزيرة لا جوفينتود"
+         }
+      ]
    }
 ]

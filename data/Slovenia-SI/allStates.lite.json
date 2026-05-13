@@ -2,1056 +2,2111 @@
    {
       "name": "Ajdovščina Municipality",
       "isoCode": "001",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية أجدوفشتينا"
+         }
+      ]
    },
    {
       "name": "Beltinci Municipality",
       "isoCode": "002",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية بلتينسي"
+         }
+      ]
    },
    {
       "name": "Bled Municipality",
       "isoCode": "003",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية بليد"
+         }
+      ]
    },
    {
       "name": "Bohinj Municipality",
       "isoCode": "004",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية بوهينج"
+         }
+      ]
    },
    {
       "name": "Borovnica Municipality",
       "isoCode": "005",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية بوروفنيتسا"
+         }
+      ]
    },
    {
       "name": "Bovec Municipality",
       "isoCode": "006",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية بوفيك"
+         }
+      ]
    },
    {
       "name": "Brda Municipality",
       "isoCode": "007",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية بردا"
+         }
+      ]
    },
    {
       "name": "Brezovica Municipality",
       "isoCode": "008",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية بريزوفيتشا"
+         }
+      ]
    },
    {
       "name": "Brežice Municipality",
       "isoCode": "009",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية بريجيتس"
+         }
+      ]
    },
    {
       "name": "Tišina Municipality",
       "isoCode": "010",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية تيسينا"
+         }
+      ]
    },
    {
       "name": "City Municipality of Celje",
       "isoCode": "011",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية مدينة سيلجي"
+         }
+      ]
    },
    {
       "name": "Cerklje na Gorenjskem Municipality",
       "isoCode": "012",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية سيركلجي نا جورينجسكيم"
+         }
+      ]
    },
    {
       "name": "Cerknica Municipality",
       "isoCode": "013",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية تشيركنيكا"
+         }
+      ]
    },
    {
       "name": "Cerkno Municipality",
       "isoCode": "014",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية سيركنو"
+         }
+      ]
    },
    {
       "name": "Črenšovci Municipality",
       "isoCode": "015",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية Črenšovci"
+         }
+      ]
    },
    {
       "name": "Črna na Koroškem Municipality",
       "isoCode": "016",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية Črna na Koroškem"
+         }
+      ]
    },
    {
       "name": "Črnomelj Municipality",
       "isoCode": "017",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية أورنوميلي"
+         }
+      ]
    },
    {
       "name": "Destrnik Municipality",
       "isoCode": "018",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية ديسترنيك"
+         }
+      ]
    },
    {
       "name": "Divača Municipality",
       "isoCode": "019",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية ديفاتشا"
+         }
+      ]
    },
    {
       "name": "Dobrepolje Municipality",
       "isoCode": "020",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية دوبريبوليي"
+         }
+      ]
    },
    {
       "name": "Dobrova–Polhov Gradec Municipality",
       "isoCode": "021",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية دوبروفا-بولهوف غراديك"
+         }
+      ]
    },
    {
       "name": "Dol pri Ljubljani Municipality",
       "isoCode": "022",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية دول بري ليوبلجاني"
+         }
+      ]
    },
    {
       "name": "Domžale Municipality",
       "isoCode": "023",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية دومزالي"
+         }
+      ]
    },
    {
       "name": "Dornava Municipality",
       "isoCode": "024",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية دورنافا"
+         }
+      ]
    },
    {
       "name": "Dravograd Municipality",
       "isoCode": "025",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية درافوجراد"
+         }
+      ]
    },
    {
       "name": "Duplek Municipality",
       "isoCode": "026",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية دوبليك"
+         }
+      ]
    },
    {
       "name": "Gorenja Vas–Poljane Municipality",
       "isoCode": "027",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية جورينجا فاس-بولجان"
+         }
+      ]
    },
    {
       "name": "Gorišnica Municipality",
       "isoCode": "028",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية جوريسنيتسا"
+         }
+      ]
    },
    {
       "name": "Gornja Radgona Municipality",
       "isoCode": "029",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية جورنيا رادغونا"
+         }
+      ]
    },
    {
       "name": "Gornji Grad Municipality",
       "isoCode": "030",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية جورني جراد"
+         }
+      ]
    },
    {
       "name": "Gornji Petrovci Municipality",
       "isoCode": "031",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية جورني بتروفسي"
+         }
+      ]
    },
    {
       "name": "Grosuplje Municipality",
       "isoCode": "032",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية غروسبلي"
+         }
+      ]
    },
    {
       "name": "Šalovci Municipality",
       "isoCode": "033",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية شالوفسي"
+         }
+      ]
    },
    {
       "name": "Hrastnik Municipality",
       "isoCode": "034",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية هراستنيك"
+         }
+      ]
    },
    {
       "name": "Hrpelje–Kozina Municipality",
       "isoCode": "035",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية هربيليي-كوزينا"
+         }
+      ]
    },
    {
       "name": "Idrija Municipality",
       "isoCode": "036",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية إدريجا"
+         }
+      ]
    },
    {
       "name": "Ig Municipality",
       "isoCode": "037",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية إيج"
+         }
+      ]
    },
    {
       "name": "Municipality of Ilirska Bistrica",
       "isoCode": "038",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية إليرسكا بيستريكا"
+         }
+      ]
    },
    {
       "name": "Ivančna Gorica Municipality",
       "isoCode": "039",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية إيفانشنا جوريكا"
+         }
+      ]
    },
    {
       "name": "Izola Municipality",
       "isoCode": "040",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية إيزولا"
+         }
+      ]
    },
    {
       "name": "Jesenice Municipality",
       "isoCode": "041",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية جيسينيس"
+         }
+      ]
    },
    {
       "name": "Juršinci Municipality",
       "isoCode": "042",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية يورسينسي"
+         }
+      ]
    },
    {
       "name": "Kamnik Municipality",
       "isoCode": "043",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية كامنيك"
+         }
+      ]
    },
    {
       "name": "Kanal ob Soči Municipality",
       "isoCode": "044",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية كانال أوب سوتشي"
+         }
+      ]
    },
    {
       "name": "Kidričevo Municipality",
       "isoCode": "045",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية كيدريتشيفو"
+         }
+      ]
    },
    {
       "name": "Kobarid Municipality",
       "isoCode": "046",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية كوباريد"
+         }
+      ]
    },
    {
       "name": "Kobilje Municipality",
       "isoCode": "047",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية كوبيليي"
+         }
+      ]
    },
    {
       "name": "Kočevje Municipality",
       "isoCode": "048",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية كوتشيفجي"
+         }
+      ]
    },
    {
       "name": "Komen Municipality",
       "isoCode": "049",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية كومين"
+         }
+      ]
    },
    {
       "name": "Koper City Municipality",
       "isoCode": "050",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية مدينة كوبر"
+         }
+      ]
    },
    {
       "name": "Kozje Municipality",
       "isoCode": "051",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية كوزجي"
+         }
+      ]
    },
    {
       "name": "Kranj City Municipality",
       "isoCode": "052",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية مدينة كرانج"
+         }
+      ]
    },
    {
       "name": "Kranjska Gora Municipality",
       "isoCode": "053",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية كرانجسكا جورا"
+         }
+      ]
    },
    {
       "name": "Municipality of Krško",
       "isoCode": "054",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية كرشكو"
+         }
+      ]
    },
    {
       "name": "Kungota",
       "isoCode": "055",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "كونغوتا"
+         }
+      ]
    },
    {
       "name": "Kuzma Municipality",
       "isoCode": "056",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية كوزما"
+         }
+      ]
    },
    {
       "name": "Laško Municipality",
       "isoCode": "057",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية لاشكو"
+         }
+      ]
    },
    {
       "name": "Lenart Municipality",
       "isoCode": "058",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية لينارت"
+         }
+      ]
    },
    {
       "name": "Lendava Municipality",
       "isoCode": "059",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية ليندافا"
+         }
+      ]
    },
    {
       "name": "Litija Municipality",
       "isoCode": "060",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية ليتيجا"
+         }
+      ]
    },
    {
       "name": "Ljubljana City Municipality",
       "isoCode": "061",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية مدينة ليوبليانا"
+         }
+      ]
    },
    {
       "name": "Ljubno Municipality",
       "isoCode": "062",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية لجوبنو"
+         }
+      ]
    },
    {
       "name": "Ljutomer Municipality",
       "isoCode": "063",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية لجوتومير"
+         }
+      ]
    },
    {
       "name": "Logatec Municipality",
       "isoCode": "064",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية لوجاتيك"
+         }
+      ]
    },
    {
       "name": "Loška Dolina Municipality",
       "isoCode": "065",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية لوشكا دولينا"
+         }
+      ]
    },
    {
       "name": "Loški Potok Municipality",
       "isoCode": "066",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية لوسكي بوتوك"
+         }
+      ]
    },
    {
       "name": "Luče Municipality",
       "isoCode": "067",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية لوسي"
+         }
+      ]
    },
    {
       "name": "Lukovica Municipality",
       "isoCode": "068",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية لوكوفيتسا"
+         }
+      ]
    },
    {
       "name": "Majšperk Municipality",
       "isoCode": "069",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية ماجسبيرك"
+         }
+      ]
    },
    {
       "name": "Maribor City Municipality",
       "isoCode": "070",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية مدينة ماريبور"
+         }
+      ]
    },
    {
       "name": "Medvode Municipality",
       "isoCode": "071",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية ميدفودي"
+         }
+      ]
    },
    {
       "name": "Mengeš Municipality",
       "isoCode": "072",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية منجيس"
+         }
+      ]
    },
    {
       "name": "Metlika Municipality",
       "isoCode": "073",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية متليكة"
+         }
+      ]
    },
    {
       "name": "Mežica Municipality",
       "isoCode": "074",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية ميتشيكا"
+         }
+      ]
    },
    {
       "name": "Miren–Kostanjevica Municipality",
       "isoCode": "075",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية ميرين – كوستانجيفيتسا"
+         }
+      ]
    },
    {
       "name": "Mislinja Municipality",
       "isoCode": "076",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية ميسلينجا"
+         }
+      ]
    },
    {
       "name": "Moravče Municipality",
       "isoCode": "077",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية مورافتشي"
+         }
+      ]
    },
    {
       "name": "Moravske Toplice Municipality",
       "isoCode": "078",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية مورافسكي توبليس"
+         }
+      ]
    },
    {
       "name": "Mozirje Municipality",
       "isoCode": "079",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية موزيرجي"
+         }
+      ]
    },
    {
       "name": "Murska Sobota City Municipality",
       "isoCode": "080",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية مدينة مورسكا سوبوتا"
+         }
+      ]
    },
    {
       "name": "Muta Municipality",
       "isoCode": "081",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية مؤتة"
+         }
+      ]
    },
    {
       "name": "Naklo Municipality",
       "isoCode": "082",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية نكلو"
+         }
+      ]
    },
    {
       "name": "Nazarje Municipality",
       "isoCode": "083",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية الناصرية"
+         }
+      ]
    },
    {
       "name": "Nova Gorica City Municipality",
       "isoCode": "084",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية مدينة نوفا جوريكا"
+         }
+      ]
    },
    {
       "name": "City Municipality of Novo Mesto",
       "isoCode": "085",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية مدينة نوفو ميستو"
+         }
+      ]
    },
    {
       "name": "Odranci Municipality",
       "isoCode": "086",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية اودرانسي"
+         }
+      ]
    },
    {
       "name": "Ormož Municipality",
       "isoCode": "087",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية أورموز"
+         }
+      ]
    },
    {
       "name": "Osilnica Municipality",
       "isoCode": "088",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية أوسيلنيتسا"
+         }
+      ]
    },
    {
       "name": "Pesnica Municipality",
       "isoCode": "089",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية بيسنيكا"
+         }
+      ]
    },
    {
       "name": "Piran Municipality",
       "isoCode": "090",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية بيران"
+         }
+      ]
    },
    {
       "name": "Pivka Municipality",
       "isoCode": "091",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية بيفكا"
+         }
+      ]
    },
    {
       "name": "Podčetrtek Municipality",
       "isoCode": "092",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية بودتشيترتيك"
+         }
+      ]
    },
    {
       "name": "Podvelka Municipality",
       "isoCode": "093",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية بودفيلكا"
+         }
+      ]
    },
    {
       "name": "Postojna Municipality",
       "isoCode": "094",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية بوستوينا"
+         }
+      ]
    },
    {
       "name": "Preddvor Municipality",
       "isoCode": "095",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية بريدفور"
+         }
+      ]
    },
    {
       "name": "Ptuj City Municipality",
       "isoCode": "096",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية مدينة بتوج"
+         }
+      ]
    },
    {
       "name": "Puconci Municipality",
       "isoCode": "097",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية بوكونسي"
+         }
+      ]
    },
    {
       "name": "Rače–Fram Municipality",
       "isoCode": "098",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية راسي فرام"
+         }
+      ]
    },
    {
       "name": "Radeče Municipality",
       "isoCode": "099",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية راديتشي"
+         }
+      ]
    },
    {
       "name": "Radenci Municipality",
       "isoCode": "100",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية رادينسي"
+         }
+      ]
    },
    {
       "name": "Radlje ob Dravi Municipality",
       "isoCode": "101",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية رادلي أوب درافي"
+         }
+      ]
    },
    {
       "name": "Radovljica Municipality",
       "isoCode": "102",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية رادوفلجيكا"
+         }
+      ]
    },
    {
       "name": "Ravne na Koroškem Municipality",
       "isoCode": "103",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية رافني نا كوروشكم"
+         }
+      ]
    },
    {
       "name": "Ribnica Municipality",
       "isoCode": "104",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية ريبنيكا"
+         }
+      ]
    },
    {
       "name": "Rogašovci Municipality",
       "isoCode": "105",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية روغاشوفسي"
+         }
+      ]
    },
    {
       "name": "Rogaška Slatina Municipality",
       "isoCode": "106",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية روغاسكا سلاتينا"
+         }
+      ]
    },
    {
       "name": "Rogatec Municipality",
       "isoCode": "107",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية روجاتيك"
+         }
+      ]
    },
    {
       "name": "Ruše Municipality",
       "isoCode": "108",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية روش"
+         }
+      ]
    },
    {
       "name": "Semič Municipality",
       "isoCode": "109",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية سيمييتش"
+         }
+      ]
    },
    {
       "name": "Sevnica Municipality",
       "isoCode": "110",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية سيفنيتسا"
+         }
+      ]
    },
    {
       "name": "Sežana Municipality",
       "isoCode": "111",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية سيجانا"
+         }
+      ]
    },
    {
       "name": "Slovenj Gradec City Municipality",
       "isoCode": "112",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية مدينة سلوفينيا جراديك"
+         }
+      ]
    },
    {
       "name": "Slovenska Bistrica Municipality",
       "isoCode": "113",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية سلوفينسكا بيستريتسا"
+         }
+      ]
    },
    {
       "name": "Slovenske Konjice Municipality",
       "isoCode": "114",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية سلوفينسكي كونجيتسي"
+         }
+      ]
    },
    {
       "name": "Starše Municipality",
       "isoCode": "115",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية ستارسي"
+         }
+      ]
    },
    {
       "name": "Sveti Jurij ob Ščavnici Municipality",
       "isoCode": "116",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية سفيتي يوريج أوب شافنيسي"
+         }
+      ]
    },
    {
       "name": "Šenčur Municipality",
       "isoCode": "117",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية شنكور"
+         }
+      ]
    },
    {
       "name": "Šentilj Municipality",
       "isoCode": "118",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية شنتيلج"
+         }
+      ]
    },
    {
       "name": "Šentjernej Municipality",
       "isoCode": "119",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية شنتجيرنيج"
+         }
+      ]
    },
    {
       "name": "Šentjur Municipality",
       "isoCode": "120",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية شنتجور"
+         }
+      ]
    },
    {
       "name": "Škocjan Municipality",
       "isoCode": "121",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية شكوتشيان"
+         }
+      ]
    },
    {
       "name": "Škofja Loka Municipality",
       "isoCode": "122",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية سكوفيا لوكا"
+         }
+      ]
    },
    {
       "name": "Municipality of Škofljica",
       "isoCode": "123",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية شكوفليتسا"
+         }
+      ]
    },
    {
       "name": "Šmarje pri Jelšah Municipality",
       "isoCode": "124",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية سماري بري جيلشاه"
+         }
+      ]
    },
    {
       "name": "Šmartno ob Paki Municipality",
       "isoCode": "125",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية سمارتنو أوب باكي"
+         }
+      ]
    },
    {
       "name": "Šoštanj Municipality",
       "isoCode": "126",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية شوشتانج"
+         }
+      ]
    },
    {
       "name": "Štore Municipality",
       "isoCode": "127",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية ستور"
+         }
+      ]
    },
    {
       "name": "Tolmin Municipality",
       "isoCode": "128",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية تولمين"
+         }
+      ]
    },
    {
       "name": "Trbovlje Municipality",
       "isoCode": "129",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية تربوفلي"
+         }
+      ]
    },
    {
       "name": "Trebnje Municipality",
       "isoCode": "130",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية تريبنجي"
+         }
+      ]
    },
    {
       "name": "Tržič Municipality",
       "isoCode": "131",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية تريتش"
+         }
+      ]
    },
    {
       "name": "Turnišče Municipality",
       "isoCode": "132",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية تورنشي"
+         }
+      ]
    },
    {
       "name": "Velike Lašče Municipality",
       "isoCode": "134",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية فيليكي لاسي"
+         }
+      ]
    },
    {
       "name": "Videm Municipality",
       "isoCode": "135",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية فيديم"
+         }
+      ]
    },
    {
       "name": "Vipava Municipality",
       "isoCode": "136",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية فيبافا"
+         }
+      ]
    },
    {
       "name": "Vitanje Municipality",
       "isoCode": "137",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية فيتانجي"
+         }
+      ]
    },
    {
       "name": "Vodice Municipality",
       "isoCode": "138",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية فوديس"
+         }
+      ]
    },
    {
       "name": "Vojnik Municipality",
       "isoCode": "139",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية فوينيك"
+         }
+      ]
    },
    {
       "name": "Vrhnika Municipality",
       "isoCode": "140",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية فرهنيكا"
+         }
+      ]
    },
    {
       "name": "Vuzenica Municipality",
       "isoCode": "141",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية فوزينيكا"
+         }
+      ]
    },
    {
       "name": "Zagorje ob Savi Municipality",
       "isoCode": "142",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية زاغوريي أوب سافي"
+         }
+      ]
    },
    {
       "name": "Zavrč Municipality",
       "isoCode": "143",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية زافريتش"
+         }
+      ]
    },
    {
       "name": "Zreče Municipality",
       "isoCode": "144",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية زريتشي"
+         }
+      ]
    },
    {
       "name": "Železniki Municipality",
       "isoCode": "146",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية زيليزنيكي"
+         }
+      ]
    },
    {
       "name": "Žiri Municipality",
       "isoCode": "147",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية زيري"
+         }
+      ]
    },
    {
       "name": "Benedikt Municipality",
       "isoCode": "148",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية بنديكت"
+         }
+      ]
    },
    {
       "name": "Bistrica ob Sotli Municipality",
       "isoCode": "149",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية بيستريكا أوب سوتلي"
+         }
+      ]
    },
    {
       "name": "Bloke Municipality",
       "isoCode": "150",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية بلوك"
+         }
+      ]
    },
    {
       "name": "Braslovče Municipality",
       "isoCode": "151",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية براسلوفتشي"
+         }
+      ]
    },
    {
       "name": "Cankova Municipality",
       "isoCode": "152",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية كانكوفا"
+         }
+      ]
    },
    {
       "name": "Cerkvenjak Municipality",
       "isoCode": "153",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية سيركفينجاك"
+         }
+      ]
    },
    {
       "name": "Dobje Municipality",
       "isoCode": "154",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية دوبجي"
+         }
+      ]
    },
    {
       "name": "Dobrna Municipality",
       "isoCode": "155",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية دوبرنا"
+         }
+      ]
    },
    {
       "name": "Dobrovnik Municipality",
       "isoCode": "156",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية دوبروفنيك"
+         }
+      ]
    },
    {
       "name": "Dolenjske Toplice Municipality",
       "isoCode": "157",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية دولينجسكي توبليس"
+         }
+      ]
    },
    {
       "name": "Grad Municipality",
       "isoCode": "158",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية جراد"
+         }
+      ]
    },
    {
       "name": "Hajdina Municipality",
       "isoCode": "159",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية نجدينا"
+         }
+      ]
    },
    {
       "name": "Hoče–Slivnica Municipality",
       "isoCode": "160",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية هوتشي سليفنيتسا"
+         }
+      ]
    },
    {
       "name": "Hodoš Municipality",
       "isoCode": "161",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية هودوس"
+         }
+      ]
    },
    {
       "name": "Horjul Municipality",
       "isoCode": "162",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية هورجول"
+         }
+      ]
    },
    {
       "name": "Jezersko Municipality",
       "isoCode": "163",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية جيزرسكو"
+         }
+      ]
    },
    {
       "name": "Komenda Municipality",
       "isoCode": "164",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية كوميندا"
+         }
+      ]
    },
    {
       "name": "Kostel Municipality",
       "isoCode": "165",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية كوستل"
+         }
+      ]
    },
    {
       "name": "Križevci Municipality",
       "isoCode": "166",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية كريزيفسي"
+         }
+      ]
    },
    {
       "name": "Lovrenc na Pohorju Municipality",
       "isoCode": "167",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية لوفرينك نا بوهورجو"
+         }
+      ]
    },
    {
       "name": "Markovci Municipality",
       "isoCode": "168",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية ماركوفيسي"
+         }
+      ]
    },
    {
       "name": "Miklavž na Dravskem Polju Municipality",
       "isoCode": "169",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية Miklavž na Dravskem Polju"
+         }
+      ]
    },
    {
       "name": "Mirna Peč Municipality",
       "isoCode": "170",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية ميرنا بيتش"
+         }
+      ]
    },
    {
       "name": "Oplotnica",
       "isoCode": "171",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "أوبلوتنيتسا"
+         }
+      ]
    },
    {
       "name": "Podlehnik Municipality",
       "isoCode": "172",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية بودلهنيك"
+         }
+      ]
    },
    {
       "name": "Polzela Municipality",
       "isoCode": "173",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية بولزيلا"
+         }
+      ]
    },
    {
       "name": "Prebold Municipality",
       "isoCode": "174",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية بريبولد"
+         }
+      ]
    },
    {
       "name": "Prevalje Municipality",
       "isoCode": "175",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية بريفاليي"
+         }
+      ]
    },
    {
       "name": "Razkrižje Municipality",
       "isoCode": "176",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية رازكريزجي"
+         }
+      ]
    },
    {
       "name": "Ribnica na Pohorju Municipality",
       "isoCode": "177",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية ريبنيكا نا بوهورجو"
+         }
+      ]
    },
    {
       "name": "Selnica ob Dravi Municipality",
       "isoCode": "178",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية سيلنيكا أوب درافي"
+         }
+      ]
    },
    {
       "name": "Sodražica Municipality",
       "isoCode": "179",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية سودرايتشا"
+         }
+      ]
    },
    {
       "name": "Solčava Municipality",
       "isoCode": "180",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية سولكافا"
+         }
+      ]
    },
    {
       "name": "Sveta Ana Municipality",
       "isoCode": "181",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية سفيتا آنا"
+         }
+      ]
    },
    {
       "name": "Sveti Andraž v Slovenskih Goricah Municipality",
       "isoCode": "182",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "سفيتي أندراز ضد بلدية سلوفينسكي جوريكا"
+         }
+      ]
    },
    {
       "name": "Šempeter–Vrtojba Municipality",
       "isoCode": "183",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية شمبيتر – فرتوجبا"
+         }
+      ]
    },
    {
       "name": "Tabor Municipality",
       "isoCode": "184",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية تابور"
+         }
+      ]
    },
    {
       "name": "Trnovska Vas Municipality",
       "isoCode": "185",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية ترنوفسكا فاس"
+         }
+      ]
    },
    {
       "name": "Trzin Municipality",
       "isoCode": "186",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية ترزين"
+         }
+      ]
    },
    {
       "name": "Velika Polana Municipality",
       "isoCode": "187",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية فيليكا بولانا"
+         }
+      ]
    },
    {
       "name": "Veržej Municipality",
       "isoCode": "188",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية فيروزي"
+         }
+      ]
    },
    {
       "name": "Vransko Municipality",
       "isoCode": "189",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية فرانسكو"
+         }
+      ]
    },
    {
       "name": "Žalec Municipality",
       "isoCode": "190",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية زالك"
+         }
+      ]
    },
    {
       "name": "Žetale Municipality",
       "isoCode": "191",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية زيتالي"
+         }
+      ]
    },
    {
       "name": "Žirovnica Municipality",
       "isoCode": "192",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية زيروفنيكا"
+         }
+      ]
    },
    {
       "name": "Žužemberk Municipality",
       "isoCode": "193",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية زوزيمبيرك"
+         }
+      ]
    },
    {
       "name": "Šmartno pri Litiji Municipality",
       "isoCode": "194",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية سمارتنو بري ليتيجي"
+         }
+      ]
    },
    {
       "name": "Municipality of Apače",
       "isoCode": "195",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية أباتشي"
+         }
+      ]
    },
    {
       "name": "Municipality of Cirkulane",
       "isoCode": "196",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية سيركولان"
+         }
+      ]
    },
    {
       "name": "Kostanjevica na Krki Municipality",
       "isoCode": "197",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية كوستانجيفيكا نا كركي"
+         }
+      ]
    },
    {
       "name": "Makole Municipality",
       "isoCode": "198",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية ماكول"
+         }
+      ]
    },
    {
       "name": "Mokronog–Trebelno Municipality",
       "isoCode": "199",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية موكرونوج – تريبيلنو"
+         }
+      ]
    },
    {
       "name": "Poljčane Municipality",
       "isoCode": "200",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية بوليجاني"
+         }
+      ]
    },
    {
       "name": "Renče–Vogrsko Municipality",
       "isoCode": "201",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية رينتشي-فوجرسكو"
+         }
+      ]
    },
    {
       "name": "Središče ob Dravi",
       "isoCode": "202",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "Središče ob Dravi"
+         }
+      ]
    },
    {
       "name": "Straža Municipality",
       "isoCode": "203",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية سترازا"
+         }
+      ]
    },
    {
       "name": "Sveta Trojica v Slovenskih Goricah Municipality",
       "isoCode": "204",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "سفيتا تروجيكا ضد بلدية سلوفينسكي جوريكا"
+         }
+      ]
    },
    {
       "name": "Sveti Tomaž Municipality",
       "isoCode": "205",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية سفيتي توماز"
+         }
+      ]
    },
    {
       "name": "Šmarješke Toplice Municipality",
       "isoCode": "206",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية سماريسكي توبليس"
+         }
+      ]
    },
    {
       "name": "Gorje Municipality",
       "isoCode": "207",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية جورجي"
+         }
+      ]
    },
    {
       "name": "Log–Dragomer Municipality",
       "isoCode": "208",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية لوغ – دراغومر"
+         }
+      ]
    },
    {
       "name": "Rečica ob Savinji Municipality",
       "isoCode": "209",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "Rečica ob بلدية سافينجي"
+         }
+      ]
    },
    {
       "name": "Sveti Jurij v Slovenskih Goricah Municipality",
       "isoCode": "210",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "سفيتي يوريج ضد بلدية سلوفينسكي جوريكا"
+         }
+      ]
    },
    {
       "name": "Šentrupert Municipality",
       "isoCode": "211",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية سينتروبيرت"
+         }
+      ]
    },
    {
       "name": "Mirna Municipality",
       "isoCode": "212",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية ميرنا"
+         }
+      ]
    },
    {
       "name": "Ankaran Municipality",
       "isoCode": "213",
-      "countryCode": "SI"
+      "countryCode": "SI",
+      "locales": [
+         {
+            "AR": "بلدية أنقرة"
+         }
+      ]
    }
 ]

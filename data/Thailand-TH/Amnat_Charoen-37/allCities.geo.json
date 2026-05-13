@@ -4,55 +4,95 @@
       "countryCode": "TH",
       "stateCode": "37",
       "latitude": "15.85851000",
-      "longitude": "104.62883000"
+      "longitude": "104.62883000",
+      "locales": [
+         {
+            "AR": "امنات شارون"
+         }
+      ]
    },
    {
       "name": "Amphoe Chanuman",
       "countryCode": "TH",
       "stateCode": "37",
       "latitude": "16.12553000",
-      "longitude": "104.92279000"
+      "longitude": "104.92279000",
+      "locales": [
+         {
+            "AR": "أمفو تشانومان"
+         }
+      ]
    },
    {
       "name": "Amphoe Hua Taphan",
       "countryCode": "TH",
       "stateCode": "37",
       "latitude": "15.67594000",
-      "longitude": "104.52702000"
+      "longitude": "104.52702000",
+      "locales": [
+         {
+            "AR": "أمفو هوا تافان"
+         }
+      ]
    },
    {
       "name": "Amphoe Lue Amnat",
       "countryCode": "TH",
       "stateCode": "37",
       "latitude": "15.70781000",
-      "longitude": "104.71118000"
+      "longitude": "104.71118000",
+      "locales": [
+         {
+            "AR": "أمفو لوي أمنات"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Amnat Charoen",
       "countryCode": "TH",
       "stateCode": "37",
       "latitude": "15.87864000",
-      "longitude": "104.64284000"
+      "longitude": "104.64284000",
+      "locales": [
+         {
+            "AR": "أمفوي موينج أمنات تشارون"
+         }
+      ]
    },
    {
       "name": "Amphoe Pathum Ratchawongsa",
       "countryCode": "TH",
       "stateCode": "37",
       "latitude": "15.89542000",
-      "longitude": "104.89611000"
+      "longitude": "104.89611000",
+      "locales": [
+         {
+            "AR": "أمفوي باثوم راتشاونجسا"
+         }
+      ]
    },
    {
       "name": "Amphoe Phana",
       "countryCode": "TH",
       "stateCode": "37",
       "latitude": "15.66895000",
-      "longitude": "104.85675000"
+      "longitude": "104.85675000",
+      "locales": [
+         {
+            "AR": "أمفو فانا"
+         }
+      ]
    },
    {
       "name": "Amphoe Senangkhanikhom",
       "countryCode": "TH",
       "stateCode": "37",
       "latitude": "16.05130000",
-      "longitude": "104.68441000"
+      "longitude": "104.68441000",
+      "locales": [
+         {
+            "AR": "أمفوي سينانجخانيكوم"
+         }
+      ]
    }
 ]

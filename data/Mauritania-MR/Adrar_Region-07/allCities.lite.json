@@ -2,11 +2,21 @@
    {
       "name": "Atar",
       "countryCode": "MR",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "أطار"
+         }
+      ]
    },
    {
       "name": "Chingueṭṭi",
       "countryCode": "MR",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "شنقيطي"
+         }
+      ]
    }
 ]

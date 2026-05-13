@@ -2,26 +2,51 @@
    {
       "name": "Anbyŏn-ŭp",
       "countryCode": "KP",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "أنبين-ŭp"
+         }
+      ]
    },
    {
       "name": "Hoeyang",
       "countryCode": "KP",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "هويانغ"
+         }
+      ]
    },
    {
       "name": "Kosan",
       "countryCode": "KP",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "كوسان"
+         }
+      ]
    },
    {
       "name": "T’ongch’ŏn-ŭp",
       "countryCode": "KP",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "T'ongch’ŏn-ŭp"
+         }
+      ]
    },
    {
       "name": "Wŏnsan",
       "countryCode": "KP",
-      "stateCode": "07"
+      "stateCode": "07",
+      "locales": [
+         {
+            "AR": "ونسان"
+         }
+      ]
    }
 ]

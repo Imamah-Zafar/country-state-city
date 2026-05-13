@@ -2,66 +2,131 @@
    {
       "name": "Boca de Cupé",
       "countryCode": "PA",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "بوكا دي كوبي"
+         }
+      ]
    },
    {
       "name": "Camogantí",
       "countryCode": "PA",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "كاموجانتي"
+         }
+      ]
    },
    {
       "name": "Cucunatí",
       "countryCode": "PA",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "كوكوناتي"
+         }
+      ]
    },
    {
       "name": "Distrito de Chepigana",
       "countryCode": "PA",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "منطقة تشيبيجانا"
+         }
+      ]
    },
    {
       "name": "Distrito de Pinogana",
       "countryCode": "PA",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "منطقة بينوجانا"
+         }
+      ]
    },
    {
       "name": "Garachiné",
       "countryCode": "PA",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "جاراتشيني"
+         }
+      ]
    },
    {
       "name": "Jaqué",
       "countryCode": "PA",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "جاكيه"
+         }
+      ]
    },
    {
       "name": "La Palma",
       "countryCode": "PA",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "لا بالما"
+         }
+      ]
    },
    {
       "name": "Metetí",
       "countryCode": "PA",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "ميتيتي"
+         }
+      ]
    },
    {
       "name": "Mortí",
       "countryCode": "PA",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "مورتي"
+         }
+      ]
    },
    {
       "name": "Púcuro",
       "countryCode": "PA",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "بوكورو"
+         }
+      ]
    },
    {
       "name": "Santa Fé",
       "countryCode": "PA",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "سانتا في"
+         }
+      ]
    },
    {
       "name": "Yaviza",
       "countryCode": "PA",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "يافيزيا"
+         }
+      ]
    }
 ]

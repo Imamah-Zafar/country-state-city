@@ -2,6 +2,11 @@
    {
       "name": "Piggotts",
       "countryCode": "AG",
-      "stateCode": "03"
+      "stateCode": "03",
+      "locales": [
+         {
+            "AR": "بيجوتس"
+         }
+      ]
    }
 ]

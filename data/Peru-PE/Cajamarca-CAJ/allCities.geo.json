@@ -4,132 +4,227 @@
       "countryCode": "PE",
       "stateCode": "CAJ",
       "latitude": "-6.68333000",
-      "longitude": "-78.53333000"
+      "longitude": "-78.53333000",
+      "locales": [
+         {
+            "AR": "بامباماركا"
+         }
+      ]
    },
    {
       "name": "Bellavista",
       "countryCode": "PE",
       "stateCode": "CAJ",
       "latitude": "-5.66417000",
-      "longitude": "-78.67722000"
+      "longitude": "-78.67722000",
+      "locales": [
+         {
+            "AR": "بيلافيستا"
+         }
+      ]
    },
    {
       "name": "Cajabamba",
       "countryCode": "PE",
       "stateCode": "CAJ",
       "latitude": "-7.61667000",
-      "longitude": "-78.05000000"
+      "longitude": "-78.05000000",
+      "locales": [
+         {
+            "AR": "كاجابامبا"
+         }
+      ]
    },
    {
       "name": "Cajamarca",
       "countryCode": "PE",
       "stateCode": "CAJ",
       "latitude": "-7.16378000",
-      "longitude": "-78.50027000"
+      "longitude": "-78.50027000",
+      "locales": [
+         {
+            "AR": "كاخاماركا"
+         }
+      ]
    },
    {
       "name": "Celendín",
       "countryCode": "PE",
       "stateCode": "CAJ",
       "latitude": "-6.86590000",
-      "longitude": "-78.14585000"
+      "longitude": "-78.14585000",
+      "locales": [
+         {
+            "AR": "سيليندين"
+         }
+      ]
    },
    {
       "name": "Chota",
       "countryCode": "PE",
       "stateCode": "CAJ",
       "latitude": "-6.55000000",
-      "longitude": "-78.65000000"
+      "longitude": "-78.65000000",
+      "locales": [
+         {
+            "AR": "شوتا"
+         }
+      ]
    },
    {
       "name": "Jaén",
       "countryCode": "PE",
       "stateCode": "CAJ",
       "latitude": "-5.70729000",
-      "longitude": "-78.80785000"
+      "longitude": "-78.80785000",
+      "locales": [
+         {
+            "AR": "جيان"
+         }
+      ]
    },
    {
       "name": "Provincia de Cajabamba",
       "countryCode": "PE",
       "stateCode": "CAJ",
       "latitude": "-7.50000000",
-      "longitude": "-78.16667000"
+      "longitude": "-78.16667000",
+      "locales": [
+         {
+            "AR": "مقاطعة كاجابامبا"
+         }
+      ]
    },
    {
       "name": "Provincia de Cajamarca",
       "countryCode": "PE",
       "stateCode": "CAJ",
       "latitude": "-7.33333000",
-      "longitude": "-78.41667000"
+      "longitude": "-78.41667000",
+      "locales": [
+         {
+            "AR": "مقاطعة كاخاماركا"
+         }
+      ]
    },
    {
       "name": "Provincia de Celendín",
       "countryCode": "PE",
       "stateCode": "CAJ",
       "latitude": "-6.83333000",
-      "longitude": "-78.25000000"
+      "longitude": "-78.25000000",
+      "locales": [
+         {
+            "AR": "مقاطعة سيليندين"
+         }
+      ]
    },
    {
       "name": "Provincia de Chota",
       "countryCode": "PE",
       "stateCode": "CAJ",
       "latitude": "-6.38332000",
-      "longitude": "-79.18055000"
+      "longitude": "-79.18055000",
+      "locales": [
+         {
+            "AR": "مقاطعة دي شوتا"
+         }
+      ]
    },
    {
       "name": "Provincia de Contumazá",
       "countryCode": "PE",
       "stateCode": "CAJ",
       "latitude": "-7.33333000",
-      "longitude": "-78.91667000"
+      "longitude": "-78.91667000",
+      "locales": [
+         {
+            "AR": "مقاطعة كونتومازا"
+         }
+      ]
    },
    {
       "name": "Provincia de Cutervo",
       "countryCode": "PE",
       "stateCode": "CAJ",
       "latitude": "-6.36667000",
-      "longitude": "-78.85000000"
+      "longitude": "-78.85000000",
+      "locales": [
+         {
+            "AR": "مقاطعة دي كوتيرفو"
+         }
+      ]
    },
    {
       "name": "Provincia de Hualgayoc",
       "countryCode": "PE",
       "stateCode": "CAJ",
       "latitude": "-6.68000000",
-      "longitude": "-78.53000000"
+      "longitude": "-78.53000000",
+      "locales": [
+         {
+            "AR": "مقاطعة هوالجايوك"
+         }
+      ]
    },
    {
       "name": "Provincia de Jaén",
       "countryCode": "PE",
       "stateCode": "CAJ",
       "latitude": "-5.71074000",
-      "longitude": "-79.00438000"
+      "longitude": "-79.00438000",
+      "locales": [
+         {
+            "AR": "مقاطعة جيان"
+         }
+      ]
    },
    {
       "name": "Provincia de San Ignacio",
       "countryCode": "PE",
       "stateCode": "CAJ",
       "latitude": "-5.08333000",
-      "longitude": "-79.00000000"
+      "longitude": "-79.00000000",
+      "locales": [
+         {
+            "AR": "مقاطعة سان إجناسيو"
+         }
+      ]
    },
    {
       "name": "Provincia de San Miguel",
       "countryCode": "PE",
       "stateCode": "CAJ",
       "latitude": "-7.00000000",
-      "longitude": "-79.00000000"
+      "longitude": "-79.00000000",
+      "locales": [
+         {
+            "AR": "مقاطعة سان ميغيل"
+         }
+      ]
    },
    {
       "name": "Provincia de Santa Cruz",
       "countryCode": "PE",
       "stateCode": "CAJ",
       "latitude": "-6.83333000",
-      "longitude": "-79.00000000"
+      "longitude": "-79.00000000",
+      "locales": [
+         {
+            "AR": "مقاطعة سانتا كروز"
+         }
+      ]
    },
    {
       "name": "San Ignacio",
       "countryCode": "PE",
       "stateCode": "CAJ",
       "latitude": "-5.14583000",
-      "longitude": "-79.00139000"
+      "longitude": "-79.00139000",
+      "locales": [
+         {
+            "AR": "سان إجناسيو"
+         }
+      ]
    }
 ]

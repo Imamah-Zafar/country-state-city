@@ -2,6 +2,11 @@
    {
       "name": "Boende",
       "countryCode": "CD",
-      "stateCode": "TU"
+      "stateCode": "TU",
+      "locales": [
+         {
+            "AR": "بويندي"
+         }
+      ]
    }
 ]

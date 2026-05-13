@@ -2,6 +2,11 @@
    {
       "name": "Fontana",
       "countryCode": "MT",
-      "stateCode": "10"
+      "stateCode": "10",
+      "locales": [
+         {
+            "AR": "فونتانا"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Pushkino",
       "countryCode": "AZ",
-      "stateCode": "BIL"
+      "stateCode": "BIL",
+      "locales": [
+         {
+            "AR": "بوشكينو"
+         }
+      ]
    }
 ]

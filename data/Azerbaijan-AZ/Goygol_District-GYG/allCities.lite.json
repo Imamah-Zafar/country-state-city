@@ -2,6 +2,11 @@
    {
       "name": "Yelenendorf",
       "countryCode": "AZ",
-      "stateCode": "GYG"
+      "stateCode": "GYG",
+      "locales": [
+         {
+            "AR": "يلينيندورف"
+         }
+      ]
    }
 ]

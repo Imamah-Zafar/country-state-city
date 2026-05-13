@@ -4,20 +4,35 @@
       "countryCode": "SD",
       "stateCode": "NB",
       "latitude": "11.78910000",
-      "longitude": "34.35920000"
+      "longitude": "34.35920000",
+      "locales": [
+         {
+            "AR": "الدمازين"
+         }
+      ]
    },
    {
       "name": "Ar Ruseris",
       "countryCode": "SD",
       "stateCode": "NB",
       "latitude": "11.86590000",
-      "longitude": "34.38690000"
+      "longitude": "34.38690000",
+      "locales": [
+         {
+            "AR": "الرصيرص"
+         }
+      ]
    },
    {
       "name": "Kurmuk",
       "countryCode": "SD",
       "stateCode": "NB",
       "latitude": "10.55000000",
-      "longitude": "34.28333000"
+      "longitude": "34.28333000",
+      "locales": [
+         {
+            "AR": "الكرمك"
+         }
+      ]
    }
 ]

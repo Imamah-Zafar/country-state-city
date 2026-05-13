@@ -2,11 +2,21 @@
    {
       "name": "Taraclia",
       "countryCode": "MD",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "تاراكليا"
+         }
+      ]
    },
    {
       "name": "Tvardița",
       "countryCode": "MD",
-      "stateCode": "TA"
+      "stateCode": "TA",
+      "locales": [
+         {
+            "AR": "تفارديشا"
+         }
+      ]
    }
 ]

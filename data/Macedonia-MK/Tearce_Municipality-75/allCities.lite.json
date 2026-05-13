@@ -2,26 +2,51 @@
    {
       "name": "Nerašte",
       "countryCode": "MK",
-      "stateCode": "75"
+      "stateCode": "75",
+      "locales": [
+         {
+            "AR": "نيراستي"
+         }
+      ]
    },
    {
       "name": "Orashac",
       "countryCode": "MK",
-      "stateCode": "75"
+      "stateCode": "75",
+      "locales": [
+         {
+            "AR": "أوراشاك"
+         }
+      ]
    },
    {
       "name": "Pršovce",
       "countryCode": "MK",
-      "stateCode": "75"
+      "stateCode": "75",
+      "locales": [
+         {
+            "AR": "برشوفسي"
+         }
+      ]
    },
    {
       "name": "Slatino",
       "countryCode": "MK",
-      "stateCode": "75"
+      "stateCode": "75",
+      "locales": [
+         {
+            "AR": "سلاتينو"
+         }
+      ]
    },
    {
       "name": "Tearce",
       "countryCode": "MK",
-      "stateCode": "75"
+      "stateCode": "75",
+      "locales": [
+         {
+            "AR": "تيريس"
+         }
+      ]
    }
 ]

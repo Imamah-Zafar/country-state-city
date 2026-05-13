@@ -2,41 +2,81 @@
    {
       "name": "Bukene",
       "countryCode": "TZ",
-      "stateCode": "24"
+      "stateCode": "24",
+      "locales": [
+         {
+            "AR": "بوكين"
+         }
+      ]
    },
    {
       "name": "Igurubi",
       "countryCode": "TZ",
-      "stateCode": "24"
+      "stateCode": "24",
+      "locales": [
+         {
+            "AR": "إيجوروبي"
+         }
+      ]
    },
    {
       "name": "Kaliua",
       "countryCode": "TZ",
-      "stateCode": "24"
+      "stateCode": "24",
+      "locales": [
+         {
+            "AR": "كاليوا"
+         }
+      ]
    },
    {
       "name": "Mabama",
       "countryCode": "TZ",
-      "stateCode": "24"
+      "stateCode": "24",
+      "locales": [
+         {
+            "AR": "ماباما"
+         }
+      ]
    },
    {
       "name": "Sikonge",
       "countryCode": "TZ",
-      "stateCode": "24"
+      "stateCode": "24",
+      "locales": [
+         {
+            "AR": "سيكونجي"
+         }
+      ]
    },
    {
       "name": "Tabora",
       "countryCode": "TZ",
-      "stateCode": "24"
+      "stateCode": "24",
+      "locales": [
+         {
+            "AR": "تابورا"
+         }
+      ]
    },
    {
       "name": "Tumbi",
       "countryCode": "TZ",
-      "stateCode": "24"
+      "stateCode": "24",
+      "locales": [
+         {
+            "AR": "تومبي"
+         }
+      ]
    },
    {
       "name": "Usoke",
       "countryCode": "TZ",
-      "stateCode": "24"
+      "stateCode": "24",
+      "locales": [
+         {
+            "AR": "أوسوك"
+         }
+      ]
    }
 ]

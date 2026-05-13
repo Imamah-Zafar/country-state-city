@@ -2,36 +2,71 @@
    {
       "name": "Bluff",
       "countryCode": "NZ",
-      "stateCode": "STL"
+      "stateCode": "STL",
+      "locales": [
+         {
+            "AR": "خدعة"
+         }
+      ]
    },
    {
       "name": "Gore",
       "countryCode": "NZ",
-      "stateCode": "STL"
+      "stateCode": "STL",
+      "locales": [
+         {
+            "AR": "جور"
+         }
+      ]
    },
    {
       "name": "Invercargill",
       "countryCode": "NZ",
-      "stateCode": "STL"
+      "stateCode": "STL",
+      "locales": [
+         {
+            "AR": "إنفيركارجيل"
+         }
+      ]
    },
    {
       "name": "Riverton",
       "countryCode": "NZ",
-      "stateCode": "STL"
+      "stateCode": "STL",
+      "locales": [
+         {
+            "AR": "ريفرتون"
+         }
+      ]
    },
    {
       "name": "Southland District",
       "countryCode": "NZ",
-      "stateCode": "STL"
+      "stateCode": "STL",
+      "locales": [
+         {
+            "AR": "منطقة ساوثلاند"
+         }
+      ]
    },
    {
       "name": "Te Anau",
       "countryCode": "NZ",
-      "stateCode": "STL"
+      "stateCode": "STL",
+      "locales": [
+         {
+            "AR": "تي أناو"
+         }
+      ]
    },
    {
       "name": "Winton",
       "countryCode": "NZ",
-      "stateCode": "STL"
+      "stateCode": "STL",
+      "locales": [
+         {
+            "AR": "وينتون"
+         }
+      ]
    }
 ]

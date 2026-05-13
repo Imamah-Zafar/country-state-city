@@ -4,62 +4,107 @@
       "countryCode": "TH",
       "stateCode": "18",
       "latitude": "15.05048000",
-      "longitude": "99.96090000"
+      "longitude": "99.96090000",
+      "locales": [
+         {
+            "AR": "أمفو هانكا"
+         }
+      ]
    },
    {
       "name": "Amphoe Manorom",
       "countryCode": "TH",
       "stateCode": "18",
       "latitude": "15.31894000",
-      "longitude": "100.15677000"
+      "longitude": "100.15677000",
+      "locales": [
+         {
+            "AR": "أمفو مانوروم"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Chainat",
       "countryCode": "TH",
       "stateCode": "18",
       "latitude": "15.19104000",
-      "longitude": "100.13540000"
+      "longitude": "100.13540000",
+      "locales": [
+         {
+            "AR": "أمفو موينج تشينات"
+         }
+      ]
    },
    {
       "name": "Amphoe Noen Kham",
       "countryCode": "TH",
       "stateCode": "18",
       "latitude": "14.98254000",
-      "longitude": "99.84590000"
+      "longitude": "99.84590000",
+      "locales": [
+         {
+            "AR": "أمفو نوين خام"
+         }
+      ]
    },
    {
       "name": "Amphoe Nong Mamong",
       "countryCode": "TH",
       "stateCode": "18",
       "latitude": "15.23372000",
-      "longitude": "99.81087000"
+      "longitude": "99.81087000",
+      "locales": [
+         {
+            "AR": "أمفوي نونج مامونج"
+         }
+      ]
    },
    {
       "name": "Amphoe Sankhaburi",
       "countryCode": "TH",
       "stateCode": "18",
       "latitude": "15.02105000",
-      "longitude": "100.17038000"
+      "longitude": "100.17038000",
+      "locales": [
+         {
+            "AR": "أمفو سانخابوري"
+         }
+      ]
    },
    {
       "name": "Amphoe Sapphaya",
       "countryCode": "TH",
       "stateCode": "18",
       "latitude": "15.14873000",
-      "longitude": "100.25506000"
+      "longitude": "100.25506000",
+      "locales": [
+         {
+            "AR": "أمفو سافايا"
+         }
+      ]
    },
    {
       "name": "Amphoe Wat Sing",
       "countryCode": "TH",
       "stateCode": "18",
       "latitude": "15.21574000",
-      "longitude": "99.96680000"
+      "longitude": "99.96680000",
+      "locales": [
+         {
+            "AR": "أمفو وات سينغ"
+         }
+      ]
    },
    {
       "name": "Chai Nat",
       "countryCode": "TH",
       "stateCode": "18",
       "latitude": "15.18636000",
-      "longitude": "100.12353000"
+      "longitude": "100.12353000",
+      "locales": [
+         {
+            "AR": "تشاي نات"
+         }
+      ]
    }
 ]

@@ -4,20 +4,35 @@
       "countryCode": "CF",
       "stateCode": "MP",
       "latitude": "4.25671000",
-      "longitude": "18.41583000"
+      "longitude": "18.41583000",
+      "locales": [
+         {
+            "AR": "بيمبو"
+         }
+      ]
    },
    {
       "name": "Boali",
       "countryCode": "CF",
       "stateCode": "MP",
       "latitude": "4.80048000",
-      "longitude": "18.12747000"
+      "longitude": "18.12747000",
+      "locales": [
+         {
+            "AR": "بوالي"
+         }
+      ]
    },
    {
       "name": "Damara",
       "countryCode": "CF",
       "stateCode": "MP",
       "latitude": "4.96075000",
-      "longitude": "18.70350000"
+      "longitude": "18.70350000",
+      "locales": [
+         {
+            "AR": "دامارا"
+         }
+      ]
    }
 ]

@@ -2,201 +2,401 @@
    {
       "name": "Anse Canot",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "آنس كانو"
+         }
+      ]
    },
    {
       "name": "Athens",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "أثينا"
+         }
+      ]
    },
    {
       "name": "Au Leon",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "او ليون"
+         }
+      ]
    },
    {
       "name": "Bara Bara",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "بارا بارا"
+         }
+      ]
    },
    {
       "name": "Bazile",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "بازيل"
+         }
+      ]
    },
    {
       "name": "Belmont",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "بلمونت"
+         }
+      ]
    },
    {
       "name": "Bois Joli",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "بوا جولي"
+         }
+      ]
    },
    {
       "name": "Bordelais",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "بوردليه"
+         }
+      ]
    },
    {
       "name": "Bosquet D'Or",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "بوسكيه دور"
+         }
+      ]
    },
    {
       "name": "Delaide",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "ديلايد"
+         }
+      ]
    },
    {
       "name": "Dennery",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "دينيري"
+         }
+      ]
    },
    {
       "name": "Dennery By Pass",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "دينيري باي باس"
+         }
+      ]
    },
    {
       "name": "Dennery By Pass/Green Mountain",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "دينيري باي باس/الجبل الأخضر"
+         }
+      ]
    },
    {
       "name": "Dennery By Pass/Rocky Lane",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "دينيري باي باس/روكي لين"
+         }
+      ]
    },
    {
       "name": "Dennery By Pass/White Rock Gardens",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "دينيري باي باس/حدائق وايت روك"
+         }
+      ]
    },
    {
       "name": "Dennery Village",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "قرية دينيري"
+         }
+      ]
    },
    {
       "name": "Derniere Riviere",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "ديرنيير ريفيير"
+         }
+      ]
    },
    {
       "name": "Derniere Riviere/Fond Maricient",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "ديرنيير ريفيير / فوند مارينت"
+         }
+      ]
    },
    {
       "name": "Derniere Riviere/Mardi Gras/Morne Caca Cochon",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "ديرنيير ريفيير/ماردي غرا/مورن كاكا كوشون"
+         }
+      ]
    },
    {
       "name": "Derniere Riviere/Morne Panache",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "ديرنيير ريفيير/مورن باناش"
+         }
+      ]
    },
    {
       "name": "Despinoze",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "يديسبينوز"
+         }
+      ]
    },
    {
       "name": "Dubonnaire",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "دوبونير"
+         }
+      ]
    },
    {
       "name": "Gadette",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "غاديت"
+         }
+      ]
    },
    {
       "name": "Grande Ravine",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "جراند رافين"
+         }
+      ]
    },
    {
       "name": "Grande Riviere",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "غراند ريفيير"
+         }
+      ]
    },
    {
       "name": "Grande Riviere/Des Branch",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "غراند ريفيير / فرع ديس"
+         }
+      ]
    },
    {
       "name": "Grande Riviere/En Leur Morne/Discompere",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "غراند ريفيير/أون لور مورن/ديسكومبير"
+         }
+      ]
    },
    {
       "name": "Grande Riviere/Funier",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "غراند ريفيير/فونير"
+         }
+      ]
    },
    {
       "name": "Grande Riviere/Morne Caca Cochon",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "غراند ريفيير/مورن كاكا كوشون"
+         }
+      ]
    },
    {
       "name": "La Caye",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "لا كاي"
+         }
+      ]
    },
    {
       "name": "La Pelle",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "لا بيليه"
+         }
+      ]
    },
    {
       "name": "La Pointe",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "لا بوينت"
+         }
+      ]
    },
    {
       "name": "La Ressource",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "لا الموارد"
+         }
+      ]
    },
    {
       "name": "Lumiere",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "لوميير"
+         }
+      ]
    },
    {
       "name": "Morne Panache",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "مورن باناش"
+         }
+      ]
    },
    {
       "name": "Riche Fond",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "ريتش مولع"
+         }
+      ]
    },
    {
       "name": "Riche Fond/La Belle Vie",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "ريتشي فوند/لا بيل في"
+         }
+      ]
    },
    {
       "name": "Riche Fond/New Village",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "ريتش فوند/القرية الجديدة"
+         }
+      ]
    },
    {
       "name": "St. Joseph Estate",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "عقارات سانت جوزيف"
+         }
+      ]
    },
    {
       "name": "Thamazo",
       "countryCode": "LC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "ثامازو"
+         }
+      ]
    }
 ]

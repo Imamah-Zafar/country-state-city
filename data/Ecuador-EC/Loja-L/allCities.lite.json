@@ -2,6 +2,11 @@
    {
       "name": "Loja",
       "countryCode": "EC",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "لوخا"
+         }
+      ]
    }
 ]

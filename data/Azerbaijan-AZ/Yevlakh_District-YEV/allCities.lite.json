@@ -2,11 +2,21 @@
    {
       "name": "Aran",
       "countryCode": "AZ",
-      "stateCode": "YEV"
+      "stateCode": "YEV",
+      "locales": [
+         {
+            "AR": "أران"
+         }
+      ]
    },
    {
       "name": "Qaramanlı",
       "countryCode": "AZ",
-      "stateCode": "YEV"
+      "stateCode": "YEV",
+      "locales": [
+         {
+            "AR": "قرمانلي"
+         }
+      ]
    }
 ]

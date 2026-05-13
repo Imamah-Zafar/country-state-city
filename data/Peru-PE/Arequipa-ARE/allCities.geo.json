@@ -4,188 +4,323 @@
       "countryCode": "PE",
       "stateCode": "ARE",
       "latitude": "-15.42393000",
-      "longitude": "-74.61361000"
+      "longitude": "-74.61361000",
+      "locales": [
+         {
+            "AR": "أكاري"
+         }
+      ]
    },
    {
       "name": "Arequipa",
       "countryCode": "PE",
       "stateCode": "ARE",
       "latitude": "-16.39889000",
-      "longitude": "-71.53500000"
+      "longitude": "-71.53500000",
+      "locales": [
+         {
+            "AR": "أريكويبا"
+         }
+      ]
    },
    {
       "name": "Camaná",
       "countryCode": "PE",
       "stateCode": "ARE",
       "latitude": "-16.62375000",
-      "longitude": "-72.71055000"
+      "longitude": "-72.71055000",
+      "locales": [
+         {
+            "AR": "كامانا"
+         }
+      ]
    },
    {
       "name": "Ccolo",
       "countryCode": "PE",
       "stateCode": "ARE",
       "latitude": "-15.50611000",
-      "longitude": "-71.49184000"
+      "longitude": "-71.49184000",
+      "locales": [
+         {
+            "AR": "ككولو"
+         }
+      ]
    },
    {
       "name": "Chivay",
       "countryCode": "PE",
       "stateCode": "ARE",
       "latitude": "-15.63833000",
-      "longitude": "-71.60111000"
+      "longitude": "-71.60111000",
+      "locales": [
+         {
+            "AR": "تشيفاي"
+         }
+      ]
    },
    {
       "name": "Cocachacra",
       "countryCode": "PE",
       "stateCode": "ARE",
       "latitude": "-17.08833000",
-      "longitude": "-71.75750000"
+      "longitude": "-71.75750000",
+      "locales": [
+         {
+            "AR": "كوكاتشاكرا"
+         }
+      ]
    },
    {
       "name": "Cotahuasi",
       "countryCode": "PE",
       "stateCode": "ARE",
       "latitude": "-15.21306000",
-      "longitude": "-72.88861000"
+      "longitude": "-72.88861000",
+      "locales": [
+         {
+            "AR": "كوتاهواسي"
+         }
+      ]
    },
    {
       "name": "Huarancante",
       "countryCode": "PE",
       "stateCode": "ARE",
       "latitude": "-15.76803000",
-      "longitude": "-71.45952000"
+      "longitude": "-71.45952000",
+      "locales": [
+         {
+            "AR": "هواراكانتي"
+         }
+      ]
    },
    {
       "name": "Huarichancara",
       "countryCode": "PE",
       "stateCode": "ARE",
       "latitude": "-15.63972000",
-      "longitude": "-71.06111000"
+      "longitude": "-71.06111000",
+      "locales": [
+         {
+            "AR": "هواريشانكارا"
+         }
+      ]
    },
    {
       "name": "Jatun Orcochiri",
       "countryCode": "PE",
       "stateCode": "ARE",
       "latitude": "-15.75003000",
-      "longitude": "-71.34641000"
+      "longitude": "-71.34641000",
+      "locales": [
+         {
+            "AR": "جاتون أوركوتشيري"
+         }
+      ]
    },
    {
       "name": "Jayune",
       "countryCode": "PE",
       "stateCode": "ARE",
       "latitude": "-15.56277000",
-      "longitude": "-71.30312000"
+      "longitude": "-71.30312000",
+      "locales": [
+         {
+            "AR": "جايون"
+         }
+      ]
    },
    {
       "name": "Llongasora",
       "countryCode": "PE",
       "stateCode": "ARE",
       "latitude": "-15.63951000",
-      "longitude": "-71.29921000"
+      "longitude": "-71.29921000",
+      "locales": [
+         {
+            "AR": "لونجاسورا"
+         }
+      ]
    },
    {
       "name": "Lluta",
       "countryCode": "PE",
       "stateCode": "ARE",
       "latitude": "-16.01472000",
-      "longitude": "-72.01417000"
+      "longitude": "-72.01417000",
+      "locales": [
+         {
+            "AR": "لوتا"
+         }
+      ]
    },
    {
       "name": "Mollendo",
       "countryCode": "PE",
       "stateCode": "ARE",
       "latitude": "-17.02306000",
-      "longitude": "-72.01472000"
+      "longitude": "-72.01472000",
+      "locales": [
+         {
+            "AR": "موليندو"
+         }
+      ]
    },
    {
       "name": "Orcopampa",
       "countryCode": "PE",
       "stateCode": "ARE",
       "latitude": "-15.26611000",
-      "longitude": "-72.34167000"
+      "longitude": "-72.34167000",
+      "locales": [
+         {
+            "AR": "أوركوبامبا"
+         }
+      ]
    },
    {
       "name": "Provincia de Arequipa",
       "countryCode": "PE",
       "stateCode": "ARE",
       "latitude": "-16.33333000",
-      "longitude": "-71.50000000"
+      "longitude": "-71.50000000",
+      "locales": [
+         {
+            "AR": "مقاطعة أريكويبا"
+         }
+      ]
    },
    {
       "name": "Provincia de Camaná",
       "countryCode": "PE",
       "stateCode": "ARE",
       "latitude": "-16.41667000",
-      "longitude": "-72.83333000"
+      "longitude": "-72.83333000",
+      "locales": [
+         {
+            "AR": "مقاطعة دي كامانا"
+         }
+      ]
    },
    {
       "name": "Provincia de Caravelí",
       "countryCode": "PE",
       "stateCode": "ARE",
       "latitude": "-15.58333000",
-      "longitude": "-74.00000000"
+      "longitude": "-74.00000000",
+      "locales": [
+         {
+            "AR": "مقاطعة كارافيللي"
+         }
+      ]
    },
    {
       "name": "Provincia de Castilla",
       "countryCode": "PE",
       "stateCode": "ARE",
       "latitude": "-15.58333000",
-      "longitude": "-72.41667000"
+      "longitude": "-72.41667000",
+      "locales": [
+         {
+            "AR": "مقاطعة دي كاستيا"
+         }
+      ]
    },
    {
       "name": "Provincia de Caylloma",
       "countryCode": "PE",
       "stateCode": "ARE",
       "latitude": "-15.66667000",
-      "longitude": "-71.58333000"
+      "longitude": "-71.58333000",
+      "locales": [
+         {
+            "AR": "مقاطعة دي كايلوما"
+         }
+      ]
    },
    {
       "name": "Provincia de Condesuyos",
       "countryCode": "PE",
       "stateCode": "ARE",
       "latitude": "-15.58333000",
-      "longitude": "-72.83333000"
+      "longitude": "-72.83333000",
+      "locales": [
+         {
+            "AR": "مقاطعة كونديسويوس"
+         }
+      ]
    },
    {
       "name": "Provincia de Islay",
       "countryCode": "PE",
       "stateCode": "ARE",
       "latitude": "-17.00000000",
-      "longitude": "-71.83333000"
+      "longitude": "-71.83333000",
+      "locales": [
+         {
+            "AR": "مقاطعة دي إيسلاي"
+         }
+      ]
    },
    {
       "name": "Provincia de La Unión",
       "countryCode": "PE",
       "stateCode": "ARE",
       "latitude": "-15.00000000",
-      "longitude": "-72.83333000"
+      "longitude": "-72.83333000",
+      "locales": [
+         {
+            "AR": "مقاطعة دي لا يونيون"
+         }
+      ]
    },
    {
       "name": "Pucara",
       "countryCode": "PE",
       "stateCode": "ARE",
       "latitude": "-15.97993000",
-      "longitude": "-71.45988000"
+      "longitude": "-71.45988000",
+      "locales": [
+         {
+            "AR": "بوكارا"
+         }
+      ]
    },
    {
       "name": "Punta de Bombón",
       "countryCode": "PE",
       "stateCode": "ARE",
       "latitude": "-17.17190000",
-      "longitude": "-71.79240000"
+      "longitude": "-71.79240000",
+      "locales": [
+         {
+            "AR": "بونتا دي بومبون"
+         }
+      ]
    },
    {
       "name": "Vizcachane",
       "countryCode": "PE",
       "stateCode": "ARE",
       "latitude": "-15.80861000",
-      "longitude": "-71.20111000"
+      "longitude": "-71.20111000",
+      "locales": [
+         {
+            "AR": "فيزكاتشاني"
+         }
+      ]
    },
    {
       "name": "Yura",
       "countryCode": "PE",
       "stateCode": "ARE",
       "latitude": "-16.25223000",
-      "longitude": "-71.67969000"
+      "longitude": "-71.67969000",
+      "locales": [
+         {
+            "AR": "يورا"
+         }
+      ]
    }
 ]

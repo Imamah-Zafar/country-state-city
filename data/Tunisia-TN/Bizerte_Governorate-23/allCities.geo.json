@@ -4,90 +4,155 @@
       "countryCode": "TN",
       "stateCode": "23",
       "latitude": "37.24516000",
-      "longitude": "10.05000000"
+      "longitude": "10.05000000",
+      "locales": [
+         {
+            "AR": "الماتلين"
+         }
+      ]
    },
    {
       "name": "Bizerte",
       "countryCode": "TN",
       "stateCode": "23",
       "latitude": "37.27442000",
-      "longitude": "9.87391000"
+      "longitude": "9.87391000",
+      "locales": [
+         {
+            "AR": "بنزرت"
+         }
+      ]
    },
    {
       "name": "Bizerte Sud",
       "countryCode": "TN",
       "stateCode": "23",
       "latitude": "37.25528000",
-      "longitude": "9.67915000"
+      "longitude": "9.67915000",
+      "locales": [
+         {
+            "AR": "بنزرت الجنوب"
+         }
+      ]
    },
    {
       "name": "Douar Tindja",
       "countryCode": "TN",
       "stateCode": "23",
       "latitude": "37.16667000",
-      "longitude": "9.75000000"
+      "longitude": "9.75000000",
+      "locales": [
+         {
+            "AR": "دوار تينجا"
+         }
+      ]
    },
    {
       "name": "El Alia",
       "countryCode": "TN",
       "stateCode": "23",
       "latitude": "37.16911000",
-      "longitude": "10.03478000"
+      "longitude": "10.03478000",
+      "locales": [
+         {
+            "AR": "العالية"
+         }
+      ]
    },
    {
       "name": "Mateur",
       "countryCode": "TN",
       "stateCode": "23",
       "latitude": "37.04045000",
-      "longitude": "9.66557000"
+      "longitude": "9.66557000",
+      "locales": [
+         {
+            "AR": "ماتور"
+         }
+      ]
    },
    {
       "name": "Menzel Abderhaman",
       "countryCode": "TN",
       "stateCode": "23",
       "latitude": "37.23737000",
-      "longitude": "9.86313000"
+      "longitude": "9.86313000",
+      "locales": [
+         {
+            "AR": "منزل عبد الرحمن"
+         }
+      ]
    },
    {
       "name": "Menzel Bourguiba",
       "countryCode": "TN",
       "stateCode": "23",
       "latitude": "37.15368000",
-      "longitude": "9.78594000"
+      "longitude": "9.78594000",
+      "locales": [
+         {
+            "AR": "منزل بورقيبة"
+         }
+      ]
    },
    {
       "name": "Menzel Jemil",
       "countryCode": "TN",
       "stateCode": "23",
       "latitude": "37.23618000",
-      "longitude": "9.91448000"
+      "longitude": "9.91448000",
+      "locales": [
+         {
+            "AR": "منزل جميل"
+         }
+      ]
    },
    {
       "name": "Rafrāf",
       "countryCode": "TN",
       "stateCode": "23",
       "latitude": "37.19043000",
-      "longitude": "10.18365000"
+      "longitude": "10.18365000",
+      "locales": [
+         {
+            "AR": "رفراف"
+         }
+      ]
    },
    {
       "name": "Rhar el Melah",
       "countryCode": "TN",
       "stateCode": "23",
       "latitude": "37.16939000",
-      "longitude": "10.19064000"
+      "longitude": "10.19064000",
+      "locales": [
+         {
+            "AR": "رهار الملح"
+         }
+      ]
    },
    {
       "name": "Sejenane",
       "countryCode": "TN",
       "stateCode": "23",
       "latitude": "37.05722000",
-      "longitude": "9.23806000"
+      "longitude": "9.23806000",
+      "locales": [
+         {
+            "AR": "سجنان"
+         }
+      ]
    },
    {
       "name": "Zahānah",
       "countryCode": "TN",
       "stateCode": "23",
       "latitude": "37.03959000",
-      "longitude": "10.03876000"
+      "longitude": "10.03876000",
+      "locales": [
+         {
+            "AR": "زهانة"
+         }
+      ]
    }
 ]

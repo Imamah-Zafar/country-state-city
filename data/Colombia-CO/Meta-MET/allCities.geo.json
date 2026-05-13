@@ -4,202 +4,347 @@
       "countryCode": "CO",
       "stateCode": "MET",
       "latitude": "3.98695000",
-      "longitude": "-73.75797000"
+      "longitude": "-73.75797000",
+      "locales": [
+         {
+            "AR": "أكاسيا"
+         }
+      ]
    },
    {
       "name": "Barranca de Upía",
       "countryCode": "CO",
       "stateCode": "MET",
       "latitude": "4.56963000",
-      "longitude": "-72.96676000"
+      "longitude": "-72.96676000",
+      "locales": [
+         {
+            "AR": "بارانكا دي أوبيا"
+         }
+      ]
    },
    {
       "name": "Cabuyaro",
       "countryCode": "CO",
       "stateCode": "MET",
       "latitude": "4.28170000",
-      "longitude": "-72.79399000"
+      "longitude": "-72.79399000",
+      "locales": [
+         {
+            "AR": "كابويارو"
+         }
+      ]
    },
    {
       "name": "Castilla la Nueva",
       "countryCode": "CO",
       "stateCode": "MET",
       "latitude": "3.82722000",
-      "longitude": "-73.68831000"
+      "longitude": "-73.68831000",
+      "locales": [
+         {
+            "AR": "قشتالة لا نويفا"
+         }
+      ]
    },
    {
       "name": "Cubarral",
       "countryCode": "CO",
       "stateCode": "MET",
       "latitude": "3.79536000",
-      "longitude": "-73.84063000"
+      "longitude": "-73.84063000",
+      "locales": [
+         {
+            "AR": "كوبارال"
+         }
+      ]
    },
    {
       "name": "Cumaral",
       "countryCode": "CO",
       "stateCode": "MET",
       "latitude": "4.23814000",
-      "longitude": "-73.34101000"
+      "longitude": "-73.34101000",
+      "locales": [
+         {
+            "AR": "كومارال"
+         }
+      ]
    },
    {
       "name": "El Calvario",
       "countryCode": "CO",
       "stateCode": "MET",
       "latitude": "4.35426000",
-      "longitude": "-73.74431000"
+      "longitude": "-73.74431000",
+      "locales": [
+         {
+            "AR": "إل كالفاريو"
+         }
+      ]
    },
    {
       "name": "El Castillo",
       "countryCode": "CO",
       "stateCode": "MET",
       "latitude": "3.56363000",
-      "longitude": "-73.79488000"
+      "longitude": "-73.79488000",
+      "locales": [
+         {
+            "AR": "إل كاستيلو"
+         }
+      ]
    },
    {
       "name": "El Dorado",
       "countryCode": "CO",
       "stateCode": "MET",
       "latitude": "3.73916777",
-      "longitude": "-73.83527888"
+      "longitude": "-73.83527888",
+      "locales": [
+         {
+            "AR": "الدورادو"
+         }
+      ]
    },
    {
       "name": "Fuente de Oro",
       "countryCode": "CO",
       "stateCode": "MET",
       "latitude": "3.46263000",
-      "longitude": "-73.62162000"
+      "longitude": "-73.62162000",
+      "locales": [
+         {
+            "AR": "فوينتي دي أورو"
+         }
+      ]
    },
    {
       "name": "Granada",
       "countryCode": "CO",
       "stateCode": "MET",
       "latitude": "3.54625000",
-      "longitude": "-73.70687000"
+      "longitude": "-73.70687000",
+      "locales": [
+         {
+            "AR": "غرناطة"
+         }
+      ]
    },
    {
       "name": "Guamal",
       "countryCode": "CO",
       "stateCode": "MET",
       "latitude": "3.88043000",
-      "longitude": "-73.76566000"
+      "longitude": "-73.76566000",
+      "locales": [
+         {
+            "AR": "جومال"
+         }
+      ]
    },
    {
       "name": "La Macarena",
       "countryCode": "CO",
       "stateCode": "MET",
       "latitude": "2.00702000",
-      "longitude": "-74.07320000"
+      "longitude": "-74.07320000",
+      "locales": [
+         {
+            "AR": "لا ماكارينا"
+         }
+      ]
    },
    {
       "name": "Lejanías",
       "countryCode": "CO",
       "stateCode": "MET",
       "latitude": "3.52762000",
-      "longitude": "-74.02335000"
+      "longitude": "-74.02335000",
+      "locales": [
+         {
+            "AR": "ليجانياس"
+         }
+      ]
    },
    {
       "name": "Mapiripán",
       "countryCode": "CO",
       "stateCode": "MET",
       "latitude": "2.89115000",
-      "longitude": "-72.13328000"
+      "longitude": "-72.13328000",
+      "locales": [
+         {
+            "AR": "مابيريبان"
+         }
+      ]
    },
    {
       "name": "Mesetas",
       "countryCode": "CO",
       "stateCode": "MET",
       "latitude": "3.38463000",
-      "longitude": "-74.04424000"
+      "longitude": "-74.04424000",
+      "locales": [
+         {
+            "AR": "ميسيتاس"
+         }
+      ]
    },
    {
       "name": "Puerto Concordia",
       "countryCode": "CO",
       "stateCode": "MET",
       "latitude": "2.62206000",
-      "longitude": "-72.75724000"
+      "longitude": "-72.75724000",
+      "locales": [
+         {
+            "AR": "بويرتو كونكورديا"
+         }
+      ]
    },
    {
       "name": "Puerto Gaitán",
       "countryCode": "CO",
       "stateCode": "MET",
       "latitude": "4.31328000",
-      "longitude": "-72.08157000"
+      "longitude": "-72.08157000",
+      "locales": [
+         {
+            "AR": "بويرتو جيتان"
+         }
+      ]
    },
    {
       "name": "Puerto Lleras",
       "countryCode": "CO",
       "stateCode": "MET",
       "latitude": "3.21794000",
-      "longitude": "-73.23215000"
+      "longitude": "-73.23215000",
+      "locales": [
+         {
+            "AR": "بويرتو ليراس"
+         }
+      ]
    },
    {
       "name": "Puerto López",
       "countryCode": "CO",
       "stateCode": "MET",
       "latitude": "4.04426000",
-      "longitude": "-72.65731000"
+      "longitude": "-72.65731000",
+      "locales": [
+         {
+            "AR": "بويرتو لوبيز"
+         }
+      ]
    },
    {
       "name": "Puerto Rico",
       "countryCode": "CO",
       "stateCode": "MET",
       "latitude": "2.93833000",
-      "longitude": "-73.20833000"
+      "longitude": "-73.20833000",
+      "locales": [
+         {
+            "AR": "بورتوريكو"
+         }
+      ]
    },
    {
       "name": "Restrepo",
       "countryCode": "CO",
       "stateCode": "MET",
       "latitude": "4.25833000",
-      "longitude": "-73.56142000"
+      "longitude": "-73.56142000",
+      "locales": [
+         {
+            "AR": "ريستريبو"
+         }
+      ]
    },
    {
       "name": "San Carlos de Guaroa",
       "countryCode": "CO",
       "stateCode": "MET",
       "latitude": "3.71161000",
-      "longitude": "-73.24344000"
+      "longitude": "-73.24344000",
+      "locales": [
+         {
+            "AR": "سان كارلوس دي جواروا"
+         }
+      ]
    },
    {
       "name": "San Juan de Arama",
       "countryCode": "CO",
       "stateCode": "MET",
       "latitude": "3.29034000",
-      "longitude": "-73.82065000"
+      "longitude": "-73.82065000",
+      "locales": [
+         {
+            "AR": "سان خوان دي آراما"
+         }
+      ]
    },
    {
       "name": "San Juanito",
       "countryCode": "CO",
       "stateCode": "MET",
       "latitude": "4.45861111",
-      "longitude": "-73.67555666"
+      "longitude": "-73.67555666",
+      "locales": [
+         {
+            "AR": "سان خوانيتو"
+         }
+      ]
    },
    {
       "name": "San Martín",
       "countryCode": "CO",
       "stateCode": "MET",
       "latitude": "3.50819000",
-      "longitude": "-73.03975000"
+      "longitude": "-73.03975000",
+      "locales": [
+         {
+            "AR": "سان مارتن"
+         }
+      ]
    },
    {
       "name": "Uribe",
       "countryCode": "CO",
       "stateCode": "MET",
       "latitude": "3.24083333",
-      "longitude": "-74.35361111"
+      "longitude": "-74.35361111",
+      "locales": [
+         {
+            "AR": "أوريبي"
+         }
+      ]
    },
    {
       "name": "Villavicencio",
       "countryCode": "CO",
       "stateCode": "MET",
       "latitude": "4.07424000",
-      "longitude": "-73.49150000"
+      "longitude": "-73.49150000",
+      "locales": [
+         {
+            "AR": "فيلافيسينسيو"
+         }
+      ]
    },
    {
       "name": "Vistahermosa",
       "countryCode": "CO",
       "stateCode": "MET",
       "latitude": "3.12428000",
-      "longitude": "-73.75156000"
+      "longitude": "-73.75156000",
+      "locales": [
+         {
+            "AR": "فيستاهيرموسا"
+         }
+      ]
    }
 ]

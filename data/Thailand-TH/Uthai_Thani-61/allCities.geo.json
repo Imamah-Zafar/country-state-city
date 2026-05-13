@@ -4,83 +4,143 @@
       "countryCode": "TH",
       "stateCode": "61",
       "latitude": "15.24921000",
-      "longitude": "99.32817000"
+      "longitude": "99.32817000",
+      "locales": [
+         {
+            "AR": "أمفوي بان راي"
+         }
+      ]
    },
    {
       "name": "Amphoe Huai Khot",
       "countryCode": "TH",
       "stateCode": "61",
       "latitude": "15.32761000",
-      "longitude": "99.51941000"
+      "longitude": "99.51941000",
+      "locales": [
+         {
+            "AR": "أمفو هواي خوت"
+         }
+      ]
    },
    {
       "name": "Amphoe Lan Sak",
       "countryCode": "TH",
       "stateCode": "61",
       "latitude": "15.52289000",
-      "longitude": "99.46110000"
+      "longitude": "99.46110000",
+      "locales": [
+         {
+            "AR": "أمفوي لان ساك"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Uthai Thani",
       "countryCode": "TH",
       "stateCode": "61",
       "latitude": "15.40857000",
-      "longitude": "100.02794000"
+      "longitude": "100.02794000",
+      "locales": [
+         {
+            "AR": "أمفوي موينج أوثاي ثاني"
+         }
+      ]
    },
    {
       "name": "Amphoe Nong Chang",
       "countryCode": "TH",
       "stateCode": "61",
       "latitude": "15.36755000",
-      "longitude": "99.77273000"
+      "longitude": "99.77273000",
+      "locales": [
+         {
+            "AR": "أمفو نونج تشانغ"
+         }
+      ]
    },
    {
       "name": "Amphoe Nong Khayang",
       "countryCode": "TH",
       "stateCode": "61",
       "latitude": "15.34892000",
-      "longitude": "99.94706000"
+      "longitude": "99.94706000",
+      "locales": [
+         {
+            "AR": "أمفو نونج خيانج"
+         }
+      ]
    },
    {
       "name": "Amphoe Sawang Arom",
       "countryCode": "TH",
       "stateCode": "61",
       "latitude": "15.60250000",
-      "longitude": "99.78490000"
+      "longitude": "99.78490000",
+      "locales": [
+         {
+            "AR": "أمفوي ساوانج أروم"
+         }
+      ]
    },
    {
       "name": "Amphoe Thap Than",
       "countryCode": "TH",
       "stateCode": "61",
       "latitude": "15.49057000",
-      "longitude": "99.82224000"
+      "longitude": "99.82224000",
+      "locales": [
+         {
+            "AR": "أمفو ثاب ثان"
+         }
+      ]
    },
    {
       "name": "Huai Khot",
       "countryCode": "TH",
       "stateCode": "61",
       "latitude": "15.29095000",
-      "longitude": "99.61661000"
+      "longitude": "99.61661000",
+      "locales": [
+         {
+            "AR": "هواي خوت"
+         }
+      ]
    },
    {
       "name": "Lan Sak",
       "countryCode": "TH",
       "stateCode": "61",
       "latitude": "15.45289000",
-      "longitude": "99.57606000"
+      "longitude": "99.57606000",
+      "locales": [
+         {
+            "AR": "لان ساك"
+         }
+      ]
    },
    {
       "name": "Thap Than",
       "countryCode": "TH",
       "stateCode": "61",
       "latitude": "15.46063000",
-      "longitude": "99.89166000"
+      "longitude": "99.89166000",
+      "locales": [
+         {
+            "AR": "ثاب ثان"
+         }
+      ]
    },
    {
       "name": "Uthai Thani",
       "countryCode": "TH",
       "stateCode": "61",
       "latitude": "15.37939000",
-      "longitude": "100.02450000"
+      "longitude": "100.02450000",
+      "locales": [
+         {
+            "AR": "أوثاي ثاني"
+         }
+      ]
    }
 ]

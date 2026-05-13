@@ -2,6 +2,11 @@
    {
       "name": "Narok",
       "countryCode": "KE",
-      "stateCode": "33"
+      "stateCode": "33",
+      "locales": [
+         {
+            "AR": "ناروك"
+         }
+      ]
    }
 ]

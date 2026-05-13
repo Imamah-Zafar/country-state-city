@@ -2,6 +2,11 @@
    {
       "name": "Thimphu",
       "countryCode": "BT",
-      "stateCode": "15"
+      "stateCode": "15",
+      "locales": [
+         {
+            "AR": "تيمفو"
+         }
+      ]
    }
 ]

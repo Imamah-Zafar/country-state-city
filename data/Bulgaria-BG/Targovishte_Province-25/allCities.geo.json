@@ -4,69 +4,119 @@
       "countryCode": "BG",
       "stateCode": "25",
       "latitude": "43.15000000",
-      "longitude": "26.16667000"
+      "longitude": "26.16667000",
+      "locales": [
+         {
+            "AR": "أنتونوفو"
+         }
+      ]
    },
    {
       "name": "Obshtina Antonovo",
       "countryCode": "BG",
       "stateCode": "25",
       "latitude": "43.11667000",
-      "longitude": "26.20000000"
+      "longitude": "26.20000000",
+      "locales": [
+         {
+            "AR": "أوبشتينا أنتونوفو"
+         }
+      ]
    },
    {
       "name": "Obshtina Omurtag",
       "countryCode": "BG",
       "stateCode": "25",
       "latitude": "43.08333000",
-      "longitude": "26.48333000"
+      "longitude": "26.48333000",
+      "locales": [
+         {
+            "AR": "أوبشتينا أومورتاج"
+         }
+      ]
    },
    {
       "name": "Obshtina Opaka",
       "countryCode": "BG",
       "stateCode": "25",
       "latitude": "43.46667000",
-      "longitude": "26.15000000"
+      "longitude": "26.15000000",
+      "locales": [
+         {
+            "AR": "أوبشتينا أوباكا"
+         }
+      ]
    },
    {
       "name": "Obshtina Popovo",
       "countryCode": "BG",
       "stateCode": "25",
       "latitude": "43.35000000",
-      "longitude": "26.23333000"
+      "longitude": "26.23333000",
+      "locales": [
+         {
+            "AR": "أوبشتينا بوبوفو"
+         }
+      ]
    },
    {
       "name": "Obshtina Targovishte",
       "countryCode": "BG",
       "stateCode": "25",
       "latitude": "43.25000000",
-      "longitude": "26.56667000"
+      "longitude": "26.56667000",
+      "locales": [
+         {
+            "AR": "أوبشتينا تارغوفيشت"
+         }
+      ]
    },
    {
       "name": "Omurtag",
       "countryCode": "BG",
       "stateCode": "25",
       "latitude": "43.10000000",
-      "longitude": "26.41667000"
+      "longitude": "26.41667000",
+      "locales": [
+         {
+            "AR": "أومورتاج"
+         }
+      ]
    },
    {
       "name": "Opaka",
       "countryCode": "BG",
       "stateCode": "25",
       "latitude": "43.45000000",
-      "longitude": "26.16667000"
+      "longitude": "26.16667000",
+      "locales": [
+         {
+            "AR": "أوباكا"
+         }
+      ]
    },
    {
       "name": "Popovo",
       "countryCode": "BG",
       "stateCode": "25",
       "latitude": "43.35000000",
-      "longitude": "26.23333000"
+      "longitude": "26.23333000",
+      "locales": [
+         {
+            "AR": "بوبوفو"
+         }
+      ]
    },
    {
       "name": "Targovishte",
       "countryCode": "BG",
       "stateCode": "25",
       "latitude": "43.25120000",
-      "longitude": "26.57215000"
+      "longitude": "26.57215000",
+      "locales": [
+         {
+            "AR": "تارغوفيشت"
+         }
+      ]
    }
 ]

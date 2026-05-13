@@ -2,26 +2,51 @@
    {
       "name": "Amlamé",
       "countryCode": "TG",
-      "stateCode": "P"
+      "stateCode": "P",
+      "locales": [
+         {
+            "AR": "أملامي"
+         }
+      ]
    },
    {
       "name": "Atakpamé",
       "countryCode": "TG",
-      "stateCode": "P"
+      "stateCode": "P",
+      "locales": [
+         {
+            "AR": "اتكابامي"
+         }
+      ]
    },
    {
       "name": "Badou",
       "countryCode": "TG",
-      "stateCode": "P"
+      "stateCode": "P",
+      "locales": [
+         {
+            "AR": "بادو"
+         }
+      ]
    },
    {
       "name": "Kpalimé",
       "countryCode": "TG",
-      "stateCode": "P"
+      "stateCode": "P",
+      "locales": [
+         {
+            "AR": "كباليمي"
+         }
+      ]
    },
    {
       "name": "Notsé",
       "countryCode": "TG",
-      "stateCode": "P"
+      "stateCode": "P",
+      "locales": [
+         {
+            "AR": "ليس كذلك"
+         }
+      ]
    }
 ]

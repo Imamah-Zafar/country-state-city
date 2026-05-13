@@ -2,31 +2,61 @@
    {
       "name": "Chilaw",
       "countryCode": "LK",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "تشيلاو"
+         }
+      ]
    },
    {
       "name": "Kuliyapitiya",
       "countryCode": "LK",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "كوليابيتيا"
+         }
+      ]
    },
    {
       "name": "Kurunegala",
       "countryCode": "LK",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "كورونيغالا"
+         }
+      ]
    },
    {
       "name": "Kurunegala District",
       "countryCode": "LK",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "منطقة كورونيجالا"
+         }
+      ]
    },
    {
       "name": "Puttalam",
       "countryCode": "LK",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "بوتالام"
+         }
+      ]
    },
    {
       "name": "Puttalam District",
       "countryCode": "LK",
-      "stateCode": "6"
+      "stateCode": "6",
+      "locales": [
+         {
+            "AR": "منطقة بوتالام"
+         }
+      ]
    }
 ]

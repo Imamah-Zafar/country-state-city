@@ -2,31 +2,61 @@
    {
       "name": "Dashtobod",
       "countryCode": "UZ",
-      "stateCode": "JI"
+      "stateCode": "JI",
+      "locales": [
+         {
+            "AR": "داشتوبود"
+         }
+      ]
    },
    {
       "name": "Dŭstlik",
       "countryCode": "UZ",
-      "stateCode": "JI"
+      "stateCode": "JI",
+      "locales": [
+         {
+            "AR": "دستليك"
+         }
+      ]
    },
    {
       "name": "Gagarin",
       "countryCode": "UZ",
-      "stateCode": "JI"
+      "stateCode": "JI",
+      "locales": [
+         {
+            "AR": "جاجارين"
+         }
+      ]
    },
    {
       "name": "Jizzax",
       "countryCode": "UZ",
-      "stateCode": "JI"
+      "stateCode": "JI",
+      "locales": [
+         {
+            "AR": "جيزاكس"
+         }
+      ]
    },
    {
       "name": "Paxtakor",
       "countryCode": "UZ",
-      "stateCode": "JI"
+      "stateCode": "JI",
+      "locales": [
+         {
+            "AR": "باكستاكور"
+         }
+      ]
    },
    {
       "name": "Zomin",
       "countryCode": "UZ",
-      "stateCode": "JI"
+      "stateCode": "JI",
+      "locales": [
+         {
+            "AR": "زومين"
+         }
+      ]
    }
 ]

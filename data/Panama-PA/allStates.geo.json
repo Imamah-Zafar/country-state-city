@@ -4,90 +4,155 @@
       "isoCode": "1",
       "countryCode": "PA",
       "latitude": "9.41655210",
-      "longitude": "-82.52077870"
+      "longitude": "-82.52077870",
+      "locales": [
+         {
+            "AR": "مقاطعة بوكاس ديل تورو"
+         }
+      ]
    },
    {
       "name": "Panamá Oeste Province",
       "isoCode": "10",
       "countryCode": "PA",
       "latitude": "9.11967510",
-      "longitude": "-79.29021330"
+      "longitude": "-79.29021330",
+      "locales": [
+         {
+            "AR": "مقاطعة بنما أويستي"
+         }
+      ]
    },
    {
       "name": "Coclé Province",
       "isoCode": "2",
       "countryCode": "PA",
       "latitude": "8.62660680",
-      "longitude": "-80.36586500"
+      "longitude": "-80.36586500",
+      "locales": [
+         {
+            "AR": "مقاطعة كوكلي"
+         }
+      ]
    },
    {
       "name": "Colón Province",
       "isoCode": "3",
       "countryCode": "PA",
       "latitude": "9.18519890",
-      "longitude": "-80.05349230"
+      "longitude": "-80.05349230",
+      "locales": [
+         {
+            "AR": "مقاطعة كولون"
+         }
+      ]
    },
    {
       "name": "Chiriquí Province",
       "isoCode": "4",
       "countryCode": "PA",
       "latitude": "8.58489800",
-      "longitude": "-82.38857830"
+      "longitude": "-82.38857830",
+      "locales": [
+         {
+            "AR": "مقاطعة شيريكي"
+         }
+      ]
    },
    {
       "name": "Darién Province",
       "isoCode": "5",
       "countryCode": "PA",
       "latitude": "7.86817130",
-      "longitude": "-77.83672820"
+      "longitude": "-77.83672820",
+      "locales": [
+         {
+            "AR": "مقاطعة دارين"
+         }
+      ]
    },
    {
       "name": "Herrera Province",
       "isoCode": "6",
       "countryCode": "PA",
       "latitude": "7.77042820",
-      "longitude": "-80.72144170"
+      "longitude": "-80.72144170",
+      "locales": [
+         {
+            "AR": "مقاطعة هيريرا"
+         }
+      ]
    },
    {
       "name": "Los Santos Province",
       "isoCode": "7",
       "countryCode": "PA",
       "latitude": "7.59093020",
-      "longitude": "-80.36586500"
+      "longitude": "-80.36586500",
+      "locales": [
+         {
+            "AR": "مقاطعة لوس سانتوس"
+         }
+      ]
    },
    {
       "name": "Panamá Province",
       "isoCode": "8",
       "countryCode": "PA",
       "latitude": "9.11967510",
-      "longitude": "-79.29021330"
+      "longitude": "-79.29021330",
+      "locales": [
+         {
+            "AR": "مقاطعة بنما"
+         }
+      ]
    },
    {
       "name": "Veraguas Province",
       "isoCode": "9",
       "countryCode": "PA",
       "latitude": "8.12310330",
-      "longitude": "-81.07546570"
+      "longitude": "-81.07546570",
+      "locales": [
+         {
+            "AR": "مقاطعة فيراجواس"
+         }
+      ]
    },
    {
       "name": "Emberá-Wounaan Comarca",
       "isoCode": "EM",
       "countryCode": "PA",
       "latitude": "8.37669830",
-      "longitude": "-77.65361250"
+      "longitude": "-77.65361250",
+      "locales": [
+         {
+            "AR": "إمبيرا وونان كوماركا"
+         }
+      ]
    },
    {
       "name": "Guna Yala",
       "isoCode": "KY",
       "countryCode": "PA",
       "latitude": "9.23443950",
-      "longitude": "-78.19262500"
+      "longitude": "-78.19262500",
+      "locales": [
+         {
+            "AR": "جونا يالا"
+         }
+      ]
    },
    {
       "name": "Ngöbe-Buglé Comarca",
       "isoCode": "NB",
       "countryCode": "PA",
       "latitude": "8.65958330",
-      "longitude": "-81.77870210"
+      "longitude": "-81.77870210",
+      "locales": [
+         {
+            "AR": "نغوبي بوجلي كوماركا"
+         }
+      ]
    }
 ]

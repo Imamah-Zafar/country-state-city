@@ -2,11 +2,21 @@
    {
       "name": "Aanjar",
       "countryCode": "LB",
-      "stateCode": "BI"
+      "stateCode": "BI",
+      "locales": [
+         {
+            "AR": "عنجر"
+         }
+      ]
    },
    {
       "name": "Zahlé",
       "countryCode": "LB",
-      "stateCode": "BI"
+      "stateCode": "BI",
+      "locales": [
+         {
+            "AR": "زحلة"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Victoria",
       "countryCode": "GD",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "فيكتوريا"
+         }
+      ]
    }
 ]

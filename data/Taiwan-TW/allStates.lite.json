@@ -2,111 +2,221 @@
    {
       "name": "Changhua",
       "isoCode": "CHA",
-      "countryCode": "TW"
+      "countryCode": "TW",
+      "locales": [
+         {
+            "AR": "تشانغهوا"
+         }
+      ]
    },
    {
       "name": "Chiayi",
       "isoCode": "CYI",
-      "countryCode": "TW"
+      "countryCode": "TW",
+      "locales": [
+         {
+            "AR": "تشيايي"
+         }
+      ]
    },
    {
       "name": "Chiayi",
       "isoCode": "CYQ",
-      "countryCode": "TW"
+      "countryCode": "TW",
+      "locales": [
+         {
+            "AR": "تشيايي"
+         }
+      ]
    },
    {
       "name": "Hsinchu",
       "isoCode": "HSQ",
-      "countryCode": "TW"
+      "countryCode": "TW",
+      "locales": [
+         {
+            "AR": "هسينشو"
+         }
+      ]
    },
    {
       "name": "Hsinchu",
       "isoCode": "HSZ",
-      "countryCode": "TW"
+      "countryCode": "TW",
+      "locales": [
+         {
+            "AR": "هسينشو"
+         }
+      ]
    },
    {
       "name": "Hualien",
       "isoCode": "HUA",
-      "countryCode": "TW"
+      "countryCode": "TW",
+      "locales": [
+         {
+            "AR": "هوالين"
+         }
+      ]
    },
    {
       "name": "Yilan",
       "isoCode": "ILA",
-      "countryCode": "TW"
+      "countryCode": "TW",
+      "locales": [
+         {
+            "AR": "ييلان"
+         }
+      ]
    },
    {
       "name": "Keelung",
       "isoCode": "KEE",
-      "countryCode": "TW"
+      "countryCode": "TW",
+      "locales": [
+         {
+            "AR": "كيلونج"
+         }
+      ]
    },
    {
       "name": "Kaohsiung",
       "isoCode": "KHH",
-      "countryCode": "TW"
+      "countryCode": "TW",
+      "locales": [
+         {
+            "AR": "كاوشيونغ"
+         }
+      ]
    },
    {
       "name": "Kinmen",
       "isoCode": "KIN",
-      "countryCode": "TW"
+      "countryCode": "TW",
+      "locales": [
+         {
+            "AR": "كينمن"
+         }
+      ]
    },
    {
       "name": "Lienchiang",
       "isoCode": "LIE",
-      "countryCode": "TW"
+      "countryCode": "TW",
+      "locales": [
+         {
+            "AR": "لينشيانغ"
+         }
+      ]
    },
    {
       "name": "Miaoli",
       "isoCode": "MIA",
-      "countryCode": "TW"
+      "countryCode": "TW",
+      "locales": [
+         {
+            "AR": "مياولي"
+         }
+      ]
    },
    {
       "name": "Nantou",
       "isoCode": "NAN",
-      "countryCode": "TW"
+      "countryCode": "TW",
+      "locales": [
+         {
+            "AR": "نانتو"
+         }
+      ]
    },
    {
       "name": "New Taipei",
       "isoCode": "NWT",
-      "countryCode": "TW"
+      "countryCode": "TW",
+      "locales": [
+         {
+            "AR": "نيو تايبيه"
+         }
+      ]
    },
    {
       "name": "Penghu",
       "isoCode": "PEN",
-      "countryCode": "TW"
+      "countryCode": "TW",
+      "locales": [
+         {
+            "AR": "بينغو"
+         }
+      ]
    },
    {
       "name": "Pingtung",
       "isoCode": "PIF",
-      "countryCode": "TW"
+      "countryCode": "TW",
+      "locales": [
+         {
+            "AR": "بينجتونج"
+         }
+      ]
    },
    {
       "name": "Taoyuan",
       "isoCode": "TAO",
-      "countryCode": "TW"
+      "countryCode": "TW",
+      "locales": [
+         {
+            "AR": "تاويوان"
+         }
+      ]
    },
    {
       "name": "Tainan",
       "isoCode": "TNN",
-      "countryCode": "TW"
+      "countryCode": "TW",
+      "locales": [
+         {
+            "AR": "تاينان"
+         }
+      ]
    },
    {
       "name": "Taipei",
       "isoCode": "TPE",
-      "countryCode": "TW"
+      "countryCode": "TW",
+      "locales": [
+         {
+            "AR": "تايبيه"
+         }
+      ]
    },
    {
       "name": "Taitung",
       "isoCode": "TTT",
-      "countryCode": "TW"
+      "countryCode": "TW",
+      "locales": [
+         {
+            "AR": "تايتونج"
+         }
+      ]
    },
    {
       "name": "Taichung",
       "isoCode": "TXG",
-      "countryCode": "TW"
+      "countryCode": "TW",
+      "locales": [
+         {
+            "AR": "تايتشونغ"
+         }
+      ]
    },
    {
       "name": "Yunlin",
       "isoCode": "YUN",
-      "countryCode": "TW"
+      "countryCode": "TW",
+      "locales": [
+         {
+            "AR": "يونلين"
+         }
+      ]
    }
 ]

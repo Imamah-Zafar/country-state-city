@@ -2,41 +2,81 @@
    {
       "name": "Axum",
       "countryCode": "ET",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "أكسوم"
+         }
+      ]
    },
    {
       "name": "Inda Silasē",
       "countryCode": "ET",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "إندا سيلاس"
+         }
+      ]
    },
    {
       "name": "Korem",
       "countryCode": "ET",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "كورم"
+         }
+      ]
    },
    {
       "name": "Maych’ew",
       "countryCode": "ET",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "مايتشيو"
+         }
+      ]
    },
    {
       "name": "Mek'ele",
       "countryCode": "ET",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "ميكيلي"
+         }
+      ]
    },
    {
       "name": "Southeastern Tigray Zone",
       "countryCode": "ET",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "منطقة جنوب شرق تيغراي"
+         }
+      ]
    },
    {
       "name": "Southern Tigray Zone",
       "countryCode": "ET",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "منطقة تيغراي الجنوبية"
+         }
+      ]
    },
    {
       "name": "Ādīgrat",
       "countryCode": "ET",
-      "stateCode": "TI"
+      "stateCode": "TI",
+      "locales": [
+         {
+            "AR": "أديغرات"
+         }
+      ]
    }
 ]

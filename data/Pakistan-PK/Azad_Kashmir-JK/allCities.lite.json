@@ -2,36 +2,71 @@
    {
       "name": "Bhimbar",
       "countryCode": "PK",
-      "stateCode": "JK"
+      "stateCode": "JK",
+      "locales": [
+         {
+            "AR": "بهيبار"
+         }
+      ]
    },
    {
       "name": "Kotli",
       "countryCode": "PK",
-      "stateCode": "JK"
+      "stateCode": "JK",
+      "locales": [
+         {
+            "AR": "كوتلي"
+         }
+      ]
    },
    {
       "name": "Kotli District",
       "countryCode": "PK",
-      "stateCode": "JK"
+      "stateCode": "JK",
+      "locales": [
+         {
+            "AR": "منطقة كوتلي"
+         }
+      ]
    },
    {
       "name": "Mirpur District",
       "countryCode": "PK",
-      "stateCode": "JK"
+      "stateCode": "JK",
+      "locales": [
+         {
+            "AR": "منطقة ميربور"
+         }
+      ]
    },
    {
       "name": "Muzaffarābād",
       "countryCode": "PK",
-      "stateCode": "JK"
+      "stateCode": "JK",
+      "locales": [
+         {
+            "AR": "مظفر اباد"
+         }
+      ]
    },
    {
       "name": "New Mirpur",
       "countryCode": "PK",
-      "stateCode": "JK"
+      "stateCode": "JK",
+      "locales": [
+         {
+            "AR": "نيو ميربور"
+         }
+      ]
    },
    {
       "name": "Rawala Kot",
       "countryCode": "PK",
-      "stateCode": "JK"
+      "stateCode": "JK",
+      "locales": [
+         {
+            "AR": "راولا كوت"
+         }
+      ]
    }
 ]

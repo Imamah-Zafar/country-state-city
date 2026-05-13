@@ -2,131 +2,261 @@
    {
       "name": "Aargau",
       "isoCode": "AG",
-      "countryCode": "CH"
+      "countryCode": "CH",
+      "locales": [
+         {
+            "AR": "أرجاو"
+         }
+      ]
    },
    {
       "name": "Appenzell Innerrhoden",
       "isoCode": "AI",
-      "countryCode": "CH"
+      "countryCode": "CH",
+      "locales": [
+         {
+            "AR": "أبنزل إنرهودن"
+         }
+      ]
    },
    {
       "name": "Appenzell Ausserrhoden",
       "isoCode": "AR",
-      "countryCode": "CH"
+      "countryCode": "CH",
+      "locales": [
+         {
+            "AR": "أبنزل أوسرهودن"
+         }
+      ]
    },
    {
       "name": "Bern",
       "isoCode": "BE",
-      "countryCode": "CH"
+      "countryCode": "CH",
+      "locales": [
+         {
+            "AR": "برن"
+         }
+      ]
    },
    {
       "name": "Basel-Land",
       "isoCode": "BL",
-      "countryCode": "CH"
+      "countryCode": "CH",
+      "locales": [
+         {
+            "AR": "بازل لاند"
+         }
+      ]
    },
    {
       "name": "Basel-Stadt",
       "isoCode": "BS",
-      "countryCode": "CH"
+      "countryCode": "CH",
+      "locales": [
+         {
+            "AR": "بازل شتات"
+         }
+      ]
    },
    {
       "name": "Fribourg",
       "isoCode": "FR",
-      "countryCode": "CH"
+      "countryCode": "CH",
+      "locales": [
+         {
+            "AR": "فريبورغ"
+         }
+      ]
    },
    {
       "name": "Geneva",
       "isoCode": "GE",
-      "countryCode": "CH"
+      "countryCode": "CH",
+      "locales": [
+         {
+            "AR": "جنيف"
+         }
+      ]
    },
    {
       "name": "Glarus",
       "isoCode": "GL",
-      "countryCode": "CH"
+      "countryCode": "CH",
+      "locales": [
+         {
+            "AR": "جلاروس"
+         }
+      ]
    },
    {
       "name": "Graubünden",
       "isoCode": "GR",
-      "countryCode": "CH"
+      "countryCode": "CH",
+      "locales": [
+         {
+            "AR": "غراوبوندن"
+         }
+      ]
    },
    {
       "name": "Jura",
       "isoCode": "JU",
-      "countryCode": "CH"
+      "countryCode": "CH",
+      "locales": [
+         {
+            "AR": "جورا"
+         }
+      ]
    },
    {
       "name": "Lucerne",
       "isoCode": "LU",
-      "countryCode": "CH"
+      "countryCode": "CH",
+      "locales": [
+         {
+            "AR": "لوسيرن"
+         }
+      ]
    },
    {
       "name": "Neuchâtel",
       "isoCode": "NE",
-      "countryCode": "CH"
+      "countryCode": "CH",
+      "locales": [
+         {
+            "AR": "نوشاتيل"
+         }
+      ]
    },
    {
       "name": "Nidwalden",
       "isoCode": "NW",
-      "countryCode": "CH"
+      "countryCode": "CH",
+      "locales": [
+         {
+            "AR": "نيدوالدن"
+         }
+      ]
    },
    {
       "name": "Obwalden",
       "isoCode": "OW",
-      "countryCode": "CH"
+      "countryCode": "CH",
+      "locales": [
+         {
+            "AR": "أوبوالدن"
+         }
+      ]
    },
    {
       "name": "St. Gallen",
       "isoCode": "SG",
-      "countryCode": "CH"
+      "countryCode": "CH",
+      "locales": [
+         {
+            "AR": "سانت غالن"
+         }
+      ]
    },
    {
       "name": "Schaffhausen",
       "isoCode": "SH",
-      "countryCode": "CH"
+      "countryCode": "CH",
+      "locales": [
+         {
+            "AR": "شافهاوزن"
+         }
+      ]
    },
    {
       "name": "Solothurn",
       "isoCode": "SO",
-      "countryCode": "CH"
+      "countryCode": "CH",
+      "locales": [
+         {
+            "AR": "سولوتورن"
+         }
+      ]
    },
    {
       "name": "Schwyz",
       "isoCode": "SZ",
-      "countryCode": "CH"
+      "countryCode": "CH",
+      "locales": [
+         {
+            "AR": "شفيتس"
+         }
+      ]
    },
    {
       "name": "Thurgau",
       "isoCode": "TG",
-      "countryCode": "CH"
+      "countryCode": "CH",
+      "locales": [
+         {
+            "AR": "ثورجاو"
+         }
+      ]
    },
    {
       "name": "Ticino",
       "isoCode": "TI",
-      "countryCode": "CH"
+      "countryCode": "CH",
+      "locales": [
+         {
+            "AR": "تيسينو"
+         }
+      ]
    },
    {
       "name": "Uri",
       "isoCode": "UR",
-      "countryCode": "CH"
+      "countryCode": "CH",
+      "locales": [
+         {
+            "AR": "أوري"
+         }
+      ]
    },
    {
       "name": "Vaud",
       "isoCode": "VD",
-      "countryCode": "CH"
+      "countryCode": "CH",
+      "locales": [
+         {
+            "AR": "فود"
+         }
+      ]
    },
    {
       "name": "Valais",
       "isoCode": "VS",
-      "countryCode": "CH"
+      "countryCode": "CH",
+      "locales": [
+         {
+            "AR": "فاليه"
+         }
+      ]
    },
    {
       "name": "Zug",
       "isoCode": "ZG",
-      "countryCode": "CH"
+      "countryCode": "CH",
+      "locales": [
+         {
+            "AR": "زوغ"
+         }
+      ]
    },
    {
       "name": "Zürich",
       "isoCode": "ZH",
-      "countryCode": "CH"
+      "countryCode": "CH",
+      "locales": [
+         {
+            "AR": "زيورخ"
+         }
+      ]
    }
 ]

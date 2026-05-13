@@ -2,6 +2,11 @@
    {
       "name": "Port Elizabeth",
       "countryCode": "VC",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "بورت إليزابيث"
+         }
+      ]
    }
 ]

@@ -4,104 +4,179 @@
       "countryCode": "NE",
       "stateCode": "5",
       "latitude": "15.41618000",
-      "longitude": "6.16975000"
+      "longitude": "6.16975000",
+      "locales": [
+         {
+            "AR": "أبالاك"
+         }
+      ]
    },
    {
       "name": "Birni N Konni",
       "countryCode": "NE",
       "stateCode": "5",
       "latitude": "13.79599000",
-      "longitude": "5.25026000"
+      "longitude": "5.25026000",
+      "locales": [
+         {
+            "AR": "بيرني ن كوني"
+         }
+      ]
    },
    {
       "name": "Bouza",
       "countryCode": "NE",
       "stateCode": "5",
       "latitude": "14.42293000",
-      "longitude": "6.04278000"
+      "longitude": "6.04278000",
+      "locales": [
+         {
+            "AR": "بوزا"
+         }
+      ]
    },
    {
       "name": "Département d' Illéla",
       "countryCode": "NE",
       "stateCode": "5",
       "latitude": "14.25000000",
-      "longitude": "5.00000000"
+      "longitude": "5.00000000",
+      "locales": [
+         {
+            "AR": "قسم إليلا"
+         }
+      ]
    },
    {
       "name": "Département de Birni Nkonni",
       "countryCode": "NE",
       "stateCode": "5",
       "latitude": "13.90000000",
-      "longitude": "5.25000000"
+      "longitude": "5.25000000",
+      "locales": [
+         {
+            "AR": "قسم بيرني نكوني"
+         }
+      ]
    },
    {
       "name": "Département de Bouza",
       "countryCode": "NE",
       "stateCode": "5",
       "latitude": "14.43333000",
-      "longitude": "6.00000000"
+      "longitude": "6.00000000",
+      "locales": [
+         {
+            "AR": "مديرية بوزا"
+         }
+      ]
    },
    {
       "name": "Département de Keïta",
       "countryCode": "NE",
       "stateCode": "5",
       "latitude": "14.80000000",
-      "longitude": "6.00000000"
+      "longitude": "6.00000000",
+      "locales": [
+         {
+            "AR": "مقاطعة دي كيتا"
+         }
+      ]
    },
    {
       "name": "Département de Madaoua",
       "countryCode": "NE",
       "stateCode": "5",
       "latitude": "13.99988000",
-      "longitude": "6.10012000"
+      "longitude": "6.10012000",
+      "locales": [
+         {
+            "AR": "مقاطعة ماداوا"
+         }
+      ]
    },
    {
       "name": "Département de Tahoua",
       "countryCode": "NE",
       "stateCode": "5",
       "latitude": "14.80000000",
-      "longitude": "4.80000000"
+      "longitude": "4.80000000",
+      "locales": [
+         {
+            "AR": "مديرية تاهوا"
+         }
+      ]
    },
    {
       "name": "Département de Tchin-Tabaraden",
       "countryCode": "NE",
       "stateCode": "5",
       "latitude": "15.86694000",
-      "longitude": "5.71042000"
+      "longitude": "5.71042000",
+      "locales": [
+         {
+            "AR": "مقاطعة تشين تابارادين"
+         }
+      ]
    },
    {
       "name": "Illéla",
       "countryCode": "NE",
       "stateCode": "5",
       "latitude": "14.46050000",
-      "longitude": "5.24370000"
+      "longitude": "5.24370000",
+      "locales": [
+         {
+            "AR": "إليلا"
+         }
+      ]
    },
    {
       "name": "Keïta",
       "countryCode": "NE",
       "stateCode": "5",
       "latitude": "14.75510000",
-      "longitude": "5.77490000"
+      "longitude": "5.77490000",
+      "locales": [
+         {
+            "AR": "كيتا"
+         }
+      ]
    },
    {
       "name": "Madaoua",
       "countryCode": "NE",
       "stateCode": "5",
       "latitude": "14.07300000",
-      "longitude": "5.96000000"
+      "longitude": "5.96000000",
+      "locales": [
+         {
+            "AR": "ماداوا"
+         }
+      ]
    },
    {
       "name": "Tahoua",
       "countryCode": "NE",
       "stateCode": "5",
       "latitude": "14.88880000",
-      "longitude": "5.26920000"
+      "longitude": "5.26920000",
+      "locales": [
+         {
+            "AR": "تاهوا"
+         }
+      ]
    },
    {
       "name": "Tchintabaraden",
       "countryCode": "NE",
       "stateCode": "5",
       "latitude": "15.89690000",
-      "longitude": "5.79850000"
+      "longitude": "5.79850000",
+      "locales": [
+         {
+            "AR": "تشينتابارادين"
+         }
+      ]
    }
 ]

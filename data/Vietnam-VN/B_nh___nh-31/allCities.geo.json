@@ -4,48 +4,83 @@
       "countryCode": "VN",
       "stateCode": "31",
       "latitude": "14.55676000",
-      "longitude": "108.80100000"
+      "longitude": "108.80100000",
+      "locales": [
+         {
+            "AR": "هوين آن لاو"
+         }
+      ]
    },
    {
       "name": "Huyện Hoài Nhơn",
       "countryCode": "VN",
       "stateCode": "31",
       "latitude": "14.50535000",
-      "longitude": "109.02315000"
+      "longitude": "109.02315000",
+      "locales": [
+         {
+            "AR": "هوين هواي نون"
+         }
+      ]
    },
    {
       "name": "Huyện Phù Mỹ",
       "countryCode": "VN",
       "stateCode": "31",
       "latitude": "14.22304000",
-      "longitude": "109.08611000"
+      "longitude": "109.08611000",
+      "locales": [
+         {
+            "AR": "هوين فو مو"
+         }
+      ]
    },
    {
       "name": "Huyện Tuy Phước",
       "countryCode": "VN",
       "stateCode": "31",
       "latitude": "13.84564000",
-      "longitude": "109.15275000"
+      "longitude": "109.15275000",
+      "locales": [
+         {
+            "AR": "هوين توي Phước"
+         }
+      ]
    },
    {
       "name": "Huyện Tây Sơn",
       "countryCode": "VN",
       "stateCode": "31",
       "latitude": "13.94306000",
-      "longitude": "108.87999000"
+      "longitude": "108.87999000",
+      "locales": [
+         {
+            "AR": "هوين تاي سين"
+         }
+      ]
    },
    {
       "name": "Huyện Vĩnh Thạnh",
       "countryCode": "VN",
       "stateCode": "31",
       "latitude": "14.21100000",
-      "longitude": "108.74389000"
+      "longitude": "108.74389000",
+      "locales": [
+         {
+            "AR": "هوين فينه ثانه"
+         }
+      ]
    },
    {
       "name": "Qui Nhon",
       "countryCode": "VN",
       "stateCode": "31",
       "latitude": "13.77648000",
-      "longitude": "109.22367000"
+      "longitude": "109.22367000",
+      "locales": [
+         {
+            "AR": "كوي نهون"
+         }
+      ]
    }
 ]

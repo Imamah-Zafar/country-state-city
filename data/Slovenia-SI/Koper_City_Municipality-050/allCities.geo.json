@@ -4,48 +4,83 @@
       "countryCode": "SI",
       "stateCode": "050",
       "latitude": "45.54972000",
-      "longitude": "13.81361000"
+      "longitude": "13.81361000",
+      "locales": [
+         {
+            "AR": "ديكاني"
+         }
+      ]
    },
    {
       "name": "Hrvatini",
       "countryCode": "SI",
       "stateCode": "050",
       "latitude": "45.58278000",
-      "longitude": "13.75667000"
+      "longitude": "13.75667000",
+      "locales": [
+         {
+            "AR": "هرفاتيني"
+         }
+      ]
    },
    {
       "name": "Koper",
       "countryCode": "SI",
       "stateCode": "050",
       "latitude": "45.54694000",
-      "longitude": "13.72944000"
+      "longitude": "13.72944000",
+      "locales": [
+         {
+            "AR": "كوبر"
+         }
+      ]
    },
    {
       "name": "Pobegi",
       "countryCode": "SI",
       "stateCode": "050",
       "latitude": "45.53944000",
-      "longitude": "13.79611000"
+      "longitude": "13.79611000",
+      "locales": [
+         {
+            "AR": "بوبيجي"
+         }
+      ]
    },
    {
       "name": "Prade",
       "countryCode": "SI",
       "stateCode": "050",
       "latitude": "45.54003000",
-      "longitude": "13.77607000"
+      "longitude": "13.77607000",
+      "locales": [
+         {
+            "AR": "براد"
+         }
+      ]
    },
    {
       "name": "Spodnje Škofije",
       "countryCode": "SI",
       "stateCode": "050",
       "latitude": "45.57167000",
-      "longitude": "13.79250000"
+      "longitude": "13.79250000",
+      "locales": [
+         {
+            "AR": "سبودنيي شكوفيجي"
+         }
+      ]
    },
    {
       "name": "Sv. Anton",
       "countryCode": "SI",
       "stateCode": "050",
       "latitude": "45.52583000",
-      "longitude": "13.83194000"
+      "longitude": "13.83194000",
+      "locales": [
+         {
+            "AR": "سانت. انطون"
+         }
+      ]
    }
 ]

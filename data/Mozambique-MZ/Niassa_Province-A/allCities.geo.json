@@ -4,20 +4,35 @@
       "countryCode": "MZ",
       "stateCode": "A",
       "latitude": "-14.80306000",
-      "longitude": "36.53722000"
+      "longitude": "36.53722000",
+      "locales": [
+         {
+            "AR": "كوامبا"
+         }
+      ]
    },
    {
       "name": "Lichinga",
       "countryCode": "MZ",
       "stateCode": "A",
       "latitude": "-13.31278000",
-      "longitude": "35.24056000"
+      "longitude": "35.24056000",
+      "locales": [
+         {
+            "AR": "ليتشينغا"
+         }
+      ]
    },
    {
       "name": "Mandimba",
       "countryCode": "MZ",
       "stateCode": "A",
       "latitude": "-14.35250000",
-      "longitude": "35.65056000"
+      "longitude": "35.65056000",
+      "locales": [
+         {
+            "AR": "مانديمبا"
+         }
+      ]
    }
 ]

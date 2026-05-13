@@ -4,34 +4,59 @@
       "countryCode": "CI",
       "stateCode": "BS",
       "latitude": "4.95712000",
-      "longitude": "-6.09372000"
+      "longitude": "-6.09372000",
+      "locales": [
+         {
+            "AR": "غبوكلي"
+         }
+      ]
    },
    {
       "name": "Nawa",
       "countryCode": "CI",
       "stateCode": "BS",
       "latitude": "5.80112000",
-      "longitude": "-6.60313000"
+      "longitude": "-6.60313000",
+      "locales": [
+         {
+            "AR": "نوى"
+         }
+      ]
    },
    {
       "name": "San-Pédro",
       "countryCode": "CI",
       "stateCode": "BS",
       "latitude": "4.76768000",
-      "longitude": "-6.65033000"
+      "longitude": "-6.65033000",
+      "locales": [
+         {
+            "AR": "سان بيدرو"
+         }
+      ]
    },
    {
       "name": "Sassandra",
       "countryCode": "CI",
       "stateCode": "BS",
       "latitude": "4.95384000",
-      "longitude": "-6.08531000"
+      "longitude": "-6.08531000",
+      "locales": [
+         {
+            "AR": "ساساندرا"
+         }
+      ]
    },
    {
       "name": "Tabou",
       "countryCode": "CI",
       "stateCode": "BS",
       "latitude": "4.42295000",
-      "longitude": "-7.35280000"
+      "longitude": "-7.35280000",
+      "locales": [
+         {
+            "AR": "الطابو"
+         }
+      ]
    }
 ]

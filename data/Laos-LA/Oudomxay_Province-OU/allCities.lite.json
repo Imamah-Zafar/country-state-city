@@ -2,6 +2,11 @@
    {
       "name": "Muang Xay",
       "countryCode": "LA",
-      "stateCode": "OU"
+      "stateCode": "OU",
+      "locales": [
+         {
+            "AR": "موانج اكساي"
+         }
+      ]
    }
 ]

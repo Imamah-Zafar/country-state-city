@@ -2,51 +2,101 @@
    {
       "name": "Faro Department",
       "countryCode": "CM",
-      "stateCode": "NO"
+      "stateCode": "NO",
+      "locales": [
+         {
+            "AR": "قسم فارو"
+         }
+      ]
    },
    {
       "name": "Garoua",
       "countryCode": "CM",
-      "stateCode": "NO"
+      "stateCode": "NO",
+      "locales": [
+         {
+            "AR": "جاروا"
+         }
+      ]
    },
    {
       "name": "Guider",
       "countryCode": "CM",
-      "stateCode": "NO"
+      "stateCode": "NO",
+      "locales": [
+         {
+            "AR": "الهادي"
+         }
+      ]
    },
    {
       "name": "Lagdo",
       "countryCode": "CM",
-      "stateCode": "NO"
+      "stateCode": "NO",
+      "locales": [
+         {
+            "AR": "لاجدو"
+         }
+      ]
    },
    {
       "name": "Mayo-Louti",
       "countryCode": "CM",
-      "stateCode": "NO"
+      "stateCode": "NO",
+      "locales": [
+         {
+            "AR": "مايو لوتي"
+         }
+      ]
    },
    {
       "name": "Mayo-Rey",
       "countryCode": "CM",
-      "stateCode": "NO"
+      "stateCode": "NO",
+      "locales": [
+         {
+            "AR": "مايو-ري"
+         }
+      ]
    },
    {
       "name": "Pitoa",
       "countryCode": "CM",
-      "stateCode": "NO"
+      "stateCode": "NO",
+      "locales": [
+         {
+            "AR": "بيتوا"
+         }
+      ]
    },
    {
       "name": "Poli",
       "countryCode": "CM",
-      "stateCode": "NO"
+      "stateCode": "NO",
+      "locales": [
+         {
+            "AR": "بولي"
+         }
+      ]
    },
    {
       "name": "Rey Bouba",
       "countryCode": "CM",
-      "stateCode": "NO"
+      "stateCode": "NO",
+      "locales": [
+         {
+            "AR": "ري بوبا"
+         }
+      ]
    },
    {
       "name": "Tcholliré",
       "countryCode": "CM",
-      "stateCode": "NO"
+      "stateCode": "NO",
+      "locales": [
+         {
+            "AR": "تشوليري"
+         }
+      ]
    }
 ]

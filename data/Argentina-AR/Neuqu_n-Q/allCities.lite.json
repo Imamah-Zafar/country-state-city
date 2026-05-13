@@ -2,171 +2,341 @@
    {
       "name": "Aluminé",
       "countryCode": "AR",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "ألومينيه"
+         }
+      ]
    },
    {
       "name": "Andacollo",
       "countryCode": "AR",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "أنداكولو"
+         }
+      ]
    },
    {
       "name": "Añelo",
       "countryCode": "AR",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "أنيلو"
+         }
+      ]
    },
    {
       "name": "Barrancas",
       "countryCode": "AR",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "بارانكاس"
+         }
+      ]
    },
    {
       "name": "Buta Ranquil",
       "countryCode": "AR",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "بوتا رانكويل"
+         }
+      ]
    },
    {
       "name": "Centenario",
       "countryCode": "AR",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "المئوية"
+         }
+      ]
    },
    {
       "name": "Chos Malal",
       "countryCode": "AR",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "تشوس ملال"
+         }
+      ]
    },
    {
       "name": "Cutral-Có",
       "countryCode": "AR",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "كوترال-كو"
+         }
+      ]
    },
    {
       "name": "Departamento de Aluminé",
       "countryCode": "AR",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "قسم الألومينيه"
+         }
+      ]
    },
    {
       "name": "Departamento de Añelo",
       "countryCode": "AR",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "قسم أنيلو"
+         }
+      ]
    },
    {
       "name": "Departamento de Catán-Lil",
       "countryCode": "AR",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "قسم كاتان ليل"
+         }
+      ]
    },
    {
       "name": "Departamento de Chos-Malal",
       "countryCode": "AR",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "قسم دي تشوس ملال"
+         }
+      ]
    },
    {
       "name": "Departamento de Collón-Curá",
       "countryCode": "AR",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "Departamento de Collón-Curá"
+         }
+      ]
    },
    {
       "name": "Departamento de Confluencia",
       "countryCode": "AR",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "قسم الكونفلونسيا"
+         }
+      ]
    },
    {
       "name": "Departamento de Lácar",
       "countryCode": "AR",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "قسم لاكار"
+         }
+      ]
    },
    {
       "name": "Departamento de Minas",
       "countryCode": "AR",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "قسم دي ميناس"
+         }
+      ]
    },
    {
       "name": "Departamento de Zapala",
       "countryCode": "AR",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "قسم دي زابالا"
+         }
+      ]
    },
    {
       "name": "El Huecú",
       "countryCode": "AR",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "إل هويكو"
+         }
+      ]
    },
    {
       "name": "Junín de los Andes",
       "countryCode": "AR",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "جونين دي لوس الأنديز"
+         }
+      ]
    },
    {
       "name": "Las Coloradas",
       "countryCode": "AR",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "لاس كولوراداس"
+         }
+      ]
    },
    {
       "name": "Las Lajas",
       "countryCode": "AR",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "لاس لاخاس"
+         }
+      ]
    },
    {
       "name": "Las Ovejas",
       "countryCode": "AR",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "لاس أوفيخاس"
+         }
+      ]
    },
    {
       "name": "Loncopué",
       "countryCode": "AR",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "لونكوبوي"
+         }
+      ]
    },
    {
       "name": "Mariano Moreno",
       "countryCode": "AR",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "ماريانو مورينو"
+         }
+      ]
    },
    {
       "name": "Neuquén",
       "countryCode": "AR",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "نيوكوين"
+         }
+      ]
    },
    {
       "name": "Picún Leufú",
       "countryCode": "AR",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "بيكون ليوفو"
+         }
+      ]
    },
    {
       "name": "Piedra del Águila",
       "countryCode": "AR",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "بيدرا ديل أغيلا"
+         }
+      ]
    },
    {
       "name": "Plaza Huincul",
       "countryCode": "AR",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "بلازا هوينكول"
+         }
+      ]
    },
    {
       "name": "Plottier",
       "countryCode": "AR",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "بلوتييه"
+         }
+      ]
    },
    {
       "name": "San Martín de los Andes",
       "countryCode": "AR",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "سان مارتين دي لوس أنديس"
+         }
+      ]
    },
    {
       "name": "Senillosa",
       "countryCode": "AR",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "سينيلوسا"
+         }
+      ]
    },
    {
       "name": "Villa La Angostura",
       "countryCode": "AR",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "فيلا لا أنجوستورا"
+         }
+      ]
    },
    {
       "name": "Vista Alegre",
       "countryCode": "AR",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "فيستا أليغري"
+         }
+      ]
    },
    {
       "name": "Zapala",
       "countryCode": "AR",
-      "stateCode": "Q"
+      "stateCode": "Q",
+      "locales": [
+         {
+            "AR": "زابالا"
+         }
+      ]
    }
 ]

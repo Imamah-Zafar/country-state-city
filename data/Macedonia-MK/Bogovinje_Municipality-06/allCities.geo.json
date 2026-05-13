@@ -4,27 +4,47 @@
       "countryCode": "MK",
       "stateCode": "06",
       "latitude": "41.92361000",
-      "longitude": "20.91361000"
+      "longitude": "20.91361000",
+      "locales": [
+         {
+            "AR": "بوجوفينجي"
+         }
+      ]
    },
    {
       "name": "Dolno Palčište",
       "countryCode": "MK",
       "stateCode": "06",
       "latitude": "41.96859000",
-      "longitude": "20.92899000"
+      "longitude": "20.92899000",
+      "locales": [
+         {
+            "AR": "دولنو بالشيشتي"
+         }
+      ]
    },
    {
       "name": "Gradec",
       "countryCode": "MK",
       "stateCode": "06",
       "latitude": "41.89611000",
-      "longitude": "20.90417000"
+      "longitude": "20.90417000",
+      "locales": [
+         {
+            "AR": "جرادك"
+         }
+      ]
    },
    {
       "name": "Kamenjane",
       "countryCode": "MK",
       "stateCode": "06",
       "latitude": "41.94568000",
-      "longitude": "20.92894000"
+      "longitude": "20.92894000",
+      "locales": [
+         {
+            "AR": "كامينجان"
+         }
+      ]
    }
 ]

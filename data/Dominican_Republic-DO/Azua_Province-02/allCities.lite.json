@@ -2,61 +2,121 @@
    {
       "name": "Azua",
       "countryCode": "DO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "أزوا"
+         }
+      ]
    },
    {
       "name": "El Guayabal",
       "countryCode": "DO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "الجوايابال"
+         }
+      ]
    },
    {
       "name": "Estebanía",
       "countryCode": "DO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "إستيبانيا"
+         }
+      ]
    },
    {
       "name": "Las Charcas",
       "countryCode": "DO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "لاس تشاركاس"
+         }
+      ]
    },
    {
       "name": "Padre Las Casas",
       "countryCode": "DO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "بادري لاس كاساس"
+         }
+      ]
    },
    {
       "name": "Palmar de Ocoa",
       "countryCode": "DO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "بالمار دي أوكوا"
+         }
+      ]
    },
    {
       "name": "Peralta",
       "countryCode": "DO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "بيرالتا"
+         }
+      ]
    },
    {
       "name": "Pueblo Viejo",
       "countryCode": "DO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "بويبلو فيجو"
+         }
+      ]
    },
    {
       "name": "Sabana Yegua",
       "countryCode": "DO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "سابانا ييجوا"
+         }
+      ]
    },
    {
       "name": "Tábara Arriba",
       "countryCode": "DO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "طبارا اريبا"
+         }
+      ]
    },
    {
       "name": "Villarpando",
       "countryCode": "DO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "فيلارباندو"
+         }
+      ]
    },
    {
       "name": "Yayas de Viajama",
       "countryCode": "DO",
-      "stateCode": "02"
+      "stateCode": "02",
+      "locales": [
+         {
+            "AR": "ياياس دي فياجاما"
+         }
+      ]
    }
 ]

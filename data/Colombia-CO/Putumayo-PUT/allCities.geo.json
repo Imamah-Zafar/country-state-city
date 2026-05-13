@@ -4,90 +4,155 @@
       "countryCode": "CO",
       "stateCode": "PUT",
       "latitude": "1.19034000",
-      "longitude": "-76.97369000"
+      "longitude": "-76.97369000",
+      "locales": [
+         {
+            "AR": "كولون"
+         }
+      ]
    },
    {
       "name": "Mocoa",
       "countryCode": "CO",
       "stateCode": "PUT",
       "latitude": "1.15284000",
-      "longitude": "-76.65208000"
+      "longitude": "-76.65208000",
+      "locales": [
+         {
+            "AR": "موكوا"
+         }
+      ]
    },
    {
       "name": "Orito",
       "countryCode": "CO",
       "stateCode": "PUT",
       "latitude": "0.66749000",
-      "longitude": "-76.87297000"
+      "longitude": "-76.87297000",
+      "locales": [
+         {
+            "AR": "أوريتو"
+         }
+      ]
    },
    {
       "name": "Puerto Asís",
       "countryCode": "CO",
       "stateCode": "PUT",
       "latitude": "0.50514000",
-      "longitude": "-76.49571000"
+      "longitude": "-76.49571000",
+      "locales": [
+         {
+            "AR": "بويرتو أسيس"
+         }
+      ]
    },
    {
       "name": "Puerto Caicedo",
       "countryCode": "CO",
       "stateCode": "PUT",
       "latitude": "0.68555555",
-      "longitude": "-76.60444444"
+      "longitude": "-76.60444444",
+      "locales": [
+         {
+            "AR": "بويرتو كايسيدو"
+         }
+      ]
    },
    {
       "name": "Puerto Guzmán",
       "countryCode": "CO",
       "stateCode": "PUT",
       "latitude": "0.97028000",
-      "longitude": "-76.58583000"
+      "longitude": "-76.58583000",
+      "locales": [
+         {
+            "AR": "بويرتو جوزمان"
+         }
+      ]
    },
    {
       "name": "Puerto Leguízamo",
       "countryCode": "CO",
       "stateCode": "PUT",
       "latitude": "-0.19337000",
-      "longitude": "-74.78189000"
+      "longitude": "-74.78189000",
+      "locales": [
+         {
+            "AR": "بويرتو ليجويزامو"
+         }
+      ]
    },
    {
       "name": "San Francisco",
       "countryCode": "CO",
       "stateCode": "PUT",
       "latitude": "1.17644000",
-      "longitude": "-76.87838000"
+      "longitude": "-76.87838000",
+      "locales": [
+         {
+            "AR": "سان فرانسيسكو"
+         }
+      ]
    },
    {
       "name": "San Miguel",
       "countryCode": "CO",
       "stateCode": "PUT",
       "latitude": "0.34361111",
-      "longitude": "-76.91083333"
+      "longitude": "-76.91083333",
+      "locales": [
+         {
+            "AR": "سان ميغيل"
+         }
+      ]
    },
    {
       "name": "Santiago",
       "countryCode": "CO",
       "stateCode": "PUT",
       "latitude": "1.14844000",
-      "longitude": "-77.00450000"
+      "longitude": "-77.00450000",
+      "locales": [
+         {
+            "AR": "سانتياغو"
+         }
+      ]
    },
    {
       "name": "Sibundoy",
       "countryCode": "CO",
       "stateCode": "PUT",
       "latitude": "1.20296000",
-      "longitude": "-76.92275000"
+      "longitude": "-76.92275000",
+      "locales": [
+         {
+            "AR": "سيبوندوي"
+         }
+      ]
    },
    {
       "name": "Valle del Guamuez",
       "countryCode": "CO",
       "stateCode": "PUT",
       "latitude": "0.45250000",
-      "longitude": "-76.91917000"
+      "longitude": "-76.91917000",
+      "locales": [
+         {
+            "AR": "فالي ديل جوامويز"
+         }
+      ]
    },
    {
       "name": "Villagarzón",
       "countryCode": "CO",
       "stateCode": "PUT",
       "latitude": "0.89663000",
-      "longitude": "-76.72794000"
+      "longitude": "-76.72794000",
+      "locales": [
+         {
+            "AR": "فيلاغارزون"
+         }
+      ]
    }
 ]

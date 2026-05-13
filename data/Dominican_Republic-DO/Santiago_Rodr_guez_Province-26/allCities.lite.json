@@ -2,16 +2,31 @@
    {
       "name": "Monción",
       "countryCode": "DO",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "مونسيون"
+         }
+      ]
    },
    {
       "name": "Sabaneta",
       "countryCode": "DO",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "سابانيتا"
+         }
+      ]
    },
    {
       "name": "San Ignacio de Sabaneta",
       "countryCode": "DO",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "سان إجناسيو دي سابانيتا"
+         }
+      ]
    }
 ]

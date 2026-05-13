@@ -4,48 +4,83 @@
       "countryCode": "PE",
       "stateCode": "MOQ",
       "latitude": "-17.63185000",
-      "longitude": "-71.34108000"
+      "longitude": "-71.34108000",
+      "locales": [
+         {
+            "AR": "منظمة العمل الدولية"
+         }
+      ]
    },
    {
       "name": "Moquegua",
       "countryCode": "PE",
       "stateCode": "MOQ",
       "latitude": "-17.19832000",
-      "longitude": "-70.93567000"
+      "longitude": "-70.93567000",
+      "locales": [
+         {
+            "AR": "موكيجوا"
+         }
+      ]
    },
    {
       "name": "Pacocha",
       "countryCode": "PE",
       "stateCode": "MOQ",
       "latitude": "-17.64604000",
-      "longitude": "-71.34481000"
+      "longitude": "-71.34481000",
+      "locales": [
+         {
+            "AR": "باكوتشا"
+         }
+      ]
    },
    {
       "name": "Provincia de General Sánchez Cerro",
       "countryCode": "PE",
       "stateCode": "MOQ",
       "latitude": "-16.50000000",
-      "longitude": "-70.66667000"
+      "longitude": "-70.66667000",
+      "locales": [
+         {
+            "AR": "مقاطعة الجنرال سانشيز سيرو"
+         }
+      ]
    },
    {
       "name": "Provincia de Ilo",
       "countryCode": "PE",
       "stateCode": "MOQ",
       "latitude": "-17.49694000",
-      "longitude": "-71.16722000"
+      "longitude": "-71.16722000",
+      "locales": [
+         {
+            "AR": "مقاطعة دي إيلو"
+         }
+      ]
    },
    {
       "name": "Provincia de Mariscal Nieto",
       "countryCode": "PE",
       "stateCode": "MOQ",
       "latitude": "-17.08361000",
-      "longitude": "-71.00333000"
+      "longitude": "-71.00333000",
+      "locales": [
+         {
+            "AR": "مقاطعة ماريسكال نييتو"
+         }
+      ]
    },
    {
       "name": "Torata",
       "countryCode": "PE",
       "stateCode": "MOQ",
       "latitude": "-17.07694000",
-      "longitude": "-70.84333000"
+      "longitude": "-70.84333000",
+      "locales": [
+         {
+            "AR": "توراتا"
+         }
+      ]
    }
 ]

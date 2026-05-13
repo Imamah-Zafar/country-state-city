@@ -2,11 +2,21 @@
    {
       "name": "Bāmyān",
       "countryCode": "AF",
-      "stateCode": "BAM"
+      "stateCode": "BAM",
+      "locales": [
+         {
+            "AR": "باميان"
+         }
+      ]
    },
    {
       "name": "Panjāb",
       "countryCode": "AF",
-      "stateCode": "BAM"
+      "stateCode": "BAM",
+      "locales": [
+         {
+            "AR": "البنجاب"
+         }
+      ]
    }
 ]

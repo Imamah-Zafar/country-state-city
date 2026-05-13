@@ -2,41 +2,81 @@
    {
       "name": "Badulla",
       "countryCode": "LK",
-      "stateCode": "8"
+      "stateCode": "8",
+      "locales": [
+         {
+            "AR": "بادولا"
+         }
+      ]
    },
    {
       "name": "Badulla District",
       "countryCode": "LK",
-      "stateCode": "8"
+      "stateCode": "8",
+      "locales": [
+         {
+            "AR": "منطقة بادولا"
+         }
+      ]
    },
    {
       "name": "Ella Town",
       "countryCode": "LK",
-      "stateCode": "8"
+      "stateCode": "8",
+      "locales": [
+         {
+            "AR": "مدينة ايلا"
+         }
+      ]
    },
    {
       "name": "Haputale",
       "countryCode": "LK",
-      "stateCode": "8"
+      "stateCode": "8",
+      "locales": [
+         {
+            "AR": "هابوتال"
+         }
+      ]
    },
    {
       "name": "Kataragama",
       "countryCode": "LK",
-      "stateCode": "8"
+      "stateCode": "8",
+      "locales": [
+         {
+            "AR": "كاتاراجاما"
+         }
+      ]
    },
    {
       "name": "Monaragala",
       "countryCode": "LK",
-      "stateCode": "8"
+      "stateCode": "8",
+      "locales": [
+         {
+            "AR": "موناراجالا"
+         }
+      ]
    },
    {
       "name": "Moneragala District",
       "countryCode": "LK",
-      "stateCode": "8"
+      "stateCode": "8",
+      "locales": [
+         {
+            "AR": "منطقة مونيراجالا"
+         }
+      ]
    },
    {
       "name": "Wellawaya",
       "countryCode": "LK",
-      "stateCode": "8"
+      "stateCode": "8",
+      "locales": [
+         {
+            "AR": "ويلاوايا"
+         }
+      ]
    }
 ]

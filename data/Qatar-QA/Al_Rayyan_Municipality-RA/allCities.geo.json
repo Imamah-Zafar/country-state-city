@@ -4,13 +4,23 @@
       "countryCode": "QA",
       "stateCode": "RA",
       "latitude": "25.29194000",
-      "longitude": "51.42444000"
+      "longitude": "51.42444000",
+      "locales": [
+         {
+            "AR": "الريان"
+         }
+      ]
    },
    {
       "name": "Umm Bāb",
       "countryCode": "QA",
       "stateCode": "RA",
       "latitude": "25.21417000",
-      "longitude": "50.80722000"
+      "longitude": "50.80722000",
+      "locales": [
+         {
+            "AR": "ام باب"
+         }
+      ]
    }
 ]

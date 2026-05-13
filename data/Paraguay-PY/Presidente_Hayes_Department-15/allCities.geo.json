@@ -4,20 +4,35 @@
       "countryCode": "PY",
       "stateCode": "15",
       "latitude": "-24.96667000",
-      "longitude": "-57.56667000"
+      "longitude": "-57.56667000",
+      "locales": [
+         {
+            "AR": "بنيامين أسيفال"
+         }
+      ]
    },
    {
       "name": "Nanawua",
       "countryCode": "PY",
       "stateCode": "15",
       "latitude": "-25.27930000",
-      "longitude": "-57.70307000"
+      "longitude": "-57.70307000",
+      "locales": [
+         {
+            "AR": "نانوا"
+         }
+      ]
    },
    {
       "name": "Villa Hayes",
       "countryCode": "PY",
       "stateCode": "15",
       "latitude": "-25.09306000",
-      "longitude": "-57.52361000"
+      "longitude": "-57.52361000",
+      "locales": [
+         {
+            "AR": "فيلا هايز"
+         }
+      ]
    }
 ]

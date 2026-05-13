@@ -2,66 +2,131 @@
    {
       "name": "Alamudunskiy Rayon",
       "countryCode": "KG",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "الامودونسكي رايون"
+         }
+      ]
    },
    {
       "name": "Belovodskoye",
       "countryCode": "KG",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "بيلوفودسكوي"
+         }
+      ]
    },
    {
       "name": "Chuyskiy Rayon",
       "countryCode": "KG",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "تشويسكي رايون"
+         }
+      ]
    },
    {
       "name": "Ivanovka",
       "countryCode": "KG",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "إيفانوفكا"
+         }
+      ]
    },
    {
       "name": "Kaindy",
       "countryCode": "KG",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "كيندي"
+         }
+      ]
    },
    {
       "name": "Kant",
       "countryCode": "KG",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "كانط"
+         }
+      ]
    },
    {
       "name": "Kara-Balta",
       "countryCode": "KG",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "كارا بالتا"
+         }
+      ]
    },
    {
       "name": "Kemin",
       "countryCode": "KG",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "كيمين"
+         }
+      ]
    },
    {
       "name": "Lebedinovka",
       "countryCode": "KG",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "ليبيدينوفكا"
+         }
+      ]
    },
    {
       "name": "Sokulukskiy Rayon",
       "countryCode": "KG",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "سوكولوكي رايون"
+         }
+      ]
    },
    {
       "name": "Sosnovka",
       "countryCode": "KG",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "سوسنوفكا"
+         }
+      ]
    },
    {
       "name": "Tokmok",
       "countryCode": "KG",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "توكموك"
+         }
+      ]
    },
    {
       "name": "Ysyk-Ata",
       "countryCode": "KG",
-      "stateCode": "C"
+      "stateCode": "C",
+      "locales": [
+         {
+            "AR": "يسيك آتا"
+         }
+      ]
    }
 ]

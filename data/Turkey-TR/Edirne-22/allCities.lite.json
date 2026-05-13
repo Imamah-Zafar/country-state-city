@@ -2,51 +2,101 @@
    {
       "name": "Edirne",
       "countryCode": "TR",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "أدرنة"
+         }
+      ]
    },
    {
       "name": "Enez",
       "countryCode": "TR",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "انيز"
+         }
+      ]
    },
    {
       "name": "Havsa",
       "countryCode": "TR",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "هافسا"
+         }
+      ]
    },
    {
       "name": "Keşan",
       "countryCode": "TR",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "كيشان"
+         }
+      ]
    },
    {
       "name": "Küplü",
       "countryCode": "TR",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "كوبلو"
+         }
+      ]
    },
    {
       "name": "Lâlapaşa",
       "countryCode": "TR",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "لالاباشا"
+         }
+      ]
    },
    {
       "name": "Meriç",
       "countryCode": "TR",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "ميريتش"
+         }
+      ]
    },
    {
       "name": "Süloğlu İlçesi",
       "countryCode": "TR",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "سولوغلو إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Uzunköprü",
       "countryCode": "TR",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "أوزونكوبرو"
+         }
+      ]
    },
    {
       "name": "İpsala",
       "countryCode": "TR",
-      "stateCode": "22"
+      "stateCode": "22",
+      "locales": [
+         {
+            "AR": "إبسالا"
+         }
+      ]
    }
 ]

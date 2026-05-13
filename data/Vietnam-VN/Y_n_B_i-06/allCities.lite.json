@@ -2,36 +2,71 @@
    {
       "name": "Huyện Lục Yên",
       "countryCode": "VN",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "هوين ليك ين"
+         }
+      ]
    },
    {
       "name": "Huyện Mù Cang Chải",
       "countryCode": "VN",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "Huyện Mù Cang Chải"
+         }
+      ]
    },
    {
       "name": "Huyện Trạm Tấu",
       "countryCode": "VN",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "هوين ترام تو"
+         }
+      ]
    },
    {
       "name": "Huyện Trấn Yên",
       "countryCode": "VN",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "هوين تران ين"
+         }
+      ]
    },
    {
       "name": "Huyện Văn Chấn",
       "countryCode": "VN",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "هوين فان تشين"
+         }
+      ]
    },
    {
       "name": "Huyện Văn Yên",
       "countryCode": "VN",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "هوين فان ين"
+         }
+      ]
    },
    {
       "name": "Yên Bái",
       "countryCode": "VN",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "يين باي"
+         }
+      ]
    }
 ]

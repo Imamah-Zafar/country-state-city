@@ -2,11 +2,21 @@
    {
       "name": "Commune of Athieme",
       "countryCode": "BJ",
-      "stateCode": "MO"
+      "stateCode": "MO",
+      "locales": [
+         {
+            "AR": "بلدية أثيم"
+         }
+      ]
    },
    {
       "name": "Lokossa",
       "countryCode": "BJ",
-      "stateCode": "MO"
+      "stateCode": "MO",
+      "locales": [
+         {
+            "AR": "لوكوسا"
+         }
+      ]
    }
 ]

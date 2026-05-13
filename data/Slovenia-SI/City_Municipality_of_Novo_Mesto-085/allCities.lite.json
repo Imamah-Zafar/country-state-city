@@ -2,6 +2,11 @@
    {
       "name": "Novo Mesto",
       "countryCode": "SI",
-      "stateCode": "085"
+      "stateCode": "085",
+      "locales": [
+         {
+            "AR": "نوفو ميستو"
+         }
+      ]
    }
 ]

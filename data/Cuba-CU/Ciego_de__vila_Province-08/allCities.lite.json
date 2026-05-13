@@ -2,51 +2,101 @@
    {
       "name": "Baraguá",
       "countryCode": "CU",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "باراجوا"
+         }
+      ]
    },
    {
       "name": "Chambas",
       "countryCode": "CU",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "تشامباس"
+         }
+      ]
    },
    {
       "name": "Ciego de Ávila",
       "countryCode": "CU",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "سييغو دي أفيلا"
+         }
+      ]
    },
    {
       "name": "Ciro Redondo",
       "countryCode": "CU",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "سيرو ريدوندو"
+         }
+      ]
    },
    {
       "name": "Florencia",
       "countryCode": "CU",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "فلورنسيا"
+         }
+      ]
    },
    {
       "name": "Morón",
       "countryCode": "CU",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "المغفل"
+         }
+      ]
    },
    {
       "name": "Municipio de Ciego de Ávila",
       "countryCode": "CU",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "بلدية سييغو دي أفيلا"
+         }
+      ]
    },
    {
       "name": "Municipio de Morón",
       "countryCode": "CU",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "بلدية مورون"
+         }
+      ]
    },
    {
       "name": "Primero de Enero",
       "countryCode": "CU",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "الأول من الطاقة"
+         }
+      ]
    },
    {
       "name": "Venezuela",
       "countryCode": "CU",
-      "stateCode": "08"
+      "stateCode": "08",
+      "locales": [
+         {
+            "AR": "فنزويلا"
+         }
+      ]
    }
 ]

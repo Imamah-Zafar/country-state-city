@@ -2,46 +2,91 @@
    {
       "name": "Angkor Chey",
       "countryCode": "KH",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "أنغكور تشي"
+         }
+      ]
    },
    {
       "name": "Banteay Meas",
       "countryCode": "KH",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "بانتي مياس"
+         }
+      ]
    },
    {
       "name": "Chhouk District",
       "countryCode": "KH",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "منطقة تشوك"
+         }
+      ]
    },
    {
       "name": "Kampong Bay",
       "countryCode": "KH",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "خليج كامبونج"
+         }
+      ]
    },
    {
       "name": "Kampong Tranch",
       "countryCode": "KH",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "كامبونج ترانش"
+         }
+      ]
    },
    {
       "name": "Kampot",
       "countryCode": "KH",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "كامبوت"
+         }
+      ]
    },
    {
       "name": "Srok Tuek Chhou",
       "countryCode": "KH",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "سروك توك تشو"
+         }
+      ]
    },
    {
       "name": "Srŏk Chŭm Kiri",
       "countryCode": "KH",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "سروك تشوم كيري"
+         }
+      ]
    },
    {
       "name": "Srŏk Dângtóng",
       "countryCode": "KH",
-      "stateCode": "7"
+      "stateCode": "7",
+      "locales": [
+         {
+            "AR": "سروك دانجتونج"
+         }
+      ]
    }
 ]

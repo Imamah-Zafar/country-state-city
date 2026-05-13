@@ -4,27 +4,47 @@
       "countryCode": "WS",
       "stateCode": "AT",
       "latitude": "-13.88695000",
-      "longitude": "-171.58805000"
+      "longitude": "-171.58805000",
+      "locales": [
+         {
+            "AR": "فاليفا"
+         }
+      ]
    },
    {
       "name": "Lotofagā",
       "countryCode": "WS",
       "stateCode": "AT",
       "latitude": "-13.97643000",
-      "longitude": "-171.85781000"
+      "longitude": "-171.85781000",
+      "locales": [
+         {
+            "AR": "لوتوفاجا"
+         }
+      ]
    },
    {
       "name": "Lufilufi",
       "countryCode": "WS",
       "stateCode": "AT",
       "latitude": "-13.87449000",
-      "longitude": "-171.59857000"
+      "longitude": "-171.59857000",
+      "locales": [
+         {
+            "AR": "لوفيلوفي"
+         }
+      ]
    },
    {
       "name": "Solosolo",
       "countryCode": "WS",
       "stateCode": "AT",
       "latitude": "-13.87504000",
-      "longitude": "-171.64181000"
+      "longitude": "-171.64181000",
+      "locales": [
+         {
+            "AR": "منفردا"
+         }
+      ]
    }
 ]

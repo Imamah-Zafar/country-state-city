@@ -2,186 +2,371 @@
    {
       "name": "Alsterdorf",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "ألستردورف"
+         }
+      ]
    },
    {
       "name": "Altona",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "التونا"
+         }
+      ]
    },
    {
       "name": "Barmbek-Nord",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "بارمبيك نورد"
+         }
+      ]
    },
    {
       "name": "Bergedorf",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "بيرجيدورف"
+         }
+      ]
    },
    {
       "name": "Bergstedt",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "بيرجستيدت"
+         }
+      ]
    },
    {
       "name": "Borgfelde",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "بورفيلدي"
+         }
+      ]
    },
    {
       "name": "Duvenstedt",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "دوفنستيدت"
+         }
+      ]
    },
    {
       "name": "Eidelstedt",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "إيديلستيدت"
+         }
+      ]
    },
    {
       "name": "Eimsbüttel",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "ايمسبوتل"
+         }
+      ]
    },
    {
       "name": "Farmsen-Berne",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "فارمسين بيرن"
+         }
+      ]
    },
    {
       "name": "Fuhlsbüttel",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "فوهلسبوتيل"
+         }
+      ]
    },
    {
       "name": "Hamburg",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "هامبورغ"
+         }
+      ]
    },
    {
       "name": "Hamburg-Altstadt",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "هامبورغ-ألتشتات"
+         }
+      ]
    },
    {
       "name": "Hamburg-Mitte",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "هامبورغ ميتي"
+         }
+      ]
    },
    {
       "name": "Hamburg-Nord",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "هامبورغ نورد"
+         }
+      ]
    },
    {
       "name": "Hammerbrook",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "هامربروك"
+         }
+      ]
    },
    {
       "name": "Harburg",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "هاربورغ"
+         }
+      ]
    },
    {
       "name": "Hummelsbüttel",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "هاملسبوتل"
+         }
+      ]
    },
    {
       "name": "Kleiner Grasbrook",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "كلاينر جراسبروك"
+         }
+      ]
    },
    {
       "name": "Langenhorn",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "لانجينهورن"
+         }
+      ]
    },
    {
       "name": "Lemsahl-Mellingstedt",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "ليمسال ميلينجستيدت"
+         }
+      ]
    },
    {
       "name": "Lurup",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "لوروب"
+         }
+      ]
    },
    {
       "name": "Marienthal",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "مارينثال"
+         }
+      ]
    },
    {
       "name": "Neustadt",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "نيوستادت"
+         }
+      ]
    },
    {
       "name": "Ohlsdorf",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "اولسدورف"
+         }
+      ]
    },
    {
       "name": "Ottensen",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "اوتنسن"
+         }
+      ]
    },
    {
       "name": "Poppenbüttel",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "بوبنبوتل"
+         }
+      ]
    },
    {
       "name": "Rothenburgsort",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "روتنبورغسورت"
+         }
+      ]
    },
    {
       "name": "Sasel",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "ساسيل"
+         }
+      ]
    },
    {
       "name": "St. Georg",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "سانت جورج"
+         }
+      ]
    },
    {
       "name": "St. Pauli",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "سانت باولي"
+         }
+      ]
    },
    {
       "name": "Steilshoop",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "ستيلشوب"
+         }
+      ]
    },
    {
       "name": "Stellingen",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "ستيلينجن"
+         }
+      ]
    },
    {
       "name": "Wandsbek",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "واندسبيك"
+         }
+      ]
    },
    {
       "name": "Wellingsbüttel",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "Wellingsbüttel"
+         }
+      ]
    },
    {
       "name": "Winterhude",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "وينترهود"
+         }
+      ]
    },
    {
       "name": "Wohldorf-Ohlstedt",
       "countryCode": "DE",
-      "stateCode": "HH"
+      "stateCode": "HH",
+      "locales": [
+         {
+            "AR": "فولدورف-أولستيدت"
+         }
+      ]
    }
 ]

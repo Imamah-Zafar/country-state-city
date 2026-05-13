@@ -2,51 +2,101 @@
    {
       "name": "Edgecumbe",
       "countryCode": "NZ",
-      "stateCode": "BOP"
+      "stateCode": "BOP",
+      "locales": [
+         {
+            "AR": "إيدجكومب"
+         }
+      ]
    },
    {
       "name": "Katikati",
       "countryCode": "NZ",
-      "stateCode": "BOP"
+      "stateCode": "BOP",
+      "locales": [
+         {
+            "AR": "كاتيكاتي"
+         }
+      ]
    },
    {
       "name": "Kawerau",
       "countryCode": "NZ",
-      "stateCode": "BOP"
+      "stateCode": "BOP",
+      "locales": [
+         {
+            "AR": "كاويراو"
+         }
+      ]
    },
    {
       "name": "Maketu",
       "countryCode": "NZ",
-      "stateCode": "BOP"
+      "stateCode": "BOP",
+      "locales": [
+         {
+            "AR": "ماكيتو"
+         }
+      ]
    },
    {
       "name": "Murupara",
       "countryCode": "NZ",
-      "stateCode": "BOP"
+      "stateCode": "BOP",
+      "locales": [
+         {
+            "AR": "موروبارا"
+         }
+      ]
    },
    {
       "name": "Opotiki",
       "countryCode": "NZ",
-      "stateCode": "BOP"
+      "stateCode": "BOP",
+      "locales": [
+         {
+            "AR": "أوبوتيكي"
+         }
+      ]
    },
    {
       "name": "Rotorua",
       "countryCode": "NZ",
-      "stateCode": "BOP"
+      "stateCode": "BOP",
+      "locales": [
+         {
+            "AR": "روتوروا"
+         }
+      ]
    },
    {
       "name": "Tauranga",
       "countryCode": "NZ",
-      "stateCode": "BOP"
+      "stateCode": "BOP",
+      "locales": [
+         {
+            "AR": "تاورانجا"
+         }
+      ]
    },
    {
       "name": "Waihi Beach",
       "countryCode": "NZ",
-      "stateCode": "BOP"
+      "stateCode": "BOP",
+      "locales": [
+         {
+            "AR": "شاطئ وايهي"
+         }
+      ]
    },
    {
       "name": "Whakatane",
       "countryCode": "NZ",
-      "stateCode": "BOP"
+      "stateCode": "BOP",
+      "locales": [
+         {
+            "AR": "واكاتان"
+         }
+      ]
    }
 ]

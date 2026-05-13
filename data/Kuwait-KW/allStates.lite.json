@@ -2,31 +2,61 @@
    {
       "name": "Al Ahmadi Governorate",
       "isoCode": "AH",
-      "countryCode": "KW"
+      "countryCode": "KW",
+      "locales": [
+         {
+            "AR": "محافظة الأحمدي"
+         }
+      ]
    },
    {
       "name": "Al Farwaniyah Governorate",
       "isoCode": "FA",
-      "countryCode": "KW"
+      "countryCode": "KW",
+      "locales": [
+         {
+            "AR": "محافظة الفروانية"
+         }
+      ]
    },
    {
       "name": "Hawalli Governorate",
       "isoCode": "HA",
-      "countryCode": "KW"
+      "countryCode": "KW",
+      "locales": [
+         {
+            "AR": "محافظة حولي"
+         }
+      ]
    },
    {
       "name": "Al Jahra Governorate",
       "isoCode": "JA",
-      "countryCode": "KW"
+      "countryCode": "KW",
+      "locales": [
+         {
+            "AR": "محافظة الجهراء"
+         }
+      ]
    },
    {
       "name": "Capital Governorate",
       "isoCode": "KU",
-      "countryCode": "KW"
+      "countryCode": "KW",
+      "locales": [
+         {
+            "AR": "محافظة العاصمة"
+         }
+      ]
    },
    {
       "name": "Mubarak Al-Kabeer Governorate",
       "isoCode": "MU",
-      "countryCode": "KW"
+      "countryCode": "KW",
+      "locales": [
+         {
+            "AR": "محافظة مبارك الكبير"
+         }
+      ]
    }
 ]

@@ -4,174 +4,299 @@
       "countryCode": "NO",
       "stateCode": "08",
       "latitude": "59.00146000",
-      "longitude": "9.74573000"
+      "longitude": "9.74573000",
+      "locales": [
+         {
+            "AR": "تلعثم"
+         }
+      ]
    },
    {
       "name": "Bø",
       "countryCode": "NO",
       "stateCode": "08",
       "latitude": "59.41281000",
-      "longitude": "9.06618000"
+      "longitude": "9.06618000",
+      "locales": [
+         {
+            "AR": "بو"
+         }
+      ]
    },
    {
       "name": "Dalen",
       "countryCode": "NO",
       "stateCode": "08",
       "latitude": "59.44499000",
-      "longitude": "8.00492000"
+      "longitude": "8.00492000",
+      "locales": [
+         {
+            "AR": "دالين"
+         }
+      ]
    },
    {
       "name": "Drangedal",
       "countryCode": "NO",
       "stateCode": "08",
       "latitude": "59.09655000",
-      "longitude": "9.05960000"
+      "longitude": "9.05960000",
+      "locales": [
+         {
+            "AR": "درانجدال"
+         }
+      ]
    },
    {
       "name": "Fyresdal",
       "countryCode": "NO",
       "stateCode": "08",
       "latitude": "59.18651000",
-      "longitude": "8.08953000"
+      "longitude": "8.08953000",
+      "locales": [
+         {
+            "AR": "فيريسدال"
+         }
+      ]
    },
    {
       "name": "Gvarv",
       "countryCode": "NO",
       "stateCode": "08",
       "latitude": "59.38767000",
-      "longitude": "9.17240000"
+      "longitude": "9.17240000",
+      "locales": [
+         {
+            "AR": "جفارف"
+         }
+      ]
    },
    {
       "name": "Herre",
       "countryCode": "NO",
       "stateCode": "08",
       "latitude": "59.10351000",
-      "longitude": "9.56195000"
+      "longitude": "9.56195000",
+      "locales": [
+         {
+            "AR": "هنا"
+         }
+      ]
    },
    {
       "name": "Hjartdal",
       "countryCode": "NO",
       "stateCode": "08",
       "latitude": "59.61276000",
-      "longitude": "8.94942000"
+      "longitude": "8.94942000",
+      "locales": [
+         {
+            "AR": "هجارتدال"
+         }
+      ]
    },
    {
       "name": "Kragerø",
       "countryCode": "NO",
       "stateCode": "08",
       "latitude": "58.86792000",
-      "longitude": "9.41099000"
+      "longitude": "9.41099000",
+      "locales": [
+         {
+            "AR": "كراجيرو"
+         }
+      ]
    },
    {
       "name": "Kviteseid",
       "countryCode": "NO",
       "stateCode": "08",
       "latitude": "59.40194000",
-      "longitude": "8.49459000"
+      "longitude": "8.49459000",
+      "locales": [
+         {
+            "AR": "كفيتسيد"
+         }
+      ]
    },
    {
       "name": "Lunde",
       "countryCode": "NO",
       "stateCode": "08",
       "latitude": "59.29832000",
-      "longitude": "9.10268000"
+      "longitude": "9.10268000",
+      "locales": [
+         {
+            "AR": "لوندي"
+         }
+      ]
    },
    {
       "name": "Nissedal",
       "countryCode": "NO",
       "stateCode": "08",
       "latitude": "59.01958000",
-      "longitude": "8.52127000"
+      "longitude": "8.52127000",
+      "locales": [
+         {
+            "AR": "نيسيدال"
+         }
+      ]
    },
    {
       "name": "Nome",
       "countryCode": "NO",
       "stateCode": "08",
       "latitude": "59.28136000",
-      "longitude": "9.25678000"
+      "longitude": "9.25678000",
+      "locales": [
+         {
+            "AR": "اسم"
+         }
+      ]
    },
    {
       "name": "Notodden",
       "countryCode": "NO",
       "stateCode": "08",
       "latitude": "59.55992000",
-      "longitude": "9.26046000"
+      "longitude": "9.26046000",
+      "locales": [
+         {
+            "AR": "غير معروف"
+         }
+      ]
    },
    {
       "name": "Porsgrunn",
       "countryCode": "NO",
       "stateCode": "08",
       "latitude": "59.14190000",
-      "longitude": "9.65680000"
+      "longitude": "9.65680000",
+      "locales": [
+         {
+            "AR": "بورسغرون"
+         }
+      ]
    },
    {
       "name": "Prestestranda",
       "countryCode": "NO",
       "stateCode": "08",
       "latitude": "59.09773000",
-      "longitude": "9.05866000"
+      "longitude": "9.05866000",
+      "locales": [
+         {
+            "AR": "بريستيستراندا"
+         }
+      ]
    },
    {
       "name": "Rjukan",
       "countryCode": "NO",
       "stateCode": "08",
       "latitude": "59.87891000",
-      "longitude": "8.59411000"
+      "longitude": "8.59411000",
+      "locales": [
+         {
+            "AR": "رجوكان"
+         }
+      ]
    },
    {
       "name": "Sauherad",
       "countryCode": "NO",
       "stateCode": "08",
       "latitude": "59.39642000",
-      "longitude": "9.24910000"
+      "longitude": "9.24910000",
+      "locales": [
+         {
+            "AR": "ساوهيراد"
+         }
+      ]
    },
    {
       "name": "Seljord",
       "countryCode": "NO",
       "stateCode": "08",
       "latitude": "59.48274000",
-      "longitude": "8.62672000"
+      "longitude": "8.62672000",
+      "locales": [
+         {
+            "AR": "سيلجورد"
+         }
+      ]
    },
    {
       "name": "Siljan",
       "countryCode": "NO",
       "stateCode": "08",
       "latitude": "59.28251000",
-      "longitude": "9.73368000"
+      "longitude": "9.73368000",
+      "locales": [
+         {
+            "AR": "سيلجان"
+         }
+      ]
    },
    {
       "name": "Skien",
       "countryCode": "NO",
       "stateCode": "08",
       "latitude": "59.20748000",
-      "longitude": "9.61052000"
+      "longitude": "9.61052000",
+      "locales": [
+         {
+            "AR": "سكاين"
+         }
+      ]
    },
    {
       "name": "Tinn",
       "countryCode": "NO",
       "stateCode": "08",
       "latitude": "59.83486000",
-      "longitude": "9.13528000"
+      "longitude": "9.13528000",
+      "locales": [
+         {
+            "AR": "تين"
+         }
+      ]
    },
    {
       "name": "Tokke",
       "countryCode": "NO",
       "stateCode": "08",
       "latitude": "59.44569000",
-      "longitude": "8.01388000"
+      "longitude": "8.01388000",
+      "locales": [
+         {
+            "AR": "توكي"
+         }
+      ]
    },
    {
       "name": "Ulefoss",
       "countryCode": "NO",
       "stateCode": "08",
       "latitude": "59.28245000",
-      "longitude": "9.26548000"
+      "longitude": "9.26548000",
+      "locales": [
+         {
+            "AR": "أوليفوس"
+         }
+      ]
    },
    {
       "name": "Vinje",
       "countryCode": "NO",
       "stateCode": "08",
       "latitude": "59.56924000",
-      "longitude": "7.98896000"
+      "longitude": "7.98896000",
+      "locales": [
+         {
+            "AR": "فينجي"
+         }
+      ]
    }
 ]

@@ -2,16 +2,31 @@
    {
       "name": "Abéché",
       "countryCode": "TD",
-      "stateCode": "OD"
+      "stateCode": "OD",
+      "locales": [
+         {
+            "AR": "أبيشي"
+         }
+      ]
    },
    {
       "name": "Adré",
       "countryCode": "TD",
-      "stateCode": "OD"
+      "stateCode": "OD",
+      "locales": [
+         {
+            "AR": "أدري"
+         }
+      ]
    },
    {
       "name": "Goz Béïda",
       "countryCode": "TD",
-      "stateCode": "OD"
+      "stateCode": "OD",
+      "locales": [
+         {
+            "AR": "جوز بيدا"
+         }
+      ]
    }
 ]

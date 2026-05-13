@@ -4,118 +4,203 @@
       "countryCode": "CU",
       "stateCode": "15",
       "latitude": "22.80517000",
-      "longitude": "-82.58392000"
+      "longitude": "-82.58392000",
+      "locales": [
+         {
+            "AR": "الكويزار"
+         }
+      ]
    },
    {
       "name": "Artemisa",
       "countryCode": "CU",
       "stateCode": "15",
       "latitude": "22.81667000",
-      "longitude": "-82.75944000"
+      "longitude": "-82.75944000",
+      "locales": [
+         {
+            "AR": "أرتميسا"
+         }
+      ]
    },
    {
       "name": "Bahía Honda",
       "countryCode": "CU",
       "stateCode": "15",
       "latitude": "22.90332000",
-      "longitude": "-83.15994000"
+      "longitude": "-83.15994000",
+      "locales": [
+         {
+            "AR": "باهيا هوندا"
+         }
+      ]
    },
    {
       "name": "Bauta",
       "countryCode": "CU",
       "stateCode": "15",
       "latitude": "22.98226000",
-      "longitude": "-82.54719000"
+      "longitude": "-82.54719000",
+      "locales": [
+         {
+            "AR": "باوتا"
+         }
+      ]
    },
    {
       "name": "Cabañas",
       "countryCode": "CU",
       "stateCode": "15",
       "latitude": "22.97944000",
-      "longitude": "-82.92214000"
+      "longitude": "-82.92214000",
+      "locales": [
+         {
+            "AR": "كابانياس"
+         }
+      ]
    },
    {
       "name": "Candelaria",
       "countryCode": "CU",
       "stateCode": "15",
       "latitude": "22.74057000",
-      "longitude": "-82.95912000"
+      "longitude": "-82.95912000",
+      "locales": [
+         {
+            "AR": "كانديلاريا"
+         }
+      ]
    },
    {
       "name": "Guanajay",
       "countryCode": "CU",
       "stateCode": "15",
       "latitude": "22.92639000",
-      "longitude": "-82.68750000"
+      "longitude": "-82.68750000",
+      "locales": [
+         {
+            "AR": "جواناجاي"
+         }
+      ]
    },
    {
       "name": "Güira de Melena",
       "countryCode": "CU",
       "stateCode": "15",
       "latitude": "22.79613000",
-      "longitude": "-82.50667000"
+      "longitude": "-82.50667000",
+      "locales": [
+         {
+            "AR": "جويرا دي ميلينا"
+         }
+      ]
    },
    {
       "name": "Mariel",
       "countryCode": "CU",
       "stateCode": "15",
       "latitude": "22.98931000",
-      "longitude": "-82.75376000"
+      "longitude": "-82.75376000",
+      "locales": [
+         {
+            "AR": "مارييل"
+         }
+      ]
    },
    {
       "name": "Municipio de Artemisa",
       "countryCode": "CU",
       "stateCode": "15",
       "latitude": "22.77383000",
-      "longitude": "-82.80419000"
+      "longitude": "-82.80419000",
+      "locales": [
+         {
+            "AR": "بلدية أرتيميسا"
+         }
+      ]
    },
    {
       "name": "Municipio de Bauta",
       "countryCode": "CU",
       "stateCode": "15",
       "latitude": "22.96957000",
-      "longitude": "-82.49997000"
+      "longitude": "-82.49997000",
+      "locales": [
+         {
+            "AR": "بلدية باوتا"
+         }
+      ]
    },
    {
       "name": "Municipio de Guanajay",
       "countryCode": "CU",
       "stateCode": "15",
       "latitude": "22.89215000",
-      "longitude": "-82.70873000"
+      "longitude": "-82.70873000",
+      "locales": [
+         {
+            "AR": "بلدية غواناجاي"
+         }
+      ]
    },
    {
       "name": "Municipio de Mariel",
       "countryCode": "CU",
       "stateCode": "15",
       "latitude": "22.96515000",
-      "longitude": "-82.80324000"
+      "longitude": "-82.80324000",
+      "locales": [
+         {
+            "AR": "مونيسيبيو دي مارييل"
+         }
+      ]
    },
    {
       "name": "Municipio de San Cristóbal",
       "countryCode": "CU",
       "stateCode": "15",
       "latitude": "22.71446000",
-      "longitude": "-83.04561000"
+      "longitude": "-83.04561000",
+      "locales": [
+         {
+            "AR": "بلدية سان كريستوبال"
+         }
+      ]
    },
    {
       "name": "San Antonio de los Baños",
       "countryCode": "CU",
       "stateCode": "15",
       "latitude": "22.89018000",
-      "longitude": "-82.50099000"
+      "longitude": "-82.50099000",
+      "locales": [
+         {
+            "AR": "سان أنطونيو دي لوس بانيوس"
+         }
+      ]
    },
    {
       "name": "San Cristobal",
       "countryCode": "CU",
       "stateCode": "15",
       "latitude": "22.71658000",
-      "longitude": "-83.05647000"
+      "longitude": "-83.05647000",
+      "locales": [
+         {
+            "AR": "سان كريستوبال"
+         }
+      ]
    },
    {
       "name": "Soroa",
       "countryCode": "CU",
       "stateCode": "15",
       "latitude": "22.80000000",
-      "longitude": "-83.01667000"
+      "longitude": "-83.01667000",
+      "locales": [
+         {
+            "AR": "سوروا"
+         }
+      ]
    }
 ]

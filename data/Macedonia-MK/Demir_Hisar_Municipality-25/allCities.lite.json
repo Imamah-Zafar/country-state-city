@@ -2,16 +2,31 @@
    {
       "name": "Demir Hisar",
       "countryCode": "MK",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "دمير حصار"
+         }
+      ]
    },
    {
       "name": "Slepče",
       "countryCode": "MK",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "النوم"
+         }
+      ]
    },
    {
       "name": "Sopotnica",
       "countryCode": "MK",
-      "stateCode": "25"
+      "stateCode": "25",
+      "locales": [
+         {
+            "AR": "سوبوتنيتسا"
+         }
+      ]
    }
 ]

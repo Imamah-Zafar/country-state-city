@@ -2,21 +2,41 @@
    {
       "name": "Beltinci",
       "countryCode": "SI",
-      "stateCode": "002"
+      "stateCode": "002",
+      "locales": [
+         {
+            "AR": "بيلتينسي"
+         }
+      ]
    },
    {
       "name": "Gančani",
       "countryCode": "SI",
-      "stateCode": "002"
+      "stateCode": "002",
+      "locales": [
+         {
+            "AR": "جانكاني"
+         }
+      ]
    },
    {
       "name": "Lipovci",
       "countryCode": "SI",
-      "stateCode": "002"
+      "stateCode": "002",
+      "locales": [
+         {
+            "AR": "ليبوفسي"
+         }
+      ]
    },
    {
       "name": "Zgornje Gorje",
       "countryCode": "SI",
-      "stateCode": "002"
+      "stateCode": "002",
+      "locales": [
+         {
+            "AR": "زجورني جورجي"
+         }
+      ]
    }
 ]

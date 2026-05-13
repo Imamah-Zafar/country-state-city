@@ -4,48 +4,83 @@
       "countryCode": "CH",
       "stateCode": "OW",
       "latitude": "46.94227000",
-      "longitude": "8.27180000"
+      "longitude": "8.27180000",
+      "locales": [
+         {
+            "AR": "ألبناخ"
+         }
+      ]
    },
    {
       "name": "Engelberg",
       "countryCode": "CH",
       "stateCode": "OW",
       "latitude": "46.82107000",
-      "longitude": "8.40133000"
+      "longitude": "8.40133000",
+      "locales": [
+         {
+            "AR": "إنجلبيرج"
+         }
+      ]
    },
    {
       "name": "Giswil",
       "countryCode": "CH",
       "stateCode": "OW",
       "latitude": "46.83333000",
-      "longitude": "8.18065000"
+      "longitude": "8.18065000",
+      "locales": [
+         {
+            "AR": "جيزويل"
+         }
+      ]
    },
    {
       "name": "Kerns",
       "countryCode": "CH",
       "stateCode": "OW",
       "latitude": "46.90121000",
-      "longitude": "8.27514000"
+      "longitude": "8.27514000",
+      "locales": [
+         {
+            "AR": "كيرنز"
+         }
+      ]
    },
    {
       "name": "Lungern",
       "countryCode": "CH",
       "stateCode": "OW",
       "latitude": "46.78578000",
-      "longitude": "8.15984000"
+      "longitude": "8.15984000",
+      "locales": [
+         {
+            "AR": "لونجيرن"
+         }
+      ]
    },
    {
       "name": "Sachseln",
       "countryCode": "CH",
       "stateCode": "OW",
       "latitude": "46.86718000",
-      "longitude": "8.23344000"
+      "longitude": "8.23344000",
+      "locales": [
+         {
+            "AR": "ساكسلن"
+         }
+      ]
    },
    {
       "name": "Sarnen",
       "countryCode": "CH",
       "stateCode": "OW",
       "latitude": "46.89611000",
-      "longitude": "8.24531000"
+      "longitude": "8.24531000",
+      "locales": [
+         {
+            "AR": "سارنين"
+         }
+      ]
    }
 ]

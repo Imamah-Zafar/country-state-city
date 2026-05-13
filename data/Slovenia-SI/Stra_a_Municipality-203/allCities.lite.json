@@ -2,6 +2,11 @@
    {
       "name": "Straža",
       "countryCode": "SI",
-      "stateCode": "203"
+      "stateCode": "203",
+      "locales": [
+         {
+            "AR": "سترازا"
+         }
+      ]
    }
 ]

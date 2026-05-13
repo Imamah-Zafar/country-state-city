@@ -4,111 +4,191 @@
       "isoCode": "AI",
       "countryCode": "CL",
       "latitude": "-46.37834500",
-      "longitude": "-72.30076230"
+      "longitude": "-72.30076230",
+      "locales": [
+         {
+            "AR": "آيسن ديل جنرال كارلوس إيبانيز ديل كامبو"
+         }
+      ]
    },
    {
       "name": "Antofagasta",
       "isoCode": "AN",
       "countryCode": "CL",
       "latitude": "-23.83691040",
-      "longitude": "-69.28775350"
+      "longitude": "-69.28775350",
+      "locales": [
+         {
+            "AR": "أنتوفاجاستا"
+         }
+      ]
    },
    {
       "name": "Arica y Parinacota",
       "isoCode": "AP",
       "countryCode": "CL",
       "latitude": "-18.59404850",
-      "longitude": "-69.47845410"
+      "longitude": "-69.47845410",
+      "locales": [
+         {
+            "AR": "أريكا وباريناكوتا"
+         }
+      ]
    },
    {
       "name": "La Araucanía",
       "isoCode": "AR",
       "countryCode": "CL",
       "latitude": "-38.94892100",
-      "longitude": "-72.33111300"
+      "longitude": "-72.33111300",
+      "locales": [
+         {
+            "AR": "لا أراوكانيا"
+         }
+      ]
    },
    {
       "name": "Atacama",
       "isoCode": "AT",
       "countryCode": "CL",
       "latitude": "-27.56605580",
-      "longitude": "-70.05031400"
+      "longitude": "-70.05031400",
+      "locales": [
+         {
+            "AR": "أتاكاما"
+         }
+      ]
    },
    {
       "name": "Biobío",
       "isoCode": "BI",
       "countryCode": "CL",
       "latitude": "-37.44644280",
-      "longitude": "-72.14161320"
+      "longitude": "-72.14161320",
+      "locales": [
+         {
+            "AR": "بيوبيو"
+         }
+      ]
    },
    {
       "name": "Coquimbo",
       "isoCode": "CO",
       "countryCode": "CL",
       "latitude": "-30.54018100",
-      "longitude": "-70.81199530"
+      "longitude": "-70.81199530",
+      "locales": [
+         {
+            "AR": "كوكيمبو"
+         }
+      ]
    },
    {
       "name": "Libertador General Bernardo O'Higgins",
       "isoCode": "LI",
       "countryCode": "CL",
       "latitude": "-34.57553740",
-      "longitude": "-71.00223110"
+      "longitude": "-71.00223110",
+      "locales": [
+         {
+            "AR": "جنرال ليبرتادور برناردو أوهيغينز"
+         }
+      ]
    },
    {
       "name": "Los Lagos",
       "isoCode": "LL",
       "countryCode": "CL",
       "latitude": "-41.91977790",
-      "longitude": "-72.14161320"
+      "longitude": "-72.14161320",
+      "locales": [
+         {
+            "AR": "لوس لاغوس"
+         }
+      ]
    },
    {
       "name": "Los Ríos",
       "isoCode": "LR",
       "countryCode": "CL",
       "latitude": "-40.23102170",
-      "longitude": "-72.33111300"
+      "longitude": "-72.33111300",
+      "locales": [
+         {
+            "AR": "لوس ريوس"
+         }
+      ]
    },
    {
       "name": "Magallanes y de la Antártica Chilena",
       "isoCode": "MA",
       "countryCode": "CL",
       "latitude": "-52.20643160",
-      "longitude": "-72.16850010"
+      "longitude": "-72.16850010",
+      "locales": [
+         {
+            "AR": "ماجالانيس ودي لا أنتاركتيكا تشيلينا"
+         }
+      ]
    },
    {
       "name": "Maule",
       "isoCode": "ML",
       "countryCode": "CL",
       "latitude": "-35.51636030",
-      "longitude": "-71.57239530"
+      "longitude": "-71.57239530",
+      "locales": [
+         {
+            "AR": "مولي"
+         }
+      ]
    },
    {
       "name": "Ñuble",
       "isoCode": "NB",
       "countryCode": "CL",
       "latitude": "-36.72257430",
-      "longitude": "-71.76224810"
+      "longitude": "-71.76224810",
+      "locales": [
+         {
+            "AR": "نوبل"
+         }
+      ]
    },
    {
       "name": "Región Metropolitana de Santiago",
       "isoCode": "RM",
       "countryCode": "CL",
       "latitude": "-33.43755450",
-      "longitude": "-70.65048960"
+      "longitude": "-70.65048960",
+      "locales": [
+         {
+            "AR": "منطقة متروبوليتانا دي سانتياغو"
+         }
+      ]
    },
    {
       "name": "Tarapacá",
       "isoCode": "TA",
       "countryCode": "CL",
       "latitude": "-20.20287990",
-      "longitude": "-69.28775350"
+      "longitude": "-69.28775350",
+      "locales": [
+         {
+            "AR": "تاراباكا"
+         }
+      ]
    },
    {
       "name": "Valparaíso",
       "isoCode": "VS",
       "countryCode": "CL",
       "latitude": "-33.04723800",
-      "longitude": "-71.61268850"
+      "longitude": "-71.61268850",
+      "locales": [
+         {
+            "AR": "فالبارايسو"
+         }
+      ]
    }
 ]

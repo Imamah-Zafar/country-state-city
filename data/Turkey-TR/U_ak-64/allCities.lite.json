@@ -2,61 +2,121 @@
    {
       "name": "Banaz",
       "countryCode": "TR",
-      "stateCode": "64"
+      "stateCode": "64",
+      "locales": [
+         {
+            "AR": "باناز"
+         }
+      ]
    },
    {
       "name": "Bölme",
       "countryCode": "TR",
-      "stateCode": "64"
+      "stateCode": "64",
+      "locales": [
+         {
+            "AR": "بولمي"
+         }
+      ]
    },
    {
       "name": "Eşme",
       "countryCode": "TR",
-      "stateCode": "64"
+      "stateCode": "64",
+      "locales": [
+         {
+            "AR": "اسمي"
+         }
+      ]
    },
    {
       "name": "Güllü",
       "countryCode": "TR",
-      "stateCode": "64"
+      "stateCode": "64",
+      "locales": [
+         {
+            "AR": "جولو"
+         }
+      ]
    },
    {
       "name": "Karahallı",
       "countryCode": "TR",
-      "stateCode": "64"
+      "stateCode": "64",
+      "locales": [
+         {
+            "AR": "كاراهالي"
+         }
+      ]
    },
    {
       "name": "Kızılcasöğüt",
       "countryCode": "TR",
-      "stateCode": "64"
+      "stateCode": "64",
+      "locales": [
+         {
+            "AR": "كيزيلكاسوغوت"
+         }
+      ]
    },
    {
       "name": "Merkez",
       "countryCode": "TR",
-      "stateCode": "64"
+      "stateCode": "64",
+      "locales": [
+         {
+            "AR": "مركز"
+         }
+      ]
    },
    {
       "name": "Selçikler",
       "countryCode": "TR",
-      "stateCode": "64"
+      "stateCode": "64",
+      "locales": [
+         {
+            "AR": "سيلجيكلر"
+         }
+      ]
    },
    {
       "name": "Sivaslı",
       "countryCode": "TR",
-      "stateCode": "64"
+      "stateCode": "64",
+      "locales": [
+         {
+            "AR": "سيفاسلي"
+         }
+      ]
    },
    {
       "name": "Ulubey",
       "countryCode": "TR",
-      "stateCode": "64"
+      "stateCode": "64",
+      "locales": [
+         {
+            "AR": "أولوبي"
+         }
+      ]
    },
    {
       "name": "Uşak",
       "countryCode": "TR",
-      "stateCode": "64"
+      "stateCode": "64",
+      "locales": [
+         {
+            "AR": "أوشاك"
+         }
+      ]
    },
    {
       "name": "İlyaslı",
       "countryCode": "TR",
-      "stateCode": "64"
+      "stateCode": "64",
+      "locales": [
+         {
+            "AR": "إلياسلي"
+         }
+      ]
    }
 ]

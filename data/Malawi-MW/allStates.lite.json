@@ -2,151 +2,301 @@
    {
       "name": "Balaka District",
       "isoCode": "BA",
-      "countryCode": "MW"
+      "countryCode": "MW",
+      "locales": [
+         {
+            "AR": "منطقة بالاكا"
+         }
+      ]
    },
    {
       "name": "Blantyre District",
       "isoCode": "BL",
-      "countryCode": "MW"
+      "countryCode": "MW",
+      "locales": [
+         {
+            "AR": "منطقة بلانتير"
+         }
+      ]
    },
    {
       "name": "Central Region",
       "isoCode": "C",
-      "countryCode": "MW"
+      "countryCode": "MW",
+      "locales": [
+         {
+            "AR": "المنطقة الوسطى"
+         }
+      ]
    },
    {
       "name": "Chikwawa District",
       "isoCode": "CK",
-      "countryCode": "MW"
+      "countryCode": "MW",
+      "locales": [
+         {
+            "AR": "منطقة تشيكواوا"
+         }
+      ]
    },
    {
       "name": "Chiradzulu District",
       "isoCode": "CR",
-      "countryCode": "MW"
+      "countryCode": "MW",
+      "locales": [
+         {
+            "AR": "منطقة شيرادزولو"
+         }
+      ]
    },
    {
       "name": "Chitipa district",
       "isoCode": "CT",
-      "countryCode": "MW"
+      "countryCode": "MW",
+      "locales": [
+         {
+            "AR": "منطقة تشيتيبا"
+         }
+      ]
    },
    {
       "name": "Dedza District",
       "isoCode": "DE",
-      "countryCode": "MW"
+      "countryCode": "MW",
+      "locales": [
+         {
+            "AR": "منطقة ديدزا"
+         }
+      ]
    },
    {
       "name": "Dowa District",
       "isoCode": "DO",
-      "countryCode": "MW"
+      "countryCode": "MW",
+      "locales": [
+         {
+            "AR": "منطقة الدوا"
+         }
+      ]
    },
    {
       "name": "Karonga District",
       "isoCode": "KR",
-      "countryCode": "MW"
+      "countryCode": "MW",
+      "locales": [
+         {
+            "AR": "منطقة كارونجا"
+         }
+      ]
    },
    {
       "name": "Kasungu District",
       "isoCode": "KS",
-      "countryCode": "MW"
+      "countryCode": "MW",
+      "locales": [
+         {
+            "AR": "منطقة كاسونجو"
+         }
+      ]
    },
    {
       "name": "Lilongwe District",
       "isoCode": "LI",
-      "countryCode": "MW"
+      "countryCode": "MW",
+      "locales": [
+         {
+            "AR": "منطقة ليلونغوي"
+         }
+      ]
    },
    {
       "name": "Likoma District",
       "isoCode": "LK",
-      "countryCode": "MW"
+      "countryCode": "MW",
+      "locales": [
+         {
+            "AR": "منطقة ليكوما"
+         }
+      ]
    },
    {
       "name": "Mchinji District",
       "isoCode": "MC",
-      "countryCode": "MW"
+      "countryCode": "MW",
+      "locales": [
+         {
+            "AR": "منطقة مشينجي"
+         }
+      ]
    },
    {
       "name": "Mangochi District",
       "isoCode": "MG",
-      "countryCode": "MW"
+      "countryCode": "MW",
+      "locales": [
+         {
+            "AR": "منطقة مانجوتشي"
+         }
+      ]
    },
    {
       "name": "Machinga District",
       "isoCode": "MH",
-      "countryCode": "MW"
+      "countryCode": "MW",
+      "locales": [
+         {
+            "AR": "منطقة ماتشينجا"
+         }
+      ]
    },
    {
       "name": "Mulanje District",
       "isoCode": "MU",
-      "countryCode": "MW"
+      "countryCode": "MW",
+      "locales": [
+         {
+            "AR": "منطقة مولانجي"
+         }
+      ]
    },
    {
       "name": "Mwanza District",
       "isoCode": "MW",
-      "countryCode": "MW"
+      "countryCode": "MW",
+      "locales": [
+         {
+            "AR": "منطقة موانزا"
+         }
+      ]
    },
    {
       "name": "Mzimba District",
       "isoCode": "MZ",
-      "countryCode": "MW"
+      "countryCode": "MW",
+      "locales": [
+         {
+            "AR": "منطقة مزيمبا"
+         }
+      ]
    },
    {
       "name": "Northern Region",
       "isoCode": "N",
-      "countryCode": "MW"
+      "countryCode": "MW",
+      "locales": [
+         {
+            "AR": "المنطقة الشمالية"
+         }
+      ]
    },
    {
       "name": "Nkhata Bay District",
       "isoCode": "NB",
-      "countryCode": "MW"
+      "countryCode": "MW",
+      "locales": [
+         {
+            "AR": "منطقة خليج نخاتا"
+         }
+      ]
    },
    {
       "name": "Ntchisi District",
       "isoCode": "NI",
-      "countryCode": "MW"
+      "countryCode": "MW",
+      "locales": [
+         {
+            "AR": "منطقة نتشيسي"
+         }
+      ]
    },
    {
       "name": "Nkhotakota District",
       "isoCode": "NK",
-      "countryCode": "MW"
+      "countryCode": "MW",
+      "locales": [
+         {
+            "AR": "منطقة نخوتاكوتا"
+         }
+      ]
    },
    {
       "name": "Nsanje District",
       "isoCode": "NS",
-      "countryCode": "MW"
+      "countryCode": "MW",
+      "locales": [
+         {
+            "AR": "منطقة نسانجي"
+         }
+      ]
    },
    {
       "name": "Ntcheu District",
       "isoCode": "NU",
-      "countryCode": "MW"
+      "countryCode": "MW",
+      "locales": [
+         {
+            "AR": "منطقة نتشو"
+         }
+      ]
    },
    {
       "name": "Phalombe District",
       "isoCode": "PH",
-      "countryCode": "MW"
+      "countryCode": "MW",
+      "locales": [
+         {
+            "AR": "منطقة فالومبي"
+         }
+      ]
    },
    {
       "name": "Rumphi District",
       "isoCode": "RU",
-      "countryCode": "MW"
+      "countryCode": "MW",
+      "locales": [
+         {
+            "AR": "منطقة رومفي"
+         }
+      ]
    },
    {
       "name": "Southern Region",
       "isoCode": "S",
-      "countryCode": "MW"
+      "countryCode": "MW",
+      "locales": [
+         {
+            "AR": "المنطقة الجنوبية"
+         }
+      ]
    },
    {
       "name": "Salima District",
       "isoCode": "SA",
-      "countryCode": "MW"
+      "countryCode": "MW",
+      "locales": [
+         {
+            "AR": "منطقة سليمة"
+         }
+      ]
    },
    {
       "name": "Thyolo District",
       "isoCode": "TH",
-      "countryCode": "MW"
+      "countryCode": "MW",
+      "locales": [
+         {
+            "AR": "منطقة ثيولو"
+         }
+      ]
    },
    {
       "name": "Zomba District",
       "isoCode": "ZO",
-      "countryCode": "MW"
+      "countryCode": "MW",
+      "locales": [
+         {
+            "AR": "منطقة زومبا"
+         }
+      ]
    }
 ]

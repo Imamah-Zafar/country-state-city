@@ -4,48 +4,83 @@
       "countryCode": "VN",
       "stateCode": "07",
       "latitude": "22.17895000",
-      "longitude": "105.27671000"
+      "longitude": "105.27671000",
+      "locales": [
+         {
+            "AR": "هوين تشيم هوا"
+         }
+      ]
    },
    {
       "name": "Huyện Hàm Yên",
       "countryCode": "VN",
       "stateCode": "07",
       "latitude": "22.10935000",
-      "longitude": "105.01630000"
+      "longitude": "105.01630000",
+      "locales": [
+         {
+            "AR": "هوين هام ين"
+         }
+      ]
    },
    {
       "name": "Huyện Lâm Bình",
       "countryCode": "VN",
       "stateCode": "07",
       "latitude": "22.46411000",
-      "longitude": "105.21903000"
+      "longitude": "105.21903000",
+      "locales": [
+         {
+            "AR": "هوين لام بينه"
+         }
+      ]
    },
    {
       "name": "Huyện Na Hang",
       "countryCode": "VN",
       "stateCode": "07",
       "latitude": "22.47522000",
-      "longitude": "105.48380000"
+      "longitude": "105.48380000",
+      "locales": [
+         {
+            "AR": "هوين نا هانغ"
+         }
+      ]
    },
    {
       "name": "Huyện Sơn Dương",
       "countryCode": "VN",
       "stateCode": "07",
       "latitude": "21.63623000",
-      "longitude": "105.38901000"
+      "longitude": "105.38901000",
+      "locales": [
+         {
+            "AR": "Huyện Sơn Dương"
+         }
+      ]
    },
    {
       "name": "Huyện Yên Sơn",
       "countryCode": "VN",
       "stateCode": "07",
       "latitude": "21.88363000",
-      "longitude": "105.27656000"
+      "longitude": "105.27656000",
+      "locales": [
+         {
+            "AR": "هوين ين سين"
+         }
+      ]
    },
    {
       "name": "Tuyên Quang",
       "countryCode": "VN",
       "stateCode": "07",
       "latitude": "21.82356000",
-      "longitude": "105.21424000"
+      "longitude": "105.21424000",
+      "locales": [
+         {
+            "AR": "توين كوانج"
+         }
+      ]
    }
 ]

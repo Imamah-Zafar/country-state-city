@@ -2,36 +2,71 @@
    {
       "name": "Bhojpur",
       "countryCode": "NP",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "بوجبور"
+         }
+      ]
    },
    {
       "name": "Birendranagar",
       "countryCode": "NP",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "بيرندراناجار"
+         }
+      ]
    },
    {
       "name": "Dailekh",
       "countryCode": "NP",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "دايلخ"
+         }
+      ]
    },
    {
       "name": "Gulariyā",
       "countryCode": "NP",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "جلاريا"
+         }
+      ]
    },
    {
       "name": "Jumla",
       "countryCode": "NP",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "جملة"
+         }
+      ]
    },
    {
       "name": "Nepalgunj",
       "countryCode": "NP",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "نيبالجونج"
+         }
+      ]
    },
    {
       "name": "Tulsīpur",
       "countryCode": "NP",
-      "stateCode": "2"
+      "stateCode": "2",
+      "locales": [
+         {
+            "AR": "تولسيبور"
+         }
+      ]
    }
 ]

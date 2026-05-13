@@ -2,11 +2,21 @@
    {
       "name": "Al Qubbah",
       "countryCode": "LY",
-      "stateCode": "DR"
+      "stateCode": "DR",
+      "locales": [
+         {
+            "AR": "القبة"
+         }
+      ]
    },
    {
       "name": "Darnah",
       "countryCode": "LY",
-      "stateCode": "DR"
+      "stateCode": "DR",
+      "locales": [
+         {
+            "AR": "درنة"
+         }
+      ]
    }
 ]

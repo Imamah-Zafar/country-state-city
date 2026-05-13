@@ -2,26 +2,51 @@
    {
       "name": "Akrahreppur",
       "countryCode": "IS",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "أكراهيبور"
+         }
+      ]
    },
    {
       "name": "Húnaþing Vestra",
       "countryCode": "IS",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "هوناينج فيسترا"
+         }
+      ]
    },
    {
       "name": "Sauðárkrókur",
       "countryCode": "IS",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "ساواركروكور"
+         }
+      ]
    },
    {
       "name": "Skagabyggð",
       "countryCode": "IS",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "سكاجابيجو"
+         }
+      ]
    },
    {
       "name": "Sveitarfélagið Skagafjörður",
       "countryCode": "IS",
-      "stateCode": "5"
+      "stateCode": "5",
+      "locales": [
+         {
+            "AR": "Sveitarfélagið Skagafjörður"
+         }
+      ]
    }
 ]

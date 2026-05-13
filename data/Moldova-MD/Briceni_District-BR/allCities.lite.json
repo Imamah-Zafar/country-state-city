@@ -2,6 +2,11 @@
    {
       "name": "Briceni",
       "countryCode": "MD",
-      "stateCode": "BR"
+      "stateCode": "BR",
+      "locales": [
+         {
+            "AR": "بريسيني"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Mostaganem",
       "countryCode": "DZ",
-      "stateCode": "27"
+      "stateCode": "27",
+      "locales": [
+         {
+            "AR": "مستغانم"
+         }
+      ]
    }
 ]

@@ -2,16 +2,31 @@
    {
       "name": "Rožna Dolina",
       "countryCode": "SI",
-      "stateCode": "183"
+      "stateCode": "183",
+      "locales": [
+         {
+            "AR": "روزنا دولينا"
+         }
+      ]
    },
    {
       "name": "Vrtojba",
       "countryCode": "SI",
-      "stateCode": "183"
+      "stateCode": "183",
+      "locales": [
+         {
+            "AR": "فرتوجبا"
+         }
+      ]
    },
    {
       "name": "Šempeter pri Gorici",
       "countryCode": "SI",
-      "stateCode": "183"
+      "stateCode": "183",
+      "locales": [
+         {
+            "AR": "Šempeter بري جوريسي"
+         }
+      ]
    }
 ]

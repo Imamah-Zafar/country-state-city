@@ -4,34 +4,59 @@
       "countryCode": "MK",
       "stateCode": "27",
       "latitude": "41.53025000",
-      "longitude": "21.41416000"
+      "longitude": "21.41416000",
+      "locales": [
+         {
+            "AR": "Crnište"
+         }
+      ]
    },
    {
       "name": "Desovo",
       "countryCode": "MK",
       "stateCode": "27",
       "latitude": "41.46278000",
-      "longitude": "21.49111000"
+      "longitude": "21.49111000",
+      "locales": [
+         {
+            "AR": "ديسوفو"
+         }
+      ]
    },
    {
       "name": "Dolneni",
       "countryCode": "MK",
       "stateCode": "27",
       "latitude": "41.42579000",
-      "longitude": "21.45402000"
+      "longitude": "21.45402000",
+      "locales": [
+         {
+            "AR": "دولنيني"
+         }
+      ]
    },
    {
       "name": "Lažani",
       "countryCode": "MK",
       "stateCode": "27",
       "latitude": "41.44222000",
-      "longitude": "21.31583000"
+      "longitude": "21.31583000",
+      "locales": [
+         {
+            "AR": "لاجاني"
+         }
+      ]
    },
    {
       "name": "Žitoše",
       "countryCode": "MK",
       "stateCode": "27",
       "latitude": "41.41991000",
-      "longitude": "21.29078000"
+      "longitude": "21.29078000",
+      "locales": [
+         {
+            "AR": "سيتوس"
+         }
+      ]
    }
 ]

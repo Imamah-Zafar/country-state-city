@@ -2,21 +2,41 @@
    {
       "name": "Bogovinje",
       "countryCode": "MK",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "بوجوفينجي"
+         }
+      ]
    },
    {
       "name": "Dolno Palčište",
       "countryCode": "MK",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "دولنو بالشيشتي"
+         }
+      ]
    },
    {
       "name": "Gradec",
       "countryCode": "MK",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "جرادك"
+         }
+      ]
    },
    {
       "name": "Kamenjane",
       "countryCode": "MK",
-      "stateCode": "06"
+      "stateCode": "06",
+      "locales": [
+         {
+            "AR": "كامينجان"
+         }
+      ]
    }
 ]

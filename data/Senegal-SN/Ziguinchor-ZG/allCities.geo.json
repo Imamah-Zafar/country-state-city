@@ -4,34 +4,59 @@
       "countryCode": "SN",
       "stateCode": "ZG",
       "latitude": "12.63000000",
-      "longitude": "-16.01694000"
+      "longitude": "-16.01694000",
+      "locales": [
+         {
+            "AR": "أديان"
+         }
+      ]
    },
    {
       "name": "Bignona",
       "countryCode": "SN",
       "stateCode": "ZG",
       "latitude": "12.81028000",
-      "longitude": "-16.22639000"
+      "longitude": "-16.22639000",
+      "locales": [
+         {
+            "AR": "بينونا"
+         }
+      ]
    },
    {
       "name": "Oussouye",
       "countryCode": "SN",
       "stateCode": "ZG",
       "latitude": "12.48500000",
-      "longitude": "-16.54694000"
+      "longitude": "-16.54694000",
+      "locales": [
+         {
+            "AR": "أوسوي"
+         }
+      ]
    },
    {
       "name": "Tionk Essil",
       "countryCode": "SN",
       "stateCode": "ZG",
       "latitude": "12.78556000",
-      "longitude": "-16.52167000"
+      "longitude": "-16.52167000",
+      "locales": [
+         {
+            "AR": "تيونك ايسيل"
+         }
+      ]
    },
    {
       "name": "Ziguinchor",
       "countryCode": "SN",
       "stateCode": "ZG",
       "latitude": "12.56801000",
-      "longitude": "-16.27326000"
+      "longitude": "-16.27326000",
+      "locales": [
+         {
+            "AR": "زيغينشور"
+         }
+      ]
    }
 ]

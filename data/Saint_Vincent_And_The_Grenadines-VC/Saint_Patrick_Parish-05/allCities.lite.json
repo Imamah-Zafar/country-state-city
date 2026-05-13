@@ -2,6 +2,11 @@
    {
       "name": "Barrouallie",
       "countryCode": "VC",
-      "stateCode": "05"
+      "stateCode": "05",
+      "locales": [
+         {
+            "AR": "باروالي"
+         }
+      ]
    }
 ]

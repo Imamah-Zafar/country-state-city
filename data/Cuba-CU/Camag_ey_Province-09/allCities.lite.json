@@ -2,66 +2,131 @@
    {
       "name": "Camagüey",
       "countryCode": "CU",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "كاماغوي"
+         }
+      ]
    },
    {
       "name": "El Caney",
       "countryCode": "CU",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "الكاني"
+         }
+      ]
    },
    {
       "name": "Esmeralda",
       "countryCode": "CU",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "إزميرالدا"
+         }
+      ]
    },
    {
       "name": "Florida",
       "countryCode": "CU",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "فلوريدا"
+         }
+      ]
    },
    {
       "name": "Guáimaro",
       "countryCode": "CU",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "غويمارو"
+         }
+      ]
    },
    {
       "name": "Jimaguayú",
       "countryCode": "CU",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "جيماغوايو"
+         }
+      ]
    },
    {
       "name": "Minas",
       "countryCode": "CU",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "ميناس"
+         }
+      ]
    },
    {
       "name": "Municipio de Florida",
       "countryCode": "CU",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "بلدية فلوريدا"
+         }
+      ]
    },
    {
       "name": "Municipio de Nuevitas",
       "countryCode": "CU",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "بلدية نويفيتاس"
+         }
+      ]
    },
    {
       "name": "Nuevitas",
       "countryCode": "CU",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "نويفيتاس"
+         }
+      ]
    },
    {
       "name": "Santa Cruz del Sur",
       "countryCode": "CU",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "سانتا كروز ديل سور"
+         }
+      ]
    },
    {
       "name": "Sibanicú",
       "countryCode": "CU",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "سيبانيكو"
+         }
+      ]
    },
    {
       "name": "Vertientes",
       "countryCode": "CU",
-      "stateCode": "09"
+      "stateCode": "09",
+      "locales": [
+         {
+            "AR": "فيرتينتس"
+         }
+      ]
    }
 ]

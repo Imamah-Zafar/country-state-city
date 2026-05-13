@@ -2,16 +2,31 @@
    {
       "name": "Mbanza Congo",
       "countryCode": "AO",
-      "stateCode": "ZAI"
+      "stateCode": "ZAI",
+      "locales": [
+         {
+            "AR": "مبانزا الكونغو"
+         }
+      ]
    },
    {
       "name": "N'zeto",
       "countryCode": "AO",
-      "stateCode": "ZAI"
+      "stateCode": "ZAI",
+      "locales": [
+         {
+            "AR": "نزيتو"
+         }
+      ]
    },
    {
       "name": "Soio",
       "countryCode": "AO",
-      "stateCode": "ZAI"
+      "stateCode": "ZAI",
+      "locales": [
+         {
+            "AR": "سويو"
+         }
+      ]
    }
 ]

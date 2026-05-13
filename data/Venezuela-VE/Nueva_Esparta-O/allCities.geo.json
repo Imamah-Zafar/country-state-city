@@ -4,20 +4,35 @@
       "countryCode": "VE",
       "stateCode": "O",
       "latitude": "11.08172000",
-      "longitude": "-63.96549000"
+      "longitude": "-63.96549000",
+      "locales": [
+         {
+            "AR": "خوان جريجو"
+         }
+      ]
    },
    {
       "name": "La Asunción",
       "countryCode": "VE",
       "stateCode": "O",
       "latitude": "11.03333000",
-      "longitude": "-63.86278000"
+      "longitude": "-63.86278000",
+      "locales": [
+         {
+            "AR": "لا أسونسيون"
+         }
+      ]
    },
    {
       "name": "Porlamar",
       "countryCode": "VE",
       "stateCode": "O",
       "latitude": "10.95771000",
-      "longitude": "-63.86971000"
+      "longitude": "-63.86971000",
+      "locales": [
+         {
+            "AR": "بورلامار"
+         }
+      ]
    }
 ]

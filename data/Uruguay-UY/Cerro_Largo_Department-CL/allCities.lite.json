@@ -2,26 +2,51 @@
    {
       "name": "Aceguá",
       "countryCode": "UY",
-      "stateCode": "CL"
+      "stateCode": "CL",
+      "locales": [
+         {
+            "AR": "أسيغوا"
+         }
+      ]
    },
    {
       "name": "Isidoro Noblía",
       "countryCode": "UY",
-      "stateCode": "CL"
+      "stateCode": "CL",
+      "locales": [
+         {
+            "AR": "إيسيدورو نوبليا"
+         }
+      ]
    },
    {
       "name": "Melo",
       "countryCode": "UY",
-      "stateCode": "CL"
+      "stateCode": "CL",
+      "locales": [
+         {
+            "AR": "ميلو"
+         }
+      ]
    },
    {
       "name": "Río Branco",
       "countryCode": "UY",
-      "stateCode": "CL"
+      "stateCode": "CL",
+      "locales": [
+         {
+            "AR": "ريو برانكو"
+         }
+      ]
    },
    {
       "name": "Tupambaé",
       "countryCode": "UY",
-      "stateCode": "CL"
+      "stateCode": "CL",
+      "locales": [
+         {
+            "AR": "توبامباى"
+         }
+      ]
    }
 ]

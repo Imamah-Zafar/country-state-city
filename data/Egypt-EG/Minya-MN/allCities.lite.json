@@ -2,36 +2,71 @@
    {
       "name": "Abū Qurqāş",
       "countryCode": "EG",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "أبو قرقاص"
+         }
+      ]
    },
    {
       "name": "Al Minyā",
       "countryCode": "EG",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "المنيا"
+         }
+      ]
    },
    {
       "name": "Banī Mazār",
       "countryCode": "EG",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "بني مزار"
+         }
+      ]
    },
    {
       "name": "Dayr Mawās",
       "countryCode": "EG",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "دير مواس"
+         }
+      ]
    },
    {
       "name": "Mallawī",
       "countryCode": "EG",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "ملوي"
+         }
+      ]
    },
    {
       "name": "Maţāy",
       "countryCode": "EG",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "ماتاي"
+         }
+      ]
    },
    {
       "name": "Samālūţ",
       "countryCode": "EG",
-      "stateCode": "MN"
+      "stateCode": "MN",
+      "locales": [
+         {
+            "AR": "سمالوط"
+         }
+      ]
    }
 ]

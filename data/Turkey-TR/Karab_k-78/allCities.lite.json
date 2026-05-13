@@ -2,36 +2,71 @@
    {
       "name": "Eflani",
       "countryCode": "TR",
-      "stateCode": "78"
+      "stateCode": "78",
+      "locales": [
+         {
+            "AR": "افلاني"
+         }
+      ]
    },
    {
       "name": "Eskipazar İlçesi",
       "countryCode": "TR",
-      "stateCode": "78"
+      "stateCode": "78",
+      "locales": [
+         {
+            "AR": "اسكيبازار إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Gözyeri",
       "countryCode": "TR",
-      "stateCode": "78"
+      "stateCode": "78",
+      "locales": [
+         {
+            "AR": "جوزيري"
+         }
+      ]
    },
    {
       "name": "Karabük",
       "countryCode": "TR",
-      "stateCode": "78"
+      "stateCode": "78",
+      "locales": [
+         {
+            "AR": "كارابوك"
+         }
+      ]
    },
    {
       "name": "Ovacık İlçesi",
       "countryCode": "TR",
-      "stateCode": "78"
+      "stateCode": "78",
+      "locales": [
+         {
+            "AR": "أوفاجيك إلتشيسي"
+         }
+      ]
    },
    {
       "name": "Safranbolu",
       "countryCode": "TR",
-      "stateCode": "78"
+      "stateCode": "78",
+      "locales": [
+         {
+            "AR": "سافرانبولو"
+         }
+      ]
    },
    {
       "name": "Yenice",
       "countryCode": "TR",
-      "stateCode": "78"
+      "stateCode": "78",
+      "locales": [
+         {
+            "AR": "ينيس"
+         }
+      ]
    }
 ]

@@ -2,36 +2,71 @@
    {
       "name": "Djoyézi",
       "countryCode": "KM",
-      "stateCode": "M"
+      "stateCode": "M",
+      "locales": [
+         {
+            "AR": "جويزي"
+         }
+      ]
    },
    {
       "name": "Fomboni",
       "countryCode": "KM",
-      "stateCode": "M"
+      "stateCode": "M",
+      "locales": [
+         {
+            "AR": "فومبوني"
+         }
+      ]
    },
    {
       "name": "Hoani",
       "countryCode": "KM",
-      "stateCode": "M"
+      "stateCode": "M",
+      "locales": [
+         {
+            "AR": "هواني"
+         }
+      ]
    },
    {
       "name": "Mtakoudja",
       "countryCode": "KM",
-      "stateCode": "M"
+      "stateCode": "M",
+      "locales": [
+         {
+            "AR": "متاكوجا"
+         }
+      ]
    },
    {
       "name": "Nioumachoua",
       "countryCode": "KM",
-      "stateCode": "M"
+      "stateCode": "M",
+      "locales": [
+         {
+            "AR": "نيوماتشوا"
+         }
+      ]
    },
    {
       "name": "Ouanani",
       "countryCode": "KM",
-      "stateCode": "M"
+      "stateCode": "M",
+      "locales": [
+         {
+            "AR": "أوناني"
+         }
+      ]
    },
    {
       "name": "Ziroudani",
       "countryCode": "KM",
-      "stateCode": "M"
+      "stateCode": "M",
+      "locales": [
+         {
+            "AR": "الزيروداني"
+         }
+      ]
    }
 ]

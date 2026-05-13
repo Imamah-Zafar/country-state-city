@@ -4,384 +4,659 @@
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.24183000",
-      "longitude": "-80.54609000"
+      "longitude": "-80.54609000",
+      "locales": [
+         {
+            "AR": "أغوادولسي"
+         }
+      ]
    },
    {
       "name": "Aguas Blancas",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.50351000",
-      "longitude": "-80.31169000"
+      "longitude": "-80.31169000",
+      "locales": [
+         {
+            "AR": "أغواس بلانكاس"
+         }
+      ]
    },
    {
       "name": "Alto de La Estancia",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.58792000",
-      "longitude": "-80.18443000"
+      "longitude": "-80.18443000",
+      "locales": [
+         {
+            "AR": "ألتو دي لاستانسيا"
+         }
+      ]
    },
    {
       "name": "Antón",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.39733000",
-      "longitude": "-80.26063000"
+      "longitude": "-80.26063000",
+      "locales": [
+         {
+            "AR": "انطون"
+         }
+      ]
    },
    {
       "name": "Barranco Colorado",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.38937000",
-      "longitude": "-80.63546000"
+      "longitude": "-80.63546000",
+      "locales": [
+         {
+            "AR": "بارانكو كولورادو"
+         }
+      ]
    },
    {
       "name": "Caballero",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.54343000",
-      "longitude": "-80.19769000"
+      "longitude": "-80.19769000",
+      "locales": [
+         {
+            "AR": "كاباليرو"
+         }
+      ]
    },
    {
       "name": "Cabuya",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.54703000",
-      "longitude": "-80.16756000"
+      "longitude": "-80.16756000",
+      "locales": [
+         {
+            "AR": "كابويا"
+         }
+      ]
    },
    {
       "name": "Caimito",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.62271000",
-      "longitude": "-80.23919000"
+      "longitude": "-80.23919000",
+      "locales": [
+         {
+            "AR": "كايميتو"
+         }
+      ]
    },
    {
       "name": "Capellanía",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.29858000",
-      "longitude": "-80.55480000"
+      "longitude": "-80.55480000",
+      "locales": [
+         {
+            "AR": "كابيلانيا"
+         }
+      ]
    },
    {
       "name": "Cañaveral",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.51700000",
-      "longitude": "-80.42916000"
+      "longitude": "-80.42916000",
+      "locales": [
+         {
+            "AR": "كانيفيرال"
+         }
+      ]
    },
    {
       "name": "Chigoré",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.53035000",
-      "longitude": "-80.35117000"
+      "longitude": "-80.35117000",
+      "locales": [
+         {
+            "AR": "تشيجوري"
+         }
+      ]
    },
    {
       "name": "Chiguirí Arriba",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.67187000",
-      "longitude": "-80.18975000"
+      "longitude": "-80.18975000",
+      "locales": [
+         {
+            "AR": "تشيجيري أريبا"
+         }
+      ]
    },
    {
       "name": "Churuquita Chiquita",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.57555000",
-      "longitude": "-80.27161000"
+      "longitude": "-80.27161000",
+      "locales": [
+         {
+            "AR": "تشوركيتا تشيكيتا"
+         }
+      ]
    },
    {
       "name": "Churuquita Grande",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.59449000",
-      "longitude": "-80.27182000"
+      "longitude": "-80.27182000",
+      "locales": [
+         {
+            "AR": "تشوركيتا غراندي"
+         }
+      ]
    },
    {
       "name": "Coclé",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.45601000",
-      "longitude": "-80.42899000"
+      "longitude": "-80.42899000",
+      "locales": [
+         {
+            "AR": "كوكلي"
+         }
+      ]
    },
    {
       "name": "Distrito Penonomé",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.63000000",
-      "longitude": "-80.28333000"
+      "longitude": "-80.28333000",
+      "locales": [
+         {
+            "AR": "منطقة بينونومي"
+         }
+      ]
    },
    {
       "name": "Distrito de Aguadulce",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.21270000",
-      "longitude": "-80.61441000"
+      "longitude": "-80.61441000",
+      "locales": [
+         {
+            "AR": "منطقة أغوادولسي"
+         }
+      ]
    },
    {
       "name": "Distrito de Antón",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.45394000",
-      "longitude": "-80.18361000"
+      "longitude": "-80.18361000",
+      "locales": [
+         {
+            "AR": "منطقة أنطون"
+         }
+      ]
    },
    {
       "name": "Distrito de La Pintada",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.71801000",
-      "longitude": "-80.53946000"
+      "longitude": "-80.53946000",
+      "locales": [
+         {
+            "AR": "منطقة لا بينتادا"
+         }
+      ]
    },
    {
       "name": "Distrito de Natá",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.34416000",
-      "longitude": "-80.60934000"
+      "longitude": "-80.60934000",
+      "locales": [
+         {
+            "AR": "منطقة ناتا"
+         }
+      ]
    },
    {
       "name": "Distrito de Olá",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.48053000",
-      "longitude": "-80.65324000"
+      "longitude": "-80.65324000",
+      "locales": [
+         {
+            "AR": "منطقة أولا"
+         }
+      ]
    },
    {
       "name": "El Caño",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.40195000",
-      "longitude": "-80.51791000"
+      "longitude": "-80.51791000",
+      "locales": [
+         {
+            "AR": "إل كانيو"
+         }
+      ]
    },
    {
       "name": "El Chirú",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.39876000",
-      "longitude": "-80.18721000"
+      "longitude": "-80.18721000",
+      "locales": [
+         {
+            "AR": "الشيرو"
+         }
+      ]
    },
    {
       "name": "El Coco",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.39716000",
-      "longitude": "-80.35000000"
+      "longitude": "-80.35000000",
+      "locales": [
+         {
+            "AR": "إل كوكو"
+         }
+      ]
    },
    {
       "name": "El Copé",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.62036000",
-      "longitude": "-80.58433000"
+      "longitude": "-80.58433000",
+      "locales": [
+         {
+            "AR": "الكوبيه"
+         }
+      ]
    },
    {
       "name": "El Cortezo",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.34556000",
-      "longitude": "-80.58721000"
+      "longitude": "-80.58721000",
+      "locales": [
+         {
+            "AR": "الكورتيزو"
+         }
+      ]
    },
    {
       "name": "El Cristo",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.25071000",
-      "longitude": "-80.62093000"
+      "longitude": "-80.62093000",
+      "locales": [
+         {
+            "AR": "إل كريستو"
+         }
+      ]
    },
    {
       "name": "El Potrero",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.52146000",
-      "longitude": "-80.51681000"
+      "longitude": "-80.51681000",
+      "locales": [
+         {
+            "AR": "إل بوتريرو"
+         }
+      ]
    },
    {
       "name": "El Retiro",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.48014000",
-      "longitude": "-80.15426000"
+      "longitude": "-80.15426000",
+      "locales": [
+         {
+            "AR": "الريتيرو"
+         }
+      ]
    },
    {
       "name": "El Roble",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.16850000",
-      "longitude": "-80.65897000"
+      "longitude": "-80.65897000",
+      "locales": [
+         {
+            "AR": "الروبل"
+         }
+      ]
    },
    {
       "name": "Entradero",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.56880000",
-      "longitude": "-80.20743000"
+      "longitude": "-80.20743000",
+      "locales": [
+         {
+            "AR": "انتراديرو"
+         }
+      ]
    },
    {
       "name": "Farallón",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.35658000",
-      "longitude": "-80.13723000"
+      "longitude": "-80.13723000",
+      "locales": [
+         {
+            "AR": "فارالون"
+         }
+      ]
    },
    {
       "name": "Guzman",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.51969000",
-      "longitude": "-80.58405000"
+      "longitude": "-80.58405000",
+      "locales": [
+         {
+            "AR": "جوزمان"
+         }
+      ]
    },
    {
       "name": "Juan Díaz",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.46240000",
-      "longitude": "-80.28280000"
+      "longitude": "-80.28280000",
+      "locales": [
+         {
+            "AR": "خوان دياز"
+         }
+      ]
    },
    {
       "name": "La Loma",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.16667000",
-      "longitude": "-80.63742000"
+      "longitude": "-80.63742000",
+      "locales": [
+         {
+            "AR": "لا لوما"
+         }
+      ]
    },
    {
       "name": "La Pintada",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.59299000",
-      "longitude": "-80.44349000"
+      "longitude": "-80.44349000",
+      "locales": [
+         {
+            "AR": "لا بينتادا"
+         }
+      ]
    },
    {
       "name": "Las Huacas del Quije",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.46702000",
-      "longitude": "-80.75089000"
+      "longitude": "-80.75089000",
+      "locales": [
+         {
+            "AR": "لاس هواكاس ديل كويجي"
+         }
+      ]
    },
    {
       "name": "Las Marias",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.88809000",
-      "longitude": "-80.21893000"
+      "longitude": "-80.21893000",
+      "locales": [
+         {
+            "AR": "لاس مارياس"
+         }
+      ]
    },
    {
       "name": "Las Minas",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.64118000",
-      "longitude": "-80.39432000"
+      "longitude": "-80.39432000",
+      "locales": [
+         {
+            "AR": "لاس ميناس"
+         }
+      ]
    },
    {
       "name": "Las Sabanas",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.58141000",
-      "longitude": "-80.67978000"
+      "longitude": "-80.67978000",
+      "locales": [
+         {
+            "AR": "لاس ساباناس"
+         }
+      ]
    },
    {
       "name": "Llano Grande",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.63817000",
-      "longitude": "-80.43848000"
+      "longitude": "-80.43848000",
+      "locales": [
+         {
+            "AR": "لانو غراندي"
+         }
+      ]
    },
    {
       "name": "Llano Marín",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.47696000",
-      "longitude": "-80.32499000"
+      "longitude": "-80.32499000",
+      "locales": [
+         {
+            "AR": "لانو مارين"
+         }
+      ]
    },
    {
       "name": "Los Pollos",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.39898000",
-      "longitude": "-80.15731000"
+      "longitude": "-80.15731000",
+      "locales": [
+         {
+            "AR": "لوس بولوس"
+         }
+      ]
    },
    {
       "name": "Natá",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.33209000",
-      "longitude": "-80.51969000"
+      "longitude": "-80.51969000",
+      "locales": [
+         {
+            "AR": "ناتا"
+         }
+      ]
    },
    {
       "name": "Nuestro Amo",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.44485000",
-      "longitude": "-80.58934000"
+      "longitude": "-80.58934000",
+      "locales": [
+         {
+            "AR": "نويسترو آمو"
+         }
+      ]
    },
    {
       "name": "Olá",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.41807000",
-      "longitude": "-80.65123000"
+      "longitude": "-80.65123000",
+      "locales": [
+         {
+            "AR": "أولا"
+         }
+      ]
    },
    {
       "name": "Penonomé",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.51889000",
-      "longitude": "-80.35727000"
+      "longitude": "-80.35727000",
+      "locales": [
+         {
+            "AR": "بينونومي"
+         }
+      ]
    },
    {
       "name": "Piedras Gordas",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.63777000",
-      "longitude": "-80.51024000"
+      "longitude": "-80.51024000",
+      "locales": [
+         {
+            "AR": "بيدراس جورداس"
+         }
+      ]
    },
    {
       "name": "Pocrí",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.25814000",
-      "longitude": "-80.55000000"
+      "longitude": "-80.55000000",
+      "locales": [
+         {
+            "AR": "بوكري"
+         }
+      ]
    },
    {
       "name": "Río Grande",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.42679000",
-      "longitude": "-80.48457000"
+      "longitude": "-80.48457000",
+      "locales": [
+         {
+            "AR": "ريو غراندي"
+         }
+      ]
    },
    {
       "name": "Río Hato",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.37940000",
-      "longitude": "-80.16621000"
+      "longitude": "-80.16621000",
+      "locales": [
+         {
+            "AR": "ريو هاتو"
+         }
+      ]
    },
    {
       "name": "San Juan de Dios",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.55119000",
-      "longitude": "-80.22623000"
+      "longitude": "-80.22623000",
+      "locales": [
+         {
+            "AR": "سان خوان دي ديوس"
+         }
+      ]
    },
    {
       "name": "Toabré",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.65131000",
-      "longitude": "-80.32017000"
+      "longitude": "-80.32017000",
+      "locales": [
+         {
+            "AR": "توبري"
+         }
+      ]
    },
    {
       "name": "Toza",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.34542000",
-      "longitude": "-80.64012000"
+      "longitude": "-80.64012000",
+      "locales": [
+         {
+            "AR": "توزا"
+         }
+      ]
    },
    {
       "name": "Vista Hermosa",
       "countryCode": "PA",
       "stateCode": "2",
       "latitude": "8.52687000",
-      "longitude": "-80.37486000"
+      "longitude": "-80.37486000",
+      "locales": [
+         {
+            "AR": "فيستا هيرموسا"
+         }
+      ]
    }
 ]

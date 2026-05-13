@@ -4,202 +4,347 @@
       "countryCode": "UY",
       "stateCode": "CA",
       "latitude": "-34.52194000",
-      "longitude": "-56.39361000"
+      "longitude": "-56.39361000",
+      "locales": [
+         {
+            "AR": "أغواس كورينتس"
+         }
+      ]
    },
    {
       "name": "Atlántida",
       "countryCode": "UY",
       "stateCode": "CA",
       "latitude": "-34.77190000",
-      "longitude": "-55.75840000"
+      "longitude": "-55.75840000",
+      "locales": [
+         {
+            "AR": "أتلانتيدا"
+         }
+      ]
    },
    {
       "name": "Barra de Carrasco",
       "countryCode": "UY",
       "stateCode": "CA",
       "latitude": "-34.87722000",
-      "longitude": "-56.02972000"
+      "longitude": "-56.02972000",
+      "locales": [
+         {
+            "AR": "بارا دي كاراسكو"
+         }
+      ]
    },
    {
       "name": "Barros Blancos",
       "countryCode": "UY",
       "stateCode": "CA",
       "latitude": "-34.75240000",
-      "longitude": "-56.00259000"
+      "longitude": "-56.00259000",
+      "locales": [
+         {
+            "AR": "باروس بلانكوس"
+         }
+      ]
    },
    {
       "name": "Canelones",
       "countryCode": "UY",
       "stateCode": "CA",
       "latitude": "-34.52278000",
-      "longitude": "-56.27778000"
+      "longitude": "-56.27778000",
+      "locales": [
+         {
+            "AR": "كانيلونيس"
+         }
+      ]
    },
    {
       "name": "Colonia Nicolich",
       "countryCode": "UY",
       "stateCode": "CA",
       "latitude": "-34.81516000",
-      "longitude": "-56.02435000"
+      "longitude": "-56.02435000",
+      "locales": [
+         {
+            "AR": "كولونيا نيكوليتش"
+         }
+      ]
    },
    {
       "name": "Empalme Olmos",
       "countryCode": "UY",
       "stateCode": "CA",
       "latitude": "-34.69753000",
-      "longitude": "-55.89268000"
+      "longitude": "-55.89268000",
+      "locales": [
+         {
+            "AR": "إمبالمي أولموس"
+         }
+      ]
    },
    {
       "name": "Joaquín Suárez",
       "countryCode": "UY",
       "stateCode": "CA",
       "latitude": "-34.73501000",
-      "longitude": "-56.03470000"
+      "longitude": "-56.03470000",
+      "locales": [
+         {
+            "AR": "خواكين سواريز"
+         }
+      ]
    },
    {
       "name": "Juanicó",
       "countryCode": "UY",
       "stateCode": "CA",
       "latitude": "-34.59454000",
-      "longitude": "-56.25334000"
+      "longitude": "-56.25334000",
+      "locales": [
+         {
+            "AR": "خوانيكو"
+         }
+      ]
    },
    {
       "name": "La Floresta",
       "countryCode": "UY",
       "stateCode": "CA",
       "latitude": "-34.75572000",
-      "longitude": "-55.68141000"
+      "longitude": "-55.68141000",
+      "locales": [
+         {
+            "AR": "لا فلوريستا"
+         }
+      ]
    },
    {
       "name": "La Paz",
       "countryCode": "UY",
       "stateCode": "CA",
       "latitude": "-34.76031000",
-      "longitude": "-56.22590000"
+      "longitude": "-56.22590000",
+      "locales": [
+         {
+            "AR": "لاباز"
+         }
+      ]
    },
    {
       "name": "Las Piedras",
       "countryCode": "UY",
       "stateCode": "CA",
       "latitude": "-34.73020000",
-      "longitude": "-56.21915000"
+      "longitude": "-56.21915000",
+      "locales": [
+         {
+            "AR": "لاس بيدراس"
+         }
+      ]
    },
    {
       "name": "Las Toscas",
       "countryCode": "UY",
       "stateCode": "CA",
       "latitude": "-34.73333000",
-      "longitude": "-55.71667000"
+      "longitude": "-55.71667000",
+      "locales": [
+         {
+            "AR": "لاس توسكاس"
+         }
+      ]
    },
    {
       "name": "Los Cerrillos",
       "countryCode": "UY",
       "stateCode": "CA",
       "latitude": "-34.60500000",
-      "longitude": "-56.35639000"
+      "longitude": "-56.35639000",
+      "locales": [
+         {
+            "AR": "لوس سيريلوس"
+         }
+      ]
    },
    {
       "name": "Migues",
       "countryCode": "UY",
       "stateCode": "CA",
       "latitude": "-34.48759000",
-      "longitude": "-55.62793000"
+      "longitude": "-55.62793000",
+      "locales": [
+         {
+            "AR": "ميجيس"
+         }
+      ]
    },
    {
       "name": "Montes",
       "countryCode": "UY",
       "stateCode": "CA",
       "latitude": "-34.49339000",
-      "longitude": "-55.56219000"
+      "longitude": "-55.56219000",
+      "locales": [
+         {
+            "AR": "مونتيس"
+         }
+      ]
    },
    {
       "name": "Pando",
       "countryCode": "UY",
       "stateCode": "CA",
       "latitude": "-34.71716000",
-      "longitude": "-55.95840000"
+      "longitude": "-55.95840000",
+      "locales": [
+         {
+            "AR": "باندو"
+         }
+      ]
    },
    {
       "name": "Paso de Carrasco",
       "countryCode": "UY",
       "stateCode": "CA",
       "latitude": "-34.86028000",
-      "longitude": "-56.05222000"
+      "longitude": "-56.05222000",
+      "locales": [
+         {
+            "AR": "باسو دي كاراسكو"
+         }
+      ]
    },
    {
       "name": "Progreso",
       "countryCode": "UY",
       "stateCode": "CA",
       "latitude": "-34.66737000",
-      "longitude": "-56.21758000"
+      "longitude": "-56.21758000",
+      "locales": [
+         {
+            "AR": "التقدم"
+         }
+      ]
    },
    {
       "name": "San Antonio",
       "countryCode": "UY",
       "stateCode": "CA",
       "latitude": "-34.45130000",
-      "longitude": "-56.08036000"
+      "longitude": "-56.08036000",
+      "locales": [
+         {
+            "AR": "سان أنطونيو"
+         }
+      ]
    },
    {
       "name": "San Bautista",
       "countryCode": "UY",
       "stateCode": "CA",
       "latitude": "-34.44016000",
-      "longitude": "-55.95861000"
+      "longitude": "-55.95861000",
+      "locales": [
+         {
+            "AR": "سان باوتيستا"
+         }
+      ]
    },
    {
       "name": "San Jacinto",
       "countryCode": "UY",
       "stateCode": "CA",
       "latitude": "-34.54465000",
-      "longitude": "-55.87151000"
+      "longitude": "-55.87151000",
+      "locales": [
+         {
+            "AR": "سان جاسينتو"
+         }
+      ]
    },
    {
       "name": "San Ramón",
       "countryCode": "UY",
       "stateCode": "CA",
       "latitude": "-34.29155000",
-      "longitude": "-55.95571000"
+      "longitude": "-55.95571000",
+      "locales": [
+         {
+            "AR": "سان رامون"
+         }
+      ]
    },
    {
       "name": "Santa Lucía",
       "countryCode": "UY",
       "stateCode": "CA",
       "latitude": "-34.45333000",
-      "longitude": "-56.39056000"
+      "longitude": "-56.39056000",
+      "locales": [
+         {
+            "AR": "سانتا لوسيا"
+         }
+      ]
    },
    {
       "name": "Santa Rosa",
       "countryCode": "UY",
       "stateCode": "CA",
       "latitude": "-34.49819000",
-      "longitude": "-56.03795000"
+      "longitude": "-56.03795000",
+      "locales": [
+         {
+            "AR": "سانتا روزا"
+         }
+      ]
    },
    {
       "name": "Sauce",
       "countryCode": "UY",
       "stateCode": "CA",
       "latitude": "-34.65191000",
-      "longitude": "-56.06431000"
+      "longitude": "-56.06431000",
+      "locales": [
+         {
+            "AR": "صلصة"
+         }
+      ]
    },
    {
       "name": "Soca",
       "countryCode": "UY",
       "stateCode": "CA",
       "latitude": "-34.68432000",
-      "longitude": "-55.70200000"
+      "longitude": "-55.70200000",
+      "locales": [
+         {
+            "AR": "سوكا"
+         }
+      ]
    },
    {
       "name": "Tala",
       "countryCode": "UY",
       "stateCode": "CA",
       "latitude": "-34.34349000",
-      "longitude": "-55.76375000"
+      "longitude": "-55.76375000",
+      "locales": [
+         {
+            "AR": "تالا"
+         }
+      ]
    },
    {
       "name": "Toledo",
       "countryCode": "UY",
       "stateCode": "CA",
       "latitude": "-34.73807000",
-      "longitude": "-56.09469000"
+      "longitude": "-56.09469000",
+      "locales": [
+         {
+            "AR": "توليدو"
+         }
+      ]
    }
 ]

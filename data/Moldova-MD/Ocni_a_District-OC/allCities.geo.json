@@ -4,13 +4,23 @@
       "countryCode": "MD",
       "stateCode": "OC",
       "latitude": "48.38274000",
-      "longitude": "27.43805000"
+      "longitude": "27.43805000",
+      "locales": [
+         {
+            "AR": "أوكنيتا"
+         }
+      ]
    },
    {
       "name": "Otaci",
       "countryCode": "MD",
       "stateCode": "OC",
       "latitude": "48.43285000",
-      "longitude": "27.79912000"
+      "longitude": "27.79912000",
+      "locales": [
+         {
+            "AR": "أوتاسي"
+         }
+      ]
    }
 ]

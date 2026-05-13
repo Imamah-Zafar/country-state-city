@@ -2,46 +2,91 @@
    {
       "name": "Batken Region",
       "isoCode": "B",
-      "countryCode": "KG"
+      "countryCode": "KG",
+      "locales": [
+         {
+            "AR": "منطقة باتكن"
+         }
+      ]
    },
    {
       "name": "Chuy Region",
       "isoCode": "C",
-      "countryCode": "KG"
+      "countryCode": "KG",
+      "locales": [
+         {
+            "AR": "منطقة تشوي"
+         }
+      ]
    },
    {
       "name": "Bishkek",
       "isoCode": "GB",
-      "countryCode": "KG"
+      "countryCode": "KG",
+      "locales": [
+         {
+            "AR": "بيشكيك"
+         }
+      ]
    },
    {
       "name": "Osh",
       "isoCode": "GO",
-      "countryCode": "KG"
+      "countryCode": "KG",
+      "locales": [
+         {
+            "AR": "أوش"
+         }
+      ]
    },
    {
       "name": "Jalal-Abad Region",
       "isoCode": "J",
-      "countryCode": "KG"
+      "countryCode": "KG",
+      "locales": [
+         {
+            "AR": "منطقة جلال آباد"
+         }
+      ]
    },
    {
       "name": "Naryn Region",
       "isoCode": "N",
-      "countryCode": "KG"
+      "countryCode": "KG",
+      "locales": [
+         {
+            "AR": "منطقة نارين"
+         }
+      ]
    },
    {
       "name": "Osh Region",
       "isoCode": "O",
-      "countryCode": "KG"
+      "countryCode": "KG",
+      "locales": [
+         {
+            "AR": "منطقة أوش"
+         }
+      ]
    },
    {
       "name": "Talas Region",
       "isoCode": "T",
-      "countryCode": "KG"
+      "countryCode": "KG",
+      "locales": [
+         {
+            "AR": "منطقة تالاس"
+         }
+      ]
    },
    {
       "name": "Issyk-Kul Region",
       "isoCode": "Y",
-      "countryCode": "KG"
+      "countryCode": "KG",
+      "locales": [
+         {
+            "AR": "منطقة إيسيك كول"
+         }
+      ]
    }
 ]

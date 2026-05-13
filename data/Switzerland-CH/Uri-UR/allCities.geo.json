@@ -4,69 +4,119 @@
       "countryCode": "CH",
       "stateCode": "UR",
       "latitude": "46.88042000",
-      "longitude": "8.64441000"
+      "longitude": "8.64441000",
+      "locales": [
+         {
+            "AR": "التدورف"
+         }
+      ]
    },
    {
       "name": "Andermatt",
       "countryCode": "CH",
       "stateCode": "UR",
       "latitude": "46.63565000",
-      "longitude": "8.59388000"
+      "longitude": "8.59388000",
+      "locales": [
+         {
+            "AR": "أندرمات"
+         }
+      ]
    },
    {
       "name": "Attinghausen",
       "countryCode": "CH",
       "stateCode": "UR",
       "latitude": "46.86255000",
-      "longitude": "8.63036000"
+      "longitude": "8.63036000",
+      "locales": [
+         {
+            "AR": "أتينجهاوزن"
+         }
+      ]
    },
    {
       "name": "Bauen",
       "countryCode": "CH",
       "stateCode": "UR",
       "latitude": "46.93559000",
-      "longitude": "8.57836000"
+      "longitude": "8.57836000",
+      "locales": [
+         {
+            "AR": "باوين"
+         }
+      ]
    },
    {
       "name": "Bürglen",
       "countryCode": "CH",
       "stateCode": "UR",
       "latitude": "46.87565000",
-      "longitude": "8.66539000"
+      "longitude": "8.66539000",
+      "locales": [
+         {
+            "AR": "بورغلين"
+         }
+      ]
    },
    {
       "name": "Erstfeld",
       "countryCode": "CH",
       "stateCode": "UR",
       "latitude": "46.81885000",
-      "longitude": "8.65052000"
+      "longitude": "8.65052000",
+      "locales": [
+         {
+            "AR": "إرستفيلد"
+         }
+      ]
    },
    {
       "name": "Flüelen",
       "countryCode": "CH",
       "stateCode": "UR",
       "latitude": "46.90478000",
-      "longitude": "8.62396000"
+      "longitude": "8.62396000",
+      "locales": [
+         {
+            "AR": "فلولين"
+         }
+      ]
    },
    {
       "name": "Schattdorf",
       "countryCode": "CH",
       "stateCode": "UR",
       "latitude": "46.86550000",
-      "longitude": "8.65465000"
+      "longitude": "8.65465000",
+      "locales": [
+         {
+            "AR": "شاتدورف"
+         }
+      ]
    },
    {
       "name": "Seedorf",
       "countryCode": "CH",
       "stateCode": "UR",
       "latitude": "46.88199000",
-      "longitude": "8.61611000"
+      "longitude": "8.61611000",
+      "locales": [
+         {
+            "AR": "سيدورف"
+         }
+      ]
    },
    {
       "name": "Silenen",
       "countryCode": "CH",
       "stateCode": "UR",
       "latitude": "46.78910000",
-      "longitude": "8.67325000"
+      "longitude": "8.67325000",
+      "locales": [
+         {
+            "AR": "سيلينين"
+         }
+      ]
    }
 ]

@@ -2,6 +2,11 @@
    {
       "name": "Honiara",
       "countryCode": "SB",
-      "stateCode": "GU"
+      "stateCode": "GU",
+      "locales": [
+         {
+            "AR": "هونيارا"
+         }
+      ]
    }
 ]

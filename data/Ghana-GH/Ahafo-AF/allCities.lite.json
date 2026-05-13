@@ -2,31 +2,61 @@
    {
       "name": "Asunafo North",
       "countryCode": "GH",
-      "stateCode": "AF"
+      "stateCode": "AF",
+      "locales": [
+         {
+            "AR": "أسونافو الشمالية"
+         }
+      ]
    },
    {
       "name": "Asunafo South",
       "countryCode": "GH",
-      "stateCode": "AF"
+      "stateCode": "AF",
+      "locales": [
+         {
+            "AR": "جنوب أسونافو"
+         }
+      ]
    },
    {
       "name": "Asutifi North",
       "countryCode": "GH",
-      "stateCode": "AF"
+      "stateCode": "AF",
+      "locales": [
+         {
+            "AR": "شمال السطيفى"
+         }
+      ]
    },
    {
       "name": "Asutifi South",
       "countryCode": "GH",
-      "stateCode": "AF"
+      "stateCode": "AF",
+      "locales": [
+         {
+            "AR": "جنوب السطيفى"
+         }
+      ]
    },
    {
       "name": "Tano North",
       "countryCode": "GH",
-      "stateCode": "AF"
+      "stateCode": "AF",
+      "locales": [
+         {
+            "AR": "تانو نورث"
+         }
+      ]
    },
    {
       "name": "Tano South",
       "countryCode": "GH",
-      "stateCode": "AF"
+      "stateCode": "AF",
+      "locales": [
+         {
+            "AR": "تانو الجنوب"
+         }
+      ]
    }
 ]

@@ -2,56 +2,111 @@
    {
       "name": "Balzers",
       "isoCode": "01",
-      "countryCode": "LI"
+      "countryCode": "LI",
+      "locales": [
+         {
+            "AR": "بالزرز"
+         }
+      ]
    },
    {
       "name": "Eschen",
       "isoCode": "02",
-      "countryCode": "LI"
+      "countryCode": "LI",
+      "locales": [
+         {
+            "AR": "إشن"
+         }
+      ]
    },
    {
       "name": "Gamprin",
       "isoCode": "03",
-      "countryCode": "LI"
+      "countryCode": "LI",
+      "locales": [
+         {
+            "AR": "جامبرين"
+         }
+      ]
    },
    {
       "name": "Mauren",
       "isoCode": "04",
-      "countryCode": "LI"
+      "countryCode": "LI",
+      "locales": [
+         {
+            "AR": "مورين"
+         }
+      ]
    },
    {
       "name": "Planken",
       "isoCode": "05",
-      "countryCode": "LI"
+      "countryCode": "LI",
+      "locales": [
+         {
+            "AR": "لوح خشبي"
+         }
+      ]
    },
    {
       "name": "Ruggell",
       "isoCode": "06",
-      "countryCode": "LI"
+      "countryCode": "LI",
+      "locales": [
+         {
+            "AR": "روجيل"
+         }
+      ]
    },
    {
       "name": "Schaan",
       "isoCode": "07",
-      "countryCode": "LI"
+      "countryCode": "LI",
+      "locales": [
+         {
+            "AR": "شان"
+         }
+      ]
    },
    {
       "name": "Schellenberg",
       "isoCode": "08",
-      "countryCode": "LI"
+      "countryCode": "LI",
+      "locales": [
+         {
+            "AR": "شيلينبيرج"
+         }
+      ]
    },
    {
       "name": "Triesen",
       "isoCode": "09",
-      "countryCode": "LI"
+      "countryCode": "LI",
+      "locales": [
+         {
+            "AR": "تريسن"
+         }
+      ]
    },
    {
       "name": "Triesenberg",
       "isoCode": "10",
-      "countryCode": "LI"
+      "countryCode": "LI",
+      "locales": [
+         {
+            "AR": "تريسنبيرج"
+         }
+      ]
    },
    {
       "name": "Vaduz",
       "isoCode": "11",
-      "countryCode": "LI"
+      "countryCode": "LI",
+      "locales": [
+         {
+            "AR": "فادوز"
+         }
+      ]
    }
 ]

@@ -4,55 +4,95 @@
       "countryCode": "JO",
       "stateCode": "JA",
       "latitude": "32.27685000",
-      "longitude": "35.84114000"
+      "longitude": "35.84114000",
+      "locales": [
+         {
+            "AR": "الكتة"
+         }
+      ]
    },
    {
       "name": "Balīlā",
       "countryCode": "JO",
       "stateCode": "JA",
       "latitude": "32.39109000",
-      "longitude": "35.93832000"
+      "longitude": "35.93832000",
+      "locales": [
+         {
+            "AR": "بليلة"
+         }
+      ]
    },
    {
       "name": "Burmā",
       "countryCode": "JO",
       "stateCode": "JA",
       "latitude": "32.21930000",
-      "longitude": "35.78507000"
+      "longitude": "35.78507000",
+      "locales": [
+         {
+            "AR": "بورما"
+         }
+      ]
    },
    {
       "name": "Jarash",
       "countryCode": "JO",
       "stateCode": "JA",
       "latitude": "32.28082000",
-      "longitude": "35.89929000"
+      "longitude": "35.89929000",
+      "locales": [
+         {
+            "AR": "جرش"
+         }
+      ]
    },
    {
       "name": "Qafqafā",
       "countryCode": "JO",
       "stateCode": "JA",
       "latitude": "32.34851000",
-      "longitude": "35.93864000"
+      "longitude": "35.93864000",
+      "locales": [
+         {
+            "AR": "قفقفا"
+         }
+      ]
    },
    {
       "name": "Raymūn",
       "countryCode": "JO",
       "stateCode": "JA",
       "latitude": "32.28202000",
-      "longitude": "35.82779000"
+      "longitude": "35.82779000",
+      "locales": [
+         {
+            "AR": "ريمون"
+         }
+      ]
    },
    {
       "name": "Sakib",
       "countryCode": "JO",
       "stateCode": "JA",
       "latitude": "32.28431000",
-      "longitude": "35.80909000"
+      "longitude": "35.80909000",
+      "locales": [
+         {
+            "AR": "ساكيب"
+         }
+      ]
    },
    {
       "name": "Sūf",
       "countryCode": "JO",
       "stateCode": "JA",
       "latitude": "32.31372000",
-      "longitude": "35.83713000"
+      "longitude": "35.83713000",
+      "locales": [
+         {
+            "AR": "سوف"
+         }
+      ]
    }
 ]

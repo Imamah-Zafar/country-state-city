@@ -2,66 +2,131 @@
    {
       "name": "Ben",
       "countryCode": "IR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "بن"
+         }
+      ]
    },
    {
       "name": "Borūjen",
       "countryCode": "IR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "بروجين"
+         }
+      ]
    },
    {
       "name": "Chelgard",
       "countryCode": "IR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "تشيلجارد"
+         }
+      ]
    },
    {
       "name": "Farrokh Shahr",
       "countryCode": "IR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "فروخ شهر"
+         }
+      ]
    },
    {
       "name": "Fārsān",
       "countryCode": "IR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "فرسان"
+         }
+      ]
    },
    {
       "name": "Saman",
       "countryCode": "IR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "سامان"
+         }
+      ]
    },
    {
       "name": "Shahr-e Kord",
       "countryCode": "IR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "شهر كورد"
+         }
+      ]
    },
    {
       "name": "Shahrekord",
       "countryCode": "IR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "شهركورد"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Borūjen",
       "countryCode": "IR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "شهرستان بروجن"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Fārsān",
       "countryCode": "IR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "شهرستان فرسان"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Kīār",
       "countryCode": "IR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "شهرستان كيار"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Kūhrang",
       "countryCode": "IR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "شهرستان كوهرانج"
+         }
+      ]
    },
    {
       "name": "Shahrestān-e Lordegān",
       "countryCode": "IR",
-      "stateCode": "14"
+      "stateCode": "14",
+      "locales": [
+         {
+            "AR": "شهرستان لوردكان"
+         }
+      ]
    }
 ]

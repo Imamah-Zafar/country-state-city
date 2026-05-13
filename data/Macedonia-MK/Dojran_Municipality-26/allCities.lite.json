@@ -2,6 +2,11 @@
    {
       "name": "Star Dojran",
       "countryCode": "MK",
-      "stateCode": "26"
+      "stateCode": "26",
+      "locales": [
+         {
+            "AR": "ستار دوجران"
+         }
+      ]
    }
 ]

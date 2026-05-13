@@ -2,11 +2,21 @@
    {
       "name": "Changhua",
       "countryCode": "TW",
-      "stateCode": "CHA"
+      "stateCode": "CHA",
+      "locales": [
+         {
+            "AR": "تشانغهوا"
+         }
+      ]
    },
    {
       "name": "Yuanlin",
       "countryCode": "TW",
-      "stateCode": "CHA"
+      "stateCode": "CHA",
+      "locales": [
+         {
+            "AR": "يوانلين"
+         }
+      ]
    }
 ]

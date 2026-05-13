@@ -2,6 +2,11 @@
    {
       "name": "Arthur’s Town",
       "countryCode": "BS",
-      "stateCode": "CI"
+      "stateCode": "CI",
+      "locales": [
+         {
+            "AR": "مدينة آرثر"
+         }
+      ]
    }
 ]

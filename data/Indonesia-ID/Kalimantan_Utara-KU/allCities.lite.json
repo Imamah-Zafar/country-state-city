@@ -2,31 +2,61 @@
    {
       "name": "Kabupaten Bulungan",
       "countryCode": "ID",
-      "stateCode": "KU"
+      "stateCode": "KU",
+      "locales": [
+         {
+            "AR": "كابوباتين بولونجان"
+         }
+      ]
    },
    {
       "name": "Kabupaten Malinau",
       "countryCode": "ID",
-      "stateCode": "KU"
+      "stateCode": "KU",
+      "locales": [
+         {
+            "AR": "كابوباتين ماليناو"
+         }
+      ]
    },
    {
       "name": "Kabupaten Nunukan",
       "countryCode": "ID",
-      "stateCode": "KU"
+      "stateCode": "KU",
+      "locales": [
+         {
+            "AR": "كابوباتين نونوكان"
+         }
+      ]
    },
    {
       "name": "Kabupaten Tana Tidung",
       "countryCode": "ID",
-      "stateCode": "KU"
+      "stateCode": "KU",
+      "locales": [
+         {
+            "AR": "كابوباتن تانا تيدونج"
+         }
+      ]
    },
    {
       "name": "Tanjung Selor",
       "countryCode": "ID",
-      "stateCode": "KU"
+      "stateCode": "KU",
+      "locales": [
+         {
+            "AR": "تانجونج سيلور"
+         }
+      ]
    },
    {
       "name": "Tarakan",
       "countryCode": "ID",
-      "stateCode": "KU"
+      "stateCode": "KU",
+      "locales": [
+         {
+            "AR": "تاراكان"
+         }
+      ]
    }
 ]

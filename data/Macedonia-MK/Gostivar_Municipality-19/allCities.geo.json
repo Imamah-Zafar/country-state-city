@@ -4,41 +4,71 @@
       "countryCode": "MK",
       "stateCode": "19",
       "latitude": "41.83889000",
-      "longitude": "20.97583000"
+      "longitude": "20.97583000",
+      "locales": [
+         {
+            "AR": "سيغران"
+         }
+      ]
    },
    {
       "name": "Dolna Banjica",
       "countryCode": "MK",
       "stateCode": "19",
       "latitude": "41.78611000",
-      "longitude": "20.90611000"
+      "longitude": "20.90611000",
+      "locales": [
+         {
+            "AR": "دولنا بانجيكا"
+         }
+      ]
    },
    {
       "name": "Forino",
       "countryCode": "MK",
       "stateCode": "19",
       "latitude": "41.82334000",
-      "longitude": "20.96174000"
+      "longitude": "20.96174000",
+      "locales": [
+         {
+            "AR": "فورينو"
+         }
+      ]
    },
    {
       "name": "Gostivar",
       "countryCode": "MK",
       "stateCode": "19",
       "latitude": "41.79601000",
-      "longitude": "20.90819000"
+      "longitude": "20.90819000",
+      "locales": [
+         {
+            "AR": "غوستيفار"
+         }
+      ]
    },
    {
       "name": "Srbinovo",
       "countryCode": "MK",
       "stateCode": "19",
       "latitude": "41.70586000",
-      "longitude": "20.95859000"
+      "longitude": "20.95859000",
+      "locales": [
+         {
+            "AR": "سربينوفو"
+         }
+      ]
    },
    {
       "name": "Vrutok",
       "countryCode": "MK",
       "stateCode": "19",
       "latitude": "41.76861000",
-      "longitude": "20.83917000"
+      "longitude": "20.83917000",
+      "locales": [
+         {
+            "AR": "فروتوك"
+         }
+      ]
    }
 ]

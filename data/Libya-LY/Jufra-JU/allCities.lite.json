@@ -2,11 +2,21 @@
    {
       "name": "Hūn",
       "countryCode": "LY",
-      "stateCode": "JU"
+      "stateCode": "JU",
+      "locales": [
+         {
+            "AR": "هون"
+         }
+      ]
    },
    {
       "name": "Waddān",
       "countryCode": "LY",
-      "stateCode": "JU"
+      "stateCode": "JU",
+      "locales": [
+         {
+            "AR": "ودان"
+         }
+      ]
    }
 ]

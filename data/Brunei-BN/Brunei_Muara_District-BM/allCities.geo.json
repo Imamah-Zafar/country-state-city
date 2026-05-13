@@ -4,34 +4,59 @@
       "countryCode": "BN",
       "stateCode": "BM",
       "latitude": "4.89035000",
-      "longitude": "114.94006000"
+      "longitude": "114.94006000",
+      "locales": [
+         {
+            "AR": "بندر سيري بيغاوان"
+         }
+      ]
    },
    {
       "name": "Berakas A",
       "countryCode": "BN",
       "stateCode": "BM",
       "latitude": "4.97032000",
-      "longitude": "114.92989000"
+      "longitude": "114.92989000",
+      "locales": [
+         {
+            "AR": "بيراكاس أ"
+         }
+      ]
    },
    {
       "name": "Kapok",
       "countryCode": "BN",
       "stateCode": "BM",
       "latitude": "5.02447000",
-      "longitude": "115.04664000"
+      "longitude": "115.04664000",
+      "locales": [
+         {
+            "AR": "كابوك"
+         }
+      ]
    },
    {
       "name": "Mentiri",
       "countryCode": "BN",
       "stateCode": "BM",
       "latitude": "4.97058000",
-      "longitude": "115.02078000"
+      "longitude": "115.02078000",
+      "locales": [
+         {
+            "AR": "منتيري"
+         }
+      ]
    },
    {
       "name": "Serasa",
       "countryCode": "BN",
       "stateCode": "BM",
       "latitude": "5.01718000",
-      "longitude": "115.05841000"
+      "longitude": "115.05841000",
+      "locales": [
+         {
+            "AR": "سيراسا"
+         }
+      ]
    }
 ]

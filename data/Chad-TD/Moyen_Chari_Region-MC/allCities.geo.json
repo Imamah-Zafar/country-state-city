@@ -4,13 +4,23 @@
       "countryCode": "TD",
       "stateCode": "MC",
       "latitude": "9.45149000",
-      "longitude": "18.94493000"
+      "longitude": "18.94493000",
+      "locales": [
+         {
+            "AR": "كيابي"
+         }
+      ]
    },
    {
       "name": "Sarh",
       "countryCode": "TD",
       "stateCode": "MC",
       "latitude": "9.14290000",
-      "longitude": "18.39230000"
+      "longitude": "18.39230000",
+      "locales": [
+         {
+            "AR": "ساره"
+         }
+      ]
    }
 ]

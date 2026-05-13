@@ -2,11 +2,21 @@
    {
       "name": "Georgetown",
       "countryCode": "GY",
-      "stateCode": "DE"
+      "stateCode": "DE",
+      "locales": [
+         {
+            "AR": "جورج تاون"
+         }
+      ]
    },
    {
       "name": "Mahaica Village",
       "countryCode": "GY",
-      "stateCode": "DE"
+      "stateCode": "DE",
+      "locales": [
+         {
+            "AR": "قرية ماهايكا"
+         }
+      ]
    }
 ]

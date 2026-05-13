@@ -4,20 +4,35 @@
       "countryCode": "CD",
       "stateCode": "BU",
       "latitude": "2.73877000",
-      "longitude": "23.78326000"
+      "longitude": "23.78326000",
+      "locales": [
+         {
+            "AR": "أكيتي"
+         }
+      ]
    },
    {
       "name": "Bondo",
       "countryCode": "CD",
       "stateCode": "BU",
       "latitude": "3.81461000",
-      "longitude": "23.68665000"
+      "longitude": "23.68665000",
+      "locales": [
+         {
+            "AR": "بوندو"
+         }
+      ]
    },
    {
       "name": "Buta",
       "countryCode": "CD",
       "stateCode": "BU",
       "latitude": "2.78582000",
-      "longitude": "24.72997000"
+      "longitude": "24.72997000",
+      "locales": [
+         {
+            "AR": "بوتا"
+         }
+      ]
    }
 ]

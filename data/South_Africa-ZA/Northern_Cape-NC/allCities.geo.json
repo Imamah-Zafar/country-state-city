@@ -4,195 +4,335 @@
       "countryCode": "ZA",
       "stateCode": "NC",
       "latitude": "-28.53537000",
-      "longitude": "24.52151000"
+      "longitude": "24.52151000",
+      "locales": [
+         {
+            "AR": "باركلي ويست"
+         }
+      ]
    },
    {
       "name": "Brandvlei",
       "countryCode": "ZA",
       "stateCode": "NC",
       "latitude": "-30.46532000",
-      "longitude": "20.48659000"
+      "longitude": "20.48659000",
+      "locales": [
+         {
+            "AR": "براندفلي"
+         }
+      ]
    },
    {
       "name": "Calvinia",
       "countryCode": "ZA",
       "stateCode": "NC",
       "latitude": "-31.47069000",
-      "longitude": "19.77601000"
+      "longitude": "19.77601000",
+      "locales": [
+         {
+            "AR": "كالفينيا"
+         }
+      ]
    },
    {
       "name": "Carnarvon",
       "countryCode": "ZA",
       "stateCode": "NC",
       "latitude": "-30.96827000",
-      "longitude": "22.13303000"
+      "longitude": "22.13303000",
+      "locales": [
+         {
+            "AR": "كارنارفون"
+         }
+      ]
    },
    {
       "name": "Colesberg",
       "countryCode": "ZA",
       "stateCode": "NC",
       "latitude": "-30.71999000",
-      "longitude": "25.09718000"
+      "longitude": "25.09718000",
+      "locales": [
+         {
+            "AR": "كولسبيرج"
+         }
+      ]
    },
    {
       "name": "Daniëlskuil",
       "countryCode": "ZA",
       "stateCode": "NC",
       "latitude": "-28.18873000",
-      "longitude": "23.53951000"
+      "longitude": "23.53951000",
+      "locales": [
+         {
+            "AR": "دانيلسكويل"
+         }
+      ]
    },
    {
       "name": "De Aar",
       "countryCode": "ZA",
       "stateCode": "NC",
       "latitude": "-30.64966000",
-      "longitude": "24.01230000"
+      "longitude": "24.01230000",
+      "locales": [
+         {
+            "AR": "دي آر"
+         }
+      ]
    },
    {
       "name": "Frances Baard District Municipality",
       "countryCode": "ZA",
       "stateCode": "NC",
       "latitude": "-28.30003000",
-      "longitude": "24.38188000"
+      "longitude": "24.38188000",
+      "locales": [
+         {
+            "AR": "بلدية منطقة فرانسيس بارد"
+         }
+      ]
    },
    {
       "name": "Fraserburg",
       "countryCode": "ZA",
       "stateCode": "NC",
       "latitude": "-31.91566000",
-      "longitude": "21.51335000"
+      "longitude": "21.51335000",
+      "locales": [
+         {
+            "AR": "فريزربورج"
+         }
+      ]
    },
    {
       "name": "John Taolo Gaetsewe District Municipality",
       "countryCode": "ZA",
       "stateCode": "NC",
       "latitude": "-27.04549000",
-      "longitude": "23.04706000"
+      "longitude": "23.04706000",
+      "locales": [
+         {
+            "AR": "بلدية منطقة جون تاولو غايتسيوي"
+         }
+      ]
    },
    {
       "name": "Kathu",
       "countryCode": "ZA",
       "stateCode": "NC",
       "latitude": "-27.69569000",
-      "longitude": "23.04929000"
+      "longitude": "23.04929000",
+      "locales": [
+         {
+            "AR": "كاثو"
+         }
+      ]
    },
    {
       "name": "Kenhardt",
       "countryCode": "ZA",
       "stateCode": "NC",
       "latitude": "-29.34574000",
-      "longitude": "21.15786000"
+      "longitude": "21.15786000",
+      "locales": [
+         {
+            "AR": "كينهاردت"
+         }
+      ]
    },
    {
       "name": "Kimberley",
       "countryCode": "ZA",
       "stateCode": "NC",
       "latitude": "-28.73226000",
-      "longitude": "24.76232000"
+      "longitude": "24.76232000",
+      "locales": [
+         {
+            "AR": "كيمبرلي"
+         }
+      ]
    },
    {
       "name": "Kuruman",
       "countryCode": "ZA",
       "stateCode": "NC",
       "latitude": "-27.45240000",
-      "longitude": "23.43246000"
+      "longitude": "23.43246000",
+      "locales": [
+         {
+            "AR": "كورمان"
+         }
+      ]
    },
    {
       "name": "Namakwa District Municipality",
       "countryCode": "ZA",
       "stateCode": "NC",
       "latitude": "-30.53561000",
-      "longitude": "19.42892000"
+      "longitude": "19.42892000",
+      "locales": [
+         {
+            "AR": "بلدية منطقة ناماكوا"
+         }
+      ]
    },
    {
       "name": "Noupoort",
       "countryCode": "ZA",
       "stateCode": "NC",
       "latitude": "-31.18736000",
-      "longitude": "24.94991000"
+      "longitude": "24.94991000",
+      "locales": [
+         {
+            "AR": "نوبورت"
+         }
+      ]
    },
    {
       "name": "Orania",
       "countryCode": "ZA",
       "stateCode": "NC",
       "latitude": "-29.81381000",
-      "longitude": "24.41205000"
+      "longitude": "24.41205000",
+      "locales": [
+         {
+            "AR": "أورانيا"
+         }
+      ]
    },
    {
       "name": "Pampierstad",
       "countryCode": "ZA",
       "stateCode": "NC",
       "latitude": "-27.78324000",
-      "longitude": "24.68768000"
+      "longitude": "24.68768000",
+      "locales": [
+         {
+            "AR": "بامبيرستاد"
+         }
+      ]
    },
    {
       "name": "Pixley ka Seme District Municipality",
       "countryCode": "ZA",
       "stateCode": "NC",
       "latitude": "-30.28920000",
-      "longitude": "23.25818000"
+      "longitude": "23.25818000",
+      "locales": [
+         {
+            "AR": "بلدية منطقة بيكسلي كا سيمي"
+         }
+      ]
    },
    {
       "name": "Pofadder",
       "countryCode": "ZA",
       "stateCode": "NC",
       "latitude": "-29.12830000",
-      "longitude": "19.39492000"
+      "longitude": "19.39492000",
+      "locales": [
+         {
+            "AR": "بوفادر"
+         }
+      ]
    },
    {
       "name": "Postmasburg",
       "countryCode": "ZA",
       "stateCode": "NC",
       "latitude": "-28.33392000",
-      "longitude": "23.06541000"
+      "longitude": "23.06541000",
+      "locales": [
+         {
+            "AR": "بوستماسبورج"
+         }
+      ]
    },
    {
       "name": "Prieska",
       "countryCode": "ZA",
       "stateCode": "NC",
       "latitude": "-29.66803000",
-      "longitude": "22.74251000"
+      "longitude": "22.74251000",
+      "locales": [
+         {
+            "AR": "بريسكا"
+         }
+      ]
    },
    {
       "name": "Ritchie",
       "countryCode": "ZA",
       "stateCode": "NC",
       "latitude": "-29.03801000",
-      "longitude": "24.60278000"
+      "longitude": "24.60278000",
+      "locales": [
+         {
+            "AR": "ريتشي"
+         }
+      ]
    },
    {
       "name": "Siyanda District Municipality",
       "countryCode": "ZA",
       "stateCode": "NC",
       "latitude": "-28.00013000",
-      "longitude": "21.18459000"
+      "longitude": "21.18459000",
+      "locales": [
+         {
+            "AR": "بلدية منطقة سياندا"
+         }
+      ]
    },
    {
       "name": "Springbok",
       "countryCode": "ZA",
       "stateCode": "NC",
       "latitude": "-29.66434000",
-      "longitude": "17.88650000"
+      "longitude": "17.88650000",
+      "locales": [
+         {
+            "AR": "سبرينغبوك"
+         }
+      ]
    },
    {
       "name": "Upington",
       "countryCode": "ZA",
       "stateCode": "NC",
       "latitude": "-28.44776000",
-      "longitude": "21.25612000"
+      "longitude": "21.25612000",
+      "locales": [
+         {
+            "AR": "ابينغتون"
+         }
+      ]
    },
    {
       "name": "Van Wyksvlei",
       "countryCode": "ZA",
       "stateCode": "NC",
       "latitude": "-30.35101000",
-      "longitude": "21.82498000"
+      "longitude": "21.82498000",
+      "locales": [
+         {
+            "AR": "فان ويكسفلي"
+         }
+      ]
    },
    {
       "name": "Warrenton",
       "countryCode": "ZA",
       "stateCode": "NC",
       "latitude": "-28.11396000",
-      "longitude": "24.84753000"
+      "longitude": "24.84753000",
+      "locales": [
+         {
+            "AR": "وارينتون"
+         }
+      ]
    }
 ]

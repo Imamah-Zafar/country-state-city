@@ -2,551 +2,1101 @@
    {
       "name": "Achi",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "عشي"
+         }
+      ]
    },
    {
       "name": "Agematsu",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "أجيماتسو"
+         }
+      ]
    },
    {
       "name": "Aki",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "آكي"
+         }
+      ]
    },
    {
       "name": "Anan",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "عنان"
+         }
+      ]
    },
    {
       "name": "Aoki",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "أوكي"
+         }
+      ]
    },
    {
       "name": "Asahi",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "اساهي"
+         }
+      ]
    },
    {
       "name": "Azumino",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "أزومينو"
+         }
+      ]
    },
    {
       "name": "Chikuhoku",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "تشيكوهوكو"
+         }
+      ]
    },
    {
       "name": "Chikuma",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "شيكوما"
+         }
+      ]
    },
    {
       "name": "Chino",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "تشينو"
+         }
+      ]
    },
    {
       "name": "Fujimi",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "فوجيمي"
+         }
+      ]
    },
    {
       "name": "Geisei",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "جيسي"
+         }
+      ]
    },
    {
       "name": "Hakuba",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "هاكوبا"
+         }
+      ]
    },
    {
       "name": "Hara",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "هارا"
+         }
+      ]
    },
    {
       "name": "Hidaka",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "هيداكا"
+         }
+      ]
    },
    {
       "name": "Hiraya",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "حرايا"
+         }
+      ]
    },
    {
       "name": "Iida",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "إيدا"
+         }
+      ]
    },
    {
       "name": "Iijima",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "إيجيما"
+         }
+      ]
    },
    {
       "name": "Iiyama",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "إياما"
+         }
+      ]
    },
    {
       "name": "Iizuna",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "إيزونا"
+         }
+      ]
    },
    {
       "name": "Ikeda",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "إيكيدا"
+         }
+      ]
    },
    {
       "name": "Ikusaka",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "إيكوساكا"
+         }
+      ]
    },
    {
       "name": "Ina",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "إينا"
+         }
+      ]
    },
    {
       "name": "Ino",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "اينو"
+         }
+      ]
    },
    {
       "name": "Karuizawa",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "كارويزاوا"
+         }
+      ]
    },
    {
       "name": "Kawakami",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "كاواكامي"
+         }
+      ]
    },
    {
       "name": "Kijimadaira",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "كيجيمادايرا"
+         }
+      ]
    },
    {
       "name": "Kiso",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "كيسو"
+         }
+      ]
    },
    {
       "name": "Kitaaiki",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "كيتايكي"
+         }
+      ]
    },
    {
       "name": "Kitagawa",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "كيتاجاوا"
+         }
+      ]
    },
    {
       "name": "Komoro",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "كومورو"
+         }
+      ]
    },
    {
       "name": "Kuroshio",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "كوروشيو"
+         }
+      ]
    },
    {
       "name": "Kōchi",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "كوتشي"
+         }
+      ]
    },
    {
       "name": "Kōnan",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "كونان"
+         }
+      ]
    },
    {
       "name": "Matsukawa",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "ماتسوكاوا"
+         }
+      ]
    },
    {
       "name": "Matsumoto",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "ماتسوموتو"
+         }
+      ]
    },
    {
       "name": "Mihara",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "ميهارا"
+         }
+      ]
    },
    {
       "name": "Minamiaiki",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "مينامييكي"
+         }
+      ]
    },
    {
       "name": "Minamimaki",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "ميناميماكي"
+         }
+      ]
    },
    {
       "name": "Minamiminowa",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "ميناميمينوا"
+         }
+      ]
    },
    {
       "name": "Minowa",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "مينوا"
+         }
+      ]
    },
    {
       "name": "Mitsushima",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "ميتسوشيما"
+         }
+      ]
    },
    {
       "name": "Miyada",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "ميادة"
+         }
+      ]
    },
    {
       "name": "Miyota",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "ميوتا"
+         }
+      ]
    },
    {
       "name": "Motoyama",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "موتوياما"
+         }
+      ]
    },
    {
       "name": "Muroto",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "موروتو"
+         }
+      ]
    },
    {
       "name": "Nagano",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "ناغانو"
+         }
+      ]
    },
    {
       "name": "Nagawa",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "ناجاوا"
+         }
+      ]
    },
    {
       "name": "Nagiso",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "ناجيسو"
+         }
+      ]
    },
    {
       "name": "Nahari",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "نهاري"
+         }
+      ]
    },
    {
       "name": "Nakagawa",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "ناكاجاوا"
+         }
+      ]
    },
    {
       "name": "Nakajō",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "ناكاجو"
+         }
+      ]
    },
    {
       "name": "Nakamura",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "ناكامورا"
+         }
+      ]
    },
    {
       "name": "Nakano",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "ناكانو"
+         }
+      ]
    },
    {
       "name": "Nakatosa",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "ناكاتوسا"
+         }
+      ]
    },
    {
       "name": "Nankoku",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "نانكوكو"
+         }
+      ]
    },
    {
       "name": "Neba",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "نيبا"
+         }
+      ]
    },
    {
       "name": "Niyodogawa",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "نيودوغاوا"
+         }
+      ]
    },
    {
       "name": "Nozawaonsen",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "نوزاواونسن"
+         }
+      ]
    },
    {
       "name": "Obuse",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "استغل"
+         }
+      ]
    },
    {
       "name": "Ochi",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "أوتشي"
+         }
+      ]
    },
    {
       "name": "Ogawa",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "أوغاوا"
+         }
+      ]
    },
    {
       "name": "Okaya",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "أوكايا"
+         }
+      ]
    },
    {
       "name": "Omi",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "أومي"
+         }
+      ]
    },
    {
       "name": "Otari",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "أوتاري"
+         }
+      ]
    },
    {
       "name": "Sakae",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "ساكاي"
+         }
+      ]
    },
    {
       "name": "Sakaki",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "ساكاكي"
+         }
+      ]
    },
    {
       "name": "Sakawa",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "ساكاوا"
+         }
+      ]
    },
    {
       "name": "Saku",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "ساكو"
+         }
+      ]
    },
    {
       "name": "Sakuho",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "ساكوهو"
+         }
+      ]
    },
    {
       "name": "Sanada",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "سانادا"
+         }
+      ]
    },
    {
       "name": "Shimanto",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "شيمانتو"
+         }
+      ]
    },
    {
       "name": "Shimojō",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "شيموجو"
+         }
+      ]
    },
    {
       "name": "Shimosuwa",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "شيموسوا"
+         }
+      ]
    },
    {
       "name": "Shinano",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "شينانو"
+         }
+      ]
    },
    {
       "name": "Shiojiri",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "شيوجيري"
+         }
+      ]
    },
    {
       "name": "Sukumo",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "سوكومو"
+         }
+      ]
    },
    {
       "name": "Susaki",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "سوساكي"
+         }
+      ]
    },
    {
       "name": "Suwa",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "سوا"
+         }
+      ]
    },
    {
       "name": "Suzaka",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "سوزاكا"
+         }
+      ]
    },
    {
       "name": "Takagi",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "تاكاجي"
+         }
+      ]
    },
    {
       "name": "Takamori",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "تاكاموري"
+         }
+      ]
    },
    {
       "name": "Takayama",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "تاكاياما"
+         }
+      ]
    },
    {
       "name": "Tano",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "تانو"
+         }
+      ]
    },
    {
       "name": "Tateshina",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "تاتيشينا"
+         }
+      ]
    },
    {
       "name": "Tatsuno",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "تاتسونو"
+         }
+      ]
    },
    {
       "name": "Togari",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "توجاري"
+         }
+      ]
    },
    {
       "name": "Tosa",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "توسا"
+         }
+      ]
    },
    {
       "name": "Tosashimizu",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "توساشيميزو"
+         }
+      ]
    },
    {
       "name": "Toyooka",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "تويوكا"
+         }
+      ]
    },
    {
       "name": "Tsuno",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "تسونو"
+         }
+      ]
    },
    {
       "name": "Tōmi",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "تومي"
+         }
+      ]
    },
    {
       "name": "Tōyō",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "تويو"
+         }
+      ]
    },
    {
       "name": "Ueda",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "أويدا"
+         }
+      ]
    },
    {
       "name": "Umaji",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "أوماجي"
+         }
+      ]
    },
    {
       "name": "Urugi",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "أوروجي"
+         }
+      ]
    },
    {
       "name": "Usa",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "الولايات المتحدة الأمريكية"
+         }
+      ]
    },
    {
       "name": "Yamagata",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "ياماغاتا"
+         }
+      ]
    },
    {
       "name": "Yamanouchi",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "يامانوتشي"
+         }
+      ]
    },
    {
       "name": "Yasuda",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "ياسودا"
+         }
+      ]
    },
    {
       "name": "Yasuoka",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "ياسوكا"
+         }
+      ]
    },
    {
       "name": "Yawata",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "ياواتا"
+         }
+      ]
    },
    {
       "name": "Yusuhara",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "يوسوهارا"
+         }
+      ]
    },
    {
       "name": "Ōkawa",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "أوكاوا"
+         }
+      ]
    },
    {
       "name": "Ōkuwa",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "أوكوا"
+         }
+      ]
    },
    {
       "name": "Ōmachi",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "أوماتشي"
+         }
+      ]
    },
    {
       "name": "Ōshika",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "أوشيكا"
+         }
+      ]
    },
    {
       "name": "Ōtaki",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "أوتاكي"
+         }
+      ]
    },
    {
       "name": "Ōtoyo",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "أوتويو"
+         }
+      ]
    },
    {
       "name": "Ōtsuki",
       "countryCode": "JP",
-      "stateCode": "39"
+      "stateCode": "39",
+      "locales": [
+         {
+            "AR": "أوتسوكي"
+         }
+      ]
    }
 ]

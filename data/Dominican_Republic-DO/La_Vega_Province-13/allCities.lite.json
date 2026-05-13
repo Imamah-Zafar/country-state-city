@@ -2,36 +2,71 @@
    {
       "name": "Concepción de La Vega",
       "countryCode": "DO",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "كونسيبسيون دي لا فيجا"
+         }
+      ]
    },
    {
       "name": "Constanza",
       "countryCode": "DO",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "كونستانزا"
+         }
+      ]
    },
    {
       "name": "Jarabacoa",
       "countryCode": "DO",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "جاراباكو"
+         }
+      ]
    },
    {
       "name": "Jima Abajo",
       "countryCode": "DO",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "جيما أباجو"
+         }
+      ]
    },
    {
       "name": "Rincón",
       "countryCode": "DO",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "رينكون"
+         }
+      ]
    },
    {
       "name": "Río Verde Arriba",
       "countryCode": "DO",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "ريو فيردي أريبا"
+         }
+      ]
    },
    {
       "name": "Tireo Arriba",
       "countryCode": "DO",
-      "stateCode": "13"
+      "stateCode": "13",
+      "locales": [
+         {
+            "AR": "تيريو أريبا"
+         }
+      ]
    }
 ]

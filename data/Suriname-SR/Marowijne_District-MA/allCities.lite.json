@@ -2,11 +2,21 @@
    {
       "name": "Albina",
       "countryCode": "SR",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "ألبينا"
+         }
+      ]
    },
    {
       "name": "Moengo",
       "countryCode": "SR",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "موينجو"
+         }
+      ]
    }
 ]

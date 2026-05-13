@@ -4,13 +4,23 @@
       "isoCode": "L",
       "countryCode": "MH",
       "latitude": "8.13614600",
-      "longitude": "164.88679560"
+      "longitude": "164.88679560",
+      "locales": [
+         {
+            "AR": "سلسلة راليك"
+         }
+      ]
    },
    {
       "name": "Ratak Chain",
       "isoCode": "T",
       "countryCode": "MH",
       "latitude": "10.27632760",
-      "longitude": "170.55009370"
+      "longitude": "170.55009370",
+      "locales": [
+         {
+            "AR": "سلسلة راتاك"
+         }
+      ]
    }
 ]

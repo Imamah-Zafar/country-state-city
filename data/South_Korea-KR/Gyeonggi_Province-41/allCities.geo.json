@@ -4,300 +4,515 @@
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.32361000",
-      "longitude": "126.82194000"
+      "longitude": "126.82194000",
+      "locales": [
+         {
+            "AR": "أنسان سي"
+         }
+      ]
    },
    {
       "name": "Anseong",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.01083000",
-      "longitude": "127.27028000"
+      "longitude": "127.27028000",
+      "locales": [
+         {
+            "AR": "أنسيونغ"
+         }
+      ]
    },
    {
       "name": "Anyang-si",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.39250000",
-      "longitude": "126.92694000"
+      "longitude": "126.92694000",
+      "locales": [
+         {
+            "AR": "أنيانج سي"
+         }
+      ]
    },
    {
       "name": "Bucheon-si",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.50440000",
-      "longitude": "126.76625000"
+      "longitude": "126.76625000",
+      "locales": [
+         {
+            "AR": "بوتشون-سي"
+         }
+      ]
    },
    {
       "name": "Dongducheon",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.91889000",
-      "longitude": "127.06897000"
+      "longitude": "127.06897000",
+      "locales": [
+         {
+            "AR": "دونغدوتشيون"
+         }
+      ]
    },
    {
       "name": "Gapyeong",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.83101000",
-      "longitude": "127.51059000"
+      "longitude": "127.51059000",
+      "locales": [
+         {
+            "AR": "غابيونغ"
+         }
+      ]
    },
    {
       "name": "Gapyeong-gun",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.83080000",
-      "longitude": "127.51522000"
+      "longitude": "127.51522000",
+      "locales": [
+         {
+            "AR": "غابيونغ غون"
+         }
+      ]
    },
    {
       "name": "Gimpo-si",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.63637000",
-      "longitude": "126.69270000"
+      "longitude": "126.69270000",
+      "locales": [
+         {
+            "AR": "جيمبو سي"
+         }
+      ]
    },
    {
       "name": "Goyang-si",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.65639000",
-      "longitude": "126.83500000"
+      "longitude": "126.83500000",
+      "locales": [
+         {
+            "AR": "جويانج سي"
+         }
+      ]
    },
    {
       "name": "Gunpo-si",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.34261000",
-      "longitude": "126.92149000"
+      "longitude": "126.92149000",
+      "locales": [
+         {
+            "AR": "Gunpo-si"
+         }
+      ]
    },
    {
       "name": "Guri-si",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.59860000",
-      "longitude": "127.13940000"
+      "longitude": "127.13940000",
+      "locales": [
+         {
+            "AR": "جوري سي"
+         }
+      ]
    },
    {
       "name": "Gwacheon-si",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.43407000",
-      "longitude": "126.99989000"
+      "longitude": "126.99989000",
+      "locales": [
+         {
+            "AR": "جواتشون-سي"
+         }
+      ]
    },
    {
       "name": "Gwangju",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.41000000",
-      "longitude": "127.25722000"
+      "longitude": "127.25722000",
+      "locales": [
+         {
+            "AR": "غوانغجو"
+         }
+      ]
    },
    {
       "name": "Gwangju-si",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.40329000",
-      "longitude": "127.29855000"
+      "longitude": "127.29855000",
+      "locales": [
+         {
+            "AR": "غوانغجو سي"
+         }
+      ]
    },
    {
       "name": "Gwangmyeong-si",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.44435000",
-      "longitude": "126.86499000"
+      "longitude": "126.86499000",
+      "locales": [
+         {
+            "AR": "جوانجميونج سي"
+         }
+      ]
    },
    {
       "name": "Hanam",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.54000000",
-      "longitude": "127.20556000"
+      "longitude": "127.20556000",
+      "locales": [
+         {
+            "AR": "هانام"
+         }
+      ]
    },
    {
       "name": "Hanam-si",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.53895000",
-      "longitude": "127.21250000"
+      "longitude": "127.21250000",
+      "locales": [
+         {
+            "AR": "هانام سي"
+         }
+      ]
    },
    {
       "name": "Hwado",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.65250000",
-      "longitude": "127.30750000"
+      "longitude": "127.30750000",
+      "locales": [
+         {
+            "AR": "هوادو"
+         }
+      ]
    },
    {
       "name": "Hwaseong-si",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.20682000",
-      "longitude": "126.81690000"
+      "longitude": "126.81690000",
+      "locales": [
+         {
+            "AR": "هواسونغ سي"
+         }
+      ]
    },
    {
       "name": "Icheon-si",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.27642000",
-      "longitude": "127.43692000"
+      "longitude": "127.43692000",
+      "locales": [
+         {
+            "AR": "إيتشيون-سي"
+         }
+      ]
    },
    {
       "name": "Kwangmyŏng",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.47722000",
-      "longitude": "126.86639000"
+      "longitude": "126.86639000",
+      "locales": [
+         {
+            "AR": "كوانجميونج"
+         }
+      ]
    },
    {
       "name": "Munsan",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.85944000",
-      "longitude": "126.78500000"
+      "longitude": "126.78500000",
+      "locales": [
+         {
+            "AR": "مونسان"
+         }
+      ]
    },
    {
       "name": "Namyangju",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.63667000",
-      "longitude": "127.21417000"
+      "longitude": "127.21417000",
+      "locales": [
+         {
+            "AR": "ناميانغجو"
+         }
+      ]
    },
    {
       "name": "Namyangju-si",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.65217000",
-      "longitude": "127.24010000"
+      "longitude": "127.24010000",
+      "locales": [
+         {
+            "AR": "ناميانجو سي"
+         }
+      ]
    },
    {
       "name": "Osan",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.15222000",
-      "longitude": "127.07056000"
+      "longitude": "127.07056000",
+      "locales": [
+         {
+            "AR": "أوسان"
+         }
+      ]
    },
    {
       "name": "Osan-si",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.16230000",
-      "longitude": "127.05246000"
+      "longitude": "127.05246000",
+      "locales": [
+         {
+            "AR": "أوسان سي"
+         }
+      ]
    },
    {
       "name": "Paju-si",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.75952000",
-      "longitude": "126.77772000"
+      "longitude": "126.77772000",
+      "locales": [
+         {
+            "AR": "باجو سي"
+         }
+      ]
    },
    {
       "name": "Pocheon-si",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.89370000",
-      "longitude": "127.20028000"
+      "longitude": "127.20028000",
+      "locales": [
+         {
+            "AR": "بوتشون-سي"
+         }
+      ]
    },
    {
       "name": "Pubal",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.29167000",
-      "longitude": "127.50778000"
+      "longitude": "127.50778000",
+      "locales": [
+         {
+            "AR": "عام"
+         }
+      ]
    },
    {
       "name": "Pyeongtaek",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.01372000",
-      "longitude": "126.98748000"
+      "longitude": "126.98748000",
+      "locales": [
+         {
+            "AR": "بيونجتايك"
+         }
+      ]
    },
    {
       "name": "Seongnam-si",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.41875000",
-      "longitude": "127.12877000"
+      "longitude": "127.12877000",
+      "locales": [
+         {
+            "AR": "سيونغنام سي"
+         }
+      ]
    },
    {
       "name": "Siheung",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.39067000",
-      "longitude": "126.78880000"
+      "longitude": "126.78880000",
+      "locales": [
+         {
+            "AR": "سيهيونج"
+         }
+      ]
    },
    {
       "name": "Suwon",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.29111000",
-      "longitude": "127.00889000"
+      "longitude": "127.00889000",
+      "locales": [
+         {
+            "AR": "سوون"
+         }
+      ]
    },
    {
       "name": "Uijeongbu-si",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.73865000",
-      "longitude": "127.04770000"
+      "longitude": "127.04770000",
+      "locales": [
+         {
+            "AR": "أويجيونجبو-سي"
+         }
+      ]
    },
    {
       "name": "Uiwang-si",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.34500000",
-      "longitude": "126.97575000"
+      "longitude": "126.97575000",
+      "locales": [
+         {
+            "AR": "أويوانغ سي"
+         }
+      ]
    },
    {
       "name": "Wabu",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.58972000",
-      "longitude": "127.22028000"
+      "longitude": "127.22028000",
+      "locales": [
+         {
+            "AR": "وابو"
+         }
+      ]
    },
    {
       "name": "Yangju",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.83311000",
-      "longitude": "127.06169000"
+      "longitude": "127.06169000",
+      "locales": [
+         {
+            "AR": "يانغجو"
+         }
+      ]
    },
    {
       "name": "Yangju-si",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.81732000",
-      "longitude": "127.04600000"
+      "longitude": "127.04600000",
+      "locales": [
+         {
+            "AR": "يانغجو سي"
+         }
+      ]
    },
    {
       "name": "Yangp'yŏng",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.48972000",
-      "longitude": "127.49056000"
+      "longitude": "127.49056000",
+      "locales": [
+         {
+            "AR": "يانغبيونج"
+         }
+      ]
    },
    {
       "name": "Yangpyeong-gun",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.48880000",
-      "longitude": "127.49222000"
+      "longitude": "127.49222000",
+      "locales": [
+         {
+            "AR": "يانجبيونج جون"
+         }
+      ]
    },
    {
       "name": "Yeoju-si",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.29562000",
-      "longitude": "127.63668000"
+      "longitude": "127.63668000",
+      "locales": [
+         {
+            "AR": "يوجو سي"
+         }
+      ]
    },
    {
       "name": "Yeoncheon-gun",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "38.09404000",
-      "longitude": "127.07577000"
+      "longitude": "127.07577000",
+      "locales": [
+         {
+            "AR": "يونتشيون غون"
+         }
+      ]
    },
    {
       "name": "Yongin-si",
       "countryCode": "KR",
       "stateCode": "41",
       "latitude": "37.23825000",
-      "longitude": "127.17795000"
+      "longitude": "127.17795000",
+      "locales": [
+         {
+            "AR": "يونغين-سي"
+         }
+      ]
    }
 ]

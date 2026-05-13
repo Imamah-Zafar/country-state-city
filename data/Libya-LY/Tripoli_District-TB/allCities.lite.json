@@ -2,11 +2,21 @@
    {
       "name": "Tagiura",
       "countryCode": "LY",
-      "stateCode": "TB"
+      "stateCode": "TB",
+      "locales": [
+         {
+            "AR": "تاجيورا"
+         }
+      ]
    },
    {
       "name": "Tripoli",
       "countryCode": "LY",
-      "stateCode": "TB"
+      "stateCode": "TB",
+      "locales": [
+         {
+            "AR": "طرابلس"
+         }
+      ]
    }
 ]

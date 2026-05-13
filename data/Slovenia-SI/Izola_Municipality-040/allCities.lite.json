@@ -2,11 +2,21 @@
    {
       "name": "Izola",
       "countryCode": "SI",
-      "stateCode": "040"
+      "stateCode": "040",
+      "locales": [
+         {
+            "AR": "إيزولا"
+         }
+      ]
    },
    {
       "name": "Jagodje",
       "countryCode": "SI",
-      "stateCode": "040"
+      "stateCode": "040",
+      "locales": [
+         {
+            "AR": "جاجودجي"
+         }
+      ]
    }
 ]

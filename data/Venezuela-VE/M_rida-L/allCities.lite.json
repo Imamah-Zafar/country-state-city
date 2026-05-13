@@ -2,26 +2,51 @@
    {
       "name": "Ejido",
       "countryCode": "VE",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "إيجيدو"
+         }
+      ]
    },
    {
       "name": "El Vigía",
       "countryCode": "VE",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "إل فيجيا"
+         }
+      ]
    },
    {
       "name": "Mucumpiz",
       "countryCode": "VE",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "موكومبيز"
+         }
+      ]
    },
    {
       "name": "Municipio Libertador",
       "countryCode": "VE",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "بلدية ليبرتادور"
+         }
+      ]
    },
    {
       "name": "Mérida",
       "countryCode": "VE",
-      "stateCode": "L"
+      "stateCode": "L",
+      "locales": [
+         {
+            "AR": "ميريدا"
+         }
+      ]
    }
 ]

@@ -4,62 +4,107 @@
       "countryCode": "CO",
       "stateCode": "GUA",
       "latitude": "3.09899000",
-      "longitude": "-69.58297000"
+      "longitude": "-69.58297000",
+      "locales": [
+         {
+            "AR": "بارانكو ميناس"
+         }
+      ]
    },
    {
       "name": "Cacahual",
       "countryCode": "CO",
       "stateCode": "GUA",
       "latitude": "3.32533000",
-      "longitude": "-67.62397000"
+      "longitude": "-67.62397000",
+      "locales": [
+         {
+            "AR": "كاكاهوال"
+         }
+      ]
    },
    {
       "name": "Inírida",
       "countryCode": "CO",
       "stateCode": "GUA",
       "latitude": "3.86528000",
-      "longitude": "-67.92389000"
+      "longitude": "-67.92389000",
+      "locales": [
+         {
+            "AR": "إنيريدا"
+         }
+      ]
    },
    {
       "name": "La Guadalupe",
       "countryCode": "CO",
       "stateCode": "GUA",
       "latitude": "1.39579000",
-      "longitude": "-67.00150000"
+      "longitude": "-67.00150000",
+      "locales": [
+         {
+            "AR": "لا غوادالوبي"
+         }
+      ]
    },
    {
       "name": "Mapiripana",
       "countryCode": "CO",
       "stateCode": "GUA",
       "latitude": "2.81003000",
-      "longitude": "-70.28568000"
+      "longitude": "-70.28568000",
+      "locales": [
+         {
+            "AR": "مابيريبانا"
+         }
+      ]
    },
    {
       "name": "Morichal",
       "countryCode": "CO",
       "stateCode": "GUA",
       "latitude": "2.42980000",
-      "longitude": "-69.83284000"
+      "longitude": "-69.83284000",
+      "locales": [
+         {
+            "AR": "موريشال"
+         }
+      ]
    },
    {
       "name": "Pana Pana",
       "countryCode": "CO",
       "stateCode": "GUA",
       "latitude": "1.96249000",
-      "longitude": "-69.12600000"
+      "longitude": "-69.12600000",
+      "locales": [
+         {
+            "AR": "بانا بانا"
+         }
+      ]
    },
    {
       "name": "Puerto Colombia",
       "countryCode": "CO",
       "stateCode": "GUA",
       "latitude": "2.43903000",
-      "longitude": "-68.16419000"
+      "longitude": "-68.16419000",
+      "locales": [
+         {
+            "AR": "بويرتو كولومبيا"
+         }
+      ]
    },
    {
       "name": "San Felipe",
       "countryCode": "CO",
       "stateCode": "GUA",
       "latitude": "2.14321000",
-      "longitude": "-67.34122000"
+      "longitude": "-67.34122000",
+      "locales": [
+         {
+            "AR": "سان فيليبي"
+         }
+      ]
    }
 ]

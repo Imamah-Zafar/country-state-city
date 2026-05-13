@@ -4,13 +4,23 @@
       "countryCode": "TW",
       "stateCode": "HUA",
       "latitude": "23.78166000",
-      "longitude": "121.39333000"
+      "longitude": "121.39333000",
+      "locales": [
+         {
+            "AR": "هوالين"
+         }
+      ]
    },
    {
       "name": "Hualien City",
       "countryCode": "TW",
       "stateCode": "HUA",
       "latitude": "23.97694000",
-      "longitude": "121.60444000"
+      "longitude": "121.60444000",
+      "locales": [
+         {
+            "AR": "مدينة هوالين"
+         }
+      ]
    }
 ]

@@ -2,86 +2,171 @@
    {
       "name": "Auckland Region",
       "isoCode": "AUK",
-      "countryCode": "NZ"
+      "countryCode": "NZ",
+      "locales": [
+         {
+            "AR": "منطقة أوكلاند"
+         }
+      ]
    },
    {
       "name": "Bay of Plenty Region",
       "isoCode": "BOP",
-      "countryCode": "NZ"
+      "countryCode": "NZ",
+      "locales": [
+         {
+            "AR": "منطقة خليج بلنتي"
+         }
+      ]
    },
    {
       "name": "Canterbury Region",
       "isoCode": "CAN",
-      "countryCode": "NZ"
+      "countryCode": "NZ",
+      "locales": [
+         {
+            "AR": "منطقة كانتربري"
+         }
+      ]
    },
    {
       "name": "Chatham Islands",
       "isoCode": "CIT",
-      "countryCode": "NZ"
+      "countryCode": "NZ",
+      "locales": [
+         {
+            "AR": "جزر تشاتام"
+         }
+      ]
    },
    {
       "name": "Gisborne District",
       "isoCode": "GIS",
-      "countryCode": "NZ"
+      "countryCode": "NZ",
+      "locales": [
+         {
+            "AR": "منطقة جيسبورن"
+         }
+      ]
    },
    {
       "name": "Hawke's Bay Region",
       "isoCode": "HKB",
-      "countryCode": "NZ"
+      "countryCode": "NZ",
+      "locales": [
+         {
+            "AR": "منطقة خليج هوك"
+         }
+      ]
    },
    {
       "name": "Marlborough Region",
       "isoCode": "MBH",
-      "countryCode": "NZ"
+      "countryCode": "NZ",
+      "locales": [
+         {
+            "AR": "منطقة مارلبورو"
+         }
+      ]
    },
    {
       "name": "Manawatu-Wanganui Region",
       "isoCode": "MWT",
-      "countryCode": "NZ"
+      "countryCode": "NZ",
+      "locales": [
+         {
+            "AR": "منطقة ماناواتو وانجانوي"
+         }
+      ]
    },
    {
       "name": "Nelson Region",
       "isoCode": "NSN",
-      "countryCode": "NZ"
+      "countryCode": "NZ",
+      "locales": [
+         {
+            "AR": "منطقة نيلسون"
+         }
+      ]
    },
    {
       "name": "Northland Region",
       "isoCode": "NTL",
-      "countryCode": "NZ"
+      "countryCode": "NZ",
+      "locales": [
+         {
+            "AR": "منطقة نورثلاند"
+         }
+      ]
    },
    {
       "name": "Otago Region",
       "isoCode": "OTA",
-      "countryCode": "NZ"
+      "countryCode": "NZ",
+      "locales": [
+         {
+            "AR": "منطقة أوتاجو"
+         }
+      ]
    },
    {
       "name": "Southland Region",
       "isoCode": "STL",
-      "countryCode": "NZ"
+      "countryCode": "NZ",
+      "locales": [
+         {
+            "AR": "منطقة ساوثلاند"
+         }
+      ]
    },
    {
       "name": "Tasman District",
       "isoCode": "TAS",
-      "countryCode": "NZ"
+      "countryCode": "NZ",
+      "locales": [
+         {
+            "AR": "منطقة تسمان"
+         }
+      ]
    },
    {
       "name": "Taranaki Region",
       "isoCode": "TKI",
-      "countryCode": "NZ"
+      "countryCode": "NZ",
+      "locales": [
+         {
+            "AR": "منطقة تاراناكي"
+         }
+      ]
    },
    {
       "name": "Wellington Region",
       "isoCode": "WGN",
-      "countryCode": "NZ"
+      "countryCode": "NZ",
+      "locales": [
+         {
+            "AR": "منطقة ولنجتون"
+         }
+      ]
    },
    {
       "name": "Waikato Region",
       "isoCode": "WKO",
-      "countryCode": "NZ"
+      "countryCode": "NZ",
+      "locales": [
+         {
+            "AR": "منطقة وايكاتو"
+         }
+      ]
    },
    {
       "name": "West Coast Region",
       "isoCode": "WTC",
-      "countryCode": "NZ"
+      "countryCode": "NZ",
+      "locales": [
+         {
+            "AR": "منطقة الساحل الغربي"
+         }
+      ]
    }
 ]

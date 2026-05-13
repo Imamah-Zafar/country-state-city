@@ -4,279 +4,479 @@
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "48.27955000",
-      "longitude": "46.17217000"
+      "longitude": "46.17217000",
+      "locales": [
+         {
+            "AR": "أختوبينسك"
+         }
+      ]
    },
    {
       "name": "Akhtubinskiy Rayon",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "48.16667000",
-      "longitude": "46.25000000"
+      "longitude": "46.25000000",
+      "locales": [
+         {
+            "AR": "أخطوبينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Aksarayskiy",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "46.79244000",
-      "longitude": "48.01188000"
+      "longitude": "48.01188000",
+      "locales": [
+         {
+            "AR": "أكسارايسكي"
+         }
+      ]
    },
    {
       "name": "Astrakhan",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "46.34968000",
-      "longitude": "48.04076000"
+      "longitude": "48.04076000",
+      "locales": [
+         {
+            "AR": "استراخان"
+         }
+      ]
    },
    {
       "name": "Chyorny Yar",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "48.06242000",
-      "longitude": "46.10911000"
+      "longitude": "46.10911000",
+      "locales": [
+         {
+            "AR": "تشيرني يار"
+         }
+      ]
    },
    {
       "name": "Ikryanoye",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "46.09323000",
-      "longitude": "47.73078000"
+      "longitude": "47.73078000",
+      "locales": [
+         {
+            "AR": "إيكريانوي"
+         }
+      ]
    },
    {
       "name": "Kamyzyak",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "46.10995000",
-      "longitude": "48.07364000"
+      "longitude": "48.07364000",
+      "locales": [
+         {
+            "AR": "كاميزياك"
+         }
+      ]
    },
    {
       "name": "Kapustin Yar",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "48.58175000",
-      "longitude": "45.74481000"
+      "longitude": "45.74481000",
+      "locales": [
+         {
+            "AR": "كابوستين يار"
+         }
+      ]
    },
    {
       "name": "Karalat",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "45.91555000",
-      "longitude": "48.30683000"
+      "longitude": "48.30683000",
+      "locales": [
+         {
+            "AR": "كارالات"
+         }
+      ]
    },
    {
       "name": "Kharabali",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "47.41958000",
-      "longitude": "47.25678000"
+      "longitude": "47.25678000",
+      "locales": [
+         {
+            "AR": "الخرابلي"
+         }
+      ]
    },
    {
       "name": "Kirovskiy",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "45.84639000",
-      "longitude": "48.12472000"
+      "longitude": "48.12472000",
+      "locales": [
+         {
+            "AR": "كيروفسكي"
+         }
+      ]
    },
    {
       "name": "Krasnoyarskiy Rayon",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "46.83333000",
-      "longitude": "48.25000000"
+      "longitude": "48.25000000",
+      "locales": [
+         {
+            "AR": "كراسنويارسكي رايون"
+         }
+      ]
    },
    {
       "name": "Krasnyy Yar",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "46.53314000",
-      "longitude": "48.34559000"
+      "longitude": "48.34559000",
+      "locales": [
+         {
+            "AR": "كراسني يار"
+         }
+      ]
    },
    {
       "name": "Krasnyye Barrikady",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "46.20450000",
-      "longitude": "47.85350000"
+      "longitude": "47.85350000",
+      "locales": [
+         {
+            "AR": "كراسني باريكادي"
+         }
+      ]
    },
    {
       "name": "Liman",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "45.78457000",
-      "longitude": "47.22405000"
+      "longitude": "47.22405000",
+      "locales": [
+         {
+            "AR": "ليمان"
+         }
+      ]
    },
    {
       "name": "Limanskiy Rayon",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "45.83333000",
-      "longitude": "47.25000000"
+      "longitude": "47.25000000",
+      "locales": [
+         {
+            "AR": "ليمانسكي رايون"
+         }
+      ]
    },
    {
       "name": "Marfino",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "46.40852000",
-      "longitude": "48.71398000"
+      "longitude": "48.71398000",
+      "locales": [
+         {
+            "AR": "مارفينو"
+         }
+      ]
    },
    {
       "name": "Mumra",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "45.77251000",
-      "longitude": "47.65398000"
+      "longitude": "47.65398000",
+      "locales": [
+         {
+            "AR": "مومرا"
+         }
+      ]
    },
    {
       "name": "Nachalovo",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "46.33800000",
-      "longitude": "48.20128000"
+      "longitude": "48.20128000",
+      "locales": [
+         {
+            "AR": "ناتشالوفو"
+         }
+      ]
    },
    {
       "name": "Narimanov",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "46.69270000",
-      "longitude": "47.84980000"
+      "longitude": "47.84980000",
+      "locales": [
+         {
+            "AR": "ناريمانوف"
+         }
+      ]
    },
    {
       "name": "Nizhniy Baskunchak",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "48.21978000",
-      "longitude": "46.83105000"
+      "longitude": "46.83105000",
+      "locales": [
+         {
+            "AR": "نيجني باسكونتشاك"
+         }
+      ]
    },
    {
       "name": "Oranzherei",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "45.84756000",
-      "longitude": "47.56635000"
+      "longitude": "47.56635000",
+      "locales": [
+         {
+            "AR": "أورانزي"
+         }
+      ]
    },
    {
       "name": "Poldnëvoye",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "45.85568000",
-      "longitude": "47.95241000"
+      "longitude": "47.95241000",
+      "locales": [
+         {
+            "AR": "بولدنيفوي"
+         }
+      ]
    },
    {
       "name": "Privolzhskiy Rayon",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "46.25000000",
-      "longitude": "48.16667000"
+      "longitude": "48.16667000",
+      "locales": [
+         {
+            "AR": "بريفولجسكي رايون"
+         }
+      ]
    },
    {
       "name": "Sasykoli",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "47.55153000",
-      "longitude": "46.99679000"
+      "longitude": "46.99679000",
+      "locales": [
+         {
+            "AR": "ساسيكولي"
+         }
+      ]
    },
    {
       "name": "Sizyy Bugor",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "46.21343000",
-      "longitude": "48.50462000"
+      "longitude": "48.50462000",
+      "locales": [
+         {
+            "AR": "سيزي بوجور"
+         }
+      ]
    },
    {
       "name": "Solyanka",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "46.38890000",
-      "longitude": "48.01755000"
+      "longitude": "48.01755000",
+      "locales": [
+         {
+            "AR": "سوليانكا"
+         }
+      ]
    },
    {
       "name": "Starokucherganovka",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "46.32476000",
-      "longitude": "47.95550000"
+      "longitude": "47.95550000",
+      "locales": [
+         {
+            "AR": "ستاروكوشيرجانوفكا"
+         }
+      ]
    },
    {
       "name": "Tambovka",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "47.31528000",
-      "longitude": "47.37773000"
+      "longitude": "47.37773000",
+      "locales": [
+         {
+            "AR": "تامبوفكا"
+         }
+      ]
    },
    {
       "name": "Trudfront",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "45.93460000",
-      "longitude": "47.66929000"
+      "longitude": "47.66929000",
+      "locales": [
+         {
+            "AR": "ترودفرونت"
+         }
+      ]
    },
    {
       "name": "Tumak",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "46.23436000",
-      "longitude": "48.50627000"
+      "longitude": "48.50627000",
+      "locales": [
+         {
+            "AR": "توماك"
+         }
+      ]
    },
    {
       "name": "Uvary",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "46.04575000",
-      "longitude": "48.03558000"
+      "longitude": "48.03558000",
+      "locales": [
+         {
+            "AR": "المبيض"
+         }
+      ]
    },
    {
       "name": "Verkhniy Baskunchak",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "48.22564000",
-      "longitude": "46.72169000"
+      "longitude": "46.72169000",
+      "locales": [
+         {
+            "AR": "فيرخني باسكونتشاك"
+         }
+      ]
    },
    {
       "name": "Volgo-Kaspiyskiy",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "46.20306000",
-      "longitude": "47.91869000"
+      "longitude": "47.91869000",
+      "locales": [
+         {
+            "AR": "فولغو-كاسبييسكي"
+         }
+      ]
    },
    {
       "name": "Volodarskiy",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "46.40134000",
-      "longitude": "48.54093000"
+      "longitude": "48.54093000",
+      "locales": [
+         {
+            "AR": "فولودارسكي"
+         }
+      ]
    },
    {
       "name": "Yaksatovo",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "46.24343000",
-      "longitude": "48.01514000"
+      "longitude": "48.01514000",
+      "locales": [
+         {
+            "AR": "ياكاتاتوفو"
+         }
+      ]
    },
    {
       "name": "Yandyki",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "45.76913000",
-      "longitude": "47.12577000"
+      "longitude": "47.12577000",
+      "locales": [
+         {
+            "AR": "يانديكي"
+         }
+      ]
    },
    {
       "name": "Yenotayevka",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "47.24559000",
-      "longitude": "47.02814000"
+      "longitude": "47.02814000",
+      "locales": [
+         {
+            "AR": "ينوتايفكا"
+         }
+      ]
    },
    {
       "name": "Zenzeli",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "45.92407000",
-      "longitude": "47.04739000"
+      "longitude": "47.04739000",
+      "locales": [
+         {
+            "AR": "زنزلي"
+         }
+      ]
    },
    {
       "name": "Znamensk",
       "countryCode": "RU",
       "stateCode": "AST",
       "latitude": "48.58420000",
-      "longitude": "45.73380000"
+      "longitude": "45.73380000",
+      "locales": [
+         {
+            "AR": "زنامينسك"
+         }
+      ]
    }
 ]

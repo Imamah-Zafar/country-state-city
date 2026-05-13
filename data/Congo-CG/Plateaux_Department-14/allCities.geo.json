@@ -4,13 +4,23 @@
       "countryCode": "CG",
       "stateCode": "14",
       "latitude": "-2.54472000",
-      "longitude": "14.75333000"
+      "longitude": "14.75333000",
+      "locales": [
+         {
+            "AR": "جامبالا"
+         }
+      ]
    },
    {
       "name": "Gamboma",
       "countryCode": "CG",
       "stateCode": "14",
       "latitude": "-1.87639000",
-      "longitude": "15.86444000"
+      "longitude": "15.86444000",
+      "locales": [
+         {
+            "AR": "جامبوما"
+         }
+      ]
    }
 ]

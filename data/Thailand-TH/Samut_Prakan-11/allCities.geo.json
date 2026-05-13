@@ -4,69 +4,119 @@
       "countryCode": "TH",
       "stateCode": "11",
       "latitude": "13.58960000",
-      "longitude": "100.86711000"
+      "longitude": "100.86711000",
+      "locales": [
+         {
+            "AR": "أمفو بانج بو"
+         }
+      ]
    },
    {
       "name": "Amphoe Bang Phli",
       "countryCode": "TH",
       "stateCode": "11",
       "latitude": "13.61972000",
-      "longitude": "100.72582000"
+      "longitude": "100.72582000",
+      "locales": [
+         {
+            "AR": "أمفوي بانج فلي"
+         }
+      ]
    },
    {
       "name": "Amphoe Bang Sao Thong",
       "countryCode": "TH",
       "stateCode": "11",
       "latitude": "13.63286000",
-      "longitude": "100.81038000"
+      "longitude": "100.81038000",
+      "locales": [
+         {
+            "AR": "أمفوي بانج ساو ثونغ"
+         }
+      ]
    },
    {
       "name": "Amphoe Mueang Samut Prakan",
       "countryCode": "TH",
       "stateCode": "11",
       "latitude": "13.56855000",
-      "longitude": "100.65148000"
+      "longitude": "100.65148000",
+      "locales": [
+         {
+            "AR": "أمفوي موينج ساموت براكان"
+         }
+      ]
    },
    {
       "name": "Amphoe Phra Pradaeng",
       "countryCode": "TH",
       "stateCode": "11",
       "latitude": "13.65246000",
-      "longitude": "100.55271000"
+      "longitude": "100.55271000",
+      "locales": [
+         {
+            "AR": "أمفو فرا برادينج"
+         }
+      ]
    },
    {
       "name": "Amphoe Phra Samut Chedi",
       "countryCode": "TH",
       "stateCode": "11",
       "latitude": "13.55622000",
-      "longitude": "100.51485000"
+      "longitude": "100.51485000",
+      "locales": [
+         {
+            "AR": "أمفو فرا ساموت تشيدي"
+         }
+      ]
    },
    {
       "name": "Ban Khlong Bang Sao Thong",
       "countryCode": "TH",
       "stateCode": "11",
       "latitude": "13.64172000",
-      "longitude": "100.83272000"
+      "longitude": "100.83272000",
+      "locales": [
+         {
+            "AR": "بان خلونج بانج ساو ثونج"
+         }
+      ]
    },
    {
       "name": "Bang Bo District",
       "countryCode": "TH",
       "stateCode": "11",
       "latitude": "13.58333000",
-      "longitude": "100.81667000"
+      "longitude": "100.81667000",
+      "locales": [
+         {
+            "AR": "منطقة بانج بو"
+         }
+      ]
    },
    {
       "name": "Phra Pradaeng",
       "countryCode": "TH",
       "stateCode": "11",
       "latitude": "13.65855000",
-      "longitude": "100.53362000"
+      "longitude": "100.53362000",
+      "locales": [
+         {
+            "AR": "فرا برادينج"
+         }
+      ]
    },
    {
       "name": "Samut Prakan",
       "countryCode": "TH",
       "stateCode": "11",
       "latitude": "13.59934000",
-      "longitude": "100.59675000"
+      "longitude": "100.59675000",
+      "locales": [
+         {
+            "AR": "ساموت براكان"
+         }
+      ]
    }
 ]

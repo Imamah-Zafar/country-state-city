@@ -4,13 +4,23 @@
       "countryCode": "MD",
       "stateCode": "RE",
       "latitude": "47.74928000",
-      "longitude": "28.96583000"
+      "longitude": "28.96583000",
+      "locales": [
+         {
+            "AR": "ريزينا"
+         }
+      ]
    },
    {
       "name": "Saharna",
       "countryCode": "MD",
       "stateCode": "RE",
       "latitude": "47.69107000",
-      "longitude": "28.97458000"
+      "longitude": "28.97458000",
+      "locales": [
+         {
+            "AR": "صحارنا"
+         }
+      ]
    }
 ]

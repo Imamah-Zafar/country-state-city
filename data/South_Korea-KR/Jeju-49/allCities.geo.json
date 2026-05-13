@@ -4,27 +4,47 @@
       "countryCode": "KR",
       "stateCode": "49",
       "latitude": "33.46444000",
-      "longitude": "126.31833000"
+      "longitude": "126.31833000",
+      "locales": [
+         {
+            "AR": "جايجيتوري"
+         }
+      ]
    },
    {
       "name": "Jeju City",
       "countryCode": "KR",
       "stateCode": "49",
       "latitude": "33.50972000",
-      "longitude": "126.52194000"
+      "longitude": "126.52194000",
+      "locales": [
+         {
+            "AR": "مدينة جيجو"
+         }
+      ]
    },
    {
       "name": "Jeju-si",
       "countryCode": "KR",
       "stateCode": "49",
       "latitude": "33.45578000",
-      "longitude": "126.53928000"
+      "longitude": "126.53928000",
+      "locales": [
+         {
+            "AR": "جيجو سي"
+         }
+      ]
    },
    {
       "name": "Seogwipo",
       "countryCode": "KR",
       "stateCode": "49",
       "latitude": "33.25333000",
-      "longitude": "126.56181000"
+      "longitude": "126.56181000",
+      "locales": [
+         {
+            "AR": "سيوجويبو"
+         }
+      ]
    }
 ]

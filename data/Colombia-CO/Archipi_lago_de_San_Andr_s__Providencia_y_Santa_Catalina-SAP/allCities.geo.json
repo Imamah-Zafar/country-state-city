@@ -4,13 +4,23 @@
       "countryCode": "CO",
       "stateCode": "SAP",
       "latitude": "13.38479000",
-      "longitude": "-81.37468000"
+      "longitude": "-81.37468000",
+      "locales": [
+         {
+            "AR": "بروفيدنسيا"
+         }
+      ]
    },
    {
       "name": "San Andrés",
       "countryCode": "CO",
       "stateCode": "SAP",
       "latitude": "12.58317000",
-      "longitude": "-81.70636000"
+      "longitude": "-81.70636000",
+      "locales": [
+         {
+            "AR": "سان أندريس"
+         }
+      ]
    }
 ]

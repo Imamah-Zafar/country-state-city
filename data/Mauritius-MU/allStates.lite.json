@@ -2,86 +2,171 @@
    {
       "name": "Agaléga",
       "isoCode": "AG",
-      "countryCode": "MU"
+      "countryCode": "MU",
+      "locales": [
+         {
+            "AR": "أغاليجا"
+         }
+      ]
    },
    {
       "name": "Rivière Noire District",
       "isoCode": "BL",
-      "countryCode": "MU"
+      "countryCode": "MU",
+      "locales": [
+         {
+            "AR": "منطقة ريفيير نوار"
+         }
+      ]
    },
    {
       "name": "Beau Bassin-Rose Hill",
       "isoCode": "BR",
-      "countryCode": "MU"
+      "countryCode": "MU",
+      "locales": [
+         {
+            "AR": "بو باسين-روز هيل"
+         }
+      ]
    },
    {
       "name": "Cargados Carajos",
       "isoCode": "CC",
-      "countryCode": "MU"
+      "countryCode": "MU",
+      "locales": [
+         {
+            "AR": "كارجادوس كاراجوس"
+         }
+      ]
    },
    {
       "name": "Curepipe",
       "isoCode": "CU",
-      "countryCode": "MU"
+      "countryCode": "MU",
+      "locales": [
+         {
+            "AR": "كوريبيب"
+         }
+      ]
    },
    {
       "name": "Flacq District",
       "isoCode": "FL",
-      "countryCode": "MU"
+      "countryCode": "MU",
+      "locales": [
+         {
+            "AR": "منطقة فلاك"
+         }
+      ]
    },
    {
       "name": "Grand Port District",
       "isoCode": "GP",
-      "countryCode": "MU"
+      "countryCode": "MU",
+      "locales": [
+         {
+            "AR": "منطقة جراند بورت"
+         }
+      ]
    },
    {
       "name": "Moka District",
       "isoCode": "MO",
-      "countryCode": "MU"
+      "countryCode": "MU",
+      "locales": [
+         {
+            "AR": "منطقة موكا"
+         }
+      ]
    },
    {
       "name": "Pamplemousses District",
       "isoCode": "PA",
-      "countryCode": "MU"
+      "countryCode": "MU",
+      "locales": [
+         {
+            "AR": "منطقة بامبلموس"
+         }
+      ]
    },
    {
       "name": "Port Louis District",
       "isoCode": "PL",
-      "countryCode": "MU"
+      "countryCode": "MU",
+      "locales": [
+         {
+            "AR": "منطقة بورت لويس"
+         }
+      ]
    },
    {
       "name": "Port Louis",
       "isoCode": "PU",
-      "countryCode": "MU"
+      "countryCode": "MU",
+      "locales": [
+         {
+            "AR": "بورت لويس"
+         }
+      ]
    },
    {
       "name": "Plaines Wilhems District",
       "isoCode": "PW",
-      "countryCode": "MU"
+      "countryCode": "MU",
+      "locales": [
+         {
+            "AR": "منطقة بلينز ويلهمز"
+         }
+      ]
    },
    {
       "name": "Quatre Bornes",
       "isoCode": "QB",
-      "countryCode": "MU"
+      "countryCode": "MU",
+      "locales": [
+         {
+            "AR": "كواتر بورنيه"
+         }
+      ]
    },
    {
       "name": "Rodrigues",
       "isoCode": "RO",
-      "countryCode": "MU"
+      "countryCode": "MU",
+      "locales": [
+         {
+            "AR": "رودريغيز"
+         }
+      ]
    },
    {
       "name": "Rivière du Rempart District",
       "isoCode": "RR",
-      "countryCode": "MU"
+      "countryCode": "MU",
+      "locales": [
+         {
+            "AR": "منطقة ريفيير دو ريمبارت"
+         }
+      ]
    },
    {
       "name": "Savanne District",
       "isoCode": "SA",
-      "countryCode": "MU"
+      "countryCode": "MU",
+      "locales": [
+         {
+            "AR": "منطقة سافان"
+         }
+      ]
    },
    {
       "name": "Vacoas-Phoenix",
       "isoCode": "VP",
-      "countryCode": "MU"
+      "countryCode": "MU",
+      "locales": [
+         {
+            "AR": "فاكوس-فينيكس"
+         }
+      ]
    }
 ]

@@ -4,335 +4,575 @@
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "54.42070000",
-      "longitude": "30.29090000"
+      "longitude": "30.29090000",
+      "locales": [
+         {
+            "AR": "بالباسافا"
+         }
+      ]
    },
    {
       "name": "Baran’",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "54.47840000",
-      "longitude": "30.31590000"
+      "longitude": "30.31590000",
+      "locales": [
+         {
+            "AR": "باران"
+         }
+      ]
    },
    {
       "name": "Braslaw",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "55.64130000",
-      "longitude": "27.04180000"
+      "longitude": "27.04180000",
+      "locales": [
+         {
+            "AR": "براسلاف"
+         }
+      ]
    },
    {
       "name": "Braslawski Rayon",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "55.55972000",
-      "longitude": "27.00000000"
+      "longitude": "27.00000000",
+      "locales": [
+         {
+            "AR": "براسلافسكي رايون"
+         }
+      ]
    },
    {
       "name": "Byahoml’",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "54.73160000",
-      "longitude": "28.05770000"
+      "longitude": "28.05770000",
+      "locales": [
+         {
+            "AR": "بياهومل"
+         }
+      ]
    },
    {
       "name": "Byeshankovitski Rayon",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "55.00000000",
-      "longitude": "29.50000000"
+      "longitude": "29.50000000",
+      "locales": [
+         {
+            "AR": "بيشانكوفيتسكي رايون"
+         }
+      ]
    },
    {
       "name": "Chashniki",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "54.85840000",
-      "longitude": "29.16080000"
+      "longitude": "29.16080000",
+      "locales": [
+         {
+            "AR": "تشاشنيكي"
+         }
+      ]
    },
    {
       "name": "Chashnitski Rayon",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "54.75000000",
-      "longitude": "29.25000000"
+      "longitude": "29.25000000",
+      "locales": [
+         {
+            "AR": "تشاشنيتسكي رايون"
+         }
+      ]
    },
    {
       "name": "Dokshytski Rayon",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "54.83333000",
-      "longitude": "27.91667000"
+      "longitude": "27.91667000",
+      "locales": [
+         {
+            "AR": "دوكشيتسكي رايون"
+         }
+      ]
    },
    {
       "name": "Dokshytsy",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "54.89180000",
-      "longitude": "27.76670000"
+      "longitude": "27.76670000",
+      "locales": [
+         {
+            "AR": "دوكشيتسي"
+         }
+      ]
    },
    {
       "name": "Druya",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "55.79060000",
-      "longitude": "27.45050000"
+      "longitude": "27.45050000",
+      "locales": [
+         {
+            "AR": "درويا"
+         }
+      ]
    },
    {
       "name": "Dubrowna",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "54.57160000",
-      "longitude": "30.69100000"
+      "longitude": "30.69100000",
+      "locales": [
+         {
+            "AR": "دوبرونا"
+         }
+      ]
    },
    {
       "name": "Dzisna",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "55.56760000",
-      "longitude": "28.20760000"
+      "longitude": "28.20760000",
+      "locales": [
+         {
+            "AR": "دزيسنا"
+         }
+      ]
    },
    {
       "name": "Haradok",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "55.46240000",
-      "longitude": "29.98450000"
+      "longitude": "29.98450000",
+      "locales": [
+         {
+            "AR": "هارادوك"
+         }
+      ]
    },
    {
       "name": "Haradotski Rayon",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "55.66667000",
-      "longitude": "30.16667000"
+      "longitude": "30.16667000",
+      "locales": [
+         {
+            "AR": "هارادوتسكي رايون"
+         }
+      ]
    },
    {
       "name": "Hlybokaye",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "55.13840000",
-      "longitude": "27.69050000"
+      "longitude": "27.69050000",
+      "locales": [
+         {
+            "AR": "هليبوكاي"
+         }
+      ]
    },
    {
       "name": "Hlybotski Rayon",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "55.16667000",
-      "longitude": "27.83333000"
+      "longitude": "27.83333000",
+      "locales": [
+         {
+            "AR": "هليبوتسكي رايون"
+         }
+      ]
    },
    {
       "name": "Kokhanava",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "54.46110000",
-      "longitude": "30.00180000"
+      "longitude": "30.00180000",
+      "locales": [
+         {
+            "AR": "كوكانافا"
+         }
+      ]
    },
    {
       "name": "Konstantinovo",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "54.65930000",
-      "longitude": "29.26840000"
+      "longitude": "29.26840000",
+      "locales": [
+         {
+            "AR": "كونستانتينوفو"
+         }
+      ]
    },
    {
       "name": "Lyepyel’",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "54.88140000",
-      "longitude": "28.69900000"
+      "longitude": "28.69900000",
+      "locales": [
+         {
+            "AR": "ليبيل"
+         }
+      ]
    },
    {
       "name": "Lyepyel’ski Rayon",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "54.83333000",
-      "longitude": "28.66667000"
+      "longitude": "28.66667000",
+      "locales": [
+         {
+            "AR": "ليبيلسكي رايون"
+         }
+      ]
    },
    {
       "name": "Lyntupy",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "55.05160000",
-      "longitude": "26.31030000"
+      "longitude": "26.31030000",
+      "locales": [
+         {
+            "AR": "لينتوبي"
+         }
+      ]
    },
    {
       "name": "Lyozna",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "55.02470000",
-      "longitude": "30.79700000"
+      "longitude": "30.79700000",
+      "locales": [
+         {
+            "AR": "ليوزنا"
+         }
+      ]
    },
    {
       "name": "Lyoznyenski Rayon",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "55.00000000",
-      "longitude": "30.66667000"
+      "longitude": "30.66667000",
+      "locales": [
+         {
+            "AR": "ليوزنينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Mosar",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "55.22320000",
-      "longitude": "27.46090000"
+      "longitude": "27.46090000",
+      "locales": [
+         {
+            "AR": "موسار"
+         }
+      ]
    },
    {
       "name": "Myorski Rayon",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "55.58333000",
-      "longitude": "27.83333000"
+      "longitude": "27.83333000",
+      "locales": [
+         {
+            "AR": "ميورسكي رايون"
+         }
+      ]
    },
    {
       "name": "Myory",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "55.62220000",
-      "longitude": "27.62810000"
+      "longitude": "27.62810000",
+      "locales": [
+         {
+            "AR": "ميوري"
+         }
+      ]
    },
    {
       "name": "Navapolatsk",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "55.53180000",
-      "longitude": "28.59870000"
+      "longitude": "28.59870000",
+      "locales": [
+         {
+            "AR": "نافابولاتسك"
+         }
+      ]
    },
    {
       "name": "Novolukoml’",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "54.66192000",
-      "longitude": "29.15016000"
+      "longitude": "29.15016000",
+      "locales": [
+         {
+            "AR": "نوفولوكومل"
+         }
+      ]
    },
    {
       "name": "Orsha",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "54.50810000",
-      "longitude": "30.41720000"
+      "longitude": "30.41720000",
+      "locales": [
+         {
+            "AR": "أورشا"
+         }
+      ]
    },
    {
       "name": "Osveya",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "56.01470000",
-      "longitude": "28.11049000"
+      "longitude": "28.11049000",
+      "locales": [
+         {
+            "AR": "أوسفيا"
+         }
+      ]
    },
    {
       "name": "Pastavy",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "55.11676000",
-      "longitude": "26.83263000"
+      "longitude": "26.83263000",
+      "locales": [
+         {
+            "AR": "باستافي"
+         }
+      ]
    },
    {
       "name": "Pastawski Rayon",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "55.08333000",
-      "longitude": "26.91667000"
+      "longitude": "26.91667000",
+      "locales": [
+         {
+            "AR": "باستاوسكي رايون"
+         }
+      ]
    },
    {
       "name": "Polatsk",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "55.48790000",
-      "longitude": "28.78560000"
+      "longitude": "28.78560000",
+      "locales": [
+         {
+            "AR": "بولاتسك"
+         }
+      ]
    },
    {
       "name": "Polatski Rayon",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "55.58333000",
-      "longitude": "29.00000000"
+      "longitude": "29.00000000",
+      "locales": [
+         {
+            "AR": "بولاتسكي رايون"
+         }
+      ]
    },
    {
       "name": "Rasonski Rayon",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "55.83333000",
-      "longitude": "28.91667000"
+      "longitude": "28.91667000",
+      "locales": [
+         {
+            "AR": "راسونسكي رايون"
+         }
+      ]
    },
    {
       "name": "Rasony",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "55.90580000",
-      "longitude": "28.81350000"
+      "longitude": "28.81350000",
+      "locales": [
+         {
+            "AR": "راسوني"
+         }
+      ]
    },
    {
       "name": "Sharkawshchyna",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "55.36890000",
-      "longitude": "27.46860000"
+      "longitude": "27.46860000",
+      "locales": [
+         {
+            "AR": "شاركوششينا"
+         }
+      ]
    },
    {
       "name": "Sharkawshchynski Rayon",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "55.41667000",
-      "longitude": "27.41667000"
+      "longitude": "27.41667000",
+      "locales": [
+         {
+            "AR": "شاركاوشتشينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Shumilinski Rayon",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "55.33333000",
-      "longitude": "29.50000000"
+      "longitude": "29.50000000",
+      "locales": [
+         {
+            "AR": "شوميلينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Syanno",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "54.81080000",
-      "longitude": "29.70860000"
+      "longitude": "29.70860000",
+      "locales": [
+         {
+            "AR": "سيانو"
+         }
+      ]
    },
    {
       "name": "Syennyenski Rayon",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "54.83333000",
-      "longitude": "29.83333000"
+      "longitude": "29.83333000",
+      "locales": [
+         {
+            "AR": "سينينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Talachyn",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "54.40870000",
-      "longitude": "29.69550000"
+      "longitude": "29.69550000",
+      "locales": [
+         {
+            "AR": "تالاتشين"
+         }
+      ]
    },
    {
       "name": "Ushachy",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "55.17900000",
-      "longitude": "28.61580000"
+      "longitude": "28.61580000",
+      "locales": [
+         {
+            "AR": "أوشاتشي"
+         }
+      ]
    },
    {
       "name": "Vidzy",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "55.39450000",
-      "longitude": "26.63050000"
+      "longitude": "26.63050000",
+      "locales": [
+         {
+            "AR": "فيدزي"
+         }
+      ]
    },
    {
       "name": "Vitebsk",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "55.19040000",
-      "longitude": "30.20490000"
+      "longitude": "30.20490000",
+      "locales": [
+         {
+            "AR": "فيتيبسك"
+         }
+      ]
    },
    {
       "name": "Vyerkhnyadzvinsk",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "55.77770000",
-      "longitude": "27.93890000"
+      "longitude": "27.93890000",
+      "locales": [
+         {
+            "AR": "فيرخنيادزفينسك"
+         }
+      ]
    },
    {
       "name": "Vyerkhnyadzvinski Rayon",
       "countryCode": "BY",
       "stateCode": "VI",
       "latitude": "55.75000000",
-      "longitude": "28.16667000"
+      "longitude": "28.16667000",
+      "locales": [
+         {
+            "AR": "فيرخنيادزفينسكي رايون"
+         }
+      ]
    }
 ]

@@ -2,16 +2,31 @@
    {
       "name": "Juan Griego",
       "countryCode": "VE",
-      "stateCode": "O"
+      "stateCode": "O",
+      "locales": [
+         {
+            "AR": "خوان جريجو"
+         }
+      ]
    },
    {
       "name": "La Asunción",
       "countryCode": "VE",
-      "stateCode": "O"
+      "stateCode": "O",
+      "locales": [
+         {
+            "AR": "لا أسونسيون"
+         }
+      ]
    },
    {
       "name": "Porlamar",
       "countryCode": "VE",
-      "stateCode": "O"
+      "stateCode": "O",
+      "locales": [
+         {
+            "AR": "بورلامار"
+         }
+      ]
    }
 ]

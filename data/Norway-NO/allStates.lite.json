@@ -2,106 +2,211 @@
    {
       "name": "Østfold",
       "isoCode": "01",
-      "countryCode": "NO"
+      "countryCode": "NO",
+      "locales": [
+         {
+            "AR": "أوستفولد"
+         }
+      ]
    },
    {
       "name": "Akershus",
       "isoCode": "02",
-      "countryCode": "NO"
+      "countryCode": "NO",
+      "locales": [
+         {
+            "AR": "آكيرشوس"
+         }
+      ]
    },
    {
       "name": "Oslo",
       "isoCode": "03",
-      "countryCode": "NO"
+      "countryCode": "NO",
+      "locales": [
+         {
+            "AR": "أوسلو"
+         }
+      ]
    },
    {
       "name": "Hedmark",
       "isoCode": "04",
-      "countryCode": "NO"
+      "countryCode": "NO",
+      "locales": [
+         {
+            "AR": "هيدمارك"
+         }
+      ]
    },
    {
       "name": "Oppland",
       "isoCode": "05",
-      "countryCode": "NO"
+      "countryCode": "NO",
+      "locales": [
+         {
+            "AR": "أوبلاند"
+         }
+      ]
    },
    {
       "name": "Buskerud",
       "isoCode": "06",
-      "countryCode": "NO"
+      "countryCode": "NO",
+      "locales": [
+         {
+            "AR": "بوسكيرود"
+         }
+      ]
    },
    {
       "name": "Vestfold",
       "isoCode": "07",
-      "countryCode": "NO"
+      "countryCode": "NO",
+      "locales": [
+         {
+            "AR": "فيستفولد"
+         }
+      ]
    },
    {
       "name": "Telemark",
       "isoCode": "08",
-      "countryCode": "NO"
+      "countryCode": "NO",
+      "locales": [
+         {
+            "AR": "تيليمارك"
+         }
+      ]
    },
    {
       "name": "Vest-Agder",
       "isoCode": "10",
-      "countryCode": "NO"
+      "countryCode": "NO",
+      "locales": [
+         {
+            "AR": "سترة أغدر"
+         }
+      ]
    },
    {
       "name": "Rogaland",
       "isoCode": "11",
-      "countryCode": "NO"
+      "countryCode": "NO",
+      "locales": [
+         {
+            "AR": "روجالاند"
+         }
+      ]
    },
    {
       "name": "Hordaland",
       "isoCode": "12",
-      "countryCode": "NO"
+      "countryCode": "NO",
+      "locales": [
+         {
+            "AR": "هوردالاند"
+         }
+      ]
    },
    {
       "name": "Sogn og Fjordane",
       "isoCode": "14",
-      "countryCode": "NO"
+      "countryCode": "NO",
+      "locales": [
+         {
+            "AR": "سوغن أوغ فيوردان"
+         }
+      ]
    },
    {
       "name": "Møre og Romsdal",
       "isoCode": "15",
-      "countryCode": "NO"
+      "countryCode": "NO",
+      "locales": [
+         {
+            "AR": "المزيد ورومسدال"
+         }
+      ]
    },
    {
       "name": "Sør-Trøndelag",
       "isoCode": "16",
-      "countryCode": "NO"
+      "countryCode": "NO",
+      "locales": [
+         {
+            "AR": "سور ترونديلاغ"
+         }
+      ]
    },
    {
       "name": "Nord-Trøndelag",
       "isoCode": "17",
-      "countryCode": "NO"
+      "countryCode": "NO",
+      "locales": [
+         {
+            "AR": "نورد ترونديلاغ"
+         }
+      ]
    },
    {
       "name": "Nordland",
       "isoCode": "18",
-      "countryCode": "NO"
+      "countryCode": "NO",
+      "locales": [
+         {
+            "AR": "نوردلاند"
+         }
+      ]
    },
    {
       "name": "Troms",
       "isoCode": "19",
-      "countryCode": "NO"
+      "countryCode": "NO",
+      "locales": [
+         {
+            "AR": "ترومس"
+         }
+      ]
    },
    {
       "name": "Finnmark",
       "isoCode": "20",
-      "countryCode": "NO"
+      "countryCode": "NO",
+      "locales": [
+         {
+            "AR": "فينمارك"
+         }
+      ]
    },
    {
       "name": "Svalbard",
       "isoCode": "21",
-      "countryCode": "NO"
+      "countryCode": "NO",
+      "locales": [
+         {
+            "AR": "سفالبارد"
+         }
+      ]
    },
    {
       "name": "Jan Mayen",
       "isoCode": "22",
-      "countryCode": "NO"
+      "countryCode": "NO",
+      "locales": [
+         {
+            "AR": "جان ماين"
+         }
+      ]
    },
    {
       "name": "Trøndelag",
       "isoCode": "50",
-      "countryCode": "NO"
+      "countryCode": "NO",
+      "locales": [
+         {
+            "AR": "ترونديلاغ"
+         }
+      ]
    }
 ]

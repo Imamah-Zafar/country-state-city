@@ -4,34 +4,59 @@
       "countryCode": "NI",
       "stateCode": "ES",
       "latitude": "13.36502000",
-      "longitude": "-86.39846000"
+      "longitude": "-86.39846000",
+      "locales": [
+         {
+            "AR": "كونديجا"
+         }
+      ]
    },
    {
       "name": "Estelí",
       "countryCode": "NI",
       "stateCode": "ES",
       "latitude": "13.09185000",
-      "longitude": "-86.35384000"
+      "longitude": "-86.35384000",
+      "locales": [
+         {
+            "AR": "إستيلي"
+         }
+      ]
    },
    {
       "name": "La Trinidad",
       "countryCode": "NI",
       "stateCode": "ES",
       "latitude": "12.96881000",
-      "longitude": "-86.23534000"
+      "longitude": "-86.23534000",
+      "locales": [
+         {
+            "AR": "لا ترينيداد"
+         }
+      ]
    },
    {
       "name": "Pueblo Nuevo",
       "countryCode": "NI",
       "stateCode": "ES",
       "latitude": "13.37984000",
-      "longitude": "-86.48075000"
+      "longitude": "-86.48075000",
+      "locales": [
+         {
+            "AR": "بويبلو نويفو"
+         }
+      ]
    },
    {
       "name": "San Juan de Limay",
       "countryCode": "NI",
       "stateCode": "ES",
       "latitude": "13.17603000",
-      "longitude": "-86.61234000"
+      "longitude": "-86.61234000",
+      "locales": [
+         {
+            "AR": "سان خوان دي ليماي"
+         }
+      ]
    }
 ]

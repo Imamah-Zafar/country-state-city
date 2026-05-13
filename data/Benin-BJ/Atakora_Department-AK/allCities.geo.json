@@ -4,20 +4,35 @@
       "countryCode": "BJ",
       "stateCode": "AK",
       "latitude": "10.56583000",
-      "longitude": "1.72444000"
+      "longitude": "1.72444000",
+      "locales": [
+         {
+            "AR": "جيلمارو"
+         }
+      ]
    },
    {
       "name": "Natitingou",
       "countryCode": "BJ",
       "stateCode": "AK",
       "latitude": "10.30416000",
-      "longitude": "1.37962000"
+      "longitude": "1.37962000",
+      "locales": [
+         {
+            "AR": "ناتيتنغو"
+         }
+      ]
    },
    {
       "name": "Tanguieta",
       "countryCode": "BJ",
       "stateCode": "AK",
       "latitude": "11.03621000",
-      "longitude": "1.41757000"
+      "longitude": "1.41757000",
+      "locales": [
+         {
+            "AR": "تانجويتا"
+         }
+      ]
    }
 ]

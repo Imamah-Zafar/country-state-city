@@ -2,6 +2,11 @@
    {
       "name": "Rosoman",
       "countryCode": "MK",
-      "stateCode": "67"
+      "stateCode": "67",
+      "locales": [
+         {
+            "AR": "روسومان"
+         }
+      ]
    }
 ]

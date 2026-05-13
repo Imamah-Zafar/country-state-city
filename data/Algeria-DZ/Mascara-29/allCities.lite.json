@@ -2,21 +2,41 @@
    {
       "name": "Bou Hanifia el Hamamat",
       "countryCode": "DZ",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "بو حنيفية الحمامات"
+         }
+      ]
    },
    {
       "name": "Mascara",
       "countryCode": "DZ",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "ماسكارا"
+         }
+      ]
    },
    {
       "name": "Oued el Abtal",
       "countryCode": "DZ",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "وادي الابطال"
+         }
+      ]
    },
    {
       "name": "Sig",
       "countryCode": "DZ",
-      "stateCode": "29"
+      "stateCode": "29",
+      "locales": [
+         {
+            "AR": "سيج"
+         }
+      ]
    }
 ]

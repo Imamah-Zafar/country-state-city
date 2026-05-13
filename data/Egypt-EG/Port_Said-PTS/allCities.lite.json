@@ -2,6 +2,11 @@
    {
       "name": "Port Said",
       "countryCode": "EG",
-      "stateCode": "PTS"
+      "stateCode": "PTS",
+      "locales": [
+         {
+            "AR": "بورسعيد"
+         }
+      ]
    }
 ]

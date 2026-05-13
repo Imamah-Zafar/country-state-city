@@ -4,181 +4,311 @@
       "countryCode": "MA",
       "stateCode": "KHN",
       "latitude": "33.16139000",
-      "longitude": "-5.84626000"
+      "longitude": "-5.84626000",
+      "locales": [
+         {
+            "AR": "اجيلموس"
+         }
+      ]
    },
    {
       "name": "Al Fqih Ben Çalah",
       "countryCode": "MA",
       "stateCode": "KHN",
       "latitude": "32.50213000",
-      "longitude": "-6.68771000"
+      "longitude": "-6.68771000",
+      "locales": [
+         {
+            "AR": "الفقيه بن شالة"
+         }
+      ]
    },
    {
       "name": "Azilal",
       "countryCode": "MA",
       "stateCode": "KHN",
       "latitude": "31.96156000",
-      "longitude": "-6.57109000"
+      "longitude": "-6.57109000",
+      "locales": [
+         {
+            "AR": "أزيلال"
+         }
+      ]
    },
    {
       "name": "Azilal Province",
       "countryCode": "MA",
       "stateCode": "KHN",
       "latitude": "31.91667000",
-      "longitude": "-6.50000000"
+      "longitude": "-6.50000000",
+      "locales": [
+         {
+            "AR": "ولاية أزيلال"
+         }
+      ]
    },
    {
       "name": "Beni Mellal",
       "countryCode": "MA",
       "stateCode": "KHN",
       "latitude": "32.33725000",
-      "longitude": "-6.34983000"
+      "longitude": "-6.34983000",
+      "locales": [
+         {
+            "AR": "بني ملال"
+         }
+      ]
    },
    {
       "name": "Beni-Mellal",
       "countryCode": "MA",
       "stateCode": "KHN",
       "latitude": "32.50000000",
-      "longitude": "-6.33333000"
+      "longitude": "-6.33333000",
+      "locales": [
+         {
+            "AR": "بني ملال"
+         }
+      ]
    },
    {
       "name": "Boujniba",
       "countryCode": "MA",
       "stateCode": "KHN",
       "latitude": "32.90046000",
-      "longitude": "-6.77464000"
+      "longitude": "-6.77464000",
+      "locales": [
+         {
+            "AR": "بوجنيبة"
+         }
+      ]
    },
    {
       "name": "Bzou",
       "countryCode": "MA",
       "stateCode": "KHN",
       "latitude": "32.09171000",
-      "longitude": "-7.04786000"
+      "longitude": "-7.04786000",
+      "locales": [
+         {
+            "AR": "بزو"
+         }
+      ]
    },
    {
       "name": "Dar Ould Zidouh",
       "countryCode": "MA",
       "stateCode": "KHN",
       "latitude": "32.31247000",
-      "longitude": "-6.90494000"
+      "longitude": "-6.90494000",
+      "locales": [
+         {
+            "AR": "دار ولد زيدوه"
+         }
+      ]
    },
    {
       "name": "Demnate",
       "countryCode": "MA",
       "stateCode": "KHN",
       "latitude": "31.73443000",
-      "longitude": "-7.00505000"
+      "longitude": "-7.00505000",
+      "locales": [
+         {
+            "AR": "دمنات"
+         }
+      ]
    },
    {
       "name": "El Ksiba",
       "countryCode": "MA",
       "stateCode": "KHN",
       "latitude": "32.57286000",
-      "longitude": "-6.01947000"
+      "longitude": "-6.01947000",
+      "locales": [
+         {
+            "AR": "القصيبة"
+         }
+      ]
    },
    {
       "name": "Fquih Ben Salah Province",
       "countryCode": "MA",
       "stateCode": "KHN",
       "latitude": "32.50108000",
-      "longitude": "-6.68415000"
+      "longitude": "-6.68415000",
+      "locales": [
+         {
+            "AR": "ولاية الفقيه بن صالح"
+         }
+      ]
    },
    {
       "name": "Ifrane",
       "countryCode": "MA",
       "stateCode": "KHN",
       "latitude": "31.70217000",
-      "longitude": "-6.34940000"
+      "longitude": "-6.34940000",
+      "locales": [
+         {
+            "AR": "إفران"
+         }
+      ]
    },
    {
       "name": "Isseksi",
       "countryCode": "MA",
       "stateCode": "KHN",
       "latitude": "32.22981000",
-      "longitude": "-6.27661000"
+      "longitude": "-6.27661000",
+      "locales": [
+         {
+            "AR": "إيسيكسي"
+         }
+      ]
    },
    {
       "name": "Itzer",
       "countryCode": "MA",
       "stateCode": "KHN",
       "latitude": "32.87830000",
-      "longitude": "-5.05150000"
+      "longitude": "-5.05150000",
+      "locales": [
+         {
+            "AR": "إيتزر"
+         }
+      ]
    },
    {
       "name": "Kasba Tadla",
       "countryCode": "MA",
       "stateCode": "KHN",
       "latitude": "32.59770000",
-      "longitude": "-6.26844000"
+      "longitude": "-6.26844000",
+      "locales": [
+         {
+            "AR": "قصبة تادلة"
+         }
+      ]
    },
    {
       "name": "Kerrouchen",
       "countryCode": "MA",
       "stateCode": "KHN",
       "latitude": "32.79639000",
-      "longitude": "-5.31880000"
+      "longitude": "-5.31880000",
+      "locales": [
+         {
+            "AR": "كيروشين"
+         }
+      ]
    },
    {
       "name": "Khenifra",
       "countryCode": "MA",
       "stateCode": "KHN",
       "latitude": "32.93333000",
-      "longitude": "-5.66667000"
+      "longitude": "-5.66667000",
+      "locales": [
+         {
+            "AR": "خنيفرة"
+         }
+      ]
    },
    {
       "name": "Khouribga",
       "countryCode": "MA",
       "stateCode": "KHN",
       "latitude": "32.88108000",
-      "longitude": "-6.90630000"
+      "longitude": "-6.90630000",
+      "locales": [
+         {
+            "AR": "خريبكة"
+         }
+      ]
    },
    {
       "name": "Khouribga Province",
       "countryCode": "MA",
       "stateCode": "KHN",
       "latitude": "32.93333000",
-      "longitude": "-6.60000000"
+      "longitude": "-6.60000000",
+      "locales": [
+         {
+            "AR": "ولاية خريبكة"
+         }
+      ]
    },
    {
       "name": "Midelt",
       "countryCode": "MA",
       "stateCode": "KHN",
       "latitude": "32.68520000",
-      "longitude": "-4.74512000"
+      "longitude": "-4.74512000",
+      "locales": [
+         {
+            "AR": "ميدلت"
+         }
+      ]
    },
    {
       "name": "Ouaoula",
       "countryCode": "MA",
       "stateCode": "KHN",
       "latitude": "31.87000000",
-      "longitude": "-6.75000000"
+      "longitude": "-6.75000000",
+      "locales": [
+         {
+            "AR": "واولا"
+         }
+      ]
    },
    {
       "name": "Oued Zem",
       "countryCode": "MA",
       "stateCode": "KHN",
       "latitude": "32.86270000",
-      "longitude": "-6.57359000"
+      "longitude": "-6.57359000",
+      "locales": [
+         {
+            "AR": "واد زم"
+         }
+      ]
    },
    {
       "name": "Sidi Jaber",
       "countryCode": "MA",
       "stateCode": "KHN",
       "latitude": "32.38952000",
-      "longitude": "-6.42095000"
+      "longitude": "-6.42095000",
+      "locales": [
+         {
+            "AR": "سيدي جابر"
+         }
+      ]
    },
    {
       "name": "Timoulilt",
       "countryCode": "MA",
       "stateCode": "KHN",
       "latitude": "32.20368000",
-      "longitude": "-6.46660000"
+      "longitude": "-6.46660000",
+      "locales": [
+         {
+            "AR": "تيموليلت"
+         }
+      ]
    },
    {
       "name": "Zawyat ech Cheïkh",
       "countryCode": "MA",
       "stateCode": "KHN",
       "latitude": "32.64445000",
-      "longitude": "-5.91826000"
+      "longitude": "-5.91826000",
+      "locales": [
+         {
+            "AR": "زاوية الشيخ"
+         }
+      ]
    }
 ]

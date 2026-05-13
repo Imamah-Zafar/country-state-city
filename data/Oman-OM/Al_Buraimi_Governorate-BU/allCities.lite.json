@@ -2,6 +2,11 @@
    {
       "name": "Al Buraymī",
       "countryCode": "OM",
-      "stateCode": "BU"
+      "stateCode": "BU",
+      "locales": [
+         {
+            "AR": "البريمي"
+         }
+      ]
    }
 ]

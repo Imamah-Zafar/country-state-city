@@ -2,11 +2,21 @@
    {
       "name": "Parika",
       "countryCode": "GY",
-      "stateCode": "ES"
+      "stateCode": "ES",
+      "locales": [
+         {
+            "AR": "باريكا"
+         }
+      ]
    },
    {
       "name": "Vreed-en-Hoop",
       "countryCode": "GY",
-      "stateCode": "ES"
+      "stateCode": "ES",
+      "locales": [
+         {
+            "AR": "فريد أون هوب"
+         }
+      ]
    }
 ]

@@ -4,34 +4,59 @@
       "countryCode": "SI",
       "stateCode": "080",
       "latitude": "46.61889000",
-      "longitude": "16.15028000"
+      "longitude": "16.15028000",
+      "locales": [
+         {
+            "AR": "باكوفسي"
+         }
+      ]
    },
    {
       "name": "Krog",
       "countryCode": "SI",
       "stateCode": "080",
       "latitude": "46.63806000",
-      "longitude": "16.14139000"
+      "longitude": "16.14139000",
+      "locales": [
+         {
+            "AR": "كروغ"
+         }
+      ]
    },
    {
       "name": "Murska Sobota",
       "countryCode": "SI",
       "stateCode": "080",
       "latitude": "46.66250000",
-      "longitude": "16.16639000"
+      "longitude": "16.16639000",
+      "locales": [
+         {
+            "AR": "مورسكا سوبوتا"
+         }
+      ]
    },
    {
       "name": "Rakičan",
       "countryCode": "SI",
       "stateCode": "080",
       "latitude": "46.65167000",
-      "longitude": "16.20417000"
+      "longitude": "16.20417000",
+      "locales": [
+         {
+            "AR": "راكيتشان"
+         }
+      ]
    },
    {
       "name": "Černelavci",
       "countryCode": "SI",
       "stateCode": "080",
       "latitude": "46.66667000",
-      "longitude": "16.13333000"
+      "longitude": "16.13333000",
+      "locales": [
+         {
+            "AR": "تشيرنيلافسي"
+         }
+      ]
    }
 ]

@@ -2,26 +2,51 @@
    {
       "name": "El Rosario",
       "countryCode": "SV",
-      "stateCode": "PA"
+      "stateCode": "PA",
+      "locales": [
+         {
+            "AR": "إل روزاريو"
+         }
+      ]
    },
    {
       "name": "Olocuilta",
       "countryCode": "SV",
-      "stateCode": "PA"
+      "stateCode": "PA",
+      "locales": [
+         {
+            "AR": "أولوكويلتا"
+         }
+      ]
    },
    {
       "name": "San Pedro Masahuat",
       "countryCode": "SV",
-      "stateCode": "PA"
+      "stateCode": "PA",
+      "locales": [
+         {
+            "AR": "سان بيدرو ماساهوات"
+         }
+      ]
    },
    {
       "name": "Santiago Nonualco",
       "countryCode": "SV",
-      "stateCode": "PA"
+      "stateCode": "PA",
+      "locales": [
+         {
+            "AR": "سانتياغو نونوالكو"
+         }
+      ]
    },
    {
       "name": "Zacatecoluca",
       "countryCode": "SV",
-      "stateCode": "PA"
+      "stateCode": "PA",
+      "locales": [
+         {
+            "AR": "زاكاتيكولوكا"
+         }
+      ]
    }
 ]

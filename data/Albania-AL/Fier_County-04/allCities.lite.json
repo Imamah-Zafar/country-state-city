@@ -2,66 +2,131 @@
    {
       "name": "Ballsh",
       "countryCode": "AL",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "بالش"
+         }
+      ]
    },
    {
       "name": "Bashkia Divjakë",
       "countryCode": "AL",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "باشكيا ديفجاكي"
+         }
+      ]
    },
    {
       "name": "Bashkia Fier",
       "countryCode": "AL",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "باشكيا فير"
+         }
+      ]
    },
    {
       "name": "Bashkia Mallakastër",
       "countryCode": "AL",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "باشكيا مالاكستر"
+         }
+      ]
    },
    {
       "name": "Bashkia Patos",
       "countryCode": "AL",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "باشكيا باتوس"
+         }
+      ]
    },
    {
       "name": "Divjakë",
       "countryCode": "AL",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "ديفجاكي"
+         }
+      ]
    },
    {
       "name": "Fier",
       "countryCode": "AL",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "ناري"
+         }
+      ]
    },
    {
       "name": "Fier-Çifçi",
       "countryCode": "AL",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "فيير-شيفتشي"
+         }
+      ]
    },
    {
       "name": "Lushnjë",
       "countryCode": "AL",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "لوشنجي"
+         }
+      ]
    },
    {
       "name": "Patos",
       "countryCode": "AL",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "باتوس"
+         }
+      ]
    },
    {
       "name": "Patos Fshat",
       "countryCode": "AL",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "باتوس فشات"
+         }
+      ]
    },
    {
       "name": "Roskovec",
       "countryCode": "AL",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "روسكوفيك"
+         }
+      ]
    },
    {
       "name": "Rrethi i Mallakastrës",
       "countryCode": "AL",
-      "stateCode": "04"
+      "stateCode": "04",
+      "locales": [
+         {
+            "AR": "Rrethi و Mallakastrës"
+         }
+      ]
    }
 ]

@@ -2,36 +2,71 @@
    {
       "name": "Ad Dindar",
       "countryCode": "SD",
-      "stateCode": "SI"
+      "stateCode": "SI",
+      "locales": [
+         {
+            "AR": "الديندار"
+         }
+      ]
    },
    {
       "name": "As Sūkī",
       "countryCode": "SD",
-      "stateCode": "SI"
+      "stateCode": "SI",
+      "locales": [
+         {
+            "AR": "كما سوكي"
+         }
+      ]
    },
    {
       "name": "Jalqani",
       "countryCode": "SD",
-      "stateCode": "SI"
+      "stateCode": "SI",
+      "locales": [
+         {
+            "AR": "الجلقاني"
+         }
+      ]
    },
    {
       "name": "Kināna",
       "countryCode": "SD",
-      "stateCode": "SI"
+      "stateCode": "SI",
+      "locales": [
+         {
+            "AR": "كنانة"
+         }
+      ]
    },
    {
       "name": "Maiurno",
       "countryCode": "SD",
-      "stateCode": "SI"
+      "stateCode": "SI",
+      "locales": [
+         {
+            "AR": "مايورنو"
+         }
+      ]
    },
    {
       "name": "Singa",
       "countryCode": "SD",
-      "stateCode": "SI"
+      "stateCode": "SI",
+      "locales": [
+         {
+            "AR": "سينغا"
+         }
+      ]
    },
    {
       "name": "Sinnar",
       "countryCode": "SD",
-      "stateCode": "SI"
+      "stateCode": "SI",
+      "locales": [
+         {
+            "AR": "سنار"
+         }
+      ]
    }
 ]

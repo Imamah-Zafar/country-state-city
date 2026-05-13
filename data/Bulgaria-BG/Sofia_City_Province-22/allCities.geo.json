@@ -4,20 +4,35 @@
       "countryCode": "BG",
       "stateCode": "22",
       "latitude": "42.76667000",
-      "longitude": "23.56667000"
+      "longitude": "23.56667000",
+      "locales": [
+         {
+            "AR": "بوهوفو"
+         }
+      ]
    },
    {
       "name": "Sofia",
       "countryCode": "BG",
       "stateCode": "22",
       "latitude": "42.69751000",
-      "longitude": "23.32415000"
+      "longitude": "23.32415000",
+      "locales": [
+         {
+            "AR": "صوفيا"
+         }
+      ]
    },
    {
       "name": "Stolichna Obshtina",
       "countryCode": "BG",
       "stateCode": "22",
       "latitude": "42.68647000",
-      "longitude": "23.30561000"
+      "longitude": "23.30561000",
+      "locales": [
+         {
+            "AR": "ستوليتشنا أوبشتينا"
+         }
+      ]
    }
 ]

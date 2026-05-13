@@ -2,76 +2,151 @@
    {
       "name": "Al Abdiyah",
       "countryCode": "YE",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "العبدية"
+         }
+      ]
    },
    {
       "name": "Al Jubah",
       "countryCode": "YE",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "الجوبة"
+         }
+      ]
    },
    {
       "name": "Bidbadah",
       "countryCode": "YE",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "بدبادة"
+         }
+      ]
    },
    {
       "name": "Harib Al Qaramish",
       "countryCode": "YE",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "حارب القراميش"
+         }
+      ]
    },
    {
       "name": "Jabal Murad",
       "countryCode": "YE",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "جبل مراد"
+         }
+      ]
    },
    {
       "name": "Ma'rib",
       "countryCode": "YE",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "مأرب"
+         }
+      ]
    },
    {
       "name": "Mahliyah",
       "countryCode": "YE",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "محلية"
+         }
+      ]
    },
    {
       "name": "Majzar",
       "countryCode": "YE",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "مجزر"
+         }
+      ]
    },
    {
       "name": "Marib",
       "countryCode": "YE",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "مأرب"
+         }
+      ]
    },
    {
       "name": "Marib City",
       "countryCode": "YE",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "مدينة مأرب"
+         }
+      ]
    },
    {
       "name": "Medghal",
       "countryCode": "YE",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "مدغل"
+         }
+      ]
    },
    {
       "name": "Raghwan",
       "countryCode": "YE",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "رغوان"
+         }
+      ]
    },
    {
       "name": "Rahabah",
       "countryCode": "YE",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "رحبة"
+         }
+      ]
    },
    {
       "name": "Sirwah",
       "countryCode": "YE",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "صرواح"
+         }
+      ]
    },
    {
       "name": "Ḩarīb",
       "countryCode": "YE",
-      "stateCode": "MA"
+      "stateCode": "MA",
+      "locales": [
+         {
+            "AR": "حريب"
+         }
+      ]
    }
 ]

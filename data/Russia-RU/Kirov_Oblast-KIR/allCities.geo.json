@@ -4,622 +4,1067 @@
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.83333000",
-      "longitude": "53.25000000"
+      "longitude": "53.25000000",
+      "locales": [
+         {
+            "AR": "أفاناسييفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Arbazh",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "57.68041000",
-      "longitude": "48.30647000"
+      "longitude": "48.30647000",
+      "locales": [
+         {
+            "AR": "أربازة"
+         }
+      ]
    },
    {
       "name": "Arkul’",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "57.28085000",
-      "longitude": "50.04400000"
+      "longitude": "50.04400000",
+      "locales": [
+         {
+            "AR": "أركول"
+         }
+      ]
    },
    {
       "name": "Belaya Kholunitsa",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.84000000",
-      "longitude": "50.85278000"
+      "longitude": "50.85278000",
+      "locales": [
+         {
+            "AR": "بيلايا خولونيتسا"
+         }
+      ]
    },
    {
       "name": "Belorechensk",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.77251000",
-      "longitude": "52.29357000"
+      "longitude": "52.29357000",
+      "locales": [
+         {
+            "AR": "بيلوريتشينسك"
+         }
+      ]
    },
    {
       "name": "Bogorodskoye",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "57.82849000",
-      "longitude": "50.74856000"
+      "longitude": "50.74856000",
+      "locales": [
+         {
+            "AR": "بوجورودسكوي"
+         }
+      ]
    },
    {
       "name": "Chërnaya Kholunitsa",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.85115000",
-      "longitude": "51.71545000"
+      "longitude": "51.71545000",
+      "locales": [
+         {
+            "AR": "تشيرنايا خولونيتسا"
+         }
+      ]
    },
    {
       "name": "Darovskoy",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.76999000",
-      "longitude": "47.95642000"
+      "longitude": "47.95642000",
+      "locales": [
+         {
+            "AR": "داروفسكي"
+         }
+      ]
    },
    {
       "name": "Dem’yanovo",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "60.35111000",
-      "longitude": "47.08417000"
+      "longitude": "47.08417000",
+      "locales": [
+         {
+            "AR": "دميانوفو"
+         }
+      ]
    },
    {
       "name": "Dubrovka",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "59.22866000",
-      "longitude": "51.15578000"
+      "longitude": "51.15578000",
+      "locales": [
+         {
+            "AR": "دوبروفكا"
+         }
+      ]
    },
    {
       "name": "Falënki",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.36127000",
-      "longitude": "51.59461000"
+      "longitude": "51.59461000",
+      "locales": [
+         {
+            "AR": "فالينكي"
+         }
+      ]
    },
    {
       "name": "Falënskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.33333000",
-      "longitude": "51.58333000"
+      "longitude": "51.58333000",
+      "locales": [
+         {
+            "AR": "فالينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Kiknur",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "57.30341000",
-      "longitude": "47.20105000"
+      "longitude": "47.20105000",
+      "locales": [
+         {
+            "AR": "كيكنور"
+         }
+      ]
    },
    {
       "name": "Kiknurskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "57.33333000",
-      "longitude": "47.16667000"
+      "longitude": "47.16667000",
+      "locales": [
+         {
+            "AR": "كيكنورسكي رايون"
+         }
+      ]
    },
    {
       "name": "Kil’mez’",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "56.94389000",
-      "longitude": "51.06500000"
+      "longitude": "51.06500000",
+      "locales": [
+         {
+            "AR": "كلميز"
+         }
+      ]
    },
    {
       "name": "Kirov",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.59665000",
-      "longitude": "49.66007000"
+      "longitude": "49.66007000",
+      "locales": [
+         {
+            "AR": "كيروف"
+         }
+      ]
    },
    {
       "name": "Kirovo-Chepetsk",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.55386000",
-      "longitude": "50.03986000"
+      "longitude": "50.03986000",
+      "locales": [
+         {
+            "AR": "كيروفو تشيبيتسك"
+         }
+      ]
    },
    {
       "name": "Kirovo-Chepetskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.50000000",
-      "longitude": "50.00000000"
+      "longitude": "50.00000000",
+      "locales": [
+         {
+            "AR": "كيروفو تشيبيتسكي رايون"
+         }
+      ]
    },
    {
       "name": "Kirs",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "59.33882000",
-      "longitude": "52.24467000"
+      "longitude": "52.24467000",
+      "locales": [
+         {
+            "AR": "كيرس"
+         }
+      ]
    },
    {
       "name": "Kosino",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.41272000",
-      "longitude": "51.27819000"
+      "longitude": "51.27819000",
+      "locales": [
+         {
+            "AR": "كوسينو"
+         }
+      ]
    },
    {
       "name": "Kostino",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.90966000",
-      "longitude": "53.26907000"
+      "longitude": "53.26907000",
+      "locales": [
+         {
+            "AR": "كوستينو"
+         }
+      ]
    },
    {
       "name": "Kotel’nich",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.30890000",
-      "longitude": "48.34800000"
+      "longitude": "48.34800000",
+      "locales": [
+         {
+            "AR": "Kotel'nich"
+         }
+      ]
    },
    {
       "name": "Krasnaya Polyana",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "56.24204000",
-      "longitude": "51.14425000"
+      "longitude": "51.14425000",
+      "locales": [
+         {
+            "AR": "كراسنايا بوليانا"
+         }
+      ]
    },
    {
       "name": "Kumëny",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.10887000",
-      "longitude": "49.91614000"
+      "longitude": "49.91614000",
+      "locales": [
+         {
+            "AR": "كوميني"
+         }
+      ]
    },
    {
       "name": "Lal’sk",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "60.74146000",
-      "longitude": "47.58617000"
+      "longitude": "47.58617000",
+      "locales": [
+         {
+            "AR": "لالسك"
+         }
+      ]
    },
    {
       "name": "Leninskoye",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.31637000",
-      "longitude": "47.08856000"
+      "longitude": "47.08856000",
+      "locales": [
+         {
+            "AR": "لينينسكوي"
+         }
+      ]
    },
    {
       "name": "Lesnoy",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "59.78100000",
-      "longitude": "52.12838000"
+      "longitude": "52.12838000",
+      "locales": [
+         {
+            "AR": "ليسنوي"
+         }
+      ]
    },
    {
       "name": "Lesnyye Polyany",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "59.00314000",
-      "longitude": "52.41802000"
+      "longitude": "52.41802000",
+      "locales": [
+         {
+            "AR": "ليسنيي بولياني"
+         }
+      ]
    },
    {
       "name": "Luza",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "60.63081000",
-      "longitude": "47.25118000"
+      "longitude": "47.25118000",
+      "locales": [
+         {
+            "AR": "لوزا"
+         }
+      ]
    },
    {
       "name": "Luzskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "60.58333000",
-      "longitude": "47.25000000"
+      "longitude": "47.25000000",
+      "locales": [
+         {
+            "AR": "لوزسكي رايون"
+         }
+      ]
    },
    {
       "name": "Lyangasovo",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.51759000",
-      "longitude": "49.44718000"
+      "longitude": "49.44718000",
+      "locales": [
+         {
+            "AR": "ليانغاسوفو"
+         }
+      ]
    },
    {
       "name": "Malmyzh",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "56.52050000",
-      "longitude": "50.68180000"
+      "longitude": "50.68180000",
+      "locales": [
+         {
+            "AR": "مالميزة"
+         }
+      ]
    },
    {
       "name": "Malmyzhskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "56.58333000",
-      "longitude": "50.91667000"
+      "longitude": "50.91667000",
+      "locales": [
+         {
+            "AR": "مالميجسكي رايون"
+         }
+      ]
    },
    {
       "name": "Maromitsa",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "59.86828000",
-      "longitude": "48.01227000"
+      "longitude": "48.01227000",
+      "locales": [
+         {
+            "AR": "ماروميتسا"
+         }
+      ]
    },
    {
       "name": "Medvedok",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "57.38913000",
-      "longitude": "50.03510000"
+      "longitude": "50.03510000",
+      "locales": [
+         {
+            "AR": "ميدفيدوك"
+         }
+      ]
    },
    {
       "name": "Mirnyy",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.49333000",
-      "longitude": "47.65389000"
+      "longitude": "47.65389000",
+      "locales": [
+         {
+            "AR": "ميرني"
+         }
+      ]
    },
    {
       "name": "Murashi",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "59.39990000",
-      "longitude": "48.96150000"
+      "longitude": "48.96150000",
+      "locales": [
+         {
+            "AR": "موراشي"
+         }
+      ]
    },
    {
       "name": "Murashinskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "59.33333000",
-      "longitude": "48.75000000"
+      "longitude": "48.75000000",
+      "locales": [
+         {
+            "AR": "موراشينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Murygino",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.73831000",
-      "longitude": "49.45822000"
+      "longitude": "49.45822000",
+      "locales": [
+         {
+            "AR": "موريجينو"
+         }
+      ]
    },
    {
       "name": "Nagorsk",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "59.31722000",
-      "longitude": "50.80778000"
+      "longitude": "50.80778000",
+      "locales": [
+         {
+            "AR": "ناجورسك"
+         }
+      ]
    },
    {
       "name": "Nagorskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "59.50000000",
-      "longitude": "50.83333000"
+      "longitude": "50.83333000",
+      "locales": [
+         {
+            "AR": "ناجورسكي رايون"
+         }
+      ]
    },
    {
       "name": "Nema",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "57.50675000",
-      "longitude": "50.50115000"
+      "longitude": "50.50115000",
+      "locales": [
+         {
+            "AR": "نعمة"
+         }
+      ]
    },
    {
       "name": "Nemskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "57.50000000",
-      "longitude": "50.66667000"
+      "longitude": "50.66667000",
+      "locales": [
+         {
+            "AR": "نيمسكي رايون"
+         }
+      ]
    },
    {
       "name": "Nizhneivkino",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.19398000",
-      "longitude": "49.52137000"
+      "longitude": "49.52137000",
+      "locales": [
+         {
+            "AR": "نيجنيفكينو"
+         }
+      ]
    },
    {
       "name": "Nolinsk",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "57.55962000",
-      "longitude": "49.93629000"
+      "longitude": "49.93629000",
+      "locales": [
+         {
+            "AR": "نولينسك"
+         }
+      ]
    },
    {
       "name": "Nolinskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "57.58333000",
-      "longitude": "49.91667000"
+      "longitude": "49.91667000",
+      "locales": [
+         {
+            "AR": "نولينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Omutninsk",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.67001000",
-      "longitude": "52.19320000"
+      "longitude": "52.19320000",
+      "locales": [
+         {
+            "AR": "أوموتنينسك"
+         }
+      ]
    },
    {
       "name": "Oparino",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "59.85179000",
-      "longitude": "48.27826000"
+      "longitude": "48.27826000",
+      "locales": [
+         {
+            "AR": "أوبارينو"
+         }
+      ]
    },
    {
       "name": "Orichevskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.25000000",
-      "longitude": "48.75000000"
+      "longitude": "48.75000000",
+      "locales": [
+         {
+            "AR": "أوريتشيفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Orichi",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.40356000",
-      "longitude": "49.05719000"
+      "longitude": "49.05719000",
+      "locales": [
+         {
+            "AR": "اوريشي"
+         }
+      ]
    },
    {
       "name": "Orlov",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.53946000",
-      "longitude": "48.89173000"
+      "longitude": "48.89173000",
+      "locales": [
+         {
+            "AR": "أورلوف"
+         }
+      ]
    },
    {
       "name": "Orlovskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.66306000",
-      "longitude": "48.74222000"
+      "longitude": "48.74222000",
+      "locales": [
+         {
+            "AR": "أورلوفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Pasegovo",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.50602000",
-      "longitude": "49.51383000"
+      "longitude": "49.51383000",
+      "locales": [
+         {
+            "AR": "باسيجوفو"
+         }
+      ]
    },
    {
       "name": "Peskovka",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "59.04478000",
-      "longitude": "52.36057000"
+      "longitude": "52.36057000",
+      "locales": [
+         {
+            "AR": "بيسكوفكا"
+         }
+      ]
    },
    {
       "name": "Pinyug",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "60.25095000",
-      "longitude": "47.78425000"
+      "longitude": "47.78425000",
+      "locales": [
+         {
+            "AR": "بينيوج"
+         }
+      ]
    },
    {
       "name": "Pizhanka",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "57.46042000",
-      "longitude": "48.54200000"
+      "longitude": "48.54200000",
+      "locales": [
+         {
+            "AR": "بيزانكا"
+         }
+      ]
    },
    {
       "name": "Pizhanskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "57.41667000",
-      "longitude": "48.50000000"
+      "longitude": "48.50000000",
+      "locales": [
+         {
+            "AR": "بيزانسكي رايون"
+         }
+      ]
    },
    {
       "name": "Podosinovets",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "60.27758000",
-      "longitude": "47.06587000"
+      "longitude": "47.06587000",
+      "locales": [
+         {
+            "AR": "بودوسينوفيتس"
+         }
+      ]
    },
    {
       "name": "Podosinovskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "60.16667000",
-      "longitude": "47.33333000"
+      "longitude": "47.33333000",
+      "locales": [
+         {
+            "AR": "بودوسينوفسكي رايون"
+         }
+      ]
    },
    {
       "name": "Raduzhnyy",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.49899000",
-      "longitude": "49.64347000"
+      "longitude": "49.64347000",
+      "locales": [
+         {
+            "AR": "رادوزني"
+         }
+      ]
    },
    {
       "name": "Rudnichnyy",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "59.61702000",
-      "longitude": "52.47033000"
+      "longitude": "52.47033000",
+      "locales": [
+         {
+            "AR": "رودنيشني"
+         }
+      ]
    },
    {
       "name": "Sanchursk",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "56.94125000",
-      "longitude": "47.24987000"
+      "longitude": "47.24987000",
+      "locales": [
+         {
+            "AR": "سانشورسك"
+         }
+      ]
    },
    {
       "name": "Sanchurskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "57.00000000",
-      "longitude": "47.33333000"
+      "longitude": "47.33333000",
+      "locales": [
+         {
+            "AR": "سانشورسكي رايون"
+         }
+      ]
    },
    {
       "name": "Shabalinskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.33333000",
-      "longitude": "46.91667000"
+      "longitude": "46.91667000",
+      "locales": [
+         {
+            "AR": "شابالينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Slobodskoy",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.73222000",
-      "longitude": "50.17722000"
+      "longitude": "50.17722000",
+      "locales": [
+         {
+            "AR": "سلوبودسكوي"
+         }
+      ]
    },
    {
       "name": "Slobodskoy Rayon",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.75000000",
-      "longitude": "50.25000000"
+      "longitude": "50.25000000",
+      "locales": [
+         {
+            "AR": "سلوبودسكوي رايون"
+         }
+      ]
    },
    {
       "name": "Sosnovka",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "56.25496000",
-      "longitude": "51.28419000"
+      "longitude": "51.28419000",
+      "locales": [
+         {
+            "AR": "سوسنوفكا"
+         }
+      ]
    },
    {
       "name": "Sovetsk",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "57.58475000",
-      "longitude": "48.95844000"
+      "longitude": "48.95844000",
+      "locales": [
+         {
+            "AR": "سوفيتسك"
+         }
+      ]
    },
    {
       "name": "Sovetskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "57.58333000",
-      "longitude": "49.00000000"
+      "longitude": "49.00000000",
+      "locales": [
+         {
+            "AR": "سوفيتسكي رايون"
+         }
+      ]
    },
    {
       "name": "Sozimskiy",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "59.74178000",
-      "longitude": "52.24821000"
+      "longitude": "52.24821000",
+      "locales": [
+         {
+            "AR": "سوزيمسكي"
+         }
+      ]
    },
    {
       "name": "Strizhi",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.45758000",
-      "longitude": "49.28667000"
+      "longitude": "49.28667000",
+      "locales": [
+         {
+            "AR": "ستريزي"
+         }
+      ]
    },
    {
       "name": "Stulovo",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.72250000",
-      "longitude": "50.14389000"
+      "longitude": "50.14389000",
+      "locales": [
+         {
+            "AR": "ستولوفو"
+         }
+      ]
    },
    {
       "name": "Suna",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "57.83379000",
-      "longitude": "50.05884000"
+      "longitude": "50.05884000",
+      "locales": [
+         {
+            "AR": "سونا"
+         }
+      ]
    },
    {
       "name": "Sunskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "57.83333000",
-      "longitude": "50.00000000"
+      "longitude": "50.00000000",
+      "locales": [
+         {
+            "AR": "سانسكي رايون"
+         }
+      ]
    },
    {
       "name": "Svecha",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.27849000",
-      "longitude": "47.51636000"
+      "longitude": "47.51636000",
+      "locales": [
+         {
+            "AR": "سفيتشا"
+         }
+      ]
    },
    {
       "name": "Svetlopolyansk",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "59.41836000",
-      "longitude": "52.36045000"
+      "longitude": "52.36045000",
+      "locales": [
+         {
+            "AR": "سفيتلوبوليانسك"
+         }
+      ]
    },
    {
       "name": "Torfyanoy",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.49160000",
-      "longitude": "49.19786000"
+      "longitude": "49.19786000",
+      "locales": [
+         {
+            "AR": "تورفيانو"
+         }
+      ]
    },
    {
       "name": "Tuzha",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "57.60615000",
-      "longitude": "47.93597000"
+      "longitude": "47.93597000",
+      "locales": [
+         {
+            "AR": "توزا"
+         }
+      ]
    },
    {
       "name": "Uni",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "57.75100000",
-      "longitude": "51.49130000"
+      "longitude": "51.49130000",
+      "locales": [
+         {
+            "AR": "يوني"
+         }
+      ]
    },
    {
       "name": "Uninskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "57.66667000",
-      "longitude": "51.50000000"
+      "longitude": "51.50000000",
+      "locales": [
+         {
+            "AR": "أونينسكي رايون"
+         }
+      ]
    },
    {
       "name": "Urzhum",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "57.11412000",
-      "longitude": "49.99956000"
+      "longitude": "49.99956000",
+      "locales": [
+         {
+            "AR": "أورزوم"
+         }
+      ]
    },
    {
       "name": "Vakhrushi",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.68472000",
-      "longitude": "50.02611000"
+      "longitude": "50.02611000",
+      "locales": [
+         {
+            "AR": "فاكروشي"
+         }
+      ]
    },
    {
       "name": "Verkhoshizhem’ye",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.01097000",
-      "longitude": "49.10384000"
+      "longitude": "49.10384000",
+      "locales": [
+         {
+            "AR": "فيرخوشيزيمي"
+         }
+      ]
    },
    {
       "name": "Vostochnyy",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.78811000",
-      "longitude": "52.24513000"
+      "longitude": "52.24513000",
+      "locales": [
+         {
+            "AR": "فوستوشني"
+         }
+      ]
    },
    {
       "name": "Vyatskiye Polyany",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "56.22602000",
-      "longitude": "51.06557000"
+      "longitude": "51.06557000",
+      "locales": [
+         {
+            "AR": "فياتسكي بولياني"
+         }
+      ]
    },
    {
       "name": "Yaransk",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "57.30331000",
-      "longitude": "47.88611000"
+      "longitude": "47.88611000",
+      "locales": [
+         {
+            "AR": "يارانسك"
+         }
+      ]
    },
    {
       "name": "Yaranskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "57.16667000",
-      "longitude": "48.00000000"
+      "longitude": "48.00000000",
+      "locales": [
+         {
+            "AR": "يارانسكي رايون"
+         }
+      ]
    },
    {
       "name": "Yur’yanskiy Rayon",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "59.00000000",
-      "longitude": "49.25000000"
+      "longitude": "49.25000000",
+      "locales": [
+         {
+            "AR": "يوريانسكي رايون"
+         }
+      ]
    },
    {
       "name": "Zuyevka",
       "countryCode": "RU",
       "stateCode": "KIR",
       "latitude": "58.40503000",
-      "longitude": "51.13355000"
+      "longitude": "51.13355000",
+      "locales": [
+         {
+            "AR": "زوييفكا"
+         }
+      ]
    }
 ]
